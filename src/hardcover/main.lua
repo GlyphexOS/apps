@@ -155,17 +155,28 @@ end
 -- ---------------------------------------------------------------- sign in
 
 local SignIn = ui.class(ui.View)
+
+-- numbered steps: returns the y under them
+local function steps(y, list, f)
+  local nf = ui.font(28, true)
+  for i, t in ipairs(list) do
+    S.circle(M + 22, y + 20, 22, ui.BLACK)
+    local n = tostring(i)
+    S.text(M + 22 - nf:width(n) // 2, y + 20 - nf:height() // 2, n, nf, ui.WHITE)
+    local lines = S.text_wrap(M + 64, y, t, f, W - 2 * M - 64, 6, 4)
+    y = y + math.max(48, lines * (f:height() + 4)) + 18
+  end
+  return y
+end
+
 function SignIn:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-  local y = self.y + 50
-  local big = ui.font(48, true)
-  S.text(M, y, "Hardcover", big)
-  y = y + 80
-  S.text_wrap(M, y, "Track what you read, rate and review books, join reading challenges. While you read on this Kobo, your progress goes to Hardcover by itself.",
-              ui.font(28), W - 2 * M, 4, 6, ui.DARK)
-  y = y + 190
+  local y = self.y + 40
   self.btn = {}
+  local body, small = ui.font(28), ui.font(24)
   if self.dev then
+    S.text(M, y, "Sign in to Hardcover", ui.font(44, true))
+    y = y + 110
     S.text(M, y, "On your phone or computer, open", ui.font(30))
     y = y + 56
     S.text(M, y, H.LINK_PAGE, ui.font(48, true))
@@ -178,20 +189,59 @@ function SignIn:draw_self()
     S.rrect_outline(M, y, W - 2 * M, 150, 24, 4, ui.BLACK)
     S.text((W - cf:width(spaced)) // 2, y + (150 - cf:height()) // 2, spaced, cf)
     y = y + 190
-    S.text_wrap(M, y, self.msg or "Waiting for you to approve GlyphexOS on Hardcover…", ui.font(26), W - 2 * M, 3, 4, ui.DARK)
+    S.text_wrap(M, y, self.msg or "Waiting for you to approve your Hardcover app…", ui.font(26), W - 2 * M, 3, 4, ui.DARK)
     y = y + 120
     self.btn.cancel = pill(M, y, W - 2 * M, 96, "Cancel", false)
     return
   end
-  if H.can_device_sign_in() then
-    self.btn.code = pill(M, y, W - 2 * M, 110, "Sign in with a code", true, ui.font(34, true))
-    S.text_wrap(M, y + 130, "You approve on your phone or computer: no password is typed on the Kobo.", ui.font(24), W - 2 * M, 2, 4, ui.DARK)
-    y = y + 230
+  if self.mode == "token" then
+    S.text(M, y, "Personal token", ui.font(44, true))
+    y = y + 90
+    y = steps(y, {
+      "On a phone or computer, sign in to Hardcover and open " .. H.TOKEN_PAGE .. " to make a token. Give it these permissions: " .. H.SCOPE:gsub(" ", ", ") .. ".",
+      "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works.",
+    }, body)
+    y = y + 20
+    self.btn.type_token = pill(M, y, W - 2 * M, 100, "Type the token", true, ui.font(32, true))
+    y = y + 124
+    self.btn.file_token = pill(M, y, W - 2 * M, 96, "Read “Hardcover token.txt”", false, ui.font(30, true))
+    y = y + 120
+    self.btn.back = pill(M, y, W - 2 * M, 96, "Back", false, ui.font(30, true))
+    if self.msg then S.text_wrap(M, self.y + self.h - 200, self.msg, ui.font(26, true), W - 2 * M, 5, 4) end
+    return
   end
-  self.btn.token = pill(M, y, W - 2 * M, 96, "Use a token from a file", not H.can_device_sign_in(), ui.font(30, true))
-  S.text_wrap(M, y + 116, "Create a token at hardcover.app/account/api (scopes: read and write library, read catalog, lists, goals), save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP), then tap the button. The file is deleted once the token works.",
-              ui.font(24), W - 2 * M, 6, 4, ui.DARK)
-  if self.msg then S.text_wrap(M, self.y + self.h - 120, self.msg, ui.font(26, true), W - 2 * M, 3, 4) end
+  S.text(M, y, "Hardcover", ui.font(48, true))
+  y = y + 76
+  y = y + S.text_wrap(M, y, "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself.",
+              body, W - 2 * M, 4, 4, ui.DARK) * (body:height() + 4) + 30
+  if not H.can_device_sign_in() then
+    S.text(M, y, "Connect your own Hardcover app (once)", ui.font(30, true))
+    y = y + 56
+    y = steps(y, {
+      "On a phone or computer, sign in to Hardcover and open " .. H.DEV_APP_PAGE .. ".",
+      "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: " .. H.SCOPE:gsub(" ", ", ") .. ". Save.",
+      "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits.",
+    }, body)
+    y = y + 6
+    self.btn.client = pill(M, y, W - 2 * M, 104, "Type the Client ID", true, ui.font(32, true))
+    y = y + 120
+    if H.client_id_in_file() then
+      self.btn.client_file = pill(M, y, W - 2 * M, 84, "Read “Hardcover client id.txt”", false, ui.font(28, true))
+      y = y + 100
+    end
+  else
+    self.btn.code = pill(M, y, W - 2 * M, 110, "Sign in with a code", true, ui.font(34, true))
+    y = y + 126
+    S.text_wrap(M, y, "You approve on your phone or computer: no password is typed on the Kobo.", small, W - 2 * M, 2, 4, ui.DARK)
+    y = y + 80
+    local id = H.client_id()
+    local shown = #id > 22 and (id:sub(1, 10) .. "…" .. id:sub(-8)) or id
+    S.text(M, y + 18, "Your Hardcover app: " .. shown, small, ui.DARK)
+    self.btn.change = pill(W - M - 180, y, 180, 70, "Change", false, ui.font(26, true))
+    y = y + 100
+  end
+  self.btn.token = pill(M, y, W - 2 * M, 84, "Use a personal token instead", false, ui.font(28, true))
+  if self.msg then S.text_wrap(M, self.y + self.h - 170, self.msg, ui.font(26, true), W - 2 * M, 5, 4) end
 end
 
 function SignIn:poll()
@@ -219,12 +269,26 @@ end
 
 function SignIn:on_tap(x, y)
   local b = self.btn or {}
+  local function signed_in() ui.toast("Signed in", 2000); Y.run("sign-in"); show_tab("library") end
+  local function check_token(tok)
+    if not gx.net.online() then ui.toast("Connect to Wi-Fi first", 2500) return end
+    self.msg = "Checking the token…"
+    self:redraw("text")
+    H.use_token(tok, function(ok, err)
+      if ok then self.mode = nil; signed_in() else self.msg = tostring(err); self:redraw("text") end
+    end)
+  end
+  local function took_client(ok, err)
+    self.msg = ok and nil or err
+    if ok then ui.toast("Client ID saved: now sign in with a code", 2500) end
+    self:redraw("full")
+  end
   if hit(b.code, x, y) then
     if not gx.net.online() then ui.toast("Connect to Wi-Fi first", 2500) return end
     self.msg = "Asking Hardcover for a code…"
     self:redraw("text")
     H.device_start(function(dev, err)
-      if not dev then self.msg = "Could not start: " .. tostring(err); self:redraw("text") return end
+      if not dev then self.msg = tostring(err); self:redraw("text") return end
       self.dev, self.msg = dev, nil
       self.interval = tonumber(dev.interval) or 5
       self.deadline = gx.time.now() + (tonumber(dev.expires_in) or 600)
@@ -235,14 +299,22 @@ function SignIn:on_tap(x, y)
     if self.timer then ui.cancel(self.timer) end
     self.dev, self.msg = nil, nil
     self:redraw("full")
+  elseif hit(b.client, x, y) or hit(b.change, x, y) then
+    ui.ask_text{ title = "Client ID of your Hardcover app", text = H.client_id(), placeholder = "From hardcover.app/account/developer-apps",
+      max_len = 200, done_label = "Save", on_done = function(t) took_client(H.set_client_id(t)) end }
+  elseif hit(b.client_file, x, y) then
+    took_client(H.set_client_id(nil))
   elseif hit(b.token, x, y) then
-    if not gx.net.online() then ui.toast("Connect to Wi-Fi first", 2500) return end
-    self.msg = "Checking the token…"
-    self:redraw("text")
-    H.use_token(nil, function(ok, err)
-      if ok then ui.toast("Signed in", 2000); Y.run("sign-in"); show_tab("library")
-      else self.msg = tostring(err); self:redraw("text") end
-    end)
+    self.mode, self.msg = "token", nil
+    self:redraw("full")
+  elseif hit(b.back, x, y) then
+    self.mode, self.msg = nil, nil
+    self:redraw("full")
+  elseif hit(b.type_token, x, y) then
+    ui.ask_text{ title = "Your Hardcover token", placeholder = "Paste or type the whole token", max_len = 4000,
+      done_label = "Sign in", on_done = function(t) check_token(t) end }
+  elseif hit(b.file_token, x, y) then
+    check_token(nil)
   end
 end
 

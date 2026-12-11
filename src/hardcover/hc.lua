@@ -1,14 +1,16 @@
 --[[
 Hardcover: the API client (https://docs.hardcover.app/api/).
 
-Sign-in:
+Sign-in uses the reader's own Hardcover app: every person creates a free
+developer app at hardcover.app/account/developer-apps/new (type "Mobile,
+desktop, or CLI", Device Authorization Grant on) and types its public
+Client ID here once. GlyphexOS ships no shared app, so nobody shares anyone
+else's API limits.
   * "Sign in with a code" (OAuth 2.0 Device Authorization Grant, RFC 8628):
     the reader shows a short code, you enter it at hardcover.app/link on a
-    phone or computer and approve. No password or token is typed on the
-    Kobo. Needs the GlyphexOS app's public client id (CLIENT_ID).
-  * A personal access token (hardcover.app/account/api) read from the file
-    "Hardcover token.txt" in your home folder (copy it over USB or FTP), for
-    when sign-in with a code is not available.
+    phone or computer and approve. No password or token is typed on the Kobo.
+  * Or a personal access token (hardcover.app/account/api), typed in or read
+    from the file "Hardcover token.txt" in your home folder (USB or FTP).
 Tokens are kept in this app's data folder (your home folder: encrypted when
 your home folder is). Signing out revokes them at Hardcover.
 
@@ -26,10 +28,12 @@ local function today()
 end
 H.today = today
 
--- The GlyphexOS application registered at hardcover.app (Developer apps,
--- type "Mobile, desktop, or CLI", Device Authorization Grant on). Public by
--- design (RFC 8628: device clients have no secret).
-H.CLIENT_ID = ""
+-- The user's own application at hardcover.app (Developer apps). A client id
+-- is public by design (RFC 8628: device clients have no secret); it is kept
+-- in this app's data folder, which lives in the user's home.
+H.DEV_APP_PAGE = "hardcover.app/account/developer-apps/new"
+H.TOKEN_PAGE = "hardcover.app/account/api/keys/new"
+H.CLIENT_FILE = (gx.paths and gx.paths.home or "/home/reader") .. "/Hardcover client id.txt"
 H.SCOPE = "read:me:content read:library write:library read:catalog read:lists write:lists read:goals read:journal"
 
 local GRAPHQL = "https://api.hardcover.app/v1/graphql"
@@ -51,10 +55,32 @@ end
 local function save_auth() gx.fs.write("auth.json", json.encode(auth)) end
 load_auth()
 
+local function trim(t) return (tostring(t or ""):gsub("^%s+", ""):gsub("%s+$", "")) end
+local client_id = trim(gx.fs.read("client_id.txt"))
+
 function H.signed_in() return auth.access ~= nil and auth.access ~= "" end
 function H.user() return auth.user end
 function H.kind() return auth.kind end
-function H.can_device_sign_in() return H.CLIENT_ID ~= "" end
+function H.client_id() return client_id end
+function H.can_device_sign_in() return client_id ~= "" end
+
+--- A Client ID typed by the user, or one saved as "Hardcover client id.txt"
+--- in the home folder when id is nil: true or false, reason
+function H.set_client_id(id)
+  local from_file = id == nil
+  id = trim(id or gx.fs.read(H.CLIENT_FILE))
+  if id == "" then
+    return false, from_file and "No “Hardcover client id.txt” in your home folder." or "Type the Client ID of your Hardcover app."
+  end
+  if id:find("%s") or #id > 200 or not id:match("^[%w%-%._~]+$") then
+    return false, "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+  end
+  client_id = id
+  gx.fs.write("client_id.txt", id)
+  if from_file then gx.fs.remove(H.CLIENT_FILE) end
+  return true
+end
+function H.client_id_in_file() return gx.fs.stat(H.CLIENT_FILE) ~= nil end
 
 local function urlenc(s)
   return (tostring(s):gsub("[^%w%-%._~]", function(c) return string.format("%%%02X", c:byte()) end))
@@ -93,17 +119,32 @@ function H.busy() return next(pending) ~= nil end
 
 -- ---------------------------------------------------------------- OAuth device sign-in
 
+-- Hardcover's OAuth errors (RFC 6749 / 8628) in words a person can act on
+local function oauth_error(b, raw)
+  local e = b and b.error or ""
+  if e == "invalid_client" then
+    return "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+  elseif e == "unauthorized_client" then
+    return "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+  elseif e == "invalid_scope" then
+    return "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: " .. H.SCOPE:gsub(" ", ", ") .. "."
+  end
+  return (b and (b.error_description or b.error)) or raw or "no answer"
+end
+H.oauth_error = oauth_error
+
 --- Start: cb(info | nil, err); info = { user_code, verification_uri, verification_uri_complete, interval, expires_in, device_code }
 function H.device_start(cb)
-  if not H.can_device_sign_in() then cb(nil, "sign-in with a code is not set up in this version") return end
+  if not H.can_device_sign_in() then cb(nil, "Type the Client ID of your Hardcover app first.") return end
+  local cid = client_id
   call({ url = DEVICE, method = "POST", content_type = "application/x-www-form-urlencoded",
-         body = form{ client_id = H.CLIENT_ID, scope = H.SCOPE } }, function(status, b, raw)
-    if status == 200 and b and b.device_code then cb(b) else cb(nil, (b and (b.error_description or b.error)) or raw or "no answer") end
+         body = form{ client_id = cid, scope = H.SCOPE } }, function(status, b, raw)
+    if status == 200 and b and b.device_code then b.client_id = cid; cb(b) else cb(nil, oauth_error(b, raw)) end
   end)
 end
 
-local function took_tokens(b)
-  auth = { kind = "oauth", access = b.access_token, refresh = b.refresh_token,
+local function took_tokens(b, cid)
+  auth = { kind = "oauth", access = b.access_token, refresh = b.refresh_token, client_id = cid,
            expires = gx.time.now() + (tonumber(b.expires_in) or 3600) - 60 }
   save_auth()
 end
@@ -112,14 +153,14 @@ end
 function H.device_poll(dev, cb)
   call({ url = TOKEN, method = "POST", content_type = "application/x-www-form-urlencoded",
          body = form{ grant_type = "urn:ietf:params:oauth:grant-type:device_code", device_code = dev.device_code,
-                      client_id = H.CLIENT_ID } }, function(status, b, raw)
-    if status == 200 and b and b.access_token then took_tokens(b); cb("ok") return end
+                      client_id = dev.client_id } }, function(status, b, raw)
+    if status == 200 and b and b.access_token then took_tokens(b, dev.client_id); cb("ok") return end
     local e = b and b.error or ""
     if e == "authorization_pending" then cb("pending")
     elseif e == "slow_down" then cb("slow_down")
     elseif e == "access_denied" then cb("denied")
     elseif e == "expired_token" then cb("expired")
-    else cb("error", (b and (b.error_description or b.error)) or raw or "no answer") end
+    else cb("error", oauth_error(b, raw)) end
   end)
 end
 
@@ -129,11 +170,11 @@ local function refresh(cb)
   if refreshing then refreshing[#refreshing + 1] = cb return end
   refreshing = { cb }
   call({ url = TOKEN, method = "POST", content_type = "application/x-www-form-urlencoded",
-         body = form{ grant_type = "refresh_token", refresh_token = auth.refresh, client_id = H.CLIENT_ID } }, function(status, b)
+         body = form{ grant_type = "refresh_token", refresh_token = auth.refresh, client_id = auth.client_id or client_id } }, function(status, b)
     local ok = status == 200 and b and b.access_token
     if ok then
       local user = auth.user
-      took_tokens(b)
+      took_tokens(b, auth.client_id or client_id)
       auth.user = user
       save_auth()
     elseif status == 400 or status == 401 then
@@ -148,15 +189,22 @@ end
 
 -- ---------------------------------------------------------------- personal access token
 
---- Use a token from the file (or a string): cb(ok, err)
+--- Use a token typed in (a string) or, with nil, from the file: cb(ok, err)
 function H.use_token(tok, cb)
-  tok = (tok or gx.fs.read(H.TOKEN_FILE) or ""):gsub("^%s+", ""):gsub("%s+$", ""):gsub("^[Bb]earer%s+", "")
-  if tok == "" then cb(false, "No token found in “Hardcover token.txt”.") return end
+  local from_file = tok == nil
+  tok = trim(tok or gx.fs.read(H.TOKEN_FILE)):gsub("^[Bb]earer%s+", ""):gsub("%s+", "")
+  if tok == "" then cb(false, from_file and "No “Hardcover token.txt” in your home folder." or "Type the token.") return end
   auth = { kind = "pat", access = tok }
   H.me(function(me, err)
-    if not me then auth = {}; save_auth(); cb(false, err) return end
+    if not me then
+      auth = {}; save_auth()
+      local e = tostring(err):lower()
+      cb(false, (e:find("401") or e:find("jwt") or e:find("invalid") or e:find("not accepted"))
+        and "Hardcover did not accept this token. Make a new one at " .. H.TOKEN_PAGE .. "." or err)
+      return
+    end
     save_auth()
-    gx.fs.remove(H.TOKEN_FILE)            -- do not leave the token lying in the home folder
+    if from_file then gx.fs.remove(H.TOKEN_FILE) end   -- do not leave the token lying in the home folder
     cb(true)
   end)
 end
@@ -166,9 +214,10 @@ function H.sign_out(cb)
   auth = {}
   save_auth()
   gx.fs.remove("auth.json")
-  if a.kind == "oauth" and a.refresh and H.CLIENT_ID ~= "" then
+  local cid = a.client_id or client_id
+  if a.kind == "oauth" and a.refresh and cid ~= "" then
     call({ url = REVOKE, method = "POST", content_type = "application/x-www-form-urlencoded",
-           body = form{ token = a.refresh, token_type_hint = "refresh_token", client_id = H.CLIENT_ID } },
+           body = form{ token = a.refresh, token_type_hint = "refresh_token", client_id = cid } },
          function() if cb then cb() end end)
   elseif cb then cb() end
 end
