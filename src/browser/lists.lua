@@ -113,6 +113,9 @@ function L.menu(B, anchor)
   add("History", function() L.history(B) end)
   if onpage then
     local url = st.url
+    if gx.clipboard then
+      add("Copy page address", function() gx.clipboard.set(url); ui.toast("Address copied", 1500) end)
+    end
     add(St.bookmark_index(url) and "Remove bookmark" or "Bookmark this page", function()
       local on = St.toggle_bookmark(url, st.title)
       ui.toast(on and "Bookmarked" or "Bookmark removed")
@@ -295,6 +298,9 @@ function L.link_menu(B, h, anchor)
     acts[#acts + 1] = { label = "Open", fn = function() B.go(h.url, { referer = B.entry() and B.entry().url }) end }
     acts[#acts + 1] = { label = "Open in a new tab", fn = function() B.go(h.url, { new_tab = true }) end }
     acts[#acts + 1] = { label = "Bookmark link", fn = function() B.St.toggle_bookmark(h.url, h.text); ui.toast("Bookmarked") end }
+    if gx.clipboard then
+      acts[#acts + 1] = { label = "Copy link", fn = function() gx.clipboard.set(h.url); ui.toast("Link copied", 1500) end }
+    end
     acts[#acts + 1] = { label = "Archived copy", fn = function() B.go(archive_url(h.url)) end }
     if h.url:match("^https?://") and gx.packages.get("org.glyphex.downloads") then
       acts[#acts + 1] = { label = "Download with Downloads", fn = function()

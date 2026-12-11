@@ -95,9 +95,28 @@ local show_job, open_settings, add_dialog, refresh
 
 local function toast_err(err) ui.toast(err or "That did not work", 3500) end
 
+-- Magnet links with dozens of trackers can be longer than the engine keeps
+-- (1500 bytes): drop trackers from the end until it fits (the DHT finds peers).
+local function fit_magnet(link)
+  if not link:match("^magnet:") or #link < 1490 then return link end
+  local base, rest = link:match("^([^?]*%?)(.*)$")
+  if not base then return link end
+  local keep, trackers = {}, {}
+  for p in rest:gmatch("[^&]+") do
+    if p:match("^tr=") then trackers[#trackers + 1] = p else keep[#keep + 1] = p end
+  end
+  local out = base .. table.concat(keep, "&")
+  for _, t in ipairs(trackers) do
+    if #out + #t + 1 >= 1490 then break end
+    out = out .. "&" .. t
+  end
+  return out
+end
+
 local function add_link(link)
   link = (link or ""):gsub("^%s+", ""):gsub("%s+$", "")
   if link == "" then return end
+  link = fit_magnet(link)
   if link:match("^/") and link:lower():match("%.torrent$") then
     local id, err = dl.add_torrent(link)
     if id then ui.toast("Torrent added") else toast_err(err) end
@@ -238,16 +257,30 @@ end
 
 -- ---------------------------------------------------------------- adding
 
+-- A link on the clipboard (copied here or sent from the computer with KDE Connect)
+local function copied_link()
+  local t = gx.clipboard and gx.clipboard.get()
+  if not t then return nil end
+  t = t:gsub("^%s+", ""):gsub("%s+$", "")
+  if t:find("%s") then return nil end
+  if t:match("^magnet:%?") or t:match("^https?://") then return t end
+end
+
 function add_dialog(anchor)
-  ui.menu{ anchor = anchor, title = "Add a download", items = {
-    { label = "A link or magnet link…", sub = "http://, https:// or magnet:", fn = function()
+  local items = {}
+  local link = copied_link()
+  if link then
+    items[#items + 1] = { label = "The copied link", sub = #link > 60 and (link:sub(1, 57) .. "…") or link,
+                          bold = true, fn = function() add_link(link) end }
+  end
+  items[#items + 1] = { label = "A link or magnet link…", sub = "http://, https:// or magnet: (Paste puts in a copied one)", fn = function()
       ui.ask_text{ title = "Download a link", placeholder = "https://… or magnet:?xt=…", done_label = "Download",
-        allow_empty = false, max_len = 1400, on_done = add_link }
-    end },
-    { label = "A .torrent file…", sub = "From your Downloads or anywhere on the card", fn = function()
+        allow_empty = false, max_len = 16000, on_done = add_link }
+    end }
+  items[#items + 1] = { label = "A .torrent file…", sub = "From your Downloads or anywhere on the card", fn = function()
       gx.files.pick{ title = "Choose a torrent", types = "torrent", multiple = true, dir = "/home/reader/Downloads" }
-    end },
-  } }
+    end }
+  ui.menu{ anchor = anchor, title = "Add a download", w = 760, items = items }
 end
 
 -- ---------------------------------------------------------------- details

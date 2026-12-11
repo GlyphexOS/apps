@@ -63,7 +63,13 @@ BIBLE_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/bible/native/*.c
 # Chess: rules and the computer opponent -> src/chess/lib/chesscore.so
 CHESS_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/chess/native/*.c))
 
-LIBS := src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so
+# KDE Connect: the protocol + its own mbedTLS (with a TLS server and certificate writing,
+# kdec_mbedtls_config.h) -> src/kdeconnect/lib/kdec.so
+KDEC_CFLAGS  := -Isrc/kdeconnect/native -DMBEDTLS_CONFIG_FILE='<kdec_mbedtls_config.h>'
+KDEC_MBEDTLS := $(patsubst $(G)/%.c,$(BUILD)/native/kdec-mbedtls/%.o,$(wildcard $(G)/third_party/mbedtls/library/*.c))
+KDEC_OBJS    := $(BUILD)/native/kdec/kdec.o $(KDEC_MBEDTLS)
+
+LIBS := src/kdeconnect/lib/kdec.so src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so
 
 .PHONY: all repo check clean packages
 .DEFAULT_GOAL := all
@@ -72,6 +78,14 @@ all: packages
 $(BUILD)/native/glyphex/third_party/%.o: $(G)/third_party/%.c
 	@mkdir -p $(dir $@)
 	$(CC) $(NATIVE_CFLAGS) $(APP_CFLAGS) -w -c $< -o $@
+
+$(BUILD)/native/kdec-mbedtls/third_party/%.o: $(G)/third_party/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(NATIVE_CFLAGS) $(KDEC_CFLAGS) -Isrc/browser/native -w -c $< -o $@
+
+$(BUILD)/native/kdec/%.o: src/kdeconnect/native/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(NATIVE_CFLAGS) $(KDEC_CFLAGS) -Isrc/browser/native -c $< -o $@
 
 $(BUILD)/native/third_party/quickjs/%.o: third_party/quickjs/%.c
 	@mkdir -p $(dir $@)
@@ -110,6 +124,7 @@ $(eval $(call native_lib,src/matrix/lib/matrix.so,$(MX_OBJS)))
 $(eval $(call native_lib,src/downloads/lib/dl.so,$(DL_OBJS)))
 $(eval $(call native_lib,src/bible/lib/biblecore.so,$(BIBLE_OBJS)))
 $(eval $(call native_lib,src/chess/lib/chesscore.so,$(CHESS_OBJS)))
+$(eval $(call native_lib,src/kdeconnect/lib/kdec.so,$(KDEC_OBJS)))
 
 check: $(LIBS)
 	$(PYTHON) -I $(G)/tools/check-native-syms.py --nm $(NM) --ksyms $(G)/build/gen/ksyms.c $(LIBS)
