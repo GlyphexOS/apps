@@ -302,6 +302,10 @@ static const char *image_src(struct lctx *c, struct node *n, int want, char *out
         if (placeholder)
             for (int i = 0; lazy[i]; i++) { const char *v = node_attr(n, lazy[i]); if (v && *v) { snprintf(buf, sizeof(buf), "%s", v); goto found; } }
         if (!src || !*src) return NULL;
+        /* data: URLs are used as they are: they are often longer than any
+         * buffer here (a DDoS-Guard CAPTCHA picture is ~6 KB), and a cut one
+         * never decodes (browser 1.x: the CAPTCHA showed no picture). */
+        if (!strncmp(src, "data:", 5)) return src;
         snprintf(buf, sizeof(buf), "%s", src);
     }
 found:
@@ -353,7 +357,8 @@ __attribute__((noinline)) static int image_width(struct lctx *c, struct node *n)
 {
     char u[2048];
     struct web_image *im = NULL;
-    if (c->p->opt.images && image_src(c, n, c->vw, u, sizeof(u))) im = page_image(c->p, u);
+    const char *su = c->p->opt.images ? image_src(c, n, c->vw, u, sizeof(u)) : NULL;
+    if (su) im = page_image(c->p, su);
     int w = im && im->nat_w ? Z(c, im->nat_w) : 0;
     return w > c->vw ? c->vw : w;
 }
@@ -674,7 +679,8 @@ __attribute__((noinline)) static bool image_atom(struct lctx *c, struct iline *l
         char u[2048];
         const char *alt = node_attr(n, "alt");
         struct web_image *im = NULL;
-        if (c->p->opt.images && image_src(c, n, cw, u, sizeof(u))) im = page_image(c->p, u);
+        const char *su = c->p->opt.images ? image_src(c, n, cw, u, sizeof(u)) : NULL;
+        if (su) im = page_image(c->p, su);
         int nw = im && im->nat_w ? im->nat_w : 0, nh = im && im->nat_w ? im->nat_h : 0;
         bool wset = st->width.u == U_LEN, hset = st->height.u == U_LEN;
         w = wset ? L(c, st->width, cw) : 0;

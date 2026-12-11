@@ -1057,9 +1057,10 @@ static JSValue m_natural(JSContext *ctx, JSValueConst this_val, int argc, JSValu
     const char *src = node_attr(n, "src");
     if (!src) return JS_NULL;
     char u[2048];
-    url_resolve(d->base, src, u, sizeof(u));
+    const char *key = src;
+    if (strncmp(src, "data:", 5)) { url_resolve(d->base, src, u, sizeof(u)); key = u; }
     for (struct web_image *im = jp->p->images; im; im = im->next) {
-        if (strcmp(im->url, u)) continue;
+        if (strcmp(im->url, key)) continue;
         JSValue a = JS_NewArray(ctx);
         JS_SetPropertyUint32(ctx, a, 0, JS_NewInt32(ctx, im->nat_w));
         JS_SetPropertyUint32(ctx, a, 1, JS_NewInt32(ctx, im->nat_h));

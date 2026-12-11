@@ -218,10 +218,10 @@ int js_load_image(struct js_page *jp, struct node *img)
     const char *src = node_attr(img, "src");
     if (!src || !*src) return -1;
     char u[2048];
-    url_resolve(jp->p->dom->base, src, u, sizeof(u));
+    if (strncmp(src, "data:", 5)) url_resolve(jp->p->dom->base, src, u, sizeof(u));
     struct js_req *r = calloc(1, sizeof(*r));
     if (!r) return -1;
-    r->url = strdup(u);
+    r->url = strdup(strncmp(src, "data:", 5) ? u : src);     /* data: URLs whole, however long */
     r->method = strdup("GET");
     r->image = true;
     r->cb = js_wrap(jp, img);                        /* a node: an image load, not a JS callback */

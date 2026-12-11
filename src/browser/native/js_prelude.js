@@ -1737,12 +1737,13 @@ G.addEventListener('load', () => setTimeout(() => {
   let hash = null;
   const load = reason => {
     msg.textContent = 'Loading the picture…';
-    fetch('/.well-known/ddos-guard/ddgc' + (reason ? '?reason=' + reason : ''), { method: 'GET', credentials: 'include' })
-      .then(r => r.json()).then(d => {
+    const get = q => fetch('/.well-known/ddos-guard/ddgc' + (q ? '?reason=' + q : ''), { method: 'GET', credentials: 'include' });
+    /* a refused "?reason=refresh" (403 on the device, 2026-12-10): ask for a fresh picture plainly */
+    get(reason).then(r => (r.ok || !reason) ? r : get('')).then(r => r.json()).then(d => {
         hash = d && d.response_hash;
         const im = d && d.image;
         if (!hash || !im) { msg.textContent = 'The site sent no picture. Try again in a moment.'; return; }
-        img.setAttribute('src', /^data:/.test(im) ? im : 'data:image/png;base64,' + im);
+        img.setAttribute('src', /^data:/.test(im) ? im : /^https?:|^\//.test(im) ? im : 'data:image/png;base64,' + im);
         img.style.display = 'block'; form.style.display = 'block'; show.textContent = 'Another picture';
         msg.textContent = '';
       }).catch(e => { msg.textContent = 'Could not load the picture (' + e + ').'; });

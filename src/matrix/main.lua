@@ -666,6 +666,13 @@ function open_room(id)
       K.download(it.content, function(path, err)
         done_busy(t)
         if not path then ui.toast("Could not open: " .. tostring(err)) return end
+        if ui.image_viewer then
+          -- GlyphexOS 0.8.2+: the system's picture viewer (zoom, turn, save), not a book reader
+          ui.image_viewer{ path = path, title = (it.body and it.body ~= "" and it.body) or
+                           ("Picture from " .. K.display_name(it.sender, id)),
+                           on_close = function() if room_view == scr then scr:redraw("full") end end }
+          return
+        end
         local ok, e = gx.files.open(path)
         if not ok then ui.toast(tostring(e)) end
       end)
