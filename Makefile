@@ -60,7 +60,10 @@ DL_OBJS    := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/downloads/native
 BIBLE_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/bible/native/*.c)) \
               $(BUILD)/native/src/downloads/native/dl_sys.o $(BUILD)/native/src/downloads/native/dl_bencode.o $(MBEDTLS)
 
-LIBS := src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so
+# Chess: rules and the computer opponent -> src/chess/lib/chesscore.so
+CHESS_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/chess/native/*.c))
+
+LIBS := src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so
 
 .PHONY: all repo check clean packages
 .DEFAULT_GOAL := all
@@ -106,6 +109,7 @@ $(eval $(call native_lib,src/browser/lib/web.so,$(WEB_OBJS)))
 $(eval $(call native_lib,src/matrix/lib/matrix.so,$(MX_OBJS)))
 $(eval $(call native_lib,src/downloads/lib/dl.so,$(DL_OBJS)))
 $(eval $(call native_lib,src/bible/lib/biblecore.so,$(BIBLE_OBJS)))
+$(eval $(call native_lib,src/chess/lib/chesscore.so,$(CHESS_OBJS)))
 
 check: $(LIBS)
 	$(PYTHON) -I $(G)/tools/check-native-syms.py --nm $(NM) --ksyms $(G)/build/gen/ksyms.c $(LIBS)
