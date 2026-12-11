@@ -1,0 +1,3 @@
+# build output (make); the catalogue (index.ini, apps/, icons/) is committed
+/build/
+/src/*/lib/*.so
