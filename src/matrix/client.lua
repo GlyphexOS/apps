@@ -262,7 +262,7 @@ local function apply_state(r, ev)
 end
 
 local function decrypt_item(r, it)
-  local clear, why = crypto.decrypt_event(r.id, it.raw)
+  local clear, why, older = crypto.decrypt_event(r.id, it.raw)
   if clear then
     local new = to_item(r, it.raw, clear)
     if new then for k, v in pairs(new) do it[k] = v end it.encrypted = true; it.verified = clear.verified_sender end
@@ -271,9 +271,16 @@ local function decrypt_item(r, it)
   it.kind = "encrypted"
   if why == "missing_key" then
     local c = it.raw.content or {}
-    it.body = "Waiting for the key to this message…"
+    it.body = older and "Sent before this device got the key: asking your other devices and the key backup…" or
+              "Waiting for the key to this message…"
     crypto.request_key(r.id, c.sender_key, c.session_id, it.raw.sender)
-    crypto.wait_for_key(c.session_id, function() if decrypt_item(r, it) then changed("timeline", r.id) end end)
+    if it.waiting ~= c.session_id then            -- one waiter per message, however often it is retried
+      it.waiting = c.session_id
+      crypto.wait_for_key(c.session_id, function()
+        it.waiting = nil
+        if decrypt_item(r, it) then changed("timeline", r.id) end
+      end)
+    end
   else
     it.body = "Unable to decrypt (" .. tostring(why) .. ")"
   end
@@ -339,13 +346,16 @@ end
 
 -- ---------------------------------------------------------------- notifications
 
-local function notify(r, it)
+local function notify(r, it, count)
   local s = settings()
   if s.notifications == false or r.muted or it.sender == K.me then return end
   if it.kind ~= "text" and it.kind ~= "notice" and it.kind ~= "emote" and it.kind ~= "image" and it.kind ~= "file" and it.kind ~= "encrypted" then return end
   if K.visible_room == r.id and not K.in_background then return end
   local who = K.display_name(it.sender, r.id)
-  local body = s.hide_text and "New message" or (it.kind == "image" and "Sent a picture" or it.kind == "file" and "Sent a file" or it.body)
+  local body = s.hide_text and "New message" or (it.kind == "image" and "Sent a picture" or it.kind == "file" and "Sent a file" or
+               it.kind == "encrypted" and "Encrypted message" or it.body)
+  -- several while the reader was off or asleep: one notification per chat that says so
+  if count and count > 1 then body = count .. " new messages · " .. (body or "") end
   gx.notify.send{ title = r.dm and who or (who .. " · " .. K.room_name(r)), body = body or "",
                   action = "app:org.glyphex.matrix room:" .. r.id }
 end
@@ -375,7 +385,7 @@ local function process(resp, initial)
     r.membership = "join"
     r.dm = dm_rooms[id] or r.dm
     for _, ev in ipairs(j.state and j.state.events or {}) do apply_state(r, ev) end
-    if j.summary then
+    if j.summary and type(j.summary) == "table" then
       if j.summary["m.heroes"] then r.heroes = j.summary["m.heroes"] end
       if j.summary["m.joined_member_count"] then r.joined = j.summary["m.joined_member_count"] end
       if j.summary["m.invited_member_count"] then r.invited = j.summary["m.invited_member_count"] end
@@ -396,7 +406,7 @@ local function process(resp, initial)
       if ev.type == "m.tag" then r.tags = ev.content and ev.content.tags end
     end
     K.room_name(r)
-    if not initial and r.unread > before and #new_items > 0 then notify(r, new_items[#new_items]) end
+    if not initial and r.unread > before and #new_items > 0 then notify(r, new_items[#new_items], r.unread - before) end
     if #new_items > 0 then changed("timeline", id) end
   end
   for id, inv in pairs(rooms.invite or {}) do
@@ -455,10 +465,16 @@ local function sync_filter(cb)
 end
 
 local backoff = 2000
+local sync_gen, sync_started = 0, nil      -- only the newest attempt counts (K.reconnect)
 function sync_once()
-  if not api.token then return end
+  sync_timer = nil
+  if not api.token or sync_id then return end
   local initial = not store.session.next_batch
+  sync_gen = sync_gen + 1
+  local gen = sync_gen
+  sync_started = gx.uptime()
   sync_filter(function(filter)
+    if gen ~= sync_gen or not api.token then return end
     local q = { timeout = initial and "0" or (K.sim and "0" or "30000") }
     if filter then q.filter = filter end
     if store.session.next_batch then q.since = store.session.next_batch end
@@ -473,7 +489,10 @@ function sync_once()
       end
       backoff = 2000
       K.sync_error = nil
-      process(data, initial)
+      -- One bad event must not stop the client for good: 1.0 let the error end the app, so
+      -- it silently stopped receiving (and in the background nobody noticed).
+      local okp, perr = pcall(process, data, initial)
+      if not okp then gx.log("matrix: could not handle a sync answer: " .. tostring(perr)) end
       store.session.next_batch = data.next_batch
       store.save("session")
       save_cache()
@@ -485,6 +504,29 @@ function sync_once()
   end)
 end
 
+
+-- Start /sync again now (Wi-Fi came back, the reader woke up): a long poll that was open
+-- while the reader slept hangs on a dead connection until its timeout otherwise.
+function K.reconnect(why)
+  if not api.token then return end
+  if sync_timer then ui.cancel(sync_timer); sync_timer = nil end
+  if sync_id then api.cancel(sync_id); sync_id = nil end
+  sync_gen = sync_gen + 1
+  backoff = 2000
+  gx.log("matrix: reconnecting (" .. tostring(why) .. ")")
+  sync_once()
+end
+
+-- a sync that should be running but is not (a callback that never came): start it again
+local watchdog
+local function start_watchdog()
+  if watchdog or K.sim then return end
+  watchdog = ui.every(60000, function()
+    if not api.token then return end
+    if sync_timer then return end                              -- waiting to try again
+    if not sync_started or gx.uptime() - sync_started > 150000 then K.reconnect("no answer for 150 s") end
+  end)
+end
 
 -- messages cached while their key was missing: the key may have arrived since
 local function retry_cached()
@@ -499,7 +541,17 @@ local function retry_cached()
   end
 end
 
+-- after this device was verified or got the backup key: ask again for every key we lack
+function K.retry_undecrypted()
+  crypto.forget_requests()
+  retry_cached()
+end
+
+local key_timer
 function K.start()
+  start_watchdog()
+  -- keys that still lack: ask again every hour (another device may be online now)
+  if not key_timer then key_timer = ui.every(3600000, function() if api.token then retry_cached() end end) end
   retry_cached()
   crypto.upload_keys(nil)      -- device + fallback keys; one-time keys follow the count /sync reports
   api.call("GET", "/_matrix/client/v3/profile/" .. enc(K.me), nil, function(ok, p) if ok then K.profile = p; changed("profile") end end)

@@ -13,8 +13,8 @@ comparing emoji (SAS, m.sas.v1 over to-device messages; Matrix spec
   V.on_change                fn() - the UI redraws
   V.on_done                  fn(device_id) - verified: cross-sign it, request secrets
 
-E Ink has no colour emoji font: the emoji are shown with their names (the
-names are part of the spec, every client shows them).
+The emoji are shown as pictures (GlyphexOS 0.11+ has a monochrome emoji font)
+with their names under them (the names are part of the spec).
 ]]
 
 local mx = require("matrix")
@@ -30,6 +30,12 @@ local EMOJI = { "Dog", "Cat", "Lion", "Horse", "Unicorn", "Pig", "Elephant", "Ra
   "Scissors", "Lock", "Key", "Hammer", "Telephone", "Flag", "Train", "Bicycle", "Aeroplane", "Rocket", "Trophy", "Ball",
   "Guitar", "Trumpet", "Bell", "Anchor", "Headphones", "Folder", "Pin" }
 V.EMOJI_NAMES = EMOJI
+-- the pictures (shown since GlyphexOS 0.11 has an emoji font), in the spec's order
+V.EMOJI_CHARS = { "🐶", "🐱", "🦁", "🐎", "🦄", "🐷", "🐘", "🐰", "🐼", "🐓", "🐧", "🐢", "🐟", "🐙", "🦋", "🌷", "🌳",
+  "🌵", "🍄", "🌏", "🌙", "☁", "🔥", "🍌", "🍎", "🍓", "🌽", "🍕", "🎂", "❤", "😀", "🤖", "🎩", "👓", "🔧", "🎅", "👍",
+  "☂", "⌛", "⏰", "🎁", "💡", "📕", "✏", "📎", "✂", "🔒", "🔑", "🔨", "☎", "🏁", "🚂", "🚲", "✈", "🚀", "🏆", "⚽", "🎸",
+  "🎺", "🔔", "⚓", "🎧", "📁", "📌" }
+assert(#V.EMOJI_CHARS == 64)
 
 local t = {}          -- the current transaction
 
@@ -41,6 +47,24 @@ local function send(typ, content, device)
   if device then msgs[me][device] = content
   else for _, d in ipairs(crypto.device_list(me)) do msgs[me][d.id] = content end end
   crypto.send_to_devices(typ, msgs)
+end
+
+-- A verification ends by itself when nobody goes on with it: 10 minutes (the spec) after the
+-- last step. 1.0 kept an unanswered one for as long as the app ran, and with the app living
+-- in the background that meant: no new request went out, and incoming ones were ignored.
+local LIFETIME = 600
+local function touch() t.at = gx.time.now() end
+local function running() return V.state ~= nil and V.state ~= "done" and V.state ~= "cancelled" end
+function V.active()
+  if not running() then return false end
+  local age = gx.time.now() - (t.at or 0)
+  if age > LIFETIME or age < -LIFETIME then
+    crypto.log("verification: the old one (" .. V.state .. ") ran out")
+    V.state, V.reason = nil, nil
+    t = {}
+    return false
+  end
+  return true
 end
 
 function V.init(user, device) me, my_device = user, device end
@@ -56,7 +80,11 @@ end
 function V.start()
   local others = crypto.device_list(me)
   if #others == 0 then return nil, "You have no other device signed in to this account." end
+  -- a new request replaces whatever was open
+  if running() and t.id then send("m.key.verification.cancel", { code = "m.user", reason = "Replaced by a new request" }, t.device) end
   t = { id = mx.b64(mx.random(12), false, true), we_requested = true }
+  touch()
+  crypto.log("verification: asking", tostring(#others), "other device(s)")
   V.state = "requested"
   V.reason = nil
   V.emoji, V.decimal = nil, nil
@@ -97,10 +125,12 @@ local function compute_sas()
   local b = t.sas:bytes(info, 6)
   local bits = 0
   for i = 1, 6 do bits = bits * 256 + b:byte(i) end
-  V.emoji = {}
+  V.emoji, V.emoji_chars = {}, {}
   for i = 0, 6 do
     local idx = (bits >> (48 - 6 * (i + 1))) & 63
     V.emoji[#V.emoji + 1] = EMOJI[idx + 1]
+    V.emoji_chars = V.emoji_chars or {}
+    V.emoji_chars[i + 1] = V.EMOJI_CHARS[idx + 1]
   end
   local b1, b2, b3, b4, b5 = b:byte(1, 5)
   V.decimal = { ((b1 << 5) | (b2 >> 3)) + 1000, (((b2 & 7) << 10) | (b3 << 2) | (b4 >> 6)) + 1000, (((b4 & 63) << 7) | (b5 >> 1)) + 1000 }
@@ -172,9 +202,10 @@ function V.on_event(typ, c, sender)
     local age = gx.time.now() - (tonumber(c.timestamp) or 0) / 1000
     if age > 600 or age < -300 then return end
     -- busy with a verification that has started: ignore; one only asked/accepted: a newer request replaces it
-    if V.state and V.state ~= "done" and V.state ~= "cancelled" and V.state ~= "incoming" and V.state ~= "ready" then return end
+    if V.active() and V.state ~= "incoming" and V.state ~= "ready" then return end
     if V.state == "ready" and t.we_requested then return end
     t = { id = id, device = c.from_device }
+    touch()
     V.state = "incoming"
     V.reason = nil
     V.emoji, V.decimal = nil, nil
@@ -189,6 +220,7 @@ function V.on_event(typ, c, sender)
     end
     return
   end
+  touch()
   if typ == "m.key.verification.ready" then
     if V.state ~= "requested" then return end
     t.device = c.from_device

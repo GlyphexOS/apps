@@ -26,16 +26,20 @@ HTTPS, JSON and the cryptography. Nothing of it is in the kernel.
   messages; sending text, `/me`, pictures and files (picked with the file
   manager), encrypted attachments in encrypted rooms.
 - End-to-end encryption on by default. **Verify this device** with another
-  of your devices (compare emoji; the emoji are shown by name since E Ink has
-  no colour emoji font) or with your **recovery key / security passphrase**,
+  of your devices (compare emoji, shown as pictures with their names) or with
+  your **recovery key / security passphrase**,
   which signs this device with your cross-signing key and restores room keys
   from the server-side key backup. After an emoji verification the other
   device is asked for the secrets, so the backup works there too. Missing
-  keys are requested from your other devices; your own verified devices get
-  keys they ask for.
+  keys (also keys known only from a later message on) are requested from your
+  other devices and the key backup, again as soon as this device is verified
+  or gets the backup key, and every hour; your own verified devices get keys
+  they ask for.
 - Notifications for new messages (the server's push rules decide which), per
   chat mute, optional message text; with **Keep running in the background**
-  (on by default) the app stays connected after you leave it.
+  (on by default) the app starts with the reader (`background = auto`), stays
+  connected after you leave it, reconnects after sleep and when Wi-Fi returns,
+  and announces what arrived while it was off.
 - Settings: display name, profile picture, read receipts, sessions (rename,
   sign out others), security, sign out.
 

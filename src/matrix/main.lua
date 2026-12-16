@@ -91,8 +91,8 @@ local function time_text(ts)
   return os.date("!%d %b", s + off)
 end
 
-local REACTION_NAMES = { ["👍"] = "+1", ["❤️"] = "♥", ["😂"] = "haha", ["😮"] = "wow", ["😢"] = "sad", ["🎉"] = "yay", ["👎"] = "-1" }
-local function reaction_label(k) return REACTION_NAMES[k] or k end
+-- reactions are shown as they are: the system font has emoji since GlyphexOS 0.11
+local function reaction_label(k) return k end
 
 -- ---------------------------------------------------------------- sign in
 
@@ -190,6 +190,7 @@ local function after_unlock(got)
   if has_ssk then
     crypto.cross_sign_self(function(ok, err)
       ui.toast(ok and "This device is verified" or ("Could not sign this device: " .. tostring(err)), 3500)
+      if ok then K.retry_undecrypted() end
     end)
   end
   if has_backup then
@@ -197,6 +198,7 @@ local function after_unlock(got)
     crypto.restore_backup(function(ok, n)
       done_busy(t)
       ui.toast(ok and (n .. " room keys restored") or tostring(n), 3500)
+      K.retry_undecrypted()
     end)
   end
 end
@@ -277,8 +279,15 @@ function verification_screen(start)
         local x, yy = M + col * cw, y + row * 150
         S.rrect_outline(x + 8, yy, cw - 16, 130, 20, 2, ui.BLACK)
         local fn = ui.font(26, true)
-        S.text(x + (cw - fn:width(tostring(i))) // 2, yy + 14, tostring(i), ui.font(22), ui.GRAY)
-        S.text_ellipsis(x + 16 + math.max(0, (cw - 32 - fn:width(name)) // 2), yy + 60, name, fn, cw - 32)
+        local pic = verify.emoji_chars and verify.emoji_chars[i]
+        if pic then
+          local fe = ui.font(48)
+          S.text(x + (cw - fe:width(pic)) // 2, yy + 10, pic, fe, ui.BLACK)
+          S.text_ellipsis(x + 16 + math.max(0, (cw - 32 - fn:width(name)) // 2), yy + 80, name, fn, cw - 32)
+        else
+          S.text(x + (cw - fn:width(tostring(i))) // 2, yy + 14, tostring(i), ui.font(22), ui.GRAY)
+          S.text_ellipsis(x + 16 + math.max(0, (cw - 32 - fn:width(name)) // 2), yy + 60, name, fn, cw - 32)
+        end
       end
       y = y + 2 * 150 + 20
       if verify.decimal then para("Numbers: " .. table.concat(verify.decimal, "  "), f, ui.DARK) end
@@ -307,7 +316,9 @@ function verification_screen(start)
   local body = scr:add(Body{ x = 0, y = TOP, w = W, h = H - TOP })
   verify.on_change = function() body:redraw("text") end
   ui.push_screen(scr)
-  if start and (not verify.state or verify.state == "done" or verify.state == "cancelled") then
+  -- asked for by the user: a new request, unless another device is asking us right now
+  -- or the emoji are already on the way
+  if start and (not verify.active() or verify.state == "requested") then
     crypto.query({ K.me }, function()
       local ok, err = verify.start()
       if not ok then ui.toast(err, 3500) end
@@ -321,6 +332,9 @@ verify.on_done = function(device_id)
   if crypto.secret("m.cross_signing.self_signing") then crypto.cross_sign_device(device_id) end
   if not crypto.secret("m.cross_signing.self_signing") or not crypto.backup_key() then crypto.request_secrets(device_id) end
   crypto.query({ K.me })
+  -- verified now: our other devices answer key requests they refused before, so ask again
+  -- for every message still locked (1.0 never asked twice: old messages stayed locked)
+  ui.after(3000, K.retry_undecrypted)
 end
 
 crypto.on_verification = function(typ, c, sender)
@@ -337,8 +351,17 @@ crypto.on_secret = function(request_id, secret)
   local name = crypto.secret_for_request(request_id)
   if not name or not secret then return end
   crypto.store_secret(name, secret)
-  if name == "m.cross_signing.self_signing" then crypto.cross_sign_self(function(ok) if ok then ui.toast("This device is verified", 3000) end end) end
-  if name == "m.megolm_backup.v1" then crypto.restore_backup(function(ok, n) if ok then ui.toast(n .. " room keys restored", 3000) end end) end
+  if name == "m.cross_signing.self_signing" then
+    crypto.cross_sign_self(function(ok)
+      if ok then if not K.in_background then ui.toast("This device is verified", 3000) end K.retry_undecrypted() end
+    end)
+  end
+  if name == "m.megolm_backup.v1" then
+    crypto.restore_backup(function(ok, n)
+      if ok and not K.in_background then ui.toast(n .. " room keys restored", 3000) end
+      K.retry_undecrypted()
+    end)
+  end
 end
 
 -- ---------------------------------------------------------------- chats
@@ -365,7 +388,12 @@ local function leave()
   if K.settings and K.settings().background ~= false and gx.system.background then
     K.in_background = true
     K.flush()
-    gx.system.background()
+    -- refused when four apps already run in the background: close instead (1.0 stayed on
+    -- screen thinking it was in the background, and showed no notifications in front)
+    if gx.system.background() then return false end
+    K.in_background = false
+    ui.toast("Too many apps are running in the background: Matrix closes", 3000)
+    ui.after(1500, function() K.flush(); gx.exit() end)
   else
     if K.flush then K.flush() end
     gx.exit()
@@ -719,11 +747,13 @@ function open_room(id)
       items[#items + 1] = { label = "Reply", fn = function() compose{ reply = it } end }
       items[#items + 1] = { label = "React…", fn = function()
         ui.menu{ title = "React", w = 520, items = {
-          { label = "Thumbs up", fn = function() K.react(id, it, "👍") end },
-          { label = "Heart", fn = function() K.react(id, it, "❤️") end },
-          { label = "Laugh", fn = function() K.react(id, it, "😂") end },
-          { label = "Surprised", fn = function() K.react(id, it, "😮") end },
-          { label = "Party", fn = function() K.react(id, it, "🎉") end } } }
+          { label = "👍  Thumbs up", fn = function() K.react(id, it, "👍") end },
+          { label = "❤  Heart", fn = function() K.react(id, it, "❤️") end },
+          { label = "😂  Laugh", fn = function() K.react(id, it, "😂") end },
+          { label = "😮  Surprised", fn = function() K.react(id, it, "😮") end },
+          { label = "🎉  Party", fn = function() K.react(id, it, "🎉") end },
+          { label = "😢  Sad", fn = function() K.react(id, it, "😢") end },
+          { label = "👎  Thumbs down", fn = function() K.react(id, it, "👎") end } } }
       end }
       if it.sender == K.me and (it.kind == "text" or it.kind == "emote") then
         items[#items + 1] = { label = "Edit", fn = function() compose{ edit = it } end }
@@ -924,11 +954,19 @@ local function handle_arg(arg)
   if rid and K.rooms[rid] then
     while ui.screen_depth() > 0 do ui.pop_screen() end
     open_room(rid)
-  elseif arg == "verify" then verification_screen(false) end
+  elseif arg == "verify" then verify.active(); verification_screen(false) end
 end
 
 local root = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-if K.resume() then
+-- Started with the reader (manifest "background = auto"): stay connected for notifications,
+-- without a screen until the app is opened. Not signed in, or the user switched the
+-- background off in the settings: nothing to do.
+local BACKGROUND = (gx.package.arg or "") == "background"
+if BACKGROUND then
+  if not K.resume() or K.settings().background == false then gx.exit() return end
+  K.in_background = true
+  K.start()
+elseif K.resume() then
   show_rooms()
   K.start()
   ui.after(50, function() handle_arg(gx.package.arg) end)
@@ -948,7 +986,15 @@ ui.run{
     local res = ev.result or ""
     if res:match("^launch:") then                   -- back from the background
       K.in_background = false
-      if rooms_view then rooms_view:refresh() end
+      if BACKGROUND then                           -- started at boot: the screens are made now
+        BACKGROUND = false
+        show_rooms()
+        if not crypto.is_verified() and not store.session.prompted then
+          store.session.prompted = true
+          store.save("session")
+          ui.after(3000, security_prompt)
+        end
+      elseif rooms_view then rooms_view:refresh() end
       handle_arg(res:sub(8))
       return
     end
@@ -968,6 +1014,13 @@ ui.run{
   on_pause = function(ev) if ev.reason == "background" then K.in_background = true end K.flush() end,
   on_notify = function() if rooms_view and not room_view and ui.screen_depth() == 0 and not K.in_background then rooms_view:refresh() end end,
   on_quit = function() K.flush() end,
-  on_wifi = function(ev) ui.wifi_event(ev.what) end,
+  on_wifi = function(ev)
+    if not K.in_background then ui.wifi_event(ev.what) end
+    local st = gx.wifi and gx.wifi.status()
+    local up = st and st.connected or false
+    if up and not K.wifi_up and K.signed_in() then K.reconnect("Wi-Fi connected") end
+    K.wifi_up = up
+  end,
+  on_wake = function() if K.signed_in() then ui.after(2000, function() K.reconnect("woke up") end) end end,
 }
 K.flush()

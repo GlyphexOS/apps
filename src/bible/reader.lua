@@ -525,7 +525,8 @@ function R.menu_open(st)
                           style = "filled", font = ui.font(28, true) }
   back.on_tap = function() ui.close_overlay(ov); st.close() end
   local status = ui.StatusCluster{ x = W // 2 + 20, y = 4, w = W // 2 - 20 - 20, h = TOP1 - 8,
-                                   items = { "clock", "bell", "wifi", "light", "battery" } }
+                                   items = { "clock", "bell", "wifi", "light", "battery" },
+                                   system = true }       -- the items the user chose (GlyphexOS 0.11)
   -- row 2: tools
   local tools = {}
   local function tool(label, icon, fn) tools[#tools + 1] = { label = label, icon = icon, fn = fn } end

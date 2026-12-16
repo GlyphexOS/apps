@@ -38,6 +38,8 @@ local igs_cache = {}      -- session_id -> object
 local ogs_cache = {}      -- room id -> object
 local querying = {}       -- user -> true while a /keys/query runs
 local waiting_keys = {}   -- session_id -> list of callbacks (decrypt retries)
+local seen = {}           -- session_id -> { [message index] = event id } (replay check; in memory only:
+                          -- 1.0 kept it in crypto.json, which then grew with every message ever read)
 C.on_room_key = nil       -- fn(room_id, session_id): a new key arrived (UI re-decrypts)
 C.on_verification = nil   -- fn(type, content, sender): to-device verification event
 C.on_secret = nil         -- fn(name, secret)
@@ -99,6 +101,12 @@ function C.init(user_id, device_id)
   c.secrets = c.secrets or {}
   c.outdated = c.outdated or {}
   c.requested = c.requested or {}
+  -- 1.0 stored a replay list in every room key: drop it (it only made crypto.json grow)
+  local trimmed = false
+  for _, sessions in pairs(c.inbound) do
+    for _, e in pairs(sessions) do if e.seen then e.seen = nil; trimmed = true end end
+  end
+  if trimmed then store.save("crypto") end
   if c.account then acct = mx.account_unpickle(pkey, c.account) end
   if not acct then
     acct = mx.account_new()
@@ -391,15 +399,21 @@ function C.decrypt_event(room, ev)
   local s, e = igs_get(c.session_id)
   if not s then return nil, "missing_key" end
   local pt, idx = s:decrypt(c.ciphertext or "")
-  if not pt then return nil, "could not decrypt: " .. tostring(idx) end
+  if not pt then
+    -- We have this session, but only from a later message on (the key was shared with this
+    -- device in the middle of a conversation): a better copy has to come from another device
+    -- or the key backup, exactly like a missing key. 1.0 gave up here for good.
+    if tostring(idx):find("UNKNOWN_MESSAGE_INDEX") then return nil, "missing_key", "older" end
+    return nil, "could not decrypt: " .. tostring(idx)
+  end
   local clear = mx.json(pt)
   if type(clear) ~= "table" or (clear.room_id and clear.room_id ~= room) then return nil, "bad payload" end
   -- replay check: one event per message index
   e = e or igs_entry(room, c.session_id) or {}
-  e.seen = e.seen or {}
-  local key = tostring(idx)
-  if e.seen[key] and e.seen[key] ~= ev.event_id then return nil, "replayed message" end
-  if ev.event_id then e.seen[key] = ev.event_id end
+  local sn = seen[c.session_id] or {}
+  seen[c.session_id] = sn
+  if sn[idx] and sn[idx] ~= ev.event_id then return nil, "replayed message" end
+  if ev.event_id then sn[idx] = ev.event_id end
   return { type = clear.type, content = clear.content or {}, sender_key = c.sender_key,
            verified_sender = e.ed ~= nil, forwarded = e.forwarded }
 end
@@ -409,9 +423,13 @@ function C.wait_for_key(sid, fn)
   table.insert(waiting_keys[sid], fn)
 end
 
--- ask our other devices for a key we do not have
+-- ask our other devices for a key we do not have (or only have from a later message on).
+-- Asked again after an hour, and at once after C.forget_requests() (this device was just
+-- verified or got the backup key: the answers are different now). 1.0 asked only once ever,
+-- so a key requested while the device was unverified never came.
 function C.request_key(room, sender_key, sid, sender)
-  if cs().requested[sid] then return end
+  local last = cs().requested[sid]
+  if last and gx.time.now() - last < 3500 then return end
   cs().requested[sid] = gx.time.now()
   store.save("crypto")
   local msgs = {}
@@ -426,6 +444,11 @@ function C.request_key(room, sender_key, sid, sender)
   end
   C.send_to_devices("m.room_key_request", msgs)
   if C.backup_key() then C.restore_backup_session(room, sid) end
+end
+
+function C.forget_requests()
+  cs().requested = {}
+  store.save("crypto")
 end
 
 -- ---------------------------------------------------------------- Megolm: outbound
@@ -623,13 +646,20 @@ function reshare(user, sender_key)
   end
 end
 
-function C.on_to_device(events)
-  for _, ev in ipairs(events or {}) do
+local function one_to_device(ev)
     if ev.type == "m.room.encrypted" then decrypt_olm(ev)
     elseif ev.type == "m.room_key_request" then answer_key_request(ev)
     elseif ev.type and ev.type:match("^m%.key%.verification%.") then
       if C.on_verification then C.on_verification(ev.type, ev.content or {}, ev.sender) end
     end
+end
+
+-- Each on its own: the server forgets these events once they were fetched, so an error in
+-- one must not lose the room keys that came with it.
+function C.on_to_device(events)
+  for _, ev in ipairs(events or {}) do
+    local ok, err = pcall(one_to_device, ev)
+    if not ok then C.log("could not handle", tostring(ev.type), "from", tostring(ev.sender) .. ":", tostring(err)) end
   end
 end
 
@@ -796,12 +826,29 @@ function C.restore_backup(cb)
   end)
 end
 
+local version_asked
 function C.restore_backup_session(room, sid)
   local version = cs().backup_version
-  if not version then return end
+  if not version then
+    -- the backup key came from a recovery key or another device, but the backup's version
+    -- was never fetched: fetch it once, then look the session up
+    if version_asked then return end
+    version_asked = true
+    api.call("GET", "/_matrix/client/v3/room_keys/version", nil, function(ok, v)
+      if ok and type(v) == "table" and v.version then
+        cs().backup_version = v.version
+        store.save("crypto")
+        C.restore_backup_session(room, sid)
+      end
+    end)
+    return
+  end
   api.call("GET", "/_matrix/client/v3/room_keys/keys/" .. api.urlencode(room) .. "/" .. api.urlencode(sid), nil,
-    function(ok, data)
-      if ok then restore_sessions({ [room] = { sessions = { [sid] = data } } }) end
+    function(ok, data, status, err)
+      if ok then restore_sessions({ [room] = { sessions = { [sid] = data } } }) store.save("crypto")
+      elseif type(err) == "table" and err.errcode == "M_WRONG_ROOM_KEYS_VERSION" then
+        cs().backup_version = nil; version_asked = false          -- a new backup was made: ask again
+      end
     end, { query = { version = version } })
 end
 
