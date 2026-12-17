@@ -1,8 +1,8 @@
 # The web engine (require "web")
 
 The web engine is not part of the system: it is the Browser package's native
-library `lib/web.so` (sources: `packages/browser/native/`, built by `make`;
-how native libraries work: [native.md](native.md)). The Browser's Lua code
+library `lib/web.so` (sources: `src/browser/native/`, built by `make`;
+how native libraries work: [native.md](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/native.md)). The Browser's Lua code
 uses it with
 
 ```lua
@@ -11,7 +11,7 @@ local web = require("web")
 
 Another package that wants to show web pages copies `lib/web.so` into its
 own `lib/` folder (or builds it from the sources). What the engine supports:
-[../browser.md](../browser.md).
+[browser.md](browser.md).
 
 ## Pages
 

@@ -1,10 +1,10 @@
 # The web browser
 
-GlyphexOS 0.5.0 introduced **Browser** (`packages/browser`), an ordinary app: a
+GlyphexOS 0.5.0 introduced **Browser** (`src/browser`), an ordinary app: a
 file in `/home/reader/Apps` like any other. Its web engine is the package's
-own native library `lib/web.so` (sources in `packages/browser/native/`,
+own native library `lib/web.so` (sources in `src/browser/native/`,
 loaded by the kernel's native library loader on `require("web")`, see
-[sdk/native.md](sdk/native.md) and [sdk/web.md](sdk/web.md)); nothing of the
+[native.md](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/native.md) and [web.md](web.md)); nothing of the
 browser is in the kernel. It is made for reading on E Ink: pages are turned
 like a book's, the screen is redrawn only when something changes, and the
 default settings favour quiet, private, ad-free pages.
