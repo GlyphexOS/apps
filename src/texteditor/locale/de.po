@@ -1,0 +1,186 @@
+# texteditor: de
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Speichern nicht möglich: Fehler beim Speichern: %s"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "New text"
+msgstr "Neuer Text"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · Binärdatei (nur Anzeige"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Tippen Sie auf eine Zeile, um sie zu bearbeiten  ·  Wischen oder tippen Sie auf die Seiten, um die Seiten zu blättern"
+
+msgid "End of the file"
+msgstr "Ende der Datei"
+
+msgid "Line %s"
+msgstr "Zeile %s"
+
+msgid "Edit from here"
+msgstr "Bearbeiten Sie von hier aus"
+
+msgid "Insert a line above"
+msgstr "Fügt eine Zeile darüber ein"
+
+msgid "Insert a line below"
+msgstr "Fügen Sie eine Zeile unten ein"
+
+msgid "Duplicate line"
+msgstr "Doppelte Zeile"
+
+msgid "Delete line"
+msgstr "Zeile löschen"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Dies ist eine Binärdatei: Beim Bearbeiten würde sie beschädigt werden"
+
+msgid "Lines %d–%d"
+msgstr "Zeilen %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Die Datei ist groß: Bearbeiten Sie sie Teil für Teil (tippen Sie auf eine Zeile"
+
+msgid "Continued from the top"
+msgstr "Von oben weitergearbeitet"
+
+msgid "“%s” not found"
+msgstr "„%s“ nicht gefunden"
+
+msgid "Find"
+msgstr "Finden"
+
+msgid "Save as"
+msgstr "Speichern unter"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Replace %s?"
+msgstr "%s ersetzen?"
+
+msgid "A file with that name exists there."
+msgstr "Dort existiert eine Datei mit diesem Namen."
+
+msgid "Replace"
+msgstr "Ersetzen"
+
+msgid "Save changes to %s?"
+msgstr "Änderungen in %s speichern?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Andernfalls gehen Ihre Änderungen verloren."
+
+msgid "Don't save"
+msgstr "Sparen Sie nicht"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Save as…"
+msgstr "Speichern unter…"
+
+msgid "Edit the whole file"
+msgstr "Bearbeiten Sie die ganze Datei"
+
+msgid "Go to line…"
+msgstr "Gehe zu Zeile…"
+
+msgid "Go to line (1–%s)"
+msgstr "Gehe zu Zeile (1–%s"
+
+msgid "Go"
+msgstr "Los"
+
+msgid "Find next"
+msgstr "Suche als nächstes"
+
+msgid "Don't wrap long lines"
+msgstr "Wickeln Sie keine langen Linien ein"
+
+msgid "Wrap long lines"
+msgstr "Wickeln Sie lange Schnüre"
+
+msgid "Proportional font"
+msgstr "Proportionale Schriftart"
+
+msgid "Monospace font"
+msgstr "Monospace-Schriftart"
+
+msgid "Text size…"
+msgstr "Textgröße…"
+
+msgid "Text size"
+msgstr "Textgröße"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Groß"
+
+msgid "Extra large"
+msgstr "Extra groß"
+
+msgid "Hide line numbers"
+msgstr "Zeilennummern ausblenden"
+
+msgid "Show line numbers"
+msgstr "Zeige Zeilennummern"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Verwenden Sie Unix-Zeilenden (LF"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Verwenden Sie Windows-Zeilenden (CRLF"
+
+msgid "Format JSON"
+msgstr "JSON-Format"
+
+msgid "Reload from the card"
+msgstr "Laden Sie die Karte neu auf"
+
+msgid "Text Editor"
+msgstr "Texteditor"
+
+msgid "Edit page"
+msgstr "Seite bearbeiten"
+
+msgid "Cannot open %s: %s"
+msgstr "%s kann nicht geöffnet werden: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Dies sieht aus wie eine Binärdatei: schreibgeschützt angezeigt"
+
+msgid "Start an empty file"
+msgstr "Starten Sie eine leere Datei"
+
+msgid "Open a file…"
+msgstr "Öffnen Sie eine Datei…"
+
+msgid "Choose with the file manager"
+msgstr "Wählen Sie mit dem Dateimanager aus"
+
+msgid "Open a text file"
+msgstr "Öffnen Sie eine Textdatei"

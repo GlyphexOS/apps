@@ -1,0 +1,433 @@
+# clock: de
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "So"
+
+msgid "Mon"
+msgstr "Mo"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Wed"
+msgstr "Mi"
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Fri"
+msgstr "Fr"
+
+msgid "Sat"
+msgstr "Sa"
+
+msgid "Sunday"
+msgstr "Sonntag"
+
+msgid "Monday"
+msgstr "Montag"
+
+msgid "Tuesday"
+msgstr "Dienstag"
+
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+msgid "Thursday"
+msgstr "Donnerstag"
+
+msgid "Friday"
+msgstr "Freitag"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+msgid "January"
+msgstr "Januar"
+
+msgid "February"
+msgstr "Februar"
+
+msgid "March"
+msgstr "März"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "August"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "Dezember"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "weniger als eine Minute"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s Tag"
+msgstr[1] "%s Tage"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "Once"
+msgstr "Einmal"
+
+msgid "Every day"
+msgstr "Jeden Tag"
+
+msgid "Weekdays"
+msgstr "Wochentage"
+
+msgid "Weekends"
+msgstr "Wochenenden"
+
+msgid "Clock"
+msgstr "Uhr"
+
+msgid "Alarms"
+msgstr "Alarm"
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Stopwatch"
+msgstr "Stoppuhr"
+
+msgid "Reading"
+msgstr "Lesen"
+
+msgid "The clock is not set yet"
+msgstr "Die Uhr ist noch nicht eingestellt"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr ""
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Kein Wecker eingestellt"
+
+msgid "WORLD CLOCKS"
+msgstr "WELTUHREN"
+
+msgid "+ Add city"
+msgstr "+ Stadt hinzufügen"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Fügen Sie Städte hinzu, um ihre Zeit neben Ihrer zu sehen: Freunde, Familie, die Orte, an denen Sie reisen."
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "Yesterday"
+msgstr "Gestern"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "same time"
+msgstr "zur gleichen Zeit"
+
+msgid "Add a city"
+msgstr "Fügen Sie eine Stadt hinzu"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Bis zu fünf Städte: Halten Sie eine Stadt gedrückt, um sie zu entfernen"
+
+msgid "World clock"
+msgstr "Weltuhr"
+
+msgid "Move up"
+msgstr ""
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "No alarm is on"
+msgstr "Es läuft kein Wecker"
+
+msgid "Next alarm in %s"
+msgstr "Nächster Alarm in %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Der Leser wacht für seine Alarme auf, sogar aus dem Schlaf. Die Frontleuchte blinkt."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Noch keine Alarme. Tippen Sie auf „Neuer Wecker“, um von Ihrem Kobo geweckt zu werden."
+
+msgid "+ New alarm"
+msgstr "+ Neuer Wecker"
+
+msgid "Alarm in %s"
+msgstr "Alarm in %s"
+
+msgid "Alarm"
+msgstr "Wecker"
+
+msgid "Could not set the alarm: %s"
+msgstr ""
+
+msgid "Edit alarm"
+msgstr "Alarm bearbeiten"
+
+msgid "New alarm"
+msgstr "Neuer Wecker"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "−10 min"
+msgstr "−10 Min"
+
+msgid "+10 min"
+msgstr "+10 Min"
+
+msgid "REPEAT"
+msgstr "WIEDERHOLEN"
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Snooze"
+msgstr "Schlummern"
+
+msgid "Flash the front light"
+msgstr "Blinkt das Frontlicht"
+
+msgid "Delete this alarm"
+msgstr "Diesen Wecker löschen"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Delete this alarm?"
+msgstr "Diesen Wecker löschen?"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "%s is done"
+msgstr "%s ist fertig"
+
+msgid "%s timer"
+msgstr "%s Timer"
+
+msgid "Paused"
+msgstr "Angehalten"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Mache weiter"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "+1 min"
+msgstr "+1 Min"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "−1 min"
+msgstr "−1 Min"
+
+msgid "QUICK"
+msgstr "SCHNELL"
+
+msgid "Name: %s"
+msgstr ""
+
+msgid "none (tap to name it)"
+msgstr "keine (tippen Sie, um sie zu benennen"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Name this timer"
+msgstr "Benennen Sie diesen Timer"
+
+msgid "Tea, laundry, nap…"
+msgstr "Tee, Wäsche, Nickerchen…"
+
+msgid "Lap %s  %s"
+msgstr "Runde %s  %s"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "Continue"
+msgstr "Weiter"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Hier werden die Runden angezeigt. Die Stoppuhr läuft weiter, wenn Sie die App schließen oder das Lesegerät in den Ruhezustand versetzt wird."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "RUNDENZEIT"
+
+msgid "TOTAL"
+msgstr "INSGESAMT"
+
+msgid " fastest"
+msgstr " Schnellste"
+
+msgid " slowest"
+msgstr " Langsamste"
+
+msgid "Lap %s"
+msgstr "Runde %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Das Rednerpult akzeptierte diese Einstellung nicht"
+
+msgid "time was up"
+msgstr "Die Zeit war um"
+
+msgid "the reader slept"
+msgstr "Der Leser schlief"
+
+msgid "book closed"
+msgstr "Buch geschlossen"
+
+msgid "Sleepy cat"
+msgstr "Schläfrige Katze"
+
+msgid "Moon and stars"
+msgstr "Mond und Sterne"
+
+msgid "Cup of tea"
+msgstr "Tasse Tee"
+
+msgid "Bookworm"
+msgstr "Bücherwurm"
+
+msgid "Sunny day"
+msgstr "Sonniger Tag"
+
+msgid "Plain clock"
+msgstr "Schlichte Uhr"
+
+msgid "Lectern's reading timer"
+msgstr "Lesezustand des Rednerpults"
+
+msgid "timer this week"
+msgstr "Timer diese Woche"
+
+msgid "timers this week"
+msgstr "Timer diese Woche"
+
+msgid "read with a timer"
+msgstr "Mit einem Timer lesen"
+
+msgid "average sitting"
+msgstr "Durchschnittliches Sitzen"
+
+msgid "read until the end"
+msgstr "Lesen Sie bis zum Ende"
+
+msgid "TIMER SETTINGS"
+msgstr "TIMER-EINSTELLUNGEN"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Die Timer-Einstellungen von Lectern werden hier angezeigt, sobald Lectern (GlyphexOS 0.9 oder neuer) installiert ist."
+
+msgid "Usual length"
+msgstr "Übliche Länge"
+
+msgid "Picture when the time is up"
+msgstr "Bilden Sie sich vor, wenn die Zeit abgelaufen ist"
+
+msgid "Message"
+msgstr "Nachricht"
+
+msgid "Time for a break!"
+msgstr "Zeit für eine Pause!"
+
+msgid "Finish the page first"
+msgstr "Beenden Sie zuerst die Seite"
+
+msgid "On"
+msgstr "An"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "HISTORY"
+msgstr "GESCHICHTE"
+
+msgid "Clear"
+msgstr "Leeren"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Wenn Sie den Timer in Lectern verwenden (Timer am Ende des Lesemenüs), werden hier alle Sitzungen aufgelistet."
+
+msgid "A book"
+msgstr "Ein Buch"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d Min geplant · Lesezeit %d Min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s Seite"
+msgstr[1] "%s Seiten"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›   (swipe"
+
+msgid "Clear the timer history?"
+msgstr "Den Timer-Verlauf löschen?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Ihre Lesestatistiken auf dem Startbildschirm bleiben unberührt, da Sie die App nicht mehr ausführen müssen."
+
+msgid "%s minutes"
+msgstr "%s Minuten"
+
+msgid "Picture"
+msgstr "Bild"
+
+msgid "Message when the time is up"
+msgstr "Nachricht, wenn die Zeit abgelaufen ist"

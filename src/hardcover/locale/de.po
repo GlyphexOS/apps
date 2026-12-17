@@ -1,0 +1,613 @@
+# hardcover: de
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "Ihr Ziel konnte nicht auf Hardcover: erstellt werden: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "Keine Datei „Hardcover client id.txt“ in Ihrem Home-Ordner."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Geben Sie die Client-ID Ihrer App ein, um die Client-ID für Ihre Hardcover-App zu erhalten."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "Das sieht nicht wie eine Client-ID aus: Kopieren Sie die unter Ihrer App angezeigte ID unter hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "Keine Verbindung"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Hardcover kennt diese Client-ID nicht. Überprüfen Sie sie unter Ihrer App unter hardcover.app/account/developer-apps und tippen Sie dann auf „Ändern“, um sie erneut einzugeben."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Ihre Hardcover-App erlaubt keine Anmeldung mit einem Code, da Sie sich nicht mit einem Code anmelden können. Bearbeiten Sie es unter hardcover.app/account/developer-apps und aktivieren Sie „Geräteautorisierung gewähren“ („Device Authorization Grant“)."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Deiner App fehlen Berechtigungen. Bearbeiten Sie es unter hardcover %s."
+
+msgid "no answer"
+msgstr "Keine Antwort"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "Geben Sie zuerst die Client-ID Ihrer Hardcover App ein und geben Sie dann die Client-ID der App an."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "Keine “Hardcover token.txt” in Ihrem Home-Ordner."
+
+msgid "Type the token."
+msgstr "Geben Sie das Token ein."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Hardcover akzeptierte diesen Token nicht. Erstellen Sie eine neue bei %s."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover hat %s geantwortet"
+
+msgid "not signed in"
+msgstr "Sie sind nicht angemeldet"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "Die %d Anfragen, die Hardcover in diesem Monat zulässt, sind aufgebraucht"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Hardcover hat diesen Leser abgemeldet: melden Sie sich erneut an"
+
+msgid "signed out by Hardcover"
+msgstr "Signiert von Hardcover"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "Das Token wurde nicht akzeptiert (abgelaufen oder widerrufen"
+
+msgid "no user"
+msgstr "Kein Benutzer"
+
+msgid "Want to read"
+msgstr "Lesen wollen"
+
+msgid "Currently reading"
+msgstr "Ich lese gerade"
+
+msgid "Read"
+msgstr "Lesen"
+
+msgid "Paused"
+msgstr "Angehalten"
+
+msgid "Did not finish"
+msgstr "Nicht beendet"
+
+msgid "Ignored"
+msgstr "Ignoriert"
+
+msgid "no results"
+msgstr "Keine Ergebnisse"
+
+msgid "just now"
+msgstr "gerade eben"
+
+msgid "%s min ago"
+msgstr "Vor %s min"
+
+msgid "%s h ago"
+msgstr "Vor %s h"
+
+msgid "%s d ago"
+msgstr "Vor %s Tagen"
+
+msgid "Library"
+msgstr "Bibliothek"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Lists"
+msgstr "Listen"
+
+msgid "Goals"
+msgstr "Ziele"
+
+msgid "Sync"
+msgstr "Sync"
+
+msgid "Sign in to Hardcover"
+msgstr "Bei Hardcover anmelden"
+
+msgid "On your phone or computer, open"
+msgstr "Öffnen Sie auf Ihrem Smartphone oder Computer die App"
+
+msgid "and enter this code:"
+msgstr "Geben Sie diesen Code ein: und klicken Sie auf \"OK:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "Wir warten auf Ihre Genehmigung für Ihre Hardcover-App…"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Personal token"
+msgstr "Persönliches Token"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr ""
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "Geben Sie den Token hier ein oder speichern Sie ihn als „Hardcover token.txt“ im Home-Ordner dieses Readers (über USB oder FTP) und lesen Sie ihn aus der Datei. Die Datei wird gelöscht, sobald das Token funktioniert und die Datenbank wiederhergestellt werden kann."
+
+msgid "Type the token"
+msgstr "Geben Sie das Token ein"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "Lesen Sie „Hardcover token"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Hardcover"
+msgstr "Hardcover"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "Verfolgen Sie, was Sie lesen, bewerten und besprechen Sie Bücher, halten Sie Leseziele. Während du auf diesem Kobo liest, wird dein Fortschritt automatisch in die Hardcover-Version übernommen und du kannst sofort loslegen."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "Verbinden Sie Ihre eigene Hardcover-App (einmal"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "Melden Sie sich auf einem Smartphone oder Computer bei Hardcover an und öffnen Sie %s."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "Wählen Sie „Mobile, Desktop oder CLI“, einen beliebigen Namen (z. „Mein Kobo“), lassen Sie „Geräteautorisierung gewähren“ aktiviert und markieren Sie: %s. Speichern."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "Geben Sie hier die Client-ID der App ein. Sie gehört nur Ihnen: Was Sie tun, bleibt innerhalb Ihrer eigenen Grenzen."
+
+msgid "Type the Client ID"
+msgstr "Geben Sie die Client-ID ein"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "Lesen Sie „Hardcover client id"
+
+msgid "Sign in with a code"
+msgstr "Melden Sie sich mit einem Code an"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "Sie genehmigen die Anmeldung auf Ihrem Smartphone oder Computer: Es wird kein Passwort am Kobo eingegeben."
+
+msgid "Your Hardcover app: %s"
+msgstr "Ihre Hardcover-App: Die App für Ihr Buch: %s"
+
+msgid "Change"
+msgstr "Ändern"
+
+msgid "Use a personal token instead"
+msgstr "Verwenden Sie stattdessen ein persönliches Token"
+
+msgid "Signed in as %s"
+msgstr "Angemeldet als %s"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "Du bist angemeldet, aber dein Profil konnte nicht gelesen werden: Dein Profil kann nicht gelesen werden: %s"
+
+msgid "The code expired. Try again."
+msgstr "Der Code ist abgelaufen. Versuchen Sie es noch einmal."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "Die Anmeldung wurde auf Hardcover abgelehnt."
+
+msgid "Sign-in failed: %s"
+msgstr ""
+
+msgid "Signed in"
+msgstr "Angemeldet"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Stellen Sie zuerst eine Verbindung mit dem WLAN her"
+
+msgid "Checking the token…"
+msgstr "Das Token wird überprüft…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "Client-ID gespeichert: Jetzt mit einem Code anmelden"
+
+msgid "Asking Hardcover for a code…"
+msgstr "Hardcover nach einem Code fragen…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "Client-ID Ihrer App"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "Von hardcover"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Your Hardcover token"
+msgstr "Ihr Hardcover-Token"
+
+msgid "Paste or type the whole token"
+msgstr "Fügen Sie das gesamte Token ein oder geben Sie es ein"
+
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgid "Reading"
+msgstr "Lesen"
+
+msgid "Reading all your shelves…"
+msgstr "Ich lese all deine Regale durch…"
+
+msgid "Looking for changes…"
+msgstr "Auf der Suche nach Veränderungen…"
+
+msgid "Could not load: %s"
+msgstr "Konnte nicht geladen werden: Fehler 404: %s"
+
+msgid "Loading your books…"
+msgstr "Ihre Bücher werden geladen…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Stellen Sie eine Verbindung zu WLAN her, um Ihre Bücher anzuzeigen."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "Noch nichts in diesem Regal. Suchen Sie in der Suche nach Büchern oder lesen Sie eines auf diesem Kobo."
+
+msgid "%s pages%s"
+msgstr "%s Seiten%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹  Seite %d von %d  ›"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Title, author, series or ISBN"
+msgstr "Titel, Autor, Serie oder ISBN"
+
+msgid "Search failed: %s"
+msgstr "Suche fehlgeschlagen: %s"
+
+msgid "Searching Hardcover…"
+msgstr "Gebundene Ausgabe…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Finden Sie ein beliebiges Buch auf Hardcover, legen Sie dann seinen Status fest, bewerten Sie es oder fügen Sie es einer Liste hinzu."
+
+msgid "No books found."
+msgstr "Keine Bücher gefunden."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s Buch"
+msgstr[1] "%s Bücher"
+
+msgid "%s pages"
+msgstr "%s Seiten"
+
+msgid "%s readers"
+msgstr "%s Leser"
+
+msgid "Search Hardcover"
+msgstr "Suche Hardcover"
+
+msgid "Everyone"
+msgstr "Jeder"
+
+msgid "Followers"
+msgstr "Follower"
+
+msgid "Only me"
+msgstr "Nur ich"
+
+msgid "Book"
+msgstr "Buch"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "Hardcover: ★ %.2f (%s Bewertungen"
+
+msgid "YOUR SHELF"
+msgstr "IHR REGAL"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "YOUR RATING"
+msgstr "IHRE BEWERTUNG"
+
+msgid "PROGRESS"
+msgstr "FORTSCHRITT"
+
+msgid "page %d of %d"
+msgstr "Seite %d von %d"
+
+msgid "page %s"
+msgstr "Seite %s"
+
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgid "Journal"
+msgstr "Journal"
+
+msgid "Add to list"
+msgstr "Zur Liste hinzufügen"
+
+msgid "Review"
+msgstr "Bewertung"
+
+msgid "On this Kobo: %s · synced"
+msgstr "Auf diesem Kobo: %s · synchronisiert"
+
+msgid "Put it on a shelf first"
+msgstr "Stellen Sie es zuerst auf ein Regal"
+
+msgid "Not changed: %s"
+msgstr "Unverändert: Nicht geändert: %s"
+
+msgid "Remove from your shelves?"
+msgstr "Aus den Regalen entfernen?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "Deine Bewertung, Rezension und Lesedauer für dieses Buch auf Hardcover werden gelöscht."
+
+msgid "Page you are on"
+msgstr ""
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "A page number, please"
+msgstr "Eine Seitenzahl bitte"
+
+msgid "+ Add a note"
+msgstr "+ Eine Notiz hinzufügen"
+
+msgid "Note about %s"
+msgstr "Hinweis zu %s"
+
+msgid "this book"
+msgstr "Dieses Buch"
+
+msgid "Your thoughts…"
+msgstr "Deine Gedanken…"
+
+msgid "Who can see it?"
+msgstr "Wer kann es sehen?"
+
+msgid "Note saved"
+msgstr "Notiz gespeichert"
+
+msgid "+ Add a quote"
+msgstr "+ Ein Zitat hinzufügen"
+
+msgid "Quote from %s"
+msgstr "Zitat von %s"
+
+msgid "The line you want to remember"
+msgstr "Die Zeile, die Sie sich merken wollen"
+
+msgid "Quote saved"
+msgstr "Das Zitat wurde gespeichert"
+
+msgid "Could not load the journal"
+msgstr "Das Journal konnte nicht geladen werden"
+
+msgid "Reading journal"
+msgstr "Tagebuch"
+
+msgid "%s books"
+msgstr "%s Bücher"
+
+msgid "Added to %s"
+msgstr "Zu %s hinzugefügt"
+
+msgid "Add to a list"
+msgstr "Zur Liste hinzufügen"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "Sie haben noch keine Listen: Erstellen Sie eine auf hardcover.app."
+
+msgid "Your review"
+msgstr "Ihre Bewertung"
+
+msgid "What did you think?"
+msgstr "Was halten Sie davon?"
+
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+msgid "Spoilers?"
+msgstr "Spoiler?"
+
+msgid "Does your review reveal the plot?"
+msgstr "Verrät Ihre Rezension die Handlung?"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Review saved"
+msgstr "Bewertung gespeichert"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Your lists"
+msgstr "Deine Listen"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "Noch keine Listen. Hier erscheinen die Listen, die du auf hardcover.app erstellst."
+
+msgid "This list is empty."
+msgstr "Diese Liste ist leer."
+
+msgid "Refreshing…"
+msgstr "Erfrischend…"
+
+msgid "You"
+msgstr "Du"
+
+msgid " · %s books"
+msgstr " · %s Bücher"
+
+msgid "READING GOALS"
+msgstr "LESEZIELE"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "Noch kein Leseziel. Setzen Sie einen auf hardcover.app (z.B.: 24 Bücher dieses Jahr) und folgen Sie ihm hier."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%d von %d %s · %s bis %s"
+
+msgid "while you read, every 15 minutes"
+msgstr "Während Sie lesen, alle 15 Minuten"
+
+msgid "while you read, every half hour"
+msgstr "Während Sie lesen, jede halbe Stunde"
+
+msgid "while you read, every hour"
+msgstr "Während Sie lesen, jede Stunde"
+
+msgid "while you read, every 3 hours"
+msgstr "Während Sie lesen, alle 3 Stunden"
+
+msgid "Sync from this Kobo"
+msgstr "Von diesem Kobo synchronisieren"
+
+msgid "Syncing now…"
+msgstr "Jetzt synchronisieren…"
+
+msgid "Last sync %s"
+msgstr "Letzte Synchronisierung %s"
+
+msgid "Not synced yet"
+msgstr "Noch nicht synchronisiert"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s Buch verlinkt"
+msgstr[1] "%s Bücher verknüpft"
+
+msgid "Sync now"
+msgstr "Jetzt synchronisieren"
+
+msgid "Sync in the background"
+msgstr "Synchronisierung im Hintergrund"
+
+msgid "Link books by themselves"
+msgstr "Bücher von selbst verlinken"
+
+msgid "when the title and an author clearly match"
+msgstr "Wenn der Titel und ein Autor eindeutig übereinstimmen"
+
+msgid "Mark books as read"
+msgstr "Bücher als gelesen markieren"
+
+msgid "when you finish them on this Kobo"
+msgstr "Wenn Sie sie auf diesem Kobo fertig lesen"
+
+msgid "Share reading goals"
+msgstr "Teilen Sie Leseziele"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "Die Jahresziele hier und auf Hardcover bleiben dieselben"
+
+msgid "Share highlights as quotes"
+msgstr "Teilen Sie Ihre Highlights als Zitate"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "Neue Highlights werden in Ihr Lesejournal (%s) übernommen"
+
+msgid "%d of %d requests used this month"
+msgstr "%d von %d Anfragen wurden in diesem Monat verwendet"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "BEREITST EINE ÜBEREINSTIMMUNG (%s"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "Tippen Sie auf, um das Hardcover-Buch auszuwählen"
+
+msgid "WHAT WAS SENT"
+msgstr "WAS WURDE GESENDET"
+
+msgid "Nothing yet."
+msgstr "Noch nichts."
+
+msgid "Sign out%s"
+msgstr "Abmelden%s"
+
+msgid " · %s pages"
+msgstr " · %s Seiten"
+
+msgid "Linked"
+msgstr "Verknüpft"
+
+msgid "Search Hardcover…"
+msgstr "Suche Hardcover…"
+
+msgid "Search for %s"
+msgstr "Suche nach %s"
+
+msgid "It is not on Hardcover"
+msgstr "Es ist nicht auf Hardcover"
+
+msgid "Never sync this book"
+msgstr "Dieses Buch niemals synchronisieren"
+
+msgid "Which book is “%s”?"
+msgstr "Welches Buch ist „%s“?"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "Anfragen"
+
+msgid "Free member: 5,000 a month"
+msgstr "Kostenloses Mitglied: 5"
+
+msgid "Supporter: 50,000 a month"
+msgstr "Unterstützer: 50"
+
+msgid "Who can see the quotes?"
+msgstr "Wer kann die Zitate sehen?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Abmelden von Hardcover?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "Dieser Reader stoppt die Synchronisierung. Ihre Daten auf Hardcover bleiben."
+
+msgid "Sign out"
+msgstr "Abmelden"
+
+msgid "not sent: %s"
+msgstr ""
+
+msgid "Hardcover refused a change: %s"
+msgstr "Hardcover lehnte eine Änderung ab: Hardcover verweigerte die Änderung: %s"
+
+msgid "already syncing"
+msgstr "Synchronisierung wird bereits durchgeführt"
+
+msgid "waiting for Wi-Fi"
+msgstr "Warten auf WLAN"
+
+msgid "saving requests for later this month"
+msgstr "Anfragen für später in diesem Monat speichern"
+
+msgid "could not read your shelves: %s"
+msgstr "Ich konnte deine Regale nicht lesen: ich habe sie gefunden: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "„%s“ wurde mit Hardcover verknüpft"
+
+msgid "search for “%s” failed: %s"
+msgstr ""
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "„%s“: Bitte wählen Sie das Hardcover-Buch"

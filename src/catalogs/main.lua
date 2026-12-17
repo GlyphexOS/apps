@@ -2,7 +2,7 @@
 Catalogs - free books from all over, and from your own server.
 
   Free libraries  Project Gutenberg, Standard Ebooks, the Internet Archive,
-                  Wikisource, Feedbooks, ManyBooks and others in several
+                  Wikisource, Feedbooks and others in several
                   languages, arXiv for papers
   Your servers    calibre's content server, Calibre-Web, Kavita, Komga, COPS
                   or any other OPDS catalogue, with user name and password
@@ -42,7 +42,6 @@ local FREE = {
       { tr("History"), "archive:?q=subject:history+AND+mediatype:texts+AND+format:EPUB" .. LIBS .. "&page=1" }, { tr("Comics"), "archive:?q=collection:comics+AND+mediatype:texts+AND+NOT+collection:opensource+AND+NOT+access-restricted-item:true&page=1" },
       { tr("Pulp magazines"), "archive:?q=collection:pulpmagazinearchive+AND+mediatype:texts&page=1" }, { tr("Cookbooks"), "archive:?q=collection:cbk+AND+mediatype:texts&page=1" } } },
   { title = "Wikisource", about = tr("Texts of the Wikimedia library, in your language"), kind = "wikisource", wikisource = true },
-  { title = "ManyBooks", about = tr("Free books by genre"), url = "https://manybooks.net/opds" },
   { title = "Unglue.it", about = tr("Books under Creative Commons licences"), url = "https://unglue.it/api/opds/" },
   { title = "arXiv", about = tr("Research papers, as PDF"), kind = "arxiv", search = "https://export.arxiv.org/api/query?search_query=all:{searchTerms}&start=0&max_results=25&sortBy=relevance",
     nav = { { tr("Computer science"), "https://export.arxiv.org/api/query?search_query=cat:cs.*&start=0&max_results=25&sortBy=submittedDate" }, { tr("Physics"), "https://export.arxiv.org/api/query?search_query=cat:physics.*&start=0&max_results=25&sortBy=submittedDate" },
@@ -313,12 +312,6 @@ local function search_all()
     for _, s in ipairs(list) do
       local r = { src = s, text = tr("Searching…") }
       results[#results + 1] = r
-      N.search_url(s, nil, q, function(url, err)
-        if not url then
-          -- the template is on the first page
-          N.page(s, s.url, function(p, e) if p and p.search then N.search_url(s, p, q, function(u2, e2) r.go(u2, e2) end) else r.go(nil, e or err) end end)
-        else r.go(url) end
-      end)
       r.go = function(url, err)
         if not url then r.text = err or "?" if scr and ui.app.root == scr then scr:set_items(items()); scr:redraw("text") end return end
         r.url = url
@@ -330,6 +323,12 @@ local function search_all()
           if scr and ui.app.root == scr then scr:set_items(items()); scr:redraw("text") end
         end)
       end
+      N.search_url(s, nil, q, function(url, err)
+        if not url then
+          -- the template is on the first page
+          N.page(s, s.url, function(p, e) if p and p.search then N.search_url(s, p, q, function(u2, e2) r.go(u2, e2) end) else r.go(nil, e or err) end end)
+        else r.go(url) end
+      end)
     end
     scr = ui.list_screen{ title = "“" .. q .. "”", items = items(), item_h = 116 }
   end }

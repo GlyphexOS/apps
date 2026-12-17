@@ -1,3 +1,5 @@
 # build output (make); the catalogue (index.ini, apps/, icons/) is committed
 /build/
 /src/*/lib/*.so
+# collected by tools/i18n.py
+template.pot

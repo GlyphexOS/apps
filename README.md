@@ -1,49 +1,62 @@
 # GlyphexOS apps
 
-The apps of [GlyphexOS](https://github.com/GlyphexOS/GlyphexOS), the operating
-system for the Kobo Clara HD, and the official App Store catalogue. GlyphexOS
-itself only contains its home manager (Atrium), its reading manager (Lectern),
-the App Store and the first-start setup: everything else is here, and readers
-install it from the App Store.
+The apps for [GlyphexOS](https://github.com/GlyphexOS/GlyphexOS), the operating
+system for the Kobo Clara HD, and the catalogue its App Store reads. The system
+itself only brings a home screen, a reading app, the App Store and the setup.
+Everything else is here, and you install what you want from the App Store.
 
-| Folder | |
+**Made with AI.** Like the system, most of this was written with Claude by
+Anthropic, and largely for personal use: these are the apps I wanted on my own
+reader. If you have a problem with AI, simply don't use them.
+
+## What there is
+
+| | |
 |---|---|
-| `src/<app>/` | the sources of each app: `manifest.ini`, Lua, icon, `native/` C code |
-| `third_party/` | QuickJS (Browser), libolm (Matrix) |
-| `tools/` | `js2c.py` (the Browser's JavaScript prelude), `mkbiblecatalog.py` (the Bible list) |
-| `docs/` | the Browser and its web engine |
-| `index.ini`, `apps/`, `icons/` | **the catalogue devices read** (generated, committed) |
+| **Reading** | Bible, Quran, Sefarim (the Jewish library of Sefaria), Catalogs (Project Gutenberg, Standard Ebooks, calibre and other OPDS servers), Manga Downloads, Hardcover, AniList, Dictionary |
+| **Internet** | Browser, Matrix (encrypted chat), Feeds, Downloads |
+| **Tools** | Files, Notes, Calendar, Clock, Text Editor, Sketchpad, Gallery, Greyscale, Clipboard, KDE Connect, System Monitor |
+| **Games** | Chess, Go, Reversi, Checkers, Gomoku, Sudoku, Word Trail, 2048, Minesweeper, Hangman, Snake |
 
-Readers read `https://raw.githubusercontent.com/GlyphexOS/apps/main/index.ini`
-and download the packages from `apps/`.
+Texts, translations, book catalogues and manga sites belong to others. The apps
+load them from the places named in each app, and what you may do with them
+depends on their licences and on where you live.
+
+## Where things are
+
+| | |
+|---|---|
+| `src/<app>/` | the source of each app: `manifest.ini`, Lua, icon, `native/` for C, `locale/` for translations |
+| `data/` | texts that apps load when you ask for them (public domain scriptures) |
+| `third_party/` | QuickJS (for the Browser) and libolm (for Matrix) |
+| `tools/` | scripts that make lists and data files |
+| `docs/` | how the Browser and the manga sources work |
+| `index.ini`, `apps/`, `icons/` | what readers download. Generated, don't edit |
 
 ## Building
 
-Needs a GlyphexOS checkout next to this one (`../GlyphexOS`, built with
-`make` there) and the `arm-none-eabi` toolchain:
+You need GlyphexOS next to this folder (`../GlyphexOS`, with `make` run there
+once) and `arm-none-eabi-gcc`.
 
 ```bash
-make            # native libraries (src/<app>/lib/*.so), checked against the kernel's exports; build/packages/*.gxa
-make repo       # regenerate the catalogue: index.ini, apps/, icons/
+make            # the native parts and all packages, in build/packages
+make repo       # the catalogue: index.ini, apps/, icons/
 ```
 
-Apps' native libraries link against the GlyphexOS kernel at load time
-(docs/sdk/native.md there): `make check` verifies that every symbol a
-library needs is exported by the kernel (`build/gen/ksyms.c`).
+To try an app without a reader, use the simulator of GlyphexOS
+([docs/sdk/simulator.md](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/simulator.md)).
 
-## Publishing an app version
+## A new version of an app
 
-1. Change the app in `src/<app>`, bump `version` in its `manifest.ini` and
-   describe the change in `changes =` (shown on the app's page and in the
-   "updated" notification). If it needs a newer GlyphexOS, raise `api` and
-   set `min_system`.
-2. `make repo`, commit, push. Readers see it at their next update check.
+1. Change it, raise `version` in its `manifest.ini` and say what changed in
+   `changes =`. If it needs a newer GlyphexOS, raise `api` and `min_system`.
+2. `make repo`, commit, push. Readers see it when they next look for updates.
 
-In the GlyphexOS repository, `tools/publish.sh` does this together with a
-system release.
+## Adding your own
 
-## Your own apps
+Open a pull request with the source in `src/`, or host a catalogue yourself:
+anyone can add its address in the App Store under Sources
+([how](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/app-repositories.md)).
+Corrections of translations are very welcome, most of them were made by a machine.
 
-Anyone can host a catalogue (docs/sdk/app-repositories.md in GlyphexOS):
-readers add it in the App Store under Sources. To get an app into this one,
-open a pull request with its source in `src/`.
+The apps are under the GNU GPL v3; `third_party/` has its own licences.

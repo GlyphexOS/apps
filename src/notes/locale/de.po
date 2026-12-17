@@ -1,0 +1,153 @@
+# notes: de
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "Notiz ohne Titel"
+
+msgid "Could not save: %s"
+msgstr "Speichern nicht möglich: Fehler beim Speichern: %s"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "Today %s"
+msgstr "Heute %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Seite %d von %d  ·  "
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete “%s”?"
+msgstr "„%s“ löschen?"
+
+msgid "The note is deleted from the SD card."
+msgstr "Die Notiz wird von der SD-Karte gelöscht und die Notiz wird nicht mehr angezeigt."
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Note deleted"
+msgstr "Hinweis gelöscht"
+
+msgid "New note"
+msgstr "Neue Notiz"
+
+msgid "The first line is the title…"
+msgstr "Die erste Zeile ist der Titel…"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "The book is no longer in the library"
+msgstr ""
+
+msgid "Cannot open the book"
+msgstr "Das Buch kann nicht geöffnet werden"
+
+msgid "Bookmark: %s"
+msgstr "Lesezeichen: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "Lieblingskapitel: Die Geschichte von der kleinen Frau %s"
+
+msgid "%s note%s"
+msgstr "%s Anmerkung%s"
+
+msgid "Open book"
+msgstr "Buch öffnen"
+
+msgid "Edit note"
+msgstr "Anmerkung bearbeiten"
+
+msgid "Add note"
+msgstr "Notiz hinzufügen"
+
+msgid "Note"
+msgstr "Notiz"
+
+msgid "Delete this %s?"
+msgstr "Diese %s löschen?"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Book"
+msgstr "Buch"
+
+msgid "note"
+msgstr "Hinweis"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Highlights"
+msgstr "Markierungen"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Bookmarks"
+msgstr "Lesezeichen"
+
+msgid "Favourites"
+msgstr "Favoriten"
+
+msgid "Nothing here."
+msgstr "Hier ist nichts."
+
+msgid "Add a note about this book"
+msgstr "Fügen Sie eine Notiz zu diesem Buch hinzu"
+
+msgid "Note on %s"
+msgstr "Hinweis zu %s"
+
+msgid "the book"
+msgstr "Das Buch"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Noch keine Buchnotizen. Halten Sie beim Lesen ein Wort gedrückt, um es hervorzuheben oder eine Notiz hinzuzufügen."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Noch keine Favoriten. Wählen Sie Text in einem Buch aus und tippen Sie auf den Stern, oder halten Sie ein Kapitel im Inhaltsverzeichnis gedrückt."
+
+msgid "My notes"
+msgstr "Meine Notizen"
+
+msgid "Book notes"
+msgstr "Notizen"
+
+msgid "(empty)"
+msgstr "(leer"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s Highlight"
+msgstr[1] "%s Highlights"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s Anmerkung"
+msgstr[1] "%s Anmerkungen"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s Lesezeichen"
+msgstr[1] "%s Lesezeichen"
+
+msgid "%s favourite%s"
+msgstr "%s Favorit%s"
+
+msgid "Rename"
+msgstr "Umbenennen"
+
+msgid "Rename note"
+msgstr "Notiz umbenennen"

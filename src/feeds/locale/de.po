@@ -1,0 +1,290 @@
+# feeds: de
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "Weltnachrichten"
+
+msgid "Technology"
+msgstr "Technik"
+
+msgid "Science"
+msgstr "Wissenschaft"
+
+msgid "Books and culture"
+msgstr "Bücher und Kultur"
+
+msgid "E-readers and manga"
+msgstr "E-Reader und Manga"
+
+msgid "Comics"
+msgstr "Comics"
+
+msgid "Essays and long reads"
+msgstr "Essays und Langgeschichten"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d neuer Artikel"
+msgstr[1] "%d neue Artikel"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "WLAN ist deaktiviert. Schalten Sie es in der oberen Leiste ein, um die Nachrichten zu erhalten."
+
+msgid "Looking for news…"
+msgstr "Auf der Suche nach Neuigkeiten…"
+
+msgid "Nothing new"
+msgstr "Nichts Neues,"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d Feed hat nicht geantwortet"
+msgstr[1] "%d Feeds haben nicht geantwortet"
+
+msgid "Open in the Browser"
+msgstr "Im Browser öffnen"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Installieren Sie den Browser aus dem App Store, um Webseiten zu öffnen und die Inhalte der Websites anzuzeigen. Die Adresse wurde kopiert."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Dieser Feed sendet nur die Überschrift. Tippen Sie auf die Mitte der Seite und dann auf Volltext."
+
+msgid "Loading the whole article…"
+msgstr "Der gesamte Artikel wird geladen…"
+
+msgid "Not loaded: %s"
+msgstr "Nicht geladen: Nicht beladen: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Es wurde kein Artikeltext auf der Seite gefunden. Der Browser kann es anzeigen."
+
+msgid "The last article"
+msgstr "Der letzte Artikel"
+
+msgid "The first article"
+msgstr "Der erste Artikel"
+
+msgid "Copy the address"
+msgstr "Kopieren Sie die Adresse"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Starred"
+msgstr ""
+
+msgid "Star"
+msgstr "Stern"
+
+msgid "Kept under Starred"
+msgstr "Gehalten unter Starred"
+
+msgid "No longer starred"
+msgstr "Nicht mehr in der Hauptrolle"
+
+msgid "Full text"
+msgstr "Volltext"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text size"
+msgstr "Textgröße"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Unread"
+msgstr "Ungelesen"
+
+msgid "Mark everything here as read?"
+msgstr "Alle Bereiche als gelesen markieren?"
+
+msgid "Mark as read"
+msgstr "Als gelesen markieren"
+
+msgid "Nothing unread."
+msgstr "Nichts ungelesen."
+
+msgid "Nothing here yet."
+msgstr "Hier ist noch nichts."
+
+msgid "Add a feed"
+msgstr "Fügen Sie einen Feed hinzu"
+
+msgid "The address of a feed or a website"
+msgstr "Die Adresse eines Feeds oder einer Website, die Sie aufrufen möchten"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Looking for feeds…"
+msgstr "Auf der Suche nach Feeds…"
+
+msgid "No feed was found there."
+msgstr "Dort wurde kein Feed gefunden."
+
+msgid "%s added"
+msgstr "%s hinzugefügt"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Hinzugefügt, aber noch nicht geladen: %s"
+
+msgid "Which one?"
+msgstr "Welcher?"
+
+msgid "Tap to switch on or off"
+msgstr "Tippen Sie zum Ein- oder Ausschalten"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d Futter"
+msgstr[1] "%d Feeds"
+
+msgid "%d on"
+msgstr "%d am"
+
+msgid "Another feed…"
+msgstr "Noch ein Feed…"
+
+msgid "By the address of the feed or the website"
+msgstr "Durch die Adresse des Feeds oder der Website"
+
+msgid "Import an OPML file…"
+msgstr "Eine OPML-Datei importieren…"
+
+msgid "The list of feeds from another reader"
+msgstr "Die Liste der Feeds eines anderen Lesers"
+
+msgid "Choose an OPML file"
+msgstr "Wählen Sie eine OPML-Datei aus"
+
+msgid "Add feeds"
+msgstr "Fügen Sie Feeds hinzu"
+
+msgid "Don't notify about new articles"
+msgstr "Keine Benachrichtigung über neue Artikel"
+
+msgid "Notify about new articles"
+msgstr "Benachrichtigen Sie mich über neue Beiträge via E-Mail"
+
+msgid "Looking for news in the background is now on."
+msgstr "Die Suche nach Neuigkeiten im Hintergrund ist nun eingeschaltet."
+
+msgid "Show what the feed sends"
+msgstr "Zeigt an, was der Feed sendet"
+
+msgid "Always load the whole article"
+msgstr "Immer den ganzen Artikel laden"
+
+msgid "Folder…"
+msgstr "Ordner…"
+
+msgid "Folder"
+msgstr "Ordner"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Rename…"
+msgstr "Umbenennen…"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Remove %s?"
+msgstr "%s entfernen?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Die Artikel werden gelöscht, auch die mit Sternchen markierten."
+
+msgid "Look for news in the background"
+msgstr "Im Hintergrund nach Nachrichten suchen"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Während das Lesegerät aktiviert ist und über WLAN verbunden ist. Verwendet eine kleine Batterie."
+
+msgid "How often"
+msgstr "Wie oft"
+
+msgid "every %s"
+msgstr "alle %s"
+
+msgid "Notifications"
+msgstr "Mitteilungen"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Für die von Ihnen ausgewählten Feeds: Halten Sie einen Feed auf dem ersten Bildschirm gedrückt"
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "Export the list of feeds"
+msgstr "Exportieren Sie die Liste der Feeds"
+
+msgid "As an OPML file in Documents"
+msgstr "Als OPML-Datei in Docs"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Gespeichert als Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Gelöschte Bilder löschen"
+
+msgid "Deleted"
+msgstr "Gelöscht"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Choose feeds"
+msgstr "Wählen Sie Feeds aus"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Nachrichten, Wissenschaft, Bücher, Comics in vielen Sprachen; oder jede beliebige Website"
+
+msgid "All articles"
+msgstr "Alle Artikel"
+
+msgid "Checked %s"
+msgstr "%s wurde überprüft"
+
+msgid "Not loaded yet"
+msgstr "Noch nicht geladen"
+
+msgid "Last look: %s"
+msgstr "Letzter Blick: Der letzte Look: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d Feed hinzugefügt"
+msgstr[1] "%d Feeds hinzugefügt"
+
+msgid "not a feed"
+msgstr "kein Feed"
+
+msgid "the server answered %d"
+msgstr "Der Server antwortete %d"
+
+msgid "the feed could not be read"
+msgstr "Der Feed konnte nicht gelesen werden"
