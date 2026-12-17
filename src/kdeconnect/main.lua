@@ -26,7 +26,7 @@ local M = 36
 local BACKGROUND = (gx.package.arg or "") == "background"
 
 local CONF = gx.package.config_dir .. "/settings.txt"
-local conf = { name = "Kobo Clara HD" }
+local conf = { name = tr("Kobo Clara HD") }
 do
   local t = gx.fs.read(CONF)
   if t then for k, v in t:gmatch("([%w_]+)%s*=%s*([^\n]*)") do conf[k] = v end end
@@ -69,15 +69,15 @@ local root
 local st = kdec.status()
 
 local function device_state(d)
-  if d.pair == "incoming" then return "Wants to pair with this reader" end
-  if d.pair == "requested" then return "Waiting: accept the request on the computer" end
+  if d.pair == "incoming" then return tr("Wants to pair with this reader") end
+  if d.pair == "requested" then return tr("Waiting: accept the request on the computer") end
   if d.paired then
-    if d.connected then return "Paired · connected" .. (d.ip and (" · " .. d.ip) or "") end
-    return "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+    if d.connected then return trf("Paired · connected%s", (d.ip and (" · " .. d.ip) or "")) end
+    return tr("Paired · not reachable now (same Wi-Fi? KDE Connect running?)")
   end
-  if d.connected then return "Found in your network · not paired" end
-  if d.connecting then return "Connecting…" end
-  return "Seen in your network"
+  if d.connected then return tr("Found in your network · not paired") end
+  if d.connecting then return tr("Connecting…") end
+  return tr("Seen in your network")
 end
 
 function Screen:draw_self()
@@ -87,22 +87,22 @@ function Screen:draw_self()
   S.fill(0, 0, W, H, ui.WHITE)
   -- header
   local ft = ui.font(40, true)
-  S.text(M, 26, "KDE Connect", ft)
+  S.text(M, 26, tr("KDE Connect"), ft)
   local wifi = gx.wifi.status()
   local line
-  if not st.running then line = "Not running: " .. (st.error or "unknown error")
-  elseif not wifi.connected then line = "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-  else line = "Visible as “" .. st.name .. "” in KDE Connect" .. (st.ip and (" · " .. st.ip) or "") end
+  if not st.running then line = trf("Not running: %s", (st.error or tr("unknown error")))
+  elseif not wifi.connected then line = tr("Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi.")
+  else line = trf("Visible as “%s” in KDE Connect%s", st.name, (st.ip and (" · " .. st.ip) or "")) end
   local fs = ui.font(24)
   S.text_wrap(M, 86, line, fs, W - 2 * M, 2, 4, ui.DARK)
   local y = 152
-  hits.rename = pill(M, y, 220, 72, "Rename")
-  hits.search = pill(M + 240, y, 260, 72, "Search again")
-  hits.clip = pill(W - M - 260, y, 260, 72, "Clipboard…")
+  hits.rename = pill(M, y, 220, 72, tr("Rename"))
+  hits.search = pill(M + 240, y, 260, 72, tr("Search again"))
+  hits.clip = pill(W - M - 260, y, 260, 72, tr("Clipboard…"))
   y = y + 100
   S.fill(M, y, W - 2 * M, 2, ui.BLACK)
   y = y + 18
-  S.text(M, y, "Devices", ui.font(30, true))
+  S.text(M, y, tr("Devices"), ui.font(30, true))
   y = y + 56
   local devs = st.devices or {}
   table.sort(devs, function(a, b)
@@ -111,9 +111,7 @@ function Screen:draw_self()
     return a.name < b.name
   end)
   if #devs == 0 then
-    y = y + 8 + 4 + S.text_wrap(M, y + 8, "No computer found yet.\n\nInstall KDE Connect on your computer (Linux: the kdeconnect package; " ..
-      "Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. " ..
-      "The reader then appears in its list of devices as “" .. (st.name or "") .. "”: pair it from there or from here.",
+    y = y + 8 + 4 + S.text_wrap(M, y + 8, trf("No computer found yet.\n\nInstall KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here.", (st.name or "")),
       ui.font(26), W - 2 * M, 9, 6, ui.DARK) * 36
   end
   hits.devices = {}
@@ -127,15 +125,15 @@ function Screen:draw_self()
     local bx, by, bw, bh = W - M - 28, y + 32, 170, 70
     local h = { dev = d }
     if d.pair == "incoming" then
-      h.accept = pill(bx - bw, by, bw, bh, "Accept", true)
-      h.decline = pill(bx - 2 * bw - 16, by, bw, bh, "Decline")
+      h.accept = pill(bx - bw, by, bw, bh, tr("Accept"), true)
+      h.decline = pill(bx - 2 * bw - 16, by, bw, bh, tr("Decline"))
     elseif d.paired and d.connected then
-      h.send = pill(bx - bw - 20, by, bw + 20, bh, "Send file", true)
-      h.more = pill(bx - 2 * bw - 36, by, bw - 20, bh, "More")
+      h.send = pill(bx - bw - 20, by, bw + 20, bh, tr("Send file"), true)
+      h.more = pill(bx - 2 * bw - 36, by, bw - 20, bh, tr("More"))
     elseif d.paired then
-      h.more = pill(bx - bw, by, bw, bh, "More")
+      h.more = pill(bx - bw, by, bw, bh, tr("More"))
     elseif d.connected and d.pair ~= "requested" then
-      h.pair = pill(bx - bw, by, bw, bh, "Pair", true)
+      h.pair = pill(bx - bw, by, bw, bh, tr("Pair"), true)
     end
     h.row = { x = M, y = y, w = W - 2 * M, h = rh - 16 }
     hits.devices[#hits.devices + 1] = h
@@ -147,14 +145,14 @@ function Screen:draw_self()
     y = y + 8
     S.fill(M, y, W - 2 * M, 2, ui.BLACK)
     y = y + 18
-    S.text(M, y, "Files", ui.font(30, true))
+    S.text(M, y, tr("Files"), ui.font(30, true))
     y = y + 54
     hits.xfers = {}
     for _, t in ipairs(xs) do
       if y > H - 110 then break end
-      local what = t.incoming and ("from " .. t.device) or ("to " .. t.device)
+      local what = t.incoming and (trf("from %s", t.device)) or (trf("to %s", t.device))
       local state = t.state == "running" and pct(t) or t.state == "done" and (t.incoming and "received" or "sent")
-                    or ("failed: " .. (t.error or "?"))
+                    or (trf("failed: %s", (t.error or "?")))
       S.text_ellipsis(M, y, t.name, ui.font(28, true), W - 2 * M - 200)
       S.text_ellipsis(M, y + 40, what .. " · " .. ui.size_text(t.size) .. " · " .. state, ui.font(22), W - 2 * M, ui.DARK)
       if t.state == "running" and t.size > 0 then
@@ -183,14 +181,13 @@ end
 -- ---------------------------------------------------------------- actions
 
 local function pairing_dialog(d)
-  ui.dialog{ title = "Pair with " .. d.name .. "?",
-    text = "The computer can then send files and its clipboard to this reader, and gets what you copy here. " ..
-           "Only accept if you asked for it on that computer.",
+  ui.dialog{ title = trf("Pair with %s?", d.name),
+    text = tr("The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."),
     buttons = {
-      { label = "Decline", on_tap = function() kdec.reject(d.id); redraw() end },
-      { label = "Accept", style = "filled", on_tap = function()
+      { label = tr("Decline"), on_tap = function() kdec.reject(d.id); redraw() end },
+      { label = tr("Accept"), style = "filled", on_tap = function()
           local ok2, e = kdec.accept(d.id)
-          ui.toast(ok2 and ("Paired with " .. d.name) or tostring(e), 2500)
+          ui.toast(ok2 and (trf("Paired with %s", d.name)) or tostring(e), 2500)
           redraw()
         end },
     } }
@@ -198,21 +195,21 @@ end
 
 local function send_file(d)
   root.sending_to = d.id
-  local ok2, e = gx.files.pick{ title = "Send to " .. d.name, multiple = true }
-  if not ok2 then ui.toast(tostring(e or "No file manager"), 3000) end
+  local ok2, e = gx.files.pick{ title = trf("Send to %s", d.name), multiple = true }
+  if not ok2 then ui.toast(tostring(e or tr("No file manager")), 3000) end
 end
 
 local function more_menu(d, anchor)
   local items = {}
   if d.connected then
-    items[#items + 1] = { label = "Send the clipboard", sub = "What you copied last on the reader", fn = function()
-      local ok2, e = kdec.send_clipboard(d.id); ui.toast(ok2 and "Sent" or tostring(e), 1500) end }
-    items[#items + 1] = { label = "Ping", sub = "A notification on the computer", fn = function()
-      local ok2, e = kdec.ping(d.id); ui.toast(ok2 and "Pinged" or tostring(e), 1500) end }
+    items[#items + 1] = { label = tr("Send the clipboard"), sub = tr("What you copied last on the reader"), fn = function()
+      local ok2, e = kdec.send_clipboard(d.id); ui.toast(ok2 and tr("Sent") or tostring(e), 1500) end }
+    items[#items + 1] = { label = tr("Ping"), sub = tr("A notification on the computer"), fn = function()
+      local ok2, e = kdec.ping(d.id); ui.toast(ok2 and tr("Pinged") or tostring(e), 1500) end }
   end
-  items[#items + 1] = { label = "Unpair", sub = "Forget this computer", fn = function()
-    ui.confirm{ title = "Unpair " .. d.name .. "?", text = "It can no longer send anything until you pair again.",
-      ok = "Unpair", on_ok = function() kdec.unpair(d.id); redraw() end }
+  items[#items + 1] = { label = tr("Unpair"), sub = tr("Forget this computer"), fn = function()
+    ui.confirm{ title = trf("Unpair %s?", d.name), text = tr("It can no longer send anything until you pair again."),
+      ok = tr("Unpair"), on_ok = function() kdec.unpair(d.id); redraw() end }
   end }
   ui.menu{ title = d.name, items = items, anchor = anchor }
 end
@@ -220,8 +217,8 @@ end
 function Screen:on_tap(x, y)
   local h = self.hits or {}
   if hit(h.rename, x, y) then
-    ui.ask_text{ title = "Name of this reader", text = st.name, max_len = 32, allow_empty = false,
-      hint = "How the reader appears in KDE Connect on your computers.",
+    ui.ask_text{ title = tr("Name of this reader"), text = st.name, max_len = 32, allow_empty = false,
+      hint = tr("How the reader appears in KDE Connect on your computers."),
       on_done = function(t)
         conf.name = kdec.set_name(t)
         save_conf()
@@ -231,20 +228,20 @@ function Screen:on_tap(x, y)
   end
   if hit(h.search, x, y) then
     kdec.announce()
-    ui.toast("Looking for computers…", 1500)
+    ui.toast(tr("Looking for computers…"), 1500)
     ui.after(2500, function() redraw() end)
     return
   end
   if hit(h.clip, x, y) then
-    ui.clipboard_picker{ title = "Clipboard", on_pick = function(t) gx.clipboard.set(t); ui.toast("Copied", 1500) end }
+    ui.clipboard_picker{ title = tr("Clipboard"), on_pick = function(t) gx.clipboard.set(t); ui.toast(tr("Copied"), 1500) end }
     return
   end
   for _, d in ipairs(h.devices or {}) do
-    if hit(d.accept, x, y) then local ok2, e = kdec.accept(d.dev.id); ui.toast(ok2 and "Paired" or tostring(e), 2000); redraw(); return end
+    if hit(d.accept, x, y) then local ok2, e = kdec.accept(d.dev.id); ui.toast(ok2 and tr("Paired") or tostring(e), 2000); redraw(); return end
     if hit(d.decline, x, y) then kdec.reject(d.dev.id); redraw(); return end
     if hit(d.pair, x, y) then
       local ok2, e = kdec.pair(d.dev.id)
-      ui.toast(ok2 and "Accept the request on the computer" or tostring(e), 3000)
+      ui.toast(ok2 and tr("Accept the request on the computer") or tostring(e), 3000)
       redraw()
       return
     end
@@ -272,7 +269,7 @@ local function handle_arg(a)
   for _, d in ipairs(kdec.status().devices or {}) do
     if d.id == id and d.pair == "incoming" then pairing_dialog(d) return end
   end
-  ui.toast("The pairing request has expired: pair again from the computer", 3500)
+  ui.toast(tr("The pairing request has expired: pair again from the computer"), 3500)
 end
 
 if not BACKGROUND then
@@ -308,7 +305,7 @@ ui.run{
         if id then n = n + 1 else ui.toast(tostring(e), 3000) end
       end
       root.sending_to = nil
-      if n > 0 then ui.toast(n == 1 and "Sending…" or ("Sending " .. n .. " files…"), 2000) end
+      if n > 0 then ui.toast(n == 1 and tr("Sending…") or (trf("Sending %s files…", n)), 2000) end
     end
     redraw()
   end,

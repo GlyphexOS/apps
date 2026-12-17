@@ -49,11 +49,11 @@ local function plans_screen()
         local open, cal, total = C.plan_today(p.id)
         local done = 0
         for _ in pairs(st.done) do done = done + 1 end
-        if not open then sub = "Finished: all " .. total .. " days"
+        if not open then sub = trf("Finished: all %s days", total)
         else
           local behind = cal - done
-          sub = string.format("Day %d of %d  ·  %d%%%s", open, total, math.floor(100 * done / total),
-            behind > 1 and ("  ·  " .. behind .. " days behind") or (behind <= 0 and "  ·  ahead" or "  ·  on track"))
+          sub = trf("Day %d of %d  ·  %d%%%s", open, total, math.floor(100 * done / total),
+            behind > 1 and (trf("  ·  %s days behind", behind)) or (behind <= 0 and tr("  ·  ahead") or tr("  ·  on track")))
         end
       end
       out[#out + 1] = { title = p.name, sub = sub, check = st ~= nil, p = p }
@@ -66,12 +66,12 @@ local function plans_screen()
     local open, cal = C.plan_today(p.id)
     local list = {}
     for d = 1, #days do
-      list[#list + 1] = { title = "Day " .. d .. (d == cal and "  (today)" or ""), sub = C.reading_text(days[d]), check = st.done[d] == true, d = d }
+      list[#list + 1] = { title = trf("Day %s%s", d, (d == cal and tr("  (today)") or "")), sub = C.reading_text(days[d]), check = st.done[d] == true, d = d }
     end
     local s2
-    s2 = ui.list_screen{ title = p.name, subtitle = "Tap a day to read it; hold to mark it", items = list, item_h = 116,
-      actions = { { label = "Stop", fn = function()
-        ui.confirm{ title = "Stop this plan?", text = "Its progress is forgotten.", ok = "Stop", on_ok = function()
+    s2 = ui.list_screen{ title = p.name, subtitle = tr("Tap a day to read it; hold to mark it"), items = list, item_h = 116,
+      actions = { { label = tr("Stop"), fn = function()
+        ui.confirm{ title = tr("Stop this plan?"), text = tr("Its progress is forgotten."), ok = tr("Stop"), on_ok = function()
           store.plans[p.id] = nil; store.save_plans(); ui.pop_screen(); scr:set_items(items()); scr:redraw("text") end }
       end } } }
     s2.pager.page = math.max(1, ((open or #days) - 1) // s2.pager:per_page() + 1)
@@ -94,12 +94,12 @@ local function plans_screen()
     end
     s2:redraw("full")
   end
-  scr = ui.list_screen{ title = "Reading plans", items = items(), item_h = 120 }
+  scr = ui.list_screen{ title = tr("Reading plans"), items = items(), item_h = 120 }
   scr.pager.on_item = function(_, it)
     local p = it.p
     if store.plans[p.id] then plan_screen(p) return end
-    ui.dialog{ title = p.name, text = p.sub .. "\n\n" .. #C.plan_days(p.id) .. " days. Today's reading appears on the first screen.",
-      buttons = { { label = "Cancel" }, { label = "Start today", on_tap = function()
+    ui.dialog{ title = p.name, text = trf("%s\n\n%s days. Today's reading appears on the first screen.", p.sub, #C.plan_days(p.id)),
+      buttons = { { label = tr("Cancel") }, { label = tr("Start today"), on_tap = function()
         store.plans[p.id] = { id = p.id, start = store.today(), done = {} }
         store.save_plans()
         scr:set_items(items()); scr:redraw("text")
@@ -136,12 +136,12 @@ local function marks_screen(kind)
     end
     return out
   end
-  local titles = { highlight = "Highlights", bookmark = "Bookmarks", note = "Notes" }
+  local titles = { highlight = tr("Highlights"), bookmark = tr("Bookmarks"), note = tr("Notes") }
   scr = ui.list_screen{ title = titles[kind], items = items(), item_h = 150,
-    empty = "Hold a verse while reading to add one.",
-    actions = { { label = "Sort", fn = function() by_time = not by_time; scr:set_items(items()); scr:redraw("text"); ui.toast(by_time and "Newest first" or "In Bible order") end },
-      kind == "note" and { label = "Export", fn = function()
-        local lines = { "Bible notes (GlyphexOS)", "" }
+    empty = tr("Hold a verse while reading to add one."),
+    actions = { { label = tr("Sort"), fn = function() by_time = not by_time; scr:set_items(items()); scr:redraw("text"); ui.toast(by_time and tr("Newest first") or tr("In Bible order")) end },
+      kind == "note" and { label = tr("Export"), fn = function()
+        local lines = { tr("Bible notes (GlyphexOS)"), "" }
         for _, it in ipairs(items()) do
           lines[#lines + 1] = it.title
           local code, ch, v = C.split_key(it.m.ref)
@@ -180,32 +180,29 @@ local function settings_screen()
   local function items()
     local c = store.cfg
     return {
-      { title = "Text", sub = "Size, spacing, font, layout, italics, parallel", fn = function() R.text_settings() end },
-      { title = "Cross references to show", right = (c.xref_min or 5) <= 0 and "All" or ("≥ " .. c.xref_min .. " votes"), fn = function()
-        ui.choose{ title = "Cross references", options = { { id = -100, label = "All of them" }, { id = 1, label = "With a vote or more" },
-          { id = 5, label = "With 5 votes or more" }, { id = 20, label = "Only the strongest (20+)" } }, selected = c.xref_min,
+      { title = tr("Text"), sub = tr("Size, spacing, font, layout, italics, parallel"), fn = function() R.text_settings() end },
+      { title = tr("Cross references to show"), right = (c.xref_min or 5) <= 0 and tr("All") or (trf("≥ %s votes", c.xref_min)), fn = function()
+        ui.choose{ title = tr("Cross references"), options = { { id = -100, label = tr("All of them") }, { id = 1, label = tr("With a vote or more") },
+          { id = 5, label = tr("With 5 votes or more") }, { id = 20, label = tr("Only the strongest (20+)") } }, selected = c.xref_min,
           on_choose = function(id) c.xref_min = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Clear the reading history", fn = function()
+      { title = tr("Clear the reading history"), fn = function()
         store.history = {}
         gx.fs.write("history.tsv", "")
-        ui.toast("Cleared")
+        ui.toast(tr("Cleared"))
       end },
-      { title = "About", sub = "Sources and licences", fn = function()
-        ui.dialog{ title = "Bible", text = "Bible texts: public domain, from eBible.org.\n\n" ..
-          "Strong's dictionaries: Open Scriptures (CC BY-SA), from James Strong's 1890/1894 dictionaries.\n\n" ..
-          "Cross references: openbible.info (CC BY), drawing mostly on the Treasury of Scripture Knowledge.\n\n" ..
-          "The British Crown holds rights in the King James Version in the United Kingdom.", buttons = { { label = "OK" } } }
+      { title = tr("About"), sub = tr("Sources and licences"), fn = function()
+        ui.dialog{ title = tr("Bible"), text = tr("Bible texts: public domain, from eBible.org.\n\nStrong's dictionaries: Open Scriptures (CC BY-SA), from James Strong's 1890/1894 dictionaries.\n\nCross references: openbible.info (CC BY), drawing mostly on the Treasury of Scripture Knowledge.\n\nThe British Crown holds rights in the King James Version in the United Kingdom."), buttons = { { label = tr("OK") } } }
       end },
     }
   end
-  scr = ui.list_screen{ title = "Settings", items = items(), item_h = 116 }
+  scr = ui.list_screen{ title = tr("Settings"), items = items(), item_h = 116 }
 end
 
 -- ---------------------------------------------------------------- home
 
 local home = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-home:add(ui.Header{ title = "Bible", back = false, actions = {
+home:add(ui.Header{ title = tr("Bible"), back = false, actions = {
   { icon = "search", fn = function() Study.search() end },
   { icon = "settings", fn = settings_screen } } })
 
@@ -217,11 +214,9 @@ function Home:draw_self()
   local b, tid = C.current()
   local fl, fb, f = ui.font(20, true), ui.font(34, true), ui.font(26)
   if not b then
-    S.text_wrap(M, y + 60, "Welcome. Download a Bible to begin: over 100 public-domain translations in many languages, " ..
-      "among them the King James Version (also with Strong's numbers), the World English Bible, the American Standard " ..
-      "Version, Luther 1912, the Chinese Union Version and the Reina-Valera.", ui.font(30), W - 2 * M, 10, 6, ui.DARK)
+    S.text_wrap(M, y + 60, tr("Welcome. Download a Bible to begin: over 100 public-domain translations in many languages, among them the King James Version (also with Strong's numbers), the World English Bible, the American Standard Version, Luther 1912, the Chinese Union Version and the Reina-Valera."), ui.font(30), W - 2 * M, 10, 6, ui.DARK)
     S.rrect(M, y + 420, W - 2 * M, 100, 50, ui.BLACK)
-    local t = "Get a Bible"
+    local t = tr("Get a Bible")
     S.text((W - fb:width(t)) // 2, y + 420 + (100 - fb:height()) // 2, t, fb, ui.WHITE)
     self.zones[#self.zones + 1] = { y = y + 420, h = 100, fn = function() Lib.browse(function() home:redraw("full") end) end }
     return
@@ -230,7 +225,7 @@ function Home:draw_self()
   local code, ch = store.cfg.last:match("^(%S+) (%d+)")
   code, ch = code or "JHN", tonumber(ch) or 1
   S.rrect(M, y, W - 2 * M, 150, 24, ui.BLACK)
-  S.text(M + 30, y + 22, "CONTINUE READING", fl, ui.LIGHT)
+  S.text(M + 30, y + 22, tr("CONTINUE READING"), fl, ui.LIGHT)
   S.text_ellipsis(M + 30, y + 54, C.book_name(code) .. " " .. ch, fb, W - 2 * M - 220, ui.WHITE)
   local t = C.short(tid)
   S.text(W - M - 30 - f:width(t), y + 60, t, f, ui.LIGHT)
@@ -242,7 +237,7 @@ function Home:draw_self()
   local vt = b:verses(vc, vch, vv)
   if vt then
     S.rrect(M, y, W - 2 * M, 250, 24, ui.LIGHT)
-    S.text(M + 30, y + 20, "VERSE OF THE DAY", fl, ui.DARK)
+    S.text(M + 30, y + 20, tr("VERSE OF THE DAY"), fl, ui.DARK)
     local ft = gx.font.get(28, false, "Noto Serif", true)
     S.text_wrap(M + 30, y + 54, C.plain(vt), ft, W - 2 * M - 60, 4, 6, ui.BLACK)
     local rt = "— " .. C.ref_text(vc, vch, vv)
@@ -256,9 +251,9 @@ function Home:draw_self()
       local open, cal, total = C.plan_today(p.id)
       if open then
         S.rrect_outline(M, y, W - 2 * M, 120, 24, 2, ui.BLACK)
-        S.text(M + 30, y + 16, (p.name:upper()) .. "  ·  DAY " .. open .. " OF " .. total, fl, ui.DARK)
+        S.text(M + 30, y + 16, trf("%s  ·  DAY %s OF %s", (p.name:upper()), open, total), fl, ui.DARK)
         S.text_ellipsis(M + 30, y + 50, C.reading_text(C.plan_days(p.id)[open]), ui.font(28, true), W - 2 * M - 60)
-        if cal - open > 0 then S.text(M + 30, y + 86, (cal - open) .. " day" .. (cal - open == 1 and "" or "s") .. " to catch up", ui.font(20), ui.DARK) end
+        if cal - open > 0 then S.text(M + 30, y + 86, trf("%s day%s to catch up", (cal - open), (cal - open == 1 and "" or "s")), ui.font(20), ui.DARK) end
         local pid, day = p.id, open
         self.zones[#self.zones + 1] = { y = y, h = 120, fn = function() R.open_plan(pid, day) end }
         y = y + 140
@@ -267,23 +262,23 @@ function Home:draw_self()
   end
   -- the tools
   local tools = {
-    { "Books", "book", function() Study.navigator() end },
-    { "Search", "search", function() Study.search() end },
-    { "Plans", "calendar", plans_screen },
-    { "Highlights", "highlighter", function() marks_screen("highlight") end },
-    { "Bookmarks", "bookmark", function() marks_screen("bookmark") end },
-    { "Notes", "note", function() marks_screen("note") end },
-    { "History", "refresh", function()
+    { tr("Books"), "book", function() Study.navigator() end },
+    { tr("Search"), "search", function() Study.search() end },
+    { tr("Plans"), "calendar", plans_screen },
+    { tr("Highlights"), "highlighter", function() marks_screen("highlight") end },
+    { tr("Bookmarks"), "bookmark", function() marks_screen("bookmark") end },
+    { tr("Notes"), "note", function() marks_screen("note") end },
+    { tr("History"), "refresh", function()
       local items = {}
       for _, h in ipairs(store.history) do
         local c2, h2 = h.ref:match("^(%S+) (%d+)")
         if c2 then items[#items + 1] = { title = C.book_name(c2) .. " " .. h2, right = C.short(h.translation), c = c2, h = tonumber(h2) } end
       end
-      local s = ui.list_screen{ title = "History", items = items, item_h = 96, empty = "Nothing read yet." }
+      local s = ui.list_screen{ title = tr("History"), items = items, item_h = 96, empty = tr("Nothing read yet.") }
       s.pager.on_item = function(_, it) R.open(it.c, it.h) end
     end },
-    { "Library", "download", function() Lib.screen(function() home:redraw("full") end) end },
-    { "Study tools", "dictionary", Lib.study_tools },
+    { tr("Library"), "download", function() Lib.screen(function() home:redraw("full") end) end },
+    { tr("Study tools"), "dictionary", Lib.study_tools },
   }
   local cols = 3
   local cw = (W - 2 * M) // cols

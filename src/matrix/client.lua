@@ -50,20 +50,19 @@ end
 
 function K.login(o, cb)
   api.discover(o.server, function(base)
-    if not base then cb(false, "Cannot reach a Matrix server at “" .. o.server .. "”. Check the address and Wi-Fi.") return end
+    if not base then cb(false, trf("Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi.", o.server)) return end
     api.hs, api.token = base, nil
     api.call("GET", "/_matrix/client/v3/login", nil, function(ok, flows)
       local has_password = false
       for _, f in ipairs(ok and flows.flows or {}) do if f.type == "m.login.password" then has_password = true end end
       if ok and not has_password then
-        cb(false, "This server only allows single sign-on. Sign in on another device, create a login token there (or use " ..
-          "“Sign in with a token”), and enter it here.") return
+        cb(false, tr("This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here.")) return
       end
       local user = o.user:gsub("^%s+", ""):gsub("%s+$", "")
       api.call("POST", "/_matrix/client/v3/login", {
         type = "m.login.password", identifier = { type = "m.id.user", user = user }, password = o.password,
-        initial_device_display_name = "GlyphexOS on Kobo Clara HD" }, function(ok2, data)
-        if not ok2 then cb(false, "Sign-in failed: " .. tostring(data)) return end
+        initial_device_display_name = tr("GlyphexOS on Kobo Clara HD") }, function(ok2, data)
+        if not ok2 then cb(false, trf("Sign-in failed: %s", tostring(data))) return end
         after_login(base, data)
         cb(true)
       end, { no_auth = true })
@@ -73,11 +72,11 @@ end
 
 function K.login_token(o, cb)
   api.discover(o.server, function(base)
-    if not base then cb(false, "Cannot reach that server.") return end
+    if not base then cb(false, tr("Cannot reach that server.")) return end
     api.hs, api.token = base, nil
     api.call("POST", "/_matrix/client/v3/login", { type = "m.login.token", token = o.token,
-      initial_device_display_name = "GlyphexOS on Kobo Clara HD" }, function(ok, data)
-      if not ok then cb(false, "Sign-in failed: " .. tostring(data)) return end
+      initial_device_display_name = tr("GlyphexOS on Kobo Clara HD") }, function(ok, data)
+      if not ok then cb(false, trf("Sign-in failed: %s", tostring(data))) return end
       after_login(base, data)
       cb(true)
     end, { no_auth = true })
@@ -101,7 +100,7 @@ function K.resume()
       K.rooms[id] = r
     end
   end
-  api.on_logout = function() K.forget("The server signed this device out.") end
+  api.on_logout = function() K.forget(tr("The server signed this device out.")) end
   return true
 end
 
@@ -144,10 +143,10 @@ local function compute_name(r)
       if uid ~= K.me and (m.membership == "join" or m.membership == "invite") and #names < 4 then names[#names + 1] = K.display_name(uid, r.id) end
     end
   end
-  if #names == 0 then return r.membership == "invite" and "Invitation" or "Empty room" end
+  if #names == 0 then return r.membership == "invite" and tr("Invitation") or tr("Empty room") end
   table.sort(names)
   local extra = ((r.joined or 0) + (r.invited or 0)) - 1 - #names
-  return table.concat(names, ", ") .. (extra > 0 and (" and " .. extra .. " others") or "")
+  return table.concat(names, ", ") .. (extra > 0 and (trf(" and %s others", extra)) or "")
 end
 
 function K.room_name(r) r.name = compute_name(r) return r.name end
@@ -203,7 +202,7 @@ local function to_item(r, ev, clear)
   local t = clear and clear.type or ev.type
   local it = { id = ev.event_id, sender = ev.sender, ts = ev.origin_server_ts or 0, type = t, content = c, raw = ev,
                encrypted = ev.type == "m.room.encrypted" }
-  if ev.unsigned and ev.unsigned.redacted_because then it.kind = "redacted"; it.body = "Message deleted" return it end
+  if ev.unsigned and ev.unsigned.redacted_because then it.kind = "redacted"; it.body = tr("Message deleted") return it end
   if t == "m.room.message" or t == "m.sticker" then
     local rel = c["m.relates_to"]
     if rel and rel.rel_type == "m.replace" then it.edit_of = rel.event_id; it.content = c["m.new_content"] or c end
@@ -221,25 +220,25 @@ local function to_item(r, ev, clear)
     it.kind = "reaction"
     return it
   end
-  if t == "m.room.encrypted" then it.kind = "encrypted"; it.body = "Waiting for the key to this message…" return it end
+  if t == "m.room.encrypted" then it.kind = "encrypted"; it.body = tr("Waiting for the key to this message…") return it end
   if t == "m.room.member" then
     local name = c.displayname or (ev.state_key and ev.state_key:match("^@([^:]+)")) or "?"
     local prev = ev.unsigned and ev.unsigned.prev_content or {}
     local m = c.membership
     if m == "join" and prev.membership == "join" then
-      if prev.displayname ~= c.displayname then it.body = (prev.displayname or name) .. " is now " .. name
-      else it.body = name .. " changed their picture" end
+      if prev.displayname ~= c.displayname then it.body = trf("%s is now %s", (prev.displayname or name), name)
+      else it.body = trf("%s changed their picture", name) end
     else
-      it.body = name .. ({ join = " joined", leave = " left", invite = " was invited", ban = " was banned", knock = " asked to join" })[m or ""] or (" (" .. tostring(m) .. ")")
+      it.body = name .. ({ join = tr(" joined"), leave = tr(" left"), invite = tr(" was invited"), ban = tr(" was banned"), knock = tr(" asked to join") })[m or ""] or (" (" .. tostring(m) .. ")")
     end
     it.kind = "state"
     return it
   end
-  if t == "m.room.name" then it.kind = "state"; it.body = K.display_name(ev.sender, r.id) .. " named the room “" .. (c.name or "") .. "”" return it end
-  if t == "m.room.topic" then it.kind = "state"; it.body = K.display_name(ev.sender, r.id) .. " changed the topic" return it end
-  if t == "m.room.encryption" then it.kind = "state"; it.body = "Messages here are end-to-end encrypted" return it end
-  if t == "m.room.create" then it.kind = "state"; it.body = K.display_name(ev.sender, r.id) .. " created the room" return it end
-  if t == "m.room.avatar" then it.kind = "state"; it.body = K.display_name(ev.sender, r.id) .. " changed the room picture" return it end
+  if t == "m.room.name" then it.kind = "state"; it.body = trf("%s named the room “%s”", K.display_name(ev.sender, r.id), (c.name or "")) return it end
+  if t == "m.room.topic" then it.kind = "state"; it.body = trf("%s changed the topic", K.display_name(ev.sender, r.id)) return it end
+  if t == "m.room.encryption" then it.kind = "state"; it.body = tr("Messages here are end-to-end encrypted") return it end
+  if t == "m.room.create" then it.kind = "state"; it.body = trf("%s created the room", K.display_name(ev.sender, r.id)) return it end
+  if t == "m.room.avatar" then it.kind = "state"; it.body = trf("%s changed the room picture", K.display_name(ev.sender, r.id)) return it end
   return nil
 end
 
@@ -271,8 +270,8 @@ local function decrypt_item(r, it)
   it.kind = "encrypted"
   if why == "missing_key" then
     local c = it.raw.content or {}
-    it.body = older and "Sent before this device got the key: asking your other devices and the key backup…" or
-              "Waiting for the key to this message…"
+    it.body = older and tr("Sent before this device got the key: asking your other devices and the key backup…") or
+              tr("Waiting for the key to this message…")
     crypto.request_key(r.id, c.sender_key, c.session_id, it.raw.sender)
     if it.waiting ~= c.session_id then            -- one waiter per message, however often it is retried
       it.waiting = c.session_id
@@ -282,7 +281,7 @@ local function decrypt_item(r, it)
       end)
     end
   else
-    it.body = "Unable to decrypt (" .. tostring(why) .. ")"
+    it.body = trf("Unable to decrypt (%s)", tostring(why))
   end
   return false
 end
@@ -335,8 +334,8 @@ function K.preview(r)
   for i = #r.timeline, 1, -1 do
     local it = r.timeline[i]
     if it.kind ~= "state" and it.kind ~= "reaction" then
-      local who = it.sender == K.me and "You" or K.display_name(it.sender, r.id)
-      local body = it.kind == "image" and "sent a picture" or it.kind == "file" and ("sent " .. (it.body or "a file")) or
+      local who = it.sender == K.me and tr("You") or K.display_name(it.sender, r.id)
+      local body = it.kind == "image" and tr("sent a picture") or it.kind == "file" and (trf("sent %s", (it.body or tr("a file")))) or
                    (it.body or ""):gsub("%s+", " ")
       return (r.dm and it.sender ~= K.me) and body or (who .. ": " .. body)
     end
@@ -352,10 +351,10 @@ local function notify(r, it, count)
   if it.kind ~= "text" and it.kind ~= "notice" and it.kind ~= "emote" and it.kind ~= "image" and it.kind ~= "file" and it.kind ~= "encrypted" then return end
   if K.visible_room == r.id and not K.in_background then return end
   local who = K.display_name(it.sender, r.id)
-  local body = s.hide_text and "New message" or (it.kind == "image" and "Sent a picture" or it.kind == "file" and "Sent a file" or
-               it.kind == "encrypted" and "Encrypted message" or it.body)
+  local body = s.hide_text and tr("New message") or (it.kind == "image" and tr("Sent a picture") or it.kind == "file" and tr("Sent a file") or
+               it.kind == "encrypted" and tr("Encrypted message") or it.body)
   -- several while the reader was off or asleep: one notification per chat that says so
-  if count and count > 1 then body = count .. " new messages · " .. (body or "") end
+  if count and count > 1 then body = trf("%s new messages · %s", count, (body or "")) end
   gx.notify.send{ title = r.dm and who or (who .. " · " .. K.room_name(r)), body = body or "",
                   action = "app:org.glyphex.matrix room:" .. r.id }
 end
@@ -422,7 +421,7 @@ local function process(resp, initial)
     if not initial and not r.notified_invite then
       r.notified_invite = true
       if settings().notifications ~= false then
-        gx.notify.send{ title = "Invitation", body = K.display_name(r.inviter or "?") .. " invited you to " .. r.name,
+        gx.notify.send{ title = tr("Invitation"), body = trf("%s invited you to %s", K.display_name(r.inviter or "?"), r.name),
                         action = "app:org.glyphex.matrix room:" .. id }
       end
     end
@@ -524,7 +523,7 @@ local function start_watchdog()
   watchdog = ui.every(60000, function()
     if not api.token then return end
     if sync_timer then return end                              -- waiting to try again
-    if not sync_started or gx.uptime() - sync_started > 150000 then K.reconnect("no answer for 150 s") end
+    if not sync_started or gx.uptime() - sync_started > 150000 then K.reconnect(tr("no answer for 150 s")) end
   end)
 end
 
@@ -660,7 +659,7 @@ end
 
 function K.redact(room, item, cb)
   api.call("PUT", "/_matrix/client/v3/rooms/" .. enc(room) .. "/redact/" .. enc(item.id) .. "/" .. enc(txn()), {}, function(ok, err)
-    if ok then item.kind = "redacted"; item.body = "Message deleted"; changed("timeline", room) end
+    if ok then item.kind = "redacted"; item.body = tr("Message deleted"); changed("timeline", room) end
     if cb then cb(ok, err) end
   end)
 end
@@ -672,10 +671,10 @@ local MIME = { png = "image/png", jpg = "image/jpeg", jpeg = "image/jpeg", gif =
 function K.send_file(room, path, cb)
   local r = K.rooms[room]
   local st = gx.fs.stat(path)
-  if not st then cb(false, "The file is gone.") return end
-  if st.size > 50 * 1024 * 1024 then cb(false, "The file is larger than 50 MB.") return end
+  if not st then cb(false, tr("The file is gone.")) return end
+  if st.size > 50 * 1024 * 1024 then cb(false, tr("The file is larger than 50 MB.")) return end
   local data = gx.fs.read(path)
-  if not data then cb(false, "Cannot read the file.") return end
+  if not data then cb(false, tr("Cannot read the file.")) return end
   local name = path:match("([^/]+)$")
   local ext = (name:match("%.([^%.]+)$") or ""):lower()
   local mime = MIME[ext] or "application/octet-stream"
@@ -695,7 +694,7 @@ function K.send_file(room, path, cb)
   r.timeline[#r.timeline + 1] = echo
   changed("timeline", room)
   api.call("POST", "/_matrix/media/v3/upload", nil, function(ok, res)
-    if not ok then echo.pending = nil; echo.failed = "upload failed: " .. tostring(res); changed("timeline", room); cb(false, res) return end
+    if not ok then echo.pending = nil; echo.failed = trf("upload failed: %s", tostring(res)); changed("timeline", room); cb(false, res) return end
     local content = { msgtype = img and "m.image" or "m.file", body = name, info = info }
     if file then file.url = res.content_uri; file.mimetype = mime; content.file = file else content.url = res.content_uri end
     for i, x in ipairs(r.timeline) do if x == echo then table.remove(r.timeline, i) break end end
@@ -790,7 +789,7 @@ end
 
 function K.set_avatar(path, cb)
   local data = gx.fs.read(path)
-  if not data then cb(false, "Cannot read the picture") return end
+  if not data then cb(false, tr("Cannot read the picture")) return end
   local ext = (path:match("%.([^%.]+)$") or ""):lower()
   api.call("POST", "/_matrix/media/v3/upload", nil, function(ok, res)
     if not ok then cb(false, res) return end
@@ -833,7 +832,7 @@ local media_wait = {}
 local function decrypt_file(file, data)
   if not file or not file.key then return data end
   if file.hashes and file.hashes.sha256 and mx.b64(mx.sha256(data)):gsub("=+$", "") ~= file.hashes.sha256:gsub("=+$", "") then
-    return nil, "the file was changed"
+    return nil, tr("the file was changed")
   end
   return mx.aes_ctr(mx.unb64(file.key.k), mx.unb64(file.iv), data)
 end
@@ -893,7 +892,7 @@ end
 function K.download(content, cb)
   local file = content.file
   local mxc = file and file.url or content.url
-  if not mxc then cb(nil, "no file") return end
+  if not mxc then cb(nil, tr("no file")) return end
   local name = (content.body or "file"):gsub("[/\\:*?\"<>|]", "_")
   local dir = "/home/reader/Downloads"
   gx.fs.mkdir(dir)
@@ -906,7 +905,7 @@ function K.download(content, cb)
     if not ok then cb(nil, tostring(data)) return end
     local raw, err = decrypt_file(file, data)
     if not raw then cb(nil, err) return end
-    if not gx.fs.write(path, raw) then cb(nil, "cannot write " .. path) return end
+    if not gx.fs.write(path, raw) then cb(nil, trf("cannot write %s", path)) return end
     cb(path)
   end
   api.call("GET", api.mxc_url(mxc), nil, function(ok, data)

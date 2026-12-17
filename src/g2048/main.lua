@@ -124,7 +124,7 @@ function Board:draw_self()
   end
   box(W - BX - 460, "SCORE", tostring(st.score))
   box(W - BX - 220, "BEST", tostring(st.best[n] or 0))
-  S.text(BX, 120, n .. " x " .. n .. " · swipe to move", ui.font(24), ui.DARK)
+  S.text(BX, 120, trf("%s x %s · swipe to move", n, n), ui.font(24), ui.DARK)
   S.rrect(BX, BY, BOARD, BOARD, 24, 0x88)
   local gap = 16
   local cell = (BOARD - gap * (n + 1)) // n
@@ -151,13 +151,13 @@ local function after_move()
   board:redraw("text")
   if max_tile() >= 2048 and not st.won then
     st.won = true; save()
-    ui.dialog{ title = "2048!", text = "You made the 2048 tile. Keep going for a higher score?",
-      buttons = { { label = "New game", on_tap = function() new_game(); board:redraw("full") end }, { label = "Keep going" } } }
+    ui.dialog{ title = "2048!", text = tr("You made the 2048 tile. Keep going for a higher score?"),
+      buttons = { { label = tr("New game"), on_tap = function() new_game(); board:redraw("full") end }, { label = tr("Keep going") } } }
   elseif not can_move() then
-    ui.dialog{ title = "No more moves", text = "Score " .. st.score .. (st.score >= (st.best[st.size] or 0) and " · a new best" or ""),
-      buttons = { { label = "Undo the last move", on_tap = function()
+    ui.dialog{ title = tr("No more moves"), text = trf("Score %s%s", st.score, (st.score >= (st.best[st.size] or 0) and tr(" · a new best") or "")),
+      buttons = { { label = tr("Undo the last move"), on_tap = function()
           if st.prev then st.grid, st.score = st.prev.grid, st.prev.score; st.prev = nil; save(); board:redraw("text") end end },
-        { label = "New game", on_tap = function() new_game(); board:redraw("full") end } } }
+        { label = tr("New game"), on_tap = function() new_game(); board:redraw("full") end } } }
   end
 end
 
@@ -177,7 +177,7 @@ function Bar:draw_self()
     elseif d == "left" then S.triangle(mx + 12, my - 24, mx + 12, my + 24, mx - 18, my, ui.BLACK)
     else S.triangle(mx - 12, my - 24, mx - 12, my + 24, mx + 18, my, ui.BLACK) end
   end
-  local labels = { "New", "Undo", "Size" }
+  local labels = { tr("New"), tr("Undo"), tr("Size") }
   self.b = {}
   for i, l in ipairs(labels) do
     local x, y = i == 1 and 40 or i == 2 and 40 or W - 40 - 220, i == 2 and cy + 20 or cy - 100
@@ -194,13 +194,13 @@ function Bar:on_tap(x, y)
   end
   for i, r in ipairs(self.b or {}) do
     if x >= r.x and x < r.x + r.w and y >= r.y and y < r.y + r.h then
-      if i == 1 then ui.confirm{ title = "Start a new game?", ok = "New game", on_ok = function() new_game(); board:redraw("full") end }
+      if i == 1 then ui.confirm{ title = tr("Start a new game?"), ok = tr("New game"), on_ok = function() new_game(); board:redraw("full") end }
       elseif i == 2 then
         if st.prev then st.grid, st.score = st.prev.grid, st.prev.score; st.prev = nil; save(); board:redraw("text")
-        else ui.toast("Only the last move can be undone", 1500) end
+        else ui.toast(tr("Only the last move can be undone"), 1500) end
       else
-        ui.choose{ title = "Board size", selected = st.size, options = {
-          { id = 4, label = "4 x 4", sub = "The classic game" }, { id = 5, label = "5 x 5", sub = "More room" }, { id = 6, label = "6 x 6", sub = "A long game" } },
+        ui.choose{ title = tr("Board size"), selected = st.size, options = {
+          { id = 4, label = "4 x 4", sub = tr("The classic game") }, { id = 5, label = "5 x 5", sub = tr("More room") }, { id = 6, label = "6 x 6", sub = tr("A long game") } },
           on_choose = function(v) new_game(v); ui.redraw_all("full") end }
       end
       return

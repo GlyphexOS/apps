@@ -100,7 +100,7 @@ local function login_screen()
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   local server = store.session.last_server or "matrix.org"
   local user, password, token_mode = "", "", false
-  scr:add(ui.Header{ title = "Matrix", subtitle = "Sign in to your account", back = function() gx.exit() end })
+  scr:add(ui.Header{ title = tr("Matrix"), subtitle = tr("Sign in to your account"), back = function() gx.exit() end })
   local Form = ui.class(ui.View)
   local fields = {}
   function Form:draw_self()
@@ -117,39 +117,38 @@ local function login_screen()
       fields[#fields + 1] = { y = y, h = 96, key = key }
       y = y + 96 + 30
     end
-    field("Homeserver", server, "matrix.org", false, "server")
-    if token_mode then field("Login token", password, "From another signed-in device", false, "password")
+    field(tr("Homeserver"), server, "matrix.org", false, "server")
+    if token_mode then field(tr("Login token"), password, tr("From another signed-in device"), false, "password")
     else
-      field("User name", user, "@name:matrix.org or name", false, "user")
-      field("Password", password, "Password", true, "password")
+      field(tr("User name"), user, tr("@name:matrix.org or name"), false, "user")
+      field(tr("Password"), password, tr("Password"), true, "password")
     end
     self.button_y = y + 10
     S.rrect(M, self.button_y, W - 2 * M, 104, 52, ui.BLACK)
     local fb = ui.font(32, true)
-    S.text((W - fb:width("Sign in")) // 2, self.button_y + (104 - fb:height()) // 2, "Sign in", fb, ui.WHITE)
-    local alt = token_mode and "Sign in with a password instead" or "Sign in with a token (single sign-on servers)"
+    S.text((W - fb:width(tr("Sign in"))) // 2, self.button_y + (104 - fb:height()) // 2, tr("Sign in"), fb, ui.WHITE)
+    local alt = token_mode and tr("Sign in with a password instead") or tr("Sign in with a token (single sign-on servers)")
     local fa = ui.font(24)
     self.alt_y = self.button_y + 140
     S.text((W - fa:width(alt)) // 2, self.alt_y, alt, fa, ui.DARK)
-    local note = "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or " ..
-                 "computer, or with your recovery key, to read older encrypted messages."
+    local note = tr("Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages.")
     S.text_wrap(M, self.alt_y + 80, note, ui.font(24), W - 2 * M, 5, 4, ui.DARK)
     if K.logout_reason then S.text_wrap(M, self.alt_y + 260, K.logout_reason, ui.font(24, true), W - 2 * M, 3, 4) end
   end
   local form
   local function submit()
     if server == "" or (not token_mode and (user == "" or password == "")) or (token_mode and password == "") then
-      ui.toast("Fill in every field first") return
+      ui.toast(tr("Fill in every field first")) return
     end
     store.session.last_server = server
-    local t = busy("Signing in…")
+    local t = busy(tr("Signing in…"))
     local s = user
     if not token_mode and not s:match("^@") then s = "@" .. s .. ":" .. server:gsub("^https?://", ""):gsub("/.*$", "") end
     if not token_mode and user:match("^@") == nil and not user:match(":") then s = user end   -- the server qualifies it
     local f = token_mode and K.login_token or K.login
     f({ server = server, user = s, password = password, token = password }, function(ok, err)
       done_busy(t)
-      if not ok then ui.dialog{ title = "Could not sign in", text = tostring(err), buttons = { { label = "OK" } } } return end
+      if not ok then ui.dialog{ title = tr("Could not sign in"), text = tostring(err), buttons = { { label = tr("OK") } } } return end
       password = ""
       K.logout_reason = nil
       ui.pop_screen()
@@ -162,8 +161,8 @@ local function login_screen()
     for _, fd in ipairs(fields) do
       if y >= fd.y and y < fd.y + fd.h then
         local cur = fd.key == "server" and server or fd.key == "user" and user or password
-        ui.ask_text{ title = fd.key == "server" and "Homeserver" or fd.key == "user" and "User name" or (token_mode and "Login token" or "Password"),
-          text = cur, mask = fd.key == "password" and not token_mode, done_label = "Done",
+        ui.ask_text{ title = fd.key == "server" and tr("Homeserver") or fd.key == "user" and tr("User name") or (token_mode and tr("Login token") or tr("Password")),
+          text = cur, mask = fd.key == "password" and not token_mode, done_label = tr("Done"),
           on_done = function(v)
             v = v:gsub("^%s+", ""):gsub("%s+$", "")
             if fd.key == "server" then server = v elseif fd.key == "user" then user = v else password = v end
@@ -189,33 +188,33 @@ local function after_unlock(got)
   end
   if has_ssk then
     crypto.cross_sign_self(function(ok, err)
-      ui.toast(ok and "This device is verified" or ("Could not sign this device: " .. tostring(err)), 3500)
+      ui.toast(ok and tr("This device is verified") or (trf("Could not sign this device: %s", tostring(err))), 3500)
       if ok then K.retry_undecrypted() end
     end)
   end
   if has_backup then
-    local t = busy("Restoring keys from the backup…")
+    local t = busy(tr("Restoring keys from the backup…"))
     crypto.restore_backup(function(ok, n)
       done_busy(t)
-      ui.toast(ok and (n .. " room keys restored") or tostring(n), 3500)
+      ui.toast(ok and (trf("%s room keys restored", n)) or tostring(n), 3500)
       K.retry_undecrypted()
     end)
   end
 end
 
 local function recovery_key_flow()
-  ui.ask_text{ title = "Recovery key or security passphrase", placeholder = "EsTc …", done_label = "Unlock", max_len = 200,
-    hint = "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase.",
+  ui.ask_text{ title = tr("Recovery key or security passphrase"), placeholder = tr("EsTc …"), done_label = tr("Unlock"), max_len = 200,
+    hint = tr("The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."),
     on_done = function(text)
       local function run()
         local got, err = crypto.unlock_secret_storage(text, K.account_data)
-        if not got then ui.dialog{ title = "Not unlocked", text = err, buttons = { { label = "OK" } } } return end
-        if #got == 0 then ui.toast("Unlocked, but nothing was stored there") return end
-        ui.toast("Unlocked: " .. #got .. " secrets", 2000)
+        if not got then ui.dialog{ title = tr("Not unlocked"), text = err, buttons = { { label = tr("OK") } } } return end
+        if #got == 0 then ui.toast(tr("Unlocked, but nothing was stored there")) return end
+        ui.toast(trf("Unlocked: %s secrets", #got), 2000)
         after_unlock(got)
       end
       if not K.account_data["m.secret_storage.default_key"] and not K.ready then
-        local t = busy("Waiting for your account data…")
+        local t = busy(tr("Waiting for your account data…"))
         local tries = 0
         local id
         id = ui.every(1000, function()
@@ -228,17 +227,16 @@ end
 
 function security_prompt()
   if crypto.is_verified() then return end
-  ui.dialog{ title = "Verify this device", text = "To read your encrypted messages here and let others trust this device, " ..
-    "verify it with another device where you are signed in, or with your recovery key.",
-    buttons = { { label = "Later" }, { label = "Recovery key", on_tap = recovery_key_flow },
-                { label = "Other device", on_tap = function() verification_screen(true) end } } }
+  ui.dialog{ title = tr("Verify this device"), text = tr("To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."),
+    buttons = { { label = tr("Later") }, { label = tr("Recovery key"), on_tap = recovery_key_flow },
+                { label = tr("Other device"), on_tap = function() verification_screen(true) end } } }
 end
 
 -- the emoji screen
 function verification_screen(start)
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "Verify this device", back = function()
-    if verify.state and verify.state ~= "done" and verify.state ~= "cancelled" then verify.cancel("Cancelled on the Kobo") end
+  scr:add(ui.Header{ title = tr("Verify this device"), back = function()
+    if verify.state and verify.state ~= "done" and verify.state ~= "cancelled" then verify.cancel(tr("Cancelled on the Kobo")) end
     verify.on_change = nil
     ui.pop_screen()
   end })
@@ -263,16 +261,16 @@ function verification_screen(start)
       if #self.buttons % 2 == 0 then y = y + 130 end
     end
     if st == "requested" then
-      para("Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it.", fb)
-      para("Waiting for your other device…", f, ui.DARK)
+      para(tr("Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."), fb)
+      para(tr("Waiting for your other device…"), f, ui.DARK)
     elseif st == "incoming" then
-      para("Your device “" .. ((crypto.devices_of(K.me)[verify.device()] or {}).name or verify.device() or "?") .. "” wants to verify this one.", fb)
-      button("Not now", false, function() verify.cancel("Declined") end)
-      button("Verify", true, function() verify.accept_request() end)
+      para(trf("Your device “%s” wants to verify this one.", ((crypto.devices_of(K.me)[verify.device()] or {}).name or verify.device() or "?")), fb)
+      button(tr("Not now"), false, function() verify.cancel(tr("Declined")) end)
+      button(tr("Verify"), true, function() verify.accept_request() end)
     elseif st == "ready" or st == "started" then
-      para("Connecting to your other device…", fb)
+      para(tr("Connecting to your other device…"), fb)
     elseif st == "keys" then
-      para("Check that your other device shows the same emoji, in the same order:", fb)
+      para(tr("Check that your other device shows the same emoji, in the same order:"), fb)
       local cw = (W - 2 * M) // 4
       for i, name in ipairs(verify.emoji or {}) do
         local col, row = (i - 1) % 4, (i - 1) // 4
@@ -290,22 +288,22 @@ function verification_screen(start)
         end
       end
       y = y + 2 * 150 + 20
-      if verify.decimal then para("Numbers: " .. table.concat(verify.decimal, "  "), f, ui.DARK) end
-      button("They don't match", false, function() verify.confirm(false) end)
-      button("They match", true, function() verify.confirm(true) end)
+      if verify.decimal then para(trf("Numbers: %s", table.concat(verify.decimal, "  ")), f, ui.DARK) end
+      button(tr("They don't match"), false, function() verify.confirm(false) end)
+      button(tr("They match"), true, function() verify.confirm(true) end)
     elseif st == "confirmed" then
-      para("Waiting for your other device to confirm…", fb)
+      para(tr("Waiting for your other device to confirm…"), fb)
     elseif st == "done" then
-      para("Verified. This device can now read your encrypted messages and is trusted by your other devices.", fb)
-      button("Done", true, function() verify.on_change = nil; ui.pop_screen() end)
+      para(tr("Verified. This device can now read your encrypted messages and is trusted by your other devices."), fb)
+      button(tr("Done"), true, function() verify.on_change = nil; ui.pop_screen() end)
     elseif st == "cancelled" then
-      para("Verification stopped" .. (verify.reason and (": " .. verify.reason) or "."), fb)
-      button("Close", false, function() verify.on_change = nil; ui.pop_screen() end)
-      button("Try again", true, function() local ok, err = verify.start(); if not ok then ui.toast(err) end end)
+      para(trf("Verification stopped%s", (verify.reason and (": " .. verify.reason) or ".")), fb)
+      button(tr("Close"), false, function() verify.on_change = nil; ui.pop_screen() end)
+      button(tr("Try again"), true, function() local ok, err = verify.start(); if not ok then ui.toast(err) end end)
     else
-      para("Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji.", fb)
-      button("Cancel", false, function() ui.pop_screen() end)
-      button("Start", true, function() local ok, err = verify.start(); if not ok then ui.toast(err, 3500) end end)
+      para(tr("Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."), fb)
+      button(tr("Cancel"), false, function() ui.pop_screen() end)
+      button(tr("Start"), true, function() local ok, err = verify.start(); if not ok then ui.toast(err, 3500) end end)
     end
   end
   function Body:on_tap(x, y)
@@ -341,7 +339,7 @@ crypto.on_verification = function(typ, c, sender)
   verify.on_event(typ, c, sender)
   if typ == "m.key.verification.request" and verify.state == "incoming" then
     if K.in_background then
-      gx.notify.send{ title = "Verification request", body = "Another of your devices wants to verify this Kobo.",
+      gx.notify.send{ title = tr("Verification request"), body = tr("Another of your devices wants to verify this Kobo."),
                       action = "app:org.glyphex.matrix verify" }
     else verification_screen(false) end
   end
@@ -353,12 +351,12 @@ crypto.on_secret = function(request_id, secret)
   crypto.store_secret(name, secret)
   if name == "m.cross_signing.self_signing" then
     crypto.cross_sign_self(function(ok)
-      if ok then if not K.in_background then ui.toast("This device is verified", 3000) end K.retry_undecrypted() end
+      if ok then if not K.in_background then ui.toast(tr("This device is verified"), 3000) end K.retry_undecrypted() end
     end)
   end
   if name == "m.megolm_backup.v1" then
     crypto.restore_backup(function(ok, n)
-      if ok and not K.in_background then ui.toast(n .. " room keys restored", 3000) end
+      if ok and not K.in_background then ui.toast(trf("%s room keys restored", n), 3000) end
       K.retry_undecrypted()
     end)
   end
@@ -377,9 +375,9 @@ local function sorted_rooms()
 end
 
 local function status_text()
-  if K.sync_error then return "Offline: " .. K.sync_error end
-  if not K.ready then return "Connecting…" end
-  return crypto.is_verified() and nil or "This device is not verified yet"
+  if K.sync_error then return trf("Offline: %s", K.sync_error) end
+  if not K.ready then return tr("Connecting…") end
+  if not crypto.is_verified() then return tr("This device is not verified yet") end
 end
 
 -- Leaving Matrix (Back in the top bar or the Chats header): keep running in
@@ -392,7 +390,7 @@ local function leave()
     -- screen thinking it was in the background, and showed no notifications in front)
     if gx.system.background() then return false end
     K.in_background = false
-    ui.toast("Too many apps are running in the background: Matrix closes", 3000)
+    ui.toast(tr("Too many apps are running in the background: Matrix closes"), 3000)
     ui.after(1500, function() K.flush(); gx.exit() end)
   else
     if K.flush then K.flush() end
@@ -404,20 +402,20 @@ ui.on_exit = leave
 
 function show_rooms()
   rooms_view = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  local header = rooms_view:add(ui.Header{ title = "Chats", subtitle = status_text(), back = leave, actions = {
+  local header = rooms_view:add(ui.Header{ title = tr("Chats"), subtitle = status_text(), back = leave, actions = {
     { icon = "plus", fn = function(r)
         ui.menu{ anchor = r, w = 560, items = {
-          { label = "New chat with…", sub = "@name:server", fn = function()
-              ui.ask_text{ title = "Start a chat with", placeholder = "@name:matrix.org", done_label = "Start", on_done = function(u)
+          { label = tr("New chat with…"), sub = "@name:server", fn = function()
+              ui.ask_text{ title = tr("Start a chat with"), placeholder = "@name:matrix.org", done_label = tr("Start"), on_done = function(u)
                 u = u:gsub("%s", "")
-                if not u:match("^@[^:]+:.+") then ui.toast("A Matrix ID looks like @name:server") return end
-                local t = busy("Creating the chat…")
+                if not u:match("^@[^:]+:.+") then ui.toast(tr("A Matrix ID looks like @name:server")) return end
+                local t = busy(tr("Creating the chat…"))
                 K.create_dm(u, function(ok, rid) done_busy(t); if ok then open_room(rid) else ui.toast(tostring(rid), 3500) end end)
               end }
             end },
-          { label = "Join a room…", sub = "#room:server", fn = function()
-              ui.ask_text{ title = "Room address", placeholder = "#room:matrix.org", done_label = "Join", on_done = function(a)
-                local t = busy("Joining…")
+          { label = tr("Join a room…"), sub = tr("#room:server"), fn = function()
+              ui.ask_text{ title = tr("Room address"), placeholder = tr("#room:matrix.org"), done_label = tr("Join"), on_done = function(a)
+                local t = busy(tr("Joining…"))
                 K.join(a:gsub("%s", ""), function(ok, rid) done_busy(t); if ok then open_room(rid) else ui.toast(tostring(rid), 3500) end end)
               end }
             end },
@@ -434,11 +432,11 @@ function show_rooms()
       local tx = M + 92 + 24
       local f, fb, fs = ui.font(30), ui.font(30, true), ui.font(24)
       local unread = (r.unread or 0) > 0 or r.membership == "invite"
-      local time = r.membership == "invite" and "Invitation" or time_text(r.last_ts)
+      local time = r.membership == "invite" and tr("Invitation") or time_text(r.last_ts)
       local tw = fs:width(time)
       S.text(w - M - tw, y + 30, time, fs, ui.DARK)
       S.text_ellipsis(tx, y + 26, (r.encrypted and "" or "") .. (r.name or K.room_name(r)), unread and fb or f, w - tx - M - tw - 20)
-      local prev = r.membership == "invite" and ("From " .. K.display_name(r.inviter or "?")) or K.preview(r)
+      local prev = r.membership == "invite" and (trf("From %s", K.display_name(r.inviter or "?"))) or K.preview(r)
       local bw = 0
       if (r.unread or 0) > 0 then
         local t = r.unread > 99 and "99+" or tostring(r.unread)
@@ -447,17 +445,17 @@ function show_rooms()
         S.rrect(w - M - bw, y + 76, bw, 40, 20, r.highlight and r.highlight > 0 and ui.BLACK or ui.DARK)
         S.text(w - M - bw + (bw - fbb:width(t)) // 2, y + 76 + (40 - fbb:height()) // 2, t, fbb, ui.WHITE)
       end
-      if r.muted then S.text(w - M - bw - 60, y + 80, "muted", ui.font(20), ui.GRAY) end
+      if r.muted then S.text(w - M - bw - 60, y + 80, tr("muted"), ui.font(20), ui.GRAY) end
       S.text_ellipsis(tx, y + 32 + f:height(), prev, fs, w - tx - M - bw - 20, ui.DARK)
       S.fill(tx, y + h - 1, w - tx - M, 1, ui.LIGHT)
     end })
   pager.press_item = function(p, r, x, y, w, h) S.fill(x, y, w, h, ui.LIGHT) end
   pager.on_item = function(p, r)
     if r.membership == "invite" then
-      ui.dialog{ title = r.name, text = K.display_name(r.inviter or "?") .. " invited you.", buttons = {
-        { label = "Decline", on_tap = function() K.leave(r.id) end },
-        { label = "Join", on_tap = function()
-            local t = busy("Joining…")
+      ui.dialog{ title = r.name, text = trf("%s invited you.", K.display_name(r.inviter or "?")), buttons = {
+        { label = tr("Decline"), on_tap = function() K.leave(r.id) end },
+        { label = tr("Join"), on_tap = function()
+            local t = busy(tr("Joining…"))
             K.join(r.id, function(ok, rid) done_busy(t); if ok then open_room(rid) else ui.toast(tostring(rid)) end end)
           end } } }
       return
@@ -478,7 +476,7 @@ function show_rooms()
   local Empty = ui.class(ui.View)
   function Empty:draw_self()
     if #pager.items > 0 then return end
-    local t = K.ready and "No chats yet. Tap + to start one." or "Loading your chats…"
+    local t = K.ready and tr("No chats yet. Tap + to start one.") or tr("Loading your chats…")
     S.text_wrap(M + 20, self.y + 300, t, ui.font(30), W - 2 * M - 40, 3, 4, ui.DARK)
   end
   rooms_view:add(Empty{ x = 0, y = TOP, w = W, h = 600 })
@@ -501,13 +499,13 @@ end
 
 function open_room(id)
   local r = K.rooms[id]
-  if not r then ui.toast("That chat is not available") return end
+  if not r then ui.toast(tr("That chat is not available")) return end
   current = id
   K.visible_room = id
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   room_view = scr
-  local header = scr:add(ui.Header{ title = r.name or K.room_name(r), subtitle = (r.encrypted and "Encrypted · " or "") ..
-    ((r.joined or 0) > 0 and (r.joined .. " members") or ""), back = function()
+  local header = scr:add(ui.Header{ title = r.name or K.room_name(r), subtitle = (r.encrypted and tr("Encrypted · ") or "") ..
+    ((r.joined or 0) > 0 and (trf("%s members", r.joined)) or ""), back = function()
       current = nil
       K.visible_room = nil
       room_view = nil
@@ -583,7 +581,7 @@ function open_room(id)
     for _, b in ipairs(page) do used = used + b.h end
     local y = self.y + math.max(10, self.h - used - 10)
     if page_from_end == #ps then
-      local t = r.prev_batch and "Swipe right or tap here for older messages" or "Beginning of the conversation"
+      local t = r.prev_batch and tr("Swipe right or tap here for older messages") or tr("Beginning of the conversation")
       S.text((W - fs:width(t)) // 2, self.y + 14, t, fs, ui.GRAY)
       self.older_y = self.y + 14
     else self.older_y = nil end
@@ -607,7 +605,7 @@ function open_room(id)
         if it.reply_to then
           local orig
           for _, o in ipairs(r.timeline) do if o.id == it.reply_to then orig = o end end
-          local q = orig and (K.display_name(orig.sender, id) .. ": " .. (orig.body or "")) or "a message"
+          local q = orig and (K.display_name(orig.sender, id) .. ": " .. (orig.body or "")) or tr("a message")
           S.fill(x, cy, 4, fs:height(), ui.GRAY)
           S.text_ellipsis(x + 14, cy, "↪ " .. q, fs, body_w - 14, ui.DARK)
           cy = cy + fs:height() + 10
@@ -623,7 +621,7 @@ function open_room(id)
             S.image(im, x, cy)
           else
             S.rrect_outline(x, cy, b.img_w, b.img_h, 10, 2, ui.LIGHT)
-            S.text(x + 20, cy + 20, it.pending and "Sending…" or "Loading the picture…", fs, ui.GRAY)
+            S.text(x + 20, cy + 20, it.pending and tr("Sending…") or tr("Loading the picture…"), fs, ui.GRAY)
           end
           rect.image = true
           cy = cy + b.img_h + 12
@@ -631,8 +629,8 @@ function open_room(id)
           S.rrect_outline(x, cy, body_w, 80, 14, 2, ui.BLACK)
           ui.draw_icon("file", x + 10, cy + 10, 60, 60, 44, ui.BLACK)
           local size = it.content and it.content.info and it.content.info.size
-          S.text_ellipsis(x + 80, cy + 10, it.body or "file", fb, body_w - 100)
-          S.text(x + 80, cy + 14 + fb:height(), (size and ui.size_text(size) .. " · " or "") .. "tap to download", fs, ui.DARK)
+          S.text_ellipsis(x + 80, cy + 10, it.body or tr("file"), fb, body_w - 100)
+          S.text(x + 80, cy + 14 + fb:height(), trf("%stap to download", (size and ui.size_text(size) .. " · " or "")), fs, ui.DARK)
           rect.file = true
           cy = cy + 90
         else
@@ -648,9 +646,9 @@ function open_room(id)
           S.text(x, cy, table.concat(parts, "   "), fs, ui.DARK)
           cy = cy + fs:height() + 10
         end
-        if it.failed then S.text(x, cy, "Not sent: " .. it.failed .. " (hold to retry)", fs, ui.BLACK)
-        elseif it.pending then S.text(x, cy, "Sending…", fs, ui.GRAY)
-        elseif it.edited then S.text(x, cy, "(edited)", fs, ui.GRAY) end
+        if it.failed then S.text(x, cy, trf("Not sent: %s (hold to retry)", it.failed), fs, ui.BLACK)
+        elseif it.pending then S.text(x, cy, tr("Sending…"), fs, ui.GRAY)
+        elseif it.edited then S.text(x, cy, tr("(edited)"), fs, ui.GRAY) end
       end
       y = y + b.h
     end
@@ -665,7 +663,7 @@ function open_room(id)
     local ps = pages()
     if page_from_end < #ps then page_from_end = page_from_end + 1; scr:redraw("text") return end
     if r.prev_batch then
-      ui.toast("Loading older messages…", 1500)
+      ui.toast(tr("Loading older messages…"), 1500)
       K.load_older(id, function(ok, n)
         if ok and n and n > 0 then
           local np = #pages()
@@ -690,14 +688,14 @@ function open_room(id)
     if not rc then return end
     local it = rc.it
     if rc.image then
-      local t = busy("Opening the picture…")
+      local t = busy(tr("Opening the picture…"))
       K.download(it.content, function(path, err)
         done_busy(t)
-        if not path then ui.toast("Could not open: " .. tostring(err)) return end
+        if not path then ui.toast(trf("Could not open: %s", tostring(err))) return end
         if ui.image_viewer then
           -- GlyphexOS 0.8.2+: the system's picture viewer (zoom, turn, save), not a book reader
           ui.image_viewer{ path = path, title = (it.body and it.body ~= "" and it.body) or
-                           ("Picture from " .. K.display_name(it.sender, id)),
+                           (trf("Picture from %s", K.display_name(it.sender, id))),
                            on_close = function() if room_view == scr then scr:redraw("full") end end }
           return
         end
@@ -705,11 +703,11 @@ function open_room(id)
         if not ok then ui.toast(tostring(e)) end
       end)
     elseif rc.file then
-      local t = busy("Downloading " .. (it.body or "the file") .. "…")
+      local t = busy(trf("Downloading %s…", (it.body or tr("the file"))))
       K.download(it.content, function(path, err)
         done_busy(t)
-        if not path then ui.toast("Download failed: " .. tostring(err), 3000) return end
-        gx.notify.send{ title = "Download complete", body = path:match("([^/]+)$") .. " is in Downloads",
+        if not path then ui.toast(trf("Download failed: %s", tostring(err)), 3000) return end
+        gx.notify.send{ title = tr("Download complete"), body = trf("%s is in Downloads", path:match("([^/]+)$")),
                         action = "app:" .. (gx.files.manager() or "org.glyphex.files") .. " " .. path }
       end)
     end
@@ -717,8 +715,8 @@ function open_room(id)
 
   local function compose(opts)
     opts = opts or {}
-    ui.edit_text{ title = opts.edit and "Edit message" or opts.reply and ("Reply to " .. K.display_name(opts.reply.sender, id)) or (r.name or "Message"),
-      text = opts.edit and opts.edit.body or "", done_label = opts.edit and "Save" or "Send", allow_empty = false,
+    ui.edit_text{ title = opts.edit and tr("Edit message") or opts.reply and (trf("Reply to %s", K.display_name(opts.reply.sender, id))) or (r.name or tr("Message")),
+      text = opts.edit and opts.edit.body or "", done_label = opts.edit and tr("Save") or tr("Send"), allow_empty = false,
       enter_sends = true,
       on_done = function(text)
         if text:match("^%s*$") then return end
@@ -738,38 +736,38 @@ function open_room(id)
     local it = rc.it
     local items = {}
     if it.failed then
-      items[#items + 1] = { label = "Send again", bold = true, fn = function()
+      items[#items + 1] = { label = tr("Send again"), bold = true, fn = function()
         for i, o in ipairs(r.timeline) do if o == it then table.remove(r.timeline, i) break end end
         K.send_text(id, it.body or "")
       end }
     end
     if it.id and not it.pending then
-      items[#items + 1] = { label = "Reply", fn = function() compose{ reply = it } end }
-      items[#items + 1] = { label = "React…", fn = function()
-        ui.menu{ title = "React", w = 520, items = {
-          { label = "👍  Thumbs up", fn = function() K.react(id, it, "👍") end },
-          { label = "❤  Heart", fn = function() K.react(id, it, "❤️") end },
-          { label = "😂  Laugh", fn = function() K.react(id, it, "😂") end },
-          { label = "😮  Surprised", fn = function() K.react(id, it, "😮") end },
-          { label = "🎉  Party", fn = function() K.react(id, it, "🎉") end },
-          { label = "😢  Sad", fn = function() K.react(id, it, "😢") end },
-          { label = "👎  Thumbs down", fn = function() K.react(id, it, "👎") end } } }
+      items[#items + 1] = { label = tr("Reply"), fn = function() compose{ reply = it } end }
+      items[#items + 1] = { label = tr("React…"), fn = function()
+        ui.menu{ title = tr("React"), w = 520, items = {
+          { label = tr("👍  Thumbs up"), fn = function() K.react(id, it, "👍") end },
+          { label = tr("❤  Heart"), fn = function() K.react(id, it, "❤️") end },
+          { label = tr("😂  Laugh"), fn = function() K.react(id, it, "😂") end },
+          { label = tr("😮  Surprised"), fn = function() K.react(id, it, "😮") end },
+          { label = tr("🎉  Party"), fn = function() K.react(id, it, "🎉") end },
+          { label = tr("😢  Sad"), fn = function() K.react(id, it, "😢") end },
+          { label = tr("👎  Thumbs down"), fn = function() K.react(id, it, "👎") end } } }
       end }
       if it.sender == K.me and (it.kind == "text" or it.kind == "emote") then
-        items[#items + 1] = { label = "Edit", fn = function() compose{ edit = it } end }
+        items[#items + 1] = { label = tr("Edit"), fn = function() compose{ edit = it } end }
       end
       if it.sender == K.me and it.kind ~= "redacted" then
-        items[#items + 1] = { label = "Delete", fn = function()
-          ui.confirm{ title = "Delete this message?", text = "It is removed for everyone in the chat.", ok = "Delete",
+        items[#items + 1] = { label = tr("Delete"), fn = function()
+          ui.confirm{ title = tr("Delete this message?"), text = tr("It is removed for everyone in the chat."), ok = tr("Delete"),
             on_ok = function() K.redact(id, it, function(ok, e) if not ok then ui.toast(tostring(e)) end end) end }
         end }
       end
     end
-    items[#items + 1] = { label = "Details", fn = function()
-      local lines = { "From: " .. (it.sender or "?"), "Sent: " .. time_text(it.ts) }
-      if it.encrypted then lines[#lines + 1] = it.kind == "encrypted" and "Encrypted: not decrypted yet" or "Encrypted (end-to-end)" end
-      if it.id then lines[#lines + 1] = "Event: " .. it.id end
-      ui.dialog{ title = "Message", text = table.concat(lines, "\n"), buttons = { { label = "Close" } } }
+    items[#items + 1] = { label = tr("Details"), fn = function()
+      local lines = { trf("From: %s", (it.sender or "?")), trf("Sent: %s", time_text(it.ts)) }
+      if it.encrypted then lines[#lines + 1] = it.kind == "encrypted" and tr("Encrypted: not decrypted yet") or tr("Encrypted (end-to-end)") end
+      if it.id then lines[#lines + 1] = trf("Event: %s", it.id) end
+      ui.dialog{ title = tr("Message"), text = table.concat(lines, "\n"), buttons = { { label = tr("Close") } } }
     end }
     ui.menu{ anchor = { x = M, y = y - 40, w = W - 2 * M, h = 80 }, w = 560, items = items }
   end
@@ -780,12 +778,12 @@ function open_room(id)
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     S.fill(0, self.y, W, 2, ui.BLACK)
     S.rrect_outline(M, self.y + 16, W - 2 * M - 110, self.h - 32, 40, 2, ui.BLACK)
-    S.text(M + 30, self.y + (self.h - f:height()) // 2, r.encrypted and "Write an encrypted message…" or "Write a message…", f, ui.GRAY)
+    S.text(M + 30, self.y + (self.h - f:height()) // 2, r.encrypted and tr("Write an encrypted message…") or tr("Write a message…"), f, ui.GRAY)
     ui.draw_icon("attach", W - M - 90, self.y + 16, 90, self.h - 32, 52, ui.BLACK)
   end
   function Composer:on_tap(x)
     if x > W - M - 110 then
-      local ok, err = gx.files.pick{ title = "Send a file", multiple = false }
+      local ok, err = gx.files.pick{ title = tr("Send a file"), multiple = false }
       if not ok then ui.toast(tostring(err)) end
       return
     end
@@ -808,29 +806,29 @@ function room_info(id)
   if not r then return end
   local function build()
     local items = {}
-    if r.topic and r.topic ~= "" then items[#items + 1] = { title = "Topic", sub = r.topic } end
-    items[#items + 1] = { title = r.encrypted and "End-to-end encrypted" or "Not encrypted", icon = r.encrypted and "lock" or nil,
-      sub = r.encrypted and "Only the people here can read the messages" or "The server can read the messages" }
-    items[#items + 1] = { title = r.muted and "Notifications: off" or "Notifications: on", sub = "Tap to turn them " .. (r.muted and "on" or "off") .. " for this chat",
+    if r.topic and r.topic ~= "" then items[#items + 1] = { title = tr("Topic"), sub = r.topic } end
+    items[#items + 1] = { title = r.encrypted and tr("End-to-end encrypted") or tr("Not encrypted"), icon = r.encrypted and "lock" or nil,
+      sub = r.encrypted and tr("Only the people here can read the messages") or tr("The server can read the messages") }
+    items[#items + 1] = { title = r.muted and tr("Notifications: off") or tr("Notifications: on"), sub = trf("Tap to turn them %s for this chat", (r.muted and "on" or "off")),
       fn = function() K.set_muted(id, not r.muted); ui.pop_screen(); room_info(id) end }
     local members = {}
     for uid, m in pairs(r.members) do if m.membership == "join" then members[#members + 1] = { uid = uid, m = m } end end
     table.sort(members, function(a, b) return K.display_name(a.uid, id):lower() < K.display_name(b.uid, id):lower() end)
-    items[#items + 1] = { title = "Members (" .. #members .. (r.members_loaded and "" or "+") .. ")", bold = true }
+    items[#items + 1] = { title = trf("Members (%s%s)", #members, (r.members_loaded and "" or "+")), bold = true }
     for _, x in ipairs(members) do
       items[#items + 1] = { title = K.display_name(x.uid, id), sub = x.uid, icon = "person", fn = function()
         if x.uid == K.me then return end
-        ui.dialog{ title = K.display_name(x.uid, id), text = x.uid, buttons = { { label = "Close" }, { label = "Message", on_tap = function()
+        ui.dialog{ title = K.display_name(x.uid, id), text = x.uid, buttons = { { label = tr("Close") }, { label = tr("Message"), on_tap = function()
           for rid, rr in pairs(K.rooms) do
             if rr.dm and rr.members[x.uid] and rr.membership == "join" then ui.pop_screen(); open_room(rid) return end
           end
-          local t = busy("Creating the chat…")
+          local t = busy(tr("Creating the chat…"))
           K.create_dm(x.uid, function(ok, rid) done_busy(t); if ok then ui.pop_screen(); open_room(rid) else ui.toast(tostring(rid)) end end)
         end } } }
       end }
     end
-    items[#items + 1] = { title = "Leave this chat", fn = function()
-      ui.confirm{ title = "Leave “" .. (r.name or "") .. "”?", text = "You stop receiving its messages.", ok = "Leave", on_ok = function()
+    items[#items + 1] = { title = tr("Leave this chat"), fn = function()
+      ui.confirm{ title = trf("Leave “%s”?", (r.name or "")), text = tr("You stop receiving its messages."), ok = tr("Leave"), on_ok = function()
         K.leave(id, function(ok, e)
           if ok then while ui.screen_depth() > 0 do ui.pop_screen() end current = nil; K.visible_room = nil; if rooms_view then rooms_view:refresh() end
           else ui.toast(tostring(e)) end
@@ -839,7 +837,7 @@ function room_info(id)
     end }
     return items
   end
-  local scr = ui.list_screen{ title = r.name or "Chat", subtitle = id, items = build(), item_h = 110 }
+  local scr = ui.list_screen{ title = r.name or tr("Chat"), subtitle = id, items = build(), item_h = 110 }
   K.load_members(id, function() scr:set_items(build()); scr:redraw("text") end)
 end
 
@@ -847,40 +845,40 @@ end
 
 function settings_screen()
   local s = K.settings()
-  local function onoff(v) return v and "On" or "Off" end
+  local function onoff(v) return v and tr("On") or tr("Off") end
   local function build()
     local verified = crypto.is_verified()
     local st = crypto.stats()
     return {
-      { title = K.profile.displayname or K.me, sub = K.me .. "  ·  tap to change your name", icon = "person", bold = true, fn = function()
-          ui.ask_text{ title = "Display name", text = K.profile.displayname or "", done_label = "Save", on_done = function(n)
-            K.set_display_name(n, function(ok, e) ui.toast(ok and "Name changed" or tostring(e)); ui.pop_screen(); settings_screen() end)
+      { title = K.profile.displayname or K.me, sub = trf("%s  ·  tap to change your name", K.me), icon = "person", bold = true, fn = function()
+          ui.ask_text{ title = tr("Display name"), text = K.profile.displayname or "", done_label = tr("Save"), on_done = function(n)
+            K.set_display_name(n, function(ok, e) ui.toast(ok and tr("Name changed") or tostring(e)); ui.pop_screen(); settings_screen() end)
           end }
         end },
-      { title = "Profile picture", sub = "Choose a picture with the file manager", icon = "image", fn = function()
+      { title = tr("Profile picture"), sub = tr("Choose a picture with the file manager"), icon = "image", fn = function()
           K.picking = "avatar"
-          local ok, err = gx.files.pick{ title = "Your profile picture", types = "image" }
+          local ok, err = gx.files.pick{ title = tr("Your profile picture"), types = "image" }
           if not ok then ui.toast(tostring(err)) end
         end },
-      { title = "Notifications", right = onoff(s.notifications ~= false), sub = "New messages in the system notifications", fn = function()
+      { title = tr("Notifications"), right = onoff(s.notifications ~= false), sub = tr("New messages in the system notifications"), fn = function()
           s.notifications = s.notifications == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
-      { title = "Show message text in notifications", right = onoff(not s.hide_text), fn = function()
+      { title = tr("Show message text in notifications"), right = onoff(not s.hide_text), fn = function()
           s.hide_text = not s.hide_text; store.save("session", true); ui.pop_screen(); settings_screen() end },
-      { title = "Keep running in the background", right = onoff(s.background ~= false),
-        sub = "Leaving the app keeps it connected (for notifications). Off: leaving closes it.", fn = function()
+      { title = tr("Keep running in the background"), right = onoff(s.background ~= false),
+        sub = tr("Leaving the app keeps it connected (for notifications). Off: leaving closes it."), fn = function()
           s.background = s.background == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
-      { title = "Send read receipts", right = onoff(s.send_receipts ~= false), sub = "Others see when you read their messages",
+      { title = tr("Send read receipts"), right = onoff(s.send_receipts ~= false), sub = tr("Others see when you read their messages"),
         fn = function() s.send_receipts = s.send_receipts == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
-      { title = "This device: " .. (verified and "verified" or "not verified"), icon = verified and "shield" or "lock",
-        sub = "Key " .. crypto.fingerprint():sub(1, 39) .. "…", bold = true },
-      { title = "Verify with another device", sub = "Compare emoji with your phone or computer", fn = function() verification_screen(true) end },
-      { title = "Use recovery key or passphrase", sub = "Verifies this device and restores old messages", fn = recovery_key_flow },
-      { title = "Restore messages from key backup", sub = st.sessions .. " room keys on this device", fn = function()
-          local t = busy("Restoring keys from the backup…")
-          crypto.restore_backup(function(ok, n) done_busy(t); ui.toast(ok and (n .. " room keys restored") or tostring(n), 3500) end)
+      { title = trf("This device: %s", (verified and "verified" or tr("not verified"))), icon = verified and "shield" or "lock",
+        sub = trf("Key %s…", crypto.fingerprint():sub(1, 39)), bold = true },
+      { title = tr("Verify with another device"), sub = tr("Compare emoji with your phone or computer"), fn = function() verification_screen(true) end },
+      { title = tr("Use recovery key or passphrase"), sub = tr("Verifies this device and restores old messages"), fn = recovery_key_flow },
+      { title = tr("Restore messages from key backup"), sub = trf("%s room keys on this device", st.sessions), fn = function()
+          local t = busy(tr("Restoring keys from the backup…"))
+          crypto.restore_backup(function(ok, n) done_busy(t); ui.toast(ok and (trf("%s room keys restored", n)) or tostring(n), 3500) end)
         end },
-      { title = "Sessions", sub = "Your signed-in devices: rename, sign out", fn = function()
-          local t = busy("Loading your sessions…")
+      { title = tr("Sessions"), sub = tr("Your signed-in devices: rename, sign out"), fn = function()
+          local t = busy(tr("Loading your sessions…"))
           K.devices(function(ok, devs)
             done_busy(t)
             if not ok then ui.toast(tostring(devs)) return end
@@ -889,40 +887,39 @@ function settings_screen()
             for _, d in ipairs(devs) do
               local known = crypto.devices_of(K.me)[d.device_id]
               local this = d.device_id == K.device
-              items[#items + 1] = { title = (d.display_name or d.device_id) .. (this and " (this device)" or ""),
-                sub = d.device_id .. "  ·  " .. ((known and known.cross_signed) and "verified" or "not verified") ..
+              items[#items + 1] = { title = (d.display_name or d.device_id) .. (this and tr(" (this device)") or ""),
+                sub = d.device_id .. "  ·  " .. ((known and known.cross_signed) and "verified" or tr("not verified")) ..
                       (d.last_seen_ts and ("  ·  " .. time_text(d.last_seen_ts)) or ""),
                 fn = function()
-                  local acts = { { label = "Rename", fn = function()
-                    ui.ask_text{ title = "Session name", text = d.display_name or "", done_label = "Save", on_done = function(n)
-                      K.rename_device(d.device_id, n, function(ok2, e) ui.toast(ok2 and "Renamed" or tostring(e)) end)
+                  local acts = { { label = tr("Rename"), fn = function()
+                    ui.ask_text{ title = tr("Session name"), text = d.display_name or "", done_label = tr("Save"), on_done = function(n)
+                      K.rename_device(d.device_id, n, function(ok2, e) ui.toast(ok2 and tr("Renamed") or tostring(e)) end)
                     end } end } }
                   if not this then
-                    acts[#acts + 1] = { label = "Sign out this session", fn = function()
-                      ui.ask_text{ title = "Your password (to confirm)", mask = true, done_label = "Sign out", on_done = function(pw)
-                        K.delete_device(d.device_id, pw, function(ok2, e) ui.toast(ok2 and "Signed out" or tostring(e), 3000) end)
+                    acts[#acts + 1] = { label = tr("Sign out this session"), fn = function()
+                      ui.ask_text{ title = tr("Your password (to confirm)"), mask = true, done_label = tr("Sign out"), on_done = function(pw)
+                        K.delete_device(d.device_id, pw, function(ok2, e) ui.toast(ok2 and tr("Signed out") or tostring(e), 3000) end)
                       end }
                     end }
                   end
                   ui.menu{ title = d.display_name or d.device_id, w = 600, items = acts }
                 end }
             end
-            ui.list_screen{ title = "Sessions", items = items }
+            ui.list_screen{ title = tr("Sessions"), items = items }
           end)
         end },
-      { title = "Sign out", sub = "Encrypted messages are unreadable here afterwards unless you verify again", fn = function()
-          ui.confirm{ title = "Sign out of " .. K.me .. "?", text = "This device's keys are deleted.", ok = "Sign out", on_ok = function()
-            local t = busy("Signing out…")
+      { title = tr("Sign out"), sub = tr("Encrypted messages are unreadable here afterwards unless you verify again"), fn = function()
+          ui.confirm{ title = trf("Sign out of %s?", K.me), text = tr("This device's keys are deleted."), ok = tr("Sign out"), on_ok = function()
+            local t = busy(tr("Signing out…"))
             K.logout(function() done_busy(t) end)
           end }
         end },
-      { title = "About", sub = "Matrix client for GlyphexOS · encryption: libolm 3.2.16", fn = function()
-          ui.dialog{ title = "Matrix for GlyphexOS", text = "Server: " .. (api.hs or "?") .. "\nDevice: " .. (K.device or "?") ..
-            "\nIdentity key: " .. (crypto.identity() and crypto.identity().curve25519 or "?"), buttons = { { label = "Close" } } }
+      { title = tr("About"), sub = tr("Matrix client for GlyphexOS · encryption: libolm 3.2.16"), fn = function()
+          ui.dialog{ title = tr("Matrix for GlyphexOS"), text = trf("Server: %s\nDevice: %s\nIdentity key: %s", (api.hs or "?"), (K.device or "?"), (crypto.identity() and crypto.identity().curve25519 or "?")), buttons = { { label = tr("Close") } } }
         end },
     }
   end
-  ui.list_screen{ title = "Settings", items = build(), item_h = 116 }
+  ui.list_screen{ title = tr("Settings"), items = build(), item_h = 116 }
 end
 
 -- ---------------------------------------------------------------- events
@@ -943,6 +940,8 @@ K.on_change = function(kind, room)
   end
   if kind == "ready" and room_view and current then room_view:redraw("text") end
 end
+
+crypto.on_own_devices = function() K.on_change("profile") end
 
 crypto.on_room_key = function(room)
   if room_view and current == room and not K.in_background then ui.after(50, function() if room_view then room_view:redraw("text") end end) end
@@ -1003,11 +1002,11 @@ ui.run{
       if not picked or not picked[1] then return end
       if K.picking == "avatar" then
         K.picking = nil
-        local t = busy("Uploading your picture…")
-        K.set_avatar(picked[1], function(ok, e) done_busy(t); ui.toast(ok and "Profile picture changed" or tostring(e), 3000) end)
+        local t = busy(tr("Uploading your picture…"))
+        K.set_avatar(picked[1], function(ok, e) done_busy(t); ui.toast(ok and tr("Profile picture changed") or tostring(e), 3000) end)
       elseif current then
-        local t = busy("Sending " .. picked[1]:match("([^/]+)$") .. "…")
-        K.send_file(current, picked[1], function(ok, e) done_busy(t); if not ok then ui.toast("Not sent: " .. tostring(e), 3500) end end)
+        local t = busy(trf("Sending %s…", picked[1]:match("([^/]+)$")))
+        K.send_file(current, picked[1], function(ok, e) done_busy(t); if not ok then ui.toast(trf("Not sent: %s", tostring(e)), 3500) end end)
       end
     end
   end,
@@ -1018,9 +1017,14 @@ ui.run{
     if not K.in_background then ui.wifi_event(ev.what) end
     local st = gx.wifi and gx.wifi.status()
     local up = st and st.connected or false
-    if up and not K.wifi_up and K.signed_in() then K.reconnect("Wi-Fi connected") end
+    if up and not K.wifi_up and K.signed_in() then K.reconnect(tr("Wi-Fi connected")) end
     K.wifi_up = up
   end,
-  on_wake = function() if K.signed_in() then ui.after(2000, function() K.reconnect("woke up") end) end end,
+  -- Awake again: the open request died with the Wi-Fi. Wi-Fi needs a few seconds (the
+  -- "connected" event asks at once); this is for a reader whose Wi-Fi never went away.
+  on_wake = function()
+    K.wifi_up = false
+    if K.signed_in() then ui.after(1500, function() if gx.net.online() then K.wifi_up = true; K.reconnect(tr("woke up")) end end) end
+  end,
 }
 K.flush()

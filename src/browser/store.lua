@@ -10,25 +10,25 @@ local St = {}
 
 St.ENGINES = {
   { id = "duckduckgo", name = "DuckDuckGo", url = "https://html.duckduckgo.com/html/?q=" },
-  { id = "ddg_lite", name = "DuckDuckGo Lite", url = "https://lite.duckduckgo.com/lite/?q=" },
+  { id = "ddg_lite", name = tr("DuckDuckGo Lite"), url = "https://lite.duckduckgo.com/lite/?q=" },
   { id = "mojeek", name = "Mojeek", url = "https://www.mojeek.com/search?q=" },
   { id = "startpage", name = "Startpage", url = "https://www.startpage.com/sp/search?query=" },
-  { id = "brave", name = "Brave Search", url = "https://search.brave.com/search?q=" },
+  { id = "brave", name = tr("Brave Search"), url = "https://search.brave.com/search?q=" },
   { id = "wikipedia", name = "Wikipedia", url = "https://en.m.wikipedia.org/w/index.php?search=" },
-  { id = "google", name = "Google (basic)", url = "https://www.google.com/search?gbv=1&q=" },
+  { id = "google", name = tr("Google (basic)"), url = "https://www.google.com/search?gbv=1&q=" },
   { id = "bing", name = "Bing", url = "https://www.bing.com/search?q=" },
 }
 
 St.AGENTS = {
-  { id = "mobile", name = "Phone (Chrome on Android)",
+  { id = "mobile", name = tr("Phone (Chrome on Android)"),
     ua = "Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36",
-    detail = "Phone-sized pages; best layout on this screen" },
-  { id = "desktop", name = "Computer (Chrome on Windows)",
+    detail = tr("Phone-sized pages; best layout on this screen") },
+  { id = "desktop", name = tr("Computer (Chrome on Windows)"),
     ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    detail = "Full desktop pages (small text)" },
-  { id = "basic", name = "Honest (GlyphexOS)",
+    detail = tr("Full desktop pages (small text)") },
+  { id = "basic", name = tr("Honest (GlyphexOS)"),
     ua = "Mozilla/5.0 (Linux; GlyphexOS; Kobo Clara HD) GlyphexBrowser/1.0",
-    detail = "Says what it is; some sites send simpler pages" },
+    detail = tr("Says what it is; some sites send simpler pages") },
 }
 
 St.ZOOMS = { 1.8, 2.1, 2.5, 2.9, 3.3, 3.8 }
@@ -66,12 +66,12 @@ function St.load()
     end
   else
     St.bookmarks = {
-      { title = "Project Gutenberg (free books)", url = "https://www.gutenberg.org/" },
-      { title = "Standard Ebooks", url = "https://standardebooks.org/ebooks" },
+      { title = tr("Project Gutenberg (free books)"), url = "https://www.gutenberg.org/" },
+      { title = tr("Standard Ebooks"), url = "https://standardebooks.org/ebooks" },
       { title = "Wikipedia", url = "https://en.m.wikipedia.org/" },
-      { title = "NPR text-only news", url = "https://text.npr.org/" },
-      { title = "CNN lite", url = "https://lite.cnn.com/" },
-      { title = "Hacker News", url = "https://news.ycombinator.com/" },
+      { title = tr("NPR text-only news"), url = "https://text.npr.org/" },
+      { title = tr("CNN lite"), url = "https://lite.cnn.com/" },
+      { title = tr("Hacker News"), url = "https://news.ycombinator.com/" },
     }
     St.save_bookmarks()
   end

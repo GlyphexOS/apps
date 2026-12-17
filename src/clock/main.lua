@@ -26,11 +26,11 @@ local M = 40
 local TAB_H = 124
 local LECTERN = "org.glyphex.lectern"
 local HISTORY = (gx.paths and gx.paths.home or "/home/reader") .. "/.local/share/glyphex/reading-timers.tsv"
-local DAY_SHORT = { [0] = "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat" }
+local DAY_SHORT = { [0] = tr("Sun"), tr("Mon"), tr("Tue"), tr("Wed"), tr("Thu"), tr("Fri"), tr("Sat") }
 local DAY_LETTER = { [0] = "S", "M", "T", "W", "T", "F", "S" }
-local DAY_LONG = { [0] = "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" }
-local MONTH = { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
-                "November", "December" }
+local DAY_LONG = { [0] = tr("Sunday"), tr("Monday"), tr("Tuesday"), tr("Wednesday"), tr("Thursday"), tr("Friday"), tr("Saturday") }
+local MONTH = { tr("January"), tr("February"), tr("March"), tr("April"), tr("May"), tr("June"), tr("July"), tr("August"), tr("September"), tr("October"),
+                tr("November"), tr("December") }
 
 -- ---------------------------------------------------------------- state
 
@@ -74,7 +74,7 @@ local function big(px, bold)
   local k = px .. (bold and "b" or "")
   if fonts[k] == nil then
     local f
-    for _, fam in ipairs({ "Liberation Sans", "Noto Sans" }) do
+    for _, fam in ipairs({ tr("Liberation Sans"), tr("Noto Sans") }) do
       local ok, x = pcall(gx.font.family, fam, px, { bold = bold })
       if ok and x then f = x; break end
     end
@@ -103,11 +103,11 @@ end
 local function words(sec)
   sec = math.max(0, math.floor(sec))
   local d, h, m = sec // 86400, sec // 3600 % 24, (sec + 59) // 60 % 60
-  if sec < 60 then return "less than a minute" end
+  if sec < 60 then return tr("less than a minute") end
   local t = {}
-  if d > 0 then t[#t + 1] = d .. (d == 1 and " day" or " days") end
+  if d > 0 then t[#t + 1] = trn("%s day", "%s days", d) end
   if h > 0 then t[#t + 1] = h .. " h" end
-  if m > 0 and d == 0 then t[#t + 1] = m .. " min" end
+  if m > 0 and d == 0 then t[#t + 1] = trf("%s min", m) end
   return table.concat(t, " ")
 end
 
@@ -117,12 +117,12 @@ local function center(text, y, f, gray, x, w)
 end
 
 local function days_text(days)
-  if not days or #days == 0 then return "Once" end
+  if not days or #days == 0 then return tr("Once") end
   local set = {}
   for _, d in ipairs(days) do set[d] = true end
-  if #days == 7 then return "Every day" end
-  if #days == 5 and not set[0] and not set[6] then return "Weekdays" end
-  if #days == 2 and set[0] and set[6] then return "Weekends" end
+  if #days == 7 then return tr("Every day") end
+  if #days == 5 and not set[0] and not set[6] then return tr("Weekdays") end
+  if #days == 2 and set[0] and set[6] then return tr("Weekends") end
   local t = {}
   for d = 1, 7 do local dd = d % 7; if set[dd] then t[#t + 1] = DAY_SHORT[dd] end end
   return table.concat(t, ", ")
@@ -146,11 +146,11 @@ local function hit(r, x, y) return r and x >= r.x and x < r.x + r.w and y >= r.y
 -- ---------------------------------------------------------------- the frame: content + tabs
 
 local TABS = {
-  { id = "clock", label = "Clock", icon = "clock" },
-  { id = "alarms", label = "Alarms", icon = "alarm" },
-  { id = "timer", label = "Timer", icon = "timer" },
-  { id = "stopwatch", label = "Stopwatch", icon = "stopwatch" },
-  { id = "reading", label = "Reading", icon = "book" },
+  { id = "clock", label = tr("Clock"), icon = "clock" },
+  { id = "alarms", label = tr("Alarms"), icon = "alarm" },
+  { id = "timer", label = tr("Timer"), icon = "timer" },
+  { id = "stopwatch", label = tr("Stopwatch"), icon = "stopwatch" },
+  { id = "reading", label = tr("Reading"), icon = "book" },
 }
 
 local root = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
@@ -221,8 +221,8 @@ function ClockView:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local t = gx.time.localtime()
   if not t then
-    center("The clock is not set yet", 300, ui.font(36, true))
-    center("It is set the next time Wi-Fi connects.", 360, ui.font(28), ui.DARK)
+    center(tr("The clock is not set yet"), 300, ui.font(36, true))
+    center(tr("It is set the next time Wi-Fi connects."), 360, ui.font(28), ui.DARK)
     return
   end
   local y = self.y + 30
@@ -248,27 +248,27 @@ function ClockView:draw_self()
   if na then
     local lt = gx.time.localtime(na)
     local s, ap = hm(lt.hour, lt.min)
-    local label = "Next alarm " .. s .. (ap and (" " .. ap) or "") .. " · in " .. words(na - now())
+    local label = trf("Next alarm %s%s · in %s", s, (ap and (" " .. ap) or ""), words(na - now()))
     local f = ui.font(28)
     local iw = 44
     local x = (W - f:width(label) - iw - 12) // 2
     ui.draw_icon("alarm", x, y - 4, iw, iw, 40, ui.DARK, false)
     S.text(x + iw + 12, y, label, f, ui.DARK)
   else
-    center("No alarm set", y, ui.font(28), ui.GRAY)
+    center(tr("No alarm set"), y, ui.font(28), ui.GRAY)
   end
   y = y + 70
   -- world clocks
   self.rows = {}
   local hy = math.max(y, self.y + 700)
-  S.text(M, hy + 10, "WORLD CLOCKS", ui.font(24, true), ui.DARK)
-  self.add = pill(W - M - 230, hy, 230, 64, "+ Add city", false, ui.font(26, true), #st.cities >= 5)
+  S.text(M, hy + 10, tr("WORLD CLOCKS"), ui.font(24, true), ui.DARK)
+  self.add = pill(W - M - 230, hy, 230, 64, tr("+ Add city"), false, ui.font(26, true), #st.cities >= 5)
   S.fill(M, hy + 74, W - 2 * M, 3, ui.BLACK)
   y = hy + 80
   local _, by_id = zones()
   local here = gx.time.localtime(now())
   if #st.cities == 0 then
-    S.text_wrap(M, y + 30, "Add cities to see their time next to yours: friends, family, the places you travel to.",
+    S.text_wrap(M, y + 30, tr("Add cities to see their time next to yours: friends, family, the places you travel to."),
                 ui.font(26), W - 2 * M, 3, 4, ui.DARK)
   end
   for i, id in ipairs(st.cities) do
@@ -280,10 +280,10 @@ function ClockView:draw_self()
       local s, ap = hm(lt.hour, lt.min)
       local diff = (lt.offset or 0) - (here.offset or (gx.time.localtime(now()).offset or 0))
       local dd = (lt.year * 400 + lt.month * 32 + lt.day) - (here.year * 400 + here.month * 32 + here.day)
-      local day = dd > 0 and "Tomorrow" or dd < 0 and "Yesterday" or "Today"
+      local day = dd > 0 and tr("Tomorrow") or dd < 0 and tr("Yesterday") or tr("Today")
       local sign = diff >= 0 and "+" or "−"
       local ad = math.abs(diff)
-      local off = diff == 0 and "same time" or (sign .. (ad // 60) .. (ad % 60 > 0 and string.format(":%02d", ad % 60) or "") .. " h")
+      local off = diff == 0 and tr("same time") or (sign .. (ad // 60) .. (ad % 60 > 0 and string.format(":%02d", ad % 60) or "") .. " h")
       S.text_ellipsis(M, ry + 16, c.city, ui.font(32, true), W / 2)
       S.text(M, ry + 18 + ui.font(32, true):height(), day .. " · " .. off, ui.font(24), ui.DARK)
       local tf = big(56, true)
@@ -323,7 +323,7 @@ local function add_city(on_done)
       ui.list_screen{ title = r, items = cities }
     end }
   end
-  ui.list_screen{ title = "Add a city", items = items }
+  ui.list_screen{ title = tr("Add a city"), items = items }
 end
 
 function ClockView:on_tap(x, y)
@@ -334,7 +334,7 @@ function ClockView:on_tap(x, y)
     return
   end
   if hit(self.add, x, y) then
-    if #st.cities >= 5 then ui.toast("Up to five cities: hold one to remove it") return end
+    if #st.cities >= 5 then ui.toast(tr("Up to five cities: hold one to remove it")) return end
     add_city(function() self:redraw("full") end)
     return
   end
@@ -343,10 +343,10 @@ end
 function ClockView:on_long_press(x, y)
   for i, r in ipairs(self.rows or {}) do
     if hit(r, x, y) then
-      ui.action_sheet{ title = r.city, subtitle = "World clock", items = {
-        { label = "Move up", icon = "up", disabled = i == 1, fn = function()
+      ui.action_sheet{ title = r.city, subtitle = tr("World clock"), items = {
+        { label = tr("Move up"), icon = "up", disabled = i == 1, fn = function()
             st.cities[i], st.cities[i - 1] = st.cities[i - 1], st.cities[i]; save(); self:redraw("text") end },
-        { label = "Remove", icon = "trash", danger = true, fn = function()
+        { label = tr("Remove"), icon = "trash", danger = true, fn = function()
             table.remove(st.cities, i); save(); self:redraw("text") end },
       } }
       return
@@ -385,10 +385,10 @@ function AlarmsView:draw_self()
   self.list = list
   local y = self.y + 24
   local na = gx.alarm.next()
-  local head = "No alarm is on"
-  if na then head = "Next alarm in " .. words(na - now()) end
+  local head = tr("No alarm is on")
+  if na then head = trf("Next alarm in %s", words(na - now())) end
   S.text(M, y, head, ui.font(34, true))
-  S.text(M, y + 50, "The reader wakes up for its alarms, even from sleep. The front light flashes.", ui.font(22), ui.DARK)
+  S.text(M, y + 50, tr("The reader wakes up for its alarms, even from sleep. The front light flashes."), ui.font(22), ui.DARK)
   y = y + 100
   S.fill(M, y, W - 2 * M, 3, ui.BLACK)
   local RH = 150
@@ -399,7 +399,7 @@ function AlarmsView:draw_self()
   self.page = math.min(self.page, pages)
   self.rows = {}
   if #list == 0 then
-    S.text_wrap(M, y + 40, "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it.",
+    S.text_wrap(M, y + 40, tr("No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."),
                 ui.font(28), W - 2 * M, 4, 6, ui.DARK)
   end
   for i = 1, per do
@@ -428,7 +428,7 @@ function AlarmsView:draw_self()
     self.prev = pill(M + 110, by + 10, 90, 80, "‹", false, ui.font(40, true), self.page == 1)
     self.next = pill(M + 210, by + 10, 90, 80, "›", false, ui.font(40, true), self.page == pages)
   else self.prev, self.next = nil, nil end
-  self.new = pill(W - M - 320, by + 10, 320, 90, "+ New alarm", true, ui.font(30, true))
+  self.new = pill(W - M - 320, by + 10, 320, 90, tr("+ New alarm"), true, ui.font(30, true))
 end
 
 function AlarmsView:on_tap(x, y)
@@ -444,7 +444,7 @@ function AlarmsView:on_tap(x, y)
                       snooze = a.snooze, light = a.light, enabled = a.enabled, action = ACTION }
         if a.enabled then
           local na = gx.alarm.next()
-          ui.toast("Alarm in " .. words((na or now()) - now()), 2000)
+          ui.toast(trf("Alarm in %s", words((na or now()) - now())), 2000)
         end
         self:redraw("text")
       else
@@ -464,7 +464,7 @@ end
 edit_alarm = function(a, on_done)
   local e = a and { id = a.id, hour = a.hour, min = a.min, days = {}, title = a.title, snooze = a.snooze or 10,
                     light = a.light ~= false, enabled = true }
-            or { hour = 7, min = 0, days = {}, title = "Alarm", snooze = 10, light = true, enabled = true }
+            or { hour = 7, min = 0, days = {}, title = tr("Alarm"), snooze = 10, light = true, enabled = true }
   for _, d in ipairs(a and a.days or {}) do e.days[#e.days + 1] = d end
   local dayset = {}
   for _, d in ipairs(e.days) do dayset[d] = true end
@@ -475,16 +475,16 @@ edit_alarm = function(a, on_done)
   local function save_it()
     local days = {}
     for d = 0, 6 do if dayset[d] then days[#days + 1] = d end end
-    local id, err = gx.alarm.set{ id = e.id, hour = e.hour, min = e.min, days = days, title = e.title ~= "" and e.title or "Alarm",
+    local id, err = gx.alarm.set{ id = e.id, hour = e.hour, min = e.min, days = days, title = e.title ~= "" and e.title or tr("Alarm"),
                                   snooze = e.snooze, light = e.light, enabled = true, action = ACTION }
-    if not id then ui.toast("Could not set the alarm: " .. tostring(err), 3000) return end
+    if not id then ui.toast(trf("Could not set the alarm: %s", tostring(err)), 3000) return end
     local na
     for _, x in ipairs(gx.alarm.list()) do if x.id == id then na = x.time end end
-    ui.toast("Alarm in " .. words((na or now()) - now()), 2500)
+    ui.toast(trf("Alarm in %s", words((na or now()) - now())), 2500)
     close()
   end
-  scr:add(ui.Header{ title = a and "Edit alarm" or "New alarm", back = close,
-                     actions = { { label = "Save", fn = save_it } } })
+  scr:add(ui.Header{ title = a and tr("Edit alarm") or tr("New alarm"), back = close,
+                     actions = { { label = tr("Save"), fn = save_it } } })
   function Ed:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     local y = self.y + 30
@@ -520,13 +520,13 @@ edit_alarm = function(a, on_done)
     arrow(self.m_dn, false)
     -- quick minute steps
     y = dy + 110
-    local q = { "−10 min", "−5", "+5", "+10 min" }
+    local q = { tr("−10 min"), "−5", "+5", tr("+10 min") }
     local qw = (W - 2 * M - 3 * 16) // 4
     self.quick = {}
     for i, t in ipairs(q) do self.quick[i] = pill(M + (i - 1) * (qw + 16), y, qw, 72, t, false, ui.font(26, true)) end
     y = y + 110
     -- repeat
-    S.text(M, y, "REPEAT", ui.font(24, true), ui.DARK)
+    S.text(M, y, tr("REPEAT"), ui.font(24, true), ui.DARK)
     y = y + 44
     local dw = (W - 2 * M) // 7
     self.days = {}
@@ -539,7 +539,7 @@ edit_alarm = function(a, on_done)
       self.days[#self.days + 1] = { x = cx - r - 6, y = cy - r - 6, w = 2 * r + 12, h = 2 * r + 12, d = d }
     end
     y = y + 110
-    local chips = { { "Once", {} }, { "Weekdays", { 1, 2, 3, 4, 5 } }, { "Weekends", { 0, 6 } }, { "Every day", { 0, 1, 2, 3, 4, 5, 6 } } }
+    local chips = { { tr("Once"), {} }, { tr("Weekdays"), { 1, 2, 3, 4, 5 } }, { tr("Weekends"), { 0, 6 } }, { tr("Every day"), { 0, 1, 2, 3, 4, 5, 6 } } }
     local cw = (W - 2 * M - 3 * 16) // 4
     self.chips = {}
     for i, c in ipairs(chips) do
@@ -560,17 +560,17 @@ edit_alarm = function(a, on_done)
       S.text(W - M - ui.font(44, true):width("›"), ry + 18, "›", ui.font(44, true), ui.DARK)
       return { x = 0, y = ry, w = W, h = 96 }
     end
-    self.r_label = row("Label", e.title ~= "" and e.title or "Alarm", y)
-    self.r_snooze = row("Snooze", e.snooze .. " min", y + 96)
+    self.r_label = row(tr("Label"), e.title ~= "" and e.title or tr("Alarm"), y)
+    self.r_snooze = row(tr("Snooze"), trf("%s min", e.snooze), y + 96)
     S.fill(M, y + 192, W - 2 * M, 1, ui.LIGHT)
-    S.text(M, y + 192 + 26, "Flash the front light", ui.font(30, true))
+    S.text(M, y + 192 + 26, tr("Flash the front light"), ui.font(30, true))
     local tx, ty2 = W - M - 110, y + 192 + 18
     S.rrect(tx, ty2, 110, 60, 30, e.light and ui.BLACK or ui.WHITE)
     if not e.light then S.rrect_outline(tx, ty2, 110, 60, 30, 3, ui.BLACK) end
     S.circle(e.light and tx + 80 or tx + 30, ty2 + 30, 22, e.light and ui.WHITE or ui.BLACK)
     self.r_light = { x = 0, y = y + 192, w = W, h = 96 }
     y = y + 300
-    if a then self.del = pill(M, y, W - 2 * M, 90, "Delete this alarm", false, ui.font(30, true)) else self.del = nil end
+    if a then self.del = pill(M, y, W - 2 * M, 90, tr("Delete this alarm"), false, ui.font(30, true)) else self.del = nil end
   end
   function Ed:on_tap(x, y)
     local function bump(h, m)
@@ -595,19 +595,19 @@ edit_alarm = function(a, on_done)
       if hit(c, x, y) then dayset = {}; for _, d in ipairs(c.set) do dayset[d] = true end; self:redraw("text") return end
     end
     if hit(self.r_label, x, y) then
-      ui.edit_text{ title = "Label", text = e.title == "Alarm" and "" or e.title, placeholder = "Alarm", max_len = 40,
-        done_label = "Done", on_done = function(t) e.title = t; ui.redraw_all("full") end }
+      ui.edit_text{ title = tr("Label"), text = e.title == "Alarm" and "" or e.title, placeholder = tr("Alarm"), max_len = 40,
+        done_label = tr("Done"), on_done = function(t) e.title = t; ui.redraw_all("full") end }
       return
     end
     if hit(self.r_snooze, x, y) then
       local opts = {}
-      for _, n in ipairs({ 1, 3, 5, 10, 15, 20, 30 }) do opts[#opts + 1] = { id = n, label = n .. " min" } end
-      ui.choose{ title = "Snooze", options = opts, selected = e.snooze, on_choose = function(v) e.snooze = v; ui.redraw_all("full") end }
+      for _, n in ipairs({ 1, 3, 5, 10, 15, 20, 30 }) do opts[#opts + 1] = { id = n, label = trf("%s min", n) } end
+      ui.choose{ title = tr("Snooze"), options = opts, selected = e.snooze, on_choose = function(v) e.snooze = v; ui.redraw_all("full") end }
       return
     end
     if hit(self.r_light, x, y) then e.light = not e.light; self:redraw("fast") return end
     if hit(self.del, x, y) then
-      ui.confirm{ title = "Delete this alarm?", ok = "Delete", on_ok = function()
+      ui.confirm{ title = tr("Delete this alarm?"), ok = tr("Delete"), on_ok = function()
         gx.alarm.cancel(a.id); close() end }
       return
     end
@@ -633,7 +633,7 @@ local function timer_start(secs)
   t.ends = now() + secs
   t.paused = nil
   if t.alarm then gx.alarm.cancel(t.alarm) end
-  t.alarm = gx.alarm.set{ time = t.ends, title = "Timer", body = (t.label and t.label ~= "" and t.label or (dur(secs) .. " timer")) .. " is done",
+  t.alarm = gx.alarm.set{ time = t.ends, title = tr("Timer"), body = trf("%s is done", (t.label and t.label ~= "" and t.label or (trf("%s timer", dur(secs))))),
                           snooze = 1, light = true, action = "app:org.glyphex.clock timer" }
   save()
 end
@@ -674,39 +674,39 @@ function TimerView:draw_self()
   if left then
     local at = gx.time.localtime(t.ends or (now() + left))
     local s, ap = hm(at.hour, at.min)
-    center(t.paused and "Paused" or ("Rings at " .. s .. (ap and (" " .. ap) or "") .. " · even if you close the app or the reader sleeps"),
+    center(t.paused and tr("Paused") or (trf("Rings at %s%s · even if you close the app or the reader sleeps", s, (ap and (" " .. ap) or ""))),
            y, ui.font(24), ui.DARK, M, W - 2 * M)
     y = y + 80
     local bw = (W - 2 * M - 2 * 24) // 3
-    self.btn.pause = pill(M, y, bw, 110, t.paused and "Resume" or "Pause", true, ui.font(32, true))
-    self.btn.plus = pill(M + bw + 24, y, bw, 110, "+1 min", false, ui.font(32, true))
-    self.btn.cancel = pill(M + 2 * (bw + 24), y, bw, 110, "Cancel", false, ui.font(32, true))
+    self.btn.pause = pill(M, y, bw, 110, t.paused and tr("Resume") or tr("Pause"), true, ui.font(32, true))
+    self.btn.plus = pill(M + bw + 24, y, bw, 110, tr("+1 min"), false, ui.font(32, true))
+    self.btn.cancel = pill(M + 2 * (bw + 24), y, bw, 110, tr("Cancel"), false, ui.font(32, true))
     return
   end
   -- setting the time
   local bw = (W - 2 * M - 3 * 16) // 4
-  local adj = { { "−1 min", -60 }, { "−10 s", -10 }, { "+10 s", 10 }, { "+1 min", 60 } }
+  local adj = { { tr("−1 min"), -60 }, { "−10 s", -10 }, { "+10 s", 10 }, { tr("+1 min"), 60 } }
   self.btn.adj = {}
   for i, a in ipairs(adj) do
     self.btn.adj[i] = pill(M + (i - 1) * (bw + 16), y, bw, 80, a[1], false, ui.font(26, true))
     self.btn.adj[i].d = a[2]
   end
   y = y + 120
-  S.text(M, y, "QUICK", ui.font(24, true), ui.DARK)
+  S.text(M, y, tr("QUICK"), ui.font(24, true), ui.DARK)
   y = y + 44
   local cols = 5
   local cw = (W - 2 * M - (cols - 1) * 16) // cols
   self.btn.presets = {}
   for i, p in ipairs(PRESETS) do
     local r, c = (i - 1) // cols, (i - 1) % cols
-    local label = p < 3600 and (p // 60 .. " min") or (p % 3600 == 0 and (p // 3600 .. " h") or string.format("%d:%02d h", p // 3600, p % 3600 // 60))
+    local label = p < 3600 and (trf("%s min", p // 60)) or (p % 3600 == 0 and (p // 3600 .. " h") or string.format("%d:%02d h", p // 3600, p % 3600 // 60))
     self.btn.presets[i] = pill(M + c * (cw + 16), y + r * 96, cw, 80, label, st.timer.set == p, ui.font(26, true))
     self.btn.presets[i].secs = p
   end
   y = y + 2 * 96 + 20
-  self.btn.label = pill(M, y, W - 2 * M, 80, "Name: " .. ((t.label and t.label ~= "") and t.label or "none (tap to name it)"), false, ui.font(26))
+  self.btn.label = pill(M, y, W - 2 * M, 80, trf("Name: %s", ((t.label and t.label ~= "") and t.label or tr("none (tap to name it)"))), false, ui.font(26))
   y = y + 110
-  self.btn.start = pill(M, y, W - 2 * M, 120, "Start", true, ui.font(40, true), t.set <= 0)
+  self.btn.start = pill(M, y, W - 2 * M, 120, tr("Start"), true, ui.font(40, true), t.set <= 0)
 end
 
 function TimerView:on_tap(x, y)
@@ -739,8 +739,8 @@ function TimerView:on_tap(x, y)
     if hit(r, x, y) then t.set = r.secs; save(); self:redraw("text") return end
   end
   if hit(b.label, x, y) then
-    ui.edit_text{ title = "Name this timer", text = t.label or "", placeholder = "Tea, laundry, nap…", max_len = 40,
-      done_label = "Done", allow_empty = true, on_done = function(s) t.label = s; save(); ui.redraw_all("full") end }
+    ui.edit_text{ title = tr("Name this timer"), text = t.label or "", placeholder = tr("Tea, laundry, nap…"), max_len = 40,
+      done_label = tr("Done"), allow_empty = true, on_done = function(s) t.label = s; save(); ui.redraw_all("full") end }
     return
   end
   if hit(b.start, x, y) and t.set > 0 then timer_start(t.set); self:redraw("text") return end
@@ -788,7 +788,7 @@ function SwView:draw_digits(kind)
   S.text((W - f:width(s)) // 2, y + 20, s, f)
   if st.sw.running and #st.sw.laps > 0 then
     local lap = sw_elapsed() - st.sw.laps[#st.sw.laps]
-    center("Lap " .. (#st.sw.laps + 1) .. "  " .. ms_text(lap), y + 220, ui.font(28), ui.DARK)
+    center(trf("Lap %s  %s", (#st.sw.laps + 1), ms_text(lap)), y + 220, ui.font(28), ui.DARK)
   end
   if kind then ui.request_refresh(kind) end
 end
@@ -799,13 +799,13 @@ function SwView:draw_self()
   local s = st.sw
   local y = self.y + 360
   local bw = (W - 2 * M - 24) // 2
-  self.b1 = pill(M, y, bw, 120, s.running and "Stop" or ((s.base or 0) > 0 and "Continue" or "Start"), true, ui.font(36, true))
-  self.b2 = pill(M + bw + 24, y, bw, 120, s.running and "Lap" or "Reset", false, ui.font(36, true), not s.running and (s.base or 0) == 0)
+  self.b1 = pill(M, y, bw, 120, s.running and tr("Stop") or ((s.base or 0) > 0 and tr("Continue") or tr("Start")), true, ui.font(36, true))
+  self.b2 = pill(M + bw + 24, y, bw, 120, s.running and tr("Lap") or tr("Reset"), false, ui.font(36, true), not s.running and (s.base or 0) == 0)
   y = y + 160
   -- laps, newest first
   local laps = s.laps
   if #laps == 0 then
-    S.text_wrap(M, y + 10, "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps.",
+    S.text_wrap(M, y + 10, tr("Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."),
                 ui.font(26), W - 2 * M, 3, 4, ui.DARK)
     return
   end
@@ -816,9 +816,9 @@ function SwView:draw_self()
     if times[i] < times[best] then best = i end
     if times[i] > times[worst] then worst = i end
   end
-  S.text(M, y, "LAP", ui.font(24, true), ui.DARK)
-  S.text(W // 2 - 60, y, "LAP TIME", ui.font(24, true), ui.DARK)
-  S.text(W - M - ui.font(24, true):width("TOTAL"), y, "TOTAL", ui.font(24, true), ui.DARK)
+  S.text(M, y, tr("LAP"), ui.font(24, true), ui.DARK)
+  S.text(W // 2 - 60, y, tr("LAP TIME"), ui.font(24, true), ui.DARK)
+  S.text(W - M - ui.font(24, true):width("TOTAL"), y, tr("TOTAL"), ui.font(24, true), ui.DARK)
   S.fill(M, y + 40, W - 2 * M, 3, ui.BLACK)
   y = y + 50
   local rows = math.max(1, (self.y + self.h - y - 20) // 64)
@@ -826,9 +826,9 @@ function SwView:draw_self()
     local i = #laps - k
     if i < 1 then break end
     local ry = y + k * 64
-    local mark = (#laps > 1 and i == best) and " fastest" or ((#laps > 1 and i == worst) and " slowest" or "")
+    local mark = (#laps > 1 and i == best) and tr(" fastest") or ((#laps > 1 and i == worst) and tr(" slowest") or "")
     local f = ui.font(30, mark ~= "")
-    S.text(M, ry + 12, "Lap " .. i, f)
+    S.text(M, ry + 12, trf("Lap %s", i), f)
     S.text(W // 2 - 60, ry + 12, ms_text(times[i], true), f)
     if mark ~= "" then S.text(W // 2 + 140, ry + 16, mark, ui.font(22), ui.DARK) end
     local tt = ms_text(laps[i], true)
@@ -865,7 +865,7 @@ local function lectern_setting(k)
 end
 local function set_lectern(k, v)
   local ok = gx.settings.set("pkg." .. LECTERN .. "." .. k, v)
-  if not ok then ui.toast("Lectern did not accept this setting", 2500) end
+  if not ok then ui.toast(tr("Lectern did not accept this setting"), 2500) end
   return ok
 end
 
@@ -884,9 +884,9 @@ local function history()
   return out
 end
 
-local OUTCOME = { done = "time was up", stopped = "stopped", sleep = "the reader slept", closed = "book closed" }
-local STYLES = { { "cat", "Sleepy cat" }, { "moon", "Moon and stars" }, { "tea", "Cup of tea" }, { "worm", "Bookworm" },
-                 { "sun", "Sunny day" }, { "plain", "Plain clock" } }
+local OUTCOME = { done = tr("time was up"), stopped = "stopped", sleep = tr("the reader slept"), closed = tr("book closed") }
+local STYLES = { { "cat", tr("Sleepy cat") }, { "moon", tr("Moon and stars") }, { "tea", tr("Cup of tea") }, { "worm", tr("Bookworm") },
+                 { "sun", tr("Sunny day") }, { "plain", tr("Plain clock") } }
 
 local ReadView = ui.class(ui.View)
 function ReadView:init() ui.View.init(self); self.page = 1 end
@@ -896,7 +896,7 @@ function ReadView:draw_self()
   local h = history()
   self.hist = h
   local y = self.y + 24
-  S.text(M, y, "Lectern's reading timer", ui.font(34, true))
+  S.text(M, y, tr("Lectern's reading timer"), ui.font(34, true))
   y = y + 60
   -- the last 7 days in four tiles
   local week = now() - 7 * 86400
@@ -908,10 +908,10 @@ function ReadView:draw_self()
     end
   end
   local tiles = {
-    { tostring(n), n == 1 and "timer this week" or "timers this week" },
-    { secs >= 3600 and string.format("%d h %02d", secs // 3600, secs % 3600 // 60) or ((secs // 60) .. " min"), "read with a timer" },
-    { n > 0 and ((secs // n // 60) .. " min") or "–", "average sitting" },
-    { n > 0 and (math.floor(done / n * 100 + 0.5) .. " %") or "–", "read until the end" },
+    { tostring(n), n == 1 and tr("timer this week") or tr("timers this week") },
+    { secs >= 3600 and string.format("%d h %02d", secs // 3600, secs % 3600 // 60) or (trf("%s min", (secs // 60))), tr("read with a timer") },
+    { n > 0 and (trf("%s min", (secs // n // 60))) or "–", tr("average sitting") },
+    { n > 0 and (math.floor(done / n * 100 + 0.5) .. " %") or "–", tr("read until the end") },
   }
   local tw, th = (W - 2 * M - 24) // 2, 130
   for i, t in ipairs(tiles) do
@@ -923,13 +923,13 @@ function ReadView:draw_self()
   end
   y = y + 2 * (th + 20) + 10
   -- settings (Lectern's own)
-  S.text(M, y, "TIMER SETTINGS", ui.font(24, true), ui.DARK)
+  S.text(M, y, tr("TIMER SETTINGS"), ui.font(24, true), ui.DARK)
   S.fill(M, y + 40, W - 2 * M, 3, ui.BLACK)
   y = y + 44
   self.set_rows = {}
   local minutes = lectern_setting("timer_minutes")
   if minutes == nil then
-    S.text_wrap(M, y + 20, "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed.",
+    S.text_wrap(M, y + 20, tr("Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."),
                 ui.font(26), W - 2 * M, 3, 4, ui.DARK)
     y = y + 120
   else
@@ -937,10 +937,10 @@ function ReadView:draw_self()
     local sname = style
     for _, s in ipairs(STYLES) do if s[1] == style then sname = s[2] end end
     local rows = {
-      { "Usual length", tostring(minutes) .. " min", "minutes" },
-      { "Picture when the time is up", sname, "style" },
-      { "Message", (lectern_setting("timer_message") or "") ~= "" and lectern_setting("timer_message") or "Time for a break!", "message" },
-      { "Finish the page first", lectern_setting("timer_finish_page") and "On" or "Off", "finish" },
+      { tr("Usual length"), trf("%s min", tostring(minutes)), "minutes" },
+      { tr("Picture when the time is up"), sname, "style" },
+      { tr("Message"), (lectern_setting("timer_message") or "") ~= "" and lectern_setting("timer_message") or tr("Time for a break!"), "message" },
+      { tr("Finish the page first"), lectern_setting("timer_finish_page") and tr("On") or tr("Off"), "finish" },
     }
     for i, r in ipairs(rows) do
       local ry = y + (i - 1) * 84
@@ -954,8 +954,8 @@ function ReadView:draw_self()
     y = y + #rows * 84 + 16
   end
   -- history
-  S.text(M, y, "HISTORY", ui.font(24, true), ui.DARK)
-  self.clear = #h > 0 and pill(W - M - 180, y - 8, 180, 56, "Clear", false, ui.font(24, true)) or nil
+  S.text(M, y, tr("HISTORY"), ui.font(24, true), ui.DARK)
+  self.clear = #h > 0 and pill(W - M - 180, y - 8, 180, 56, tr("Clear"), false, ui.font(24, true)) or nil
   S.fill(M, y + 52, W - 2 * M, 3, ui.BLACK)
   y = y + 58
   local RH = 96
@@ -964,7 +964,7 @@ function ReadView:draw_self()
   self.page = math.min(self.page, pages)
   self.pages = pages
   if #h == 0 then
-    S.text_wrap(M, y + 20, "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here.",
+    S.text_wrap(M, y + 20, tr("When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."),
                 ui.font(26), W - 2 * M, 3, 4, ui.DARK)
     return
   end
@@ -975,16 +975,16 @@ function ReadView:draw_self()
     local lt = gx.time.localtime(e.start)
     local s, ap = hm(lt.hour, lt.min)
     local when = string.format("%s %d %s, %s%s", DAY_SHORT[lt.wday], lt.day, MONTH[lt.month]:sub(1, 3), s, ap and (" " .. ap) or "")
-    S.text_ellipsis(M, ry + 10, e.title ~= "" and e.title or "A book", ui.font(28, true), W - 2 * M - 260)
+    S.text_ellipsis(M, ry + 10, e.title ~= "" and e.title or tr("A book"), ui.font(28, true), W - 2 * M - 260)
     local rt = when
     S.text(W - M - ui.font(22):width(rt), ry + 14, rt, ui.font(22), ui.DARK)
-    local sub = string.format("%d min planned · read %d min%s · %s", e.planned, (e.secs + 30) // 60,
-                              e.pages > 0 and (" · " .. e.pages .. (e.pages == 1 and " page" or " pages")) or "",
+    local sub = trf("%d min planned · read %d min%s · %s", e.planned, (e.secs + 30) // 60,
+                              e.pages > 0 and (" · " .. trn("%s page", "%s pages", e.pages)) or "",
                               OUTCOME[e.outcome] or e.outcome)
     S.text_ellipsis(M, ry + 52, sub, ui.font(22), W - 2 * M, ui.DARK)
     S.fill(M, ry + RH - 1, W - 2 * M, 1, ui.LIGHT)
   end
-  if pages > 1 then center(string.format("‹  %d / %d  ›   (swipe)", self.page, pages), self.y + self.h - 56, ui.font(24), ui.DARK) end
+  if pages > 1 then center(trf("‹  %d / %d  ›   (swipe)", self.page, pages), self.y + self.h - 56, ui.font(24), ui.DARK) end
 end
 
 function ReadView:on_swipe(d)
@@ -995,25 +995,25 @@ end
 
 function ReadView:on_tap(x, y)
   if hit(self.clear, x, y) then
-    ui.confirm{ title = "Clear the timer history?", text = "Your reading statistics in the home screen are not touched.",
-      ok = "Clear", on_ok = function() gx.fs.remove(HISTORY); self.page = 1; self:redraw("text") end }
+    ui.confirm{ title = tr("Clear the timer history?"), text = tr("Your reading statistics in the home screen are not touched."),
+      ok = tr("Clear"), on_ok = function() gx.fs.remove(HISTORY); self.page = 1; self:redraw("text") end }
     return
   end
   for _, r in ipairs(self.set_rows or {}) do
     if hit(r, x, y) then
       if r.id == "minutes" then
         local opts = {}
-        for _, m in ipairs({ 5, 10, 15, 20, 25, 30, 40, 45, 60, 75, 90, 120 }) do opts[#opts + 1] = { id = m, label = m .. " minutes" } end
-        ui.choose{ title = "Usual length", options = opts, selected = lectern_setting("timer_minutes"),
+        for _, m in ipairs({ 5, 10, 15, 20, 25, 30, 40, 45, 60, 75, 90, 120 }) do opts[#opts + 1] = { id = m, label = trf("%s minutes", m) } end
+        ui.choose{ title = tr("Usual length"), options = opts, selected = lectern_setting("timer_minutes"),
                    on_choose = function(v) set_lectern("timer_minutes", v); ui.redraw_all("full") end }
       elseif r.id == "style" then
         local opts = {}
         for _, s in ipairs(STYLES) do opts[#opts + 1] = { id = s[1], label = s[2] } end
-        ui.choose{ title = "Picture", options = opts, selected = lectern_setting("timer_style"),
+        ui.choose{ title = tr("Picture"), options = opts, selected = lectern_setting("timer_style"),
                    on_choose = function(v) set_lectern("timer_style", v); ui.redraw_all("full") end }
       elseif r.id == "message" then
-        ui.edit_text{ title = "Message when the time is up", text = lectern_setting("timer_message") or "", max_len = 80,
-          placeholder = "Time for a break!", allow_empty = true, done_label = "Save",
+        ui.edit_text{ title = tr("Message when the time is up"), text = lectern_setting("timer_message") or "", max_len = 80,
+          placeholder = tr("Time for a break!"), allow_empty = true, done_label = tr("Save"),
           on_done = function(t) set_lectern("timer_message", t); ui.redraw_all("full") end }
       elseif r.id == "finish" then
         set_lectern("timer_finish_page", not lectern_setting("timer_finish_page"))

@@ -34,17 +34,17 @@ end
 
 local function speed(n)
   if not n or n <= 0 then return nil end
-  if n >= 1048576 then return string.format("%.1f MB/s", n / 1048576) end
-  return string.format("%d KB/s", math.max(1, n // 1024))
+  if n >= 1048576 then return trf("%.1f MB/s", n / 1048576) end
+  return trf("%d KB/s", math.max(1, n // 1024))
 end
 
 local function eta(j)
   if not j.rate or j.rate <= 0 or not j.size or j.size <= 0 then return nil end
   local s = (j.size - j.done) // j.rate
-  if s < 60 then return s .. " s left" end
-  if s < 3600 then return (s // 60) .. " min left" end
-  if s < 86400 * 2 then return string.format("%d h %02d left", s // 3600, (s % 3600) // 60) end
-  return (s // 86400) .. " days left"
+  if s < 60 then return trf("%s s left", s) end
+  if s < 3600 then return trf("%s min left", (s // 60)) end
+  if s < 86400 * 2 then return trf("%d h %02d left", s // 3600, (s % 3600) // 60) end
+  return trf("%s days left", (s // 86400))
 end
 
 local function fraction(j)
@@ -55,28 +55,28 @@ end
 local function status_line(j)
   local st = j.state
   if st == "done" then
-    local where = j.path:find("^/home/reader/Books") and "in your library" or ("in " .. (j.path:match("^/home/reader/(.-)/[^/]*$") or "Downloads"))
-    return "Done  ·  " .. size(j.size) .. "  ·  " .. where
+    local where = j.path:find("^/home/reader/Books") and tr("in your library") or (trf("in %s", (j.path:match("^/home/reader/(.-)/[^/]*$") or tr("Downloads"))))
+    return trf("Done  ·  %s  ·  %s", size(j.size), where)
   end
-  if st == "error" then return "Failed: " .. (j.err or "?") end
+  if st == "error" then return trf("Failed: %s", (j.err or "?")) end
   if st == "paused" then
-    return "Paused" .. (j.size and j.size > 0 and string.format("  ·  %d%%  ·  %s of %s", math.floor(fraction(j) * 100), size(j.done), size(j.size)) or "")
+    return trf("Paused%s", (j.size and j.size > 0 and trf("  ·  %d%%  ·  %s of %s", math.floor(fraction(j) * 100), size(j.done), size(j.size)) or ""))
   end
-  if st == "queued" then return j.err and ("Waiting: " .. j.err) or "Waiting to start" end
-  if st == "connecting" then return "Connecting…" end
+  if st == "queued" then return j.err and (trf("Waiting: %s", j.err)) or tr("Waiting to start") end
+  if st == "connecting" then return tr("Connecting…") end
   if st == "metadata" then
-    return "Getting the file list from peers…" .. ((j.peers or 0) > 0 and ("  ·  " .. j.peers .. " peers") or "")
+    return trf("Getting the file list from peers…%s", ((j.peers or 0) > 0 and (trf("  ·  %s peers", j.peers)) or ""))
   end
-  if st == "checking" then return "Checking the data on the card…" end
+  if st == "checking" then return tr("Checking the data on the card…") end
   local parts = {}
   if j.size and j.size > 0 then
     parts[#parts + 1] = string.format("%d%%", math.floor(fraction(j) * 100))
-    parts[#parts + 1] = size(j.done) .. " of " .. size(j.size)
+    parts[#parts + 1] = trf("%s of %s", size(j.done), size(j.size))
   else parts[#parts + 1] = size(j.done) end
   parts[#parts + 1] = speed(j.rate)
   parts[#parts + 1] = eta(j)
   if j.kind == "torrent" then
-    parts[#parts + 1] = (j.peers or 0) .. " peers" .. ((j.seeds or 0) > 0 and (" (" .. j.seeds .. " seeds)") or "")
+    parts[#parts + 1] = trf("%s peers%s", (j.peers or 0), ((j.seeds or 0) > 0 and (trf(" (%s seeds)", j.seeds)) or ""))
   end
   local out = {}
   for _, p in ipairs(parts) do if p then out[#out + 1] = p end end
@@ -93,7 +93,7 @@ end
 
 local show_job, open_settings, add_dialog, refresh
 
-local function toast_err(err) ui.toast(err or "That did not work", 3500) end
+local function toast_err(err) ui.toast(err or tr("That did not work"), 3500) end
 
 -- Magnet links with dozens of trackers can be longer than the engine keeps
 -- (1500 bytes): drop trackers from the end until it fits (the DHT finds peers).
@@ -119,11 +119,11 @@ local function add_link(link)
   link = fit_magnet(link)
   if link:match("^/") and link:lower():match("%.torrent$") then
     local id, err = dl.add_torrent(link)
-    if id then ui.toast("Torrent added") else toast_err(err) end
+    if id then ui.toast(tr("Torrent added")) else toast_err(err) end
   else
     if not link:match("^%a[%w+.-]*:") then link = "https://" .. link end
     local id, err = dl.add(link)
-    if id then ui.toast(link:match("^magnet:") and "Magnet link added: finding peers" or "Download added")
+    if id then ui.toast(link:match("^magnet:") and tr("Magnet link added: finding peers") or tr("Download added"))
     else toast_err(err) end
   end
   refresh(true)
@@ -133,23 +133,23 @@ local function job_menu(j, anchor)
   local items = {}
   if j.state ~= "done" then
     if j.paused or j.state == "paused" or j.state == "error" then
-      items[#items + 1] = { label = j.state == "error" and "Try again" or "Resume", fn = function() dl.resume(j.id); refresh(true) end }
+      items[#items + 1] = { label = j.state == "error" and tr("Try again") or tr("Resume"), fn = function() dl.resume(j.id); refresh(true) end }
     else
-      items[#items + 1] = { label = "Pause", fn = function() dl.pause(j.id); refresh(true) end }
+      items[#items + 1] = { label = tr("Pause"), fn = function() dl.pause(j.id); refresh(true) end }
     end
   else
-    items[#items + 1] = { label = "Open", fn = function()
+    items[#items + 1] = { label = tr("Open"), fn = function()
       local ok, err = gx.files.open(j.path)
       if not ok then toast_err(err) end
     end }
-    items[#items + 1] = { label = "Show in Files", fn = function()
+    items[#items + 1] = { label = tr("Show in Files"), fn = function()
       gx.packages.launch(gx.files.manager(), j.path)
     end }
   end
-  items[#items + 1] = { label = "Details", fn = function() show_job(j.id) end }
-  items[#items + 1] = { label = "Remove from the list", fn = function() dl.remove(j.id, false); refresh(true) end }
-  items[#items + 1] = { label = "Remove and delete the files", danger = true, fn = function()
-    ui.confirm{ title = "Delete the files?", text = j.name .. "\n\nThe downloaded data is deleted from the card.", ok = "Delete",
+  items[#items + 1] = { label = tr("Details"), fn = function() show_job(j.id) end }
+  items[#items + 1] = { label = tr("Remove from the list"), fn = function() dl.remove(j.id, false); refresh(true) end }
+  items[#items + 1] = { label = tr("Remove and delete the files"), danger = true, fn = function()
+    ui.confirm{ title = tr("Delete the files?"), text = trf("%s\n\nThe downloaded data is deleted from the card.", j.name), ok = tr("Delete"),
       danger = true, on_ok = function() dl.remove(j.id, true); refresh(true) end }
   end }
   ui.menu{ title = j.name, anchor = anchor, items = items }
@@ -197,9 +197,9 @@ function Summary:draw_self()
   local st = dl.stats()
   local f = ui.font(24)
   local t
-  if st.total == 0 then t = "Nothing downloading"
+  if st.total == 0 then t = tr("Nothing downloading")
   else
-    t = (st.active > 0 and (st.active .. " active") or "Nothing active") .. "  ·  " .. st.total .. " in the list"
+    t = trf("%s  ·  %s in the list", (st.active > 0 and (trf("%s active", st.active)) or tr("Nothing active")), st.total)
     local sp = speed(st.rate)
     if sp then t = t .. "  ·  " .. sp end
   end
@@ -209,7 +209,7 @@ function Summary:draw_self()
   local x = W - M
   self.chips = {}
   for i = 3, 1, -1 do
-    local c = ({ { "all", "All" }, { "active", "Active" }, { "done", "Finished" } })[i]
+    local c = ({ { "all", tr("All") }, { "active", tr("Active") }, { "done", tr("Finished") } })[i]
     local cw = fb:width(c[2]) + 36
     x = x - cw
     if filter == c[1] then S.rrect(x, self.y + 8, cw, 46, 23, ui.BLACK) else S.rrect_outline(x, self.y + 8, cw, 46, 23, 2, ui.BLACK) end
@@ -229,9 +229,7 @@ local Empty = ui.class(ui.View)
 function Empty:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local f = ui.font(28)
-  S.text_wrap(M + 20, self.y + 120, "Tap + to download a file from a link, a magnet link or a .torrent file.\n\n" ..
-    "Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n\n" ..
-    "Torrents here only download: nothing is uploaded or shared back.", f, W - 2 * M - 40, 12, 6, ui.DARK)
+  S.text_wrap(M + 20, self.y + 120, tr("Tap + to download a file from a link, a magnet link or a .torrent file.\n\nDownloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n\nTorrents here only download: nothing is uploaded or shared back."), f, W - 2 * M - 40, 12, 6, ui.DARK)
 end
 
 local last_sig
@@ -270,17 +268,17 @@ function add_dialog(anchor)
   local items = {}
   local link = copied_link()
   if link then
-    items[#items + 1] = { label = "The copied link", sub = #link > 60 and (link:sub(1, 57) .. "…") or link,
+    items[#items + 1] = { label = tr("The copied link"), sub = #link > 60 and (link:sub(1, 57) .. "…") or link,
                           bold = true, fn = function() add_link(link) end }
   end
-  items[#items + 1] = { label = "A link or magnet link…", sub = "http://, https:// or magnet: (Paste puts in a copied one)", fn = function()
-      ui.ask_text{ title = "Download a link", placeholder = "https://… or magnet:?xt=…", done_label = "Download",
+  items[#items + 1] = { label = tr("A link or magnet link…"), sub = "http://, https:// or magnet: (Paste puts in a copied one)", fn = function()
+      ui.ask_text{ title = tr("Download a link"), placeholder = "https://… or magnet:?xt=…", done_label = tr("Download"),
         allow_empty = false, max_len = 16000, on_done = add_link }
     end }
-  items[#items + 1] = { label = "A .torrent file…", sub = "From your Downloads or anywhere on the card", fn = function()
-      gx.files.pick{ title = "Choose a torrent", types = "torrent", multiple = true, dir = "/home/reader/Downloads" }
+  items[#items + 1] = { label = tr("A .torrent file…"), sub = tr("From your Downloads or anywhere on the card"), fn = function()
+      gx.files.pick{ title = tr("Choose a torrent"), types = "torrent", multiple = true, dir = "/home/reader/Downloads" }
     end }
-  ui.menu{ anchor = anchor, title = "Add a download", w = 760, items = items }
+  ui.menu{ anchor = anchor, title = tr("Add a download"), w = 760, items = items }
 end
 
 -- ---------------------------------------------------------------- details
@@ -315,16 +313,16 @@ function show_job(id)
     S.text_ellipsis(M, y, status_line(j), fb, W - 2 * M)
     y = y + 44
     local rows = {}
-    rows[#rows + 1] = { "Size", j.size and j.size > 0 and size(j.size) or "not known yet" }
-    if j.state ~= "done" then rows[#rows + 1] = { "Downloaded", size(j.done) } end
-    rows[#rows + 1] = { "Saved to", (j.path ~= "" and j.path or j.dir):gsub("^/home/reader/", "") }
-    if j.kind == "http" then rows[#rows + 1] = { "From", j.url } end
+    rows[#rows + 1] = { tr("Size"), j.size and j.size > 0 and size(j.size) or tr("not known yet") }
+    if j.state ~= "done" then rows[#rows + 1] = { tr("Downloaded"), size(j.done) } end
+    rows[#rows + 1] = { tr("Saved to"), (j.path ~= "" and j.path or j.dir):gsub("^/home/reader/", "") }
+    if j.kind == "http" then rows[#rows + 1] = { tr("From"), j.url } end
     if j.kind == "torrent" then
       local info = dl.info(id) or {}
-      if info.pieces then rows[#rows + 1] = { "Pieces", string.format("%d of %d  (%s each)", info.have_pieces, info.pieces, size(info.piece_size)) } end
-      rows[#rows + 1] = { "Peers", string.format("%d connected  ·  %d known  ·  DHT %d nodes", info.connections or 0, info.known_peers or 0, info.dht_nodes or 0) }
-      if info.private then rows[#rows + 1] = { "Private", "trackers only (no DHT or peer exchange)" } end
-      rows[#rows + 1] = { "Hash", info.hash or "" }
+      if info.pieces then rows[#rows + 1] = { tr("Pieces"), trf("%d of %d  (%s each)", info.have_pieces, info.pieces, size(info.piece_size)) } end
+      rows[#rows + 1] = { tr("Peers"), trf("%d connected  ·  %d known  ·  DHT %d nodes", info.connections or 0, info.known_peers or 0, info.dht_nodes or 0) }
+      if info.private then rows[#rows + 1] = { tr("Private"), tr("trackers only (no DHT or peer exchange)") } end
+      rows[#rows + 1] = { tr("Hash"), info.hash or "" }
     end
     for _, r in ipairs(rows) do
       S.text(M, y, r[1], f, ui.DARK)
@@ -336,7 +334,7 @@ function show_job(id)
       y = y + 10
       self.tabs_y = y
       local tw = (W - 2 * M) // 3
-      for i, t in ipairs({ { "files", "Files" }, { "peers", "Peers" }, { "trackers", "Trackers" } }) do
+      for i, t in ipairs({ { "files", tr("Files") }, { "peers", tr("Peers") }, { "trackers", tr("Trackers") } }) do
         local x = M + (i - 1) * tw
         if tab == t[1] then S.rrect(x + 4, y, tw - 8, 60, 30, ui.BLACK) else S.rrect_outline(x + 4, y, tw - 8, 60, 30, 2, ui.BLACK) end
         local ft = ui.font(24, true)
@@ -364,22 +362,22 @@ function show_job(id)
             pager:set_items(tab_items()); pager:redraw("text")
           end }
       end
-      if #items == 0 then items[1] = { title = "The file list comes from the peers first…", gray = ui.DARK } end
+      if #items == 0 then items[1] = { title = tr("The file list comes from the peers first…"), gray = ui.DARK } end
     elseif tab == "peers" then
       for _, p in ipairs(dl.peers(id)) do
-        items[#items + 1] = { title = p.client .. (p.seed and "  (seed)" or ""),
-          sub = string.format("%s  ·  has %d%%  ·  %s received%s", p.ip, math.floor(p.progress * 100), size(p.got), p.choked and "  ·  waiting for its turn" or ""),
+        items[#items + 1] = { title = p.client .. (p.seed and tr("  (seed)") or ""),
+          sub = trf("%s  ·  has %d%%  ·  %s received%s", p.ip, math.floor(p.progress * 100), size(p.got), p.choked and tr("  ·  waiting for its turn") or ""),
           right = speed(p.rate) }
       end
-      if #items == 0 then items[1] = { title = "No peer connected right now", gray = ui.DARK } end
+      if #items == 0 then items[1] = { title = tr("No peer connected right now"), gray = ui.DARK } end
     elseif tab == "trackers" then
       for _, t in ipairs(dl.trackers(id)) do
         local sub = t.status
-        if t.seeds and t.seeds >= 0 then sub = sub .. string.format("  ·  %d seeds, %d peers", t.seeds, math.max(0, t.leechers)) end
-        if t.next and t.next > 0 then sub = sub .. "  ·  again in " .. (t.next >= 60 and (t.next // 60 .. " min") or (t.next .. " s")) end
+        if t.seeds and t.seeds >= 0 then sub = sub .. trf("  ·  %d seeds, %d peers", t.seeds, math.max(0, t.leechers)) end
+        if t.next and t.next > 0 then sub = trf("%s  ·  again in %s", sub, (t.next >= 60 and (trf("%s min", t.next // 60)) or (t.next .. " s"))) end
         items[#items + 1] = { title = t.url, sub = sub }
       end
-      if #items == 0 then items[1] = { title = "No trackers: peers come from the DHT and other peers", gray = ui.DARK } end
+      if #items == 0 then items[1] = { title = tr("No trackers: peers come from the DHT and other peers"), gray = ui.DARK } end
     end
     return items
   end
@@ -418,65 +416,61 @@ function open_settings()
   local scr
   local function items()
     local c = dl.config()
-    local limits = { [0] = "No limit", [100] = "100 KB/s", [250] = "250 KB/s", [500] = "500 KB/s", [1000] = "1 MB/s", [2000] = "2 MB/s" }
+    local limits = { [0] = tr("No limit"), [100] = tr("100 KB/s"), [250] = tr("250 KB/s"), [500] = tr("500 KB/s"), [1000] = tr("1 MB/s"), [2000] = tr("2 MB/s") }
     return {
-      { title = "Save downloads in", sub = c.dir:gsub("^/home/reader/", ""), fn = function()
+      { title = tr("Save downloads in"), sub = c.dir:gsub("^/home/reader/", ""), fn = function()
         local opts = {}
-        for _, d in ipairs({ { "/home/reader/Downloads", "Downloads" }, { "/home/reader/Books/Downloads", "Books/Downloads (the library)" },
-                             { "/home/reader", "Home" }, { "/home/reader/Documents", "Documents" } }) do
+        for _, d in ipairs({ { "/home/reader/Downloads", tr("Downloads") }, { "/home/reader/Books/Downloads", tr("Books/Downloads (the library)") },
+                             { "/home/reader", tr("Home") }, { "/home/reader/Documents", tr("Documents") } }) do
           opts[#opts + 1] = { id = d[1], label = d[2] }
         end
-        ui.choose{ title = "Save downloads in", options = opts, selected = c.dir,
+        ui.choose{ title = tr("Save downloads in"), options = opts, selected = c.dir,
           on_choose = function(id) dl.set_config{ dir = id }; scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Put books in the library", sub = "EPUB, PDF, MOBI, comics… go to Books/Downloads", check = c.books_to_library,
+      { title = tr("Put books in the library"), sub = tr("EPUB, PDF, MOBI, comics… go to Books/Downloads"), check = c.books_to_library,
         fn = function() dl.set_config{ books_to_library = not c.books_to_library }; scr:set_items(items()); scr:redraw("text") end },
-      { title = "Notifications", sub = "When a download is done or fails", check = c.notify,
+      { title = tr("Notifications"), sub = tr("When a download is done or fails"), check = c.notify,
         fn = function() dl.set_config{ notify = not c.notify }; scr:set_items(items()); scr:redraw("text") end },
-      { title = "Stay awake while downloading", sub = "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)", check = c.keep_awake,
+      { title = tr("Stay awake while downloading"), sub = tr("The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"), check = c.keep_awake,
         fn = function() dl.set_config{ keep_awake = not c.keep_awake }; scr:set_items(items()); scr:redraw("text") end },
-      { title = "Files at the same time", right = tostring(c.max_http), fn = function()
+      { title = tr("Files at the same time"), right = tostring(c.max_http), fn = function()
         local opts = {}
         for n = 1, 4 do opts[#opts + 1] = { id = n, label = tostring(n) } end
-        ui.choose{ title = "Files at the same time", options = opts, selected = c.max_http,
+        ui.choose{ title = tr("Files at the same time"), options = opts, selected = c.max_http,
           on_choose = function(id) dl.set_config{ max_http = id }; scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Torrent connections", right = tostring(c.max_peers), sub = "More can be faster; Wi-Fi has room for about 12", fn = function()
+      { title = tr("Torrent connections"), right = tostring(c.max_peers), sub = tr("More can be faster; Wi-Fi has room for about 12"), fn = function()
         local opts = {}
-        for _, n in ipairs({ 4, 6, 8, 10, 12 }) do opts[#opts + 1] = { id = n, label = n .. " peers" } end
-        ui.choose{ title = "Torrent connections", options = opts, selected = c.max_peers,
+        for _, n in ipairs({ 4, 6, 8, 10, 12 }) do opts[#opts + 1] = { id = n, label = trf("%s peers", n) } end
+        ui.choose{ title = tr("Torrent connections"), options = opts, selected = c.max_peers,
           on_choose = function(id) dl.set_config{ max_peers = id }; scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Speed limit", right = limits[c.rate_limit_kb] or (c.rate_limit_kb .. " KB/s"), fn = function()
+      { title = tr("Speed limit"), right = limits[c.rate_limit_kb] or (trf("%s KB/s", c.rate_limit_kb)), fn = function()
         local opts = {}
         for _, n in ipairs({ 0, 100, 250, 500, 1000, 2000 }) do opts[#opts + 1] = { id = n, label = limits[n] } end
-        ui.choose{ title = "Speed limit", options = opts, selected = c.rate_limit_kb,
+        ui.choose{ title = tr("Speed limit"), options = opts, selected = c.rate_limit_kb,
           on_choose = function(id) dl.set_config{ rate_limit_kb = id }; scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "DHT", sub = "Find peers without trackers (needed by many magnet links)", check = c.dht,
+      { title = tr("DHT"), sub = tr("Find peers without trackers (needed by many magnet links)"), check = c.dht,
         fn = function() dl.set_config{ dht = not c.dht }; scr:set_items(items()); scr:redraw("text") end },
-      { title = "Peer exchange", sub = "Learn about more peers from the connected ones", check = c.pex,
+      { title = tr("Peer exchange"), sub = tr("Learn about more peers from the connected ones"), check = c.pex,
         fn = function() dl.set_config{ pex = not c.pex }; scr:set_items(items()); scr:redraw("text") end },
-      { title = "Clear finished downloads", sub = "From the list (the files stay)", fn = function()
+      { title = tr("Clear finished downloads"), sub = tr("From the list (the files stay)"), fn = function()
         local n = dl.clear_finished()
-        ui.toast(n .. " removed from the list")
+        ui.toast(trf("%s removed from the list", n))
       end },
-      { title = "About", sub = "Download only: torrents never upload or seed", fn = function()
-        ui.dialog{ title = "Downloads", text = "A download manager and BitTorrent client for GlyphexOS.\n\n" ..
-          "Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT " ..
-          "(read-only) and peer exchange. Every piece is checked against its hash.\n\nTorrents here only download: " ..
-          "nothing is offered to other peers, and when a torrent is complete its connections close.\n\n" ..
-          "Only download what you are allowed to.", buttons = { { label = "OK" } } }
+      { title = tr("About"), sub = tr("Download only: torrents never upload or seed"), fn = function()
+        ui.dialog{ title = tr("Downloads"), text = tr("A download manager and BitTorrent client for GlyphexOS.\n\nLinks: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n\nTorrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n\nOnly download what you are allowed to."), buttons = { { label = tr("OK") } } }
       end },
     }
   end
-  scr = ui.list_screen{ title = "Settings", items = items(), item_h = 116 }
+  scr = ui.list_screen{ title = tr("Settings"), items = items(), item_h = 116 }
 end
 
 -- ---------------------------------------------------------------- home
 
 home = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-home:add(ui.Header{ title = "Downloads", back = false, actions = {
+home:add(ui.Header{ title = tr("Downloads"), back = false, actions = {
   { icon = "plus", fn = function(r) add_dialog(r) end },
   { icon = "settings", fn = function() open_settings() end } } })
 summary = home:add(Summary{ x = 0, y = 112, w = W, h = 64 })

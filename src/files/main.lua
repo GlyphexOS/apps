@@ -25,7 +25,7 @@ local arg = gx.package.arg or ""
 local pick = nil
 if arg:match("^pick") then
   local _, title, types, multi, dir = (arg .. "\t\t\t\t\t"):match("^(pick)\t?([^\t]*)\t([^\t]*)\t([^\t]*)\t([^\t]*)")
-  pick = { title = title ~= "" and title or "Choose a file", types = types or "", multiple = multi == "multiple",
+  pick = { title = title ~= "" and title or tr("Choose a file"), types = types or "", multiple = multi == "multiple",
            dir = dir ~= "" and dir or nil, chosen = {} }
 end
 
@@ -34,7 +34,7 @@ end
 local prefs = { sort = "name", hidden = false, system = false }
 do
   local t = gx.fs.read(CONF)
-  if t then for k, v in t:gmatch("([%w_]+)=([^\n]*)") do prefs[k] = v == "true" and true or v == "false" and false or v end end
+  if t then for k, v in t:gmatch("([%w_]+)=([^\n]*)") do if v == "true" then prefs[k] = true elseif v == "false" then prefs[k] = false else prefs[k] = v end end end
 end
 local function save_prefs()
   local t = {}
@@ -123,17 +123,17 @@ local function remove_tree(path, depth)
       if not ok then return nil, err end
     end
   end
-  if not gx.fs.remove(path) then return nil, "could not delete " .. base(path) end
+  if not gx.fs.remove(path) then return nil, trf("could not delete %s", base(path)) end
   return true
 end
 
 local function copy_tree(from, to, progress, depth)
   depth = depth or 0
   local st = gx.fs.stat(from)
-  if not st then return nil, "missing: " .. base(from) end
+  if not st then return nil, trf("missing: %s", base(from)) end
   if st.dir then
-    if depth > 24 then return nil, "folders nested too deeply" end
-    if to:sub(1, #from + 1) == from .. "/" then return nil, "cannot copy a folder into itself" end
+    if depth > 24 then return nil, tr("folders nested too deeply") end
+    if to:sub(1, #from + 1) == from .. "/" then return nil, tr("cannot copy a folder into itself") end
     gx.fs.mkdir(to)
     for _, e in ipairs(gx.files.list(from) or {}) do
       local ok, err = copy_tree(join(from, e.name), join(to, e.name), progress, depth + 1)
@@ -173,7 +173,7 @@ local screen, header, pager
 local function load_dir()
   local list, err = gx.files.list(cwd)
   entries = {}
-  if not list then ui.toast("Cannot open " .. cwd .. ": " .. tostring(err)) list = {} end
+  if not list then ui.toast(trf("Cannot open %s: %s", cwd, tostring(err))) list = {} end
   for _, e in ipairs(list) do
     local hidden = e.name:sub(1, 1) == "."
     if (prefs.hidden or not hidden) and (not pick or matches_pick(e)) then
@@ -211,8 +211,8 @@ end
 local refresh, open_entry, item_menu, update_header   -- forward
 
 local function place_label(dir)
-  if dir == HOME then return "Home" end
-  if dir == "/" then return "SD card" end
+  if dir == HOME then return tr("Home") end
+  if dir == "/" then return tr("SD card") end
   return base(dir)
 end
 
@@ -223,7 +223,7 @@ function update_header()
     header.subtitle = cwd
     if pick.multiple then
       local n = 0 for _ in pairs(pick.chosen) do n = n + 1 end
-      acts[#acts + 1] = { label = n > 0 and ("Attach " .. n) or "Attach", filled = n > 0, disabled = n == 0, fn = function()
+      acts[#acts + 1] = { label = n > 0 and (trf("Attach %s", n)) or tr("Attach"), filled = n > 0, disabled = n == 0, fn = function()
         local list = {}
         for p in pairs(pick.chosen) do list[#list + 1] = p end
         table.sort(list)
@@ -231,43 +231,43 @@ function update_header()
         gx.exit("files:picked")
       end }
     end
-    acts[#acts + 1] = { label = "Cancel", fn = function() gx.files.picked(nil); gx.exit("files:picked") end }
+    acts[#acts + 1] = { label = tr("Cancel"), fn = function() gx.files.picked(nil); gx.exit("files:picked") end }
   elseif selecting then
     local n = n_selected()
-    header.title = n .. " selected"
+    header.title = trf("%s selected", n)
     header.subtitle = cwd
     acts = {
       { icon = "copy", disabled = n == 0, fn = function()
           clipboard = { mode = "copy", paths = {} }
           for p in pairs(selected) do clipboard.paths[#clipboard.paths + 1] = p end
           selecting, selected = false, {}
-          ui.toast(#clipboard.paths .. " copied: open a folder and tap Paste"); refresh()
+          ui.toast(trf("%s copied: open a folder and tap Paste", #clipboard.paths)); refresh()
         end },
       { icon = "cut", disabled = n == 0, fn = function()
           clipboard = { mode = "move", paths = {} }
           for p in pairs(selected) do clipboard.paths[#clipboard.paths + 1] = p end
           selecting, selected = false, {}
-          ui.toast(#clipboard.paths .. " to move: open a folder and tap Paste"); refresh()
+          ui.toast(trf("%s to move: open a folder and tap Paste", #clipboard.paths)); refresh()
         end },
       { icon = "trash", disabled = n == 0, fn = function()
           local list = {}
           for p in pairs(selected) do list[#list + 1] = p end
-          ui.confirm{ title = "Delete " .. #list .. " item" .. (#list == 1 and "" or "s") .. "?",
-            text = "They are deleted from the SD card. This cannot be undone.", ok = "Delete", on_ok = function()
+          ui.confirm{ title = trf("Delete %s item%s?", #list, (#list == 1 and "" or "s")),
+            text = tr("They are deleted from the SD card. This cannot be undone."), ok = tr("Delete"), on_ok = function()
               local failed = 0
               for _, p in ipairs(list) do if not remove_tree(p) then failed = failed + 1 end books_changed(p) end
               selecting, selected = false, {}
-              ui.toast(failed == 0 and "Deleted" or (failed .. " could not be deleted"))
+              ui.toast(failed == 0 and tr("Deleted") or (trf("%s could not be deleted", failed)))
               refresh()
             end }
         end },
-      { label = "Done", fn = function() selecting, selected = false, {}; refresh() end },
+      { label = tr("Done"), fn = function() selecting, selected = false, {}; refresh() end },
     }
   else
     header.title = place_label(cwd)
     header.subtitle = cwd ~= HOME and cwd or nil
     if clipboard then
-      acts[#acts + 1] = { label = "Paste " .. #clipboard.paths, filled = true, fn = function()
+      acts[#acts + 1] = { label = trf("Paste %s", #clipboard.paths), filled = true, fn = function()
         local cb = clipboard
         local done, err = 0, nil
         for _, p in ipairs(cb.paths) do
@@ -284,41 +284,41 @@ function update_header()
             local st = gx.fs.stat(p)
             local big = st and not st.dir and (st.size or 0) > 4 * 1024 * 1024
             ok, e = copy_tree(p, target, big and function(d, t)
-              ui.toast(string.format("Copying %s: %d%%", name, t > 0 and d * 100 // t or 0), 1500); ui.request_refresh("fast")
+              ui.toast(trf("Copying %s: %d%%", name, t > 0 and d * 100 // t or 0), 1500); ui.request_refresh("fast")
             end or nil)
           end
           if ok then done = done + 1; books_changed(target); books_changed(p) else err = e end
         end
         if cb.mode == "move" then clipboard = nil end
-        ui.toast(err and ("Stopped: " .. tostring(err)) or ((cb.mode == "move" and "Moved " or "Copied ") .. done .. " item" .. (done == 1 and "" or "s")), 3000)
+        ui.toast(err and (trf("Stopped: %s", tostring(err))) or (trf("%s%s item%s", (cb.mode == "move" and tr("Moved ") or tr("Copied ")), done, (done == 1 and "" or "s"))), 3000)
         refresh()
       end }
     end
     acts[#acts + 1] = { icon = "select", fn = function() selecting, selected = true, {}; refresh() end }
     acts[#acts + 1] = { icon = "more", fn = function(r)
       local mitems = {
-        { label = "New folder", fn = function()
-            ui.ask_text{ title = "New folder", placeholder = "Folder name", done_label = "Create", on_done = function(n)
+        { label = tr("New folder"), fn = function()
+            ui.ask_text{ title = tr("New folder"), placeholder = tr("Folder name"), done_label = tr("Create"), on_done = function(n)
               n = n:gsub("[/\\]", " "):gsub("^%s+", ""):gsub("%s+$", "")
               if n == "" then return end
-              if gx.fs.stat(join(cwd, n)) then ui.toast("“" .. n .. "” already exists") return end
-              if gx.fs.mkdir(join(cwd, n)) then refresh() else ui.toast("Could not create the folder") end
+              if gx.fs.stat(join(cwd, n)) then ui.toast(trf("“%s” already exists", n)) return end
+              if gx.fs.mkdir(join(cwd, n)) then refresh() else ui.toast(tr("Could not create the folder")) end
             end }
           end },
-        { label = "Sort by…", sub = ({ name = "Name", date = "Newest first", size = "Largest first", type = "Type" })[prefs.sort], fn = function()
-            ui.choose{ title = "Sort by", selected = prefs.sort, options = {
-              { id = "name", label = "Name" }, { id = "date", label = "Date (newest first)" },
-              { id = "size", label = "Size (largest first)" }, { id = "type", label = "Type" } },
+        { label = tr("Sort by…"), sub = ({ name = tr("Name"), date = tr("Newest first"), size = tr("Largest first"), type = "Type" })[prefs.sort], fn = function()
+            ui.choose{ title = tr("Sort by"), selected = prefs.sort, options = {
+              { id = "name", label = tr("Name") }, { id = "date", label = tr("Date (newest first)") },
+              { id = "size", label = tr("Size (largest first)") }, { id = "type", label = tr("Type") } },
               on_choose = function(id) prefs.sort = id; save_prefs(); refresh() end }
           end },
-        { label = prefs.hidden and "Hide hidden files" or "Show hidden files", fn = function() prefs.hidden = not prefs.hidden; save_prefs(); refresh() end },
-        { label = "Storage", fn = function()
+        { label = prefs.hidden and tr("Hide hidden files") or tr("Show hidden files"), fn = function() prefs.hidden = not prefs.hidden; save_prefs(); refresh() end },
+        { label = tr("Storage"), fn = function()
             local sp = gx.files.space()
-            ui.dialog{ title = "Storage", text = sp and (ui.size_text(sp.free) .. " free of " .. ui.size_text(sp.total)) or "Unknown",
-              buttons = { { label = "Close" } } }
+            ui.dialog{ title = tr("Storage"), text = sp and (trf("%s free of %s", ui.size_text(sp.free), ui.size_text(sp.total))) or tr("Unknown"),
+              buttons = { { label = tr("Close") } } }
           end },
       }
-      if clipboard then table.insert(mitems, 3, { label = "Clear the clipboard", fn = function() clipboard = nil; refresh() end }) end
+      if clipboard then table.insert(mitems, 3, { label = tr("Clear the clipboard"), fn = function() clipboard = nil; refresh() end }) end
       ui.menu{ anchor = r, w = 560, items = mitems }
     end }
   end
@@ -336,7 +336,7 @@ function refresh(keep_page)
 end
 
 local function go(dir)
-  if not gx.fs.stat(dir) then ui.toast("Not found: " .. dir) return end
+  if not gx.fs.stat(dir) then ui.toast(trf("Not found: %s", dir)) return end
   cwd = dir
   selected = {}
   refresh()
@@ -346,11 +346,11 @@ end
 
 local function open_with(e)
   local hs = gx.files.handlers(e.path)
-  if #hs == 0 then ui.toast("No installed app opens this kind of file") return end
+  if #hs == 0 then ui.toast(tr("No installed app opens this kind of file")) return end
   local x = ext_of(e.name)
   local items = {}
   for _, h in ipairs(hs) do
-    items[#items + 1] = { title = h.name, sub = h.default and ("Always opens ." .. x .. " files") or (h.reader and "Reading manager" or "App"),
+    items[#items + 1] = { title = h.name, sub = h.default and (trf("Always opens .%s files", x)) or (h.reader and tr("Reading manager") or tr("App")),
       check = h.default or nil, icon = h.reader and "book" or "file",
       fn = function()
         ui.pop_screen()
@@ -359,15 +359,15 @@ local function open_with(e)
       end,
       long = function()
         gx.files.default(x, h.id)
-        ui.toast(h.name .. " now opens every ." .. x .. " file")
+        ui.toast(trf("%s now opens every .%s file", h.name, x))
         ui.pop_screen()
       end }
   end
   local cur = gx.files.default(x)
-  ui.list_screen{ title = "Open “" .. e.name .. "” with", items = items,
-    actions = cur and { { label = "Forget choice", fn = function() gx.files.default(x, false); ui.pop_screen(); ui.toast("." .. x .. " files open with the default app again") end } } or nil,
-    empty = "No app opens this kind of file." }
-  ui.toast("Hold an app to always open ." .. x .. " files with it", 3500)
+  ui.list_screen{ title = trf("Open “%s” with", e.name), items = items,
+    actions = cur and { { label = tr("Forget choice"), fn = function() gx.files.default(x, false); ui.pop_screen(); ui.toast(trf(".%s files open with the default app again", x)) end } } or nil,
+    empty = tr("No app opens this kind of file.") }
+  ui.toast(trf("Hold an app to always open .%s files with it", x), 3500)
 end
 
 function open_entry(e)
@@ -386,8 +386,8 @@ function open_entry(e)
   end
   local ok, err = gx.files.open(e.path)
   if not ok then
-    ui.dialog{ title = "Cannot open “" .. e.name .. "”", text = tostring(err),
-      buttons = { { label = "Close" }, { label = "Open with…", on_tap = function() open_with(e) end } } }
+    ui.dialog{ title = trf("Cannot open “%s”", e.name), text = tostring(err),
+      buttons = { { label = tr("Close") }, { label = tr("Open with…"), on_tap = function() open_with(e) end } } }
   end
 end
 
@@ -395,30 +395,30 @@ local function details(e)
   local size, files
   if e.dir then size, files = walk_size(e.path, 0) else size, files = e.size or 0, 1 end
   local lines = {
-    "Where: " .. parent(e.path),
-    "Size: " .. ui.size_text(size) .. (e.dir and string.format(" in %d file%s", files, files == 1 and "" or "s") or ""),
-    "Changed: " .. date_text(e.mtime),
+    trf("Where: %s", parent(e.path)),
+    trf("Size: %s%s", ui.size_text(size), (e.dir and trf(" in %d file%s", files, files == 1 and "" or "s") or "")),
+    trf("Changed: %s", date_text(e.mtime)),
   }
   if not e.dir then
     local h = gx.files.handlers(e.path)
     local d = gx.files.default(ext_of(e.name))
-    lines[#lines + 1] = "Type: ." .. ext_of(e.name) .. (d and ("  (always opens with " .. d .. ")") or "")
+    lines[#lines + 1] = trf("Type: .%s%s", ext_of(e.name), (d and (trf("  (always opens with %s)", d)) or ""))
     if #h > 0 then
       local names = {}
       for _, x in ipairs(h) do names[#names + 1] = x.name end
-      lines[#lines + 1] = "Opens with: " .. table.concat(names, ", ")
+      lines[#lines + 1] = trf("Opens with: %s", table.concat(names, ", "))
     end
   end
-  ui.dialog{ title = e.name, text = table.concat(lines, "\n"), buttons = { { label = "Close" } } }
+  ui.dialog{ title = e.name, text = table.concat(lines, "\n"), buttons = { { label = tr("Close") } } }
 end
 
 local function rename(e)
-  ui.ask_text{ title = "Rename", text = e.name, done_label = "Rename", on_done = function(n)
+  ui.ask_text{ title = tr("Rename"), text = e.name, done_label = tr("Rename"), on_done = function(n)
     n = n:gsub("[/\\]", " "):gsub("^%s+", ""):gsub("%s+$", "")
     if n == "" or n == e.name then return end
-    if gx.fs.stat(join(cwd, n)) then ui.toast("“" .. n .. "” already exists") return end
+    if gx.fs.stat(join(cwd, n)) then ui.toast(trf("“%s” already exists", n)) return end
     local ok, err = gx.files.rename(e.path, join(cwd, n))
-    if not ok then ui.toast("Could not rename: " .. tostring(err)) return end
+    if not ok then ui.toast(trf("Could not rename: %s", tostring(err))) return end
     books_changed(e.path)
     refresh(true)
   end }
@@ -427,24 +427,24 @@ end
 function item_menu(e, r)
   local items = {}
   if e.dir then
-    items[#items + 1] = { label = "Open", fn = function() go(e.path) end }
+    items[#items + 1] = { label = tr("Open"), fn = function() go(e.path) end }
   else
-    items[#items + 1] = { label = "Open", bold = true, fn = function() open_entry(e) end }
-    items[#items + 1] = { label = "Open with…", fn = function() open_with(e) end }
+    items[#items + 1] = { label = tr("Open"), bold = true, fn = function() open_entry(e) end }
+    items[#items + 1] = { label = tr("Open with…"), fn = function() open_with(e) end }
   end
-  items[#items + 1] = { label = "Rename", fn = function() rename(e) end }
-  items[#items + 1] = { label = "Copy", fn = function() clipboard = { mode = "copy", paths = { e.path } }; ui.toast("Copied: open a folder and tap Paste"); refresh(true) end }
-  items[#items + 1] = { label = "Move", fn = function() clipboard = { mode = "move", paths = { e.path } }; ui.toast("Open the new folder and tap Paste"); refresh(true) end }
-  items[#items + 1] = { label = "Delete", fn = function()
-    ui.confirm{ title = "Delete “" .. e.name .. "”?", text = e.dir and "The folder and everything in it are deleted from the SD card." or
-      "The file is deleted from the SD card. This cannot be undone.", ok = "Delete", on_ok = function()
+  items[#items + 1] = { label = tr("Rename"), fn = function() rename(e) end }
+  items[#items + 1] = { label = tr("Copy"), fn = function() clipboard = { mode = "copy", paths = { e.path } }; ui.toast(tr("Copied: open a folder and tap Paste")); refresh(true) end }
+  items[#items + 1] = { label = tr("Move"), fn = function() clipboard = { mode = "move", paths = { e.path } }; ui.toast(tr("Open the new folder and tap Paste")); refresh(true) end }
+  items[#items + 1] = { label = tr("Delete"), fn = function()
+    ui.confirm{ title = trf("Delete “%s”?", e.name), text = e.dir and tr("The folder and everything in it are deleted from the SD card.") or
+      tr("The file is deleted from the SD card. This cannot be undone."), ok = tr("Delete"), on_ok = function()
         local ok, err = remove_tree(e.path)
         books_changed(e.path)
-        ui.toast(ok and "Deleted" or tostring(err))
+        ui.toast(ok and tr("Deleted") or tostring(err))
         refresh(true)
       end }
   end }
-  items[#items + 1] = { label = "Details", fn = function() details(e) end }
+  items[#items + 1] = { label = tr("Details"), fn = function() details(e) end }
   ui.menu{ title = e.name, items = items, anchor = r, w = 600 }
 end
 
@@ -452,9 +452,9 @@ end
 
 local function places()
   local list = {
-    { "Home", HOME, "home" }, { "Books", HOME .. "/Books", "book" }, { "Downloads", HOME .. "/Books/Downloads", "file" },
-    { "Pictures", HOME .. "/Pictures", "image" }, { "Notes", HOME .. "/Notes", "file_text" }, { "Sketches", HOME .. "/Sketches", "image" },
-    { "Apps", HOME .. "/Apps", "archive" }, { "Fonts", HOME .. "/Fonts", "file" }, { "SD card (everything)", "/", "folder" },
+    { tr("Home"), HOME, "home" }, { tr("Books"), HOME .. "/Books", "book" }, { tr("Downloads"), HOME .. "/Books/Downloads", "file" },
+    { tr("Pictures"), HOME .. "/Pictures", "image" }, { tr("Notes"), HOME .. "/Notes", "file_text" }, { tr("Sketches"), HOME .. "/Sketches", "image" },
+    { tr("Apps"), HOME .. "/Apps", "archive" }, { tr("Fonts"), HOME .. "/Fonts", "file" }, { tr("SD card (everything)"), "/", "folder" },
   }
   local items = {}
   for _, p in ipairs(list) do
@@ -463,13 +463,13 @@ local function places()
       items[#items + 1] = { title = p[1], sub = p[2], icon = p[3], fn = function() ui.pop_screen(); go(p[2]) end }
     end
   end
-  ui.list_screen{ title = "Places", items = items }
+  ui.list_screen{ title = tr("Places"), items = items }
 end
 
 -- ---------------------------------------------------------------- screen
 
 screen = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-header = screen:add(ui.Header{ title = "Files",
+header = screen:add(ui.Header{ title = tr("Files"),
   back = function()
     if selecting then selecting, selected = false, {}; refresh() return end
     if cwd ~= "/" and cwd ~= (pick and "/" or "") and cwd ~= HOME then go(parent(cwd)) return end
@@ -486,7 +486,7 @@ function PathBar:draw_self()
   local f = ui.font(24, true)
   local x = M
   S.rrect_outline(x, self.y + 14, 150, self.h - 28, 26, 2, ui.BLACK)
-  S.text(x + (150 - f:width("Places")) // 2, self.y + (self.h - f:height()) // 2, "Places", f)
+  S.text(x + (150 - f:width(tr("Places"))) // 2, self.y + (self.h - f:height()) // 2, tr("Places"), f)
   x = x + 170
   self.parts = {}
   local parts = {}
@@ -552,7 +552,7 @@ local Empty = ui.class(ui.View)
 function Empty:draw_self()
   if #entries > 0 then return end
   local f = ui.font(28)
-  local t = pick and "No matching files here." or "This folder is empty."
+  local t = pick and tr("No matching files here.") or tr("This folder is empty.")
   S.text((W - f:width(t)) // 2, 500, t, f, ui.DARK)
 end
 screen:add(Empty{ x = 0, y = 400, w = W, h = 200 })

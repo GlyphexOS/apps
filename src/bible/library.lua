@@ -39,9 +39,9 @@ end
 
 local function contents(e)
   local p = {}
-  if e.ot > 0 then p[#p + 1] = e.ot == 39 and "Old Testament" or (e.ot .. " OT books") end
-  if e.nt > 0 then p[#p + 1] = e.nt == 27 and "New Testament" or (e.nt .. " NT books") end
-  if e.dc > 0 then p[#p + 1] = e.dc .. " deuterocanonical" end
+  if e.ot > 0 then p[#p + 1] = e.ot == 39 and tr("Old Testament") or (trf("%s OT books", e.ot)) end
+  if e.nt > 0 then p[#p + 1] = e.nt == 27 and tr("New Testament") or (trf("%s NT books", e.nt)) end
+  if e.dc > 0 then p[#p + 1] = trf("%s deuterocanonical", e.dc) end
   return table.concat(p, " + ")
 end
 
@@ -51,7 +51,7 @@ end
 local function fetch(url, path, title, after)
   local id = C.bc.download(url, path)
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "Downloading", back = false })
+  scr:add(ui.Header{ title = tr("Downloading"), back = false })
   local st = { state = "running", done = 0, size = -1 }
   local Body = ui.class(ui.View)
   function Body:draw_self()
@@ -62,9 +62,9 @@ local function fetch(url, path, title, after)
     S.rrect_outline(M, y, W - 2 * M, 40, 20, 2, ui.BLACK)
     local frac = st.size and st.size > 0 and st.done / st.size or 0
     if frac > 0 then S.rrect(M + 3, y + 3, math.max(34, math.floor((W - 2 * M - 6) * frac)), 34, 17, ui.BLACK) end
-    local t = ui.size_text(st.done) .. (st.size and st.size > 0 and (" of " .. ui.size_text(st.size)) or "")
-    S.text(M, y + 60, st.state == "importing" and "Preparing it…" or t, f, ui.DARK)
-    S.text_wrap(M, y + 140, "From " .. url:match("^https?://([^/]+)"), ui.font(22), W - 2 * M, 2, 4, ui.GRAY)
+    local t = ui.size_text(st.done) .. (st.size and st.size > 0 and (trf(" of %s", ui.size_text(st.size))) or "")
+    S.text(M, y + 60, st.state == "importing" and tr("Preparing it…") or t, f, ui.DARK)
+    S.text_wrap(M, y + 140, trf("From %s", url:match("^https?://([^/]+)")), ui.font(22), W - 2 * M, 2, 4, ui.GRAY)
   end
   local body = scr:add(Body{ x = 0, y = 112, w = W, h = H - 112 })
   ui.push_screen(scr)
@@ -76,7 +76,7 @@ local function fetch(url, path, title, after)
     ui.cancel(t)
     if state == "failed" then
       ui.pop_screen()
-      ui.dialog{ title = "Download failed", text = (err or "?") .. "\n\nIs Wi-Fi on?", buttons = { { label = "OK" } } }
+      ui.dialog{ title = tr("Download failed"), text = trf("%s\n\nIs Wi-Fi on?", (err or "?")), buttons = { { label = "OK" } } }
       return
     end
     st.state = "importing"
@@ -85,7 +85,7 @@ local function fetch(url, path, title, after)
       local function finish(ok, e2)
         if e2 ~= "keep" then gx.fs.remove(path) end
         ui.pop_screen()
-        if not ok then ui.dialog{ title = "Could not install it", text = tostring(e2), buttons = { { label = "OK" } } } end
+        if not ok then ui.dialog{ title = tr("Could not install it"), text = tostring(e2), buttons = { { label = "OK" } } } end
       end
       -- after(path, finish) may finish later (an import on a worker thread): it returns "async"
       local ok, e2 = after(path, finish)
@@ -124,7 +124,7 @@ function L.install(e, done)
     b.size = st and st.size or 0
     store.save_installed()
     if store.cfg.translation == "" or not store.find_installed(store.cfg.translation) then store.cfg.translation = e.id; store.save_cfg() end
-      ui.toast(e.title .. ": " .. n .. " verses", 2500)
+      ui.toast(trf("%s: %s verses", e.title, n), 2500)
       finish(true)
       if done then done() end
     end)
@@ -145,7 +145,7 @@ end
 
 function L.browse(done)
   local cat = L.catalog()
-  local lang = "English"
+  local lang = tr("English")
   local scr
   local function items()
     local out = {}
@@ -153,25 +153,23 @@ function L.browse(done)
       if lang == "*" or e.language == lang then
         local have = store.find_installed(e.id)
         out[#out + 1] = { title = e.title, sub = (lang == "*" and (e.language .. "  ·  ") or "") .. contents(e) ..
-          (e.format == "usfm" and "  ·  Strong's numbers" or ""), right = have and "installed" or nil, e = e }
+          (e.format == "usfm" and tr("  ·  Strong's numbers") or ""), right = have and tr("installed") or nil, e = e }
       end
     end
     return out
   end
-  scr = ui.list_screen{ title = "Get a Bible", subtitle = "Public domain translations from eBible.org", items = items(), item_h = 120,
-    actions = { { label = "Language", fn = function()
-      local seen, opts = {}, { { id = "*", label = "All languages" } }
+  scr = ui.list_screen{ title = tr("Get a Bible"), subtitle = tr("Public domain translations from eBible.org"), items = items(), item_h = 120,
+    actions = { { label = tr("Language"), fn = function()
+      local seen, opts = {}, { { id = "*", label = tr("All languages") } }
       for _, e in ipairs(cat) do if not seen[e.language] then seen[e.language] = true; opts[#opts + 1] = { id = e.language, label = e.language } end end
       table.sort(opts, function(a, b) if a.id == "*" then return true elseif b.id == "*" then return false end return a.label < b.label end)
-      ui.choose{ title = "Language", options = opts, selected = lang, on_choose = function(id) lang = id; scr:set_items(items()); scr.pager.page = 1; scr:redraw("text") end }
+      ui.choose{ title = tr("Language"), options = opts, selected = lang, on_choose = function(id) lang = id; scr:set_items(items()); scr.pager.page = 1; scr:redraw("text") end }
     end }, { icon = "refresh", fn = function() L.refresh_catalog(function() cat = L.catalog(); scr:set_items(items()); scr:redraw("text") end) end } } }
   scr.pager.on_item = function(_, it)
     local e = it.e
-    if store.find_installed(e.id) then ui.toast("Already installed") return end
-    ui.dialog{ title = e.title, text = e.language .. "\n" .. contents(e) ..
-      (e.format == "usfm" and "\n\nThis edition has Strong's numbers on its words: tap a word to see the Hebrew or Greek behind it." or "") ..
-      "\n\nPublic domain, from eBible.org (" .. e.id .. "). About 2–6 MB.",
-      buttons = { { label = "Cancel" }, { label = "Download", on_tap = function()
+    if store.find_installed(e.id) then ui.toast(tr("Already installed")) return end
+    ui.dialog{ title = e.title, text = trf("%s\n%s%s\n\nPublic domain, from eBible.org (%s). About 2–6 MB.", e.language, contents(e), (e.format == "usfm" and tr("\n\nThis edition has Strong's numbers on its words: tap a word to see the Hebrew or Greek behind it.") or ""), e.id),
+      buttons = { { label = tr("Cancel") }, { label = tr("Download"), on_tap = function()
         L.install(e, function() scr:set_items(items()); scr:redraw("text"); if done then done() end end)
       end } } }
   end
@@ -179,7 +177,7 @@ end
 
 function L.refresh_catalog(after)
   local path = DATA .. "/tmp/translations.csv"
-  fetch(EBIBLE .. "translations.csv", path, "The list of translations", function(p)
+  fetch(EBIBLE .. "translations.csv", path, tr("The list of translations"), function(p)
     local t = gx.fs.read(p)
     if not t then return false, "empty" end
     -- CSV with quotes: id, language in English, title, books, copyright, downloadable
@@ -207,15 +205,15 @@ function L.refresh_catalog(after)
       if not header then header = {} for k, n in ipairs(f) do header[n] = k end
       else
         local function g(n) return f[header[n] or 0] or "" end
-        if g("Copyright"):lower():match("^public domain") and g("downloadable") == "True" then
+        if g(tr("Copyright")):lower():match("^public domain") and g("downloadable") == "True" then
           out[#out + 1] = table.concat({ g("translationId"), g("languageNameInEnglish"), (g("shortTitle") ~= "" and g("shortTitle") or g("title")),
             g("OTbooks"), g("NTbooks"), g("DCbooks"), g("translationId") == "eng-kjv2006" and "usfm" or "vpl" }, "\t")
         end
       end
     end
-    if #out < 5 then return false, "the list could not be read" end
+    if #out < 5 then return false, tr("the list could not be read") end
     gx.fs.write("catalog.tsv", table.concat(out, "\n") .. "\n")
-    ui.toast((#out - 1) .. " public-domain translations")
+    ui.toast(trf("%s public-domain translations", (#out - 1)))
     if after then after() end
     return true
   end)
@@ -227,31 +225,31 @@ function L.study_tools()
     local has_x = gx.fs.stat(DATA .. "/study/xrefs.bin")
     local has_s = gx.fs.stat(DATA .. "/study/strongs.tsv")
     return {
-      { title = "Cross references", sub = has_x and "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)" or
-          "About 340,000 links between verses, ranked by votes. 2 MB.", check = has_x ~= nil, fn = function()
-        if has_x then ui.toast("Installed") return end
-        fetch("https://a.openbible.info/data/cross-references.zip", DATA .. "/tmp/xrefs.zip", "Cross references (openbible.info)", function(p, finish)
+      { title = tr("Cross references"), sub = has_x and tr("Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)") or
+          tr("About 340,000 links between verses, ranked by votes. 2 MB."), check = has_x ~= nil, fn = function()
+        if has_x then ui.toast(tr("Installed")) return end
+        fetch("https://a.openbible.info/data/cross-references.zip", DATA .. "/tmp/xrefs.zip", tr("Cross references (openbible.info)"), function(p, finish)
           return import_async("xrefs", p, "", function(n, err)
             if not n then finish(false, err) return end
             finish(true)
-            ui.toast(n .. " cross references")
+            ui.toast(trf("%s cross references", n))
             scr:set_items(items()); scr:redraw("text")
           end)
         end)
       end },
-      { title = "Strong's dictionaries", sub = has_s and "Installed  ·  Open Scriptures, CC BY-SA (Strong, 1890/1894)" or
-          "Every Hebrew and Greek word of the Bible explained. 3 MB.", check = has_s ~= nil, fn = function()
-        if has_s then ui.toast("Installed") return end
+      { title = tr("Strong's dictionaries"), sub = has_s and tr("Installed  ·  Open Scriptures, CC BY-SA (Strong, 1890/1894)") or
+          tr("Every Hebrew and Greek word of the Bible explained. 3 MB."), check = has_s ~= nil, fn = function()
+        if has_s then ui.toast(tr("Installed")) return end
         local base = "https://raw.githubusercontent.com/openscriptures/strongs/master/"
         local g, h = DATA .. "/tmp/greek.js", DATA .. "/tmp/hebrew.js"
-        fetch(base .. "greek/strongs-greek-dictionary.js", g, "Strong's Greek dictionary", function()
+        fetch(base .. "greek/strongs-greek-dictionary.js", g, tr("Strong's Greek dictionary"), function()
           ui.after(100, function()
-            fetch(base .. "hebrew/strongs-hebrew-dictionary.js", h, "Strong's Hebrew dictionary", function(_, finish)
+            fetch(base .. "hebrew/strongs-hebrew-dictionary.js", h, tr("Strong's Hebrew dictionary"), function(_, finish)
               return import_async("strongs", g .. "|" .. h, "", function(n, err)
                 gx.fs.remove(g)
                 if not n then finish(false, err) return end
                 finish(true)
-                ui.toast(n .. " entries")
+                ui.toast(trf("%s entries", n))
                 scr:set_items(items()); scr:redraw("text")
               end)
             end)
@@ -259,16 +257,16 @@ function L.study_tools()
           return true, "keep"
         end)
       end },
-      { title = "King James Version with Strong's numbers", sub = store.find_installed("eng-kjv2006") and "Installed" or
-          "Tap any word to see its Hebrew or Greek; find every use of a word.", check = store.find_installed("eng-kjv2006") ~= nil,
+      { title = tr("King James Version with Strong's numbers"), sub = store.find_installed("eng-kjv2006") and tr("Installed") or
+          tr("Tap any word to see its Hebrew or Greek; find every use of a word."), check = store.find_installed("eng-kjv2006") ~= nil,
         fn = function()
-          if store.find_installed("eng-kjv2006") then ui.toast("Installed") return end
+          if store.find_installed("eng-kjv2006") then ui.toast(tr("Installed")) return end
           for _, e in ipairs(L.catalog()) do if e.id == "eng-kjv2006" then L.install(e, function() scr:set_items(items()); scr:redraw("text") end) return end end
-          L.install({ id = "eng-kjv2006", title = "King James Version", language = "English", format = "usfm", ot = 39, nt = 27, dc = 0 })
+          L.install({ id = "eng-kjv2006", title = "King James Version", language = tr("English"), format = "usfm", ot = 39, nt = 27, dc = 0 })
         end },
     }
   end
-  scr = ui.list_screen{ title = "Study tools", items = items(), item_h = 140 }
+  scr = ui.list_screen{ title = tr("Study tools"), items = items(), item_h = 140 }
 end
 
 function L.screen(done)
@@ -277,21 +275,21 @@ function L.screen(done)
     local out = {}
     for _, b in ipairs(store.installed) do
       out[#out + 1] = { title = b.title, sub = b.language .. "  ·  " .. C.short(b.id) .. "  ·  " .. ui.size_text(b.size or 0) ..
-        (b.id == store.cfg.translation and "  ·  reading" or ""), check = b.id == store.cfg.translation,
+        (b.id == store.cfg.translation and tr("  ·  reading") or ""), check = b.id == store.cfg.translation,
         fn = function() store.cfg.translation = b.id; store.save_cfg(); scr:set_items(items()); scr:redraw("text"); if done then done() end end,
         long = function(_, r)
-          ui.menu{ anchor = r, items = { { label = "Remove " .. b.title, danger = true, fn = function()
-            ui.confirm{ title = "Remove " .. b.title .. "?", text = "Your highlights and notes stay.", ok = "Remove", on_ok = function()
+          ui.menu{ anchor = r, items = { { label = trf("Remove %s", b.title), danger = true, fn = function()
+            ui.confirm{ title = trf("Remove %s?", b.title), text = tr("Your highlights and notes stay."), ok = tr("Remove"), on_ok = function()
               L.remove(b.id); scr:set_items(items()); scr:redraw("text") end }
           end } } }
         end }
     end
-    out[#out + 1] = { title = "Get a Bible…", sub = "Over 100 public-domain translations, many languages", icon = "download",
+    out[#out + 1] = { title = tr("Get a Bible…"), sub = tr("Over 100 public-domain translations, many languages"), icon = "download",
       fn = function() L.browse(function() scr:set_items(items()); scr:redraw("text") end) end }
-    out[#out + 1] = { title = "Study tools…", sub = "Strong's dictionaries, cross references", icon = "book", fn = L.study_tools }
+    out[#out + 1] = { title = tr("Study tools…"), sub = tr("Strong's dictionaries, cross references"), icon = "book", fn = L.study_tools }
     return out
   end
-  scr = ui.list_screen{ title = "Library", subtitle = "Tap to read it; hold to remove", items = items(), item_h = 120 }
+  scr = ui.list_screen{ title = tr("Library"), subtitle = tr("Tap to read it; hold to remove"), items = items(), item_h = 120 }
 end
 
 return L

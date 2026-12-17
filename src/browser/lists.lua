@@ -42,7 +42,7 @@ function L.list_screen(title, items, action, empty)
     local msg = v:add(ui.View{ x = 0, y = 112, w = W, h = H - 112 })
     function msg:draw_self()
       S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-      S.text_wrap(M + 20, self.y + 200, empty or "Nothing here yet.", ui.font(30), W - 2 * M - 40, 6, 4, ui.DARK)
+      S.text_wrap(M + 20, self.y + 200, empty or tr("Nothing here yet."), ui.font(30), W - 2 * M - 40, 6, 4, ui.DARK)
     end
   else
     local pager = v:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = 120, items = items, footer = true,
@@ -107,41 +107,41 @@ function L.menu(B, anchor)
   local onpage = e and e.url ~= "about:start" and st and (st.state == "ready" or st.state == "done")
   local acts = {}
   local function add(label, fn, bold) acts[#acts + 1] = { label = label, fn = fn, bold = bold } end
-  add("New tab", function() B.new_tab() end)
-  add("Tabs (" .. #B.tabs() .. ")", function() L.tabs(B) end)
-  add("Bookmarks", function() L.bookmarks(B) end)
-  add("History", function() L.history(B) end)
+  add(tr("New tab"), function() B.new_tab() end)
+  add(trf("Tabs (%s)", #B.tabs()), function() L.tabs(B) end)
+  add(tr("Bookmarks"), function() L.bookmarks(B) end)
+  add(tr("History"), function() L.history(B) end)
   if onpage then
     local url = st.url
     if gx.clipboard then
-      add("Copy page address", function() gx.clipboard.set(url); ui.toast("Address copied", 1500) end)
+      add(tr("Copy page address"), function() gx.clipboard.set(url); ui.toast(tr("Address copied"), 1500) end)
     end
-    add(St.bookmark_index(url) and "Remove bookmark" or "Bookmark this page", function()
+    add(St.bookmark_index(url) and tr("Remove bookmark") or tr("Bookmark this page"), function()
       local on = St.toggle_bookmark(url, st.title)
-      ui.toast(on and "Bookmarked" or "Bookmark removed")
+      ui.toast(on and tr("Bookmarked") or tr("Bookmark removed"))
       B.redraw("text")
     end)
-    add(e.reader and "Leave reader view" or "Reader view", function()
+    add(e.reader and tr("Leave reader view") or tr("Reader view"), function()
       e.reader = not e.reader
       B.load_entry(e)
     end, not e.reader and st.reader_ok)
-    add((e.light ~= nil and e.light or St.prefs.light) and "Full page (styles, pictures)" or "Light mode (text only, faster)", function()
+    add((e.light ~= nil and e.light or St.prefs.light) and tr("Full page (styles, pictures)") or tr("Light mode (text only, faster)"), function()
       local was = e.light ~= nil and e.light or St.prefs.light
       e.light = not was
       B.load_entry(e, true)
     end)
-    add("Text size…", function() L.text_size(B) end)
-    add("Find in page…", function() L.find(B) end)
+    add(tr("Text size…"), function() L.text_size(B) end)
+    add(tr("Find in page…"), function() L.find(B) end)
     local host = web.host(url)
     local on = web.adblock_site(host)
-    add(on and ("Allow ads on " .. host:gsub("^www%.", "")) or ("Block ads on " .. host:gsub("^www%.", "")), function()
+    add(on and (trf("Allow ads on %s", host:gsub("^www%.", ""))) or (trf("Block ads on %s", host:gsub("^www%.", ""))), function()
       web.adblock_site(host, not on)
-      ui.toast(on and "Ads allowed on this site; reloading" or "Blocking ads again; reloading")
+      ui.toast(on and tr("Ads allowed on this site; reloading") or tr("Blocking ads again; reloading"))
       B.reload()
     end)
   end
-  add("Settings", function() L.settings(B) end)
-  add("Close browser", function() gx.exit() end)
+  add(tr("Settings"), function() L.settings(B) end)
+  add(tr("Close browser"), function() gx.exit() end)
   menu_popover(anchor, acts, 620)
 end
 
@@ -165,11 +165,11 @@ function L.draw_start(B, view, y0, h)
   S.rrect(M, y, W - 2 * M, 110, 55, 0xEE)
   S.rrect_outline(M, y, W - 2 * M, 110, 55, 2, ui.BLACK)
   ui.draw_icon("search", M + 30, y + 27, 56, 56, 44, ui.DARK, false)
-  S.text_ellipsis(M + 100, y + (110 - f:height()) // 2, "Search with " .. St.engine().name .. " or type an address", f, W - 2 * M - 130, ui.DARK)
+  S.text_ellipsis(M + 100, y + (110 - f:height()) // 2, trf("Search with %s or type an address", St.engine().name), f, W - 2 * M - 130, ui.DARK)
   view.search_box = { y = y, h = 110 }
   y = y + 110 + 30
   if St.prefs.private then
-    S.text(M, y, "Private browsing: no history is kept and cookies are forgotten when you close the browser.", ui.font(22), ui.DARK)
+    S.text(M, y, tr("Private browsing: no history is kept and cookies are forgotten when you close the browser."), ui.font(22), ui.DARK)
     y = y + 40
   end
   local bms, recent = start_items(B)
@@ -189,8 +189,8 @@ function L.draw_start(B, view, y0, h)
     view.start_rows[#view.start_rows + 1] = { y = y, h = rh, url = it.b.url, b = it.b, kind = it.kind }
     y = y + rh
   end
-  if #bms > 0 then section("Bookmarks"); for _, it in ipairs(bms) do row(it) end end
-  if #recent > 0 then section("Recently visited"); for _, it in ipairs(recent) do row(it) end end
+  if #bms > 0 then section(tr("Bookmarks")); for _, it in ipairs(bms) do row(it) end end
+  if #recent > 0 then section(tr("Recently visited")); for _, it in ipairs(recent) do row(it) end end
 end
 
 function L.start_tap(B, x, y)
@@ -220,22 +220,22 @@ function L.draw_error(B, view, st, e, y0)
   local y = y0 + 120
   local ft, f = ui.font(40, true), ui.font(28)
   local title, text
-  local err = st.error or "Unknown error"
+  local err = st.error or tr("Unknown error")
   local wifi = gx.wifi and gx.wifi.status()
   if wifi and not wifi.connected then
-    title = "No internet connection"
-    text = "Wi-Fi is " .. (wifi.enabled and "on but not connected" or "off") .. ". Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+    title = tr("No internet connection")
+    text = trf("Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again.", (wifi.enabled and tr("on but not connected") or "off"))
   elseif st.cert_error then
-    title = "This connection is not secure"
-    text = err .. "\n\nSomeone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+    title = tr("This connection is not secure")
+    text = trf("%s\n\nSomeone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway.", err)
   elseif err:find("DNS") or err:find("find the server") then
-    title = "Site not found"
-    text = err .. "\n\nCheck the address for typing mistakes."
+    title = tr("Site not found")
+    text = trf("%s\n\nCheck the address for typing mistakes.", err)
   elseif err == "Stopped" then
-    title = "Stopped"
-    text = "Loading was stopped."
+    title = tr("Stopped")
+    text = tr("Loading was stopped.")
   else
-    title = "This page could not be loaded"
+    title = tr("This page could not be loaded")
     text = err
   end
   S.text_wrap(M + 20, y, title, ft, W - 2 * M - 40, 3, 4)
@@ -243,20 +243,20 @@ function L.draw_error(B, view, st, e, y0)
   S.text_wrap(M + 20, y, text, f, W - 2 * M - 40, 12, 4, ui.DARK)
   y = y + f:lines(text, W - 2 * M - 40, 12) * (f:height() + 4) + 50
   local bw = W - 2 * M - 40
-  button(view, M + 20, y, bw, 96, "Try again", function() B.reload() end, true)
+  button(view, M + 20, y, bw, 96, tr("Try again"), function() B.reload() end, true)
   y = y + 120
   if st.cert_error then
-    button(view, M + 20, y, bw, 96, "Continue anyway (not secure)", function()
+    button(view, M + 20, y, bw, 96, tr("Continue anyway (not secure)"), function()
       web.allow_insecure(web.host(e.url)); B.reload() end)
     y = y + 120
   end
   if not st.cert_error and not (wifi and not wifi.connected) and e.url:match("^https?://") then
-    button(view, M + 20, y, bw, 96, "Open an archived copy (Wayback Machine)", function() B.go(archive_url(e.url)) end)
+    button(view, M + 20, y, bw, 96, tr("Open an archived copy (Wayback Machine)"), function() B.go(archive_url(e.url)) end)
     y = y + 120
   end
   if wifi and not wifi.connected then
-    button(view, M + 20, y, bw, 96, wifi.enabled and "How to connect" or "Turn Wi-Fi on", function()
-      if wifi.enabled then ui.toast("Hold the Wi-Fi icon on the home screen to choose a network", 4000)
+    button(view, M + 20, y, bw, 96, wifi.enabled and tr("How to connect") or tr("Turn Wi-Fi on"), function()
+      if wifi.enabled then ui.toast(tr("Hold the Wi-Fi icon on the home screen to choose a network"), 4000)
       else ui.wifi_toggle(); ui.after(1500, function() B.redraw("text") end) end
     end)
   end
@@ -266,14 +266,13 @@ function L.draw_notice(B, view, st, e, y0)
   local f, fb = ui.font(24), ui.font(26, true)
   local title, text
   if st.cf_challenge then
-    title = "The site is checking for a full browser"
-    text = st.js and "This site checks the browser before it opens. The check runs here and usually takes a few seconds; " ..
-           "if it keeps coming back, the site does not accept this browser." or
-           "This site checks the browser with JavaScript, which is turned off in the browser settings."
+    title = tr("The site is checking for a full browser")
+    text = st.js and tr("This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser.") or
+           tr("This site checks the browser with JavaScript, which is turned off in the browser settings.")
   else
-    title = st.js and "This page is still building itself" or "This page may need JavaScript"
-    text = st.js and "Its scripts are running. If nothing appears, try Reader view or an archived copy." or
-           "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+    title = st.js and tr("This page is still building itself") or tr("This page may need JavaScript")
+    text = st.js and tr("Its scripts are running. If nothing appears, try Reader view or an archived copy.") or
+           tr("Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view.")
   end
   local bh = 100
   local th = fb:height() + 10 + f:lines(text, W - 2 * M - 60, 4) * (f:height() + 2) + 30 + bh + 20
@@ -284,10 +283,10 @@ function L.draw_notice(B, view, st, e, y0)
   S.text_wrap(M + 30, y + 22 + fb:height() + 10, text, f, W - 2 * M - 60, 4, 2, ui.DARK)
   local by = y + th - bh - 22
   local bw = (W - 2 * M - 60 - 40) // 3
-  button(view, M + 30, by, bw, bh - 10, "Archived copy", function() B.go(archive_url(st.url)) end, true)
-  button(view, M + 30 + bw + 20, by, bw, bh - 10, st.cf_challenge and "Try again" or "Reader view", function()
+  button(view, M + 30, by, bw, bh - 10, tr("Archived copy"), function() B.go(archive_url(st.url)) end, true)
+  button(view, M + 30 + bw + 20, by, bw, bh - 10, st.cf_challenge and tr("Try again") or tr("Reader view"), function()
     if st.cf_challenge then B.reload() else e.reader = true; B.load_entry(e) end end)
-  button(view, M + 30 + 2 * (bw + 20), by, bw, bh - 10, "Close", function() e.notice_closed = true; B.redraw("text") end)
+  button(view, M + 30 + 2 * (bw + 20), by, bw, bh - 10, tr("Close"), function() e.notice_closed = true; B.redraw("text") end)
 end
 
 -- ---------------------------------------------------------------- link menu, downloads, selects
@@ -295,19 +294,19 @@ end
 function L.link_menu(B, h, anchor)
   local acts = {}
   if h.kind == "link" then
-    acts[#acts + 1] = { label = "Open", fn = function() B.go(h.url, { referer = B.entry() and B.entry().url }) end }
-    acts[#acts + 1] = { label = "Open in a new tab", fn = function() B.go(h.url, { new_tab = true }) end }
-    acts[#acts + 1] = { label = "Bookmark link", fn = function() B.St.toggle_bookmark(h.url, h.text); ui.toast("Bookmarked") end }
+    acts[#acts + 1] = { label = tr("Open"), fn = function() B.go(h.url, { referer = B.entry() and B.entry().url }) end }
+    acts[#acts + 1] = { label = tr("Open in a new tab"), fn = function() B.go(h.url, { new_tab = true }) end }
+    acts[#acts + 1] = { label = tr("Bookmark link"), fn = function() B.St.toggle_bookmark(h.url, h.text); ui.toast(tr("Bookmarked")) end }
     if gx.clipboard then
-      acts[#acts + 1] = { label = "Copy link", fn = function() gx.clipboard.set(h.url); ui.toast("Link copied", 1500) end }
+      acts[#acts + 1] = { label = tr("Copy link"), fn = function() gx.clipboard.set(h.url); ui.toast(tr("Link copied"), 1500) end }
     end
-    acts[#acts + 1] = { label = "Archived copy", fn = function() B.go(archive_url(h.url)) end }
+    acts[#acts + 1] = { label = tr("Archived copy"), fn = function() B.go(archive_url(h.url)) end }
     if h.url:match("^https?://") and gx.packages.get("org.glyphex.downloads") then
-      acts[#acts + 1] = { label = "Download with Downloads", fn = function()
+      acts[#acts + 1] = { label = tr("Download with Downloads"), fn = function()
         gx.packages.launch("org.glyphex.downloads", "add:" .. h.url) end }
     end
   else
-    acts[#acts + 1] = { label = "Open picture", fn = function() B.go(h.url) end }
+    acts[#acts + 1] = { label = tr("Open picture"), fn = function() B.go(h.url) end }
   end
   local title = h.text ~= "" and h.text or h.url
   ui.popover{ anchor = anchor, w = 640, h = 90 + #acts * 84,
@@ -332,21 +331,19 @@ function L.download(B, e)
   local ext = (name:match("%.([%w]+)$") or ""):lower()
   local to_books = BOOK_EXT[ext]
   local dir = to_books and (gx.paths.books .. "/Downloads") or (gx.paths.home .. "/Downloads")
-  local where = to_books and "Books/Downloads (it appears in your library)" or "the Downloads folder"
+  local where = to_books and tr("Books/Downloads (it appears in your library)") or tr("the Downloads folder")
   local url = st.url or (e.url ~= "" and e.url) or nil
   local use_app = url and url:match("^https?://") and gx.packages.get("org.glyphex.downloads")
-  ui.dialog{ title = "Save this file?", text = name .. "\n" .. ui.size_text(st.size) ..
-      "\n\nIt is saved to " .. where .. "." ..
-      (use_app and "\n\n“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)." or ""),
+  ui.dialog{ title = tr("Save this file?"), text = trf("%s\n%s\n\nIt is saved to %s.%s", name, ui.size_text(st.size), where, (use_app and tr("\n\n“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save).") or "")),
     buttons = (function()
-      local b = { { label = "Cancel", on_tap = function() B.back() end } }
+      local b = { { label = tr("Cancel"), on_tap = function() B.back() end } }
       if use_app then
-        b[#b + 1] = { label = "Downloads", on_tap = function()
+        b[#b + 1] = { label = tr("Downloads"), on_tap = function()
           gx.packages.launch("org.glyphex.downloads", "add:" .. url)
           B.back()
         end }
       end
-      b[#b + 1] = { label = "Save", on_tap = function()
+      b[#b + 1] = { label = tr("Save"), on_tap = function()
           local path = dir .. "/" .. name
           if gx.fs.stat(path) then
             local base, x = name:match("^(.*)(%.[^.]+)$")
@@ -361,12 +358,12 @@ function L.download(B, e)
             if to_books then gx.books.changed() end
             local fname = path:gsub("^.*/", "")
             -- a notification (falls back to a toast when notifications are off)
-            if not (gx.notify and gx.notify.send{ title = "Download complete",
-                body = fname .. " (" .. ui.size_text(st.size) .. ") is in " .. (to_books and "Books/Downloads" or "Downloads"),
+            if not (gx.notify and gx.notify.send{ title = tr("Download complete"),
+                body = trf("%s (%s) is in %s", fname, ui.size_text(st.size), (to_books and "Books/Downloads" or tr("Downloads"))),
                 action = "app:" .. (gx.files and gx.files.manager() or "org.glyphex.files") .. " " .. path }) then
-              ui.toast("Saved: " .. fname, 3000)
+              ui.toast(trf("Saved: %s", fname), 3000)
             end
-          else ui.toast(err or "Could not save the file", 3000) end
+          else ui.toast(err or tr("Could not save the file"), 3000) end
           B.back()
         end }
       return b
@@ -378,12 +375,12 @@ function L.choose_option(B, ctl)
   local labels, sel = p:form_options(ctl)
   local items = {}
   for i, l in ipairs(labels) do
-    items[#items + 1] = { title = l ~= "" and l or "(empty)", check = (i - 1) == sel, fn = function()
+    items[#items + 1] = { title = l ~= "" and l or tr("(empty)"), check = (i - 1) == sel, fn = function()
       p:form_select(ctl, i - 1)
       ui.pop_screen()
     end }
   end
-  L.list_screen("Choose", items)
+  L.list_screen(tr("Choose"), items)
 end
 
 -- ---------------------------------------------------------------- tabs, bookmarks, history
@@ -393,12 +390,12 @@ function L.tabs(B)
   for i, t in ipairs(B.tabs()) do
     local e = t.hist[t.idx]
     local st = e and e.page and e.page:status()
-    local title = st and st.title ~= "" and st.title or (e and e.url ~= "about:start" and e.url or "Start page")
+    local title = st and st.title ~= "" and st.title or (e and e.url ~= "about:start" and e.url or tr("Start page"))
     items[#items + 1] = { title = title, sub = e and e.url ~= "about:start" and e.url or "", bold = t == B.current_tab(),
       right = "✕", fn = function() ui.pop_screen(); B.switch_tab(t) end,
       long = function() ui.pop_screen(); B.close_tab(t); L.tabs(B) end }
   end
-  L.list_screen("Tabs (hold one to close it)", items, { label = "Close all", fn = function()
+  L.list_screen(tr("Tabs (hold one to close it)"), items, { label = tr("Close all"), fn = function()
     ui.pop_screen()
     for i = #B.tabs(), 1, -1 do B.close_tab(B.tabs()[i]) end
   end })
@@ -411,11 +408,11 @@ function L.bookmarks(B)
     items[#items + 1] = { title = b.title, sub = b.url, fn = function() ui.pop_screen(); B.go(b.url) end,
       long = function()
         ui.dialog{ title = b.title, text = b.url, buttons = {
-          { label = "Remove", on_tap = function() St.toggle_bookmark(b.url); ui.pop_screen(); L.bookmarks(B) end },
-          { label = "Open in new tab", on_tap = function() ui.pop_screen(); B.go(b.url, { new_tab = true }) end } } }
+          { label = tr("Remove"), on_tap = function() St.toggle_bookmark(b.url); ui.pop_screen(); L.bookmarks(B) end },
+          { label = tr("Open in new tab"), on_tap = function() ui.pop_screen(); B.go(b.url, { new_tab = true }) end } } }
       end }
   end
-  L.list_screen("Bookmarks (hold to remove)", items, nil, "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”.")
+  L.list_screen(tr("Bookmarks (hold to remove)"), items, nil, tr("No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."))
 end
 
 function L.history(B)
@@ -424,10 +421,10 @@ function L.history(B)
   for _, h in ipairs(St.history) do
     items[#items + 1] = { title = h.title, sub = h.url, fn = function() ui.pop_screen(); B.go(h.url) end }
   end
-  L.list_screen("History", items, { label = "Clear", fn = function()
-    ui.dialog{ title = "Clear history?", text = "Every visited page is forgotten.", buttons = {
-      { label = "Cancel" }, { label = "Clear", on_tap = function() St.clear_history(); ui.pop_screen(); L.history(B) end } } }
-  end }, St.prefs.private and "Private browsing is on: no history is kept." or "No pages visited yet.")
+  L.list_screen(tr("History"), items, { label = tr("Clear"), fn = function()
+    ui.dialog{ title = tr("Clear history?"), text = tr("Every visited page is forgotten."), buttons = {
+      { label = tr("Cancel") }, { label = tr("Clear"), on_tap = function() St.clear_history(); ui.pop_screen(); L.history(B) end } } }
+  end }, St.prefs.private and tr("Private browsing is on: no history is kept.") or tr("No pages visited yet."))
 end
 
 function L.tab_history(B)
@@ -446,7 +443,7 @@ function L.tab_history(B)
       end }
     end
   end
-  L.list_screen("Back and forward", items)
+  L.list_screen(tr("Back and forward"), items)
 end
 
 -- ---------------------------------------------------------------- page tools
@@ -454,7 +451,7 @@ end
 function L.text_size(B)
   local St = B.St
   local items = {}
-  local names = { "Smallest", "Small", "Normal", "Large", "Larger", "Largest" }
+  local names = { tr("Smallest"), tr("Small"), tr("Normal"), tr("Large"), tr("Larger"), tr("Largest") }
   for i, z in ipairs(St.ZOOMS) do
     items[#items + 1] = { title = names[i], check = St.prefs.zoom == i, fn = function()
       St.prefs.zoom = i
@@ -464,18 +461,18 @@ function L.text_size(B)
       if p then p:relayout(z); B.redraw("full") end
     end }
   end
-  L.list_screen("Text size", items)
+  L.list_screen(tr("Text size"), items)
 end
 
 function L.find(B)
-  ui.ask_text{ title = "Find in page", placeholder = "Word or phrase", done_label = "Find", max_len = 100,
+  ui.ask_text{ title = tr("Find in page"), placeholder = tr("Word or phrase"), done_label = tr("Find"), max_len = 100,
     on_done = function(t)
       local p = B.page()
       if not p then return end
       local y = p:find(t, B.current_tab().scroll + 10)
       if not y then y = p:find(t, -1) end
-      if y then B.scroll_to(y - 20); ui.toast("Found “" .. t .. "”. Use Find again for the next one.", 2500)
-      else ui.toast("“" .. t .. "” is not on this page") end
+      if y then B.scroll_to(y - 20); ui.toast(trf("Found “%s”. Use Find again for the next one.", t), 2500)
+      else ui.toast(trf("“%s” is not on this page", t)) end
     end }
 end
 
@@ -492,7 +489,7 @@ end
 function L.settings(B)
   local St = B.St
   local p = St.prefs
-  local function onoff(v) return v and "On" or "Off" end
+  local function onoff(v) return v and tr("On") or tr("Off") end
   local function toggle(key, after)
     return function()
       p[key] = not p[key]
@@ -503,41 +500,37 @@ function L.settings(B)
       L.settings(B)
     end
   end
-  local fonts = { [0] = "The site's", [1] = "Always sans-serif", [2] = "Always serif" }
+  local fonts = { [0] = tr("The site's"), [1] = tr("Always sans-serif"), [2] = tr("Always serif") }
   local items = {
-    { title = "Search engine", sub = St.engine().name, fn = function()
-        choose("Search engine", St.ENGINES, p.engine, function(id) p.engine = id; St.save_prefs(); ui.pop_screen(); L.settings(B) end) end },
-    { title = "Private browsing", sub = "No history; cookies forgotten when the browser closes", right = onoff(p.private), fn = toggle("private") },
-    { title = "Block ads and trackers", sub = "Turn off for one site from the page menu", right = onoff(p.adblock), fn = toggle("adblock") },
-    { title = "Hide sticky bars and cookie banners", sub = "Fixed headers, pop-ups and consent banners", right = onoff(p.hide_fixed), fn = toggle("hide_fixed") },
-    { title = "Ask sites not to track (DNT, GPC)", right = onoff(p.dnt), fn = toggle("dnt") },
-    { title = "Block third-party cookies", sub = "Stops most cross-site tracking", right = onoff(p.third_party), fn = toggle("third_party") },
-    { title = "Accept cookies", sub = "Needed to stay logged in", right = onoff(p.cookies), fn = toggle("cookies") },
-    { title = "JavaScript", sub = "Needed by many sites and browser checks; off: faster, quieter pages", right = onoff(p.javascript ~= false),
+    { title = tr("Search engine"), sub = St.engine().name, fn = function()
+        choose(tr("Search engine"), St.ENGINES, p.engine, function(id) p.engine = id; St.save_prefs(); ui.pop_screen(); L.settings(B) end) end },
+    { title = tr("Private browsing"), sub = tr("No history; cookies forgotten when the browser closes"), right = onoff(p.private), fn = toggle("private") },
+    { title = tr("Block ads and trackers"), sub = tr("Turn off for one site from the page menu"), right = onoff(p.adblock), fn = toggle("adblock") },
+    { title = tr("Hide sticky bars and cookie banners"), sub = tr("Fixed headers, pop-ups and consent banners"), right = onoff(p.hide_fixed), fn = toggle("hide_fixed") },
+    { title = tr("Ask sites not to track (DNT, GPC)"), right = onoff(p.dnt), fn = toggle("dnt") },
+    { title = tr("Block third-party cookies"), sub = tr("Stops most cross-site tracking"), right = onoff(p.third_party), fn = toggle("third_party") },
+    { title = tr("Accept cookies"), sub = tr("Needed to stay logged in"), right = onoff(p.cookies), fn = toggle("cookies") },
+    { title = "JavaScript", sub = tr("Needed by many sites and browser checks; off: faster, quieter pages"), right = onoff(p.javascript ~= false),
       fn = function() p.javascript = p.javascript == false; St.save_prefs(); St.apply(); ui.pop_screen(); L.settings(B) end },
-    { title = "Use secure connections first (HTTPS)", right = onoff(p.https), fn = toggle("https") },
-    { title = "Light mode for every site", sub = "Text only: no page styles or pictures, much faster", right = onoff(p.light), fn = toggle("light") },
-    { title = "Load pictures", right = onoff(p.images), fn = toggle("images") },
-    { title = "Font", sub = fonts[p.font or 0], fn = function()
-        choose("Font", { { id = 0, name = fonts[0] }, { id = 1, name = fonts[1] }, { id = 2, name = fonts[2] } }, p.font or 0,
+    { title = tr("Use secure connections first (HTTPS)"), right = onoff(p.https), fn = toggle("https") },
+    { title = tr("Light mode for every site"), sub = tr("Text only: no page styles or pictures, much faster"), right = onoff(p.light), fn = toggle("light") },
+    { title = tr("Load pictures"), right = onoff(p.images), fn = toggle("images") },
+    { title = tr("Font"), sub = fonts[p.font or 0], fn = function()
+        choose(tr("Font"), { { id = 0, name = fonts[0] }, { id = 1, name = fonts[1] }, { id = 2, name = fonts[2] } }, p.font or 0,
           function(id) p.font = id; St.save_prefs(); ui.pop_screen(); L.settings(B) end) end },
-    { title = "Text size", sub = ({ "Smallest", "Small", "Normal", "Large", "Larger", "Largest" })[p.zoom or 3], fn = function() ui.pop_screen(); L.text_size(B) end },
-    { title = "Identify as", sub = St.agent().name, fn = function()
-        choose("Identify as", St.AGENTS, p.agent, function(id) p.agent = id; St.save_prefs(); St.apply(); ui.pop_screen(); L.settings(B) end) end },
-    { title = "Clear cookies", sub = web.prefs().cookie_count .. " stored · logs you out of sites", fn = function()
-        ui.dialog{ title = "Clear cookies?", text = "You will be logged out of every site.", buttons = {
-          { label = "Cancel" }, { label = "Clear", on_tap = function() web.clear_cookies(); ui.toast("Cookies cleared"); ui.pop_screen(); L.settings(B) end } } } end },
-    { title = "Clear history", fn = function() St.clear_history(); ui.toast("History cleared") end },
-    { title = "Reload blocking lists", sub = "After adding rules to /etc/glyphex/adblock.txt", fn = function() web.adblock_reload(); ui.toast("Blocking lists reloaded") end },
-    { title = "About this browser", sub = "What works and what does not", fn = function()
-        ui.dialog{ title = "About the browser", text = "GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and " ..
-          "variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n\n" ..
-          "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and " ..
-          "browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. " ..
-          "Turn JavaScript off in these settings for faster, quieter reading.",
-          buttons = { { label = "Close" } } } end },
+    { title = tr("Text size"), sub = ({ tr("Smallest"), tr("Small"), tr("Normal"), tr("Large"), tr("Larger"), tr("Largest") })[p.zoom or 3], fn = function() ui.pop_screen(); L.text_size(B) end },
+    { title = tr("Identify as"), sub = St.agent().name, fn = function()
+        choose(tr("Identify as"), St.AGENTS, p.agent, function(id) p.agent = id; St.save_prefs(); St.apply(); ui.pop_screen(); L.settings(B) end) end },
+    { title = tr("Clear cookies"), sub = trf("%s stored · logs you out of sites", web.prefs().cookie_count), fn = function()
+        ui.dialog{ title = tr("Clear cookies?"), text = tr("You will be logged out of every site."), buttons = {
+          { label = tr("Cancel") }, { label = tr("Clear"), on_tap = function() web.clear_cookies(); ui.toast(tr("Cookies cleared")); ui.pop_screen(); L.settings(B) end } } } end },
+    { title = tr("Clear history"), fn = function() St.clear_history(); ui.toast(tr("History cleared")) end },
+    { title = tr("Reload blocking lists"), sub = "After adding rules to /etc/glyphex/adblock.txt", fn = function() web.adblock_reload(); ui.toast(tr("Blocking lists reloaded")) end },
+    { title = tr("About this browser"), sub = tr("What works and what does not"), fn = function()
+        ui.dialog{ title = tr("About the browser"), text = tr("GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n\nIt runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."),
+          buttons = { { label = tr("Close") } } } end },
   }
-  L.list_screen("Browser settings", items)
+  L.list_screen(tr("Browser settings"), items)
 end
 
 return L

@@ -19,11 +19,11 @@ local W, H = ui.W, ui.H
 
 local START = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 local LEVELS = {
-  easy   = { name = "Easy", depth = 2, time = 600, noise = 150, mistakes = 15, contempt = 0, book = true },
-  medium = { name = "Medium", depth = 5, time = 1500, noise = 35, mistakes = 3, contempt = 10, book = true },
-  hard   = { name = "Hard", depth = 64, time = 5000, noise = 0, mistakes = 0, contempt = 15, book = true },
+  easy   = { name = tr("Easy"), depth = 2, time = 600, noise = 150, mistakes = 15, contempt = 0, book = true },
+  medium = { name = tr("Medium"), depth = 5, time = 1500, noise = 35, mistakes = 3, contempt = 10, book = true },
+  hard   = { name = tr("Hard"), depth = 64, time = 5000, noise = 0, mistakes = 0, contempt = 15, book = true },
 }
-local CUSTOM_DEFAULT = { name = "Custom", depth = 8, time = 3000, noise = 0, mistakes = 0, contempt = 10, mobility = 100,
+local CUSTOM_DEFAULT = { name = tr("Custom"), depth = 8, time = 3000, noise = 0, mistakes = 0, contempt = 10, mobility = 100,
                          king_safety = 100, pawns = 100, style = 100, book = true }
 
 -- ---------------------------------------------------------------- state
@@ -110,11 +110,11 @@ rebuild_san()
 local function result_text(s)
   if s.state == "checkmate" then
     local winner = s.turn == "w" and "b" or "w"
-    if st.mode == "two" then return (winner == "w" and "White" or "Black") .. " wins by checkmate" end
-    return winner == st.human and "Checkmate: you win!" or "Checkmate: the computer wins"
+    if st.mode == "two" then return trf("%s wins by checkmate", (winner == "w" and tr("White") or tr("Black"))) end
+    return winner == st.human and tr("Checkmate: you win!") or tr("Checkmate: the computer wins")
   end
-  return ({ stalemate = "Draw: stalemate", fifty = "Draw: 50 moves without a capture or pawn move",
-            material = "Draw: not enough pieces to mate", repetition = "Draw: the same position three times" })[s.state]
+  return ({ stalemate = tr("Draw: stalemate"), fifty = tr("Draw: 50 moves without a capture or pawn move"),
+            material = tr("Draw: not enough pieces to mate"), repetition = tr("Draw: the same position three times") })[s.state]
 end
 
 local Board = ui.class(ui.View)
@@ -148,11 +148,11 @@ function Board:draw_self()
   -- header: who plays, whose turn
   local s = C.status()
   local lv = level()
-  local top = st.mode == "two" and "Two players" or ("You (" .. (st.human == "w" and "white" or "black") .. ") vs computer · " .. lv.name)
+  local top = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (st.human == "w" and "white" or "black"), lv.name))
   S.text(BX, 18, top, ui.font(26, true))
-  local status = message or result_text(s) or (thinking and "Thinking…") or
-    (st.mode == "two" and ((s.turn == "w" and "White" or "Black") .. " to move" .. (s.check and " · check!" or ""))) or
-    (s.turn == st.human and ("Your move" .. (s.check and " · you are in check!" or "")) or "")
+  local status = message or result_text(s) or (thinking and tr("Thinking…")) or
+    (st.mode == "two" and (trf("%s to move%s", (s.turn == "w" and tr("White") or tr("Black")), (s.check and tr(" · check!") or "")))) or
+    (s.turn == st.human and (trf("Your move%s", (s.check and tr(" · you are in check!") or ""))) or "")
   local fs = ui.font(26)
   S.text(W - BX - fs:width(status), 18, status, fs, (s.check or result_text(s)) and ui.BLACK or ui.DARK)
   S.fill(BX, 64, BOARD, 2, ui.LIGHT)
@@ -183,7 +183,7 @@ function Board:draw_self()
   for i = first, #san_list do
     if i % 2 == 1 then parts[#parts + 1] = ((i + 1) // 2) .. ". " .. san_list[i] else parts[#parts + 1] = san_list[i] end
   end
-  S.text_ellipsis(BX, y, #parts > 0 and table.concat(parts, "  ") or "No moves yet", ui.font(24), BOARD, ui.DARK)
+  S.text_ellipsis(BX, y, #parts > 0 and table.concat(parts, "  ") or tr("No moves yet"), ui.font(24), BOARD, ui.DARK)
 end
 
 local board = Board{ x = 0, y = 0, w = W, h = BY + BOARD + 60 }
@@ -229,10 +229,10 @@ end
 local function choose_promotion(from, to, fn)
   local color = C.status().turn
   local items = {}
-  for _, p in ipairs({ { "q", "Queen" }, { "r", "Rook" }, { "b", "Bishop" }, { "n", "Knight" } }) do
+  for _, p in ipairs({ { "q", tr("Queen") }, { "r", tr("Rook") }, { "b", tr("Bishop") }, { "n", tr("Knight") } }) do
     items[#items + 1] = { label = p[2], fn = function() fn(p[1]) end }
   end
-  ui.menu{ title = "Promote to", items = items, w = 520 }
+  ui.menu{ title = tr("Promote to"), items = items, w = 520 }
 end
 
 local function do_move(m)
@@ -300,8 +300,8 @@ finish_game = function(s)
   st.stats[key] = r
   save()
   ui.after(400, function()
-    ui.dialog{ title = result_text(s) or "Game over", text = string.format("%s: %d won, %d lost, %d drawn.", level().name, r.won, r.lost, r.drawn),
-      buttons = { { label = "Look at the board" }, { label = "New game", on_tap = function() new_game() end } } }
+    ui.dialog{ title = result_text(s) or tr("Game over"), text = trf("%s: %d won, %d lost, %d drawn.", level().name, r.won, r.lost, r.drawn),
+      buttons = { { label = tr("Look at the board") }, { label = tr("New game"), on_tap = function() new_game() end } } }
   end)
 end
 
@@ -310,19 +310,19 @@ end
 local function custom_screen(on_done)
   local c = st.custom
   local rows = {
-    { "depth", "Search depth", 1, 20, 1, "moves ahead it may look", function(v) return v .. " plies" end },
-    { "time", "Thinking time", 200, 15000, 200, "the most it thinks per move", function(v) return string.format("%.1f s", v / 1000) end },
-    { "noise", "Randomness", 0, 300, 10, "how loosely it picks among good moves", function(v) return v == 0 and "none" or (v .. " cp") end },
-    { "mistakes", "Mistakes", 0, 50, 1, "chance of a random move", function(v) return v .. " %" end },
-    { "contempt", "Draws", -100, 100, 10, "below 0 it is happy to draw, above 0 it plays on", function(v) return v > 0 and ("avoids (" .. v .. ")") or v < 0 and ("accepts (" .. v .. ")") or "neutral" end },
-    { "mobility", "Piece activity", 0, 300, 10, "how much it values active pieces", function(v) return v .. " %" end },
-    { "king_safety", "King safety", 0, 300, 10, "how much it shelters its king", function(v) return v .. " %" end },
-    { "pawns", "Pawn structure", 0, 300, 10, "passed, isolated pawns", function(v) return v .. " %" end },
-    { "style", "Positional weight", 50, 200, 10, "position against material", function(v) return v .. " %" end },
+    { "depth", tr("Search depth"), 1, 20, 1, tr("moves ahead it may look"), function(v) return trf("%s plies", v) end },
+    { "time", tr("Thinking time"), 200, 15000, 200, tr("the most it thinks per move"), function(v) return string.format("%.1f s", v / 1000) end },
+    { "noise", tr("Randomness"), 0, 300, 10, tr("how loosely it picks among good moves"), function(v) return v == 0 and "none" or (trf("%s cp", v)) end },
+    { "mistakes", tr("Mistakes"), 0, 50, 1, tr("chance of a random move"), function(v) return v .. " %" end },
+    { "contempt", tr("Draws"), -100, 100, 10, tr("below 0 it is happy to draw, above 0 it plays on"), function(v) return v > 0 and (trf("avoids (%s)", v)) or v < 0 and (trf("accepts (%s)", v)) or "neutral" end },
+    { "mobility", tr("Piece activity"), 0, 300, 10, tr("how much it values active pieces"), function(v) return v .. " %" end },
+    { "king_safety", tr("King safety"), 0, 300, 10, tr("how much it shelters its king"), function(v) return v .. " %" end },
+    { "pawns", tr("Pawn structure"), 0, 300, 10, tr("passed, isolated pawns"), function(v) return v .. " %" end },
+    { "style", tr("Positional weight"), 50, 200, 10, tr("position against material"), function(v) return v .. " %" end },
   }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "Custom computer", back = function() ui.pop_screen(); on_done() end,
-                     actions = { { label = "Reset", fn = function()
+  scr:add(ui.Header{ title = tr("Custom computer"), back = function() ui.pop_screen(); on_done() end,
+                     actions = { { label = tr("Reset"), fn = function()
                        for k, x in pairs(CUSTOM_DEFAULT) do c[k] = x end; save(); ui.pop_screen(); custom_screen(on_done) end } } })
   local y = 128
   local RH = 116
@@ -353,8 +353,8 @@ local function custom_screen(on_done)
   local t = scr:add(T{ x = 0, y = y, w = W, h = RH })
   function t:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-    S.text(40, self.y + 18, "Opening book", ui.font(28, true))
-    S.text(40, self.y + 58, "known first moves, for variety", ui.font(20), ui.DARK)
+    S.text(40, self.y + 18, tr("Opening book"), ui.font(28, true))
+    S.text(40, self.y + 58, tr("known first moves, for variety"), ui.font(20), ui.DARK)
   end
   local tg = scr:add(ui.Toggle{ x = W - 136, y = y + 30, value = c.book })
   tg.on_change = function(_, v) c.book = v; save() end
@@ -364,7 +364,7 @@ end
 local function new_game_screen()
   local pick = { human = st.human == "b" and "b" or "w", mode = st.mode, level = st.level }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "New game", back = function() ui.pop_screen() end })
+  scr:add(ui.Header{ title = tr("New game"), back = function() ui.pop_screen() end })
   local B = ui.class(ui.View)
   local v = scr:add(B{ x = 0, y = 112, w = W, h = H - 112 })
   local function chips(y, title, opts, key)
@@ -385,25 +385,25 @@ local function new_game_screen()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     self.hits = {}
     local y = self.y + 40
-    chips(y, "OPPONENT", { { "computer", "Computer" }, { "two", "A friend" } }, "mode")
+    chips(y, "OPPONENT", { { "computer", tr("Computer") }, { "two", tr("A friend") } }, "mode")
     if pick.mode == "computer" then
-      chips(y + 180, "YOU PLAY", { { "w", "White" }, { "b", "Black" }, { "random", "Random" } }, "human")
-      chips(y + 360, "LEVEL", { { "easy", "Easy" }, { "medium", "Medium" }, { "hard", "Hard" }, { "custom", "Custom" } }, "level")
+      chips(y + 180, tr("YOU PLAY"), { { "w", tr("White") }, { "b", tr("Black") }, { "random", tr("Random") } }, "human")
+      chips(y + 360, "LEVEL", { { "easy", tr("Easy") }, { "medium", tr("Medium") }, { "hard", tr("Hard") }, { "custom", tr("Custom") } }, "level")
       local r = st.stats[pick.level]
-      local t = r and string.format("%d won · %d lost · %d drawn at this level", r.won, r.lost, r.drawn) or "No games at this level yet"
+      local t = r and trf("%d won · %d lost · %d drawn at this level", r.won, r.lost, r.drawn) or tr("No games at this level yet")
       S.text(40, y + 520, t, ui.font(24), ui.DARK)
       if pick.level == "custom" then
         local f = ui.font(26, true)
         self.cust = { x = 40, y = y + 580, w = W - 80, h = 90 }
         S.rrect_outline(40, y + 580, W - 80, 90, 45, 3, ui.BLACK)
-        local lab = "Adjust the custom computer…"
+        local lab = tr("Adjust the custom computer…")
         S.text(40 + (W - 80 - f:width(lab)) // 2, y + 580 + (90 - f:height()) // 2, lab, f)
       else self.cust = nil end
     end
     self.start = { x = 40, y = self.y + self.h - 180, w = W - 80, h = 120 }
     S.rrect(40, self.start.y, W - 80, 120, 60, ui.BLACK)
     local f = ui.font(36, true)
-    S.text((W - f:width("Start")) // 2, self.start.y + (120 - f:height()) // 2, "Start", f, ui.WHITE)
+    S.text((W - f:width(tr("Start"))) // 2, self.start.y + (120 - f:height()) // 2, tr("Start"), f, ui.WHITE)
   end
   function v:on_tap(x, y)
     local function hit(r) return r and x >= r.x and x < r.x + r.w and y >= r.y and y < r.y + r.h end
@@ -417,7 +417,7 @@ end
 -- ---------------------------------------------------------------- buttons
 
 local Bar = ui.class(ui.View)
-local LABELS = { "New", "Undo", "Hint", "Flip", "More" }
+local LABELS = { tr("New"), tr("Undo"), tr("Hint"), tr("Flip"), tr("More") }
 function Bar:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local bw = (W - 2 * BX - 4 * 14) // 5
@@ -447,35 +447,35 @@ function Bar:on_tap(x)
         engine_move()
       elseif l == "Hint" then
         if thinking or C.status().state ~= "play" then return end
-        message = "Thinking of a hint…"
+        message = tr("Thinking of a hint…")
         board:redraw("fast")
         ui.after(30, function()
           C.options{ depth = 64, time = 2000, noise = 0, mistakes = 0, book = true }
           local m = C.think()
           hint = m
-          message = m and ("Hint: " .. m.san) or nil
+          message = m and (trf("Hint: %s", m.san)) or nil
           board:redraw("text")
         end)
       elseif l == "Flip" then st.flip = not st.flip; save(); board:redraw("text")
       elseif l == "More" then
-        ui.action_sheet{ title = "Chess", subtitle = level().name .. (st.mode == "two" and " · two players" or ""),
+        ui.action_sheet{ title = tr("Chess"), subtitle = level().name .. (st.mode == "two" and tr(" · two players") or ""),
           items = {
-            { label = "Resign", icon = "close", fn = function()
+            { label = tr("Resign"), icon = "close", fn = function()
                 if st.mode == "computer" and C.status().state == "play" and #st.moves > 0 and not st.recorded then
                   local r = st.stats[st.level] or { won = 0, lost = 0, drawn = 0 }
                   r.lost = r.lost + 1; st.stats[st.level] = r; st.recorded = true; save()
-                  message = "You resigned"
+                  message = tr("You resigned")
                   board:redraw("text")
                 end
               end },
-            { label = st.show_coords and "Hide coordinates" or "Show coordinates", icon = "text", fn = function()
+            { label = st.show_coords and tr("Hide coordinates") or tr("Show coordinates"), icon = "text", fn = function()
                 st.show_coords = not st.show_coords; save(); board:redraw("text") end },
-            { label = "Custom computer…", icon = "settings", fn = function() custom_screen(function() ui.redraw_all("full") end) end },
-            { label = "Copy position (FEN) to Notes", icon = "note", fn = function()
+            { label = tr("Custom computer…"), icon = "settings", fn = function() custom_screen(function() ui.redraw_all("full") end) end },
+            { label = tr("Copy position (FEN) to Notes"), icon = "note", fn = function()
                 local home = gx.paths and gx.paths.home or "/home/reader"
                 gx.fs.mkdir(home .. "/Notes")
                 gx.fs.write(home .. "/Notes/Chess position.txt", C.fen() .. "\n" .. table.concat(san_list, " ") .. "\n")
-                ui.toast("Saved in Notes", 2000) end },
+                ui.toast(tr("Saved in Notes"), 2000) end },
           } }
       end
       return

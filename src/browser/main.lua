@@ -98,18 +98,18 @@ function B.go(url, opts)
   if not url or url == "" then return end
   if url:match("^javascript:") then
     local p = page()
-    if not (p and p:status().js) then ui.toast("This link needs JavaScript (turned off in the browser settings)") end
+    if not (p and p:status().js) then ui.toast(tr("This link needs JavaScript (turned off in the browser settings)")) end
     return
   end
-  if url:match("^mailto:") or url:match("^tel:") then ui.toast("Email and phone links cannot be opened here"); return end
+  if url:match("^mailto:") or url:match("^tel:") then ui.toast(tr("Email and phone links cannot be opened here")); return end
   -- torrents: the Downloads app
   if url:match("^magnet:") then
     if gx.packages.get("org.glyphex.downloads") then gx.packages.launch("org.glyphex.downloads", "add:" .. url)
-    else ui.toast("Install the Downloads app to open magnet links") end
+    else ui.toast(tr("Install the Downloads app to open magnet links")) end
     return
   end
   if opts.new_tab then
-    if #tabs >= 8 then ui.toast("Close a tab first (8 at most)"); return end
+    if #tabs >= 8 then ui.toast(tr("Close a tab first (8 at most)")); return end
     cur = new_tab()
   end
   -- same page, other fragment: just scroll
@@ -186,9 +186,9 @@ end
 function B.ask_address()
   local e = entry()
   local text = e and e.url ~= "about:start" and e.url or ""
-  ui.ask_text{ title = "Search or enter an address", text = text, placeholder = "Search with " .. St.engine().name,
-    done_label = "Go", max_len = 2000, allow_empty = false,
-    hint = "Type words to search with " .. St.engine().name .. ", or an address such as gutenberg.org.",
+  ui.ask_text{ title = tr("Search or enter an address"), text = text, placeholder = trf("Search with %s", St.engine().name),
+    done_label = tr("Go"), max_len = 2000, allow_empty = false,
+    hint = trf("Type words to search with %s, or an address such as gutenberg.org.", St.engine().name),
     on_done = function(t)
       local url, _, auto = St.to_url(t)
       if url then B.go(url, { auto_https = auto }) end
@@ -212,7 +212,7 @@ end
 
 B.tabs = function() return tabs end
 function B.new_tab()
-  if #tabs >= 8 then ui.toast("Close a tab first (8 at most)"); return end
+  if #tabs >= 8 then ui.toast(tr("Close a tab first (8 at most)")); return end
   if cur and entry() then entry().scroll = cur.scroll end
   cur = new_tab()
   cur.hist[1] = { url = "about:start" }
@@ -254,7 +254,7 @@ function Toolbar:draw_self()
   local x = a.x + 26
   local label, sub
   if not e or e.url == "about:start" then
-    label = "Search or enter address"
+    label = tr("Search or enter address")
     ui.draw_icon("search", x - 6, 32, 48, 48, 36, ui.DARK, false)
     x = x + 48
     S.text_ellipsis(x, 18 + (76 - f:height()) // 2, label, ui.font(28), a.w - (x - a.x) - 20, ui.DARK)
@@ -266,7 +266,7 @@ function Toolbar:draw_self()
   end
   label = host_of(st and st.url or e.url):gsub("^www%.", "")
   sub = st and st.title ~= "" and st.title or nil
-  if e.reader then label = "Reader · " .. label end
+  if e.reader then label = trf("Reader · %s", label) end
   if sub then
     S.text_ellipsis(x, 24, label, f, a.w - (x - a.x) - 24)
     S.text_ellipsis(x, 24 + f:height(), sub, fs, a.w - (x - a.x) - 24, ui.DARK)
@@ -291,7 +291,7 @@ local function in_r(r, x) return x >= r.x and x < r.x + r.w end
 
 function Toolbar:on_tap(x)
   self:layout()
-  if in_r(self.r_back, x) then if not B.back() then ui.toast("This is the first page") end
+  if in_r(self.r_back, x) then if not B.back() then ui.toast(tr("This is the first page")) end
   elseif in_r(self.r_fwd, x) then B.forward()
   elseif in_r(self.r_addr, x) then B.ask_address()
   elseif in_r(self.r_reload, x) then
@@ -333,8 +333,8 @@ function Content:draw_self()
   if st.state == "loading" or st.state == "styling" then
     local host = host_of(e.url)
     local kb = st.bytes > 0 and string.format(" · %s", ui.size_text(st.bytes)) or ""
-    draw_message(CONTENT_Y + 260, "Loading " .. host .. "…", (st.state == "styling" and "Getting the page's styles" or
-      "Waiting for the site") .. kb .. "\n\nTap ✕ at the top to stop.")
+    draw_message(CONTENT_Y + 260, trf("Loading %s…", host), trf("%s%s\n\nTap ✕ at the top to stop.", (st.state == "styling" and tr("Getting the page's styles") or
+      tr("Waiting for the site")), kb))
     return
   end
   if st.state == "error" then
@@ -342,8 +342,7 @@ function Content:draw_self()
     return
   end
   if st.state == "download" then
-    draw_message(CONTENT_Y + 200, st.filename or "File", "This is a file, not a web page (" .. (st.content_type ~= "" and st.content_type or "unknown type") ..
-      ", " .. ui.size_text(st.size) .. ").")
+    draw_message(CONTENT_Y + 200, st.filename or tr("File"), trf("This is a file, not a web page (%s, %s).", (st.content_type ~= "" and st.content_type or tr("unknown type")), ui.size_text(st.size)))
     return
   end
   p:draw(0, CONTENT_Y, W, CONTENT_H, cur.scroll)
@@ -379,16 +378,16 @@ local function edit_control(h)
   elseif t == "submit" or t == "image" then
     submit(h.ctl)
   elseif t == "button" or t == "reset" or t == "file" then
-    ui.toast(t == "file" and "Uploading files is not supported yet" or (p:status().js and "This button does nothing here" or "This button needs JavaScript (turned off in the browser settings)"))
+    ui.toast(t == "file" and tr("Uploading files is not supported yet") or (p:status().js and tr("This button does nothing here") or tr("This button needs JavaScript (turned off in the browser settings)")))
   else
     local value = p:form_value(h.ctl)
     local search = t == "search" or (h.name or ""):match("^q$") or (h.name or ""):match("search") or (h.name or ""):match("query")
     local multi = t == "textarea"
     local auto = search or t == "password"
     local edit = multi and ui.edit_text or ui.ask_text
-    edit{ title = h.text ~= "" and h.text or (t == "password" and "Password" or "Text"), text = value,
+    edit{ title = h.text ~= "" and h.text or (t == "password" and tr("Password") or tr("Text")), text = value,
       mask = t == "password", placeholder = p:form_placeholder(h.ctl), max_len = multi and 20000 or 500,
-      done_label = auto and "Go" or "Done", allow_empty = true, multiline = multi,
+      done_label = auto and tr("Go") or tr("Done"), allow_empty = true, multiline = multi,
       on_done = function(v)
         p:form_set(h.ctl, v)
         p:form_changed(h.ctl)
@@ -445,7 +444,7 @@ function B.page_turn(d)
   local h = st.height or 0
   local y
   if d > 0 then
-    if cur.scroll + CONTENT_H >= h then ui.toast("End of the page", 900); return end
+    if cur.scroll + CONTENT_H >= h then ui.toast(tr("End of the page"), 900); return end
     y = p:next_page(cur.scroll, CONTENT_H)
   else
     if cur.scroll <= 0 then return end
@@ -475,7 +474,7 @@ function Status:draw_self()
   local e = entry()
   local p = e and e.page
   if not p then
-    S.text(M, y0 + (BOT_H - f:height()) // 2, St.prefs.private and "Private browsing" or "", f, ui.DARK)
+    S.text(M, y0 + (BOT_H - f:height()) // 2, St.prefs.private and tr("Private browsing") or "", f, ui.DARK)
     S.text(W - M - f:width(gx.time.clock()), y0 + (BOT_H - f:height()) // 2, gx.time.clock(), f, ui.DARK)
     return
   end
@@ -483,13 +482,13 @@ function Status:draw_self()
   local left, mid, right = "", "", ""
   if st.state == "ready" or st.state == "done" then
     local n, i = page_count(st)
-    left = string.format("Page %d of %d", math.min(i, n), n)
-    if st.state == "ready" and st.images > 0 then mid = string.format("Pictures %d/%d", st.images_loaded, st.images) end
+    left = trf("Page %d of %d", math.min(i, n), n)
+    if st.state == "ready" and st.images > 0 then mid = trf("Pictures %d/%d", st.images_loaded, st.images) end
   elseif st.state == "loading" or st.state == "styling" then
-    left = "Loading…"
+    left = tr("Loading…")
   end
-  if st.blocked > 0 then right = st.blocked .. (st.blocked == 1 and " ad blocked" or " ads blocked") end
-  if St.prefs.private then right = (right ~= "" and right .. " · " or "") .. "Private" end
+  if st.blocked > 0 then right = trn("%s ad blocked", "%s ads blocked", st.blocked) end
+  if St.prefs.private then right = trf("%sPrivate", (right ~= "" and right .. " · " or "")) end
   local ty = y0 + (BOT_H - f:height()) // 2
   S.text(M, ty, left, f)
   S.text((W - f:width(mid)) // 2, ty, mid, f, ui.DARK)

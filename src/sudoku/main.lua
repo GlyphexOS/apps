@@ -13,7 +13,7 @@ local ui = require("ui")
 local S = gx.screen
 local W, H = ui.W, ui.H
 
-local LEVELS = { { "easy", "Easy", 40 }, { "medium", "Medium", 33 }, { "hard", "Hard", 28 }, { "expert", "Expert", 24 } }
+local LEVELS = { { "easy", tr("Easy"), 40 }, { "medium", tr("Medium"), 33 }, { "hard", tr("Hard"), 28 }, { "expert", tr("Expert"), 24 } }
 
 local st = { level = "medium", grid = nil, given = nil, sol = nil, notes = nil, undo = {}, elapsed = 0,
              best = {}, show_errors = true, done = false, hints = 0 }
@@ -163,8 +163,8 @@ local Board = ui.class(ui.View)
 function Board:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local lv = level_info(st.level)
-  S.text(GX, 24, lv[2] .. (st.hints > 0 and (" · " .. st.hints .. (st.hints == 1 and " hint" or " hints")) or ""), ui.font(28, true))
-  local t = fmt_time(elapsed()) .. (st.best[st.level] and ("  ·  best " .. fmt_time(st.best[st.level])) or "")
+  S.text(GX, 24, lv[2] .. (st.hints > 0 and (" · " .. trn("%s hint", "%s hints", st.hints)) or ""), ui.font(28, true))
+  local t = fmt_time(elapsed()) .. (st.best[st.level] and (trf("  ·  best %s", fmt_time(st.best[st.level]))) or "")
   S.text(W - GX - ui.font(26):width(t), 26, t, ui.font(26), ui.DARK)
   local selv = sel and st.grid[sel] or 0
   for i = 1, 81 do
@@ -212,9 +212,8 @@ local function check_done()
   if record and st.hints == 0 then st.best[st.level] = math.floor(t) end
   save()
   ui.after(300, function()
-    ui.dialog{ title = "Solved!", text = "Time " .. fmt_time(t) .. (st.hints > 0 and (" with " .. st.hints .. " hints") or "") ..
-      ((record and st.hints == 0) and "\nA new best time." or ""),
-      buttons = { { label = "Look" }, { label = "New puzzle", on_tap = function() new_game() end } } }
+    ui.dialog{ title = tr("Solved!"), text = trf("Time %s%s%s", fmt_time(t), (st.hints > 0 and (trf(" with %s hints", st.hints)) or ""), ((record and st.hints == 0) and tr("\nA new best time.") or "")),
+      buttons = { { label = tr("Look") }, { label = tr("New puzzle"), on_tap = function() new_game() end } } }
   end)
 end
 
@@ -243,7 +242,7 @@ function Board:on_tap(x, y)
   local c, r = (x - GX) // CELLW, (y - GY) // CELLW
   if c < 0 or c > 8 or r < 0 or r > 8 then return end
   local i = r * 9 + c + 1
-  sel = sel == i and nil or i
+  if sel == i then sel = nil else sel = i end
   self:redraw("fast")
 end
 
@@ -264,7 +263,7 @@ function Pad:draw_self()
     S.text(x + (kw - f:width(tostring(n))) // 2, self.y + 8 + (104 - f:height()) // 2, tostring(n), f, full and ui.LIGHT or ui.BLACK)
     self.keys[n] = { x = x, y = self.y, w = kw, h = 120 }
   end
-  local tools = { notes_mode and "Notes: on" or "Notes: off", "Erase", "Undo", "Hint", "More" }
+  local tools = { notes_mode and tr("Notes: on") or tr("Notes: off"), tr("Erase"), tr("Undo"), tr("Hint"), tr("More") }
   local tw = (W - 2 * GX - 4 * 12) // 5
   self.tools = {}
   for k, l in ipairs(tools) do
@@ -298,28 +297,28 @@ function Pad:on_tap(x, y)
         end
         if target then st.hints = st.hints + 1; sel = target; set_cell(target, st.sol[target], false); self:redraw("text") end
       else
-        ui.action_sheet{ title = "Sudoku", subtitle = level_info(st.level)[2],
+        ui.action_sheet{ title = tr("Sudoku"), subtitle = level_info(st.level)[2],
           quick = {
-            { label = "Easy", icon = "play", fn = function() new_game("easy") end },
-            { label = "Medium", icon = "play", fn = function() new_game("medium") end },
-            { label = "Hard", icon = "play", fn = function() new_game("hard") end },
-            { label = "Expert", icon = "play", fn = function() new_game("expert") end },
+            { label = tr("Easy"), icon = "play", fn = function() new_game("easy") end },
+            { label = tr("Medium"), icon = "play", fn = function() new_game("medium") end },
+            { label = tr("Hard"), icon = "play", fn = function() new_game("hard") end },
+            { label = tr("Expert"), icon = "play", fn = function() new_game("expert") end },
           },
           items = {
-            { label = st.show_errors and "Mistakes: shown at once" or "Mistakes: hidden", icon = "check",
-              sub = "Tap to change", fn = function() st.show_errors = not st.show_errors; save(); ui.redraw_all("text") end },
-            { label = "Check the board", icon = "search", fn = function()
+            { label = st.show_errors and tr("Mistakes: shown at once") or tr("Mistakes: hidden"), icon = "check",
+              sub = tr("Tap to change"), fn = function() st.show_errors = not st.show_errors; save(); ui.redraw_all("text") end },
+            { label = tr("Check the board"), icon = "search", fn = function()
                 local wrong = 0
                 for i = 1, 81 do if st.grid[i] ~= 0 and st.grid[i] ~= st.sol[i] then wrong = wrong + 1 end end
-                ui.toast(wrong == 0 and "No mistakes so far" or (wrong .. (wrong == 1 and " square is" or " squares are") .. " wrong"), 2500)
+                ui.toast(wrong == 0 and tr("No mistakes so far") or (trf("%s wrong", trn("%s square is", "%s squares are", wrong))), 2500)
               end },
-            { label = "Start this puzzle again", icon = "refresh", fn = function()
+            { label = tr("Start this puzzle again"), icon = "refresh", fn = function()
                 for i = 1, 81 do if not st.given[i] then st.grid[i] = 0; st.notes[i] = 0 end end
                 st.undo, st.done = {}, false; save(); ui.redraw_all("text") end },
-            { label = "Best times", icon = "stats", sub = (function()
+            { label = tr("Best times"), icon = "stats", sub = (function()
                 local t = {}
                 for _, l in ipairs(LEVELS) do if st.best[l[1]] then t[#t + 1] = l[2] .. " " .. fmt_time(st.best[l[1]]) end end
-                return #t > 0 and table.concat(t, " · ") or "None yet" end)(), fn = function() end },
+                return #t > 0 and table.concat(t, " · ") or tr("None yet") end)(), fn = function() end },
           } }
       end
       return

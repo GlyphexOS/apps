@@ -25,24 +25,24 @@ local function card_values()
   local load = gx.system.load and gx.system.load() or { cpu = 0, irq_per_s = 0, tasks = {} }
   local wifi = ui.wifi_status()
   local l = gx.light.get()
-  local state = b.full and "full" or b.charging and "charging" or (b.usb and "USB power" or "on battery")
+  local state = b.full and "full" or b.charging and "charging" or (b.usb and tr("USB power") or tr("on battery"))
   local left = (st.ready and st.minutes_left) or (b.minutes_left and b.minutes_left >= 0 and b.minutes_left)
   local up = (sys.uptime_ms or gx.uptime()) // 1000
   local cards = {
-    { "Battery", b.percent .. "%", string.format("%d mV · %s%s", b.voltage_mv, state,
-        st.health and string.format(" · health %d%%", st.health) or "") },
-    { "Power draw", math.abs(b.power_mw or 0) .. " mW", string.format("%+d mA · %s", b.current_ma or 0,
-        left and (ui.hours_minutes(left) .. " left") or "time left: learning") },
-    { "CPU", string.format("%.1f%%", load.cpu or 0), string.format("%d interrupts/s", load.irq_per_s or 0) },
-    { "Memory free", string.format("%d MB", sys.memory_free // 1048576),
-        string.format("of %d MB · this app %d KB", sys.memory_total // 1048576, (sys.memory_used or 0) // 1024) },
-    { "Storage free", string.format("%.1f GB", (sys.storage_free or 0) / 1073741824),
-        string.format("of %.1f GB", (sys.storage_total or 0) / 1073741824) },
-    { "Running for", ui.duration_text(up, true), sys.name .. " " .. sys.version },
-    { "Wi-Fi", wifi.enabled and (wifi.state == "connected" and (wifi.signal .. "%") or wifi.state) or "off",
+    { tr("Battery"), b.percent .. "%", trf("%d mV · %s%s", b.voltage_mv, state,
+        st.health and trf(" · health %d%%", st.health) or "") },
+    { tr("Power draw"), trf("%s mW", math.abs(b.power_mw or 0)), trf("%+d mA · %s", b.current_ma or 0,
+        left and (trf("%s left", ui.hours_minutes(left))) or tr("time left: learning")) },
+    { "CPU", string.format("%.1f%%", load.cpu or 0), trf("%d interrupts/s", load.irq_per_s or 0) },
+    { tr("Memory free"), trf("%d MB", sys.memory_free // 1048576),
+        trf("of %d MB · this app %d KB", sys.memory_total // 1048576, (sys.memory_used or 0) // 1024) },
+    { tr("Storage free"), trf("%.1f GB", (sys.storage_free or 0) / 1073741824),
+        trf("of %.1f GB", (sys.storage_total or 0) / 1073741824) },
+    { tr("Running for"), ui.duration_text(up, true), sys.name .. " " .. sys.version },
+    { tr("Wi-Fi"), wifi.enabled and (wifi.state == "connected" and (wifi.signal .. "%") or wifi.state) or "off",
         wifi.state == "connected" and ((wifi.ssid or "") .. " · " .. (wifi.ip or "")) or
-        (wifi.ftp and "FTP on" or (wifi.error or "")) },
-    { "Front light", l.on and (l.brightness .. "%") or "off", "colour " .. l.warmth .. "% warm" },
+        (wifi.ftp and tr("FTP on") or (wifi.error or "")) },
+    { tr("Front light"), l.on and (l.brightness .. "%") or "off", trf("colour %s%% warm", l.warmth) },
   }
   return cards, load
 end
@@ -51,7 +51,7 @@ local Top = ui.class(ui.View)
 function Top:draw_self()
   S.fill(0, 0, W, TOP, ui.WHITE)
   S.fill(0, TOP - 2, W, 2, ui.BLACK)
-  S.text(M, (TOP - ui.font(38, true):height()) // 2, "System Monitor", ui.font(38, true))
+  S.text(M, (TOP - ui.font(38, true):height()) // 2, tr("System Monitor"), ui.font(38, true))
 end
 
 local Card = ui.class(ui.View)
@@ -80,7 +80,7 @@ local list_y = TOP + 24 + 4 * (CH + 20) + 4
 local Tabs = ui.class(ui.View)
 function Tabs:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-  local names = { { "tasks", "Busiest tasks" }, { "hw", "Hardware" } }
+  local names = { { "tasks", tr("Busiest tasks") }, { "hw", tr("Hardware") } }
   local tw = W // 2
   for i, t in ipairs(names) do
     local on = t[1] == tab

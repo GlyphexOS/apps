@@ -13,7 +13,7 @@ local W, H = ui.W, ui.H
 
 local COLS, ROWS, CELL = 20, 19, 52
 local GX, GY = (W - COLS * CELL) // 2, 110
-local SPEEDS = { relaxed = { "Relaxed", 700 }, normal = { "Normal", 480 }, fast = { "Fast", 320 } }
+local SPEEDS = { relaxed = { tr("Relaxed"), 700 }, normal = { tr("Normal"), 480 }, fast = { tr("Fast"), 320 } }
 
 local st = { speed = "normal", walls = true, best = {} }
 do
@@ -55,8 +55,8 @@ end
 local function draw_header()
   S.fill(0, 0, W, GY - 6, ui.WHITE)
   local f = ui.font(30, true)
-  S.text(GX, 30, "Score " .. score, f)
-  local b = "Best " .. (st.best[best_key()] or 0) .. " · " .. SPEEDS[st.speed][1] .. (st.walls and ", walls" or ", wraps around")
+  S.text(GX, 30, trf("Score %s", score), f)
+  local b = trf("Best %s · %s%s", (st.best[best_key()] or 0), SPEEDS[st.speed][1], (st.walls and tr(", walls") or tr(", wraps around")))
   S.text(W - GX - ui.font(24):width(b), 36, b, ui.font(24), ui.DARK)
 end
 
@@ -76,7 +76,7 @@ local function draw_all()
   for i, p in ipairs(snake) do draw_cell(p[1], p[2], i == 1 and "head" or "body") end
   if food then draw_cell(food[1], food[2], "food") end
   if paused or not alive then
-    local t = not alive and "Game over · tap to play again" or "Paused · tap to go on"
+    local t = not alive and tr("Game over · tap to play again") or tr("Paused · tap to go on")
     local f = ui.font(36, true)
     local w = f:width(t) + 80
     S.rrect((W - w) // 2, GY + ROWS * CELL // 2 - 50, w, 100, 50, ui.BLACK)
@@ -181,7 +181,7 @@ function Pad:draw_self()
   end
   self.opt = { x = 40, y = cy - 42, w = 200, h = 84 }
   S.rrect_outline(40, cy - 42, 200, 84, 42, 3, ui.BLACK)
-  S.text(40 + (200 - ui.font(26, true):width("Options")) // 2, cy - ui.font(26, true):height() // 2, "Options", ui.font(26, true))
+  S.text(40 + (200 - ui.font(26, true):width(tr("Options"))) // 2, cy - ui.font(26, true):height() // 2, tr("Options"), ui.font(26, true))
 end
 function Pad:on_tap(x, y)
   for d, p in pairs(self.k or {}) do if x >= p[1] and x < p[1] + 96 and y >= p[2] and y < p[2] + 96 then turn(d) return end end
@@ -189,15 +189,15 @@ function Pad:on_tap(x, y)
   if o and x >= o.x and x < o.x + o.w and y >= o.y and y < o.y + o.h then
     paused = alive and true or paused
     stop()
-    ui.action_sheet{ title = "Snake", subtitle = SPEEDS[st.speed][1] .. (st.walls and " · walls" or " · wraps around"),
+    ui.action_sheet{ title = tr("Snake"), subtitle = SPEEDS[st.speed][1] .. (st.walls and tr(" · walls") or tr(" · wraps around")),
       quick = {
-        { label = "Relaxed", icon = "play", fn = function() st.speed = "relaxed"; save(); new_game() end },
-        { label = "Normal", icon = "play", fn = function() st.speed = "normal"; save(); new_game() end },
-        { label = "Fast", icon = "play", fn = function() st.speed = "fast"; save(); new_game() end },
+        { label = tr("Relaxed"), icon = "play", fn = function() st.speed = "relaxed"; save(); new_game() end },
+        { label = tr("Normal"), icon = "play", fn = function() st.speed = "normal"; save(); new_game() end },
+        { label = tr("Fast"), icon = "play", fn = function() st.speed = "fast"; save(); new_game() end },
       },
       items = {
-        { label = st.walls and "Walls: on" or "Walls: off (wraps around)", icon = "select", fn = function() st.walls = not st.walls; save(); new_game() end },
-        { label = "New game", icon = "refresh", fn = new_game },
+        { label = st.walls and tr("Walls: on") or tr("Walls: off (wraps around)"), icon = "select", fn = function() st.walls = not st.walls; save(); new_game() end },
+        { label = tr("New game"), icon = "refresh", fn = new_game },
       } }
   end
 end

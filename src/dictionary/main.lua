@@ -360,7 +360,7 @@ local function layout(text, w, page_h)
         y = y + 4
       elseif also then
         local nw = fbold:width("88.") + 14
-        flow(also, fsmall, nil, nw + 30, nw, true, { text = "Also:", font = fsmallb })
+        flow(also, fsmall, nil, nw + 30, nw, true, { text = tr("Also:"), font = fsmallb })
         y = y + 6
       elseif trimmed:match("^[“\"]") or #indent >= 2 then
         local nw = fbold:width("88.") + 14
@@ -431,19 +431,19 @@ end
 local function not_found(scr, word, top)
   local items = {}
   local close = did_you_mean(word, 8)
-  for _, w in ipairs(close) do items[#items + 1] = { title = w, sub = "Did you mean?", fn = function() define(w, true) end } end
+  for _, w in ipairs(close) do items[#items + 1] = { title = w, sub = tr("Did you mean?"), fn = function() define(w, true) end } end
   for _, w in ipairs(suggestions(word:sub(1, math.max(2, #word - 2)), 8)) do
     local dup = false
     for _, c in ipairs(close) do if c:lower() == w:lower() then dup = true end end
-    if not dup then items[#items + 1] = { title = w, sub = "Starts like it", fn = function() define(w, true) end } end
+    if not dup then items[#items + 1] = { title = w, sub = tr("Starts like it"), fn = function() define(w, true) end } end
   end
   local Msg = ui.class(ui.View)
   function Msg:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     local f = ui.font(30)
     local n = #enabled_dicts()
-    S.text_wrap(M, self.y + 24, "“" .. word .. "” is not in " .. (n == 0 and "any dictionary: none is switched on." or
-      (n == 1 and enabled_dicts()[1].name or "your dictionaries") .. "."), f, W - 2 * M, 3, 4, ui.DARK)
+    S.text_wrap(M, self.y + 24, trf("“%s” is not in %s", word, (n == 0 and tr("any dictionary: none is switched on.") or
+      (n == 1 and enabled_dicts()[1].name or tr("your dictionaries")) .. ".")), f, W - 2 * M, 3, 4, ui.DARK)
   end
   scr:add(Msg{ x = 0, y = top, w = W, h = 120 })
   local p = scr:add(ui.Pager{ x = 0, y = top + 120, w = W, h = H - top - 120, item_h = 110, items = items,
@@ -465,16 +465,16 @@ function define(word, push_history)
       local on = toggle_fav(headword)
       header.actions[1].icon = on and "star" or "star_outline"
       header:redraw("fast")
-      ui.toast(on and "Added to favourites" or "Removed from favourites")
+      ui.toast(on and tr("Added to favourites") or tr("Removed from favourites"))
     end }
   end
   header = scr:add(ui.Header{ title = headword, actions = results[1] and { star_action(), { icon = "more", fn = function(r)
     local items = {
-      { label = "Random word", fn = function() local w = random_word(); if w then define(w) end end },
-      { label = "Search", fn = function() search_screen() end },
+      { label = tr("Random word"), fn = function() local w = random_word(); if w then define(w) end end },
+      { label = tr("Search"), fn = function() search_screen() end },
     }
     if cards[headword] then
-      items[#items + 1] = { label = "Reset flashcard progress", fn = function() cards[headword] = nil; save_cards(); ui.toast("Card reset") end }
+      items[#items + 1] = { label = tr("Reset flashcard progress"), fn = function() cards[headword] = nil; save_cards(); ui.toast(tr("Card reset")) end }
     end
     ui.menu{ anchor = r, items = items }
   end } } or {} })
@@ -493,7 +493,7 @@ function define(word, push_history)
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     local r = results[idx]
     local f = ui.font(22)
-    local t = r.dict .. (r.form_of and ("   ·   “" .. r.form_of .. "” is a form of “" .. r.word .. "”") or "")
+    local t = r.dict .. (r.form_of and (trf("   ·   “%s” is a form of “%s”", r.form_of, r.word)) or "")
     S.text_ellipsis(M, self.y + (self.h - f:height()) // 2, t, f, W - 2 * M, ui.DARK)
   end
   local Tabs = ui.class(ui.View)
@@ -548,7 +548,7 @@ function search_screen(initial)
   function Bar:on_tap(x) if x < 110 then ui.pop_screen() end end
   scr:add(Bar{ x = 0, y = 0, w = W, h = BAR })
   local edit = scr:add(ui.TextEdit{ x = 110, y = 14, w = W - 130, h = 84, text = initial or "", multiline = false,
-                                    placeholder = "Type a word", font = ui.font(36), max_len = 60 })
+                                    placeholder = tr("Type a word"), font = ui.font(36), max_len = 60 })
   local items = {}
   local list = scr:add(ui.Pager{ x = 0, y = BAR, w = W, h = kb_y - BAR, item_h = 92, items = items, footer = false,
     draw_item = function(_, it, x, y, w, h)
@@ -570,7 +570,7 @@ function search_screen(initial)
     if q == "" then
       for i = 1, math.min(#history, 5) do
         local w = history[i].word
-        out[#out + 1] = { title = w, right = "recent", gray = ui.DARK, fn = function() define(w) end }
+        out[#out + 1] = { title = w, right = tr("recent"), gray = ui.DARK, fn = function() define(w) end }
       end
     else
       local per = list:per_page()
@@ -578,9 +578,9 @@ function search_screen(initial)
       for _, w in ipairs(sug) do out[#out + 1] = { title = w, bold = w:lower() == q:lower(), fn = function() define(w) end } end
       if #sug == 0 and #q >= 3 then
         for _, w in ipairs(did_you_mean(q, per)) do
-          out[#out + 1] = { title = w, right = "did you mean?", fn = function() define(w) end }
+          out[#out + 1] = { title = w, right = tr("did you mean?"), fn = function() define(w) end }
         end
-        if #out == 0 then out[1] = { title = "No matches", gray = ui.GRAY } end
+        if #out == 0 then out[1] = { title = tr("No matches"), gray = ui.GRAY } end
       end
     end
     list:set_items(out)
@@ -590,7 +590,7 @@ function search_screen(initial)
     if pending then ui.cancel(pending) end
     pending = ui.after(250, function() pending = nil; refresh() end)
   end
-  scr:add(ui.Keyboard{ y = kb_y, enter_label = "Look up",
+  scr:add(ui.Keyboard{ y = kb_y, enter_label = tr("Look up"),
     on_text = function(t) edit:insert(t) end,
     on_backspace = function() edit:backspace() end,
     on_delete_word = function() edit:delete_word() end,
@@ -619,30 +619,30 @@ function word_list(kind)
     elseif kind == "favourites" then
       for _, f in ipairs(fav_list) do
         local c = cards[f.word]
-        out[#out + 1] = { title = f.word, right = c and ("box " .. c.box) or nil, fn = function() define(f.word, false) end,
-          long = function(_, r) ui.menu{ anchor = r, items = { { label = "Remove from favourites", danger = true,
+        out[#out + 1] = { title = f.word, right = c and (trf("box %s", c.box)) or nil, fn = function() define(f.word, false) end,
+          long = function(_, r) ui.menu{ anchor = r, items = { { label = tr("Remove from favourites"), danger = true,
             fn = function() toggle_fav(f.word); ui.pop_screen(); word_list(kind) end } } } end }
       end
     elseif kind == "books" then
       for _, b in ipairs(book_words()) do
-        out[#out + 1] = { title = b.word, sub = b.book ~= "" and ("in " .. b.book) or nil, fn = function() define(b.word, false) end }
+        out[#out + 1] = { title = b.word, sub = b.book ~= "" and (trf("in %s", b.book)) or nil, fn = function() define(b.word, false) end }
       end
     end
     return out
   end
-  local titles = { history = "Recent searches", favourites = "Favourites", books = "Words from your books" }
-  local empties = { history = "Words you look up appear here.",
-    favourites = "Tap the star on a definition to keep the word here. Favourites are also your flashcards.",
-    books = "Words you look up while reading in Lectern appear here, with the book they came from." }
+  local titles = { history = tr("Recent searches"), favourites = tr("Favourites"), books = tr("Words from your books") }
+  local empties = { history = tr("Words you look up appear here."),
+    favourites = tr("Tap the star on a definition to keep the word here. Favourites are also your flashcards."),
+    books = tr("Words you look up while reading in Lectern appear here, with the book they came from.") }
   local actions = {}
   if kind == "history" then
-    actions[1] = { label = "Clear", fn = function()
-      ui.confirm{ title = "Clear recent searches?", ok = "Clear", on_ok = function()
+    actions[1] = { label = tr("Clear"), fn = function()
+      ui.confirm{ title = tr("Clear recent searches?"), ok = tr("Clear"), on_ok = function()
         history = {}; save_history(); ui.pop_screen(); word_list(kind) end } end }
   elseif kind == "books" then
-    actions[1] = { label = "Clear", fn = function()
-      ui.confirm{ title = "Forget words from your books?", text = "The list of words you looked up while reading is cleared.",
-        ok = "Clear", on_ok = function() gx.fs.write(SHARED_LOOKUPS, ""); ui.pop_screen(); word_list(kind) end } end }
+    actions[1] = { label = tr("Clear"), fn = function()
+      ui.confirm{ title = tr("Forget words from your books?"), text = tr("The list of words you looked up while reading is cleared."),
+        ok = tr("Clear"), on_ok = function() gx.fs.write(SHARED_LOOKUPS, ""); ui.pop_screen(); word_list(kind) end } end }
   end
   ui.list_screen{ title = titles[kind], items = items(), empty = empties[kind], actions = actions, item_h = 110 }
 end
@@ -652,26 +652,23 @@ end
 function flashcards()
   local all, due = deck()
   if #all == 0 then
-    ui.dialog{ title = "Flashcards", text = "Your flashcards are your favourite words" ..
-      (cfg.book_cards and " and the words you looked up while reading" or "") ..
-      ". Star a word on its definition to add it.", buttons = { { label = "OK" } } }
+    ui.dialog{ title = tr("Flashcards"), text = trf("Your flashcards are your favourite words%s. Star a word on its definition to add it.", (cfg.book_cards and tr(" and the words you looked up while reading") or "")), buttons = { { label = tr("OK") } } }
     return
   end
   if #due == 0 then
     local nxt
     for _, w in ipairs(all) do local c = cards[w]; if c and (not nxt or c.due < nxt) then nxt = c.due end end
-    ui.dialog{ title = "All done", text = "No card to review today (" .. #all .. " in your deck)." ..
-      (nxt and ("\n\nThe next ones come back in " .. (nxt - today()) .. " day" .. (nxt - today() == 1 and "" or "s") .. ".") or ""),
-      buttons = { { label = "Review all anyway", on_tap = function()
+    ui.dialog{ title = tr("All done"), text = trf("No card to review today (%s in your deck).%s", #all, (nxt and (trf("\n\nThe next ones come back in %s day%s.", (nxt - today()), (nxt - today() == 1 and "" or "s"))) or "")),
+      buttons = { { label = tr("Review all anyway"), on_tap = function()
         for _, w in ipairs(all) do cards[w] = cards[w] or { box = 0, due = 0 }; cards[w].due = 0 end
-        flashcards() end }, { label = "OK" } } }
+        flashcards() end }, { label = tr("OK") } } }
     return
   end
   -- shuffle
   for i = #due, 2, -1 do local j = math.random(1, i); due[i], due[j] = due[j], due[i] end
   local st = { i = 1, shown = false, right = 0, wrong = 0 }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  local header = scr:add(ui.Header{ title = "Flashcards", subtitle = "" })
+  local header = scr:add(ui.Header{ title = tr("Flashcards"), subtitle = "" })
   local Card = ui.class(ui.View)
   local buttons = {}
   local function set_buttons()
@@ -683,10 +680,10 @@ function flashcards()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     if st.i > #due then
       local f = ui.font(40, true)
-      local t = "Done for today"
+      local t = tr("Done for today")
       S.text(self.x + (self.w - f:width(t)) // 2, self.y + 200, t, f)
       local fs = ui.font(30)
-      local s = string.format("%d remembered, %d to practise again", st.right, st.wrong)
+      local s = trf("%d remembered, %d to practise again", st.right, st.wrong)
       S.text(self.x + (self.w - fs:width(s)) // 2, self.y + 280, s, fs, ui.DARK)
       return
     end
@@ -696,24 +693,24 @@ function flashcards()
     S.text(self.x + (self.w - f:width(w)) // 2, self.y + 90, w, f)
     local c = cards[w]
     local fs = ui.font(22)
-    local tag = c and ("box " .. c.box .. " of 5") or "new card"
+    local tag = c and (trf("box %s of 5", c.box)) or tr("new card")
     S.text(self.x + (self.w - fs:width(tag)) // 2, self.y + 90 + f:height() + 10, tag, fs, ui.DARK)
     if st.shown then
       local r = lookup(w)[1]
-      local text = r and r.text or "(no definition found)"
+      local text = r and r.text or tr("(no definition found)")
       local pages = layout(text, self.w - 4 * M, self.h - 300)
       for _, run in ipairs(pages[1]) do
         S.text(self.x + 2 * M + run.x, self.y + 240 + run.y, run.text, run.font, run.gray)
       end
     else
-      local hint = "Do you know what it means?"
+      local hint = tr("Do you know what it means?")
       local fh = ui.font(30)
       S.text(self.x + (self.w - fh:width(hint)) // 2, self.y + self.h // 2, hint, fh, ui.DARK)
     end
   end
   local card = scr:add(Card{ x = 0, y = 112, w = W, h = H - 112 - 150 })
   local function update_sub()
-    header.subtitle = st.i <= #due and string.format("Card %d of %d", st.i, #due) or "Finished"
+    header.subtitle = st.i <= #due and trf("Card %d of %d", st.i, #due) or tr("Finished")
   end
   local function answer(ok)
     local w = due[st.i]
@@ -730,11 +727,11 @@ function flashcards()
     scr:redraw("text")
   end
   local by = H - 130
-  buttons[1] = scr:add(ui.Button{ x = M, y = by, w = W - 2 * M, h = 96, label = "Show the meaning", style = "filled",
+  buttons[1] = scr:add(ui.Button{ x = M, y = by, w = W - 2 * M, h = 96, label = tr("Show the meaning"), style = "filled",
     on_tap = function() st.shown = true; set_buttons(); scr:redraw("text") end })
-  buttons[2] = scr:add(ui.Button{ x = M, y = by, w = (W - 3 * M) // 2, h = 96, label = "Again",
+  buttons[2] = scr:add(ui.Button{ x = M, y = by, w = (W - 3 * M) // 2, h = 96, label = tr("Again"),
     on_tap = function() answer(false) end })
-  buttons[3] = scr:add(ui.Button{ x = M + (W - 3 * M) // 2 + M, y = by, w = (W - 3 * M) // 2, h = 96, label = "I knew it",
+  buttons[3] = scr:add(ui.Button{ x = M + (W - 3 * M) // 2 + M, y = by, w = (W - 3 * M) // 2, h = 96, label = tr("I knew it"),
     style = "filled", on_tap = function() answer(true) end })
   update_sub()
   set_buttons()
@@ -745,7 +742,7 @@ end
 
 function browse(dict_id, from)
   local ds = enabled_dicts()
-  if #ds == 0 then ui.toast("No dictionary is switched on") return end
+  if #ds == 0 then ui.toast(tr("No dictionary is switched on")) return end
   dict_id = dict_id or ds[1].id
   if not from then
     -- letters
@@ -754,10 +751,10 @@ function browse(dict_id, from)
       items[#items + 1] = { title = c:upper(), fn = function() browse(dict_id, c) end }
     end
     local scr = ui.list_screen{ title = "A–Z", items = items, item_h = 150,
-      actions = #ds > 1 and { { label = "Dictionary", fn = function()
+      actions = #ds > 1 and { { label = tr("Dictionary"), fn = function()
         local opts = {}
         for _, d in ipairs(ds) do opts[#opts + 1] = { id = d.id, label = d.name } end
-        ui.choose{ title = "Browse which dictionary?", options = opts, selected = dict_id,
+        ui.choose{ title = tr("Browse which dictionary?"), options = opts, selected = dict_id,
           on_choose = function(id) ui.pop_screen(); browse(id) end }
       end } } or nil,
       draw_item = function(it, x, y, w, h)
@@ -789,12 +786,12 @@ function browse(dict_id, from)
     local start = stack[#stack]
     local words = gx.dict.browse(start, per + 1, dict_id) or {}
     local items = {}
-    if #stack > 1 then items[#items + 1] = { nav = -1, title = "‹  Previous" } end
+    if #stack > 1 then items[#items + 1] = { nav = -1, title = tr("‹  Previous") } end
     for i = 1, math.min(per, #words) do
       local w = words[i]
       items[#items + 1] = { title = w, fn = function() define(w) end }
     end
-    if #words > per then items[#items + 1] = { nav = 1, title = "Next  ›", next = words[per + 1] } end
+    if #words > per then items[#items + 1] = { nav = 1, title = tr("Next  ›"), next = words[per + 1] } end
     header.title = (words[1] or start) .. "  …"
     pager:set_items(items)
   end
@@ -821,8 +818,8 @@ function dictionaries()
     local out = {}
     local list = dict_list()
     for i, d in ipairs(list) do
-      out[#out + 1] = { title = d.name, sub = string.format("%s words%s", ui.number and ui.number(d.words) or tostring(d.words),
-        d.user and "  ·  your Dictionaries folder" or "  ·  included"), check = d.enabled,
+      out[#out + 1] = { title = d.name, sub = trf("%s words%s", ui.number and ui.number(d.words) or tostring(d.words),
+        d.user and tr("  ·  your Dictionaries folder") or tr("  ·  included")), check = d.enabled,
         fn = function()
           local off = {}
           for _, x in ipairs(list) do if not x.enabled then off[#off + 1] = x.id end end
@@ -835,32 +832,27 @@ function dictionaries()
         end,
         long = function(_, r)
           ui.menu{ anchor = r, items = {
-            { label = "Move up", disabled = i == 1, fn = function()
+            { label = tr("Move up"), disabled = i == 1, fn = function()
               list[i], list[i - 1] = list[i - 1], list[i]
               local ids = {}
               for _, x in ipairs(list) do ids[#ids + 1] = x.id end
               cfg.order = table.concat(ids, ","); save_cfg()
               scr:set_items(items()); scr:redraw("text")
             end },
-            { label = "About this dictionary", fn = function()
-              ui.dialog{ title = d.name, text = (d.description ~= "" and d.description or "No description.") ..
-                "\n\n" .. d.words .. " entries\n" .. d.path, buttons = { { label = "OK" } } }
+            { label = tr("About this dictionary"), fn = function()
+              ui.dialog{ title = d.name, text = trf("%s\n\n%s entries\n%s", (d.description ~= "" and d.description or tr("No description.")), d.words, d.path), buttons = { { label = tr("OK") } } }
             end } } }
         end }
     end
     return out
   end
-  scr = ui.list_screen{ title = "Dictionaries", items = items(), item_h = 120,
-    empty = "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the " ..
-            "Dictionaries folder (/home/reader/Dictionaries) over USB or FTP.",
-    actions = { { label = "Help", fn = function()
-      ui.dialog{ title = "Adding dictionaries", text = "GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and " ..
-        ".dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) " ..
-        "over USB or FTP, then tap Rescan.\n\nTap a dictionary to switch it on or off; hold it to move it up (results " ..
-        "are shown in this order). Lectern uses the same dictionaries.", buttons = { { label = "OK" } } }
-    end }, { label = "Rescan", fn = function()
+  scr = ui.list_screen{ title = tr("Dictionaries"), items = items(), item_h = 120,
+    empty = tr("No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."),
+    actions = { { label = tr("Help"), fn = function()
+      ui.dialog{ title = tr("Adding dictionaries"), text = tr("GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n\nTap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."), buttons = { { label = tr("OK") } } }
+    end }, { label = tr("Rescan"), fn = function()
       local n = gx.dict.rescan()
-      ui.toast(n .. " dictionar" .. (n == 1 and "y" or "ies") .. " found")
+      ui.toast(trf("%s dictionar%s found", n, (n == 1 and "y" or "ies")))
       scr:set_items(items()); scr:redraw("text")
     end } } }
 end
@@ -870,26 +862,26 @@ end
 function settings_screen()
   local scr
   local function items()
-    local sz = { s = "Small", m = "Medium", l = "Large" }
+    local sz = { s = tr("Small"), m = tr("Medium"), l = tr("Large") }
     return {
-      { title = "Text size", right = sz[cfg.size] or "Medium", fn = function()
-        ui.choose{ title = "Text size", selected = cfg.size, options = { { id = "s", label = "Small" },
-          { id = "m", label = "Medium" }, { id = "l", label = "Large" } },
+      { title = tr("Text size"), right = sz[cfg.size] or tr("Medium"), fn = function()
+        ui.choose{ title = tr("Text size"), selected = cfg.size, options = { { id = "s", label = tr("Small") },
+          { id = "m", label = tr("Medium") }, { id = "l", label = tr("Large") } },
           on_choose = function(id) cfg.size = id; save_cfg(); scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Word of the day", sub = "On the first screen", check = cfg.wotd, fn = function()
+      { title = tr("Word of the day"), sub = tr("On the first screen"), check = cfg.wotd, fn = function()
         cfg.wotd = not cfg.wotd; save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Remember searches", sub = "Keep a list of the words you look up", check = cfg.history, fn = function()
+      { title = tr("Remember searches"), sub = tr("Keep a list of the words you look up"), check = cfg.history, fn = function()
         cfg.history = not cfg.history; save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Words from your books in flashcards", sub = "Not only favourites", check = cfg.book_cards, fn = function()
+      { title = tr("Words from your books in flashcards"), sub = tr("Not only favourites"), check = cfg.book_cards, fn = function()
         cfg.book_cards = not cfg.book_cards; save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Dictionaries", sub = "Which to search, in which order", fn = dictionaries },
-      { title = "Reset flashcard progress", fn = function()
-        ui.confirm{ title = "Reset all flashcards?", text = "Every card starts again from the first box.", ok = "Reset",
-          on_ok = function() cards = {}; save_cards(); ui.toast("Flashcards reset") end } end },
+      { title = tr("Dictionaries"), sub = tr("Which to search, in which order"), fn = dictionaries },
+      { title = tr("Reset flashcard progress"), fn = function()
+        ui.confirm{ title = tr("Reset all flashcards?"), text = tr("Every card starts again from the first box."), ok = tr("Reset"),
+          on_ok = function() cards = {}; save_cards(); ui.toast(tr("Flashcards reset")) end } end },
     }
   end
-  scr = ui.list_screen{ title = "Settings", items = items(), item_h = 120 }
+  scr = ui.list_screen{ title = tr("Settings"), items = items(), item_h = 120 }
 end
 
 -- ---------------------------------------------------------------- home
@@ -904,7 +896,7 @@ function Search:draw_self()
   S.rrect_outline(M, self.y + 16, W - 2 * M, self.h - 32, (self.h - 32) // 2, 3, ui.BLACK)
   ui.draw_icon("search", M + 20, self.y + 16 + (self.h - 32 - 48) // 2, 48, 48, 40, ui.DARK)
   local f = ui.font(32)
-  S.text(M + 84, self.y + (self.h - f:height()) // 2, "Look up a word", f, ui.DARK)
+  S.text(M + 84, self.y + (self.h - f:height()) // 2, tr("Look up a word"), f, ui.DARK)
 end
 function Search:on_tap() search_screen() end
 
@@ -914,14 +906,14 @@ function Wotd:draw_self()
   if not wotd_word then return end
   S.rrect(M, self.y + 10, W - 2 * M, self.h - 20, 24, ui.LIGHT)
   local fl, fw, fd = ui.font(22, true), ui.font(48, true), ui.font(28)
-  S.text(M + 30, self.y + 34, "WORD OF THE DAY", fl, ui.DARK)
+  S.text(M + 30, self.y + 34, tr("WORD OF THE DAY"), fl, ui.DARK)
   S.text(M + 30, self.y + 34 + fl:height() + 8, wotd_word, fw)
   local def = first_sense(wotd_res.text)
   S.text_wrap(M + 30, self.y + 34 + fl:height() + 16 + fw:height(), def, fd, W - 2 * M - 60, 2, 4, ui.BLACK)
 end
 function Wotd:on_tap() if wotd_word then define(wotd_word) end end
 
-home:add(ui.Header{ title = "Dictionary", back = false, actions = {
+home:add(ui.Header{ title = tr("Dictionary"), back = false, actions = {
   { icon = "settings", fn = function() settings_screen() end } } })
 home:add(Search{ x = 0, y = 112, w = W, h = 124 })
 local wotd_view = home:add(Wotd{ x = 0, y = 236, w = W, h = 250, hidden = true })
@@ -940,18 +932,18 @@ function list_items()
   for i = 1, math.min(3, #history) do recent[#recent + 1] = history[i].word end
   local bw = book_words()
   return {
-    { title = "Recent searches", icon = "refresh", sub = #recent > 0 and table.concat(recent, ", ") or "None yet",
+    { title = tr("Recent searches"), icon = "refresh", sub = #recent > 0 and table.concat(recent, ", ") or tr("None yet"),
       right = #history > 0 and tostring(#history) or nil, fn = function() word_list("history") end },
-    { title = "Favourites", icon = "star", right = #fav_list > 0 and tostring(#fav_list) or nil,
-      sub = #fav_list > 0 and fav_list[1].word or "Star words to keep them", fn = function() word_list("favourites") end },
-    { title = "Words from your books", icon = "book", right = #bw > 0 and tostring(#bw) or nil,
-      sub = #bw > 0 and (bw[1].word .. (bw[1].book ~= "" and ("  ·  " .. bw[1].book) or "")) or "Looked up in Lectern",
+    { title = tr("Favourites"), icon = "star", right = #fav_list > 0 and tostring(#fav_list) or nil,
+      sub = #fav_list > 0 and fav_list[1].word or tr("Star words to keep them"), fn = function() word_list("favourites") end },
+    { title = tr("Words from your books"), icon = "book", right = #bw > 0 and tostring(#bw) or nil,
+      sub = #bw > 0 and (bw[1].word .. (bw[1].book ~= "" and ("  ·  " .. bw[1].book) or "")) or tr("Looked up in Lectern"),
       fn = function() word_list("books") end },
-    { title = "Flashcards", icon = "check", sub = #due > 0 and (#due .. " to review today") or "Nothing to review",
+    { title = tr("Flashcards"), icon = "check", sub = #due > 0 and (trf("%s to review today", #due)) or tr("Nothing to review"),
       fn = flashcards },
-    { title = "Browse A–Z", icon = "contents", fn = function() browse() end },
-    { title = "Random word", icon = "dictionary", sub = "Learn something new",
-      fn = function() local w = random_word(); if w then define(w) else ui.toast("No dictionary") end end },
+    { title = tr("Browse A–Z"), icon = "contents", fn = function() browse() end },
+    { title = tr("Random word"), icon = "dictionary", sub = tr("Learn something new"),
+      fn = function() local w = random_word(); if w then define(w) else ui.toast(tr("No dictionary")) end end },
   }
 end
 

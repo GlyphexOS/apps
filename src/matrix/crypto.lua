@@ -229,6 +229,9 @@ function C.query(users, cb)
     end
     store.save("crypto")
     if cb then cb(true) end
+    -- another device may have signed this one meanwhile: the chat list says
+    -- whether it is verified
+    if q[me] and C.on_own_devices then C.on_own_devices() end
   end)
 end
 
@@ -404,7 +407,7 @@ function C.decrypt_event(room, ev)
     -- device in the middle of a conversation): a better copy has to come from another device
     -- or the key backup, exactly like a missing key. 1.0 gave up here for good.
     if tostring(idx):find("UNKNOWN_MESSAGE_INDEX") then return nil, "missing_key", "older" end
-    return nil, "could not decrypt: " .. tostring(idx)
+    return nil, trf("could not decrypt: %s", tostring(idx))
   end
   local clear = mx.json(pt)
   if type(clear) ~= "table" or (clear.room_id and clear.room_id ~= room) then return nil, "bad payload" end
@@ -676,6 +679,7 @@ function C.on_sync(resp)
   local dl = resp.device_lists or {}
   for _, u in ipairs(dl.changed or {}) do cs().outdated[u] = true end
   for _, u in ipairs(dl.left or {}) do cs().devices[u] = nil end
+  if cs().outdated[me] then C.query({ me }) end
   C.on_to_device(resp.to_device and resp.to_device.events)
 end
 

@@ -189,24 +189,24 @@ local function merge(...)
 end
 
 C.PLANS = {
-  { id = "bible365", name = "The whole Bible in a year", sub = "Genesis to Revelation, 3–4 chapters a day",
+  { id = "bible365", name = tr("The whole Bible in a year"), sub = tr("Genesis to Revelation, 3–4 chapters a day"),
     days = function() return split_days(chapters_of(PROTESTANT), 365) end },
-  { id = "otnt365", name = "Old and New Testament together", sub = "A year: every day some of each, Psalms and Proverbs too",
+  { id = "otnt365", name = tr("Old and New Testament together"), sub = tr("A year: every day some of each, Psalms and Proverbs too"),
     days = function()
       local ot = {}
       for _, c in ipairs(range("GEN", "MAL")) do if c ~= "PSA" and c ~= "PRO" then ot[#ot + 1] = c end end
       return merge(split_days(chapters_of(ot), 365), split_days(chapters_of(range("MAT", "REV")), 365),
                    split_days(chapters_of({ "PSA", "PRO" }), 365))
     end },
-  { id = "nt90", name = "The New Testament in 90 days", sub = "About 3 chapters a day",
+  { id = "nt90", name = tr("The New Testament in 90 days"), sub = tr("About 3 chapters a day"),
     days = function() return split_days(chapters_of(range("MAT", "REV")), 90) end },
-  { id = "gospels30", name = "The Gospels in 30 days", sub = "Matthew, Mark, Luke and John",
+  { id = "gospels30", name = tr("The Gospels in 30 days"), sub = tr("Matthew, Mark, Luke and John"),
     days = function() return split_days(chapters_of({ "MAT", "MRK", "LUK", "JHN" }), 30) end },
-  { id = "psprov31", name = "Psalms and Proverbs in a month", sub = "5 psalms and a proverb a day",
+  { id = "psprov31", name = tr("Psalms and Proverbs in a month"), sub = tr("5 psalms and a proverb a day"),
     days = function() return merge(split_days(chapters_of({ "PSA" }), 30), split_days(chapters_of({ "PRO" }), 30)) end },
-  { id = "nt260", name = "A chapter a day: the New Testament", sub = "260 days, one chapter each",
+  { id = "nt260", name = tr("A chapter a day: the New Testament"), sub = tr("260 days, one chapter each"),
     days = function() return split_days(chapters_of(range("MAT", "REV")), 260) end },
-  { id = "wisdom", name = "The wisdom books in 60 days", sub = "Job, Psalms, Proverbs, Ecclesiastes, Song of Songs",
+  { id = "wisdom", name = tr("The wisdom books in 60 days"), sub = tr("Job, Psalms, Proverbs, Ecclesiastes, Song of Songs"),
     days = function() return split_days(chapters_of({ "JOB", "PSA", "PRO", "ECC", "SNG" }), 60) end },
 }
 C.plan_by_id = {}

@@ -23,40 +23,40 @@ local function text_of(e) return gx.clipboard.get(e.id) end
 
 local function open_entry(e)
   local text = text_of(e)
-  if not text then ui.toast("That entry is gone"); refresh(); return end
+  if not text then ui.toast(tr("That entry is gone")); refresh(); return end
   local screen = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   local header
   local function close() ui.pop_screen(); refresh() end
   local actions = {
-    { label = "Copy", fn = function()
+    { label = tr("Copy"), fn = function()
         gx.clipboard.use(e.id)
-        ui.toast("Copied: paste it with the Paste button", 2000)
+        ui.toast(tr("Copied: paste it with the Paste button"), 2000)
         close()
       end },
-    { label = e.pinned and "Unpin" or "Pin", fn = function()
+    { label = e.pinned and tr("Unpin") or tr("Pin"), fn = function()
         gx.clipboard.pin(e.id, not e.pinned)
         e.pinned = not e.pinned
-        header.actions[2].label = e.pinned and "Unpin" or "Pin"
+        header.actions[2].label = e.pinned and tr("Unpin") or tr("Pin")
         header:redraw("text")
-        ui.toast(e.pinned and "Pinned: it stays in the history" or "Unpinned", 1500)
+        ui.toast(e.pinned and tr("Pinned: it stays in the history") or tr("Unpinned"), 1500)
       end },
-    { label = "Edit", fn = function()
-        ui.edit_text{ title = "Edit", text = text, done_label = "Copy",
+    { label = tr("Edit"), fn = function()
+        ui.edit_text{ title = tr("Edit"), text = text, done_label = tr("Copy"),
           on_done = function(t)
-            if t ~= "" then gx.clipboard.set(t); ui.toast("Copied", 1500) end
+            if t ~= "" then gx.clipboard.set(t); ui.toast(tr("Copied"), 1500) end
             close()
           end }
       end },
     { icon = "trash", fn = function()
-        ui.confirm{ title = "Delete this entry?", ok = "Delete", on_ok = function()
+        ui.confirm{ title = tr("Delete this entry?"), ok = tr("Delete"), on_ok = function()
           gx.clipboard.remove(e.id); close() end }
       end },
   }
-  header = screen:add(ui.Header{ title = "Copied text", back = close, actions = actions })
+  header = screen:add(ui.Header{ title = tr("Copied text"), back = close, actions = actions })
   local Info = ui.class(ui.View)
   function Info:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-    S.text_ellipsis(40, self.y + 14, ui.clip_describe(e) .. " · " .. utf8.len(text) .. " characters", ui.font(24), W - 80, ui.DARK)
+    S.text_ellipsis(40, self.y + 14, trf("%s · %s characters", ui.clip_describe(e), utf8.len(text)), ui.font(24), W - 80, ui.DARK)
   end
   screen:add(Info{ x = 0, y = 112, w = W, h = 60 })
   local view = screen:add(ui.TextEdit{ x = 24, y = 180, w = W - 48, h = H - 180 - 24, text = text, multiline = true,
@@ -72,14 +72,14 @@ end
 local function settings_menu(anchor)
   local on = gx.settings.get("clipboard.history") ~= false
   local size = gx.settings.get("clipboard.history_size") or 50
-  ui.menu{ title = "History", anchor = anchor, items = {
-    { label = on and "Keep a history: on" or "Keep a history: off",
-      sub = on and "Older entries stay to paste again" or "Only the last copy, forgotten at restart",
+  ui.menu{ title = tr("History"), anchor = anchor, items = {
+    { label = on and tr("Keep a history: on") or tr("Keep a history: off"),
+      sub = on and tr("Older entries stay to paste again") or tr("Only the last copy, forgotten at restart"),
       fn = function() gx.settings.set("clipboard.history", not on); refresh() end },
-    { label = "Entries to keep: " .. size, sub = "Tap to change (pinned ones are kept in addition)", fn = function()
+    { label = trf("Entries to keep: %s", size), sub = tr("Tap to change (pinned ones are kept in addition)"), fn = function()
         local opts = {}
-        for _, n in ipairs({ 10, 25, 50, 100, 200 }) do opts[#opts + 1] = { id = n, label = n .. " entries" } end
-        ui.choose{ title = "Entries to keep", options = opts, selected = size,
+        for _, n in ipairs({ 10, 25, 50, 100, 200 }) do opts[#opts + 1] = { id = n, label = trf("%s entries", n) } end
+        ui.choose{ title = tr("Entries to keep"), options = opts, selected = size,
           on_choose = function(n) gx.settings.set("clipboard.history_size", n); refresh() end }
       end },
   } }
@@ -89,16 +89,16 @@ local function items()
   local list = {}
   for i, e in ipairs(gx.clipboard.history()) do
     list[#list + 1] = {
-      title = e.preview ~= "" and e.preview or "(only spaces)",
-      sub = (i == 1 and "Paste inserts this · " or "") .. ui.clip_describe(e),
+      title = e.preview ~= "" and e.preview or tr("(only spaces)"),
+      sub = (i == 1 and tr("Paste inserts this · ") or "") .. ui.clip_describe(e),
       icon = e.pinned and "star" or (i == 1 and "paste" or nil),
       bold = i == 1,
       fn = function() open_entry(e) end,
       long = function(_, rect)
         ui.menu{ title = e.preview:sub(1, 40), anchor = rect, items = {
-          { label = "Copy again", fn = function() gx.clipboard.use(e.id); ui.toast("Copied", 1500) end },
-          { label = e.pinned and "Unpin" or "Pin", fn = function() gx.clipboard.pin(e.id, not e.pinned) end },
-          { label = "Delete", fn = function() gx.clipboard.remove(e.id) end },
+          { label = tr("Copy again"), fn = function() gx.clipboard.use(e.id); ui.toast(tr("Copied"), 1500) end },
+          { label = e.pinned and tr("Unpin") or tr("Pin"), fn = function() gx.clipboard.pin(e.id, not e.pinned) end },
+          { label = tr("Delete"), fn = function() gx.clipboard.remove(e.id) end },
         } }
       end,
     }
@@ -107,16 +107,15 @@ local function items()
 end
 
 local function build()
-  root = ui.list_screen{ title = "Clipboard", no_push = true, item_h = 128, on_back = function() gx.exit() end,
-    empty = "Nothing copied yet.\n\nCopy text in an app (hold a text field, or select a passage in a book and tap the copy " ..
-            "button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here.",
+  root = ui.list_screen{ title = tr("Clipboard"), no_push = true, item_h = 128, on_back = function() gx.exit() end,
+    empty = tr("Nothing copied yet.\n\nCopy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."),
     actions = {
-      { label = "New", fn = function()
-          ui.edit_text{ title = "New clipboard text", done_label = "Copy", allow_empty = false,
-            on_done = function(t) gx.clipboard.set(t); ui.toast("Copied", 1500); refresh() end }
+      { label = tr("New"), fn = function()
+          ui.edit_text{ title = tr("New clipboard text"), done_label = tr("Copy"), allow_empty = false,
+            on_done = function(t) gx.clipboard.set(t); ui.toast(tr("Copied"), 1500); refresh() end }
         end },
-      { label = "Clear", fn = function()
-          ui.confirm{ title = "Clear the history?", text = "Pinned entries stay.", ok = "Clear",
+      { label = tr("Clear"), fn = function()
+          ui.confirm{ title = tr("Clear the history?"), text = tr("Pinned entries stay."), ok = tr("Clear"),
             on_ok = function() gx.clipboard.clear(true); refresh() end }
         end },
       { icon = "settings", fn = function(rect) settings_menu(rect) end },

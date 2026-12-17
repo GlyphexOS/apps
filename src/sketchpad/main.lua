@@ -124,7 +124,7 @@ local function open_canvas(name)
       gx.fs.mkdir(DIR)
       gx.fs.mkdir(THUMBS)
       local ok, err = S.save(DIR .. "/" .. nm .. ".png", AREA.x, AREA.y, AREA.w, AREA.h)
-      if not ok then ui.toast("Could not save: " .. tostring(err)); return end
+      if not ok then ui.toast(trf("Could not save: %s", tostring(err))); return end
       gx.fs.write(DIR .. "/" .. nm .. ".strokes", encode_strokes(strokes))
       local img = S.capture(AREA.x, AREA.y, AREA.w, AREA.h)
       if img then img:fit(300, 380):save(THUMBS .. "/" .. nm .. ".png") end
@@ -134,17 +134,17 @@ local function open_canvas(name)
       end
       name = nm
       dirty = false
-      ui.toast("Saved “" .. nm .. "”")
+      ui.toast(trf("Saved “%s”", nm))
       if then_fn then then_fn() end
     end
     if name then write(name); return end
     local t = gx.time.localtime()
-    local default = t and string.format("Sketch %04d-%02d-%02d %02d.%02d", t.year, t.month, t.day, t.hour, t.min) or "Sketch"
-    ui.ask_text{ title = "Name this sketch", text = default, done_label = "Save", allow_empty = false, max_len = 60,
+    local default = t and trf("Sketch %04d-%02d-%02d %02d.%02d", t.year, t.month, t.day, t.hour, t.min) or tr("Sketch")
+    ui.ask_text{ title = tr("Name this sketch"), text = default, done_label = tr("Save"), allow_empty = false, max_len = 60,
       validate = function(v)
         local nm = sanitize(v)
-        if nm == "" then return "Please type a name" end
-        if gx.fs.stat(DIR .. "/" .. nm .. ".png") then return "A sketch with this name exists" end
+        if nm == "" then return tr("Please type a name") end
+        if gx.fs.stat(DIR .. "/" .. nm .. ".png") then return tr("A sketch with this name exists") end
       end,
       on_done = function(v)
         -- the editor screen is back now: redraw the canvas before saving it as a picture
@@ -155,20 +155,20 @@ local function open_canvas(name)
   -- Back in the system top bar while drawing: ask about unsaved changes, then close
   ui.on_exit = function()
     if not dirty then return true end
-    ui.dialog{ title = "Save your changes?", text = name and ("“" .. name .. "” was changed.") or "This sketch has not been saved.",
-      buttons = { { label = "Discard", on_tap = function() gx.exit() end },
-                  { label = "Cancel" },
-                  { label = "Save", on_tap = function() save(function() gx.exit() end) end } } }
+    ui.dialog{ title = tr("Save your changes?"), text = name and (trf("“%s” was changed.", name)) or tr("This sketch has not been saved."),
+      buttons = { { label = tr("Discard"), on_tap = function() gx.exit() end },
+                  { label = tr("Cancel") },
+                  { label = tr("Save"), on_tap = function() save(function() gx.exit() end) end } } }
     return false
   end
 
   local function leave()
     local function back() ui.on_exit = nil; ui.pop_screen(); refresh_gallery() end
     if not dirty then back(); return end
-    ui.dialog{ title = "Save your changes?", text = name and ("“" .. name .. "” was changed.") or "This sketch has not been saved.",
-      buttons = { { label = "Discard", on_tap = back },
-                  { label = "Cancel" },
-                  { label = "Save", on_tap = function() save(back) end } } }
+    ui.dialog{ title = tr("Save your changes?"), text = name and (trf("“%s” was changed.", name)) or tr("This sketch has not been saved."),
+      buttons = { { label = tr("Discard"), on_tap = back },
+                  { label = tr("Cancel") },
+                  { label = tr("Save"), on_tap = function() save(back) end } } }
   end
 
   local function redraw_bar() screen.children[1]:draw(); ui.request_refresh("fast") end
@@ -223,8 +223,8 @@ local function open_canvas(name)
           -- only on request, never automatically while drawing
           draw_canvas(); self:draw(); ui.request_refresh("full")
         elseif id == "clear" then
-          ui.dialog{ title = "Clear the page?", text = "Undo brings the drawing back.",
-            buttons = { { label = "Cancel" }, { label = "Clear", on_tap = function()
+          ui.dialog{ title = tr("Clear the page?"), text = tr("Undo brings the drawing back."),
+            buttons = { { label = tr("Cancel") }, { label = tr("Clear"), on_tap = function()
               -- one big eraser stroke over everything keeps clearing undoable
               strokes[#strokes + 1] = { erase = true, size = 2000, pts = { W // 2, AREA.y + 2000 } }
               background = nil; dirty = true; redo = {}
@@ -295,7 +295,7 @@ end
 local Top = ui.class(ui.View)
 function Top:draw_self()
   S.fill(0, 0, W, BAR, ui.WHITE)
-  S.text(40, (BAR - ui.font(40, true):height()) // 2, "Sketchpad", ui.font(40, true))
+  S.text(40, (BAR - ui.font(40, true):height()) // 2, tr("Sketchpad"), ui.font(40, true))
   S.fill(0, BAR - 2, W, 2, ui.BLACK)
 end
 
@@ -311,7 +311,7 @@ grid = gallery_root:add(ui.Pager{ x = 16, y = BAR + 16, w = W - 32, h = H - BAR 
       S.rrect_outline(bx, y + 12, bw, bh, 18, 3, ui.BLACK)
       ui.draw_icon("plus", bx, y + 12, bw, bh - 40, 72, ui.BLACK, false)
       local f = ui.font(28, true)
-      S.text(bx + (bw - f:width("New sketch")) // 2, y + 12 + bh - 80, "New sketch", f)
+      S.text(bx + (bw - f:width(tr("New sketch"))) // 2, y + 12 + bh - 80, tr("New sketch"), f)
       return
     end
     S.rect(bx, y + 12, bw, bh, 2, ui.BLACK)
@@ -329,8 +329,8 @@ function grid:on_long_press(x, y)
   local it = self.items[(self.page - 1) * per + row * COLS + col + 1]
   if not it or it.new then return end
   ui.dialog{ title = it.name, buttons = {
-    { label = "Rename", on_tap = function()
-        ui.ask_text{ title = "Rename sketch", text = it.name, done_label = "Rename", allow_empty = false, max_len = 60,
+    { label = tr("Rename"), on_tap = function()
+        ui.ask_text{ title = tr("Rename sketch"), text = it.name, done_label = tr("Rename"), allow_empty = false, max_len = 60,
           on_done = function(v)
             local nm = sanitize(v)
             if nm == "" or nm == it.name then return end
@@ -342,12 +342,12 @@ function grid:on_long_press(x, y)
             refresh_gallery()
           end }
       end },
-    { label = "Delete", on_tap = function()
-        ui.dialog{ title = "Delete “" .. it.name .. "”?", buttons = { { label = "Cancel" }, { label = "Delete", on_tap = function()
+    { label = tr("Delete"), on_tap = function()
+        ui.dialog{ title = trf("Delete “%s”?", it.name), buttons = { { label = tr("Cancel") }, { label = tr("Delete"), on_tap = function()
           gx.fs.remove(DIR .. "/" .. it.name .. ".png"); gx.fs.remove(DIR .. "/" .. it.name .. ".strokes")
           gx.fs.remove(THUMBS .. "/" .. it.name .. ".png"); refresh_gallery() end } } }
       end },
-    { label = "Close" } } }
+    { label = tr("Close") } } }
 end
 
 migrate()

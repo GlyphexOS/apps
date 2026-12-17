@@ -13,9 +13,9 @@ local WORDS = require("words")
 local S = gx.screen
 local W, H = ui.W, ui.H
 
-local LEVELS = { easy = { "Easy", 10, 3, 8 }, normal = { "Normal", 8, 4, 12 }, hard = { "Hard", 6, 7, 30 } }
+local LEVELS = { easy = { tr("Easy"), 10, 3, 8 }, normal = { tr("Normal"), 8, 4, 12 }, hard = { tr("Hard"), 6, 7, 30 } }
 
-local st = { level = "normal", category = "All", won = 0, lost = 0, streak = 0, best_streak = 0 }
+local st = { level = "normal", category = tr("All"), won = 0, lost = 0, streak = 0, best_streak = 0 }
 do
   local t = gx.fs.read("hangman.txt")
   for line in (t or ""):gmatch("[^\n]+") do
@@ -48,7 +48,7 @@ local function pick_word()
 end
 
 local function new_game(custom)
-  if custom then word, category_of = custom:upper(), "Your friend's word"
+  if custom then word, category_of = custom:upper(), tr("Your friend's word")
   else word, category_of = pick_word() end
   guessed, wrong, over, hints = {}, 0, nil, 0
   max_wrong = (LEVELS[st.level] or LEVELS.normal)[2]
@@ -89,18 +89,18 @@ function Game:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local lv = LEVELS[st.level] or LEVELS.normal
   S.text(40, 24, category_of .. " · " .. lv[1], ui.font(28, true))
-  local s = string.format("%d won · %d lost · streak %d (best %d)", st.won, st.lost, st.streak, st.best_streak)
+  local s = trf("%d won · %d lost · streak %d (best %d)", st.won, st.lost, st.streak, st.best_streak)
   S.text(W - 40 - ui.font(22):width(s), 30, s, ui.font(22), ui.DARK)
   draw_gallows(60, 110, over == "lost" and max_wrong or wrong, max_wrong)
   -- lives
-  S.text(400, 130, (max_wrong - wrong) .. " wrong " .. ((max_wrong - wrong) == 1 and "guess" or "guesses") .. " left", ui.font(32, true))
+  S.text(400, 130, trf("%s wrong %s left", (max_wrong - wrong), ((max_wrong - wrong) == 1 and "guess" or "guesses")), ui.font(32, true))
   local misses = {}
   for c, kind in pairs(guessed) do if kind == "wrong" then misses[#misses + 1] = c end end
   table.sort(misses)
-  S.text_wrap(400, 190, #misses > 0 and ("Not in the word: " .. table.concat(misses, " ")) or "No wrong guesses yet", ui.font(28), W - 440, 3, 4, ui.DARK)
+  S.text_wrap(400, 190, #misses > 0 and (trf("Not in the word: %s", table.concat(misses, " "))) or tr("No wrong guesses yet"), ui.font(28), W - 440, 3, 4, ui.DARK)
   if over then
     local f = ui.font(40, true)
-    S.text(400, 320, over == "won" and "You got it!" or "The word was:", f)
+    S.text(400, 320, over == "won" and tr("You got it!") or tr("The word was:"), f)
   end
   -- the word, letter boxes wrapped by words
   local fw = ui.font(56, true)
@@ -159,7 +159,7 @@ function Keys:draw_self()
     end
   end
   local by = self.y + 10 + 3 * (kh + 10) + 6
-  local labels = { over and "Next word" or "Hint", "Options" }
+  local labels = { over and tr("Next word") or tr("Hint"), tr("Options") }
   local bw = (W - 80 - 16) // 2
   self.b = {}
   for i, l in ipairs(labels) do
@@ -195,31 +195,31 @@ function Keys:on_tap(x, y)
             if solved() then finish("won") end
             ui.redraw_all("text")
           end
-        else ui.toast("No guess left to pay for a hint", 2000) end
+        else ui.toast(tr("No guess left to pay for a hint"), 2000) end
       else
-        local cats = { { id = "All", label = "All categories" } }
+        local cats = { { id = "All", label = tr("All categories") } }
         local names = {}
         for k in pairs(WORDS) do names[#names + 1] = k end
         table.sort(names)
-        for _, k in ipairs(names) do cats[#cats + 1] = { id = k, label = k, sub = #WORDS[k] .. " words" } end
-        ui.action_sheet{ title = "Hangman", subtitle = st.category .. " · " .. (LEVELS[st.level] or LEVELS.normal)[1],
+        for _, k in ipairs(names) do cats[#cats + 1] = { id = k, label = k, sub = trf("%s words", #WORDS[k]) } end
+        ui.action_sheet{ title = tr("Hangman"), subtitle = st.category .. " · " .. (LEVELS[st.level] or LEVELS.normal)[1],
           quick = {
-            { label = "Easy", icon = "play", fn = function() st.level = "easy"; save(); new_game(); ui.redraw_all("full") end },
-            { label = "Normal", icon = "play", fn = function() st.level = "normal"; save(); new_game(); ui.redraw_all("full") end },
-            { label = "Hard", icon = "play", fn = function() st.level = "hard"; save(); new_game(); ui.redraw_all("full") end },
+            { label = tr("Easy"), icon = "play", fn = function() st.level = "easy"; save(); new_game(); ui.redraw_all("full") end },
+            { label = tr("Normal"), icon = "play", fn = function() st.level = "normal"; save(); new_game(); ui.redraw_all("full") end },
+            { label = tr("Hard"), icon = "play", fn = function() st.level = "hard"; save(); new_game(); ui.redraw_all("full") end },
           },
           items = {
-            { label = "Category", sub = st.category, icon = "contents", fn = function()
-                ui.choose{ title = "Category", options = cats, selected = st.category, on_choose = function(v)
+            { label = tr("Category"), sub = st.category, icon = "contents", fn = function()
+                ui.choose{ title = tr("Category"), options = cats, selected = st.category, on_choose = function(v)
                   st.category = v; save(); new_game(); ui.redraw_all("full") end } end },
-            { label = "Two players", sub = "Type a word for a friend to guess", icon = "person", fn = function()
-                ui.ask_text{ title = "A word for your friend", placeholder = "Letters and spaces", mask = true, max_len = 30,
-                  done_label = "Play", on_done = function(t)
+            { label = tr("Two players"), sub = tr("Type a word for a friend to guess"), icon = "person", fn = function()
+                ui.ask_text{ title = tr("A word for your friend"), placeholder = tr("Letters and spaces"), mask = true, max_len = 30,
+                  done_label = tr("Play"), on_done = function(t)
                     t = t:upper():gsub("[^A-Z ]", ""):gsub("%s+", " "):gsub("^ ", ""):gsub(" $", "")
-                    if #t:gsub(" ", "") < 2 then ui.toast("At least two letters", 2000) return end
+                    if #t:gsub(" ", "") < 2 then ui.toast(tr("At least two letters"), 2000) return end
                     new_game(t); ui.redraw_all("full")
                   end } end },
-            { label = "Give up", icon = "close", fn = function() if not over then finish("lost"); ui.redraw_all("text") end end },
+            { label = tr("Give up"), icon = "close", fn = function() if not over then finish("lost"); ui.redraw_all("text") end end },
           } }
       end
       return

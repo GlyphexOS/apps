@@ -12,9 +12,9 @@ local S = gx.screen
 local W, H = ui.W, ui.H
 
 local LEVELS = {
-  { "beginner", "Beginner", 9, 9, 10 },
-  { "intermediate", "Intermediate", 13, 16, 30 },
-  { "expert", "Expert", 16, 20, 64 },
+  { "beginner", tr("Beginner"), 9, 9, 10 },
+  { "intermediate", tr("Intermediate"), 13, 16, 30 },
+  { "expert", tr("Expert"), 16, 20, 64 },
 }
 local st = { level = "beginner", best = {}, custom = { cols = 12, rows = 15, mines = 25 } }
 do
@@ -33,9 +33,9 @@ local function save()
 end
 
 local function dims()
-  if st.level == "custom" then return st.custom.cols, st.custom.rows, st.custom.mines, "Custom" end
+  if st.level == "custom" then return st.custom.cols, st.custom.rows, st.custom.mines, tr("Custom") end
   for _, l in ipairs(LEVELS) do if l[1] == st.level then return l[3], l[4], l[5], l[2] end end
-  return 9, 9, 10, "Beginner"
+  return 9, 9, 10, tr("Beginner")
 end
 
 local cols, rows, mines, lname
@@ -108,8 +108,8 @@ local function finish(won)
   if won and st.level ~= "custom" and (not st.best[st.level] or t < st.best[st.level]) then st.best[st.level] = t; record = true; save() end
   board:redraw("text")
   ui.after(400, function()
-    ui.dialog{ title = won and "Cleared!" or "Boom!", text = won and ("Time " .. t .. " s" .. (record and " · a new best time" or "")) or "You opened a mine.",
-      buttons = { { label = "Look" }, { label = "New game", on_tap = function() new_game(); ui.redraw_all("full") end } } }
+    ui.dialog{ title = won and tr("Cleared!") or tr("Boom!"), text = won and (trf("Time %s s%s", t, (record and tr(" · a new best time") or ""))) or tr("You opened a mine."),
+      buttons = { { label = tr("Look") }, { label = tr("New game"), on_tap = function() new_game(); ui.redraw_all("full") end } } }
   end)
 end
 
@@ -151,8 +151,8 @@ local Board = ui.class(ui.View)
 function Board:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local f = ui.font(28, true)
-  S.text(GX, 24, lname .. " · " .. (mines - flags) .. " mines left", f)
-  local t = elapsed() .. " s" .. (st.best[st.level] and ("  ·  best " .. st.best[st.level] .. " s") or "")
+  S.text(GX, 24, trf("%s · %s mines left", lname, (mines - flags)), f)
+  local t = elapsed() .. " s" .. (st.best[st.level] and (trf("  ·  best %s s", st.best[st.level])) or "")
   S.text(W - GX - ui.font(26):width(t), 26, t, ui.font(26), ui.DARK)
   local nf = ui.font(CELL >= 70 and 48 or CELL >= 56 and 40 or 32, true)
   for i = 0, cols * rows - 1 do
@@ -197,7 +197,7 @@ board = Board{ x = 0, y = 0, w = W, h = H - 140 }
 local Bar = ui.class(ui.View)
 function Bar:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-  local labels = { "New game", flag_mode and "Flag: on" or "Flag: off", "Level" }
+  local labels = { tr("New game"), flag_mode and tr("Flag: on") or tr("Flag: off"), tr("Level") }
   local bw = (W - 80 - 32) // 3
   self.b = {}
   for i, l in ipairs(labels) do
@@ -217,14 +217,13 @@ function Bar:on_tap(x)
       elseif i == 2 then flag_mode = not flag_mode; self:redraw("fast")
       else
         local opts = {}
-        for _, l in ipairs(LEVELS) do opts[#opts + 1] = { id = l[1], label = l[2], sub = l[3] .. " x " .. l[4] .. ", " .. l[5] .. " mines" ..
-          (st.best[l[1]] and (" · best " .. st.best[l[1]] .. " s") or "") } end
-        opts[#opts + 1] = { id = "custom", label = "Custom", sub = st.custom.cols .. " x " .. st.custom.rows .. ", " .. st.custom.mines .. " mines (tap to change)" }
-        ui.choose{ title = "Level", options = opts, selected = st.level, on_choose = function(v)
+        for _, l in ipairs(LEVELS) do opts[#opts + 1] = { id = l[1], label = l[2], sub = trf("%s x %s, %s mines%s", l[3], l[4], l[5], (st.best[l[1]] and (trf(" · best %s s", st.best[l[1]])) or "")) } end
+        opts[#opts + 1] = { id = "custom", label = tr("Custom"), sub = trf("%s x %s, %s mines (tap to change)", st.custom.cols, st.custom.rows, st.custom.mines) }
+        ui.choose{ title = tr("Level"), options = opts, selected = st.level, on_choose = function(v)
           st.level = v; save()
           if v == "custom" then
-            ui.ask_text{ title = "Columns, rows, mines", text = st.custom.cols .. " " .. st.custom.rows .. " " .. st.custom.mines,
-              placeholder = "12 15 25", done_label = "Play", on_done = function(t)
+            ui.ask_text{ title = tr("Columns, rows, mines"), text = st.custom.cols .. " " .. st.custom.rows .. " " .. st.custom.mines,
+              placeholder = "12 15 25", done_label = tr("Play"), on_done = function(t)
                 local c, r, m = t:match("(%d+)%D+(%d+)%D+(%d+)")
                 c, r, m = tonumber(c), tonumber(r), tonumber(m)
                 if c and r and m then

@@ -79,7 +79,7 @@ local function work(tasks, done_fn)
     local t = tasks[math.min(i, #tasks)]
     local f, fs, fb = ui.font(30), ui.font(24), ui.font(34, true)
     local y = self.y
-    S.text(M, y, #tasks > 1 and string.format("%d of %d", math.min(i, #tasks), #tasks) or "One moment", fb)
+    S.text(M, y, #tasks > 1 and trf("%d of %d", math.min(i, #tasks), #tasks) or tr("One moment"), fb)
     y = y + fb:height() + 24
     S.text_wrap(M, y, t.title or base(t.path), f, W - 2 * M, 2, 4)
     y = y + 2 * (f:height() + 4) + 26
@@ -90,10 +90,10 @@ local function work(tasks, done_fn)
     local bw = math.floor((W - 2 * M - 12) * done)
     if bw >= 24 then S.rrect(M + 6, y + 6, bw, 24, 12, ui.BLACK) end
     y = y + 36 + 26
-    if sub then S.text(M, y, string.format("Page or file %d of %d", sub.done, sub.total), fs, ui.DARK) end
+    if sub then S.text(M, y, trf("Page or file %d of %d", sub.done, sub.total), fs, ui.DARK) end
     y = y + fs:height() + 10
     local saved = r.before - r.after + (sub and sub.bytes_in - sub.bytes_out or 0)
-    if saved > 0 then S.text(M, y, ui.size_text(saved) .. " saved so far", fs, ui.DARK) end
+    if saved > 0 then S.text(M, y, trf("%s saved so far", ui.size_text(saved)), fs, ui.DARK) end
   end
   local bar = Bar{ x = 0, y = 260, w = W, h = 460 }
 
@@ -107,12 +107,11 @@ local function work(tasks, done_fn)
   end
   local function stop() r.stopped = true; finish() end
 
-  scr:add(ui.Header{ title = "Making it grey", back = stop })
+  scr:add(ui.Header{ title = tr("Making it grey"), back = stop })
   scr:add(bar)
   scr:add(ui.Label{ x = M, y = 780, w = W - 2 * M, h = 120, lines = 3, valign = "top", gray = ui.DARK, font = ui.font(24),
-    text = "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file " ..
-           "being worked on keeps its colours." })
-  local btn = scr:add(ui.Button{ x = (W - 420) // 2, y = H - 190, w = 420, h = 110, label = "Stop" })
+    text = tr("A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours.") })
+  local btn = scr:add(ui.Button{ x = (W - 420) // 2, y = H - 190, w = 420, h = 110, label = tr("Stop") })
   function btn:on_tap() stop() end
 
   local function progress()
@@ -151,7 +150,7 @@ local function work(tasks, done_fn)
         local before = size_of(t.path)
         local space = gx.files.space()
         if space and space.free < before + 16 * 1024 * 1024 then
-          fail(t, "not enough free space on the card")
+          fail(t, tr("not enough free space on the card"))
           next_task()
           progress()
           ui.after(10, step)
@@ -160,7 +159,7 @@ local function work(tasks, done_fn)
         local e = ext(t.path)
         if e == "cbr" then e = "cbz" end
         t.dst = t.replace and (dir_of(t.path) .. "/" .. stem(t.path) .. "." .. e)
-                or free_name(dir_of(t.path), stem(t.path) .. " (grey)", e)
+                or free_name(dir_of(t.path), trf("%s (grey)", stem(t.path)), e)
         -- a CBR next to a CBZ of the same name: leave that one alone
         if t.replace and t.dst ~= t.path and gx.fs.stat(t.dst) then t.dst = free_name(dir_of(t.path), stem(t.path), e) end
         local err
@@ -201,29 +200,28 @@ end
 local function show_result(r, again)
   local lines = {}
   if r.files > 0 then
-    lines[#lines + 1] = plural(r.files, "file is", "files are") .. " grey now (" .. plural(r.pictures, "picture", "pictures") .. ")."
+    lines[#lines + 1] = trf("%s grey now (%s).", plural(r.files, tr("file is"), tr("files are")), plural(r.pictures, "picture", "pictures"))
     local saved = r.before - r.after
     if saved > 1024 and r.before > 0 then
-      lines[#lines + 1] = ui.size_text(r.before) .. " became " .. ui.size_text(r.after) .. ": " ..
-                          math.floor(saved * 100 / r.before + 0.5) .. " % less."
+      lines[#lines + 1] = trf("%s became %s: %s %% less.", ui.size_text(r.before), ui.size_text(r.after), math.floor(saved * 100 / r.before + 0.5))
     end
   end
-  if r.already > 0 then lines[#lines + 1] = plural(r.already, "file was", "files were") .. " grey already." end
-  if r.kept > 0 then lines[#lines + 1] = plural(r.kept, "picture was", "pictures were") .. " left as they are (a format this cannot write, or damaged)." end
-  if r.stopped then lines[#lines + 1] = "Stopped: the rest was not changed." end
+  if r.already > 0 then lines[#lines + 1] = trf("%s grey already.", plural(r.already, tr("file was"), tr("files were"))) end
+  if r.kept > 0 then lines[#lines + 1] = trf("%s left as they are (a format this cannot write, or damaged).", plural(r.kept, tr("picture was"), tr("pictures were"))) end
+  if r.stopped then lines[#lines + 1] = tr("Stopped: the rest was not changed.") end
   for n, e in ipairs(r.errors) do
-    if n > 3 then lines[#lines + 1] = "… and " .. (#r.errors - 3) .. " more"; break end
+    if n > 3 then lines[#lines + 1] = trf("… and %s more", (#r.errors - 3)); break end
     lines[#lines + 1] = e.title .. ": " .. e.err
   end
-  if #lines == 0 then lines[1] = "Nothing was changed." end
+  if #lines == 0 then lines[1] = tr("Nothing was changed.") end
   local buttons = {}
   if #r.out > 0 then
-    buttons[#buttons + 1] = { label = "Show", on_tap = function()
+    buttons[#buttons + 1] = { label = tr("Show"), on_tap = function()
       ui.image_viewer{ path = r.out[1], paths = r.out, index = 1 } end }
   end
-  buttons[#buttons + 1] = { label = "OK" }
+  buttons[#buttons + 1] = { label = tr("OK") }
   if again then again() end
-  ui.dialog{ title = #r.errors > 0 and r.files == 0 and "Not converted" or r.files > 0 and "Done" or "Nothing to do",
+  ui.dialog{ title = #r.errors > 0 and r.files == 0 and tr("Not converted") or r.files > 0 and tr("Done") or tr("Nothing to do"),
              text = table.concat(lines, "\n\n"), buttons = buttons }
 end
 
@@ -272,16 +270,16 @@ local function pictures_screen()
     return t
   end
   local function update_header()
-    header.subtitle = nsel > 0 and (nsel .. " selected") or (plural(#pics, "picture", "pictures") .. " · tap to select")
+    header.subtitle = nsel > 0 and (trf("%s selected", nsel)) or (trf("%s · tap to select", plural(#pics, "picture", "pictures")))
     header.actions[2].disabled = nsel == 0
     header.actions[2].filled = nsel > 0
     header:redraw("text")
   end
   local function convert()
     if nsel == 0 then return end
-    local where = opts.replace_pics and "The originals are replaced: the colours are gone for good."
-                  or "The grey copies go to Pictures/Greyscale; the originals stay."
-    ui.confirm{ title = plural(nsel, "picture", "pictures"), text = where, ok = "Convert", on_ok = function()
+    local where = opts.replace_pics and tr("The originals are replaced: the colours are gone for good.")
+                  or tr("The grey copies go to Pictures/Greyscale; the originals stay.")
+    ui.confirm{ title = plural(nsel, "picture", "pictures"), text = where, ok = tr("Convert"), on_ok = function()
       work(tasks_of(), function(r)
         show_result(r, function()
           local old = {}                               -- unchanged pictures keep their thumbnails
@@ -295,22 +293,21 @@ local function pictures_screen()
       end)
     end }
   end
-  header = scr:add(ui.Header{ title = "Pictures", subtitle = "", back = function()
+  header = scr:add(ui.Header{ title = tr("Pictures"), subtitle = "", back = function()
       if timer then ui.cancel(timer); timer = nil end
       ui.pop_screen()
     end,
-    actions = { { label = "All", fn = function()
+    actions = { { label = tr("All"), fn = function()
         local all = nsel < #pics
         sel, nsel = {}, 0
         if all then for _, p in ipairs(pics) do sel[p.path] = true end; nsel = #pics end
         update_header(); grid:redraw("text")
-      end }, { label = "Convert", fn = convert } } })
+      end }, { label = tr("Convert"), fn = convert } } })
   if #pics == 0 then
     header.subtitle = nil
     header.actions = {}
     scr:add(ui.Label{ x = M + 20, y = 320, w = W - 2 * M - 40, h = 300, lines = 6, valign = "top", font = ui.font(30), gray = ui.DARK,
-      text = "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or " ..
-             "KDE Connect, then come back here." })
+      text = tr("No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here.") })
     ui.push_screen(scr)
     return
   end
@@ -376,7 +373,7 @@ local function pictures_screen()
       if p and x >= cx and x < cx + cw and y >= cy and y < cy + ch then ui.image_viewer{ path = p.path }; return end
     end
   end
-  header.subtitle = plural(#pics, "picture", "pictures") .. " · tap to select"
+  header.subtitle = trf("%s · tap to select", plural(#pics, "picture", "pictures"))
   header.actions[2].disabled = true
   ui.push_screen(scr)
 end
@@ -419,11 +416,10 @@ local function books_screen()
   end
   local function convert()
     if nsel == 0 then return end
-    local text = "Only the pictures change; text, notes and your place in the book stay.\n\n" ..
-      "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+    local text = tr("Only the pictures change; text, notes and your place in the book stay.\n\nReplace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”.")
     local cbr = 0
     for p in pairs(sel) do if ext(p) == "cbr" then cbr = cbr + 1 end end
-    if cbr > 0 then text = text .. "\n\n" .. plural(cbr, "CBR file becomes a CBZ file and starts", "CBR files become CBZ files and start") .. " again at page 1." end
+    if cbr > 0 then text = trf("%s\n\n%s again at page 1.", text, plural(cbr, tr("CBR file becomes a CBZ file and starts"), tr("CBR files become CBZ files and start"))) end
     local function go(replace)
       opts.replace_books = replace
       save_opts()
@@ -438,40 +434,40 @@ local function books_screen()
         end)
       end)
     end
-    ui.dialog{ title = plural(nsel, "book or comic", "books and comics"), text = text, buttons = {
-      { label = "Cancel" },
-      { label = "Keep both", on_tap = function() go(false) end },
-      { label = "Replace", on_tap = function() go(true) end } } }
+    ui.dialog{ title = plural(nsel, tr("book or comic"), tr("books and comics")), text = text, buttons = {
+      { label = tr("Cancel") },
+      { label = tr("Keep both"), on_tap = function() go(false) end },
+      { label = tr("Replace"), on_tap = function() go(true) end } } }
   end
   local function more(rect)
     local function set(f) return function() filter = f; refresh(true) end end
     ui.menu{ anchor = rect, w = 560, items = {
-      { label = query and ("Search: “" .. query .. "”") or "Search…", sub = "Title, author or series", fn = function()
-          ui.ask_text{ title = "Search books", text = query or "", allow_empty = true, done_label = "Search",
+      { label = query and (trf("Search: “%s”", query)) or tr("Search…"), sub = tr("Title, author or series"), fn = function()
+          ui.ask_text{ title = tr("Search books"), text = query or "", allow_empty = true, done_label = tr("Search"),
             on_done = function(t) query = t ~= "" and t:lower() or nil; refresh(true) end }
         end },
-      { label = "Show everything", bold = filter == "all", fn = set("all") },
-      { label = "Show books only", bold = filter == "books", fn = set("books") },
-      { label = "Show comics only", bold = filter == "comics", fn = set("comics") },
-      { label = "Select all shown", sub = "For a whole series: search for it first", fn = function()
+      { label = tr("Show everything"), bold = filter == "all", fn = set("all") },
+      { label = tr("Show books only"), bold = filter == "books", fn = set("books") },
+      { label = tr("Show comics only"), bold = filter == "comics", fn = set("comics") },
+      { label = tr("Select all shown"), sub = tr("For a whole series: search for it first"), fn = function()
           for _, b in ipairs(shown) do if not sel[b.path] then sel[b.path] = true; nsel = nsel + 1 end end
           refresh()
         end },
-      { label = "Select none", fn = function() sel, nsel = {}, 0; refresh() end },
+      { label = tr("Select none"), fn = function() sel, nsel = {}, 0; refresh() end },
     } }
   end
   refresh = function(first_page)
     scr:set_items(items())
     if first_page then scr.pager.page = 1 end
-    scr.header.subtitle = nsel > 0 and (nsel .. " selected") or plural(#shown, "book or comic", "books and comics")
+    scr.header.subtitle = nsel > 0 and (trf("%s selected", nsel)) or plural(#shown, tr("book or comic"), tr("books and comics"))
     scr.header.actions[1].disabled = nsel == 0
     scr.header.actions[1].filled = nsel > 0
     scr:redraw("text")
   end
-  scr = ui.list_screen{ title = "Books & comics", subtitle = " ", items = items(), item_h = 116,
-    empty = #all == 0 and "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)" or "Nothing matches.",
-    actions = { { label = "Convert", fn = convert, disabled = true }, { icon = "more", fn = more } } }
-  scr.header.subtitle = plural(#shown, "book or comic", "books and comics")
+  scr = ui.list_screen{ title = tr("Books & comics"), subtitle = " ", items = items(), item_h = 116,
+    empty = #all == 0 and tr("No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)") or tr("Nothing matches."),
+    actions = { { label = tr("Convert"), fn = convert, disabled = true }, { icon = "more", fn = more } } }
+  scr.header.subtitle = plural(#shown, tr("book or comic"), tr("books and comics"))
   scr.header:redraw("text")
 end
 
@@ -480,23 +476,23 @@ end
 local root
 local refresh_root
 
-local QUALITY = { { id = 92, label = "High", sub = "Largest files" }, { id = 85, label = "Normal", sub = "No visible difference on this screen" },
-                  { id = 70, label = "Small", sub = "Smallest files; fine patterns lose a little" } }
+local QUALITY = { { id = 92, label = tr("High"), sub = tr("Largest files") }, { id = 85, label = tr("Normal"), sub = tr("No visible difference on this screen") },
+                  { id = 70, label = tr("Small"), sub = tr("Smallest files; fine patterns lose a little") } }
 
 local function start_items()
-  local q = "Normal"
+  local q = tr("Normal")
   for _, o in ipairs(QUALITY) do if o.id == opts.quality then q = o.label end end
   local function flip(k) return function() opts[k] = not opts[k]; save_opts(); refresh_root() end end
   return {
-    { title = "Pictures", sub = "From Downloads, Pictures and your other folders", icon = "image", bold = true, size = 34, fn = pictures_screen },
-    { title = "Books & comics", sub = "The pictures inside EPUB, CBZ and CBR files", icon = "book", bold = true, size = 34, fn = books_screen },
-    { title = "Keep the original pictures", sub = opts.replace_pics and "Off: the grey picture takes the place of the original"
-        or "On: grey copies go to Pictures/Greyscale", check = not opts.replace_pics, fn = flip("replace_pics") },
-    { title = "Shrink to the screen", sub = "Larger than " .. ui.SCREEN_W .. " × " .. ui.SCREEN_H .. ": opens fastest, but less detail to zoom into",
+    { title = tr("Pictures"), sub = tr("From Downloads, Pictures and your other folders"), icon = "image", bold = true, size = 34, fn = pictures_screen },
+    { title = tr("Books & comics"), sub = tr("The pictures inside EPUB, CBZ and CBR files"), icon = "book", bold = true, size = 34, fn = books_screen },
+    { title = tr("Keep the original pictures"), sub = opts.replace_pics and tr("Off: the grey picture takes the place of the original")
+        or tr("On: grey copies go to Pictures/Greyscale"), check = not opts.replace_pics, fn = flip("replace_pics") },
+    { title = tr("Shrink to the screen"), sub = trf("Larger than %s × %s: opens fastest, but less detail to zoom into", ui.SCREEN_W, ui.SCREEN_H),
       check = opts.fit, fn = flip("fit") },
-    { title = "Stronger contrast", sub = "The darkest grey becomes black, the lightest white", check = opts.contrast, fn = flip("contrast") },
-    { title = "Quality of JPEG pictures", right = q .. "  ›", icon = "settings", fn = function()
-        ui.choose{ title = "Quality of JPEG pictures", options = QUALITY, selected = opts.quality,
+    { title = tr("Stronger contrast"), sub = tr("The darkest grey becomes black, the lightest white"), check = opts.contrast, fn = flip("contrast") },
+    { title = tr("Quality of JPEG pictures"), right = q .. "  ›", icon = "settings", fn = function()
+        ui.choose{ title = tr("Quality of JPEG pictures"), options = QUALITY, selected = opts.quality,
           on_choose = function(v) opts.quality = v; save_opts(); refresh_root() end }
       end },
   }
@@ -509,27 +505,26 @@ end
 
 -- "Open with" in the file manager, or another app: one file
 local function offer(path)
-  if not gx.fs.stat(path) then ui.toast("That file is gone"); return end
+  if not gx.fs.stat(path) then ui.toast(tr("That file is gone")); return end
   if gx.gray.is_book(path) then
     local function go(replace) work({ { kind = "book", path = path, title = base(path), replace = replace } }, show_result) end
-    ui.dialog{ title = "Make its pictures grey?", text = base(path) .. " (" .. ui.size_text(size_of(path)) .. ")", buttons = {
-      { label = "Cancel" }, { label = "Keep both", on_tap = function() go(false) end },
-      { label = "Replace", on_tap = function() go(true) end } } }
+    ui.dialog{ title = tr("Make its pictures grey?"), text = base(path) .. " (" .. ui.size_text(size_of(path)) .. ")", buttons = {
+      { label = tr("Cancel") }, { label = tr("Keep both"), on_tap = function() go(false) end },
+      { label = tr("Replace"), on_tap = function() go(true) end } } }
     return
   end
   local info = gx.gray.info(path)
   if info and info.gray and not opts.fit and not opts.contrast then
-    ui.dialog{ title = "Grey already", text = base(path) .. " has no colour in it. Nothing to do.", buttons = { { label = "OK" } } }
+    ui.dialog{ title = tr("Grey already"), text = trf("%s has no colour in it. Nothing to do.", base(path)), buttons = { { label = tr("OK") } } }
     return
   end
   local function go(replace) work({ { kind = "picture", path = path, replace = replace } }, show_result) end
-  ui.dialog{ title = "Make this picture grey?", text = base(path) .. (info and ("\n" .. info.w .. " × " .. info.h) or "") ..
-      " · " .. ui.size_text(size_of(path)) .. "\n\nThe copy would go to Pictures/Greyscale.", buttons = {
-    { label = "Cancel" }, { label = "Make a copy", on_tap = function() go(false) end },
-    { label = "Replace", on_tap = function() go(true) end } } }
+  ui.dialog{ title = tr("Make this picture grey?"), text = trf("%s%s · %s\n\nThe copy would go to Pictures/Greyscale.", base(path), (info and ("\n" .. info.w .. " × " .. info.h) or ""), ui.size_text(size_of(path))), buttons = {
+    { label = tr("Cancel") }, { label = tr("Make a copy"), on_tap = function() go(false) end },
+    { label = tr("Replace"), on_tap = function() go(true) end } } }
 end
 
-root = ui.list_screen{ title = "Greyscale", subtitle = "This screen shows greys. Without colour, files are smaller and open faster.",
+root = ui.list_screen{ title = tr("Greyscale"), subtitle = tr("This screen shows greys. Without colour, files are smaller and open faster."),
   no_push = true, item_h = 148, on_back = function() gx.exit() end, items = start_items() }
 ui.set_root(root)
 

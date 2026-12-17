@@ -25,7 +25,7 @@ local TOP, BOT = 104, 78
 local fonts = {}
 local function font(kind, size)
   size = size or store.cfg.size
-  local fam = store.cfg.serif and "Noto Serif" or "Noto Sans"
+  local fam = store.cfg.serif and tr("Noto Serif") or tr("Noto Sans")
   local k = kind .. size .. fam
   if not fonts[k] then
     if kind == "it" then fonts[k] = gx.font.get(size, false, fam, true)
@@ -201,7 +201,7 @@ end
 function R.open(code, ch, verse, opts)
   opts = opts or {}
   local b, tid = C.current()
-  if not b then ui.toast("Download a Bible first") return end
+  if not b then ui.toast(tr("Download a Bible first")) return end
   local W, H = ui.SCREEN_W or ui.W, ui.SCREEN_H or ui.H
   local st = { code = code, ch = ch, page = 1, pages = {}, plan = opts.plan, sel = nil }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE, fullscreen = true }
@@ -284,7 +284,7 @@ function R.open(code, ch, verse, opts)
     local f = ui.font(20)
     S.fill(0, 0, W, HEAD_H - 8, ui.WHITE)
     local t = chapter_title()
-    if st.plan then t = string.format("Day %d  ·  %s", st.plan.day, t) end
+    if st.plan then t = trf("Day %d  ·  %s", st.plan.day, t) end
     S.text_ellipsis((W - math.min(f:width(t), W - 2 * M)) // 2, 10 + (f:height() + 12 - f:height()) // 2, t, f, W - 2 * M, ui.DARK)
   end
   local function draw_status()
@@ -296,8 +296,8 @@ function R.open(code, ch, verse, opts)
     local x1 = W - x0
     -- left: pages left in the chapter (Lectern's default)
     local left = #st.pages - st.page
-    local lt = left == 0 and "Last page in chapter" or left == 1 and "1 page left in chapter" or (left .. " pages left in chapter")
-    if st.plan then lt = string.format("Reading %d of %d today", st.plan.i, #st.plan.list) end
+    local lt = left == 0 and tr("Last page in chapter") or left == 1 and tr("1 page left in chapter") or (trf("%s pages left in chapter", left))
+    if st.plan then lt = trf("Reading %d of %d today", st.plan.i, #st.plan.list) end
     -- middle: page in the chapter and how far into the Bible
     local pr = bible_progress(b, st.code, st.ch)
     local mt = string.format("%d / %d", st.page, #st.pages) .. (pr and string.format("  ·  %d%%", math.floor(pr * 100 + 0.5)) or "")
@@ -328,8 +328,7 @@ function R.open(code, ch, verse, opts)
     local p = st.pages[st.page]
     local y0 = HEAD_H + 12
     if p.empty then
-      S.text_wrap(M, y0 + 80, C.book_name(st.code) .. " " .. st.ch .. " is not in this translation. Tap the middle of "
-        .. "the page and choose another one.", ui.font(30), W - 2 * M, 4, 6, ui.DARK)
+      S.text_wrap(M, y0 + 80, trf("%s %s is not in this translation. Tap the middle of the page and choose another one.", C.book_name(st.code), st.ch), ui.font(30), W - 2 * M, 4, 6, ui.DARK)
       return
     end
     local function draw_line(l, x0, y, cw)
@@ -440,12 +439,12 @@ function R.open(code, ch, verse, opts)
       end
       local ps = store.plans[pl.id]
       if ps then ps.done[pl.day] = true; store.save_plans() end
-      ui.toast("Day " .. pl.day .. " done", 2500)
+      ui.toast(trf("Day %s done", pl.day), 2500)
       st.plan = nil
       return false
     end
     local c2, h2 = C.step(st.code, st.ch, 1, b)
-    if not c2 then ui.toast("The end of this Bible") return false end
+    if not c2 then ui.toast(tr("The end of this Bible")) return false end
     st.code, st.ch, st.page = c2, h2, 1
     return true
   end
@@ -521,7 +520,7 @@ function R.menu_open(st)
   local function rebuild() st.redraw(); ui.close_overlay(ov) end
   -- row 1: Back · title · clock, notifications, Wi-Fi, light, battery
   local BACK_W = 150
-  local back = ui.Button{ x = 20, y = 14, w = BACK_W, h = TOP1 - 28, label = "Back", icon = ui.icon("back", 30),
+  local back = ui.Button{ x = 20, y = 14, w = BACK_W, h = TOP1 - 28, label = tr("Back"), icon = ui.icon("back", 30),
                           style = "filled", font = ui.font(28, true) }
   back.on_tap = function() ui.close_overlay(ov); st.close() end
   local status = ui.StatusCluster{ x = W // 2 + 20, y = 4, w = W // 2 - 20 - 20, h = TOP1 - 8,
@@ -530,19 +529,19 @@ function R.menu_open(st)
   -- row 2: tools
   local tools = {}
   local function tool(label, icon, fn) tools[#tools + 1] = { label = label, icon = icon, fn = fn } end
-  tool("Books", "contents", function()
+  tool(tr("Books"), "contents", function()
     ui.close_overlay(ov)
     if Study then Study.navigator(function(c2, h2) R.goto_chapter(c2, h2) end) end
   end)
-  tool("Search", "search", function() ui.close_overlay(ov); if Study then Study.search() end end)
+  tool(tr("Search"), "search", function() ui.close_overlay(ov); if Study then Study.search() end end)
   local ref1 = C.ref_key(st.code, st.ch, 1)
   local bm = store.mark_of(ref1, "bookmark")
-  tool(bm and "Marked" or "Mark", bm and "bookmark" or "bookmark_outline", function()
+  tool(bm and tr("Marked") or tr("Mark"), bm and "bookmark" or "bookmark_outline", function()
     if bm then store.remove_mark(ref1, "bookmark") else store.set_mark(ref1, "bookmark", 1) end
-    ui.toast(bm and "Bookmark removed" or "Chapter bookmarked")
+    ui.toast(bm and tr("Bookmark removed") or tr("Chapter bookmarked"))
     rebuild()
   end)
-  tool("Text", "text", function()
+  tool(tr("Text"), "text", function()
     ui.close_overlay(ov)
     R.text_settings(function() R.reset_fonts(); st.redraw() end)
   end)
@@ -550,7 +549,7 @@ function R.menu_open(st)
     ui.close_overlay(ov)
     R.choose_translation(function() st.redraw() end)
   end)
-  tool("More", "more", function(btn) R.menu(st, function() st.redraw() end, { x = btn.x, y = btn.y, w = btn.w, h = btn.h }) end)
+  tool(tr("More"), "more", function(btn) R.menu(st, function() st.redraw() end, { x = btn.x, y = btn.y, w = btn.w, h = btn.h }) end)
   local tw = (W - 48 - (#tools - 1) * 12) // #tools
   for i, t in ipairs(tools) do
     local btn = ui.Button{ x = 24 + (i - 1) * (tw + 12), y = TOP1 + 8, w = tw, h = TOP2 - 22, label = t.label,
@@ -562,7 +561,7 @@ function R.menu_open(st)
   views[#views + 1] = back
   local function bottom_text()
     if slider_label then return slider_label end
-    return string.format("Page %d of %d", st.page, #st.pages)
+    return trf("Page %d of %d", st.page, #st.pages)
   end
   function ov.draw()
     S.fill(0, 0, W, TOP, ui.WHITE)
@@ -572,8 +571,8 @@ function R.menu_open(st)
     S.text_ellipsis(tx, (TOP1 - ft:height()) // 2, C.book_name(st.code) .. " " .. st.ch, ft, status.x - tx - 16)
     S.fill(0, H - BOT, W, BOT, ui.WHITE)
     S.fill(0, H - BOT, W, 3, ui.BLACK)
-    local label = st.plan and string.format("Day %d  ·  reading %d of %d", st.plan.day, st.plan.i, #st.plan.list)
-                  or (C.book_name(st.code) .. "  ·  chapter " .. st.ch .. " of " .. nch)
+    local label = st.plan and trf("Day %d  ·  reading %d of %d", st.plan.day, st.plan.i, #st.plan.list)
+                  or (trf("%s  ·  chapter %s of %s", C.book_name(st.code), st.ch, nch))
     S.text_ellipsis(40, H - BOT + 24, label, fs, W - 80 - 300, ui.DARK)
     local bt = bottom_text()
     S.text(W - 40 - ft:width(bt), H - BOT + 22, bt, ft)
@@ -597,17 +596,17 @@ function R.menu_open(st)
   if nch > 1 and not st.plan then views[#views + 1] = sl end
   -- previous / next chapter
   local bw = (W - 48 - 24) // 2
-  local prevb = ui.Button{ x = 24, y = H - 112, w = bw, h = 88, label = "‹ Previous chapter", style = "outline" }
-  local nextb = ui.Button{ x = 24 + bw + 24, y = H - 112, w = bw, h = 88, label = "Next chapter ›", style = "outline" }
+  local prevb = ui.Button{ x = 24, y = H - 112, w = bw, h = 88, label = tr("‹ Previous chapter"), style = "outline" }
+  local nextb = ui.Button{ x = 24 + bw + 24, y = H - 112, w = bw, h = 88, label = tr("Next chapter ›"), style = "outline" }
   prevb.on_tap = function()
     local c2, h2 = C.step(st.code, st.ch, -1, b)
-    if not c2 then ui.toast("This is the first chapter") return end
+    if not c2 then ui.toast(tr("This is the first chapter")) return end
     ui.close_overlay(ov)
     R.goto_chapter(c2, h2)
   end
   nextb.on_tap = function()
     local c2, h2 = C.step(st.code, st.ch, 1, b)
-    if not c2 then ui.toast("This is the last chapter") return end
+    if not c2 then ui.toast(tr("This is the last chapter")) return end
     ui.close_overlay(ov)
     R.goto_chapter(c2, h2)
   end
@@ -631,7 +630,7 @@ end
 
 -- ---------------------------------------------------------------- verse actions
 
-local HL_NAMES = { "Light", "Dark", "Underline", "Dashed" }
+local HL_NAMES = { tr("Light"), tr("Dark"), tr("Underline"), tr("Dashed") }
 
 function R.verse_menu(st, v, anchor, done, strongs_run)
   local ref = C.ref_key(st.code, st.ch, v)
@@ -639,34 +638,34 @@ function R.verse_menu(st, v, anchor, done, strongs_run)
   local bm = store.mark_of(ref, "bookmark")
   local note = store.mark_of(ref, "note")
   local items = {
-    { label = hl and "Highlight: change or remove" or "Highlight", fn = function()
+    { label = hl and tr("Highlight: change or remove") or tr("Highlight"), fn = function()
       local opts = {}
       for i, n in ipairs(HL_NAMES) do opts[#opts + 1] = { label = n, fn = function() store.set_mark(ref, "highlight", i); done() end } end
-      if hl then opts[#opts + 1] = { label = "Remove the highlight", fn = function() store.remove_mark(ref, "highlight"); done() end } end
-      ui.menu{ title = "Highlight " .. C.ref_text(st.code, st.ch, v), anchor = anchor, items = opts }
+      if hl then opts[#opts + 1] = { label = tr("Remove the highlight"), fn = function() store.remove_mark(ref, "highlight"); done() end } end
+      ui.menu{ title = trf("Highlight %s", C.ref_text(st.code, st.ch, v)), anchor = anchor, items = opts }
     end },
-    { label = bm and "Remove bookmark" or "Bookmark", fn = function()
+    { label = bm and tr("Remove bookmark") or tr("Bookmark"), fn = function()
       if bm then store.remove_mark(ref, "bookmark") else store.set_mark(ref, "bookmark", 1) end
-      ui.toast(bm and "Bookmark removed" or "Bookmarked")
+      ui.toast(bm and tr("Bookmark removed") or tr("Bookmarked"))
       done()
     end },
-    { label = note and "Edit note" or "Add a note", fn = function()
-      ui.edit_text{ title = "Note on " .. C.ref_text(st.code, st.ch, v), text = note and note.note or "",
-        hint = C.plain(C.current():verses(st.code, st.ch, v) or ""), done_label = "Save",
+    { label = note and tr("Edit note") or tr("Add a note"), fn = function()
+      ui.edit_text{ title = trf("Note on %s", C.ref_text(st.code, st.ch, v)), text = note and note.note or "",
+        hint = C.plain(C.current():verses(st.code, st.ch, v) or ""), done_label = tr("Save"),
         on_done = function(t)
           if t:match("^%s*$") then store.remove_mark(ref, "note") else store.set_mark(ref, "note", 1, t) end
           done()
         end, on_cancel = done }
     end },
-    { label = "Compare translations", fn = function() if Study then Study.compare(st.code, st.ch, v) end; done() end },
-    { label = "Cross references", fn = function() if Study then Study.xrefs(st.code, st.ch, v) end; done() end },
+    { label = tr("Compare translations"), fn = function() if Study then Study.compare(st.code, st.ch, v) end; done() end },
+    { label = tr("Cross references"), fn = function() if Study then Study.xrefs(st.code, st.ch, v) end; done() end },
   }
   if strongs_run and Study then
-    table.insert(items, 1, { label = "Strong's: " .. strongs_run.t:gsub("[%p]+$", ""), fn = function()
+    table.insert(items, 1, { label = trf("Strong's: %s", strongs_run.t:gsub("[%p]+$", "")), fn = function()
       Study.strongs_popup(strongs_run, anchor); done() end })
   end
   if Study then
-    items[#items + 1] = { label = "Words of this chapter", fn = function() Study.words(st.code, st.ch); done() end }
+    items[#items + 1] = { label = tr("Words of this chapter"), fn = function() Study.words(st.code, st.ch); done() end }
   end
   local ov = ui.menu{ title = C.ref_text(st.code, st.ch, v), anchor = anchor, items = items }
   if ov then
@@ -680,8 +679,8 @@ end
 function R.choose_translation(after)
   local opts = {}
   for _, b in ipairs(store.installed) do opts[#opts + 1] = { id = b.id, label = b.title, sub = b.language .. "  ·  " .. C.short(b.id) } end
-  if #opts == 0 then ui.toast("No Bible downloaded yet") return end
-  ui.choose{ title = "Translation", options = opts, selected = store.cfg.translation, on_choose = function(id)
+  if #opts == 0 then ui.toast(tr("No Bible downloaded yet")) return end
+  ui.choose{ title = tr("Translation"), options = opts, selected = store.cfg.translation, on_choose = function(id)
     store.cfg.translation = id
     store.save_cfg()
     if after then after() end
@@ -693,69 +692,69 @@ function R.text_settings(after)
   local function items()
     local c = store.cfg
     return {
-      { title = "Text size", right = tostring(c.size), fn = function()
+      { title = tr("Text size"), right = tostring(c.size), fn = function()
         local opts = {}
-        for _, n in ipairs({ 22, 26, 30, 34, 38, 44, 52 }) do opts[#opts + 1] = { id = n, label = n .. (n == 30 and "  (normal)" or "") } end
-        ui.choose{ title = "Text size", options = opts, selected = c.size, on_choose = function(id) c.size = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
+        for _, n in ipairs({ 22, 26, 30, 34, 38, 44, 52 }) do opts[#opts + 1] = { id = n, label = n .. (n == 30 and tr("  (normal)") or "") } end
+        ui.choose{ title = tr("Text size"), options = opts, selected = c.size, on_choose = function(id) c.size = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Line spacing", right = tostring(c.spacing), fn = function()
+      { title = tr("Line spacing"), right = tostring(c.spacing), fn = function()
         local opts = {}
         for _, n in ipairs({ 4, 8, 10, 14, 20 }) do opts[#opts + 1] = { id = n, label = tostring(n) } end
-        ui.choose{ title = "Line spacing", options = opts, selected = c.spacing, on_choose = function(id) c.spacing = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
+        ui.choose{ title = tr("Line spacing"), options = opts, selected = c.spacing, on_choose = function(id) c.spacing = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Margins", right = tostring(c.margins), fn = function()
+      { title = tr("Margins"), right = tostring(c.margins), fn = function()
         local opts = {}
         for _, n in ipairs({ 24, 44, 70, 100 }) do opts[#opts + 1] = { id = n, label = tostring(n) } end
-        ui.choose{ title = "Margins", options = opts, selected = c.margins, on_choose = function(id) c.margins = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
+        ui.choose{ title = tr("Margins"), options = opts, selected = c.margins, on_choose = function(id) c.margins = id; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
       end },
-      { title = "Serif font", check = c.serif, fn = function() c.serif = not c.serif; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Layout", right = c.layout == "verse" and "A verse per line" or "Paragraphs", fn = function()
+      { title = tr("Serif font"), check = c.serif, fn = function() c.serif = not c.serif; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
+      { title = tr("Layout"), right = c.layout == "verse" and tr("A verse per line") or tr("Paragraphs"), fn = function()
         c.layout = c.layout == "verse" and "paragraph" or "verse"; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Verse numbers", check = c.verse_numbers, fn = function() c.verse_numbers = not c.verse_numbers; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Added words in italics", sub = "Words the translators added (KJV and others)", check = c.added ~= "plain",
+      { title = tr("Verse numbers"), check = c.verse_numbers, fn = function() c.verse_numbers = not c.verse_numbers; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
+      { title = tr("Added words in italics"), sub = tr("Words the translators added (KJV and others)"), check = c.added ~= "plain",
         fn = function() c.added = c.added == "plain" and "italic" or "plain"; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Words of Jesus in bold", sub = "Where the translation marks them", check = c.jesus == "bold",
+      { title = tr("Words of Jesus in bold"), sub = tr("Where the translation marks them"), check = c.jesus == "bold",
         fn = function() c.jesus = c.jesus == "bold" and "plain" or "bold"; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Strong's numbers: tap a word", sub = "In translations that have them (KJV+)", check = c.strongs,
+      { title = tr("Strong's numbers: tap a word"), sub = tr("In translations that have them (KJV+)"), check = c.strongs,
         fn = function() c.strongs = not c.strongs; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Show which words have Strong's", sub = "A thin line under them", check = c.strongs_marks == true,
+      { title = tr("Show which words have Strong's"), sub = tr("A thin line under them"), check = c.strongs_marks == true,
         fn = function() c.strongs_marks = not c.strongs_marks; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end },
-      { title = "Parallel translation", sub = c.parallel ~= "" and (C.short(c.parallel) .. (c.parallel_on and "  ·  on" or "  ·  off")) or "None",
+      { title = tr("Parallel translation"), sub = c.parallel ~= "" and (C.short(c.parallel) .. (c.parallel_on and tr("  ·  on") or tr("  ·  off"))) or tr("None"),
         fn = function()
-          local opts = { { id = "", label = "None" } }
+          local opts = { { id = "", label = tr("None") } }
           for _, b in ipairs(store.installed) do if b.id ~= c.translation then opts[#opts + 1] = { id = b.id, label = b.title, sub = b.language } end end
-          ui.choose{ title = "Side by side with", options = opts, selected = c.parallel_on and c.parallel or "", on_choose = function(id)
+          ui.choose{ title = tr("Side by side with"), options = opts, selected = c.parallel_on and c.parallel or "", on_choose = function(id)
             c.parallel = id; c.parallel_on = id ~= ""; store.save_cfg(); scr:set_items(items()); scr:redraw("text") end }
         end },
     }
   end
-  scr = ui.list_screen{ title = "Text", items = items(), item_h = 110, on_back = function() ui.pop_screen(); if after then after() end end }
+  scr = ui.list_screen{ title = tr("Text"), items = items(), item_h = 110, on_back = function() ui.pop_screen(); if after then after() end end }
 end
 
 function R.menu(st, after, anchor)
   ui.menu{ anchor = anchor or { x = W - 120, y = 20, w = 90, h = 70 }, items = {
-    { label = "Go to a reference…", fn = function()
-      ui.ask_text{ title = "Go to", placeholder = "John 3:16, Ps 23, 1 Cor 13…", done_label = "Go", allow_empty = false,
+    { label = tr("Go to a reference…"), fn = function()
+      ui.ask_text{ title = tr("Go to"), placeholder = tr("John 3:16, Ps 23, 1 Cor 13…"), done_label = tr("Go"), allow_empty = false,
         on_done = function(t)
           local code, ch, v = C.parse_ref(t)
-          if not code then ui.toast("Not a reference I know") return end
+          if not code then ui.toast(tr("Not a reference I know")) return end
           ui.pop_screen()
           R.open(code, ch, v)
         end }
     end },
-    { label = st.parallel and "Parallel: off" or "Parallel: on", fn = function()
-      if store.cfg.parallel == "" then ui.toast("Choose a parallel translation in Text") return end
+    { label = st.parallel and tr("Parallel: off") or tr("Parallel: on"), fn = function()
+      if store.cfg.parallel == "" then ui.toast(tr("Choose a parallel translation in Text")) return end
       store.cfg.parallel_on = not store.cfg.parallel_on
       store.save_cfg()
       after()
     end },
-    { label = "Bookmark this chapter", fn = function()
+    { label = tr("Bookmark this chapter"), fn = function()
       store.set_mark(C.ref_key(st.code, st.ch, 1), "bookmark", 1)
-      ui.toast("Bookmarked")
+      ui.toast(tr("Bookmarked"))
       after()
     end },
-    { label = "Cross references of this chapter", fn = function() if Study then Study.chapter_xrefs(st.code, st.ch) end end },
-    { label = "Search this book", fn = function() if Study then Study.search(nil, { [st.code] = true }) end end },
+    { label = tr("Cross references of this chapter"), fn = function() if Study then Study.chapter_xrefs(st.code, st.ch) end end },
+    { label = tr("Search this book"), fn = function() if Study then Study.search(nil, { [st.code] = true }) end end },
   } }
 end
 

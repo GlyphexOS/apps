@@ -70,11 +70,11 @@ end
 
 local function save_to(path)
   local ok, err = gx.fs.write(path, serialize(doc))
-  if not ok then ui.toast("Could not save: " .. tostring(err), 3500) return false end
+  if not ok then ui.toast(trf("Could not save: %s", tostring(err)), 3500) return false end
   doc.path = path
   doc.dirty = false
   add_recent(path)
-  ui.toast("Saved")
+  ui.toast(tr("Saved"))
   return true
 end
 
@@ -155,14 +155,14 @@ end
 local screen, header, body
 local search_text = nil
 
-local function title_of() return doc.path and doc.path:match("([^/]+)$") or "New text" end
+local function title_of() return doc.path and doc.path:match("([^/]+)$") or tr("New text") end
 
 local function update_header()
   header.title = (doc.dirty and "• " or "") .. title_of()
   local lay = page_layout()
   local first, last = lay[1] and lay[1].line or 1, lay[#lay] and lay[#lay].line or 1
-  header.subtitle = string.format("Lines %d–%d of %d%s%s", first, last, #doc.lines, doc.crlf and " · CRLF" or "",
-    doc.binary and " · binary file (view only)" or "")
+  header.subtitle = trf("Lines %d–%d of %d%s%s", first, last, #doc.lines, doc.crlf and tr(" · CRLF") or "",
+    doc.binary and tr(" · binary file (view only)") or "")
 end
 
 local function redraw(kind)
@@ -202,13 +202,13 @@ function Body:draw_self()
   local total_rows_hint = string.format("%d%%", math.floor((view.top - 1) * 100 / math.max(1, #doc.lines)))
   S.fill(0, H - 70, W, 70, ui.WHITE)
   S.fill(0, H - 70, W, 1, ui.LIGHT)
-  S.text(M, H - 70 + (70 - fs:height()) // 2, "Tap a line to edit it  ·  swipe or tap the sides to turn pages", fs, ui.DARK)
+  S.text(M, H - 70 + (70 - fs:height()) // 2, tr("Tap a line to edit it  ·  swipe or tap the sides to turn pages"), fs, ui.DARK)
   S.text(W - M - fs:width(total_rows_hint), H - 70 + (70 - fs:height()) // 2, total_rows_hint, fs, ui.DARK)
 end
 
 local function next_page()
   local _, i, r = page_layout()
-  if i > #doc.lines then ui.toast("End of the file", 900) return end
+  if i > #doc.lines then ui.toast(tr("End of the file"), 900) return end
   view.hist[#view.hist + 1] = { view.top, view.top_row }
   view.top, view.top_row = i, r
   redraw("text")
@@ -251,21 +251,21 @@ function Body:on_long_press(x, y)
   local row = self.rows and self.rows[k]
   if not row then return end
   local i = row.line
-  ui.menu{ title = "Line " .. i, anchor = { x = M, y = y - 30, w = W - 2 * M, h = 60 }, items = {
-    { label = "Edit from here", fn = function() edit_range(i, math.min(#doc.lines, i + 39)) end },
-    { label = "Insert a line above", fn = function() table.insert(doc.lines, i, ""); doc.dirty = true; wrap_cache = {}; redraw() end },
-    { label = "Insert a line below", fn = function() table.insert(doc.lines, i + 1, ""); doc.dirty = true; wrap_cache = {}; redraw() end },
-    { label = "Duplicate line", fn = function() table.insert(doc.lines, i + 1, doc.lines[i]); doc.dirty = true; wrap_cache = {}; redraw() end },
-    { label = "Delete line", fn = function()
+  ui.menu{ title = trf("Line %s", i), anchor = { x = M, y = y - 30, w = W - 2 * M, h = 60 }, items = {
+    { label = tr("Edit from here"), fn = function() edit_range(i, math.min(#doc.lines, i + 39)) end },
+    { label = tr("Insert a line above"), fn = function() table.insert(doc.lines, i, ""); doc.dirty = true; wrap_cache = {}; redraw() end },
+    { label = tr("Insert a line below"), fn = function() table.insert(doc.lines, i + 1, ""); doc.dirty = true; wrap_cache = {}; redraw() end },
+    { label = tr("Duplicate line"), fn = function() table.insert(doc.lines, i + 1, doc.lines[i]); doc.dirty = true; wrap_cache = {}; redraw() end },
+    { label = tr("Delete line"), fn = function()
         if #doc.lines > 1 then table.remove(doc.lines, i) else doc.lines[1] = "" end
         doc.dirty = true; wrap_cache = {}; redraw() end },
   } }
 end
 
 function edit_range(a, b)
-  if doc.binary then ui.toast("This is a binary file: editing it would damage it") return end
+  if doc.binary then ui.toast(tr("This is a binary file: editing it would damage it")) return end
   local chunk = table.concat(doc.lines, "\n", a, b)
-  ui.edit_text{ title = a == b and ("Line " .. a) or string.format("Lines %d–%d", a, b), text = chunk, multiline = true,
+  ui.edit_text{ title = a == b and (trf("Line %s", a)) or trf("Lines %d–%d", a, b), text = chunk, multiline = true,
     font = prefs.mono and gx.font.family("Liberation Mono", 26) or nil, allow_empty = true, max_len = 200000,
     on_done = function(t)
       if t == chunk then return end
@@ -290,7 +290,7 @@ end
 local function edit_all()
   local size = 0
   for _, l in ipairs(doc.lines) do size = size + #l + 1 end
-  if size > 48 * 1024 then ui.toast("The file is large: edit it part by part (tap a line)", 3000) return end
+  if size > 48 * 1024 then ui.toast(tr("The file is large: edit it part by part (tap a line)"), 3000) return end
   edit_range(1, #doc.lines)
 end
 
@@ -301,18 +301,18 @@ local function find(text, from)
   for k = 0, n - 1 do
     local i = (from - 1 + k) % n + 1
     if doc.lines[i]:lower():find(needle, 1, true) then
-      if k > 0 and i < from then ui.toast("Continued from the top", 1200) end
+      if k > 0 and i < from then ui.toast(tr("Continued from the top"), 1200) end
       goto_line(math.max(1, i - 2))
       view.mark = i
       redraw("text")
       return i
     end
   end
-  ui.toast("“" .. text .. "” not found")
+  ui.toast(trf("“%s” not found", text))
 end
 
 local function ask_find()
-  ui.ask_text{ title = "Find", text = search_text or "", done_label = "Find", on_done = function(t)
+  ui.ask_text{ title = tr("Find"), text = search_text or "", done_label = tr("Find"), on_done = function(t)
     search_text = t
     find(t, view.top)
   end }
@@ -345,10 +345,10 @@ end
 local function save_as()
   local dir = doc.path and doc.path:match("^(.*)/[^/]+$") or ((gx.paths and gx.paths.home or "/home/reader") .. "/Notes")
   local name = doc.path and doc.path:match("([^/]+)$") or "text.txt"
-  ui.ask_text{ title = "Save as", text = dir .. "/" .. name, done_label = "Save", on_done = function(p)
+  ui.ask_text{ title = tr("Save as"), text = dir .. "/" .. name, done_label = tr("Save"), on_done = function(p)
     if not p:match("^/") then p = dir .. "/" .. p end
     if gx.fs.stat(p) and p ~= doc.path then
-      ui.confirm{ title = "Replace " .. p:match("([^/]+)$") .. "?", text = "A file with that name exists there.", ok = "Replace",
+      ui.confirm{ title = trf("Replace %s?", p:match("([^/]+)$")), text = tr("A file with that name exists there."), ok = tr("Replace"),
         on_ok = function() if save_to(p) then redraw() end end }
       return
     end
@@ -359,10 +359,10 @@ end
 
 local function leave()
   if doc.dirty then
-    ui.dialog{ title = "Save changes to " .. title_of() .. "?", text = "Your changes are lost otherwise.", buttons = {
-      { label = "Don't save", on_tap = function() gx.exit() end },
-      { label = "Cancel" },
-      { label = "Save", on_tap = function()
+    ui.dialog{ title = trf("Save changes to %s?", title_of()), text = tr("Your changes are lost otherwise."), buttons = {
+      { label = tr("Don't save"), on_tap = function() gx.exit() end },
+      { label = tr("Cancel") },
+      { label = tr("Save"), on_tap = function()
           if doc.path then if save_to(doc.path) then gx.exit() end else save_as() end
         end } } }
     return
@@ -375,32 +375,32 @@ ui.on_exit = function() leave(); return false end
 
 local function more_menu(r)
   local items = {
-    { label = "Save", fn = function() if doc.path then save_to(doc.path); redraw() else save_as() end end },
-    { label = "Save as…", fn = save_as },
-    { label = "Edit the whole file", fn = edit_all },
-    { label = "Go to line…", fn = function()
-        ui.ask_text{ title = "Go to line (1–" .. #doc.lines .. ")", done_label = "Go", on_done = function(t)
+    { label = tr("Save"), fn = function() if doc.path then save_to(doc.path); redraw() else save_as() end end },
+    { label = tr("Save as…"), fn = save_as },
+    { label = tr("Edit the whole file"), fn = edit_all },
+    { label = tr("Go to line…"), fn = function()
+        ui.ask_text{ title = trf("Go to line (1–%s)", #doc.lines), done_label = tr("Go"), on_done = function(t)
           local n = tonumber(t); if n then goto_line(n); view.mark = n; redraw() end end }
       end },
-    { label = "Find next", disabled = not search_text, fn = function() find(search_text, (view.mark or view.top) + 1) end },
-    { label = prefs.wrap and "Don't wrap long lines" or "Wrap long lines", fn = function()
+    { label = tr("Find next"), disabled = not search_text, fn = function() find(search_text, (view.mark or view.top) + 1) end },
+    { label = prefs.wrap and tr("Don't wrap long lines") or tr("Wrap long lines"), fn = function()
         prefs.wrap = not prefs.wrap; save_prefs(); wrap_cache = {}; view.top_row = 1; view.hist = {}; redraw("full") end },
-    { label = prefs.mono and "Proportional font" or "Monospace font", fn = function()
+    { label = prefs.mono and tr("Proportional font") or tr("Monospace font"), fn = function()
         prefs.mono = not prefs.mono; save_prefs(); make_fonts(); wrap_cache = {}; view.hist = {}; redraw("full") end },
-    { label = "Text size…", sub = tostring(prefs.size), fn = function()
-        ui.choose{ title = "Text size", selected = prefs.size, options = {
-          { id = 20, label = "Small" }, { id = 24, label = "Medium" }, { id = 26, label = "Normal" },
-          { id = 30, label = "Large" }, { id = 36, label = "Extra large" } },
+    { label = tr("Text size…"), sub = tostring(prefs.size), fn = function()
+        ui.choose{ title = tr("Text size"), selected = prefs.size, options = {
+          { id = 20, label = tr("Small") }, { id = 24, label = tr("Medium") }, { id = 26, label = tr("Normal") },
+          { id = 30, label = tr("Large") }, { id = 36, label = tr("Extra large") } },
           on_choose = function(v) prefs.size = v; save_prefs(); make_fonts(); wrap_cache = {}; view.hist = {}; redraw("full") end }
       end },
-    { label = prefs.numbers and "Hide line numbers" or "Show line numbers", fn = function()
+    { label = prefs.numbers and tr("Hide line numbers") or tr("Show line numbers"), fn = function()
         prefs.numbers = not prefs.numbers; save_prefs(); wrap_cache = {}; view.hist = {}; redraw("full") end },
-    { label = doc.crlf and "Use Unix line endings (LF)" or "Use Windows line endings (CRLF)", fn = function()
+    { label = doc.crlf and tr("Use Unix line endings (LF)") or tr("Use Windows line endings (CRLF)"), fn = function()
         doc.crlf = not doc.crlf; doc.dirty = true; redraw() end },
   }
-  if doc.path and doc.path:lower():match("%.json$") then table.insert(items, 4, { label = "Format JSON", fn = format_json }) end
+  if doc.path and doc.path:lower():match("%.json$") then table.insert(items, 4, { label = tr("Format JSON"), fn = format_json }) end
   if doc.path then
-    items[#items + 1] = { label = "Reload from the card", fn = function()
+    items[#items + 1] = { label = tr("Reload from the card"), fn = function()
       local d = load_file(doc.path)
       if d then doc = d; wrap_cache = {}; goto_line(view.top); redraw("full") end
     end }
@@ -409,9 +409,9 @@ local function more_menu(r)
 end
 
 screen = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-header = screen:add(ui.Header{ title = "Text Editor", back = leave, actions = {
+header = screen:add(ui.Header{ title = tr("Text Editor"), back = leave, actions = {
   { icon = "search", fn = function() ask_find() end },
-  { label = "Edit page", filled = true, fn = function() edit_page() end },
+  { label = tr("Edit page"), filled = true, fn = function() edit_page() end },
   { icon = "more", fn = function(r) more_menu(r) end },
 } })
 body = screen:add(Body{ x = 0, y = BODY_Y, w = W, h = H - BODY_Y })
@@ -422,21 +422,21 @@ local function open_path(p)
   local d, err = load_file(p)
   if not d then
     if not gx.fs.stat(p) then doc = { path = p, lines = { "" }, crlf = false, final_nl = true, dirty = false } return true end
-    ui.toast("Cannot open " .. p .. ": " .. tostring(err), 4000)
+    ui.toast(trf("Cannot open %s: %s", p, tostring(err)), 4000)
     return false
   end
   doc = d
   add_recent(p)
-  if d.binary then ui.toast("This looks like a binary file: shown read-only", 3500) end
+  if d.binary then ui.toast(tr("This looks like a binary file: shown read-only"), 3500) end
   return true
 end
 
 local arg = gx.package.arg or ""
 local function start_screen()
-  local items = { { title = "New text", sub = "Start an empty file", icon = "plus", fn = function()
+  local items = { { title = tr("New text"), sub = tr("Start an empty file"), icon = "plus", fn = function()
     ui.pop_screen(); doc = { path = nil, lines = { "" }, crlf = false, final_nl = true, dirty = false }; goto_line(1); redraw("full") end } }
-  items[#items + 1] = { title = "Open a file…", sub = "Choose with the file manager", icon = "folder", fn = function()
-    local ok, err = gx.files.pick{ title = "Open a text file", types = "text" }
+  items[#items + 1] = { title = tr("Open a file…"), sub = tr("Choose with the file manager"), icon = "folder", fn = function()
+    local ok, err = gx.files.pick{ title = tr("Open a text file"), types = "text" }
     if not ok then ui.toast(tostring(err)) end
   end }
   for p in (prefs.recent or ""):gmatch("[^|]+") do
@@ -445,7 +445,7 @@ local function start_screen()
         if open_path(p) then ui.pop_screen(); goto_line(1); redraw("full") end end }
     end
   end
-  ui.list_screen{ title = "Text Editor", items = items, on_back = function() gx.exit() end }
+  ui.list_screen{ title = tr("Text Editor"), items = items, on_back = function() gx.exit() end }
 end
 
 if arg ~= "" and not arg:match("^pick") then open_path(arg) else ui.after(10, start_screen) end

@@ -15,22 +15,27 @@ For every book on the reader that you are reading or have finished:
      unchanged book.
   3. Progress. Your position becomes pages of the Hardcover edition
      (progress × its page count) on the read in progress; sent when it moved
-     by at least 1 % (or 3 pages), at most once per book every 5 minutes.
+     by at least 1 % (or 3 pages).
   4. Quotes (optional, off by default): new highlights become quotes in your
      Hardcover reading journal, with the privacy you choose.
+  5. Goals (optional): your Hardcover reading goals appear among the goals of
+     the Reading tab (goals.lua).
 
-It runs when the app opens, every 10 minutes in the background (the app
-starts with the reader: manifest background = auto), when the reader wakes,
-and when Wi-Fi connects. Nothing is sent without a Wi-Fi connection; changes
-wait. State: sync.json in this app's data folder.
+Requests are limited (hc.lua), so nothing is asked that is known already:
+the shelves are on the reader (shelf.lua), every changed book goes out in one
+single request, and when nothing changed here no request is made at all. It
+runs when the app opens, every half hour in the background while you read
+(you choose how often), when the reader wakes and when Wi-Fi connects. State:
+sync.json in this app's data folder.
 ]]
 
 local json = require("json")
 local H = require("hc")
+local D = require("shelf")
 local Y = {}
 
 local st = { links = {}, ignore = {}, needs = {}, quotes = {}, last = 0, log = {},
-             opt = { auto = true, background = true, quotes = false, quote_privacy = 3, finish = true, min_progress = 1 } }
+             opt = { auto = true, background = true, quotes = false, quote_privacy = 3, finish = true, min_progress = 1, minutes = 30, goals = false } }
 
 local function load()
   local t = gx.fs.read("sync.json")
@@ -39,7 +44,7 @@ local function load()
     for k, x in pairs(v) do st[k] = x end
   end
   for _, k in ipairs({ "links", "ignore", "needs", "quotes", "log" }) do if type(st[k]) ~= "table" then st[k] = {} end end
-  for k, d in pairs({ auto = true, background = true, quotes = false, quote_privacy = 3, finish = true, min_progress = 1 }) do
+  for k, d in pairs({ auto = true, background = true, quotes = false, quote_privacy = 3, finish = true, min_progress = 1, minutes = 30, goals = false }) do
     if st.opt[k] == nil then st.opt[k] = d end
   end
 end
@@ -149,43 +154,83 @@ end
 
 local function want_status(b) return b.status == "finished" and 3 or 2 end
 
-local function push_book(b, l, nxt)
+-- What has to be sent for a book: { status =, pages = } or nil when nothing changed here.
+local function changes_of(b, l)
   local desired = want_status(b)
-  local pages = l.pages > 0 and math.floor((b.progress or 0) * l.pages + 0.5) or nil
-  if desired == 3 and l.pages > 0 then pages = l.pages end
-  local status_changed = l.last_status ~= desired
-  local moved = pages and (not l.last_pages or math.abs(pages - l.last_pages) >= math.max(3, math.floor(l.pages * st.opt.min_progress / 100)))
-  local fresh = gx.time.now() - (l.last_sent or 0) > 300
-  if not status_changed and not (moved and fresh) then nxt() return end
-  if desired == 3 and not st.opt.finish then nxt() return end
-  H.user_book(l.book_id, function(ub, err)
-    if ub == nil then log("“" .. l.title .. "”: " .. tostring(err)); nxt() return end
-    local function after_status(ubid)
-      if desired ~= 2 or not pages or not ubid then
-        l.last_status, l.last_pages, l.last_sent = desired, pages, gx.time.now()
-        save(); nxt() return
-      end
-      H.user_book(l.book_id, function(u2)
-        local read = u2 and u2.user_book_reads and u2.user_book_reads[1]
-        local open_read = read and (read.finished_at == nil or read.finished_at == json.null) and read.id or nil
-        H.set_progress(ubid, open_read, pages, function(r, e2)
-          if r then
-            log("“" .. l.title .. "”: page " .. pages .. " of " .. l.pages)
-            l.last_status, l.last_pages, l.last_sent = desired, pages, gx.time.now()
-            save()
-          else log("“" .. l.title .. "”: progress not sent (" .. tostring(e2) .. ")") end
-          nxt()
-        end)
+  local pages = (l.pages or 0) > 0 and math.floor((b.progress or 0) * l.pages + 0.5) or nil
+  if desired == 3 then
+    if l.last_status == 3 or not st.opt.finish then return nil end
+    return { status = 3 }
+  end
+  local status = l.last_status ~= desired and desired or nil
+  local moved = pages and pages > 0 and (not l.last_pages or math.abs(pages - l.last_pages) >= math.max(3, math.floor(l.pages * st.opt.min_progress / 100)))
+  if not status and not moved then return nil end
+  return { status = status, pages = moved and pages or nil }
+end
+
+-- Send every changed book in one request; cb(number sent, err)
+local function push(books, cb)
+  local ops = {}
+  local function op(name, args, fields, done) ops[#ops + 1] = { name = name, args = args, fields = fields, done = done } end
+  local later = {}
+  for _, x in ipairs(books) do
+    local l, c = x.l, x.c
+    local ub = D.books[l.book_id]
+    local title = "“" .. l.title .. "”"
+    if not ub then
+      local want = c.status or 2
+      op("insert_user_book", "object: {book_id: " .. l.book_id .. ", status_id: " .. want .. "}", "id error user_book { id status_id }", function(r)
+        local id = type(r.user_book) == "table" and r.user_book.id or tonumber(r.id)
+        if not id then return tostring(r.error or "?") end
+        D.put{ id = id, book_id = l.book_id, status_id = want, changed = os.date("!%Y-%m-%dT%H:%M:%S"),
+               book = { id = l.book_id, title = l.title, pages = l.pages, author_names = { l.author }, image = l.image and { url = l.image } or nil } }
+        l.last_status = want
+        log(title .. ": " .. H.STATUS[want])
+        if c.pages then later[#later + 1] = { b = x.b, l = l, c = { pages = c.pages } } end
       end)
+    else
+      if c.status and ub.status_id ~= c.status then
+        op("update_user_book", "id: " .. ub.id .. ", object: {status_id: " .. c.status .. "}", "error user_book { id status_id }", function(r)
+          if r.error then return tostring(r.error) end
+          ub.status_id, ub.changed = c.status, os.date("!%Y-%m-%dT%H:%M:%S")
+          if c.status == 3 then ub.read = nil end
+          l.last_status = c.status
+          log(title .. ": " .. H.STATUS[c.status])
+        end)
+      elseif c.status then l.last_status = c.status end
+      if c.pages and ub.read then
+        -- the other fields go along unchanged: the server replaces the whole read
+        local o = "progress_pages: " .. c.pages
+        if ub.read.edition_id then o = o .. ", edition_id: " .. math.tointeger(ub.read.edition_id) end
+        if ub.read.started_at then o = o .. ", started_at: \"" .. tostring(ub.read.started_at):sub(1, 10):gsub("[^%d%-]", "") .. "\"" end
+        op("update_user_book_read", "id: " .. ub.read.id .. ", object: {" .. o .. "}", "error user_book_read { id progress_pages }", function(r)
+          if r.error then return tostring(r.error) end
+          ub.read.pages, l.last_pages = c.pages, c.pages
+          ub.changed = os.date("!%Y-%m-%dT%H:%M:%S")
+          log(title .. ": " .. trf("page %d of %d", c.pages, l.pages))
+        end)
+      elseif c.pages and (ub.status_id == 2 or c.status == 2) then
+        op("insert_user_book_read", "user_book_id: " .. ub.id .. ", user_book_read: {progress_pages: " .. c.pages .. ", started_at: \"" .. (H.today() or "") .. "\"}",
+          "error user_book_read { id progress_pages }", function(r)
+            local rd = type(r.user_book_read) == "table" and r.user_book_read
+            if not rd then return tostring(r.error or "?") end
+            ub.read = { id = rd.id, pages = c.pages, started_at = H.today() }
+            l.last_pages = c.pages
+            log(title .. ": " .. trf("page %d of %d", c.pages, l.pages))
+          end)
+      end
     end
-    if ub and ub.status_id == desired then after_status(ub.id) return end
-    -- only a change made here moves the status there
-    if not status_changed and ub then after_status(ub.id) return end
-    H.set_status(l.book_id, ub and ub.id or nil, desired, function(r, e2)
-      if not r then log("“" .. l.title .. "”: status not changed (" .. tostring(e2) .. ")"); nxt() return end
-      log("“" .. l.title .. "”: " .. H.STATUS[desired]:lower())
-      after_status(r.id or (ub and ub.id))
-    end)
+  end
+  if #ops == 0 then save() cb(0) return end
+  H.batch(ops, function(res, err)
+    if not res then log(trf("not sent: %s", tostring(err))); cb(0, err) return end
+    for i, o in ipairs(ops) do
+      local e = o.done(res[i])
+      if e then log(trf("Hardcover refused a change: %s", e)); D.since = nil end       -- our copy is wrong: read it all again
+    end
+    D.save()
+    save()
+    if #later > 0 then push(later, function() cb(#ops) end) else cb(#ops) end
   end)
 end
 
@@ -210,59 +255,109 @@ local function push_quotes(b, l, nxt)
   chain(steps, nxt)
 end
 
---- run(reason, done(summary))
+--- Is there anything to send? (costs nothing)
+function Y.pending()
+  local out, new = {}, {}
+  for _, b in ipairs(candidates()) do
+    local l = st.links[b.path]
+    if l then
+      local c = changes_of(b, l)
+      if c then out[#out + 1] = { b = b, l = l, c = c } end
+    elseif st.opt.auto and not st.needs[b.path] then new[#new + 1] = b end
+  end
+  return out, new
+end
+
+local BY_ITSELF = { timer = true, wake = true, wifi = true, start = true }
+
+--- run(reason, done(summary)). reason "now": everything, also what changed on
+--- Hardcover; the others ask for nothing that is not needed.
 function Y.run(reason, done)
-  if running then if done then done("already syncing") end return end
-  if not H.signed_in() then if done then done("not signed in") end return end
-  if not gx.net.online() then if done then done("waiting for Wi-Fi") end return end
+  local function say(r) if done then done(r) end end
+  if running then say(tr("already syncing")) return end
+  if not H.signed_in() then say(tr("not signed in")) return end
+  if not gx.net.online() then say(tr("waiting for Wi-Fi")) return end
+  local alone = BY_ITSELF[reason]
+  if alone and not H.may_by_itself() then say(tr("saving requests for later this month")) return end
+  local books, new = Y.pending()
+  local now = gx.time.now()
+  if alone and now - (st.last_push or 0) < st.opt.minutes * 60 - 30 then books = {} end
+  local pull = reason == "now" or reason == "sign-in" or not D.since or
+               (reason == "open" and now - D.at > 1800) or (#books > 0 and now - D.at > 6 * 3600)
+  if #books == 0 and #new == 0 and not pull then say("done") return end
   running = true
   changed()
-  local books = candidates()
-  local searches, steps = 0, {}
-  for _, b in ipairs(books) do
-    local l = st.links[b.path]
-    if not l and st.opt.auto and searches < 6 and not st.needs[b.path] then
-      searches = searches + 1
-      steps[#steps + 1] = function(nxt)
-        local q = b.title .. (b.author ~= "" and (" " .. b.author:match("^[^,&]+")) or "")
-        H.search(q, 1, function(hits, _, err)
-          if not hits then log("search for “" .. b.title .. "” failed: " .. tostring(err)); nxt() return end
-          local best, bs = nil, 0
-          for _, h in ipairs(hits) do
-            local s = Y.score(b, h)
-            if s > bs then best, bs = h, s end
-          end
-          if best and bs >= 0.95 then
-            Y.link(b.path, best, false)
-            log("linked “" .. b.title .. "” to Hardcover book " .. best.id)
-            push_book(b, st.links[b.path], function() push_quotes(b, st.links[b.path], nxt) end)
-          else
-            local short = {}
-            for i = 1, math.min(8, #hits) do
-              local h = hits[i]
-              short[i] = { id = h.id, title = h.title, author_names = h.author_names, pages = h.pages,
-                           release_year = h.release_year, image = h.image }
-            end
-            st.needs[b.path] = { title = b.title, author = b.author, hits = short }
-            log("“" .. b.title .. "” needs you to pick the Hardcover book")
-            save()
-            nxt()
-          end
-        end)
-      end
-    elseif l then
-      steps[#steps + 1] = function(nxt) push_book(b, l, function() push_quotes(b, l, nxt) end) end
+  local steps = {}
+  -- first what changed there, so that our copy is right before we change it
+  if pull then
+    steps[#steps + 1] = function(nxt)
+      D.pull(false, function(ok, what)
+        if not ok then log(trf("could not read your shelves: %s", tostring(what))); books, new = {}, {} end
+        changed()
+        nxt()
+      end)
     end
+  end
+  for i = 1, math.min(#new, alone and 2 or 6) do
+    local b = new[i]
+    steps[#steps + 1] = function(nxt)
+      -- on one of your shelves already? then there is nothing to ask
+      local best, bs = nil, 0
+      for _, ub in pairs(D.books) do
+        local s = Y.score(b, ub.book or {})
+        if s > bs then best, bs = ub.book, s end
+      end
+      local function linked(hit)
+        Y.link(b.path, hit, false)
+        log(trf("linked “%s” to Hardcover", b.title))
+        local l = st.links[b.path]
+        local c = changes_of(b, l)
+        if c then books[#books + 1] = { b = b, l = l, c = c } end
+        nxt()
+      end
+      if best and bs >= 0.95 then linked(best) return end
+      if not (reason == "now" or H.may_by_itself()) then nxt() return end
+      local q = b.title .. (b.author ~= "" and (" " .. b.author:match("^[^,&]+")) or "")
+      H.search(q, 1, function(hits, _, err)
+        if not hits then log(trf("search for “%s” failed: %s", b.title, tostring(err))); nxt() return end
+        best, bs = nil, 0
+        for _, h in ipairs(hits) do
+          local s = Y.score(b, h)
+          if s > bs then best, bs = h, s end
+        end
+        if best and bs >= 0.95 then linked(best) return end
+        local short = {}
+        for k = 1, math.min(8, #hits) do
+          local h = hits[k]
+          short[k] = { id = h.id, title = h.title, author_names = h.author_names, pages = h.pages, release_year = h.release_year, image = h.image }
+        end
+        st.needs[b.path] = { title = b.title, author = b.author, hits = short }
+        log(trf("“%s”: please choose the Hardcover book", b.title))
+        save()
+        nxt()
+      end)
+    end
+  end
+  steps[#steps + 1] = function(nxt)
+    if #books == 0 then nxt() return end
+    push(books, function(n, err) if n > 0 then st.last_push = gx.time.now() end nxt() end)
+  end
+  if st.opt.quotes then
+    for _, b in ipairs(candidates()) do
+      local l = st.links[b.path]
+      if l then steps[#steps + 1] = function(nxt) push_quotes(b, l, nxt) end end
+    end
+  end
+  if st.opt.goals and (reason == "now" or now - (st.goals_at or 0) > 86400) then
+    steps[#steps + 1] = function(nxt) require("goals").sync(function(err) if err then log(tostring(err)) else st.goals_at = gx.time.now() end nxt() end) end
   end
   chain(steps, function()
     running = false
     st.last = gx.time.now()
     save()
     changed()
-    if done then done("done") end
+    say("done")
   end)
 end
-
-function Y.next_due() return (st.last or 0) + 600 end
 
 return Y

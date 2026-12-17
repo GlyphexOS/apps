@@ -49,7 +49,7 @@ local function scan(dir, depth, albums)
   end
   if #pics > 0 then
     table.sort(pics, function(a, b) return a.mtime > b.mtime end)
-    albums[#albums + 1] = { dir = dir, name = dir == HOME and "Home" or base(dir), pics = pics, mtime = pics[1].mtime }
+    albums[#albums + 1] = { dir = dir, name = dir == HOME and tr("Home") or base(dir), pics = pics, mtime = pics[1].mtime }
   end
 end
 
@@ -115,7 +115,7 @@ local function viewer(pics, index, exit_on_back)
     local pic = pics[st.i]
     if not st.img then
       local f = ui.font(28)
-      local t = "Cannot show this picture: " .. tostring(st.err or "?")
+      local t = trf("Cannot show this picture: %s", tostring(st.err or "?"))
       S.text_wrap(M, H // 2 - 40, t, f, W - 2 * M, 3, 4, ui.DARK)
     else
       local iw, ih = st.img:width(), st.img:height()
@@ -147,12 +147,12 @@ local function viewer(pics, index, exit_on_back)
       ui.draw_icon("back", 8, 14, 92, 84, 52, ui.BLACK)
       local f, fs = ui.font(30, true), ui.font(22)
       S.text_ellipsis(110, 16, pic.name, f, W - 110 - 30)
-      local sub = string.format("%d of %d", st.i, #pics)
+      local sub = trf("%d of %d", st.i, #pics)
       if st.img then sub = sub .. string.format("  ·  %d × %d", st.img:width(), st.img:height()) end
       S.text_ellipsis(110, 22 + f:height(), sub .. "  ·  " .. ui.size_text(pic.size), fs, W - 140, ui.DARK)
       S.fill(0, H - 120, W, 120, ui.WHITE)
       S.fill(0, H - 120, W, 2, ui.BLACK)
-      local labels = { st.zoom == 1 and "Zoom 2×" or st.zoom == 2 and "Zoom 4×" or "Fit", "Rotate", "Details", "Delete" }
+      local labels = { st.zoom == 1 and tr("Zoom 2×") or st.zoom == 2 and tr("Zoom 4×") or tr("Fit"), tr("Rotate"), tr("Details"), tr("Delete") }
       local bw = (W - 2 * M - 3 * 16) // 4
       st.buttons = {}
       for k, l in ipairs(labels) do
@@ -168,7 +168,7 @@ local function viewer(pics, index, exit_on_back)
   local function show(kind) scr:redraw(kind or "full") end
   local function go(d)
     local n = st.i + d
-    if n < 1 or n > #pics then ui.toast(d > 0 and "Last picture" or "First picture", 900) return end
+    if n < 1 or n > #pics then ui.toast(d > 0 and tr("Last picture") or tr("First picture"), 900) return end
     st.i = n
     st.rot = 0
     load()
@@ -189,8 +189,7 @@ local function viewer(pics, index, exit_on_back)
             elseif k == 2 then st.rot = (st.rot + 90) % 360; load(); show("full")
             elseif k == 3 then
               local pic = pics[st.i]
-              ui.dialog{ title = pic.name, text = "Folder: " .. dir_of(pic.path) .. "\nSize: " .. ui.size_text(pic.size) ..
-                (st.img and string.format("\nPixels: %d × %d", st.img:width(), st.img:height()) or ""), buttons = { { label = "Close" } } }
+              ui.dialog{ title = pic.name, text = trf("Folder: %s\nSize: %s%s", dir_of(pic.path), ui.size_text(pic.size), (st.img and trf("\nPixels: %d × %d", st.img:width(), st.img:height()) or "")), buttons = { { label = tr("Close") } } }
             elseif k == 4 then delete_current() end
             return
           end
@@ -214,8 +213,8 @@ local function viewer(pics, index, exit_on_back)
 
   function delete_current()
     local pic = pics[st.i]
-    ui.confirm{ title = "Delete “" .. pic.name .. "”?", text = "The picture is deleted from the SD card.", ok = "Delete", on_ok = function()
-      if not gx.fs.remove(pic.path) then ui.toast("Could not delete") return end
+    ui.confirm{ title = trf("Delete “%s”?", pic.name), text = tr("The picture is deleted from the SD card."), ok = tr("Delete"), on_ok = function()
+      if not gx.fs.remove(pic.path) then ui.toast(tr("Could not delete")) return end
       table.remove(pics, st.i)
       if #pics == 0 then if exit_on_back then gx.exit() else ui.pop_screen() end return end
       st.i = math.min(st.i, #pics)
@@ -233,8 +232,7 @@ end
 
 local function grid(album)
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = album.name, subtitle = #album.pics .. " picture" .. (#album.pics == 1 and "" or "s") ..
-    (album.dir and ("  ·  " .. album.dir) or "") })
+  scr:add(ui.Header{ title = album.name, subtitle = trf("%s picture%s%s", #album.pics, (#album.pics == 1 and "" or "s"), (album.dir and ("  ·  " .. album.dir) or "")) })
   local cols = 3
   local cell = W // cols
   local pager = scr:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = cell, cols = cols, items = album.pics, footer = true,
@@ -271,7 +269,7 @@ local function rescan()
   local all = {}
   for _, a in ipairs(albums) do for _, p in ipairs(a.pics) do all[#all + 1] = p end end
   table.sort(all, function(a, b) return a.mtime > b.mtime end)
-  if #albums > 1 then table.insert(albums, 1, { name = "All pictures", pics = all, mtime = all[1] and all[1].mtime or 0 }) end
+  if #albums > 1 then table.insert(albums, 1, { name = tr("All pictures"), pics = all, mtime = all[1] and all[1].mtime or 0 }) end
 end
 
 local arg = gx.package.arg or ""
@@ -289,13 +287,12 @@ end
 
 rescan()
 root = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-local header = root:add(ui.Header{ title = "Gallery", back = function() gx.exit() end, actions = {
+local header = root:add(ui.Header{ title = tr("Gallery"), back = function() gx.exit() end, actions = {
   { icon = "refresh", fn = function() thumbs = {}; rescan(); albums_pager:set_items(albums); root:redraw("full") end } } })
 local Empty = ui.class(ui.View)
 function Empty:draw_self()
   if #albums > 0 then return end
-  S.text_wrap(M + 20, 400, "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) " ..
-    "and they appear here.", ui.font(28), W - 2 * M - 40, 6, 4, ui.DARK)
+  S.text_wrap(M + 20, 400, tr("No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."), ui.font(28), W - 2 * M - 40, 6, 4, ui.DARK)
 end
 root:add(Empty{ x = 0, y = 112, w = W, h = 600 })
 albums_pager = root:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = 360, cols = 2, items = albums, footer = true,
@@ -310,7 +307,7 @@ albums_pager = root:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = 3
     end
     local f, fs = ui.font(28, true), ui.font(22)
     S.text_ellipsis(x + 24, y + h - 74, a.name, f, w - 48)
-    S.text_ellipsis(x + 24, y + h - 74 + f:height() + 2, #a.pics .. " picture" .. (#a.pics == 1 and "" or "s"), fs, w - 48, ui.DARK)
+    S.text_ellipsis(x + 24, y + h - 74 + f:height() + 2, trf("%s picture%s", #a.pics, (#a.pics == 1 and "" or "s")), fs, w - 48, ui.DARK)
   end })
 albums_pager.on_item = function(p, a) grid(a) end
 

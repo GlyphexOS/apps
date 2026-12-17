@@ -16,13 +16,13 @@ local W, H = ui.W, ui.H
 local N = 15
 
 local LEVELS = {
-  easy = { name = "Easy", depth = 1, breadth = 8, noise = 0.35, attack = 1.0, time = 1 },
-  medium = { name = "Medium", depth = 2, breadth = 10, noise = 0.08, attack = 1.0, time = 2 },
-  hard = { name = "Hard", depth = 6, breadth = 9, noise = 0, attack = 1.05, time = 5 },
+  easy = { name = tr("Easy"), depth = 1, breadth = 8, noise = 0.35, attack = 1.0, time = 1 },
+  medium = { name = tr("Medium"), depth = 2, breadth = 10, noise = 0.08, attack = 1.0, time = 2 },
+  hard = { name = tr("Hard"), depth = 6, breadth = 9, noise = 0, attack = 1.05, time = 5 },
 }
 
 local st = { level = "medium", rule = "free", first = "you", mode = "computer", stats = {},
-             custom = { name = "Custom", depth = 4, breadth = 10, noise = 0, attack = 1.0, time = 5 } }
+             custom = { name = tr("Custom"), depth = 4, breadth = 10, noise = 0, attack = 1.0, time = 5 } }
 
 local function serialize(v, ind)
   ind = ind or ""
@@ -272,13 +272,13 @@ function Board:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local lv = level()
   local turn = (#moves % 2) + 1
-  local head = st.mode == "two" and "Two players" or ("You (" .. (you == 1 and "black" or "white") .. ") vs computer · " .. lv.name)
+  local head = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (you == 1 and "black" or "white"), lv.name))
   S.text(BX - 20, 24, head, ui.font(26, true))
-  local stat = message or (winner and "") or (busy and "Thinking…") or
-    (st.mode == "two" and ((turn == 1 and "Black" or "White") .. " to play") or (turn == you and "Your move" or ""))
+  local stat = message or (winner and "") or (busy and tr("Thinking…")) or
+    (st.mode == "two" and (trf("%s to play", (turn == 1 and tr("Black") or tr("White")))) or (turn == you and tr("Your move") or ""))
   local fs = ui.font(26)
   S.text(W - BX + 20 - fs:width(stat), 24, stat, fs, ui.DARK)
-  S.text(BX - 20, 66, st.rule == "free" and "Five or more in a row wins" or "Exactly five in a row wins", ui.font(22), ui.DARK)
+  S.text(BX - 20, 66, st.rule == "free" and tr("Five or more in a row wins") or tr("Exactly five in a row wins"), ui.font(22), ui.DARK)
   -- grid
   S.fill(BX - 34, BY - 34, BW + 68, BW + 68, 0xDD)
   for i = 0, N - 1 do
@@ -311,9 +311,9 @@ local function finish(c, x, y, d)
   while at(x1 + dx, y1 + dy) == c do x1 = x1 + dx; y1 = y1 + dy end
   win_line = { x0, y0, x1, y1 }
   local text
-  if st.mode == "two" then text = (c == 1 and "Black" or "White") .. " wins"
+  if st.mode == "two" then text = trf("%s wins", (c == 1 and tr("Black") or tr("White")))
   else
-    text = c == you and "You win!" or "The computer wins"
+    text = c == you and tr("You win!") or tr("The computer wins")
     local r = st.stats[st.level] or { won = 0, lost = 0 }
     if c == you then r.won = r.won + 1 else r.lost = r.lost + 1 end
     st.stats[st.level] = r
@@ -322,7 +322,7 @@ local function finish(c, x, y, d)
   message = text
   board:redraw("text")
   ui.after(500, function()
-    ui.dialog{ title = text, buttons = { { label = "Look" }, { label = "New game", on_tap = function() new_game(); ui.redraw_all("full"); if st.mode == "computer" and you == 2 then ui.after(50, function() board.computer() end) end end } } }
+    ui.dialog{ title = text, buttons = { { label = tr("Look") }, { label = tr("New game"), on_tap = function() new_game(); ui.redraw_all("full"); if st.mode == "computer" and you == 2 then ui.after(50, function() board.computer() end) end end } } }
   end)
 end
 
@@ -332,7 +332,7 @@ local function place(x, y)
   moves[#moves + 1] = { x = x, y = y }
   local d = five_at(x, y, c)
   if d then finish(c, x, y, d) return true end
-  if #moves == N * N then winner = 0; message = "Draw: the board is full"; board:redraw("text") return true end
+  if #moves == N * N then winner = 0; message = tr("Draw: the board is full"); board:redraw("text") return true end
   return false
 end
 
@@ -366,14 +366,14 @@ local function custom_screen()
   local c = st.custom
   c.time = c.time or 5
   local rows = {
-    { "depth", "Look ahead (at most)", 1, 8, 1, function(v) return v .. (v == 1 and " move" or " moves") end },
-    { "time", "Thinking time", 1, 30, 1, function(v) return v .. " s at most" end },
-    { "breadth", "Moves considered", 4, 20, 1, function(v) return tostring(v) end },
-    { "noise", "Randomness", 0, 0.5, 0.05, function(v) return math.floor(v * 100 + 0.5) .. " %" end },
-    { "attack", "Attack or defence", 0.6, 1.4, 0.1, function(v) return v > 1.05 and "attacks" or v < 0.95 and "defends" or "balanced" end },
+    { "depth", tr("Look ahead (at most)"), 1, 8, 1, function(v) return trn("%s move", "%s moves", v) end },
+    { "time", tr("Thinking time"), 1, 30, 1, function(v) return trf("%s s at most", v) end },
+    { "breadth", tr("Moves considered"), 4, 20, 1, function(v) return tostring(v) end },
+    { "noise", tr("Randomness"), 0, 0.5, 0.05, function(v) return math.floor(v * 100 + 0.5) .. " %" end },
+    { "attack", tr("Attack or defence"), 0.6, 1.4, 0.1, function(v) return v > 1.05 and "attacks" or v < 0.95 and "defends" or "balanced" end },
   }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "Custom computer", back = function() ui.pop_screen() end })
+  scr:add(ui.Header{ title = tr("Custom computer"), back = function() ui.pop_screen() end })
   local y = 140
   for _, r in ipairs(rows) do
     local key = r[1]
@@ -401,26 +401,26 @@ local function options()
     for _, x in ipairs(opts) do o[#o + 1] = { id = x[1], label = x[2], sub = x[3] } end
     ui.choose{ title = title, options = o, selected = st[key], on_choose = function(v) st[key] = v; save(); if after then after() end; ui.redraw_all("full") end }
   end
-  ui.action_sheet{ title = "Gomoku", subtitle = level().name .. " · " .. (st.rule == "free" and "five or more" or "exactly five"),
+  ui.action_sheet{ title = tr("Gomoku"), subtitle = level().name .. " · " .. (st.rule == "free" and tr("five or more") or tr("exactly five")),
     quick = {
-      { label = "Level", icon = "settings", fn = function()
-          pickf("Level", { { "easy", "Easy" }, { "medium", "Medium" }, { "hard", "Hard", "Thinks a few seconds" }, { "custom", "Custom" } }, "level") end },
-      { label = "Custom", icon = "edit", fn = custom_screen },
-      { label = "Opponent", icon = "person", fn = function()
-          pickf("Opponent", { { "computer", "The computer" }, { "two", "A friend on this reader" } }, "mode", new_game) end },
+      { label = tr("Level"), icon = "settings", fn = function()
+          pickf(tr("Level"), { { "easy", tr("Easy") }, { "medium", tr("Medium") }, { "hard", tr("Hard"), tr("Thinks a few seconds") }, { "custom", tr("Custom") } }, "level") end },
+      { label = tr("Custom"), icon = "edit", fn = custom_screen },
+      { label = tr("Opponent"), icon = "person", fn = function()
+          pickf(tr("Opponent"), { { "computer", tr("The computer") }, { "two", tr("A friend on this reader") } }, "mode", new_game) end },
     },
     items = {
-      { label = "Who starts", sub = st.first == "you" and "You (black)" or st.first == "computer" and "The computer" or "Random",
-        icon = "play", fn = function() pickf("Who starts", { { "you", "You (black)" }, { "computer", "The computer" }, { "random", "Random" } }, "first") end },
-      { label = "Rules", sub = st.rule == "free" and "Five or more in a row" or "Exactly five", icon = "info",
-        fn = function() pickf("Rules", { { "free", "Five or more in a row" }, { "exact", "Exactly five (overlines do not win)" } }, "rule") end },
-      { label = "Statistics", icon = "stats", sub = (function()
-          local r = st.stats[st.level]; return r and (r.won .. " won, " .. r.lost .. " lost at " .. level().name) or "No games yet" end)(), fn = function() end },
+      { label = tr("Who starts"), sub = st.first == "you" and tr("You (black)") or st.first == "computer" and tr("The computer") or tr("Random"),
+        icon = "play", fn = function() pickf(tr("Who starts"), { { "you", tr("You (black)") }, { "computer", tr("The computer") }, { "random", tr("Random") } }, "first") end },
+      { label = tr("Rules"), sub = st.rule == "free" and tr("Five or more in a row") or tr("Exactly five"), icon = "info",
+        fn = function() pickf(tr("Rules"), { { "free", tr("Five or more in a row") }, { "exact", tr("Exactly five (overlines do not win)") } }, "rule") end },
+      { label = tr("Statistics"), icon = "stats", sub = (function()
+          local r = st.stats[st.level]; return r and (trf("%s won, %s lost at %s", r.won, r.lost, level().name)) or tr("No games yet") end)(), fn = function() end },
     } }
 end
 
 local Bar = ui.class(ui.View)
-local LABELS = { "New game", "Undo", "Options" }
+local LABELS = { tr("New game"), tr("Undo"), tr("Options") }
 function Bar:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local bw = (W - 80 - 2 * 16) // 3

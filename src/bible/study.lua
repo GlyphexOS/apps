@@ -44,12 +44,12 @@ function Study.navigator(go)
   for _, bk in ipairs(books) do
     items[#items + 1] = { title = bk.name, bk = bk, t = bk.testament }
   end
-  local scr = ui.list_screen{ title = "Books", items = items, item_h = 96,
-    actions = { { label = "Go to…", fn = function()
-      ui.ask_text{ title = "Go to", placeholder = "John 3:16, Ps 23, 1 Cor 13…", done_label = "Go", allow_empty = false,
+  local scr = ui.list_screen{ title = tr("Books"), items = items, item_h = 96,
+    actions = { { label = tr("Go to…"), fn = function()
+      ui.ask_text{ title = tr("Go to"), placeholder = tr("John 3:16, Ps 23, 1 Cor 13…"), done_label = tr("Go"), allow_empty = false,
         on_done = function(t)
           local code, ch, v = C.parse_ref(t)
-          if not code then ui.toast("Not a reference I know") return end
+          if not code then ui.toast(tr("Not a reference I know")) return end
           ui.pop_screen()
           if v then R.open(code, ch, v) else go(code, ch) end
         end }
@@ -73,14 +73,14 @@ end
 -- ---------------------------------------------------------------- search
 
 local SCOPES = {
-  { id = "all", label = "Whole Bible" },
-  { id = "ot", label = "Old Testament" },
-  { id = "nt", label = "New Testament" },
-  { id = "gospels", label = "Gospels", books = { "MAT", "MRK", "LUK", "JHN" } },
-  { id = "paul", label = "Paul's letters", books = { "ROM", "1CO", "2CO", "GAL", "EPH", "PHP", "COL", "1TH", "2TH", "1TI", "2TI", "TIT", "PHM" } },
-  { id = "law", label = "The Law (Genesis–Deuteronomy)", books = { "GEN", "EXO", "LEV", "NUM", "DEU" } },
-  { id = "wisdom", label = "Wisdom & poetry", books = { "JOB", "PSA", "PRO", "ECC", "SNG" } },
-  { id = "prophets", label = "The prophets", books = { "ISA", "JER", "LAM", "EZK", "DAN", "HOS", "JOL", "AMO", "OBA", "JON", "MIC", "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL" } },
+  { id = "all", label = tr("Whole Bible") },
+  { id = "ot", label = tr("Old Testament") },
+  { id = "nt", label = tr("New Testament") },
+  { id = "gospels", label = tr("Gospels"), books = { "MAT", "MRK", "LUK", "JHN" } },
+  { id = "paul", label = tr("Paul's letters"), books = { "ROM", "1CO", "2CO", "GAL", "EPH", "PHP", "COL", "1TH", "2TH", "1TI", "2TI", "TIT", "PHM" } },
+  { id = "law", label = tr("The Law (Genesis–Deuteronomy)"), books = { "GEN", "EXO", "LEV", "NUM", "DEU" } },
+  { id = "wisdom", label = tr("Wisdom & poetry"), books = { "JOB", "PSA", "PRO", "ECC", "SNG" } },
+  { id = "prophets", label = tr("The prophets"), books = { "ISA", "JER", "LAM", "EZK", "DAN", "HOS", "JOL", "AMO", "OBA", "JON", "MIC", "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL" } },
 }
 
 local function scope_books(id)
@@ -100,7 +100,7 @@ local function show_results(query, opts, results, total, per)
   local b, tid = C.current()
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   local filter
-  local header = scr:add(ui.Header{ title = "“" .. query .. "”", subtitle = string.format("%d verse%s in %s", total,
+  local header = scr:add(ui.Header{ title = "“" .. query .. "”", subtitle = trf("%d verse%s in %s", total,
     total == 1 and "" or "s", C.short(tid)) })
   -- distribution of hits
   local books = {}
@@ -121,8 +121,8 @@ local function show_results(query, opts, results, total, per)
     end
     local f = ui.font(18)
     S.fill(M, self.y + 10 + ch, #books * bw, 2, ui.BLACK)
-    local tip = filter and (C.book_name(filter) .. ": " .. per[filter] .. "  ·  tap again for all") or
-      "Where the hits are, book by book (tap a bar)"
+    local tip = filter and (trf("%s: %s  ·  tap again for all", C.book_name(filter), per[filter])) or
+      tr("Where the hits are, book by book (tap a bar)")
     S.text(M, self.y + 20 + ch, tip, f, ui.DARK)
   end
   function Dist:on_tap(x)
@@ -162,25 +162,25 @@ local function show_results(query, opts, results, total, per)
   Study.pager = pager
   pager.on_item = function(_, r) R.open(r.book, r.ch, r.v) end
   if total > #results then
-    ui.after(200, function() ui.toast("Showing the first " .. #results .. " of " .. total) end)
+    ui.after(200, function() ui.toast(trf("Showing the first %s of %s", #results, total)) end)
   end
   ui.push_screen(scr)
 end
 
 function Study.search(query, books)
   local b = C.current()
-  if not b then ui.toast("Download a Bible first") return end
+  if not b then ui.toast(tr("Download a Bible first")) return end
   local opts = { mode = "all", whole = true, scope = books and "custom" or "all" }
   local custom = books
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = "Search" })
+  scr:add(ui.Header{ title = tr("Search") })
   local edit_text = query or ""
   local Box = ui.class(ui.View)
   function Box:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     S.rrect_outline(M, self.y + 20, W - 2 * M, 90, 45, 3, ui.BLACK)
     local f = ui.font(32)
-    S.text_ellipsis(M + 36, self.y + 20 + (90 - f:height()) // 2, edit_text ~= "" and edit_text or "Words, a phrase, or a Strong's number (G26)",
+    S.text_ellipsis(M + 36, self.y + 20 + (90 - f:height()) // 2, edit_text ~= "" and edit_text or tr("Words, a phrase, or a Strong's number (G26)"),
       f, W - 2 * M - 72, edit_text ~= "" and ui.BLACK or ui.GRAY)
     local y = self.y + 140
     local fb, fs = ui.font(26, true), ui.font(22)
@@ -199,17 +199,17 @@ function Study.search(query, books)
       y = y + 120
     end
     self.rows = {}
-    chips("Find", { { "all", "All the words" }, { "phrase", "The phrase" }, { "any", "Any word" } }, opts.mode, 1)
-    chips("Match", { { true, "Whole words" }, { false, "Parts of words" } }, opts.whole, 2)
-    local sc = { { "all", "All" }, { "ot", "OT" }, { "nt", "NT" }, { "more", opts.scope ~= "all" and opts.scope ~= "ot" and opts.scope ~= "nt" and
-      (opts.scope == "custom" and "This book" or "Other…") or "Other…" } }
-    chips("In", sc, (opts.scope == "all" or opts.scope == "ot" or opts.scope == "nt") and opts.scope or "more", 3)
+    chips(tr("Find"), { { "all", tr("All the words") }, { "phrase", tr("The phrase") }, { "any", tr("Any word") } }, opts.mode, 1)
+    chips(tr("Match"), { { true, tr("Whole words") }, { false, tr("Parts of words") } }, opts.whole, 2)
+    local sc = { { "all", tr("All") }, { "ot", "OT" }, { "nt", "NT" }, { "more", opts.scope ~= "all" and opts.scope ~= "ot" and opts.scope ~= "nt" and
+      (opts.scope == "custom" and tr("This book") or tr("Other…")) or tr("Other…") } }
+    chips(tr("In"), sc, (opts.scope == "all" or opts.scope == "ot" or opts.scope == "nt") and opts.scope or "more", 3)
     -- history of searches
-    S.text(M, y + 10, "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”", fs, ui.DARK)
+    S.text(M, y + 10, tr("Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"), fs, ui.DARK)
   end
   function Box:on_tap(x, y)
     if y < self.y + 120 then
-      ui.ask_text{ title = "Search", text = edit_text, placeholder = "Words or a phrase", done_label = "Search", allow_empty = false,
+      ui.ask_text{ title = tr("Search"), text = edit_text, placeholder = tr("Words or a phrase"), done_label = tr("Search"), allow_empty = false,
         on_done = function(t) edit_text = t; Study.run_search() end }
       return
     end
@@ -223,7 +223,7 @@ function Study.search(query, books)
               local o = {}
               for _, s in ipairs(SCOPES) do if s.books then o[#o + 1] = { id = s.id, label = s.label } end end
               for _, bk in ipairs(b:books()) do o[#o + 1] = { id = "book:" .. bk.code, label = bk.name } end
-              ui.choose{ title = "Search in", options = o, selected = opts.scope, on_choose = function(id)
+              ui.choose{ title = tr("Search in"), options = o, selected = opts.scope, on_choose = function(id)
                 if id:match("^book:") then custom = { [id:sub(6)] = true }; opts.scope = "custom"
                 else opts.scope = id end
                 self:redraw("text")
@@ -238,17 +238,17 @@ function Study.search(query, books)
     end
   end
   scr:add(Box{ x = 0, y = 112, w = W, h = 600 })
-  scr:add(ui.Button{ x = M, y = 112 + 620, w = W - 2 * M, h = 100, label = "Search", style = "filled", on_tap = function() Study.run_search() end })
+  scr:add(ui.Button{ x = M, y = 112 + 620, w = W - 2 * M, h = 100, label = tr("Search"), style = "filled", on_tap = function() Study.run_search() end })
   function Study.run_search()
     if edit_text == "" then return end
     local set = opts.scope == "custom" and custom or scope_books(opts.scope)
     local results, total, per = b:search(edit_text, { mode = opts.mode, whole = opts.whole, books = set, max = 800 })
-    if total == 0 then ui.toast("Nothing found", 2500) return end
+    if total == 0 then ui.toast(tr("Nothing found"), 2500) return end
     show_results(edit_text, opts, results, total, per)
   end
   ui.push_screen(scr)
   if not query then
-    ui.ask_text{ title = "Search", placeholder = "Words or a phrase", done_label = "Search", allow_empty = false,
+    ui.ask_text{ title = tr("Search"), placeholder = tr("Words or a phrase"), done_label = tr("Search"), allow_empty = false,
       on_done = function(t) edit_text = t; Study.run_search() end }
   end
 end
@@ -262,7 +262,7 @@ function Study.compare(code, ch, v)
     local t = b and b:verses(code, ch, v)
     if t then items[#items + 1] = { id = ins.id, title = ins.title, text = C.plain(t) } end
   end
-  local scr = ui.list_screen{ title = C.ref_text(code, ch, v), subtitle = "In every translation you have", items = items, item_h = 260,
+  local scr = ui.list_screen{ title = C.ref_text(code, ch, v), subtitle = tr("In every translation you have"), items = items, item_h = 260,
     draw_item = function(it, x, y, w, h)
       S.fill(x, y, w, h, ui.WHITE)
       local fr, ft = ui.font(22, true), ui.font(26)
@@ -291,8 +291,8 @@ local function xref_items(list, b)
 end
 
 local function no_xrefs()
-  ui.dialog{ title = "Cross references", text = "Cross references are not downloaded yet: Library > Study tools > Cross references (about 2 MB).",
-    buttons = { { label = "Later" }, { label = "Open", on_tap = function() if Study.library then Study.library.study_tools() end end } } }
+  ui.dialog{ title = tr("Cross references"), text = tr("Cross references are not downloaded yet: Library > Study tools > Cross references (about 2 MB)."),
+    buttons = { { label = tr("Later") }, { label = tr("Open"), on_tap = function() if Study.library then Study.library.study_tools() end end } } }
 end
 
 function Study.xrefs(code, ch, v)
@@ -300,13 +300,13 @@ function Study.xrefs(code, ch, v)
   if not list then no_xrefs() return end
   local b = C.current()
   local items = xref_items(list, b)
-  local scr = ui.list_screen{ title = "Cross references", subtitle = C.ref_text(code, ch, v) .. "  ·  " .. #items .. " found", items = items,
-    item_h = 180, empty = "No cross references for this verse" .. ((store.cfg.xref_min or 5) > 0 and " (with enough votes; see Settings)." or "."),
+  local scr = ui.list_screen{ title = tr("Cross references"), subtitle = trf("%s  ·  %s found", C.ref_text(code, ch, v), #items), items = items,
+    item_h = 180, empty = trf("No cross references for this verse%s", ((store.cfg.xref_min or 5) > 0 and tr(" (with enough votes; see Settings).") or ".")),
     draw_item = function(it, x, y, w, h)
       S.fill(x, y, w, h, ui.WHITE)
       local fr, ft, fv = ui.font(24, true), ui.font(24), ui.font(18)
       S.text(x + M, y + 12, it.title, fr)
-      local vt = it.votes .. " votes"
+      local vt = trf("%s votes", it.votes)
       S.text(x + w - M - fv:width(vt), y + 16, vt, fv, ui.GRAY)
       S.text_wrap(x + M, y + 16 + fr:height(), it.sub, ft, w - 2 * M, 3, 2, ui.BLACK)
       S.fill(x + M, y + h - 1, w - 2 * M, 1, ui.LIGHT)
@@ -328,7 +328,7 @@ function Study.chapter_xrefs(code, ch)
     if #refs > 0 then items[#items + 1] = { title = C.ref_text(code, ch, v.v), sub = table.concat(refs, "; "), v = v.v } end
   end
   if not any then return end
-  local scr = ui.list_screen{ title = "Cross references", subtitle = C.book_name(code) .. " " .. ch .. " (the best of each verse)", items = items, item_h = 120 }
+  local scr = ui.list_screen{ title = tr("Cross references"), subtitle = trf("%s %s (the best of each verse)", C.book_name(code), ch), items = items, item_h = 120 }
   scr.pager.on_item = function(_, it) Study.xrefs(code, ch, it.v) end
 end
 
@@ -367,13 +367,13 @@ function Study.strongs_entry(key, from_word)
   local e, err = C.bc.strongs(key)
   if not e then
     if err == "not installed" then
-      ui.dialog{ title = "Strong's dictionary", text = "The Strong's dictionaries are not downloaded yet: Library > Study tools > Strong's (about 3 MB).",
-        buttons = { { label = "Later" }, { label = "Open", on_tap = function() if Study.library then Study.library.study_tools() end end } } }
-    else ui.toast("No entry for " .. key) end
+      ui.dialog{ title = tr("Strong's dictionary"), text = tr("The Strong's dictionaries are not downloaded yet: Library > Study tools > Strong's (about 3 MB)."),
+        buttons = { { label = tr("Later") }, { label = tr("Open"), on_tap = function() if Study.library then Study.library.study_tools() end end } } }
+    else ui.toast(trf("No entry for %s", key)) end
     return
   end
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = e.key .. (from_word and ("  ·  “" .. from_word .. "”") or ""), subtitle = key:sub(1, 1) == "H" and "Hebrew" or "Greek" })
+  scr:add(ui.Header{ title = e.key .. (from_word and ("  ·  “" .. from_word .. "”") or ""), subtitle = key:sub(1, 1) == "H" and tr("Hebrew") or tr("Greek") })
   local Body = ui.class(ui.View)
   function Body:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
@@ -387,7 +387,7 @@ function Study.strongs_entry(key, from_word)
     if lemma_font then S.text(M, y, lemma, lemma_font) ; y = y + lemma_font:height() + 10 end
     -- Noto: the UI font has no Greek, and few of the transliteration's accents
     local heb = key:sub(1, 1) == "H"
-    local fam = heb and "Liberation Serif" or "Noto Sans"            -- Hebrew letters in the texts
+    local fam = heb and tr("Liberation Serif") or tr("Noto Sans")            -- Hebrew letters in the texts
     local f, fb, fs = gx.font.get(28, false, fam), gx.font.get(30, true, "Noto Sans"), ui.font(24)
     S.text(M, y, (e.xlit or "") .. (e.pron and e.pron ~= "" and ("   ·   " .. e.pron) or ""), fb)
     y = y + 56
@@ -400,21 +400,21 @@ function Study.strongs_entry(key, from_word)
       S.text_wrap(M, y, text, f, W - 2 * M, 12, 6, ui.BLACK)
       y = y + n * (f:height() + 6) + 24
     end
-    para("Meaning", e.def)
-    para("In the King James Version", e.kjv)
-    para("Origin", e.derivation)
+    para(tr("Meaning"), e.def)
+    para(tr("In the King James Version"), e.kjv)
+    para(tr("Origin"), e.derivation)
   end
   scr:add(Body{ x = 0, y = 112, w = W, h = H - 112 - 140 })
-  scr:add(ui.Button{ x = M, y = H - 124, w = W - 2 * M, h = 96, label = "Every verse with " .. e.key, style = "filled",
+  scr:add(ui.Button{ x = M, y = H - 124, w = W - 2 * M, h = 96, label = trf("Every verse with %s", e.key), style = "filled",
     on_tap = function()
       local b, tid = C.current()
       local src = b
       if not b:info().strongs then
         src = C.bible("eng-kjv2006")
-        if not src then ui.toast("Download “King James Version” (with Strong's numbers) in the Library") return end
+        if not src then ui.toast(tr("Download “King James Version” (with Strong's numbers) in the Library")) return end
       end
       local results, total, per = src:search(e.key, { max = 800 })
-      if total == 0 then ui.toast("Not found") return end
+      if total == 0 then ui.toast(tr("Not found")) return end
       local keep = store.cfg.translation
       if src ~= b then store.cfg.translation = "eng-kjv2006" end
       show_results(e.key, {}, results, total, per)
@@ -448,7 +448,7 @@ function Study.words(code, ch)
       show_results(w.word, {}, results, total, per)
     end }
   end
-  ui.list_screen{ title = "Words of " .. C.book_name(code) .. " " .. ch, subtitle = "Most used (tap: every verse in the Bible)", items = items, item_h = 96 }
+  ui.list_screen{ title = trf("Words of %s %s", C.book_name(code), ch), subtitle = tr("Most used (tap: every verse in the Bible)"), items = items, item_h = 96 }
 end
 
 return Study
