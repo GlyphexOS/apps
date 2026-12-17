@@ -66,13 +66,19 @@ CHESS_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/chess/native/*.c
 # Manga Downloads: converting comics for the reader -> src/mangadl/lib/comicconv.so
 CONV_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/mangadl/native/*.c))
 
+# Reversi, Checkers, Go: rules and the computer opponents
+REV_OBJS   := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/reversi/native/*.c))
+CHECK_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/checkers/native/*.c))
+GO_OBJS    := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/go/native/*.c))
+
 # KDE Connect: the protocol + its own mbedTLS (with a TLS server and certificate writing,
 # kdec_mbedtls_config.h) -> src/kdeconnect/lib/kdec.so
 KDEC_CFLAGS  := -Isrc/kdeconnect/native -DMBEDTLS_CONFIG_FILE='<kdec_mbedtls_config.h>'
 KDEC_MBEDTLS := $(patsubst $(G)/%.c,$(BUILD)/native/kdec-mbedtls/%.o,$(wildcard $(G)/third_party/mbedtls/library/*.c))
 KDEC_OBJS    := $(BUILD)/native/kdec/kdec.o $(KDEC_MBEDTLS)
 
-LIBS := src/kdeconnect/lib/kdec.so src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so src/mangadl/lib/comicconv.so
+LIBS := src/kdeconnect/lib/kdec.so src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so src/mangadl/lib/comicconv.so \
+        src/reversi/lib/revcore.so src/checkers/lib/checkcore.so src/go/lib/gocore.so
 
 .PHONY: all repo check clean packages
 .DEFAULT_GOAL := all
@@ -128,6 +134,9 @@ $(eval $(call native_lib,src/downloads/lib/dl.so,$(DL_OBJS)))
 $(eval $(call native_lib,src/bible/lib/biblecore.so,$(BIBLE_OBJS)))
 $(eval $(call native_lib,src/chess/lib/chesscore.so,$(CHESS_OBJS)))
 $(eval $(call native_lib,src/mangadl/lib/comicconv.so,$(CONV_OBJS)))
+$(eval $(call native_lib,src/reversi/lib/revcore.so,$(REV_OBJS)))
+$(eval $(call native_lib,src/checkers/lib/checkcore.so,$(CHECK_OBJS)))
+$(eval $(call native_lib,src/go/lib/gocore.so,$(GO_OBJS)))
 $(eval $(call native_lib,src/kdeconnect/lib/kdec.so,$(KDEC_OBJS)))
 
 check: $(LIBS)
