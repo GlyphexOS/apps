@@ -9,6 +9,7 @@ they are tapped.
 local ui = require("ui")
 local flow = require("flow")
 local store = require("store")
+local T = require("tongue")
 
 local R = {}
 local fonts = {}
@@ -117,18 +118,21 @@ function R.tafsir(g, id)
   end)
 end
 
+local function languages_of(list, skip)
+  local seen, o = {}, {}
+  for _, e in ipairs(list) do if not seen[e.language] and e.language ~= skip then seen[e.language] = true; o[#o + 1] = e.language end end
+  return T.sort(o)
+end
+
 function R.choose_tafsir(after)
   local list = store.tafsirs()
-  local langs, by = {}, {}
-  for _, t in ipairs(list) do
-    if not by[t.language] then by[t.language] = {}; langs[#langs + 1] = t.language end
-    table.insert(by[t.language], t)
-  end
-  table.sort(langs, function(a, b) if (a == "English") ~= (b == "English") then return a == "English" end return a < b end)
+  local by = {}
+  for _, t in ipairs(list) do by[t.language] = by[t.language] or {}; table.insert(by[t.language], t) end
+  local langs = languages_of(list)
   local items = {}
   for _, l in ipairs(langs) do
     for _, t in ipairs(by[l]) do
-      items[#items + 1] = { title = t.name, sub = l .. (t.author ~= t.name and ("  ·  " .. t.author) or ""), check = t.id == store.state.tafsir, fn = function()
+      items[#items + 1] = { title = t.name, sub = T.label(l) .. (t.author ~= t.name and ("  ·  " .. t.author) or ""), check = t.id == store.state.tafsir, fn = function()
         store.state.tafsir = t.id
         store.save()
         ui.pop_screen()
@@ -175,11 +179,30 @@ end
 
 -- ---------------------------------------------------------------- settings
 
-function R.translations_screen(after)
+-- The language list: the reader's language first, each by its own name.
+local function choose_language(list, selected, cb, skip)
+  local count, o = {}, {}
+  for _, e in ipairs(list) do count[e.language] = (count[e.language] or 0) + 1 end
+  for _, l in ipairs((languages_of(list, skip))) do
+    local label = T.label(l)
+    o[#o + 1] = { id = l, label = label, sub = (label ~= l and (l .. "  ·  ") or "") .. trn("%d translation", "%d translations", count[l]) }
+  end
+  ui.choose{ title = tr("Language"), options = o, selected = selected, on_choose = cb }
+end
+
+-- the English ones most people look for, before the long alphabetical rest
+local KNOWN = { ["eng-ummmuhammad"] = "Saheeh International", ["eng-mustafakhattaba"] = "The Clear Quran", ["eng-abdelhaleem"] = "Oxford",
+                ["eng-mohammedmarmadu"] = "Pickthall", ["eng-abdullahyusufal"] = "Yusuf Ali" }
+
+--- first: the app was just opened for the first time, nothing is chosen yet
+function R.translations_screen(after, first)
   local scr
-  local lang = nil
+  local all = store.editions()
+  local _, own = languages_of(all, "Transliteration")
+  local lang = own or "English"
   local items
   local function refresh() scr:set_items(items()); if ui.app.root == scr then scr:redraw("text") end end
+  local function leave() ui.pop_screen(); if after then after() end end
   local function use(e)
     local t = store.state.translations
     for i, id in ipairs(t) do if id == e.id then table.remove(t, i); store.save(); refresh() return end end
@@ -188,6 +211,7 @@ function R.translations_screen(after)
     else
       if #t >= 3 then table.remove(t, 1) end
       t[#t + 1] = e.id
+      if store.state.mode == "arabic" then store.state.mode = "translation" end
     end
     store.save()
     refresh()
@@ -197,33 +221,71 @@ function R.translations_screen(after)
     for _, id in ipairs(store.state.translations) do if id == e.id then return true end end
     return false
   end
+  local function row(e)
+    local have = store.has_edition(e.id)
+    local sub = {}
+    if KNOWN[e.id] then sub[#sub + 1] = KNOWN[e.id] end
+    if have and e.language ~= "Transliteration" then sub[#sub + 1] = T.label(e.language) end
+    if e.academic then sub[#sub + 1] = tr("academic, by a non-Muslim") end
+    return { title = e.name, sub = #sub > 0 and table.concat(sub, "  ·  ") or nil, check = have and used(e) or (not have and false), right = not have and tr("get") or nil, fn = function()
+      if have then use(e) return end
+      if not gx.net.online() then ui.toast(tr("Connect to Wi-Fi first"), 2500) return end
+      ui.toast(trf("Loading %s…", e.name), 20000)
+      store.get_edition(e.id, function(ok, err)
+        if not ok then ui.toast(trf("Not loaded: %s", err or "?"), 4000) return end
+        ui.toast(trf("%s is ready", e.name))
+        if not used(e) then use(e) else refresh() end
+        if first then leave() end
+      end)
+    end, long = have and function(_, r)
+      ui.menu{ anchor = r, items = { { label = trf("Remove %s", e.name), danger = true, fn = function() store.remove_edition(e.id); refresh() end } } }
+    end or nil }
+  end
+  local function heading(t) return { title = t, size = 24, bold = true, gray = ui.DARK } end
   items = function()
-    local out = {}
-    for _, e in ipairs(store.editions()) do
-      local have = store.has_edition(e.id)
-      if have or (lang and e.language == lang) then
-        out[#out + 1] = { title = e.name, sub = e.language .. (e.academic and ("  ·  " .. tr("academic, by a non-Muslim")) or ""), check = have and used(e) or nil, right = not have and tr("get") or nil, fn = function()
-          if have then use(e) return end
-          ui.toast(trf("Loading %s…", e.name), 8000)
-          store.get_edition(e.id, function(ok, err)
-            if not ok then ui.toast(trf("Not loaded: %s", err or "?"), 4000) return end
-            ui.toast(trf("%s is ready", e.name))
-            if not used(e) then use(e) else refresh() end
-          end)
-        end, long = have and function(_, r)
-          ui.menu{ anchor = r, items = { { label = trf("Remove %s", e.name), danger = true, fn = function() store.remove_edition(e.id); refresh() end } } }
-        end or nil }
-      end
+    local out, mine, rest = {}, {}, {}
+    for _, e in ipairs(all) do
+      if store.has_edition(e.id) then mine[#mine + 1] = e
+      elseif e.language == lang then rest[#rest + 1] = e end
     end
-    table.sort(out, function(a, b) local x, y = a.check ~= nil, b.check ~= nil; if x ~= y then return x end if a.sub ~= b.sub then return a.sub < b.sub end return a.title < b.title end)
-    out[#out + 1] = { title = lang and tr("Another language…") or tr("Get a translation…"), sub = tr("290 translations in 97 languages"), icon = "download", fn = function()
-      local seen, o = {}, {}
-      for _, e in ipairs(store.editions()) do if not seen[e.language] then seen[e.language] = true; o[#o + 1] = { id = e.language, label = e.language } end end
-      ui.choose{ title = tr("Language"), options = o, selected = lang, on_choose = function(id) lang = id; scr.pager.page = 1; refresh() end }
-    end }
+    local function order(a, b)
+      local x, y = KNOWN[a.id] and 0 or a.academic and 2 or 1, KNOWN[b.id] and 0 or b.academic and 2 or 1
+      if x ~= y then return x < y end
+      return a.name < b.name
+    end
+    if #mine > 0 then
+      local at = {}
+      for i, l in ipairs((languages_of(mine))) do at[l] = i end
+      table.sort(mine, function(a, b) if a.language ~= b.language then return at[a.language] < at[b.language] end return order(a, b) end)
+      out[1] = heading(tr("On this reader"))
+      for _, e in ipairs(mine) do out[#out + 1] = row(e) end
+    end
+    if #rest > 0 then
+      table.sort(rest, order)
+      out[#out + 1] = heading(lang == "Transliteration" and tr("Transliteration") or trf("To download: %s", T.label(lang)))
+      for _, e in ipairs(rest) do out[#out + 1] = row(e) end
+    end
+    if lang ~= "Transliteration" then
+      out[#out + 1] = { title = tr("Transliteration"), sub = tr("The Arabic in Latin letters, to read along"), icon = "text", fn = function() lang = "Transliteration"; scr.pager.page = 1; refresh() end }
+    end
     return out
   end
-  scr = ui.list_screen{ title = tr("Translations"), subtitle = tr("Up to three under each verse; hold one to remove it"), items = items(), item_h = 110, on_back = function() ui.pop_screen(); if after then after() end end }
+  local actions = { { label = tr("Language"), fn = function()
+    choose_language(all, lang, function(id) lang = id; scr.pager.page = 1; refresh() end, "Transliteration") end } }
+  if first then actions[#actions + 1] = { label = tr("Arabic only"), fn = function() store.state.mode = "arabic"; store.save(); leave() end } end
+  scr = ui.list_screen{ title = first and tr("Which translation?") or tr("Translations"),
+    subtitle = first and tr("It is shown under each verse and stays on the reader") or tr("Up to three under each verse; hold one to remove it"),
+    items = items(), item_h = 104, actions = actions, on_back = leave }
+end
+
+--- The first time: ask which translation to load, in the reader's language.
+function R.first_time(after)
+  local st = store.state
+  if st.asked_translation or #st.translations > 0 then return end
+  st.asked_translation, st.asked = true, true
+  if gx.i18n.code == "ar" then st.mode = "arabic"; store.save() return end       -- the text itself is in the reader's language
+  store.save()
+  R.translations_screen(after, true)
 end
 
 function R.text_settings(after)
@@ -258,13 +320,6 @@ end
 
 function R.open(g, opts)
   opts = opts or {}
-  if #store.state.translations == 0 and store.state.mode == "translation" and not store.state.asked then
-    store.state.asked = true
-    store.save()
-    ui.confirm{ title = tr("Choose a translation?"), text = tr("The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."), ok = tr("Choose"),
-      on_ok = function() R.translations_screen(function() R.open(g, opts) end) end, on_cancel = function() R.open(g, opts) end }
-    return
-  end
   local first, last = stretch(g)
   local st = { first = first, last = last }
   local r

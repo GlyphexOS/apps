@@ -23,17 +23,17 @@ msgstr "İki oyuncu"
 msgid "You (%s) vs computer · %s"
 msgstr "Siz (%s) vs bilgisayar · %s"
 
-msgid "Thinking…"
-msgstr "Düşünüyor…"
-
-msgid "%s to play"
-msgstr "Oynamak için %s"
-
 msgid "Black"
 msgstr "Siyah"
 
 msgid "White"
 msgstr "Beyaz"
+
+msgid "Thinking…"
+msgstr "Düşünüyor…"
+
+msgid "%s to play"
+msgstr "Sıra: %s"
 
 msgid "Your move"
 msgstr "Hareket senin"
@@ -71,13 +71,13 @@ msgstr[0] "%s hamle"
 msgstr[1] "%s hamle"
 
 msgid "Thinking time"
-msgstr "Düşünme zamanı"
+msgstr "Düşünme süresi"
 
 msgid "%s s at most"
 msgstr "En fazla %s s"
 
 msgid "Moves considered"
-msgstr "Hareketler düşünülmüş"
+msgstr "İncelenen hamleler"
 
 msgid "Randomness"
 msgstr "Rastgelelik"
@@ -98,7 +98,7 @@ msgid "exactly five"
 msgstr "tam beş"
 
 msgid "Level"
-msgstr "Seviye"
+msgstr "Düzey"
 
 msgid "Thinks a few seconds"
 msgstr "Birkaç saniye düşünür"
@@ -116,7 +116,7 @@ msgid "Who starts"
 msgstr "Kim başlar"
 
 msgid "You (black)"
-msgstr "Sen (siyah)"
+msgstr "Siz (siyah)"
 
 msgid "Random"
 msgstr "Rastgele"
@@ -137,7 +137,7 @@ msgid "Statistics"
 msgstr "İstatistikler"
 
 msgid "%s won, %s lost at %s"
-msgstr ""
+msgstr "%s kazanıldı, %s kaybedildi (%s)"
 
 msgid "No games yet"
 msgstr "Henüz maç yok"

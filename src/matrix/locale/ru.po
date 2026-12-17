@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS на Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "Не удалось войти в систему: %s"
+msgstr "Не удалось войти: %s"
 
 msgid "Cannot reach that server."
 msgstr "Не удается подключиться к этому серверу."
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s изменил"
 
 msgid " joined"
-msgstr " присоединился"
+msgstr ": новый участник"
 
 msgid " left"
-msgstr " левый"
+msgstr ": больше не в комнате"
 
 msgid " was invited"
-msgstr " был приглашен"
+msgstr ": приглашение отправлено"
 
 msgid " was banned"
-msgstr " был запрещен"
+msgstr ": вход запрещён"
 
 msgid " asked to join"
-msgstr " попросил присоединиться"
+msgstr " просит впустить"
 
 msgid "%s named the room “%s”"
 msgstr "%s назвал комнату «%s»"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Вы"
 
 msgid "sent a picture"
-msgstr "прислал фото"
+msgstr "отправлено изображение"
 
 msgid "sent %s"
 msgstr "отправлено %s"
@@ -110,8 +110,8 @@ msgstr "%s новых сообщений · %s"
 msgid "%s invited you to %s"
 msgstr "%s пригласил вас в %s"
 
-msgid "no answer for 150 s"
-msgstr "ответа на 150 с"
+msgid "Not sent: %s"
+msgstr "Не отправлен: %s"
 
 msgid "The file is gone."
 msgstr "Файл исчез."
@@ -140,6 +140,24 @@ msgstr "невозможно записать %s"
 msgid "could not decrypt: %s"
 msgstr "не удалось расшифровать: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "У этой учётной записи пока нет защищённой резервной копии."
+
+msgid "That is not a valid recovery key."
+msgstr "Это неверный ключ восстановления."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Неверный ключ восстановления или кодовая фраза."
+
+msgid "Unlock with your recovery key first."
+msgstr "Сначала разблокируйте ключом восстановления."
+
+msgid "No key backup on the server."
+msgstr "На сервере нет резервной копии ключей."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Ключ не подходит к резервной копии на сервере."
+
 msgid "Matrix"
 msgstr "Матрица"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Войдите в свою учетную запись"
 
 msgid "Homeserver"
-msgstr "Домашний сервер"
+msgstr "Сервер"
 
 msgid "Login token"
 msgstr "Токен входа"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Имя пользователя"
 
 msgid "@name:matrix.org or name"
-msgstr "@имя:matrix"
+msgstr "@имя:matrix.org или имя"
 
 msgid "Password"
 msgstr "Пароль"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc … EsTc…"
 
 msgid "Unlock"
-msgstr "Разблокировка"
+msgstr "Разблокировать"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "Ключ восстановления, который вы сохранили при настройке безопасного резервного копирования (48 букв и цифр в группах по 4), или пароль безопасности."
 
 msgid "Not unlocked"
-msgstr "Не разблокирован"
+msgstr "Не разблокировано"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Разблокирован, но там ничего не было"
@@ -258,7 +276,7 @@ msgid "Not now"
 msgstr "Не сейчас"
 
 msgid "Declined"
-msgstr "Отказано"
+msgstr "Отклонено"
 
 msgid "Verify"
 msgstr "Проверить"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Числа: %s"
 
 msgid "They don't match"
-msgstr "Они не совпадают"
+msgstr "Не совпадают"
 
 msgid "They match"
-msgstr "Они совпадают"
+msgstr "Совпадают"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Ожидание подтверждения от другого устройства…"
@@ -284,8 +302,11 @@ msgstr "Ожидание подтверждения от другого устр
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Проверено. Это устройство теперь может читать ваши зашифрованные сообщения и пользуется доверием других устройств."
 
-msgid "Verification stopped%s"
-msgstr "Проверка остановлена%s"
+msgid "Verification stopped: %s"
+msgstr "Проверка остановлена: %s"
+
+msgid "Verification stopped."
+msgstr "Проверка остановлена."
 
 msgid "Close"
 msgstr "Закрыть"
@@ -342,28 +363,28 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "Адрес номера"
+msgstr "Адрес комнаты"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Присоединяйтесь"
+msgstr "Войти"
 
 msgid "Joining…"
-msgstr "Присоединение…"
+msgstr "Вход в комнату…"
 
 msgid "From %s"
 msgstr "От %s"
 
 msgid "muted"
-msgstr "выключен"
+msgstr "без звука"
 
 msgid "%s invited you."
 msgstr "Вас пригласил %s."
 
 msgid "Decline"
-msgstr "Снижение"
+msgstr "Отклонить"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Еще нет чатов. Нажмите +."
@@ -377,8 +398,11 @@ msgstr "Этот чат недоступен"
 msgid "Encrypted · "
 msgstr "Шифрование · "
 
-msgid "%s members"
-msgstr "%s членов"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s участник"
+msgstr[1] "%s участника"
+msgstr[2] "%s участников"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Проведите пальцем вправо или нажмите здесь для старых сообщений"
@@ -396,10 +420,10 @@ msgid "Loading the picture…"
 msgstr "Загрузить изображение…"
 
 msgid "file"
-msgstr "file"
+msgstr "файл"
 
-msgid "%stap to download"
-msgstr "%stap для загрузки"
+msgid "Tap to download"
+msgstr "Нажмите, чтобы скачать"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Не отправлен: %s (подержите)"
@@ -450,16 +474,16 @@ msgid "Send"
 msgstr "Отправить"
 
 msgid "Send again"
-msgstr "Отправить еще раз"
+msgstr "Отправить снова"
 
 msgid "Reply"
 msgstr "Ответ"
 
 msgid "React…"
-msgstr "Реагировать…"
+msgstr "Реакция…"
 
 msgid "React"
-msgstr "Реагировать"
+msgstr "Реакция"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Большие пальцы вверх"
@@ -542,11 +566,14 @@ msgstr "Уведомления: отсутствуют"
 msgid "Notifications: on"
 msgstr "Уведомления: включено"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Нажмите, чтобы превратить их в %s для этого чата"
+msgid "Tap to turn them on for this chat"
+msgstr "Нажмите, чтобы включить их для этого чата"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Нажмите, чтобы выключить их для этого чата"
+
+msgid "Members (%s)"
+msgstr "Участники (%s)"
 
 msgid "Leave this chat"
 msgstr "Покинуть этот чат"
@@ -558,7 +585,7 @@ msgid "You stop receiving its messages."
 msgstr "Вы перестаете получать его сообщения."
 
 msgid "Leave"
-msgstr "Уходи"
+msgstr "Покинуть"
 
 msgid "Chat"
 msgstr "Чат"
@@ -610,6 +637,9 @@ msgstr "Другие видят, когда вы читаете их сообщ�
 
 msgid "This device: %s"
 msgstr "Это устройство: %s"
+
+msgid "verified"
+msgstr "проверено"
 
 msgid "not verified"
 msgstr "не проверено"
@@ -710,11 +740,20 @@ msgstr "Изменено фото в профиле"
 msgid "Sending %s…"
 msgstr "Отправка %s…"
 
-msgid "Not sent: %s"
-msgstr "Не отправлен: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Других устройств с этой учётной записью нет."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi подключен"
+msgid "The key list did not match"
+msgstr "Список ключей не совпал"
 
-msgid "woke up"
-msgstr "проснулся"
+msgid "A key did not match"
+msgstr "Ключ не совпал"
+
+msgid "The emoji did not match"
+msgstr "Эмодзи не совпали"
+
+msgid "Only emoji verification is supported"
+msgstr "Поддерживается только проверка по эмодзи"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Ключ другого устройства не совпал с заявленным"

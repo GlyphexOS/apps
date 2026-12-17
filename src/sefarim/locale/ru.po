@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "Хасидизм"
 
 msgid "Commentary"
-msgstr ""
+msgstr "Комментарии"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "Галаха"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "Еврейская мысль"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "Каббала"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "Литургия"
 
 msgid "Midrash"
-msgstr ""
+msgstr "Мидраш"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "Мишна"
 
 msgid "Musar"
-msgstr ""
+msgstr "Мусар"
 
 msgid "Other"
 msgstr "Другое"
 
 msgid "Reference"
-msgstr ""
+msgstr "Справочники"
 
 msgid "Responsa"
-msgstr ""
+msgstr "Респонсы"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "Второй Храм"
 
 msgid "Talmud"
-msgstr ""
+msgstr "Талмуд"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "Танах"
 
 msgid "Targum"
-msgstr ""
+msgstr "Таргум"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "Тосефта"
 
 msgid "saved"
 msgstr "сохранено"
@@ -156,7 +156,7 @@ msgid "Settings"
 msgstr "Настройки"
 
 msgid "CONTINUE READING"
-msgstr "ЧИТАТЬ ДАЛЕЕ"
+msgstr "ПРОДОЛЖИТЬ ЧТЕНИЕ"
 
 msgid "TODAY'S LEARNING"
 msgstr "СЕГОДНЯШНЕЕ ОБУЧЕНИЕ"
@@ -177,7 +177,7 @@ msgid "Bookmarks"
 msgstr "Закладки"
 
 msgid "From Sefaria.org"
-msgstr "Из Sefaria"
+msgstr "С Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "Просмотр комментариев…"
@@ -186,7 +186,7 @@ msgid "Nothing is linked to this passage."
 msgstr "Ничто не связано с этим отрывком."
 
 msgid "%d places"
-msgstr "%d мест"
+msgstr "Мест: %d"
 
 msgid "Commentaries and connections"
 msgstr "Комментарии и связи"
@@ -240,10 +240,10 @@ msgid "Vowels and cantillation marks"
 msgstr "Гласные и знаки кантилирования"
 
 msgid "Vowels"
-msgstr "Гласные"
+msgstr "Огласовки"
 
 msgid "Letters only"
-msgstr "Только письма"
+msgstr "Только буквы"
 
 msgid "Show"
 msgstr "Показать"
@@ -252,7 +252,7 @@ msgid "Text size"
 msgstr "Размер текста"
 
 msgid "Hebrew points"
-msgstr "Еврейские точки"
+msgstr "Огласовки"
 
 msgid "Translation language"
 msgstr "Язык перевода"
@@ -276,10 +276,10 @@ msgid "Contents"
 msgstr "Содержание"
 
 msgid "Marked"
-msgstr "Заметка"
+msgstr "Отмечено"
 
 msgid "Mark"
-msgstr "Марк"
+msgstr "Отметить"
 
 msgid "Bookmark removed"
 msgstr "Закладка удалена"
@@ -303,7 +303,7 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "Каждая часть загружается один раз, поэтому всю книгу можно читать без Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "Он уже сохранен; это загружает то, что отсутствует."
+msgstr "Уже сохранено; загрузится только недостающее."
 
 msgid "%s is saved"
 msgstr "%s сохранен"
@@ -321,7 +321,7 @@ msgid "%d parts could not be loaded"
 msgstr "%d частей не удалось загрузить"
 
 msgid "no connection"
-msgstr "подключения нет"
+msgstr "нет соединения"
 
 msgid "The search did not work"
 msgstr "Поиск не удался"

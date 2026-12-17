@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Також:"
 
 msgid "Did you mean?"
-msgstr "Ти мав на увазі?"
+msgstr "Можливо, ви шукали?"
 
 msgid "Starts like it"
-msgstr "Так все починається"
+msgstr "Починається так само"
 
 msgid "“%s” is not in %s"
 msgstr "«%s» не знаходиться в %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: не ввімкнено."
 
 msgid "your dictionaries"
-msgstr "ваші словники"
+msgstr "ваших словниках"
 
 msgid "Added to favourites"
 msgstr "Додано до улюблених"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Скинути прогрес картки"
 
 msgid "Card reset"
-msgstr "Карта скидається"
+msgstr "Картку скинуто"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   «%s» є формою «%s»"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "недавн"
 
 msgid "did you mean?"
-msgstr "ви мали на увазі?"
+msgstr "можливо, ви шукали?"
 
 msgid "No matches"
-msgstr "Не збігається"
+msgstr "Нічого не знайдено"
 
 msgid "Look up"
 msgstr "Знайти у словнику"
 
 msgid "box %s"
-msgstr "коробка %s"
+msgstr "комірка %s"
 
 msgid "Remove from favourites"
 msgstr "Вилучити з улюблених"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "в %s"
 
 msgid "Recent searches"
-msgstr "Недавні пошуки"
+msgstr "Нещодавні запити"
 
 msgid "Favourites"
 msgstr "Вибране"
@@ -101,11 +101,11 @@ msgstr "Список слів, які ви шукали під час читан
 msgid "Flashcards"
 msgstr "Картки"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Ваші флеш-картки - це ваші улюблені слова%s. Щоб додати слово, позначте його на визначення."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Ваші картки: улюблені слова та слова, які ви шукали під час читання. Щоб додати слово, позначте його зіркою в словниковій статті."
 
-msgid " and the words you looked up while reading"
-msgstr " і слова, які ви шукали під час читання"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Ваші картки: улюблені слова. Щоб додати слово, позначте його зіркою в словниковій статті."
 
 msgid "OK"
 msgstr "Гаразд"
@@ -113,20 +113,17 @@ msgstr "Гаразд"
 msgid "All done"
 msgstr "Все зроблено"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Сьогодні повторювати нічого (карток: %s)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Наступні повертаються за %s день%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Наступні повернуться через %s день."
+msgstr[1] "Наступні повернуться через %s дні."
+msgstr[2] "Наступні повернуться через %s днів."
 
 msgid "Review all anyway"
-msgstr "Перегляньте все в будь-якому випадку"
+msgstr "Усе одно повторити все"
 
 msgid "Done for today"
 msgstr "На сьогодні все"
@@ -156,7 +153,7 @@ msgid "Show the meaning"
 msgstr "Покажи сенс"
 
 msgid "Again"
-msgstr "Знову"
+msgstr "Ще раз"
 
 msgid "I knew it"
 msgstr "Я знала це"
@@ -186,7 +183,7 @@ msgid "  ·  included"
 msgstr "  ·  включено"
 
 msgid "Move up"
-msgstr "Піднімайтеся"
+msgstr "Вгору"
 
 msgid "About this dictionary"
 msgstr "Про цей словник"
@@ -227,10 +224,13 @@ msgstr ""
 "Натисніть на словник, щоб ввімкнути або вимкнути його; тримайте його, щоб пересунути його вгору (результати відображаються в цьому порядку). Lectern використовує ті ж самі словники."
 
 msgid "Rescan"
-msgstr "Сканування"
+msgstr "Прочитати заново"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "Знайдено %s словник"
+msgstr[1] "Знайдено %s словники"
+msgstr[2] "Знайдено %s словників"
 
 msgid "Small"
 msgstr "Малий"
@@ -251,7 +251,7 @@ msgid "On the first screen"
 msgstr "На першому екрані"
 
 msgid "Remember searches"
-msgstr "Запам'ятовувати пошуки"
+msgstr "Запам'ятовувати пошук"
 
 msgid "Keep a list of the words you look up"
 msgstr "Ведіть список слів, які ви шукаєте"
@@ -275,7 +275,7 @@ msgid "Reset"
 msgstr "Скинути"
 
 msgid "Flashcards reset"
-msgstr "Картки скинуті"
+msgstr "Картки скинуто"
 
 msgid "Settings"
 msgstr "Налаштування"
@@ -299,7 +299,7 @@ msgid "%s to review today"
 msgstr "%s для перегляду сьогодні"
 
 msgid "Nothing to review"
-msgstr "Немає чого переглядати"
+msgstr "Нічого повторювати"
 
 msgid "Browse A–Z"
 msgstr "Перегляньте від А до Я"

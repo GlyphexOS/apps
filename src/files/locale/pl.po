@@ -47,8 +47,11 @@ msgstr "%s skopiowano: otwórz folder i dotknij Wklej"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s do przeniesienia: otwórz folder i dotknij Wklej"
 
-msgid "Delete %s item%s?"
-msgstr "Usunąć %s element%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Usunąć %s element?"
+msgstr[1] "Usunąć %s elementy?"
+msgstr[2] "Usunąć %s elementów?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Są one usuwane z karty SD. Tego nie można cofnąć."
@@ -72,16 +75,19 @@ msgid "Copying %s: %d%%"
 msgstr "Kopiowanie %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Zatrzymany: %s"
+msgstr "Przerwano: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Przeniesiono %s element"
+msgstr[1] "Przeniesiono %s elementy"
+msgstr[2] "Przeniesiono %s elementów"
 
-msgid "Moved "
-msgstr "Przeniesiono "
-
-msgid "Copied "
-msgstr "Skopiowano "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Skopiowano %s element"
+msgstr[1] "Skopiowano %s elementy"
+msgstr[2] "Skopiowano %s elementów"
 
 msgid "New folder"
 msgstr "Nowy folder"
@@ -150,7 +156,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Brak zainstalowanej aplikacji, która otwiera ten typ pliku"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Zawsze otwiera pliki .%s"
 
 msgid "Reading manager"
 msgstr "Aplikacja do czytania"
@@ -159,25 +165,25 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s otwiera teraz wszystkie pliki .%s"
 
 msgid "Open “%s” with"
 msgstr "Otwórz „%s” za pomocą"
 
 msgid "Forget choice"
-msgstr "Zapomnij o wyborze"
+msgstr "Zapomnij wybór"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Pliki .%s znów otwiera domyślna aplikacja"
 
 msgid "No app opens this kind of file."
 msgstr "Żadna aplikacja nie otwiera tego typu pliku."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Przytrzymaj aplikację, aby zawsze otwierać nią pliki .%s"
 
 msgid "Cannot open “%s”"
-msgstr "Nie można otworzyć „%s“”"
+msgstr "Nie można otworzyć „%s”"
 
 msgid "Open with…"
 msgstr "Otwórz w…"
@@ -185,17 +191,20 @@ msgstr "Otwórz w…"
 msgid "Where: %s"
 msgstr "Gdzie: %s"
 
-msgid "Size: %s%s"
-msgstr "Rozmiar: %s%s"
+msgid "Size: %s"
+msgstr "Rozmiar: %s"
 
-msgid " in %d file%s"
-msgstr " w %d pliku%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d plik"
+msgstr[1] "%d pliki"
+msgstr[2] "%d plików"
 
 msgid "Changed: %s"
 msgstr "Zmieniono: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Typ: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (zawsze otwiera się z %s)"

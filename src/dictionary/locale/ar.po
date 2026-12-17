@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "وكذلك:"
 
 msgid "Did you mean?"
-msgstr "هل تقصدين؟"
+msgstr "هل تقصد؟"
 
 msgid "Starts like it"
-msgstr "تبدأ هكذا"
+msgstr "يبدأ بالأحرف نفسها"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” غير موجود في %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "أي قاموس: لا يوجد أحد مشغلاً."
 
 msgid "your dictionaries"
-msgstr "قاموسك"
+msgstr "قواميسك"
 
 msgid "Added to favourites"
 msgstr "أضيف إلى المفضلة"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "إعادة تعيين التقدم في البطاقات الافتراضية"
 
 msgid "Card reset"
-msgstr "إعادة تعيين البطاقة"
+msgstr "أُعيد ضبط البطاقة"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” هي شكل من أشكال “%s”"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "حديث"
 
 msgid "did you mean?"
-msgstr "هل تقصدين؟"
+msgstr "هل تقصد؟"
 
 msgid "No matches"
-msgstr "لا عيدان"
+msgstr "لا نتائج"
 
 msgid "Look up"
 msgstr "بحث في القاموس"
 
 msgid "box %s"
-msgstr "صندوق %s"
+msgstr "الصندوق %s"
 
 msgid "Remove from favourites"
 msgstr "أزل من المفضلات"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "في %s"
 
 msgid "Recent searches"
-msgstr "البحث الأخير"
+msgstr "عمليات البحث الأخيرة"
 
 msgid "Favourites"
 msgstr "المفضلة"
@@ -101,11 +101,11 @@ msgstr "تم حذف قائمة الكلمات التي بحثت عنها أثن�
 msgid "Flashcards"
 msgstr "بطاقات ذاكرة"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "بطاقاتك هي كلماتك المفضلة%s. ضع علامة على تعريف الكلمة لإضافة الكلمة."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "بطاقاتك هي كلماتك المفضلة والكلمات التي بحثت عنها أثناء القراءة. ضع نجمة على الكلمة في تعريفها لإضافتها."
 
-msgid " and the words you looked up while reading"
-msgstr " وكذلك الكلمات التي بحثت عنها أثناء القراءة"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "بطاقاتك هي كلماتك المفضلة. ضع نجمة على الكلمة في تعريفها لإضافتها."
 
 msgid "OK"
 msgstr "حسنا"
@@ -113,23 +113,23 @@ msgstr "حسنا"
 msgid "All done"
 msgstr "كل شيء جاهز"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "لا بطاقات للمراجعة اليوم (%s في مجموعتك)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"يعود الآخرون في %s يوم%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "تعود البطاقات التالية اليوم (%s)."
+msgstr[1] "تعود البطاقات التالية بعد يوم (%s)."
+msgstr[2] "تعود البطاقات التالية بعد يومين (%s)."
+msgstr[3] "تعود البطاقات التالية بعد %s أيام."
+msgstr[4] "تعود البطاقات التالية بعد %s يومًا."
+msgstr[5] "تعود البطاقات التالية بعد %s يوم."
 
 msgid "Review all anyway"
-msgstr "انظروا إلى كل شيء على أي حال"
+msgstr "مراجعة الكل على أي حال"
 
 msgid "Done for today"
-msgstr "انتهى اليوم"
+msgstr "انتهيت لهذا اليوم"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d تذكرت، %d للممارسة مرة أخرى"
@@ -186,7 +186,7 @@ msgid "  ·  included"
 msgstr "  ·  مشمولة"
 
 msgid "Move up"
-msgstr "تحرك للأعلى"
+msgstr "نقل للأعلى"
 
 msgid "About this dictionary"
 msgstr "عن هذا القاموس"
@@ -227,10 +227,16 @@ msgstr ""
 "لمس قاموس لتشغيله أو إيقافه؛ وإبقائه مفتوحاً لتحركه إلى الأعلى (تُعرض النتائج بهذا الترتيب). يستخدم ليكسترن نفس القواميس."
 
 msgid "Rescan"
-msgstr "إعادة التشغيل"
+msgstr "إعادة الفحص"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "لم يُعثر على قواميس (%s)"
+msgstr[1] "عُثر على قاموس واحد (%s)"
+msgstr[2] "عُثر على قاموسين (%s)"
+msgstr[3] "عُثر على %s قواميس"
+msgstr[4] "عُثر على %s قاموسًا"
+msgstr[5] "عُثر على %s قاموس"
 
 msgid "Small"
 msgstr "صغير"
@@ -251,7 +257,7 @@ msgid "On the first screen"
 msgstr "على الشاشة الأولى"
 
 msgid "Remember searches"
-msgstr "تذكروا عمليات البحث"
+msgstr "تذكّر عمليات البحث"
 
 msgid "Keep a list of the words you look up"
 msgstr "احتفظ بقائمة بالكلمات التي تبحث عنها"
@@ -275,7 +281,7 @@ msgid "Reset"
 msgstr "إعادة ضبط"
 
 msgid "Flashcards reset"
-msgstr "أعيدت تشغيل البطاقات الافتراضية"
+msgstr "أُعيدت البطاقات إلى البداية"
 
 msgid "Settings"
 msgstr "الإعدادات"

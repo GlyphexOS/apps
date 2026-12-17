@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "Hier ist noch nichts."
 
 msgid "New tab"
-msgstr "Neuer Reiter"
+msgstr "Neuer Tab"
 
 msgid "Tabs (%s)"
 msgstr "Tabs (%s)"
@@ -120,7 +120,7 @@ msgstr ""
 "Überprüfen Sie die Adresse auf Tippfehler und versuchen Sie es erneut"
 
 msgid "Stopped"
-msgstr "Gestoppt"
+msgstr "Angehalten"
 
 msgid "Loading was stopped."
 msgstr "Das Laden wurde gestoppt."
@@ -129,7 +129,7 @@ msgid "This page could not be loaded"
 msgstr "Die Seite konnte nicht gefunden werden oder ein Fehler ist aufgetreten"
 
 msgid "Try again"
-msgstr "Nochmal versuchen"
+msgstr "Noch einmal versuchen"
 
 msgid "Continue anyway (not secure)"
 msgstr "Trotzdem fortfahren (nicht sicher)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Wird in %s gespeichert."
 
 msgid ""
 "\n"
@@ -265,13 +269,13 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Lesezeichen (zum Entfernen gedrückt halten)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Noch keine Lesezeichen. Öffnen Sie das Menü auf einer Seite und wählen Sie „Diese Seite als Lesezeichen hinzufügen“”."
+msgstr "Noch keine Lesezeichen. Öffnen Sie das Menü auf einer Seite und wählen Sie „Diese Seite als Lesezeichen hinzufügen“."
 
 msgid "Clear"
 msgstr "Leeren"
 
 msgid "Clear history?"
-msgstr "Geschichte löschen?"
+msgstr "Verlauf löschen?"
 
 msgid "Every visited page is forgotten."
 msgstr "Jede besuchte Seite wird vergessen."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Vorwärts und rückwärts"
 
 msgid "Smallest"
-msgstr "Kleinste"
+msgstr "Am kleinsten"
 
 msgid "Small"
 msgstr "Klein"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Wort oder Satz"
 
 msgid "Find"
-msgstr "Finden"
+msgstr "Suchen"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "„%s“ gefunden”. Verwenden Sie zum nächsten Mal die Funktion „Suchen."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Aus"
 
 msgid "The site's"
-msgstr "Die Seite ist"
+msgstr "Wie die Website"
 
 msgid "Always sans-serif"
 msgstr "Immer serifenlos"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Schrift"
 
 msgid "Identify as"
-msgstr "Identifizieren Sie sich als"
+msgstr "Ausgeben als"
 
 msgid "Clear cookies"
 msgstr "Cookies löschen"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookies gelöscht"
 
 msgid "Clear history"
-msgstr "Klare Geschichte"
+msgstr "Verlauf löschen"
 
 msgid "History cleared"
 msgstr "Der Verlauf wurde gelöscht"
@@ -537,7 +541,7 @@ msgstr[0] "%s Werbung blockiert"
 msgstr[1] "%s Werbungen blockiert"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivat"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Vollständige Desktop-Seiten (kleiner Text)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Ehrlich (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Sagt, was es ist; einige Seiten senden einfachere Seiten"

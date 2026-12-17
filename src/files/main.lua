@@ -252,7 +252,7 @@ function update_header()
       { icon = "trash", disabled = n == 0, fn = function()
           local list = {}
           for p in pairs(selected) do list[#list + 1] = p end
-          ui.confirm{ title = trf("Delete %s item%s?", #list, (#list == 1 and "" or "s")),
+          ui.confirm{ title = trn("Delete %s item?", "Delete %s items?", #list),
             text = tr("They are deleted from the SD card. This cannot be undone."), ok = tr("Delete"), on_ok = function()
               local failed = 0
               for _, p in ipairs(list) do if not remove_tree(p) then failed = failed + 1 end books_changed(p) end
@@ -290,7 +290,7 @@ function update_header()
           if ok then done = done + 1; books_changed(target); books_changed(p) else err = e end
         end
         if cb.mode == "move" then clipboard = nil end
-        ui.toast(err and (trf("Stopped: %s", tostring(err))) or (trf("%s%s item%s", (cb.mode == "move" and tr("Moved ") or tr("Copied ")), done, (done == 1 and "" or "s"))), 3000)
+        ui.toast(err and (trf("Stopped: %s", tostring(err))) or (cb.mode == "move" and trn("%s item moved", "%s items moved", done) or trn("%s item copied", "%s items copied", done)), 3000)
         refresh()
       end }
     end
@@ -396,13 +396,13 @@ local function details(e)
   if e.dir then size, files = walk_size(e.path, 0) else size, files = e.size or 0, 1 end
   local lines = {
     trf("Where: %s", parent(e.path)),
-    trf("Size: %s%s", ui.size_text(size), (e.dir and trf(" in %d file%s", files, files == 1 and "" or "s") or "")),
+    trf("Size: %s", ui.size_text(size)) .. (e.dir and (" · " .. trn("%d file", "%d files", files)) or ""),
     trf("Changed: %s", date_text(e.mtime)),
   }
   if not e.dir then
     local h = gx.files.handlers(e.path)
     local d = gx.files.default(ext_of(e.name))
-    lines[#lines + 1] = trf("Type: .%s%s", ext_of(e.name), (d and (trf("  (always opens with %s)", d)) or ""))
+    lines[#lines + 1] = trf("Type: .%s", ext_of(e.name)) .. (d and (trf("  (always opens with %s)", d)) or "")
     if #h > 0 then
       local names = {}
       for _, x in ipairs(h) do names[#names + 1] = x.name end
@@ -469,15 +469,21 @@ end
 -- ---------------------------------------------------------------- screen
 
 screen = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-header = screen:add(ui.Header{ title = tr("Files"),
-  back = function()
-    if selecting then selecting, selected = false, {}; refresh() return end
-    if cwd ~= "/" and cwd ~= (pick and "/" or "") and cwd ~= HOME then go(parent(cwd)) return end
-    if cwd == HOME and not pick then gx.exit() return end
-    if cwd == HOME and pick then go("/") return end
-    if cwd == "/" and pick then gx.files.picked(nil); gx.exit("files:picked") return end
-    go(HOME)
-  end })
+header = screen:add(ui.Header{ title = tr("Files"), back = false })
+local function go_back()
+  if selecting then selecting, selected = false, {}; refresh() return end
+  if cwd ~= "/" and cwd ~= (pick and "/" or "") and cwd ~= HOME then go(parent(cwd)) return end
+  if cwd == HOME then go("/") return end
+  if cwd == "/" and pick then gx.files.picked(nil); gx.exit("files:picked") return end
+  go(HOME)
+end
+-- The arrow goes to the folder above. In the home folder there is nothing to go
+-- back to: Back in the top bar closes the app.
+local header_draw = header.draw_self
+function header:draw_self()
+  self.back = (selecting or pick or cwd ~= HOME) and go_back or false
+  header_draw(self)
+end
 
 -- the path bar: tap a part to jump there; "Places" on the left
 local PathBar = ui.class(ui.View)

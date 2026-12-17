@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s가 체크메이트로 이긴다"
 
 msgid "White"
-msgstr "흰색"
+msgstr "백"
 
 msgid "Black"
-msgstr "검은색"
+msgstr "흑"
 
 msgid "Checkmate: you win!"
 msgstr "체크메이트: 당신이 이겼어요!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "체크메이트: 컴퓨터가 이긴다"
 
 msgid "Draw: stalemate"
-msgstr "무승부: 패배"
+msgstr "무승부: 스테일메이트"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "무승부: 포획이나 폰 이동 없이 50수"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "생각 중…"
 
 msgid "%s to move%s"
-msgstr "%s 을%s로 이동합니다"
+msgstr "%s 차례%s"
 
 msgid " · check!"
-msgstr " 체크!"
+msgstr " · 체크!"
 
-msgid "Your move%s"
-msgstr "당신의 이동%s입니다"
+msgid "Your move"
+msgstr "당신 차례야"
 
 msgid " · you are in check!"
 msgstr " · 당신은 체크에 있습니다!"
@@ -72,16 +72,16 @@ msgid "Queen"
 msgstr "퀸"
 
 msgid "Rook"
-msgstr "로크"
+msgstr "룩"
 
 msgid "Bishop"
 msgstr "비숍"
 
 msgid "Knight"
-msgstr "기사"
+msgstr "나이트"
 
 msgid "Promote to"
-msgstr "승진시켜라"
+msgstr "승진"
 
 msgid "Game over"
 msgstr "게임 종료"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "앞으로 이동 그것은 보일 수 있습니다"
 
 msgid "%s plies"
-msgstr "%s 겹"
+msgstr "%s수(반수)"
 
 msgid "Thinking time"
-msgstr "생각할 시간이야"
+msgstr "생각 시간"
 
 msgid "the most it thinks per move"
 msgstr "이동당 생각하는 최대치"
@@ -132,19 +132,19 @@ msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "0 이하에서는 즐겁게 그립니다"
 
 msgid "avoids (%s)"
-msgstr "피한다 (%s)"
+msgstr "피함(%s)"
 
 msgid "accepts (%s)"
 msgstr "받아들임 (%s)"
 
 msgid "Piece activity"
-msgstr "조각 활동"
+msgstr "기물 활동성"
 
 msgid "how much it values active pieces"
 msgstr "얼마나 그것은 활성 조각을 가치가 있습니다"
 
 msgid "King safety"
-msgstr "킹 안전"
+msgstr "킹의 안전"
 
 msgid "how much it shelters its king"
 msgstr "얼마나 그것이 그의 왕을 보호하는지"
@@ -153,10 +153,10 @@ msgid "Pawn structure"
 msgstr "폰 구조"
 
 msgid "passed, isolated pawns"
-msgstr "패스, 고립된 폰"
+msgstr "통과한 폰, 고립된 폰"
 
 msgid "Positional weight"
-msgstr "위치 중량"
+msgstr "형세 가중치"
 
 msgid "position against material"
 msgstr "물질에 대한 위치"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "초기화"
 
 msgid "Opening book"
-msgstr "책을 열어보세요"
+msgstr "오프닝 북"
 
 msgid "known first moves, for variety"
 msgstr "다양성을 위해 알려진 첫 번째 이동"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "힌트"
 
 msgid "Flip"
-msgstr "뒤집어"
+msgstr "판 뒤집기"
 
 msgid "More"
 msgstr "더 보기"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · 두 명의 선수"
 
 msgid "Resign"
-msgstr "사임하라"
+msgstr "기권"
 
 msgid "You resigned"
-msgstr "사임했잖아요"
+msgstr "기권했습니다"
 
 msgid "Hide coordinates"
 msgstr "좌표 숨기기"

@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Khusus"
 
 msgid "Cleared!"
-msgstr "Aman!"
+msgstr "Bersih!"
 
 msgid "Boom!"
-msgstr "Boom!"
+msgstr "Dor!"
 
-msgid "Time %s s%s"
-msgstr "Waktu %s s%s"
+msgid "Time %s s"
+msgstr "Waktu %s s"
 
 msgid " · a new best time"
 msgstr " · waktu terbaik baru"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  %s terbaik s"
 
 msgid "Flag: on"
-msgstr "Bendera: on"
+msgstr "Bendera: nyala"
 
 msgid "Flag: off"
-msgstr "Bendera: off"
+msgstr "Bendera: mati"
 
 msgid "Level"
 msgstr "Tingkat"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s ranjau%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s ranjau"
 
 msgid " · best %s s"
 msgstr " · terbaik %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "Kolom, baris, tambang"
 
 msgid "Play"
-msgstr "Mainkan"
+msgstr "Main"

@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS op de Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "Aanmelden mislukt: %s"
+msgstr "Inloggen mislukt: %s"
 
 msgid "Cannot reach that server."
 msgstr "Kan die server niet bereiken."
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s heeft zijn foto gewijzigd"
 
 msgid " joined"
-msgstr " lid geworden"
+msgstr " doet mee"
 
 msgid " left"
-msgstr " links"
+msgstr " is weg"
 
 msgid " was invited"
-msgstr " ik was uitgenodigd"
+msgstr " is uitgenodigd"
 
 msgid " was banned"
-msgstr " werd verboden"
+msgstr " is verbannen"
 
 msgid " asked to join"
-msgstr " gevraagd om mee te doen"
+msgstr " wil deelnemen"
 
 msgid "%s named the room “%s”"
 msgstr "%s heeft de ruimte “%s” genoemd"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Jij"
 
 msgid "sent a picture"
-msgstr "een foto gestuurd"
+msgstr "stuurde een afbeelding"
 
 msgid "sent %s"
 msgstr "%s verzonden"
@@ -110,14 +110,14 @@ msgstr "%s nieuwe berichten · %s"
 msgid "%s invited you to %s"
 msgstr "%s heeft je uitgenodigd voor %s"
 
-msgid "no answer for 150 s"
-msgstr "geen antwoord voor 150 s"
+msgid "Not sent: %s"
+msgstr "Niet verzonden: %s"
 
 msgid "The file is gone."
 msgstr "Het bestand is verdwenen."
 
 msgid "The file is larger than 50 MB."
-msgstr ""
+msgstr "Het bestand is groter dan 50 MB."
 
 msgid "Cannot read the file."
 msgstr "Kan het bestand niet lezen."
@@ -140,6 +140,24 @@ msgstr "kan %s niet schrijven"
 msgid "could not decrypt: %s"
 msgstr "kon niet decoderen: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Dit account heeft nog geen beveiligde back-up."
+
+msgid "That is not a valid recovery key."
+msgstr "Dat is geen geldige herstelsleutel."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Verkeerde herstelsleutel of wachtwoordzin."
+
+msgid "Unlock with your recovery key first."
+msgstr "Ontgrendel eerst met je herstelsleutel."
+
+msgid "No key backup on the server."
+msgstr "Geen sleutelback-up op de server."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "De back-upsleutel past niet bij de back-up op de server."
+
 msgid "Matrix"
 msgstr "De matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Meld u aan bij uw account"
 
 msgid "Homeserver"
-msgstr "Homeserver"
+msgstr "Server"
 
 msgid "Login token"
 msgstr "Inlogtoken"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Gebruikersnaam"
 
 msgid "@name:matrix.org or name"
-msgstr "@naam:matrix"
+msgstr "@naam:matrix.org of naam"
 
 msgid "Password"
 msgstr "Wachtwoord"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "Niet nu"
 
 msgid "Declined"
-msgstr "Afgewezen"
+msgstr "Geweigerd"
 
 msgid "Verify"
-msgstr "Controleer"
+msgstr "Verifiëren"
 
 msgid "Connecting to your other device…"
 msgstr "Verbinding maken met je andere apparaat…"
@@ -284,8 +302,11 @@ msgstr "Wachten op bevestiging van je andere apparaat…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Geverifieerd. Dit apparaat kan nu uw versleutelde berichten lezen en wordt vertrouwd door uw andere apparaten."
 
-msgid "Verification stopped%s"
-msgstr "Verificatie gestopt%s"
+msgid "Verification stopped: %s"
+msgstr "Verificatie gestopt: %s"
+
+msgid "Verification stopped."
+msgstr "Verificatie gestopt."
 
 msgid "Close"
 msgstr "Sluiten"
@@ -345,13 +366,13 @@ msgid "Room address"
 msgstr "Kameradres"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Doe mee"
+msgstr "Deelnemen"
 
 msgid "Joining…"
-msgstr "Aansluiten…"
+msgstr "Deelnemen…"
 
 msgid "From %s"
 msgstr "Van %s"
@@ -363,7 +384,7 @@ msgid "%s invited you."
 msgstr "%s heeft je uitgenodigd."
 
 msgid "Decline"
-msgstr "Afwijzing"
+msgstr "Weigeren"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Nog geen chats. Tik op + om er een te starten."
@@ -377,8 +398,10 @@ msgstr "Deze chat is niet beschikbaar"
 msgid "Encrypted · "
 msgstr "Versleuteld · "
 
-msgid "%s members"
-msgstr "%s leden"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s lid"
+msgstr[1] "%s leden"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Veeg naar rechts of tik hier voor oudere berichten"
@@ -398,8 +421,8 @@ msgstr "De afbeelding wordt geladen…"
 msgid "file"
 msgstr "bestand"
 
-msgid "%stap to download"
-msgstr "%stap om te downloaden"
+msgid "Tap to download"
+msgstr "Tik om te downloaden"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Niet verzonden: %s (vasthouden om opnieuw te proberen)"
@@ -450,16 +473,16 @@ msgid "Send"
 msgstr "Verzenden"
 
 msgid "Send again"
-msgstr "Verstuur opnieuw"
+msgstr "Opnieuw versturen"
 
 msgid "Reply"
 msgstr "Antwoord"
 
 msgid "React…"
-msgstr "Reageer…"
+msgstr "Reageren…"
 
 msgid "React"
-msgstr "Reageer"
+msgstr "Reageren"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Duimen omhoog"
@@ -510,7 +533,7 @@ msgid "Encrypted (end-to-end)"
 msgstr "Versleuteld (end-to-end)"
 
 msgid "Event: %s"
-msgstr "Evenement: %s"
+msgstr "Gebeurtenis: %s"
 
 msgid "Write an encrypted message…"
 msgstr "Een versleuteld bericht schrijven…"
@@ -542,11 +565,14 @@ msgstr "Meldingen: uit"
 msgid "Notifications: on"
 msgstr "Meldingen: aan"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Tik om ze te veranderen in %s voor deze chat"
+msgid "Tap to turn them on for this chat"
+msgstr "Tik om ze voor deze chat aan te zetten"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Tik om ze voor deze chat uit te zetten"
+
+msgid "Members (%s)"
+msgstr "Leden (%s)"
 
 msgid "Leave this chat"
 msgstr "Verlaat deze chat"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "Je ontvangt geen berichten meer."
 
 msgid "Leave"
-msgstr "Ga weg"
+msgstr "Verlaten"
 
 msgid "Chat"
 msgstr "Chat"
@@ -606,10 +632,13 @@ msgid "Send read receipts"
 msgstr "Leesbevestigingen verzenden"
 
 msgid "Others see when you read their messages"
-msgstr ""
+msgstr "Anderen zien wanneer je hun berichten leest"
 
 msgid "This device: %s"
 msgstr "Dit apparaat: %s"
+
+msgid "verified"
+msgstr "geverifieerd"
 
 msgid "not verified"
 msgstr "niet geverifieerd"
@@ -710,11 +739,20 @@ msgstr "Profielfoto gewijzigd"
 msgid "Sending %s…"
 msgstr "%s wordt verzonden…"
 
-msgid "Not sent: %s"
-msgstr "Niet verzonden: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Je bent met dit account op geen ander apparaat ingelogd."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi verbonden"
+msgid "The key list did not match"
+msgstr "De sleutellijst kwam niet overeen"
 
-msgid "woke up"
-msgstr "ik werd wakker"
+msgid "A key did not match"
+msgstr "Een sleutel kwam niet overeen"
+
+msgid "The emoji did not match"
+msgstr "De emoji kwamen niet overeen"
+
+msgid "Only emoji verification is supported"
+msgstr "Alleen verificatie met emoji wordt ondersteund"
+
+msgid "The other device's key did not match its commitment"
+msgstr "De sleutel van het andere apparaat klopte niet met wat het had toegezegd"

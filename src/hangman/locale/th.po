@@ -17,14 +17,33 @@ msgstr "ยาก"
 msgid "All"
 msgstr "ทั้งหมด"
 
+msgid "Animals"
+msgstr "สัตว์"
+
+msgid "Countries"
+msgstr "ประเทศ"
+
+msgid "Food"
+msgstr "อาหาร"
+
+msgid "Books"
+msgstr "หนังสือ"
+
+msgid "Science"
+msgstr "วิทยาศาสตร์"
+
+msgid "Everyday"
+msgstr "ชีวิตประจำวัน"
+
 msgid "Your friend's word"
 msgstr "คำพูดของเพื่อนคุณ"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "ชนะ %d · แพ้ %d · สถิติรวม %d (ยอดเยี่ยม %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s ผิดพลาด %s เหลืออยู่"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "ผิดได้อีก %s ครั้ง"
 
 msgid "Not in the word: %s"
 msgstr "ไม่ใช่ในคำว่า: %s"
@@ -57,7 +76,7 @@ msgid "%s words"
 msgstr "%s คำ"
 
 msgid "Hangman"
-msgstr "ผูกคอตาย"
+msgstr "แฮงแมน"
 
 msgid "Category"
 msgstr "หมวดหมู่"
@@ -75,10 +94,10 @@ msgid "Letters and spaces"
 msgstr "ตัวอักษรและช่องว่าง"
 
 msgid "Play"
-msgstr "เล่าเรื่อง"
+msgstr "เล่น"
 
 msgid "At least two letters"
 msgstr "อย่างน้อยก็สองตัวอักษร"
 
 msgid "Give up"
-msgstr "ยอมแพ้ซะ อย่ายอมแพ้"
+msgstr "ยอมแพ้"

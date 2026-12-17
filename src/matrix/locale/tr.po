@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HD'de GlyphexOS"
 
 msgid "Sign-in failed: %s"
-msgstr "Giriş başarısız oldu: %s"
+msgstr "Giriş yapılamadı: %s"
 
 msgid "Cannot reach that server."
 msgstr "O sunucuya ulaşılamadı."
@@ -24,7 +24,7 @@ msgid "The server signed this device out."
 msgstr "Sunucu bu aygıtı kayıt dışı bıraktı."
 
 msgid "Invitation"
-msgstr "Davetname"
+msgstr "Davet"
 
 msgid "Empty room"
 msgstr "Boş oda"
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s resmini değiştirdi"
 
 msgid " joined"
-msgstr " katıldım"
+msgstr " katıldı"
 
 msgid " left"
-msgstr " sol"
+msgstr " ayrıldı"
 
 msgid " was invited"
-msgstr " davet edildim"
+msgstr " davet edildi"
 
 msgid " was banned"
 msgstr " yasaklandı"
 
 msgid " asked to join"
-msgstr " katılmak istedim"
+msgstr " katılmak istiyor"
 
 msgid "%s named the room “%s”"
 msgstr "%s odaya “%s” adını verdi"
@@ -81,10 +81,10 @@ msgid "Unable to decrypt (%s)"
 msgstr "Şifre çözülemedi (%s)"
 
 msgid "You"
-msgstr "Sen"
+msgstr "Siz"
 
 msgid "sent a picture"
-msgstr "bir resim gönderdi"
+msgstr "resim gönderdi"
 
 msgid "sent %s"
 msgstr "%s gönderildi"
@@ -110,8 +110,8 @@ msgstr "%s yeni mesaj · %s"
 msgid "%s invited you to %s"
 msgstr "%s sizi %s'ye davet etti"
 
-msgid "no answer for 150 s"
-msgstr "150 saniye boyunca cevap yok"
+msgid "Not sent: %s"
+msgstr "Gönderilmedi: %s"
 
 msgid "The file is gone."
 msgstr "Dosya yok."
@@ -140,6 +140,24 @@ msgstr "%s yazılamaz"
 msgid "could not decrypt: %s"
 msgstr "şifre çözülemedi: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Bu hesabın henüz güvenli bir yedeği yok."
+
+msgid "That is not a valid recovery key."
+msgstr "Bu geçerli bir kurtarma anahtarı değil."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Kurtarma anahtarı veya parola yanlış."
+
+msgid "Unlock with your recovery key first."
+msgstr "Önce kurtarma anahtarınızla kilidi açın."
+
+msgid "No key backup on the server."
+msgstr "Sunucuda anahtar yedeği yok."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Yedek anahtarı sunucudaki yedekle uyuşmuyor."
+
 msgid "Matrix"
 msgstr "Matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Hesabınıza giriş yapın"
 
 msgid "Homeserver"
-msgstr "Ev sunucusu"
+msgstr "Sunucu"
 
 msgid "Login token"
 msgstr "Giriş şifresi"
@@ -159,13 +177,13 @@ msgid "User name"
 msgstr "Kullanıcı adı"
 
 msgid "@name:matrix.org or name"
-msgstr "@ad:matrix"
+msgstr "@ad:matrix.org veya ad"
 
 msgid "Password"
 msgstr "Parola"
 
 msgid "Sign in"
-msgstr "Oturum aç"
+msgstr "Giriş yap"
 
 msgid "Sign in with a password instead"
 msgstr "Bunun yerine bir parola ile giriş yapın"
@@ -216,7 +234,7 @@ msgid "The recovery key you saved when you set up secure backup (48 letters and 
 msgstr "Güvenli yedeklemeyi ayarladıktan sonra kaydettiğiniz kurtarma anahtarı (4'er harf ve rakamdan oluşan 48 harfli gruplar halinde) veya güvenlik şifresi."
 
 msgid "Not unlocked"
-msgstr "Kilidi açılmamış"
+msgstr "Kilidi açılmadı"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Kilidi açıldı, ama orada hiçbir şey depolanmadı"
@@ -261,7 +279,7 @@ msgid "Declined"
 msgstr "Reddedildi"
 
 msgid "Verify"
-msgstr "Kontrol et"
+msgstr "Doğrula"
 
 msgid "Connecting to your other device…"
 msgstr "Diğer cihazınıza bağlanıyor…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Sayılar: %s"
 
 msgid "They don't match"
-msgstr "Eşleşmediler"
+msgstr "Eşleşmiyorlar"
 
 msgid "They match"
-msgstr "Birbirine uyuyor"
+msgstr "Eşleşiyorlar"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Diğer cihazınızın onayını bekliyorum…"
@@ -284,8 +302,11 @@ msgstr "Diğer cihazınızın onayını bekliyorum…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Doğrulandı. Bu cihaz artık şifreli mesajlarınızı okuyabiliyor ve diğer cihazlarınız tarafından güvenilir kabul ediliyor."
 
-msgid "Verification stopped%s"
-msgstr "%s doğrulama durduruldu"
+msgid "Verification stopped: %s"
+msgstr "Doğrulama durduruldu: %s"
+
+msgid "Verification stopped."
+msgstr "Doğrulama durduruldu."
 
 msgid "Close"
 msgstr "Kapat"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "Sohbetler"
 
 msgid "New chat with…"
-msgstr "Yeni sohbet… ile…"
+msgstr "Yeni sohbet…"
 
 msgid "Start a chat with"
 msgstr "İle sohbet etmeye başla"
@@ -345,25 +366,25 @@ msgid "Room address"
 msgstr "Oda adresi"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
 msgstr "Katıl"
 
 msgid "Joining…"
-msgstr "Katılıyorum…"
+msgstr "Katılınıyor…"
 
 msgid "From %s"
 msgstr "%s tarafından"
 
 msgid "muted"
-msgstr "sessiz"
+msgstr "sessizde"
 
 msgid "%s invited you."
 msgstr "%s sizi davet etti."
 
 msgid "Decline"
-msgstr "Reddedildi"
+msgstr "Reddet"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Henüz sohbet yok. Yenisini başlatmak için + tuşuna dokunun."
@@ -377,8 +398,10 @@ msgstr "Bu sohbet mevcut değil"
 msgid "Encrypted · "
 msgstr "Şifrelenmiş · "
 
-msgid "%s members"
-msgstr "%s üyeleri"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s üye"
+msgstr[1] "%s üye"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Daha eski mesajlar için sağa kaydırın veya buraya dokunun"
@@ -396,10 +419,10 @@ msgid "Loading the picture…"
 msgstr "Resim yükleniyor…"
 
 msgid "file"
-msgstr "file"
+msgstr "dosya"
 
-msgid "%stap to download"
-msgstr "%stap indir"
+msgid "Tap to download"
+msgstr "İndirmek için dokunun"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Gönderilmedi: %s (yeniden denemek için tut)"
@@ -450,7 +473,7 @@ msgid "Send"
 msgstr "Gönder"
 
 msgid "Send again"
-msgstr "Tekrar gönder"
+msgstr "Yeniden gönder"
 
 msgid "Reply"
 msgstr "Cevap ver"
@@ -542,11 +565,14 @@ msgstr "İletişim: off"
 msgid "Notifications: on"
 msgstr "İletişim: açar"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Bu sohbet için onları %s'ye çevirmek için dokun"
+msgid "Tap to turn them on for this chat"
+msgstr "Bu sohbet için açmak üzere dokunun"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Bu sohbet için kapatmak üzere dokunun"
+
+msgid "Members (%s)"
+msgstr "Üyeler (%s)"
 
 msgid "Leave this chat"
 msgstr "Bu sohbeti bırakın"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "Mesajlarını almayı bırakırsınız."
 
 msgid "Leave"
-msgstr "Git"
+msgstr "Ayrıl"
 
 msgid "Chat"
 msgstr "Chat"
@@ -611,6 +637,9 @@ msgstr "Diğerleri ise mesajlarını okuduğunuz zaman görürler"
 msgid "This device: %s"
 msgstr "Bu cihaz: %s"
 
+msgid "verified"
+msgstr "doğrulandı"
+
 msgid "not verified"
 msgstr "doğrulanmadı"
 
@@ -636,7 +665,7 @@ msgid "%s room keys on this device"
 msgstr "Bu cihazda %s oda anahtarı var"
 
 msgid "Sessions"
-msgstr "Seslendirmeler"
+msgstr "Oturumlar"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "Giriş yapmış olduğunuz cihazlar: ismini değiştir, çıkın"
@@ -654,7 +683,7 @@ msgid "Session name"
 msgstr "Oturma adı"
 
 msgid "Renamed"
-msgstr "Adını değiştirdi"
+msgstr "Adı değişti"
 
 msgid "Sign out this session"
 msgstr "Bu oturumdan çıkın"
@@ -663,7 +692,7 @@ msgid "Your password (to confirm)"
 msgstr "Parolanızı (teyit etmek için)"
 
 msgid "Sign out"
-msgstr "Oturumu kapat"
+msgstr "Çıkış yap"
 
 msgid "Signed out"
 msgstr "Çıktım"
@@ -710,11 +739,20 @@ msgstr "Profil resmi değiştirildi"
 msgid "Sending %s…"
 msgstr "%s gönderiliyor…"
 
-msgid "Not sent: %s"
-msgstr "Gönderilmedi: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Bu hesaba giriş yapılmış başka cihazınız yok."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi bağlandı"
+msgid "The key list did not match"
+msgstr "Anahtar listesi uyuşmadı"
 
-msgid "woke up"
-msgstr "uyandım"
+msgid "A key did not match"
+msgstr "Bir anahtar uyuşmadı"
+
+msgid "The emoji did not match"
+msgstr "Emojiler uyuşmadı"
+
+msgid "Only emoji verification is supported"
+msgstr "Yalnızca emoji ile doğrulama desteklenir"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Diğer cihazın anahtarı bildirdiğiyle uyuşmadı"

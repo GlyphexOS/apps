@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "Andra gamla böcker"
 
 msgid "Ancient"
-msgstr "Forntida"
+msgstr "Forntida texter"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "Hanok, jubileer, Jasher, de tolv patriarkernas testamenten…"
@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "Tidiga kristna skrifter"
 
 msgid "Early Christian"
-msgstr "Tidig kristen"
+msgstr "Tidig kristendom"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "Barnabas, Hermas herde, Nikodemusevangeliet…"
@@ -150,13 +150,21 @@ msgid "Get a Bible"
 msgstr "Skaffa en bibel"
 
 msgid "Public domain translations from eBible.org"
-msgstr "Public domain översättningar från eBible"
+msgstr "Fria översättningar från eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "Ingen på %s är fri att använda på eBible.org: de här är på engelska"
 
 msgid "Language"
 msgstr "Språk"
 
 msgid "All languages"
 msgstr "Alla språk"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d översättning"
+msgstr[1] "%d översättningar"
 
 msgid "Already installed"
 msgstr "Redan installerad"
@@ -197,10 +205,10 @@ msgid "%s public-domain translations"
 msgstr "%s public-domain översättningar"
 
 msgid "Cross references"
-msgstr "Korsreferenser"
+msgstr "Korshänvisningar"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Installerad  ·  openbible"
+msgstr "Installerad  ·  openbible.info, CC BY (från Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Cirka 340.000 länkar mellan verser, rangordnade efter röster. 2 MB."
@@ -209,7 +217,7 @@ msgid "Installed"
 msgstr "Installerad"
 
 msgid "Cross references (openbible.info)"
-msgstr "Korsreferenser (openbible"
+msgstr "Korshänvisningar (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s korsreferenser"
@@ -278,7 +286,7 @@ msgid "Main books"
 msgstr "Huvudböcker"
 
 msgid "Own section"
-msgstr "Egen sektion"
+msgstr "Egen avdelning"
 
 msgid "Book by book"
 msgstr "Bok för bok"
@@ -296,7 +304,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Du bestämmer vad som räknas som Bibeln"
 
 msgid "  ·  reading"
-msgstr "  ·  läsning"
+msgstr "  ·  läser"
 
 msgid "Remove %s"
 msgstr "Ta bort %s"
@@ -343,20 +351,20 @@ msgstr "Tryck för att läsa upp den, håll ned för att ta bort den"
 msgid "Finished: all %s days"
 msgstr "Slutfört: alla %s dagar"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "Dag %d av %d  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "Dag %d av %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s dagar kvar"
 
 msgid "  ·  ahead"
-msgstr "  ·  framåt"
+msgstr "  ·  före"
 
 msgid "  ·  on track"
 msgstr "  ·  på rätt spår"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "Dag %s"
 
 msgid "  (today)"
 msgstr "  (idag)"
@@ -410,13 +418,13 @@ msgid "In Bible order"
 msgstr "I bibelsk ordning"
 
 msgid "Export"
-msgstr "Export"
+msgstr "Exportera"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "Bibelanteckningar (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Sparad i Dokument/Bibel anteckningar"
+msgstr "Sparad i Documents/Bible notes.txt"
 
 msgid "Text"
 msgstr "Text"
@@ -425,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Storlek, avstånd, teckensnitt, layout, kursiv, parallell"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Apokryfer, Enoks bok, Mormons bok…: en del av Bibeln, ett eget avsnitt eller dolt"
+msgstr "Apokryfer, Henok, Mormons bok…: en del av Bibeln, egen avdelning eller dolda"
 
 msgid "Cross references to show"
 msgstr "Korsreferenser att visa"
@@ -452,7 +460,7 @@ msgid "Clear the reading history"
 msgstr "Rensa läshistoriken"
 
 msgid "Cleared"
-msgstr "Klar"
+msgstr "Rensat"
 
 msgid "About"
 msgstr "Om"
@@ -499,8 +507,10 @@ msgstr "DAGENS VERS"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  DAG %s AV %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s dag%s kvar att hinna ikapp"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "%s dag att ta igen"
+msgstr[1] "%s dagar att ta igen"
 
 msgid "Books"
 msgstr "Böcker"
@@ -557,10 +567,10 @@ msgid "Back"
 msgstr "Tillbaka"
 
 msgid "Marked"
-msgstr "Markerat"
+msgstr "Märkt"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Märk"
 
 msgid "Bookmark removed"
 msgstr "Bokmärket har tagits bort"
@@ -599,10 +609,10 @@ msgid "Dark"
 msgstr "Mörk"
 
 msgid "Underline"
-msgstr "Understrykning"
+msgstr "Understruken"
 
 msgid "Dashed"
-msgstr "Krockade"
+msgstr "Streckad"
 
 msgid "Highlight: change or remove"
 msgstr "Markera: ändra eller ta bort"
@@ -698,7 +708,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "I översättningar som har dem (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Visa vilka ord som har Strongs"
+msgstr "Visa vilka ord som har Strong-nummer"
 
 msgid "A thin line under them"
 msgstr "En tunn linje under dem"
@@ -707,10 +717,10 @@ msgid "Parallel translation"
 msgstr "Parallelltolkning"
 
 msgid "  ·  on"
-msgstr "  ·  han"
+msgstr "  ·  på"
 
 msgid "  ·  off"
-msgstr "  ·  avd"
+msgstr "  ·  av"
 
 msgid "None"
 msgstr "Ingen"
@@ -734,10 +744,10 @@ msgid "Not a reference I know"
 msgstr "Ingen referens jag känner till"
 
 msgid "Parallel: off"
-msgstr "Parallell: av"
+msgstr "Parallellt: av"
 
 msgid "Parallel: on"
-msgstr "Parallell: på"
+msgstr "Parallellt: på"
 
 msgid "Choose a parallel translation in Text"
 msgstr "Välj en parallellöversättning i Text"
@@ -778,8 +788,10 @@ msgstr "Visdom & poesi"
 msgid "The prophets"
 msgstr "Profeterna"
 
-msgid "%d verse%s in %s"
-msgstr "%d vers%s i %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d vers i %s"
+msgstr[1] "%d verser i %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  tryck igen för alla"
@@ -794,19 +806,19 @@ msgid "Words, a phrase, or a Strong's number (G26)"
 msgstr "Ord, en fras, eller ett Strongs nummer (G26) för att identifiera en person"
 
 msgid "Find"
-msgstr "Hitta"
+msgstr "Sök"
 
 msgid "All the words"
 msgstr "Alla ord"
 
 msgid "The phrase"
-msgstr "Frasen"
+msgstr "Den exakta frasen"
 
 msgid "Any word"
-msgstr "Vilket ord som helst"
+msgstr "Något av orden"
 
 msgid "Match"
-msgstr "Match"
+msgstr "Träff"
 
 msgid "Whole words"
 msgstr "Hela ord"
@@ -821,7 +833,7 @@ msgid "Other…"
 msgstr "Annat…"
 
 msgid "In"
-msgstr "In"
+msgstr "Sök i"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Försök med: ”älska varandra”, ”tro hopp kärlek”, ”G26” (agapē), ”H7225"
@@ -850,8 +862,8 @@ msgstr "Öppna"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s hittades"
 
-msgid "No cross references for this verse%s"
-msgstr "Inga korsreferenser för denna vers%s"
+msgid "No cross references for this verse"
+msgstr "Inga korsreferenser för denna vers"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (med tillräckligt många röster)."

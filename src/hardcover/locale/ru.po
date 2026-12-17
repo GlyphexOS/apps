@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "не удалось создать вашу цель на Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Нет “Hardcover client id.txt” в вашей домашней папке."
+msgstr "В вашей папке нет «Hardcover client id.txt»."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Введите идентификатор клиента вашего приложения Hardcover."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "Это не выглядит как идентификатор клиента: скопируйте тот, который показан под вашим приложением в hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "подключения нет"
+msgstr "нет соединения"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Hardcover не знает этого идентификатора клиента. Проверьте его в своем приложении по адресу hardcover.app/account/developer-apps, а затем нажмите «Изменить», чтобы ввести его снова."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Ваше приложение Hardcover не позволяет входить с помощью кода. Отредактируйте его на hardcover.app/account/developer-apps и включите «Разрешение на авторизацию устройства»."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Вашему приложению Hardcover не хватает разрешений. Отредактируйте его на hardcover %s."
+msgstr "Вашему приложению Hardcover не хватает разрешений. Измените его на hardcover.app/account/developer-apps и отметьте: %s."
 
 msgid "no answer"
 msgstr "ответа нет"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Сначала введите идентификатор клиента вашего приложения Hardcover."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Нет “Hardcover token.txt” в вашей домашней папке."
+msgstr "В вашей папке нет «Hardcover token.txt»."
 
 msgid "Type the token."
 msgstr "Введите токен."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "нет пользователя"
 
 msgid "Want to read"
-msgstr "Хочу читать"
+msgstr "Хочу прочитать"
 
 msgid "Currently reading"
-msgstr "В настоящее время читаю"
+msgstr "Читаю сейчас"
 
 msgid "Read"
 msgstr "Читать"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "На паузе"
 
 msgid "Did not finish"
-msgstr "Не закончил"
+msgstr "Не дочитано"
 
 msgid "Ignored"
-msgstr "Игнорируется"
+msgstr "Без внимания"
 
 msgid "no results"
 msgstr "результатов нет"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Введите здесь токен или сохраните его как “Hardcover token.txt” в домашней папке этого устройства (через USB или FTP) и прочитайте из файла. Файл удаляется, как только токен работает."
 
 msgid "Type the token"
-msgstr "Введите токен"
+msgstr "Ввести токен"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Прочитайте «Hardcover token"
+msgstr "Прочитать «Hardcover token.txt»"
 
 msgid "Back"
 msgstr "Назад"
 
 msgid "Hardcover"
-msgstr "Жесткая обложка"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Отслеживайте, что вы читаете, оценивайте и обсуждайте книги, ставьте цели в чтении. Пока вы читаете на этом Kobo, ваш прогресс переходит в Hardcover само по себе."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Введите идентификатор клиента"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Прочитайте “Hardcover client id"
+msgstr "Прочитать «Hardcover client id.txt»"
 
 msgid "Sign in with a code"
 msgstr "Войдите с помощью кода"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Изменить"
 
 msgid "Use a personal token instead"
-msgstr "Вместо этого используйте персональный токен"
+msgstr "Использовать личный токен"
 
 msgid "Signed in as %s"
 msgstr "Вышел в систему как %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "Вход был отклонен на Hardcover."
 
 msgid "Sign-in failed: %s"
-msgstr "Не удалось войти в систему: %s"
+msgstr "Не удалось войти: %s"
 
 msgid "Signed in"
 msgstr "Я вошел в систему"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Идентификатор клиента вашего приложения Hardcover"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Из hardcover"
+msgstr "С hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Сохранить"
@@ -254,8 +254,8 @@ msgstr "Подключитесь к Wi-Fi, чтобы увидеть свои к
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "На этой полке пока ничего нет. Найдите книги в Поиск, или начните читать одну из них на этом Kobo."
 
-msgid "%s pages%s"
-msgstr "%s страниц%s"
+msgid "%s pages"
+msgstr "%s страниц"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Страница %d из %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Поиск не удался: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Поиск твердой обложки…"
+msgstr "Поиск в Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Найдите любую книгу на Hardcover, а затем установите ее статус, оцените ее или добавьте в список."
@@ -284,14 +284,11 @@ msgstr[0] "%s книга"
 msgstr[1] "%s книги"
 msgstr[2] "%s книг"
 
-msgid "%s pages"
-msgstr "%s страниц"
-
 msgid "%s readers"
 msgstr "%s читателей"
 
 msgid "Search Hardcover"
-msgstr "Hardcover"
+msgstr "Искать в Hardcover"
 
 msgid "Everyone"
 msgstr "Все"
@@ -330,13 +327,13 @@ msgid "Update"
 msgstr "Обновить"
 
 msgid "Journal"
-msgstr "Журнал"
+msgstr "Дневник"
 
 msgid "Add to list"
 msgstr "Добавить в список"
 
 msgid "Review"
-msgstr "Обзор"
+msgstr "Отзыв"
 
 msgid "On this Kobo: %s · synced"
 msgstr "На этом Kobo: %s · синхронизировано"
@@ -345,7 +342,7 @@ msgid "Put it on a shelf first"
 msgstr "Положите его на полку"
 
 msgid "Not changed: %s"
-msgstr "Без изменений: %s"
+msgstr "Не изменено: %s"
 
 msgid "Remove from your shelves?"
 msgstr "Убрать с ваших полк?"
@@ -396,7 +393,7 @@ msgid "Could not load the journal"
 msgstr "Не удалось загрузить журнал"
 
 msgid "Reading journal"
-msgstr "Журнал чтения"
+msgstr "Дневник чтения"
 
 msgid "%s books"
 msgstr "%s books"
@@ -417,10 +414,10 @@ msgid "What did you think?"
 msgstr "Что вы думаете?"
 
 msgid "Publish"
-msgstr "Публикация"
+msgstr "Опубликовать"
 
 msgid "Spoilers?"
-msgstr "Спойлеры?"
+msgstr "Есть спойлеры?"
 
 msgid "Does your review reveal the plot?"
 msgstr "Раскрывает ли ваш обзор сюжет?"
@@ -447,7 +444,7 @@ msgid "This list is empty."
 msgstr "Этот список пуст."
 
 msgid "Refreshing…"
-msgstr "Освежающее…"
+msgstr "Обновление…"
 
 msgid "You"
 msgstr "Вы"
@@ -486,7 +483,7 @@ msgid "Last sync %s"
 msgstr "Последняя синхронизация %s"
 
 msgid "Not synced yet"
-msgstr "Еще не синхронизировано"
+msgstr "Ещё не синхронизировано"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -549,7 +546,7 @@ msgid "Linked"
 msgstr "Связано"
 
 msgid "Search Hardcover…"
-msgstr "Hardcover… Search Hardcover…"
+msgstr "Искать в Hardcover…"
 
 msgid "Search for %s"
 msgstr "Поиск по %s"
@@ -564,7 +561,7 @@ msgid "Which book is “%s”?"
 msgstr "Какая книга это «%s»?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Синхронизировано"
 
 msgid "Requests"
 msgstr "Запросы"
@@ -573,7 +570,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Бесплатный член: 5 000 в месяц"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Сторонник: 50,000 в месяц"
+msgstr "Поддержавший: 50 000 в месяц"
 
 msgid "Who can see the quotes?"
 msgstr "Кто может видеть цитаты?"

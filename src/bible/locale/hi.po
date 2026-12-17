@@ -150,13 +150,21 @@ msgid "Get a Bible"
 msgstr "बाइबिल ले लो"
 
 msgid "Public domain translations from eBible.org"
-msgstr "eBible"
+msgstr "eBible.org से सार्वजनिक डोमेन के अनुवाद"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "eBible.org पर %s में कोई अनुवाद सार्वजनिक डोमेन में नहीं है: ये अंग्रेज़ी में हैं"
 
 msgid "Language"
 msgstr "भाषा"
 
 msgid "All languages"
 msgstr "सभी भाषाएं"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d अनुवाद"
+msgstr[1] "%d अनुवाद"
 
 msgid "Already installed"
 msgstr "पहले से ही स्थापित है"
@@ -197,10 +205,10 @@ msgid "%s public-domain translations"
 msgstr "%s पब्लिक-डोमेन अनुवाद"
 
 msgid "Cross references"
-msgstr "क्रॉस संदर्भ"
+msgstr "संदर्भ"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "इंस्टॉल है  ·  openbible"
+msgstr "इंस्टॉल है  ·  openbible.info, CC BY (Treasury of Scripture Knowledge से)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "2 एमबी. लगभग 340,000 पदों के बीच लिंक, वोट द्वारा क्रमबद्ध।"
@@ -209,7 +217,7 @@ msgid "Installed"
 msgstr "इंस्टॉल है"
 
 msgid "Cross references (openbible.info)"
-msgstr "क्रॉस संदर्भ (openbible"
+msgstr "संदर्भ (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s क्रॉस संदर्भ"
@@ -278,7 +286,7 @@ msgid "Main books"
 msgstr "मुख्य पुस्तकें"
 
 msgid "Own section"
-msgstr "अपना खंड"
+msgstr "अलग भाग"
 
 msgid "Book by book"
 msgstr "किताब-बहुत-बहुत"
@@ -296,7 +304,7 @@ msgid "You decide what counts as the Bible"
 msgstr "आप यह तय करते हैं कि बाइबिल में क्या शामिल है"
 
 msgid "  ·  reading"
-msgstr "  ·  पढ़ना"
+msgstr "  ·  पढ़ रहे हैं"
 
 msgid "Remove %s"
 msgstr "%s को हटा दें"
@@ -343,8 +351,8 @@ msgstr "इसे पढ़ने के लिए टैप करें; ह�
 msgid "Finished: all %s days"
 msgstr "पूरा: सभी %s दिन"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr ""
+msgid "Day %d of %d  ·  %d%%"
+msgstr "दिन %d / %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s दिन बाकी"
@@ -355,8 +363,8 @@ msgstr "  ·  आगे"
 msgid "  ·  on track"
 msgstr "  ·  ट्रैक पर"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "दिन %s"
 
 msgid "  (today)"
 msgstr "  (आज)"
@@ -401,7 +409,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "एक जोड़ने के लिए पढ़ते समय एक आयत को पकड़े रखें।"
 
 msgid "Sort"
-msgstr "क्रमबद्ध करें"
+msgstr "क्रम"
 
 msgid "Newest first"
 msgstr "सबसे नया पहले"
@@ -416,7 +424,7 @@ msgid "Bible notes (GlyphexOS)"
 msgstr "बाइबल नोट्स (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "दस्तावेज़/बाइल नोट्स"
+msgstr "Documents/Bible notes.txt में सहेजा गया"
 
 msgid "Text"
 msgstr "पाठ"
@@ -425,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "आकार, अंतराल, फ़ॉन्ट, लेआउट, तिरछी, समानांतर"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "अपोक्रिफ़िक, एनोख, मॉर्मोन की किताब"
+msgstr "अपोक्रिफ़ा, हनोक, मॉरमन की किताब…: बाइबल का हिस्सा, अलग भाग या छिपे हुए"
 
 msgid "Cross references to show"
 msgstr "दिखाने के लिए क्रॉस संदर्भ"
@@ -452,7 +460,7 @@ msgid "Clear the reading history"
 msgstr "पढ़ने का इतिहास साफ करें"
 
 msgid "Cleared"
-msgstr "साफ"
+msgstr "साफ़ किया गया"
 
 msgid "About"
 msgstr "परिचय"
@@ -497,10 +505,12 @@ msgid "VERSE OF THE DAY"
 msgstr "आज का पद"
 
 msgid "%s  ·  DAY %s OF %s"
-msgstr ""
+msgstr "%s  ·  दिन %s / %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s दिन%s तक आगे बढ़ना है"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "%s दिन पूरा करना बाकी"
+msgstr[1] "%s दिन पूरे करने बाकी"
 
 msgid "Books"
 msgstr "किताबें"
@@ -509,7 +519,7 @@ msgid "Search"
 msgstr "खोजें"
 
 msgid "Plans"
-msgstr "योजनाएं"
+msgstr "योजनाएँ"
 
 msgid "History"
 msgstr "इतिहास"
@@ -557,10 +567,10 @@ msgid "Back"
 msgstr "वापस"
 
 msgid "Marked"
-msgstr "मार्क किया गया"
+msgstr "चिह्नित"
 
 msgid "Mark"
-msgstr "मार्क"
+msgstr "चिह्न लगाएँ"
 
 msgid "Bookmark removed"
 msgstr "पसंद हटाया गया"
@@ -575,10 +585,10 @@ msgid "Page %d of %d"
 msgstr "पृष्ठ %d / %d"
 
 msgid "Day %d  ·  reading %d of %d"
-msgstr ""
+msgstr "दिन %d  ·  पाठ %d / %d"
 
 msgid "%s  ·  chapter %s of %s"
-msgstr ""
+msgstr "%s  ·  अध्याय %s / %s"
 
 msgid "‹ Previous chapter"
 msgstr "‹ पिछला अध्याय"
@@ -602,7 +612,7 @@ msgid "Underline"
 msgstr "रेखांकित"
 
 msgid "Dashed"
-msgstr "दौड़कर भाग गया"
+msgstr "टूटी रेखा"
 
 msgid "Highlight: change or remove"
 msgstr "हाइलाइट: बदलें या हटाएँ"
@@ -698,7 +708,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "अनुवादों में जिनमें वे हैं (केजेवी +)"
 
 msgid "Show which words have Strong's"
-msgstr "दिखाएँ कि कौन से शब्द स्ट्रांग के हैं"
+msgstr "दिखाएँ कि किन शब्दों का Strong नंबर है"
 
 msgid "A thin line under them"
 msgstr "उनके नीचे एक पतली रेखा है"
@@ -707,10 +717,10 @@ msgid "Parallel translation"
 msgstr "समानांतर अनुवाद"
 
 msgid "  ·  on"
-msgstr "  ·  ऑन"
+msgstr "  ·  चालू"
 
 msgid "  ·  off"
-msgstr "  ·  ऑफिसर"
+msgstr "  ·  बंद"
 
 msgid "None"
 msgstr "कोई नहीं"
@@ -734,7 +744,7 @@ msgid "Not a reference I know"
 msgstr "मुझे कोई संदर्भ नहीं पता है"
 
 msgid "Parallel: off"
-msgstr "समानांतर: ऑफ"
+msgstr "समानांतर: बंद"
 
 msgid "Parallel: on"
 msgstr "समानांतर: चालू"
@@ -778,8 +788,10 @@ msgstr "ज्ञान और कविता"
 msgid "The prophets"
 msgstr "पैगंबरों"
 
-msgid "%d verse%s in %s"
-msgstr "%d पद%s in %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d पद, %s में"
+msgstr[1] "%d पद, %s में"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  सभी के लिए फिर से टैप करें"
@@ -800,13 +812,13 @@ msgid "All the words"
 msgstr "सभी शब्द"
 
 msgid "The phrase"
-msgstr "वाक्यांश"
+msgstr "पूरा वाक्यांश"
 
 msgid "Any word"
 msgstr "कोई भी शब्द"
 
 msgid "Match"
-msgstr "मैच"
+msgstr "मिलान"
 
 msgid "Whole words"
 msgstr "पूरा शब्द"
@@ -821,7 +833,7 @@ msgid "Other…"
 msgstr "अन्य…"
 
 msgid "In"
-msgstr "इन"
+msgstr "यहाँ खोजें"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "कोशिश करें: “एक दूसरे से प्यार करो”, “विश्वास आशा दान”, “G26” (agapē), “H7225”"
@@ -850,8 +862,8 @@ msgstr "खोलें"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s मिला"
 
-msgid "No cross references for this verse%s"
-msgstr "इस पद%s के लिए कोई क्रॉस संदर्भ नहीं है"
+msgid "No cross references for this verse"
+msgstr "इस पद के लिए कोई संदर्भ नहीं"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (अधिक मतों के साथ; सेटिंग्स देखें)।"
@@ -887,7 +899,7 @@ msgid "In the King James Version"
 msgstr "किंग जेम्स संस्करण में"
 
 msgid "Origin"
-msgstr "उत्पत्ति"
+msgstr "मूल"
 
 msgid "Every verse with %s"
 msgstr "प्रत्येक पद %s के साथ"

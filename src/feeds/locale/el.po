@@ -38,7 +38,7 @@ msgid "Looking for news…"
 msgstr "Ψάχνοντας για νέα…"
 
 msgid "Nothing new"
-msgstr "Τίποτα καινούργιο"
+msgstr "Τίποτα νέο"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "Αντιγράφηκε"
 
 msgid "Starred"
-msgstr "Με πρωταγωνιστή"
+msgstr "Με αστέρι"
 
 msgid "Star"
 msgstr "Αστέρι"
 
 msgid "Kept under Starred"
-msgstr "Διατηρήθηκε στην κατηγορία Αστέρι"
+msgstr "Διατηρείται στα αγαπημένα"
 
 msgid "No longer starred"
-msgstr "Δεν πρωταγωνιστεί πλέον"
+msgstr "Όχι πια στα αγαπημένα"
 
 msgid "Full text"
 msgstr "Πλήρες κείμενο"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "Σημειώστε το ως αναγνωσμένο"
 
 msgid "Nothing unread."
-msgstr "Δεν υπάρχουν μη αναγνωσμένα."
+msgstr "Τίποτα αδιάβαστο."
 
 msgid "Nothing here yet."
 msgstr "Δεν υπάρχει τίποτα εδώ ακόμα."
@@ -152,11 +152,11 @@ msgstr "Πατήστε για ενεργοποίηση ή απενεργοποί
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d σίτιση"
-msgstr[1] "%d τροφές"
+msgstr[0] "%d ροή"
+msgstr[1] "%d ροές"
 
 msgid "%d on"
-msgstr ""
+msgstr "%d ενεργές"
 
 msgid "Another feed…"
 msgstr "Άλλη μια τροφοδοσία…"
@@ -171,7 +171,7 @@ msgid "The list of feeds from another reader"
 msgstr "Η λίστα των τροφοδοσιών από άλλο αναγνώστη"
 
 msgid "Choose an OPML file"
-msgstr ""
+msgstr "Επιλέξτε αρχείο OPML"
 
 msgid "Add feeds"
 msgstr "Προσθέστε τροφές"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Η αναζήτηση ειδήσεων στο παρασκήνιο είναι τώρα ενεργοποιημένη."
 
 msgid "Show what the feed sends"
-msgstr "Εμφανίζει τι στέλνει η τροφοδοσία"
+msgstr "Εμφάνιση όσων στέλνει η ροή"
 
 msgid "Always load the whole article"
 msgstr "Πάντα να φορτώνετε ολόκληρο το άρθρο"
@@ -219,7 +219,7 @@ msgid "Look for news in the background"
 msgstr "Ψάξτε για νέα στο παρασκήνιο"
 
 msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
-msgstr ""
+msgstr "Όσο η συσκευή είναι ξύπνια και σε Wi-Fi. Καταναλώνει λίγη μπαταρία."
 
 msgid "How often"
 msgstr "Πόσο συχνά"
@@ -243,10 +243,10 @@ msgid "As an OPML file in Documents"
 msgstr "Ως αρχείο στα Έγγραφα"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Αποθηκεύτηκε ως Έγγραφα/Ροές"
+msgstr "Αποθηκεύτηκε ως Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Διαγραφή φορτωμένων εικόνων"
+msgstr "Διαγραφή εικόνων που φορτώθηκαν"
 
 msgid "Deleted"
 msgstr "Διαγράφηκε"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Δεν έχει φορτωθεί ακόμα"
 
 msgid "Last look: %s"
-msgstr "Τελευταία ματιά: %s"
+msgstr "Τελευταίος έλεγχος: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"
@@ -284,7 +284,7 @@ msgid "not a feed"
 msgstr "δεν είναι μια τροφή"
 
 msgid "the server answered %d"
-msgstr ""
+msgstr "ο διακομιστής απάντησε %d"
 
 msgid "the feed could not be read"
 msgstr "η τροφοδοσία δεν μπόρεσε να διαβαστεί"

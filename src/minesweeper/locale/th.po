@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "มือใหม่"
 
 msgid "Intermediate"
-msgstr "ระดับกลาง"
+msgstr "ปานกลาง"
 
 msgid "Expert"
 msgstr "ผู้เชี่ยวชาญ"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "กำหนดเอง"
 
 msgid "Cleared!"
-msgstr "คลี่คลาย!"
+msgstr "เคลียร์แล้ว!"
 
 msgid "Boom!"
-msgstr "บูม!"
+msgstr "ตูม!"
 
-msgid "Time %s s%s"
-msgstr "เวลา %s s%s"
+msgid "Time %s s"
+msgstr "เวลา %s s"
 
 msgid " · a new best time"
 msgstr " · ทำเวลาใหม่ที่เร็วที่สุด"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "นายเปิดเหมือง."
 
 msgid "Look"
-msgstr ""
+msgstr "ดูกระดาน"
 
 msgid "New game"
 msgstr "เกมใหม่"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  ดีที่สุด %s s"
 
 msgid "Flag: on"
-msgstr "ธง: เปิด"
+msgstr "ปักธง: เปิด"
 
 msgid "Flag: off"
-msgstr "แฟล็ก: ปิด"
+msgstr "ปักธง: ปิด"
 
 msgid "Level"
 msgstr "ระดับ"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s ระเบิด%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s ระเบิด"
 
 msgid " · best %s s"
 msgstr " · ดีที่สุด %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "คอลัมน์ แถว เหมือง ขุดเจาะ"
 
 msgid "Play"
-msgstr "เล่าเรื่อง"
+msgstr "เล่น"

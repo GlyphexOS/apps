@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "کاغذ"
 
 msgid "Pebbles"
-msgstr "سنگریزه ها"
+msgstr "سنگریزه"
 
 msgid "Ink"
 msgstr "جوهر"
@@ -18,7 +18,7 @@ msgid "Typewriter"
 msgstr "ماشین تایپ"
 
 msgid "Stamps"
-msgstr "تمبر"
+msgstr "مهرها"
 
 msgid "Plain"
 msgstr "ساده"
@@ -90,29 +90,29 @@ msgid "Puzzle of the day"
 msgstr "معمای روز"
 
 msgid "At ease"
-msgstr "راحت باش"
+msgstr "بی‌عجله"
 
 msgid "free"
-msgstr "آزاد"
+msgstr "رایگان"
 
 msgid "All found"
 msgstr "همه پيدا شدن"
 
 msgid "%d word, and %s more that were not in the crossword."
 msgid_plural "%d words, and %s more that were not in the crossword."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d واژه، و %s واژهٔ دیگر که در جدول نبود."
+msgstr[1] "%d واژه، و %s واژهٔ دیگر که در جدول نبود."
 
 msgid "Back"
 msgstr "بازگشت"
 
 msgid "Another one"
-msgstr "یه بار دیگه"
+msgstr "یکی دیگر"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d روز پیاپی"
+msgstr[1] "%d روز پیاپی"
 
 msgid "New look: %s (see Looks)"
 msgstr "ظاهر جدید: %s (نگاه کنید به ظاهر)"
@@ -124,7 +124,7 @@ msgid "Well done"
 msgstr "آفرین"
 
 msgid "Perfect"
-msgstr "عاليه"
+msgstr "عالی"
 
 msgid "%d points"
 msgstr "%d امتیاز"
@@ -133,13 +133,13 @@ msgid "%d in a row"
 msgstr "%d در یک ردیف"
 
 msgid "Already there"
-msgstr "از قبل اونجاست"
+msgstr "از پیش پیدا شده"
 
 msgid "Already in the jar"
 msgstr "از قبل توی شیشه بود"
 
 msgid "Bonus word!"
-msgstr "کلمه ي اضافي!"
+msgstr "واژهٔ اضافی!"
 
 msgid "The jar is full: 10 coins"
 msgstr "شیشه پر است: ۱۰ سکه"
@@ -151,13 +151,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "این کار %d سکه هزینه دارد. کلمات با ارزش را در شیشه بریزید."
 
 msgid "Mix"
-msgstr "مخلوط"
+msgstr "به هم زدن"
 
 msgid "Letter"
-msgstr "نامه"
+msgstr "حرف"
 
 msgid "Letter · 10"
-msgstr "نامه · ۱۰"
+msgstr "حرف · ۱۰"
 
 msgid "Word"
 msgstr "واژه"
@@ -169,53 +169,53 @@ msgid "Jar %d / 5"
 msgstr "%d / 5"
 
 msgid "Bonus words"
-msgstr "کلمات اضافی"
+msgstr "واژه‌های اضافی"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "هنوز هیچ‌کدام: کلماتی که واقعی هستند اما در کلمات متقاطع نیستند."
 
 msgid "%d of %d found here. Five of them fill the jar: 10 coins."
-msgstr ""
+msgstr "اینجا %d از %d پیدا شد. پنج تا از آن‌ها شیشه را پر می‌کند: ۱۰ سکه."
 
 msgid "OK"
 msgstr "باشه"
 
 msgid "Word Trail"
-msgstr "ردپای کلمه"
+msgstr "رد واژه‌ها"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "برای ساختن یک کلمه، خطی را از میان حروف بکشید. همچنین می‌توانید آن‌ها را یک به یک تایپ کنید؛ آخرین را دو بار تایپ کنید تا کار را تمام کنید."
 
 msgid "Tiles"
-msgstr "کاشی"
+msgstr "کاشی‌ها"
 
 msgid "Ring"
 msgstr "حلقه"
 
 msgid "Backdrop"
-msgstr "پس زمینه"
+msgstr "پس‌زمینه"
 
 msgid "Opens with %d star"
 msgid_plural "Opens with %d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "با %d ستاره باز می‌شود"
+msgstr[1] "با %d ستاره باز می‌شود"
 
 msgid "Looks"
-msgstr "نگاه کن"
+msgstr "ظاهرها"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "شما %d ستاره دارید"
+msgstr[1] "شما %d ستاره دارید"
 
 msgid "Letters"
-msgstr "نامه ها"
+msgstr "حروف"
 
 msgid "Words"
 msgstr "کلمات"
 
 msgid "Kind of words"
-msgstr "يه نوع کلمات"
+msgstr "نوع واژه‌ها"
 
 msgid "Everyday words"
 msgstr "کلمات روزمره"
@@ -258,23 +258,23 @@ msgstr "کلمات داخل"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d حرف"
+msgstr[1] "%d حرف"
 
 msgid "%d word"
 msgid_plural "%d words"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d واژه"
+msgstr[1] "%d واژه"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تمام. %d روز پیاپی"
+msgstr[1] "تمام. %d روز پیاپی"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ادامه دهید: %d روز پیاپی"
+msgstr[1] "ادامه دهید: %d روز پیاپی"
 
 msgid "The same for everyone"
 msgstr "برای همه یکسان است"
@@ -287,10 +287,10 @@ msgstr "مخلوط خودتان، نکات رایگان است"
 
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ستاره"
+msgstr[1] "%d ستاره"
 
 msgid "%d coin"
 msgid_plural "%d coins"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d سکه"
+msgstr[1] "%d سکه"

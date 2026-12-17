@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "לא ניתן היה ליצור את המטרה שלך על Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "אין \"Hardcover client id.txt\" בתיקיית הבית שלך."
+msgstr "אין \"Hardcover client id.txt\" בתיקייה שלך."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "הקלידו את מזהה הלקוח של יישומי העטיפה הקשה שלכם."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "אפליקציית Hardcover שלך לא מאפשרת לך להתחבר עם קוד. ערוך אותו ב-hardcover.app/account/developer-apps והפעל את \"הענקת אישור התקן\"."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "לתוכנית Hardcover שלך חסרות הרשאות. ערוך אותו ב-hardcover %s."
+msgstr "לאפליקציית Hardcover שלך חסרות הרשאות. ערכו אותה ב-hardcover.app/account/developer-apps וסמנו: %s."
 
 msgid "no answer"
 msgstr "אין תשובה"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "הקלידו קודם את מזהה הלקוח של יישום העטיפה הקשיחה שלכם."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "אין \"Hardcover token.txt\" בתיקיית הבית שלך."
+msgstr "אין \"Hardcover token.txt\" בתיקייה שלך."
 
 msgid "Type the token."
 msgstr "הקלידו את התג."
@@ -69,7 +69,7 @@ msgid "Want to read"
 msgstr "רוצה לקרוא"
 
 msgid "Currently reading"
-msgstr "אני קורא כעת"
+msgstr "בקריאה עכשיו"
 
 msgid "Read"
 msgstr "לקרוא"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "בשיחה"
 
 msgid "Did not finish"
-msgstr "לא סיימתי"
+msgstr "לא הסתיים"
 
 msgid "Ignored"
-msgstr "התעלמתי"
+msgstr "בהתעלמות"
 
 msgid "no results"
 msgstr "אין תוצאות"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "הקלידו את התג כאן, או שמור אותו כ-\"Hardcover token.txt\" בתיקיית הבית של הקורא הזה (על ידי USB או FTP) וקרא אותו מהקובץ. הקובץ נמחק ברגע שהטוקון עובד."
 
 msgid "Type the token"
-msgstr "הקלידו את התג"
+msgstr "הקלדת האסימון"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "קרא “Hardcover token"
+msgstr "קריאת \"Hardcover token.txt\""
 
 msgid "Back"
 msgstr "חזרה"
 
 msgid "Hardcover"
-msgstr "כריכה קשה"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "עקוב אחר מה שאתה קורא, דירוג וביקורת ספרים, להמשיך לקרוא יעדים. בזמן שאתה קורא על קובו, ההתקדמות שלך הולכת לכריכה הקשה מעצמה."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "הזן את מזהה הלקוח"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "לקרוא “הלקוח id"
+msgstr "קריאת \"Hardcover client id.txt\""
 
 msgid "Sign in with a code"
 msgstr "כנס עם קוד"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "שינוי"
 
 msgid "Use a personal token instead"
-msgstr "במקום זאת"
+msgstr "להשתמש באסימון אישי במקום זאת"
 
 msgid "Signed in as %s"
 msgstr "נכנסת כ-%s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "הרשמה נדחתה על כריכה קשה."
 
 msgid "Sign-in failed: %s"
-msgstr "כניסתו למערכת נכשלה: %s"
+msgstr "ההתחברות נכשלה: %s"
 
 msgid "Signed in"
 msgstr "רשמתי את עצמי"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "זיהוי הלקוח של היישום Hardcover שלך"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "מ hardcover"
+msgstr "מתוך hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "שמירה"
@@ -231,7 +231,7 @@ msgid "Paste or type the whole token"
 msgstr "הדבק או הקליד את כל התג"
 
 msgid "Sign in"
-msgstr "כניסה"
+msgstr "התחברות"
 
 msgid "Reading"
 msgstr "קריאה"
@@ -254,8 +254,8 @@ msgstr "התחבר ל-Wi-Fi כדי לראות את הספרים שלך."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "עדיין אין שום דבר על המדף הזה. מצא ספרים בחיפוש, או התחיל לקרוא אחד בקובו הזה."
 
-msgid "%s pages%s"
-msgstr "%s עמודים%s"
+msgid "%s pages"
+msgstr "%s עמודים"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹ עמוד %d מתוך %d ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "החיפוש נכשל: %s"
 
 msgid "Searching Hardcover…"
-msgstr "מחפש כריכה קשה…"
+msgstr "מחפש ב-Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "מצא כל ספר בכריכה קשה, ואז הגדירו את מעמדו, דירגו אותו או הוספתם לרשימה."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "ספר %s"
 msgstr[1] "%s ספרים"
 
-msgid "%s pages"
-msgstr "%s עמודים"
-
 msgid "%s readers"
 msgstr "%s קוראים"
 
 msgid "Search Hardcover"
-msgstr "כריכה קשה"
+msgstr "חיפוש ב-Hardcover"
 
 msgid "Everyone"
 msgstr "כולם"
@@ -371,7 +368,7 @@ msgid "this book"
 msgstr "הספר הזה"
 
 msgid "Your thoughts…"
-msgstr "המחשבות שלך… הן לא נכונות…"
+msgstr "המחשבות שלך…"
 
 msgid "Who can see it?"
 msgstr "מי יכול לראות את זה?"
@@ -389,7 +386,7 @@ msgid "The line you want to remember"
 msgstr "השורה שאתה רוצה לזכור"
 
 msgid "Quote saved"
-msgstr "ציטוט נשמר"
+msgstr "הציטוט נשמר"
 
 msgid "Could not load the journal"
 msgstr "לא ניתן היה לטעון את היומן"
@@ -416,10 +413,10 @@ msgid "What did you think?"
 msgstr "מה חשבתם?"
 
 msgid "Publish"
-msgstr "פרסם"
+msgstr "פרסום"
 
 msgid "Spoilers?"
-msgstr "ספוילרים?"
+msgstr "יש ספוילרים?"
 
 msgid "Does your review reveal the plot?"
 msgstr "האם הביקורת שלך מגלה את העלילה?"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "הרשימה הזו ריקה."
 
 msgid "Refreshing…"
-msgstr "מרענן… מרגיע…"
+msgstr "מרענן…"
 
 msgid "You"
 msgstr "את/ה"
@@ -485,7 +482,7 @@ msgid "Last sync %s"
 msgstr "הסנכרון האחרון היה %s"
 
 msgid "Not synced yet"
-msgstr "עדיין לא סנכרון"
+msgstr "עדיין לא סונכרן"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -544,10 +541,10 @@ msgid " · %s pages"
 msgstr " · %s עמודים"
 
 msgid "Linked"
-msgstr "מקושרים"
+msgstr "קושר"
 
 msgid "Search Hardcover…"
-msgstr "כריכה קשה…"
+msgstr "חיפוש ב-Hardcover…"
 
 msgid "Search for %s"
 msgstr "חפש %s"
@@ -562,7 +559,7 @@ msgid "Which book is “%s”?"
 msgstr "איזה ספר הוא \"%s\"?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "סונכרן"
 
 msgid "Requests"
 msgstr "בקשות"
@@ -583,7 +580,7 @@ msgid "This reader stops syncing. Your data on Hardcover stays."
 msgstr "הקריאה הזו מפסיקת לסנכרן. הנתונים שלך ב- Hardcover נשארים."
 
 msgid "Sign out"
-msgstr "יציאה"
+msgstr "יציאה מהחשבון"
 
 msgid "not sent: %s"
 msgstr "לא נשלח: %s"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "כבר מתבצעת הסנכרון"
 
 msgid "waiting for Wi-Fi"
-msgstr "מחכה ל-Wi-Fi"
+msgstr "ממתין ל-Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "שומרת בקשות למאוחר יותר החודש"

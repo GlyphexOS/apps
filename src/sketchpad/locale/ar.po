@@ -11,11 +11,8 @@ msgstr "لم يكن بالإمكان حفظ: %s"
 msgid "Saved “%s”"
 msgstr "تم حفظ “%s”"
 
-msgid "Sketch %04d-%02d-%02d %02d.%02d"
-msgstr ""
-
 msgid "Sketch"
-msgstr "رسم تخطيطي"
+msgstr "رسم أولي"
 
 msgid "Name this sketch"
 msgstr "اسمي هذا الرسم"
@@ -33,13 +30,13 @@ msgid "Save your changes?"
 msgstr "هل تريد حفظ التغييرات التي أدخلتها؟"
 
 msgid "“%s” was changed."
-msgstr "تم تغيير “%s."
+msgstr "تم تغيير “%s”."
 
 msgid "This sketch has not been saved."
 msgstr "لم يتم حفظ هذا الرسم البياني."
 
 msgid "Discard"
-msgstr "يرمى"
+msgstr "تجاهل"
 
 msgid "Cancel"
 msgstr "إلغاء"

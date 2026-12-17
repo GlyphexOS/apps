@@ -27,10 +27,10 @@ msgid "Paused"
 msgstr "In pausa"
 
 msgid "Dropped"
-msgstr "Cade"
+msgstr "Abbandonato"
 
 msgid "Rereading"
-msgstr "Rileggo"
+msgstr "In rilettura"
 
 msgid "Not signed in"
 msgstr "Non hai effettuato l'accesso"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s non è stato trovato su AniList: sceglilo sotto La tua serie"
 
 msgid "Action"
-msgstr ""
+msgstr "Azione"
 
 msgid "Adventure"
 msgstr "Avventura"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Commedia"
 
 msgid "Drama"
 msgstr "Dramma"
@@ -74,43 +74,43 @@ msgid "Fantasy"
 msgstr "Fantasia"
 
 msgid "Horror"
-msgstr ""
+msgstr "Horror"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Musica"
 
 msgid "Mystery"
-msgstr "Mistero"
+msgstr "Giallo"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psicologico"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romantico"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Fantascienza"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Vita quotidiana"
 
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Soprannaturale"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Thriller"
 
 msgid "Syncing…"
-msgstr ""
+msgstr "Sincronizzazione…"
 
 msgid "Everything is up to date"
 msgstr "Tutto è aggiornato"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Romanzo"
 
 msgid "One-shot"
-msgstr "Un colpo solo"
+msgstr "Storia breve"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -155,7 +155,7 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Saving…"
-msgstr "Salvataggio in corso…"
+msgstr "Salvataggio…"
 
 msgid "Saved"
 msgstr "Salvato"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Nessun punteggio"
 
 msgid "Times reread"
-msgstr "Rileggere il Times"
+msgstr "Riletture"
 
 msgid "Notes"
 msgstr "Note"
@@ -212,7 +212,7 @@ msgid "Remove"
 msgstr "Rimuovi"
 
 msgid "Removed"
-msgstr "Rimuovendo"
+msgstr "Rimosso"
 
 msgid "Adaptation"
 msgstr "Adattamento"
@@ -221,16 +221,16 @@ msgid "Prequel"
 msgstr "Prequel"
 
 msgid "Sequel"
-msgstr "Sequel"
+msgstr "Seguito"
 
 msgid "Side story"
-msgstr "Una storia secondaria"
+msgstr "Storia secondaria"
 
 msgid "Spin-off"
 msgstr "Spin-off"
 
 msgid "Alternative"
-msgstr "Alternative"
+msgstr "Versione alternativa"
 
 msgid "Main story"
 msgstr "Storia principale"
@@ -239,7 +239,7 @@ msgid "Same characters"
 msgstr "Stessi personaggi"
 
 msgid "Source"
-msgstr "Fonte"
+msgstr "Opera originale"
 
 msgid "Related"
 msgstr "Correlati"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "Sommario"
 
 msgid "Compilation"
-msgstr "Compilazione"
+msgstr "Raccolta"
 
 msgid "Contains"
 msgstr "Contiene"
@@ -257,16 +257,16 @@ msgid "Finished"
 msgstr "Finito"
 
 msgid "Still coming out"
-msgstr "Ancora in arrivo"
+msgstr "Ancora in corso"
 
 msgid "Not out yet"
-msgstr "Non ancora"
+msgstr "Non ancora uscito"
 
 msgid "Cancelled"
 msgstr "Annullato"
 
 msgid "On hiatus"
-msgstr "C'è una pausa"
+msgstr "In pausa"
 
 msgid "Length"
 msgstr "Lunghezza"
@@ -282,7 +282,7 @@ msgstr[0] "%d capitolo"
 msgstr[1] "%d capitoli"
 
 msgid "By"
-msgstr "By"
+msgstr "Di"
 
 msgid "Genres"
 msgstr "Generi"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Accedi come %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s è copiato. Con KDE Connect è anche sul telefono o sul computer."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "L'accesso ad AniList avviene su un telefono o computer; solo il token che ti dà viene sul lettore."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  Una volta: aprire anilist.co/settings/developer e creare un nuovo client. Qualsiasi nome; come indirizzo di reindirizzamento scrivi https://anilist.co/api/v2/oauth/pin. Mostra un ID, un numero breve: digitalo qui sotto."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Sul telefono o computer apri:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Approva e copia il lungo token. Portalo qui: copialo mentre KDE Connect è collegato (poi Incolla), oppure salvalo come file di testo nella cartella Documents con FTP o USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Il token viene conservato solo su questo lettore ed è valido per un anno."
@@ -404,11 +407,32 @@ msgstr "Account"
 msgid "Looking at the public lists of %s"
 msgstr "Controllo delle liste pubbliche di %s"
 
+msgid "The sign-in address"
+msgstr "L'indirizzo di accesso"
+
 msgid "Type the client ID"
 msgstr "Digitare l'ID del client"
 
 msgid "Client ID"
 msgstr "ID cliente"
+
+msgid "Copy the sign-in address"
+msgstr "Copia l'indirizzo di accesso"
+
+msgid "The client ID comes first"
+msgstr "Prima l'ID client"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "L'indirizzo di accesso contiene il tuo ID client. Crea il client nella pagina per sviluppatori di AniList, poi scrivi qui il suo ID."
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Copy that page's address"
+msgstr "Copia l'indirizzo di quella pagina"
+
+msgid "The address"
+msgstr "L'indirizzo"
 
 msgid "Paste the token"
 msgstr "Incolla il token"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Nativo"
+msgstr "Lingua originale"
 
 msgid "not signed in"
 msgstr "non hai effettuato l'accesso"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Impostazioni"
 
 msgid "Trending now"
-msgstr "Di tendenza ora"
+msgstr "Di tendenza"
 
 msgid "Most popular"
 msgstr "Più popolare"
 
 msgid "Top rated"
-msgstr "Top rated"
+msgstr "I più votati"
 
 msgid "New this year"
 msgstr "Novità di quest'anno"
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s sincronizzato"
 
 msgid "only looking"
-msgstr "solo guardando"
+msgstr "solo consultazione"

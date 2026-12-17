@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "मक्का"
 
 msgid "Madina"
-msgstr ""
+msgstr "मदीना"
 
 msgid "Fajr"
-msgstr "आग"
+msgstr "फ़ज्र"
 
 msgid "Sunrise"
 msgstr "सूर्योदय"
@@ -24,13 +24,13 @@ msgid "Asr"
 msgstr "ए"
 
 msgid "Maghrib"
-msgstr "मग़रिब"
+msgstr "मग़रिब"
 
 msgid "Isha"
 msgstr "इशा"
 
 msgid "Prayer time"
-msgstr "प्रार्थना का समय है"
+msgstr "नमाज़ का समय"
 
 msgid "Where are you?"
 msgstr "आप कहाँ हैं?"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "विधि"
 
 msgid "Fajr %s°"
-msgstr "आग %s°"
+msgstr "फ़ज्र %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "मग़रिब के बाद %d मिनट हो गया है"
 
 msgid "Isha %s°"
-msgstr "यह %s° था"
+msgstr "इशा %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "फज्र और इशा कैसे काम करते हैं"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "शफी, मालकी, हनबल, शाफी, मालकी, हानबाली"
 
 msgid "Adjust by minutes"
-msgstr "मिनटों में समायोजित करें"
+msgstr "मिनटों में बदलें"
 
 msgid "To match your mosque"
 msgstr "अपनी मस्जिद के साथ मेल खाएं"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "समायोजित करें"
 
 msgid "The month began"
-msgstr "महीने की शुरुआत हुई"
+msgstr "महीना शुरू हुआ"
 
 msgid "2 days later"
 msgstr "2दिन बाद"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "एक बार"
 
 msgid "Morning adhkar"
-msgstr "नमस्कार अद्धकर"
+msgstr "सुबह के अज़कार"
 
 msgid "Evening adhkar"
-msgstr "शाम को आध्यात्म"
+msgstr "शाम के अज़कार"
 
 msgid "Duas of the Quran"
 msgstr "क़ुरआन की दुआएँ"
@@ -218,7 +218,7 @@ msgid "Al-Kahf 10, 2:255, or words"
 msgstr "अल-ख़ाहफ़ 10, 2:255 या शब्द"
 
 msgid "Searching…"
-msgstr "खोज रहे हैं…"
+msgstr "खोज जारी है…"
 
 msgid "Nothing found. Load a translation to search in your language."
 msgstr "कुछ नहीं मिला। अपनी भाषा में खोजने के लिए एक अनुवाद लोड करें।"
@@ -233,7 +233,7 @@ msgid "Hold a verse while reading to bookmark it or write a note."
 msgstr "इसे पसंदीदा बनाने या एक नोट लिखने के लिए पढ़ते समय एक आयत को पकड़े रखें।"
 
 msgid "Finish the Quran in…"
-msgstr ""
+msgstr "क़ुरान इतने समय में पूरा करें…"
 
 msgid "30 days"
 msgstr "30 दिन"
@@ -305,7 +305,7 @@ msgid "They are loaded again when you open them"
 msgstr "जब आप उन्हें खोलते हैं तो वे फिर से लोड हो जाते हैं"
 
 msgid "Delete them?"
-msgstr "उन्हें मिटाएं?"
+msgstr "इन्हें हटाएँ?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "अनुवाद, पसंदीदा और नोट्स बने रहते हैं।"
@@ -314,7 +314,7 @@ msgid "Delete"
 msgstr "हटाएँ"
 
 msgid "Deleted"
-msgstr "हटाया गया"
+msgstr "मिटाया गया"
 
 msgid "About"
 msgstr "परिचय"
@@ -347,7 +347,7 @@ msgid "VERSE OF THE DAY"
 msgstr "आज का पद"
 
 msgid "Surahs"
-msgstr "सूरा"
+msgstr "सूरह"
 
 msgid "Plan"
 msgstr "योजना"
@@ -356,10 +356,10 @@ msgid "Bookmarks"
 msgstr "बुकमार्क"
 
 msgid "Duas"
-msgstr "दो"
+msgstr "दुआएँ"
 
 msgid "Adhkar"
-msgstr "अध्कर"
+msgstr "अज़कार"
 
 msgid "Hijri calendar"
 msgstr "हिजरी कैलेंडर"
@@ -368,7 +368,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "%s में प्रकट हुआ  ·  %d पद"
 
 msgid "prostration"
-msgstr "प्रस्थान"
+msgstr "सजदा"
 
 msgid "Explained together with verse %d"
 msgstr "%d पद के साथ समझाया गया है"
@@ -403,11 +403,19 @@ msgstr "नोट जोड़ें"
 msgid "Every translation"
 msgstr "हर अनुवाद"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d अनुवाद"
+msgstr[1] "%d अनुवाद"
+
 msgid "academic, by a non-Muslim"
 msgstr "एक गैर-मुस्लिम द्वारा, अकादमिक"
 
 msgid "get"
-msgstr "get"
+msgstr "लाएँ"
+
+msgid "Connect to Wi-Fi first"
+msgstr "पहले वाई-फाई से कनेक्ट करें"
 
 msgid "Loading %s…"
 msgstr "%s लोड किया जा रहा है…"
@@ -418,17 +426,29 @@ msgstr "%s तैयार है"
 msgid "Remove %s"
 msgstr "%s को हटा दें"
 
-msgid "Another language…"
-msgstr "एक और भाषा… …एक और भाषा…"
+msgid "On this reader"
+msgstr "इस रीडर पर"
 
-msgid "Get a translation…"
-msgstr "एक अनुवाद प्राप्त करें…"
+msgid "Transliteration"
+msgstr "लिप्यंतरण"
 
-msgid "290 translations in 97 languages"
-msgstr "97 भाषाओं में 290 अनुवाद"
+msgid "To download: %s"
+msgstr "डाउनलोड के लिए: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "अरबी पाठ रोमन अक्षरों में, साथ पढ़ने के लिए"
+
+msgid "Arabic only"
+msgstr "केवल अरबी"
+
+msgid "Which translation?"
+msgstr "कौन सा अनुवाद?"
 
 msgid "Translations"
 msgstr "अनुवाद"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "यह हर आयत के नीचे दिखता है और रीडर पर रहता है"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "प्रत्येक पद के नीचे तीन तक; इसे हटाने के लिए एक दबाएं"
@@ -454,15 +474,6 @@ msgstr "अनुवाद और अनुकरण"
 msgid "none"
 msgstr "कोई नहीं"
 
-msgid "Choose a translation?"
-msgstr "अनुवाद चुनें?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "अरबी पाठ रीडर पर है। 97 भाषाओं में अनुवाद वाई-फाई के जरिए लोड किए जा सकते हैं और यहाँ रह सकते हैं।"
-
-msgid "Choose"
-msgstr "चुनें"
-
 msgid "This is the beginning"
 msgstr "यह तो शुरुआत है"
 
@@ -476,16 +487,16 @@ msgid "Show all"
 msgstr "सब दिखाएँ"
 
 msgid "Memorise"
-msgstr "याद रखो"
+msgstr "याद करें"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "पढ़िए, फिर उसे जाँचने के लिए एक आयत पर टैप करें।"
 
 msgid "Marked"
-msgstr "मार्क किया गया"
+msgstr "चिह्नित"
 
 msgid "Mark"
-msgstr "मार्क"
+msgstr "चिह्न लगाएँ"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -493,7 +504,7 @@ msgstr[0] "%d पद"
 msgstr[1] "%d पद"
 
 msgid "Juz %d"
-msgstr "%d"
+msgstr "जुज़ %d"
 
 msgid "Page %d"
 msgstr "पृष्ठ %d"
@@ -514,7 +525,7 @@ msgid "There are 604 pages."
 msgstr "इसमें 604 पृष्ठ हैं।"
 
 msgid "No longer memorised"
-msgstr "अब याद नहीं किया जाता है"
+msgstr "अब कंठस्थ नहीं"
 
 msgid "I know it by heart"
 msgstr "मुझे यह याद है"
@@ -535,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "रबी अल-थानी"
 
 msgid "Jumada al-Ula"
-msgstr "अल्लाह के नाम पर"
+msgstr "जुमादा अल-ऊला"
 
 msgid "Jumada al-Akhirah"
 msgstr "जुमा अल-अख़िरत"

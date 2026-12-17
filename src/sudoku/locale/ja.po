@@ -25,10 +25,10 @@ msgid "  ·  best %s"
 msgstr "  ·  最高の %s"
 
 msgid "Solved!"
-msgstr "解決した！"
+msgstr "解けました!"
 
-msgid "Time %s%s%s"
-msgstr ""
+msgid "Time %s"
+msgstr "時間 %s"
 
 msgid " with %s hints"
 msgstr " %s のヒントで"
@@ -41,19 +41,19 @@ msgstr ""
 "新記録。"
 
 msgid "Look"
-msgstr "見て"
+msgstr "盤を見る"
 
 msgid "New puzzle"
-msgstr "新しいパズルです"
+msgstr "新しい問題"
 
 msgid "Notes: on"
-msgstr "注：オン"
+msgstr "メモ: オン"
 
 msgid "Notes: off"
-msgstr "注：オフ"
+msgstr "メモ: オフ"
 
 msgid "Erase"
-msgstr "消せ"
+msgstr "消す"
 
 msgid "Undo"
 msgstr "元に戻す"
@@ -74,10 +74,10 @@ msgid "Mistakes: hidden"
 msgstr "誤り：隠し"
 
 msgid "Tap to change"
-msgstr "変更するにはタップしてください"
+msgstr "タップで変更"
 
 msgid "Check the board"
-msgstr "板を確認してくれ"
+msgstr "盤面をチェック"
 
 msgid "No mistakes so far"
 msgstr "これまでミスはなかった"

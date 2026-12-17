@@ -14,8 +14,8 @@ msgstr "Хочет сопрячь с этим считывателем"
 msgid "Waiting: accept the request on the computer"
 msgstr "Ожидание: принять запрос на компьютере"
 
-msgid "Paired · connected%s"
-msgstr "Парный · подключено%s"
+msgid "Paired · connected"
+msgstr "Парный · подключено"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Спарировано · сейчас недоступно (та же сеть Wi-Fi? KDE Connect работает?"
@@ -41,14 +41,14 @@ msgstr "неизвестная ошибка"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi отключен или не подключен: компьютеры могут найти считыватель только в Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Видимо как «%s» в KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Видимо как «%s» в KDE Connect"
 
 msgid "Rename"
 msgstr "Переименовать"
 
 msgid "Search again"
-msgstr "Поиск снова"
+msgstr "Искать снова"
 
 msgid "Clipboard…"
 msgstr "Буфер обмена…"
@@ -69,7 +69,7 @@ msgid "Accept"
 msgstr "Принять"
 
 msgid "Decline"
-msgstr "Снижение"
+msgstr "Отклонить"
 
 msgid "Send file"
 msgstr "Отправить файл"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Ещё"
 
 msgid "Pair"
-msgstr "Пара"
+msgstr "Связать"
 
 msgid "Files"
 msgstr "Файлы"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "от %s"
 
 msgid "to %s"
-msgstr "к %s"
+msgstr "на %s"
 
 msgid "failed: %s"
-msgstr "не удалось: %s"
+msgstr "ошибка: %s"
 
 msgid "Pair with %s?"
 msgstr "Спарить с %s?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Что вы скопировали в последний раз на считывающем устройстве"
 
 msgid "Sent"
-msgstr "Сент"
+msgstr "Отправлено"
 
 msgid "Ping"
-msgstr "Пинг"
+msgstr "Подать сигнал"
 
 msgid "A notification on the computer"
 msgstr "Уведомление на компьютере"
 
 msgid "Pinged"
-msgstr "Пинг"
+msgstr "Сигнал отправлен"
 
 msgid "Unpair"
-msgstr "Разделение"
+msgstr "Разорвать связь"
 
 msgid "Forget this computer"
 msgstr "Забудьте об этом компьютере"
 
 msgid "Unpair %s?"
-msgstr "Разъединить %s?"
+msgstr "Разорвать связь с %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Он больше не может ничего отправлять, пока вы снова не соединитесь."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Скопировано"
 
 msgid "Paired"
-msgstr "В паре"
+msgstr "Связано"
 
 msgid "Accept the request on the computer"
 msgstr "Принять запрос на компьютере"

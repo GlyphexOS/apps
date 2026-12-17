@@ -14,8 +14,8 @@ msgstr "保存しました"
 msgid "New text"
 msgstr "新しいテキスト"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "%d–%d行 / %d行"
 
 msgid " · CRLF"
 msgstr " クリフ・ロス"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "下に行を挿入します"
 
 msgid "Duplicate line"
-msgstr "行が重複しています"
+msgstr "行を複製"
 
 msgid "Delete line"
 msgstr "行を削除します"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "“%s”が見つかりません"
 
 msgid "Find"
-msgstr "探す"
+msgstr "検索"
 
 msgid "Save as"
 msgstr "名前を付けて保存"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "変更を %s に保存しますか？"
 
 msgid "Your changes are lost otherwise."
-msgstr "変更は失われます。"
+msgstr "保存しないと変更は失われます。"
 
 msgid "Don't save"
-msgstr "貯めないで"
+msgstr "保存しない"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "移動"
 
 msgid "Find next"
-msgstr "次を探す"
+msgstr "次を検索"
 
 msgid "Don't wrap long lines"
 msgstr "長い線を巻き込むな"
 
 msgid "Wrap long lines"
-msgstr "長い線を巻き上げる"
+msgstr "長い行を折り返す"
 
 msgid "Proportional font"
 msgstr "比例フォント"

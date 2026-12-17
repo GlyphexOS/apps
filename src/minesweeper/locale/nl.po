@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Aangepast"
 
 msgid "Cleared!"
-msgstr "- Klaar!"
+msgstr "Geruimd!"
 
 msgid "Boom!"
 msgstr "Boem!"
 
-msgid "Time %s s%s"
-msgstr "Tijd %s s%s"
+msgid "Time %s s"
+msgstr "Tijd %s s"
 
 msgid " · a new best time"
 msgstr " · een nieuwe beste tijd"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Je hebt een mijn geopend."
 
 msgid "Look"
-msgstr "Kijk"
+msgstr "Bekijken"
 
 msgid "New game"
 msgstr "Nieuw spel"
@@ -53,8 +53,8 @@ msgstr "Vlag: uit"
 msgid "Level"
 msgstr "Niveau"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s mijnen%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s mijnen"
 
 msgid " · best %s s"
 msgstr " · beste %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "Kolommen, rijen, mijnen"
 
 msgid "Play"
-msgstr "Speel"
+msgstr "Spelen"

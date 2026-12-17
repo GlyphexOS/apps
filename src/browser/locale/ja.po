@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "ページアドレスをコピー"
 
 msgid "Address copied"
-msgstr "住所をコピーしました"
+msgstr "アドレスをコピーしました"
 
 msgid "Remove bookmark"
 msgstr "ブックマークを削除します"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "リーダービューを終了します"
 
 msgid "Reader view"
-msgstr "読者ビュー"
+msgstr "リーダー表示"
 
 msgid "Full page (styles, pictures)"
 msgstr "全ページ（スタイル、画像）"
@@ -120,7 +120,7 @@ msgstr ""
 "入力したアドレスが正しいかどうか確認してください。"
 
 msgid "Stopped"
-msgstr "止まった"
+msgstr "停止しました"
 
 msgid "Loading was stopped."
 msgstr "ローディングが停止しました。"
@@ -129,7 +129,7 @@ msgid "This page could not be loaded"
 msgstr "このページを読み込めませんでした"
 
 msgid "Try again"
-msgstr "もう一度"
+msgstr "もう一度試す"
 
 msgid "Continue anyway (not secure)"
 msgstr "とにかく続ける（セキュリティはありません）"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"%sに保存されます。"
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "消去"
 
 msgid "Clear history?"
-msgstr "歴史は明確か？"
+msgstr "履歴を消去しますか?"
 
 msgid "Every visited page is forgotten."
 msgstr "訪れたページはすべて忘れられ."
@@ -298,7 +302,7 @@ msgid "Large"
 msgstr "大"
 
 msgid "Larger"
-msgstr "大きくして"
+msgstr "さらに大きく"
 
 msgid "Largest"
 msgstr "最大"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "単語またはフレーズ"
 
 msgid "Find"
-msgstr "探す"
+msgstr "検索"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "“%s”が見つかりました。 次の場合は検索を再度使用してください。"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "オフ"
 
 msgid "The site's"
-msgstr "サイトの"
+msgstr "サイトの書体"
 
 msgid "Always sans-serif"
 msgstr "常にサンセリフ"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "フォント"
 
 msgid "Identify as"
-msgstr "身元確認"
+msgstr "名乗り方"
 
 msgid "Clear cookies"
 msgstr "クッキーをクリア"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s stored · サイトからログアウトします"
 
 msgid "Clear cookies?"
-msgstr "クッキーをクリアしますか？"
+msgstr "Cookieを消去しますか?"
 
 msgid "You will be logged out of every site."
 msgstr "あなたはすべてのサイトからログアウトされます。"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "クッキーをクリアしました"
 
 msgid "Clear history"
-msgstr "歴史を明らかにしろ"
+msgstr "履歴を消去"
 
 msgid "History cleared"
 msgstr "履歴をクリアしました"
@@ -434,6 +438,9 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
+"GlyphexOS独自のウェブエンジン: HTML、CSS(flexbox、メディアクエリ、変数を含む)、画像(JPEG、PNG、GIF)、安全な接続(TLS 1.2)、Cookie、フォーム、広告ブロック、リーダー表示。\n"
+"\n"
+"JavaScript(QuickJS: 最新のJavaScript、DOM、fetch、WebSocket、canvas、ストレージ)が動くので、ほとんどのサイトやブラウザー確認に対応します。WebGL、動画、音声はなく、E Inkでのページの描き直しは1秒に2回までです。速く静かに読みたいときは、この設定でJavaScriptをオフにしてください。"
 
 msgid "Browser settings"
 msgstr "ブラウザの設定"
@@ -533,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "%sつのアドブロック"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sプライベート"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -557,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "デスクトップ全体のページ（小文字）"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "正直に(GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "サイトによってはより単純なページを送る場合もある"

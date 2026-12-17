@@ -12,7 +12,7 @@ msgid "Cannot show this picture: %s"
 msgstr "این تصویر را نمی‌توان نمایش داد: %s"
 
 msgid "%d of %d"
-msgstr ""
+msgstr "%d از %d"
 
 msgid "Zoom 2×"
 msgstr "بزرگنمایی ۲×"
@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "زوم ۴x"
 
 msgid "Fit"
-msgstr "خوبه"
+msgstr "اندازهٔ صفحه"
 
 msgid "Rotate"
-msgstr "بچرخيد"
+msgstr "چرخاندن"
 
 msgid "Details"
 msgstr "جزئیات"
@@ -64,8 +64,10 @@ msgstr "عکس از کارت SD حذف می‌شود."
 msgid "Could not delete"
 msgstr "حذف نشد"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s تصویر"
+msgstr[1] "%s تصویر"
 
 msgid "All pictures"
 msgstr "همه عکس ها"
@@ -75,6 +77,3 @@ msgstr "گالری"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "هنوز عکسی نیست. تصاویر را در پوشه Pictures قرار دهید (با یک کامپیوتر، FTP یا دانلودهای مرورگر) و آنها اینجا ظاهر می‌شوند."
-
-msgid "%s picture%s"
-msgstr "%s تصویر%s"

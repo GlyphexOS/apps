@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "tidak dapat menghapus %s"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "tidak ada: %s"
 
 msgid "folders nested too deeply"
 msgstr "folder bersarang terlalu dalam"
@@ -47,8 +47,9 @@ msgstr "%s disalin: buka folder dan ketuk Tepek"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s untuk dipindah: buka folder dan ketuk Tepek"
 
-msgid "Delete %s item%s?"
-msgstr "Hapus %s item%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Hapus %s item?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Mereka dihapus dari kartu SD. Ini tidak dapat dibatalkan."
@@ -74,14 +75,13 @@ msgstr "Menyalin %s: %d%%"
 msgid "Stopped: %s"
 msgstr "Dihentikan: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s item dipindahkan"
 
-msgid "Moved "
-msgstr "Dipindahkan "
-
-msgid "Copied "
-msgstr "Disalin "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s item disalin"
 
 msgid "New folder"
 msgstr "Folder baru"
@@ -150,7 +150,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Tidak ada aplikasi yang terinstal untuk membuka jenis berkas ini"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Selalu membuka file .%s"
 
 msgid "Reading manager"
 msgstr "Aplikasi baca"
@@ -159,7 +159,7 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s kini membuka semua file .%s"
 
 msgid "Open “%s” with"
 msgstr "Buka “%s” dengan"
@@ -168,13 +168,13 @@ msgid "Forget choice"
 msgstr "Lupakan pilihan"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "File .%s kembali dibuka dengan aplikasi bawaan"
 
 msgid "No app opens this kind of file."
 msgstr "Tidak ada aplikasi yang membuka jenis berkas ini."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Tahan sebuah aplikasi agar selalu membuka file .%s dengannya"
 
 msgid "Cannot open “%s”"
 msgstr "Tidak dapat membuka “%s”"
@@ -185,17 +185,18 @@ msgstr "Buka dengan…"
 msgid "Where: %s"
 msgstr "Dimana: %s"
 
-msgid "Size: %s%s"
-msgstr "Ukuran: %s%s"
+msgid "Size: %s"
+msgstr "Ukuran: %s"
 
-msgid " in %d file%s"
-msgstr " dalam %d berkas%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d berkas"
 
 msgid "Changed: %s"
 msgstr "Diubah: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Jenis: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (selalu dibuka dengan %s)"

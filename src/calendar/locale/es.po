@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "hasta %s"
 
 msgid "Repeats"
-msgstr "Repite"
+msgstr "Se repite"
 
 msgid "None"
 msgstr "Ninguno"
 
 msgid "When it starts"
-msgstr "Cuando comienza"
+msgstr "Al empezar"
 
 msgid "5 minutes before"
 msgstr "5 minutos antes"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Título"
 
 msgid "Starts"
-msgstr "Comienza"
+msgstr "Empieza"
 
 msgid "At"
-msgstr "At"
+msgstr "Hora"
 
 msgid "Ends"
 msgstr "Termina"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Repite"
 
 msgid "Repeat until"
-msgstr "Repite hasta"
+msgstr "Repetir hasta"
 
 msgid "for ever"
 msgstr "para siempre"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Cambiar"
 
 msgid "Copy to mine"
-msgstr "Copia a la mía"
+msgstr "Copiar a mi calendario"
 
 msgid "Copied to your own events"
 msgstr "Se copia a tus propios eventos"
@@ -171,10 +171,10 @@ msgid "Event"
 msgstr "Evento"
 
 msgid "read %s"
-msgstr "leer %s"
+msgstr "%s leído"
 
 msgid "finished %s"
-msgstr "%s ha terminado"
+msgstr "%s terminado"
 
 msgid "Nothing planned"
 msgstr "Nada previsto"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "Fiestas hindúes"
 
 msgid "Holidays"
-msgstr "Vacaciones"
+msgstr "Festivos"
 
 msgid "Not loaded: %s"
 msgstr "No cargado: %s"
@@ -275,16 +275,16 @@ msgid "Loading…"
 msgstr "Cargando…"
 
 msgid "Done"
-msgstr "Listo"
+msgstr "Hecho"
 
 msgid "Show how much I read"
-msgstr "Muestra cuánto leo"
+msgstr "Mostrar cuánto leo"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Una pequeña barra en el mes, y los libros terminaron en un día"
 
 msgid "Import an .ics file…"
-msgstr "Importar un archivo"
+msgstr "Importar un archivo .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Elija un archivo de calendario"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Exportar mis eventos"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Como Documentos/Calendar"
+msgstr "Como Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Se guarda como Documentos/Calendar"
+msgstr "Guardado como Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Calendarios"

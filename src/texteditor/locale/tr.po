@@ -14,8 +14,8 @@ msgstr "Kaydedildi"
 msgid "New text"
 msgstr "Yeni metin"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Satır %d–%d / %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Aşağıya bir satır ekle"
 
 msgid "Duplicate line"
-msgstr "Satır kopyalandı"
+msgstr "Satırı çoğalt"
 
 msgid "Delete line"
 msgstr "Satır sil"
@@ -54,7 +54,7 @@ msgid "Lines %d–%d"
 msgstr "%d-%d"
 
 msgid "The file is large: edit it part by part (tap a line)"
-msgstr ""
+msgstr "Dosya büyük: bölüm bölüm düzenleyin (bir satıra dokunun)"
 
 msgid "Continued from the top"
 msgstr "Tepeden devam ettik"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Değişiklikleri %s'ye kaydedecek misiniz?"
 
 msgid "Your changes are lost otherwise."
-msgstr "Değişiklikleriniz kaybolur."
+msgstr "Yoksa değişiklikleriniz kaybolur."
 
 msgid "Don't save"
-msgstr "Tasarruf etme"
+msgstr "Kaydetme"
 
 msgid "Cancel"
 msgstr "İptal"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Git"
 
 msgid "Find next"
-msgstr "Bir sonrakini bul"
+msgstr "Sonrakini bul"
 
 msgid "Don't wrap long lines"
 msgstr "Uzun hatları sarkma"
 
 msgid "Wrap long lines"
-msgstr "Uzun çizgileri sarma"
+msgstr "Uzun satırları kaydır"
 
 msgid "Proportional font"
 msgstr "Oraniyel yazı tipi"

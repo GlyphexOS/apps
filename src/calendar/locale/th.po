@@ -45,19 +45,19 @@ msgid "until %s"
 msgstr "จนถึง %s"
 
 msgid "Repeats"
-msgstr "อีกครั้งครับ ขอย้ำ"
+msgstr "ทำซ้ำ"
 
 msgid "None"
 msgstr "ไม่มี"
 
 msgid "When it starts"
-msgstr "เมื่อมันเริ่มต้นขึ้น ตอนนี้"
+msgstr "เมื่อเริ่ม"
 
 msgid "5 minutes before"
 msgstr "5 นาทีก่อน ก่อน 5นาที ก่อน 5นาทีก่อน"
 
 msgid "10 minutes before"
-msgstr ""
+msgstr "10 นาทีก่อน"
 
 msgid "30 minutes before"
 msgstr "30 นาทีก่อน"
@@ -66,7 +66,7 @@ msgid "1 hour before"
 msgstr "1 ชั่วโมงก่อนเวลานัดหมาย ขอบคุณครับ"
 
 msgid "2 hours before"
-msgstr ""
+msgstr "2 ชั่วโมงก่อน"
 
 msgid "1 day before"
 msgstr "1 วันก่อน"
@@ -93,22 +93,22 @@ msgid "Title"
 msgstr "ชื่อเรื่อง"
 
 msgid "Starts"
-msgstr "เริ่มต้น"
+msgstr "เริ่ม"
 
 msgid "At"
-msgstr "ศ"
+msgstr "เวลา"
 
 msgid "Ends"
-msgstr "หมดแล้ว"
+msgstr "สิ้นสุด"
 
 msgid "Until and including"
-msgstr ""
+msgstr "จนถึงวันนี้ (รวมวันนี้ด้วย)"
 
 msgid "Repeat"
 msgstr "อีกครั้งครับ ขอย้ำ"
 
 msgid "Repeat until"
-msgstr "ทำซ้ำไปจนกว่า จะเสร็จสิ้น"
+msgstr "ทำซ้ำจนถึง"
 
 msgid "for ever"
 msgstr "ตลอดไป"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "บันทึก"
 
 msgid "New event"
-msgstr "เหตุการณ์ใหม่ งานใหม่"
+msgstr "กิจกรรมใหม่"
 
 msgid "Change the event"
 msgstr "เปลี่ยนเหตุการณ์ เปลี่ยนวัน เวลา"
@@ -162,22 +162,22 @@ msgid "Change"
 msgstr "เปลี่ยน"
 
 msgid "Copy to mine"
-msgstr "รับทราบ ผมเองครับ"
+msgstr "คัดลอกไปปฏิทินของฉัน"
 
 msgid "Copied to your own events"
 msgstr "คัดลอกไปยังเหตุการณ์ของคุณเอง คลิกที่นี่เพื่อดูรายละเอียด"
 
 msgid "Event"
-msgstr "งาน"
+msgstr "กิจกรรม"
 
 msgid "read %s"
 msgstr "อ่าน %s"
 
 msgid "finished %s"
-msgstr "เสร็จสิ้น %s"
+msgstr "อ่านจบ %s"
 
 msgid "Nothing planned"
-msgstr "ไม่มีแผน"
+msgstr "ไม่มีนัดหมาย"
 
 msgid "and %d more"
 msgstr "และ %d อีกมากมาย"
@@ -235,7 +235,7 @@ msgid "Hindu holidays"
 msgstr "วันหยุดฮินดู ช่วงวันหยุด"
 
 msgid "Holidays"
-msgstr "ช่วงวันหยุด"
+msgstr "วันหยุด"
 
 msgid "Not loaded: %s"
 msgstr "ยังไม่ได้โหลด: %s"
@@ -274,16 +274,16 @@ msgid "Loading…"
 msgstr "กำลังโหลด…"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "Show how much I read"
-msgstr "แสดงให้เห็นว่าฉันอ่านมากแค่ไหน"
+msgstr "แสดงว่าฉันอ่านไปเท่าไร"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "ร้านเล็กๆในเดือนนึง และหนังสือก็จบลงในวันเดียว"
 
 msgid "Import an .ics file…"
-msgstr "นำเข้าแฟ้ม"
+msgstr "นำเข้าไฟล์ .ics…"
 
 msgid "Choose a calendar file"
 msgstr "เลือกแฟ้มปฏิทิน"
@@ -292,10 +292,10 @@ msgid "Export my events"
 msgstr "ส่งออกเหตุการณ์ของฉัน นำเข้าจากต่างประเทศ"
 
 msgid "As Documents/Calendar.ics"
-msgstr "ตาม Documents/Calendar"
+msgstr "เป็น Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "บันทึกไว้ในรูปแบบ Documents/Calendar"
+msgstr "บันทึกเป็น Documents/Calendar.ics แล้ว"
 
 msgid "Calendars"
 msgstr "ปฏิทิน พจนานุกรม หนังสือ"

@@ -9,13 +9,13 @@ msgid "Beginner"
 msgstr "Новичок"
 
 msgid "Easy"
-msgstr "Лёгкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Средний"
 
 msgid "Hard"
-msgstr "Сложный"
+msgstr "Сложно"
 
 msgid "Expert"
 msgstr "Эксперт"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Оценка площади: живые камни и места вокруг них. Небольшие квадраты на доске показывают, кто что получает; камни с квадратом другого цвета считаются мертвыми."
 
 msgid "The computer passes"
-msgstr "Компьютер проходит"
+msgstr "Компьютер пасует"
 
 msgid "The computer gives up."
 msgstr "Компьютер сдается."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Нажмите еще раз"
 
 msgid "Black to play"
-msgstr "Чёрные играть"
+msgstr "Ход чёрных"
 
 msgid "White to play"
-msgstr "Белые играют"
+msgstr "Ход белых"
 
 msgid "Your turn"
 msgstr "Ваш ход"
 
 msgid "took %d"
-msgstr "заняло %d"
+msgstr "взято %d"
 
 msgid "komi %s"
-msgstr "как %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ко: Сначала играй где-нибудь еще"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "Четверть часа"
 
 msgid "Play against"
-msgstr "Играть против"
+msgstr "Соперник"
 
 msgid "The computer"
 msgstr "Компьютер"
@@ -114,16 +114,16 @@ msgid "Strength"
 msgstr "Сила"
 
 msgid "You are"
-msgstr "Ты"
+msgstr "Вы играете"
 
 msgid "Black (begins)"
-msgstr "Чёрный (начинает)"
+msgstr "Чёрные (начинают)"
 
 msgid "White"
-msgstr "Белый"
+msgstr "Белые"
 
 msgid "Handicap"
-msgstr "Хандикап"
+msgstr "Фора"
 
 msgid "Komi"
 msgstr "Коми"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Очки белые получают за игру второй"
 
 msgid "Pass"
-msgstr "Проход"
+msgstr "Пас"
 
 msgid "Pass?"
-msgstr "Прошел?"
+msgstr "Пасовать?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Когда оба проходят один за другим, игра заканчивается и считается."
@@ -150,16 +150,16 @@ msgid "Nothing left to gain: pass."
 msgstr "Ничего не осталось."
 
 msgid "Count"
-msgstr "Счёт"
+msgstr "Подсчёт"
 
 msgid "Even"
-msgstr "Четыре"
+msgstr "Поровну"
 
 msgid "Black leads by %s"
-msgstr ""
+msgstr "Чёрные впереди на %s"
 
 msgid "White leads by %s"
-msgstr ""
+msgstr "Белые впереди на %s"
 
 msgid "Rules"
 msgstr "Правила"

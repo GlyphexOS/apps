@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "페이지 주소를 복사합니다"
 
 msgid "Address copied"
-msgstr "주소 복사됨"
+msgstr "주소를 복사했습니다"
 
 msgid "Remove bookmark"
 msgstr "북마크 제거"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "리더 보기를 떠나십시오"
 
 msgid "Reader view"
-msgstr "리더보기"
+msgstr "읽기 보기"
 
 msgid "Full page (styles, pictures)"
 msgstr "전체 페이지(스타일, 그림)"
@@ -120,7 +120,7 @@ msgstr ""
 "주소가 올바르게 입력되었는지 확인하십시오."
 
 msgid "Stopped"
-msgstr "멈췄습니다"
+msgstr "멈춤"
 
 msgid "Loading was stopped."
 msgstr "로딩이 중단되었습니다."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"%s에 저장됩니다."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "지우기"
 
 msgid "Clear history?"
-msgstr "역사를 읽어내셨나요?"
+msgstr "기록을 지울까요?"
 
 msgid "Every visited page is forgotten."
 msgstr "방문한 모든 페이지는 잊혀집니다."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "앞뒤로"
 
 msgid "Smallest"
-msgstr "가장 작은 크기입니다"
+msgstr "가장 작게"
 
 msgid "Small"
 msgstr "작게"
@@ -298,7 +302,7 @@ msgid "Large"
 msgstr "크게"
 
 msgid "Larger"
-msgstr "더 크게요"
+msgstr "더 크게"
 
 msgid "Largest"
 msgstr "가장 크다"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "끔"
 
 msgid "The site's"
-msgstr "사이트의"
+msgstr "사이트 글꼴"
 
 msgid "Always sans-serif"
 msgstr "항상 산세리프"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "글꼴"
 
 msgid "Identify as"
-msgstr "식별"
+msgstr "브라우저 표시 이름"
 
 msgid "Clear cookies"
 msgstr "쿠키 지우기"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s 저장됨 · 사이트에서 로그아웃합니다"
 
 msgid "Clear cookies?"
-msgstr "쿠키 지우기?"
+msgstr "쿠키를 지울까요?"
 
 msgid "You will be logged out of every site."
 msgstr "모든 사이트에서 로그아웃됩니다."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "쿠키 지웠습니다"
 
 msgid "Clear history"
-msgstr "역사를 청소하세요"
+msgstr "기록 지우기"
 
 msgid "History cleared"
 msgstr "히스토리 지우기"
@@ -536,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "%s개의 광고가 차단되었습니다"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%s비공개"
 
 msgid "DuckDuckGo Lite"
 msgstr "덕덕고 라이트"
@@ -560,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "전체 데스크톱 페이지(작은 텍스트)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "온에이트 (글립헥스OS)"
+msgstr "있는 그대로(GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "어떤 사이트는 더 간단한 페이지를 보냅니다"

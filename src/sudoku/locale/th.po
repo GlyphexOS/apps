@@ -25,10 +25,10 @@ msgid "  ·  best %s"
 msgstr "  ·  ดีที่สุด %s"
 
 msgid "Solved!"
-msgstr "แก้ไขแล้ว!"
+msgstr "แก้ได้แล้ว!"
 
-msgid "Time %s%s%s"
-msgstr ""
+msgid "Time %s"
+msgstr "เวลา %s"
 
 msgid " with %s hints"
 msgstr " ด้วยคำแนะนำ %s"
@@ -41,19 +41,19 @@ msgstr ""
 "ทำเวลาใหม่ได้ดีที่สุด."
 
 msgid "Look"
-msgstr ""
+msgstr "ดูกระดาน"
 
 msgid "New puzzle"
 msgstr "ปริศนาใหม่"
 
 msgid "Notes: on"
-msgstr "ข้อความ: เปิด"
+msgstr "จด: เปิด"
 
 msgid "Notes: off"
-msgstr "ข้อความ: ปิด"
+msgstr "จด: ปิด"
 
 msgid "Erase"
-msgstr "ลบทิ้ง"
+msgstr "ลบ"
 
 msgid "Undo"
 msgstr "เลิกทำ"
@@ -74,10 +74,10 @@ msgid "Mistakes: hidden"
 msgstr "ข้อผิดพลาด: ซ่อน"
 
 msgid "Tap to change"
-msgstr "แตะเพื่อเปลี่ยน กดเพื่อเปลี่ยน"
+msgstr "แตะเพื่อเปลี่ยน"
 
 msgid "Check the board"
-msgstr "ตรวจสอบบอร์ด ดูสิ"
+msgstr "ตรวจกระดาน"
 
 msgid "No mistakes so far"
 msgstr "ยังไม่ผิดพลาดเลย จนถึงตอนนี้"

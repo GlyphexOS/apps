@@ -14,8 +14,8 @@ msgstr "이 리더와 페어링하고 싶습니다"
 msgid "Waiting: accept the request on the computer"
 msgstr "대기 중: 컴퓨터에서 요청을 수락합니다"
 
-msgid "Paired · connected%s"
-msgstr "페어링 · 연결됨%s"
+msgid "Paired · connected"
+msgstr "페어링 · 연결됨"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "페어링되었습니다 · 지금 연결할 수 없음 (같은 Wi-Fi? KDE Connect가 실행 중인가요?"
@@ -41,14 +41,14 @@ msgstr "알 수 없는 오류입니다"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi가 꺼져 있거나 연결되지 않음: 컴퓨터는 Wi-Fi 상에서만 리더를 찾을 수 있습니다."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "KDE Connect%2$s에서 “%1$s”로 표시됩니다"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "KDE Connect에 “%s”(으)로 표시됨"
 
 msgid "Rename"
 msgstr "이름 바꾸기"
 
 msgid "Search again"
-msgstr "다시 검색하세요"
+msgstr "다시 검색"
 
 msgid "Clipboard…"
 msgstr "클립보드…"
@@ -66,10 +66,10 @@ msgstr ""
 "컴퓨터에 KDE Connect를 설치하십시오(리눅스: kdeconnect 패키지; Windows 및 macOS: kdeconnect.kde.org; GNOME: GSConnect 확장) 그리고 리더와 동일한 Wi-Fi 연결 상태로 유지하십시오. 그런 다음 리더는 장치 목록에 “%s”로 나타납니다."
 
 msgid "Accept"
-msgstr "받아들여요"
+msgstr "수락"
 
 msgid "Decline"
-msgstr "거절합니다"
+msgstr "거절"
 
 msgid "Send file"
 msgstr "파일 보내기"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "더 보기"
 
 msgid "Pair"
-msgstr "쌍이야"
+msgstr "페어링"
 
 msgid "Files"
 msgstr "파일"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "%s 로부터"
 
 msgid "to %s"
-msgstr "%s 로 전송합니다"
+msgstr "%s(으)로"
 
 msgid "failed: %s"
 msgstr "실패: %s"
@@ -114,16 +114,16 @@ msgid "What you copied last on the reader"
 msgstr "마지막으로 리더에 복사한 내용입니다"
 
 msgid "Sent"
-msgstr "보낸 사람"
+msgstr "보냄"
 
 msgid "Ping"
-msgstr "핑"
+msgstr "호출하기"
 
 msgid "A notification on the computer"
 msgstr "컴퓨터에 알림이 나타납니다"
 
 msgid "Pinged"
-msgstr "핑이 왔습니다"
+msgstr "호출함"
 
 msgid "Unpair"
 msgstr "페어링 해제"
@@ -132,7 +132,7 @@ msgid "Forget this computer"
 msgstr "이 컴퓨터는 잊어버려요"
 
 msgid "Unpair %s?"
-msgstr "%s 페어링 해제하시겠습니까?"
+msgstr "%s 페어링을 해제할까요?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "다시 페어링할 때까지는 더 이상 아무것도 보낼 수 없습니다."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "복사됨"
 
 msgid "Paired"
-msgstr "쌍이죠"
+msgstr "페어링됨"
 
 msgid "Accept the request on the computer"
 msgstr "컴퓨터에서 요청을 수락합니다"

@@ -150,13 +150,20 @@ msgid "Get a Bible"
 msgstr "Dapatkan Alkitab"
 
 msgid "Public domain translations from eBible.org"
-msgstr "Terjemahan domain publik dari eBible"
+msgstr "Terjemahan domain publik dari eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "Tidak ada yang berbahasa %s dalam domain publik di eBible.org: ini berbahasa Inggris"
 
 msgid "Language"
 msgstr "Bahasa"
 
 msgid "All languages"
 msgstr "Semua bahasa"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d terjemahan"
 
 msgid "Already installed"
 msgstr "Sudah terinstal"
@@ -197,10 +204,10 @@ msgid "%s public-domain translations"
 msgstr "%s terjemahan domain publik"
 
 msgid "Cross references"
-msgstr "Referensi silang"
+msgstr "Rujukan silang"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Terpasang  ·  openbible"
+msgstr "Terpasang  ·  openbible.info, CC BY (dari Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Sekitar 340.000 tautan antara ayat, diurutkan berdasarkan suara. 2 MB."
@@ -209,7 +216,7 @@ msgid "Installed"
 msgstr "Terpasang"
 
 msgid "Cross references (openbible.info)"
-msgstr "Referensi silang (openbible"
+msgstr "Rujukan silang (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s rujukan silang"
@@ -296,7 +303,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Anda memutuskan apa yang dianggap sebagai Alkitab"
 
 msgid "  ·  reading"
-msgstr "  ·  membaca"
+msgstr "  ·  sedang dibaca"
 
 msgid "Remove %s"
 msgstr "Buang %s"
@@ -343,20 +350,20 @@ msgstr "Tekan untuk membacanya; tahan untuk menghapus"
 msgid "Finished: all %s days"
 msgstr "Selesai: semua %s hari"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "Hari %d dari %d  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "Hari %d dari %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s hari tersisa"
 
 msgid "  ·  ahead"
-msgstr "  ·  maju"
+msgstr "  ·  lebih cepat"
 
 msgid "  ·  on track"
 msgstr "  ·  di jalur"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "Hari %s"
 
 msgid "  (today)"
 msgstr "  (hari ini)"
@@ -401,7 +408,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "Pegang ayat saat membaca untuk menambahkan satu."
 
 msgid "Sort"
-msgstr "Sort"
+msgstr "Urutkan"
 
 msgid "Newest first"
 msgstr "Terbaru pertama"
@@ -416,7 +423,7 @@ msgid "Bible notes (GlyphexOS)"
 msgstr "Bible notes (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Di simpan di Dokumen/Bible notes"
+msgstr "Disimpan di Documents/Bible notes.txt"
 
 msgid "Text"
 msgstr "Teks"
@@ -425,7 +432,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Ukuran, jarak, fonta, tata letak, italik, paralel"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Apokryph, Henoch, Kitab Mormon…: bagian dari Alkitab, bagian mereka sendiri, atau tersembunyi"
+msgstr "Apokrifa, Henokh, Kitab Mormon…: bagian dari Alkitab, bagian sendiri, atau disembunyikan"
 
 msgid "Cross references to show"
 msgstr "Referensi silang untuk ditampilkan"
@@ -452,7 +459,7 @@ msgid "Clear the reading history"
 msgstr "Kosongkan sejarah membaca"
 
 msgid "Cleared"
-msgstr "Aman"
+msgstr "Dibersihkan"
 
 msgid "About"
 msgstr "Tentang"
@@ -491,7 +498,7 @@ msgid "Welcome. Download a Bible to begin: over 100 public-domain translations i
 msgstr "Selamat datang. Muat turun sebuah Alkitab untuk mulai: lebih dari 100 terjemahan domain publik dalam banyak bahasa, di antaranya Versi Raja James (juga dengan nomor Strong), World English Bible, American Standard Version, Luther 1912, Chinese Union Version dan Reina-Valera."
 
 msgid "CONTINUE READING"
-msgstr "BACA TERUS"
+msgstr "LANJUTKAN MEMBACA"
 
 msgid "VERSE OF THE DAY"
 msgstr "AYAT HARI INI"
@@ -499,8 +506,9 @@ msgstr "AYAT HARI INI"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  HARI %s DARI %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s hari%s untuk mengejar"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "%s hari perlu dikejar"
 
 msgid "Books"
 msgstr "Buku"
@@ -560,7 +568,7 @@ msgid "Marked"
 msgstr "Ditandai"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Tandai"
 
 msgid "Bookmark removed"
 msgstr "Tanda buku dihapus"
@@ -602,7 +610,7 @@ msgid "Underline"
 msgstr "Garis bawah"
 
 msgid "Dashed"
-msgstr "Terjatuh"
+msgstr "Putus-putus"
 
 msgid "Highlight: change or remove"
 msgstr "Menonjolkan: ganti atau hapus"
@@ -698,7 +706,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "Dalam terjemahan yang memilikinya (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Tunjukkan kata-kata mana yang memiliki Strong's"
+msgstr "Tampilkan kata yang punya nomor Strong"
 
 msgid "A thin line under them"
 msgstr "Garis tipis di bawahnya"
@@ -707,10 +715,10 @@ msgid "Parallel translation"
 msgstr "Penerjemahan paralel"
 
 msgid "  ·  on"
-msgstr "  ·  on"
+msgstr "  ·  nyala"
 
 msgid "  ·  off"
-msgstr "  ·  pdt"
+msgstr "  ·  mati"
 
 msgid "None"
 msgstr "Tidak ada"
@@ -728,16 +736,16 @@ msgid "John 3:16, Ps 23, 1 Cor 13…"
 msgstr "Yohanes 3:16, Mazmur 23, 1 Korintus 13…"
 
 msgid "Go"
-msgstr "Pergi"
+msgstr "Buka"
 
 msgid "Not a reference I know"
 msgstr "Tidak ada referensi yang saya tahu"
 
 msgid "Parallel: off"
-msgstr "Paralel: off"
+msgstr "Paralel: mati"
 
 msgid "Parallel: on"
-msgstr "Paralel: on"
+msgstr "Paralel: nyala"
 
 msgid "Choose a parallel translation in Text"
 msgstr "Pilih terjemahan paralel di Teks"
@@ -778,8 +786,9 @@ msgstr "Kebijaksanaan & puisi"
 msgid "The prophets"
 msgstr "Para nabi"
 
-msgid "%d verse%s in %s"
-msgstr "%d ayat%s dalam %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d ayat di %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  tekan lagi untuk semua"
@@ -794,19 +803,19 @@ msgid "Words, a phrase, or a Strong's number (G26)"
 msgstr "Kata, frasa, atau nomor Strong (G26)"
 
 msgid "Find"
-msgstr "Temukan"
+msgstr "Cari"
 
 msgid "All the words"
 msgstr "Semua kata-kata"
 
 msgid "The phrase"
-msgstr "Frasa itu"
+msgstr "Frasa persis"
 
 msgid "Any word"
-msgstr "Kata apapun"
+msgstr "Salah satu kata"
 
 msgid "Match"
-msgstr "Pertandingan"
+msgstr "Kecocokan"
 
 msgid "Whole words"
 msgstr "Kata-kata penuh"
@@ -821,7 +830,7 @@ msgid "Other…"
 msgstr "Lain…"
 
 msgid "In"
-msgstr "In"
+msgstr "Cari di"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Cobalah: “cinta satu sama lain”, “iman harapan kasih sayang”, “G26” (agapē), “H7225”"
@@ -850,8 +859,8 @@ msgstr "Buka"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s ditemukan"
 
-msgid "No cross references for this verse%s"
-msgstr "Tidak ada referensi silang untuk ayat%s ini"
+msgid "No cross references for this verse"
+msgstr "Tidak ada rujukan silang untuk ayat ini"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (dengan cukup suara; lihat Pengaturan)."
@@ -887,7 +896,7 @@ msgid "In the King James Version"
 msgstr "Dalam Versi Raja James"
 
 msgid "Origin"
-msgstr "Asal usul"
+msgstr "Asal kata"
 
 msgid "Every verse with %s"
 msgstr "Setiap ayat dengan %s"

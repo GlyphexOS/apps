@@ -41,19 +41,19 @@ msgid "From chapter – to chapter"
 msgstr "챕터에서 챕터로"
 
 msgid "For example 1-20"
-msgstr "예를 들어 1-20"
+msgstr "예: 1-20"
 
 msgid "No such chapters"
 msgstr "그런 장은 없어요"
 
 msgid "Still coming out"
-msgstr "아직도 나오고 있어요"
+msgstr "연재 중"
 
 msgid "Finished"
 msgstr "완독"
 
 msgid "On hiatus"
-msgstr "휴식이 있어요"
+msgstr "휴재 중"
 
 msgid "Cancelled"
 msgstr "취소합니다"
@@ -84,7 +84,7 @@ msgid "That takes a while and some of the card. It goes on in the background."
 msgstr "카드의 일부가 걸릴 수 있습니다. 백그라운드에서 계속 진행되고 있습니다."
 
 msgid "From … to …"
-msgstr ""
+msgstr "부터 … 까지 …"
 
 msgid "Choose…"
 msgstr "선택…"
@@ -102,19 +102,19 @@ msgid "Off"
 msgstr "끔"
 
 msgid "Stop following"
-msgstr "쫓는 거 그만해요"
+msgstr "팔로우 취소"
 
 msgid "Followed: you are told about new chapters."
 msgstr ": 당신은 새로운 장에 대해 알려진다."
 
 msgid "Order"
-msgstr "질서"
+msgstr "순서"
 
 msgid "Read"
 msgstr "읽기"
 
 msgid "Download again"
-msgstr "다시 다운로드하세요"
+msgstr "다시 다운로드"
 
 msgid "Delete the file"
 msgstr "파일을 삭제하세요"
@@ -123,7 +123,7 @@ msgid "Already in the queue"
 msgstr "이미 대기열에 섰어요"
 
 msgid "Following"
-msgstr "뒤따라요"
+msgstr "팔로우 중"
 
 msgid "Follow"
 msgstr "팔로우"
@@ -156,10 +156,13 @@ msgid "It is found out again the next time."
 msgstr "다음 번에 다시 발견된다."
 
 msgid "Several languages"
-msgstr "여러 언어 지원"
+msgstr "여러 언어"
 
 msgid "Languages on MangaDex"
 msgstr "MangaDex에 있는 언어"
+
+msgid "Add a source first (Browse)."
+msgstr "먼저 소스를 추가하세요(둘러보기)."
 
 msgid "Searching…"
 msgstr "검색 중…"
@@ -197,6 +200,34 @@ msgstr "저장소의 주소입니다"
 msgid "Add"
 msgstr "추가"
 
+msgid "Close"
+msgstr "닫기"
+
+msgid "Copy the address"
+msgstr "주소를 복사해 놓고"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Open in Browser"
+msgstr "브라우저에서 열기"
+
+msgid "Where to find repositories"
+msgstr "저장소를 찾는 곳"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"이 앱에는 소스가 들어 있지 않습니다. 커뮤니티가 확장 저장소 목록을 관리합니다:\n"
+"\n"
+"%s\n"
+"\n"
+"그곳에서 저장소 주소를 복사해 여기에 추가하세요. GlyphexOS는 이 사이트들과 아무 관련이 없으며 확인하지도 않습니다."
+
 msgid "Switch this source off"
 msgstr "이 소스를 끄세요"
 
@@ -216,26 +247,32 @@ msgstr "확장 기능 저장소 추가…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "미혼 또는 그 포크 중 하나에서 사용하는 주소"
 
+msgid "A list kept by the community"
+msgstr "커뮤니티가 관리하는 목록"
+
 msgid "How sources work"
 msgstr "소스가 작동하는 방법"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>이 앱에는 소스가 들어 있지 않습니다. 사이트는 <b>확장 저장소</b>에서 가져옵니다. Mihon과 그 파생 앱이 쓰는 것과 같은 주소입니다. 여기에 추가하고 원하는 사이트를 켜세요.</p><p>확장 자체는 안드로이드 프로그램이라 이 리더에서 실행되지 않습니다. 하지만 대부분은 같은 몇 가지 시스템으로 만든 수백 개 사이트를 위한 것이고, 이 앱은 그 시스템을 이해합니다. 작동하지 않는 사이트도 있습니다. 완전한 브라우저만 들여보내는 곳과 일부러 페이지를 숨기는 곳입니다.</p><p>Lua로 직접 소스를 작성해 <i>.local/share/org.glyphex.mangadl/sources</i> 폴더에 넣을 수도 있습니다.</p><p>GlyphexOS는 어떤 사이트나 저장소와도 관련이 없습니다. 허용된 것만 내려받고 작가를 응원해 주세요. 좋아하는 작품은 구입하세요.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "누르면 꺼집니다"
+
+msgid "None yet: add an extension repository"
+msgstr "아직 없음: 확장 저장소를 추가하세요"
 
 msgid "Stopped: %s"
 msgstr "중지됨: %s"
 
 msgid "making the comic"
-msgstr "만화를 만드는 것"
+msgstr "만화 만드는 중"
 
 msgid "page %d of %d"
 msgstr "%2$d의 %1$d 페이지"
 
 msgid "waiting"
-msgstr "기다리고 있어요"
+msgstr "대기 중"
 
 msgid "Try again"
 msgstr "다시 시도"
@@ -257,7 +294,7 @@ msgid "Nothing is being downloaded."
 msgstr "아무것도 다운로드되지 않습니다."
 
 msgid "Go on"
-msgstr "빨리 가자"
+msgstr "계속하기"
 
 msgid "Pause"
 msgstr "일시 정지"
@@ -272,7 +309,7 @@ msgid "Empty the queue?"
 msgstr "대기열을 비우시겠습니까?"
 
 msgid "Empty"
-msgstr "비어있어요"
+msgstr "비어 있음"
 
 msgid "Best on this reader"
 msgstr "이 리더에 최고입니다"
@@ -281,7 +318,7 @@ msgid "Fixed layout, for other readers and apps too"
 msgstr "다른 리더와 앱에도 고정된 레이아웃"
 
 msgid "Nothing"
-msgstr "아무것도 아니에요"
+msgstr "없음"
 
 msgid "Margins"
 msgstr "여백"
@@ -290,13 +327,13 @@ msgid "Margins and page numbers"
 msgstr "여백과 페이지 번호"
 
 msgid "Split"
-msgstr "분리"
+msgstr "나누기"
 
 msgid "Two pages, the right one first for manga"
 msgstr "두 페이지, 오른쪽 페이지 먼저 만화"
 
 msgid "Turn"
-msgstr "돌아서요"
+msgstr "돌리기"
 
 msgid "One page, the reader held sideways"
 msgstr "한 페이지를 읽는 사람은 옆으로 들고 있었다"
@@ -328,9 +365,6 @@ msgstr "절대 확대하지 마세요"
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "작은 페이지는 작게 남고, 큰 페이지는 항상 축소된다"
 
-msgid "Leave"
-msgstr "가요"
-
 msgid "Close wide gaps between rows"
 msgstr "행 사이의 넓은 간격을 닫습니다"
 
@@ -356,16 +390,16 @@ msgid "In the page's colour"
 msgstr "페이지의 색으로"
 
 msgid "White"
-msgstr "흰색"
+msgstr "백"
 
 msgid "Black"
-msgstr "검은색"
+msgstr "흑"
 
 msgid "File"
 msgstr "파일"
 
 msgid "Crop"
-msgstr "자르기"
+msgstr "잘라내기"
 
 msgid "How boldly to crop"
 msgstr "얼마나 대담하게 자르는지"
@@ -380,7 +414,7 @@ msgid "Also over dirty scans"
 msgstr "더러운 스캔도 마찬가지입니다"
 
 msgid "Double pages"
-msgstr "이중 페이지"
+msgstr "양면 페이지"
 
 msgid "Reading direction"
 msgstr "읽기 방향"
@@ -389,7 +423,7 @@ msgid "Size"
 msgstr "크기"
 
 msgid "Gaps between panels"
-msgstr "패널 사이의 간격"
+msgstr "칸 사이 간격"
 
 msgid "Cut long strips into screens"
 msgstr "긴 스트립을 자르고 스크린으로 만든다"
@@ -401,7 +435,7 @@ msgid "Gamma"
 msgstr "감마"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0은 회색 톤을 그대로 두고, 높을수록 진해집니다"
 
 msgid "Deepen black and white"
 msgstr "흑백을 더욱 깊게 만들어 보세요"
@@ -410,16 +444,16 @@ msgid "Pale scans get real blacks"
 msgstr "창백한 스캔은 진짜 검정색을 얻습니다"
 
 msgid "Smooth screentones"
-msgstr "부드러운 화면 톤"
+msgstr "스크린톤 부드럽게"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "점이 있는 지역의 파도 모양에 대항하여; 조금 부드럽다"
 
 msgid "Sharpen"
-msgstr "날카롭게"
+msgstr "선명하게"
 
 msgid "Borders"
-msgstr "경계선"
+msgstr "테두리"
 
 msgid "To fill the screen around the page"
 msgstr "페이지 주위의 화면을 채우려면"
@@ -500,19 +534,19 @@ msgid "Look for new chapters"
 msgstr "새로운 챕터를 찾아보세요"
 
 msgid "Delete chapters you have finished"
-msgstr "읽기를 마친 장을 삭제합니다"
+msgstr "다 읽은 화 삭제"
 
 msgid "Only files this app made"
 msgstr "이 앱에서 만든 파일만 사용할 수 있습니다"
+
+msgid "Show adult sources and manga"
+msgstr "성인 소스와 만화를 보여줍니다"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "MangaDex에서 작은 사진을 얻었습니다"
 
 msgid "Faster, and good enough for this screen"
 msgstr "빠르고 이 화면에 충분히 좋아요"
-
-msgid "Show adult sources and manga"
-msgstr "성인 소스와 만화를 보여줍니다"
 
 msgid "Settings"
 msgstr "설정"
@@ -536,6 +570,9 @@ msgstr "새로운 챕터 없음"
 msgid "Its source is switched off."
 msgstr "에너지원이 꺼져있어요."
 
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "이 앱에는 소스가 들어 있지 않습니다. 둘러보기를 눌러 Mihon에서 쓰는 확장 저장소를 추가하고 원하는 사이트를 고르세요."
+
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "찾아보기 또는 검색을 통해 만화를 찾은 다음, 챕터를 다운로드하거나 팔로우합니다. 팔로우하는 시리즈가 여기에 새 챕터 수와 함께 나타납니다."
 
@@ -552,7 +589,7 @@ msgid "this site checks for a real browser and does not let the reader in"
 msgstr "이 사이트는 실제 브라우저를 확인하고 리더를 허용하지 않습니다"
 
 msgid "the site answered %d"
-msgstr ""
+msgstr "사이트 응답: %d"
 
 msgid "Many languages, translated by volunteer groups"
 msgstr "자원봉사자 그룹이 번역한 다양한 언어"
@@ -561,7 +598,7 @@ msgid "Chapter %s"
 msgstr "장 %s"
 
 msgid "One-shot"
-msgstr "한 번 쏘면 돼"
+msgstr "단편"
 
 msgid "this chapter is encrypted by the site"
 msgstr "이 장은 사이트에 의해 암호화됩니다"

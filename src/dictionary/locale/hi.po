@@ -12,7 +12,7 @@ msgid "Did you mean?"
 msgstr "क्या आपका मतलब था?"
 
 msgid "Starts like it"
-msgstr "इस तरह शुरू होती है"
+msgstr "ऐसे ही शुरू होता है"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” %s में नहीं है"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "कोई भी शब्दकोश: कोई भी चालू नहीं है।"
 
 msgid "your dictionaries"
-msgstr "अपनी शब्दकोश"
+msgstr "आपके शब्दकोश"
 
 msgid "Added to favourites"
 msgstr "पसंदीदा में जोड़ा गया"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "फ्लैशकार्ड प्रगति रीसेट करें"
 
 msgid "Card reset"
-msgstr "कार्ड रीसेट"
+msgstr "कार्ड रीसेट हुआ"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” “%s” का एक रूप है"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "हाल ही में"
 
 msgid "did you mean?"
-msgstr "आपका मतलब क्या था?"
+msgstr "क्या आपका मतलब था?"
 
 msgid "No matches"
-msgstr "कोई मैच नहीं"
+msgstr "कोई परिणाम नहीं"
 
 msgid "Look up"
 msgstr "शब्द खोजें"
 
 msgid "box %s"
-msgstr "बक्सा %s"
+msgstr "डिब्बा %s"
 
 msgid "Remove from favourites"
 msgstr "पसंदीदा से हटाएँ"
@@ -101,11 +101,11 @@ msgstr "शब्दों की सूची जिसे आपने पढ�
 msgid "Flashcards"
 msgstr "फ्लैशकार्ड"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "आपके फ्लैशकार्ड आपके पसंदीदा शब्द हैं%s। इसे जोड़ने के लिए अपनी परिभाषा पर एक शब्द को स्टार करें।"
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द और पढ़ते समय खोजे गए शब्द हैं। जोड़ने के लिए शब्द की परिभाषा पर तारा लगाएँ।"
 
-msgid " and the words you looked up while reading"
-msgstr " और वे शब्द जिन्हें आप पढ़ते समय ढूंढ रहे थे"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द हैं। जोड़ने के लिए शब्द की परिभाषा पर तारा लगाएँ।"
 
 msgid "OK"
 msgstr "ठीक है"
@@ -113,29 +113,25 @@ msgstr "ठीक है"
 msgid "All done"
 msgstr "सब हो गया"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "आज दोहराने के लिए कोई कार्ड नहीं (गड्डी में %s)।"
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"अगले %s दिन%s में वापस आते हैं।"
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "अगले कार्ड %s दिन में लौटेंगे।"
+msgstr[1] "अगले कार्ड %s दिनों में लौटेंगे।"
 
 msgid "Review all anyway"
-msgstr "जैसा भी हो सबकी समीक्षा करें"
+msgstr "फिर भी सब दोहराएँ"
 
 msgid "Done for today"
-msgstr "आज के लिए किया गया"
+msgstr "आज का काम पूरा"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d याद आया, %d फिर से अभ्यास करने के लिए"
 
 msgid "box %s of 5"
-msgstr ""
+msgstr "डिब्बा %s / 5"
 
 msgid "new card"
 msgstr "नया कार्ड"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  शामिल है"
 
 msgid "Move up"
-msgstr "ऊपर चलो"
+msgstr "ऊपर ले जाएँ"
 
 msgid "About this dictionary"
 msgstr "इस शब्दकोश के बारे में"
@@ -227,10 +223,12 @@ msgstr ""
 "किसी शब्दकोश को चालू या बंद करने के लिए उस पर टैप करें; उसे ऊपर ले जाने के लिए इसे दबाए रखें (परिणाम इस क्रम में दिखाए जाते हैं)। लेक्टर्न भी उन्हीं शब्दकोशों का उपयोग करता है।"
 
 msgid "Rescan"
-msgstr "रिकार्डिंग"
+msgstr "फिर स्कैन करें"
 
-msgid "%s dictionar%s found"
-msgstr "%s शब्दकोश%s मिला"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s शब्दकोश मिला"
+msgstr[1] "%s शब्दकोश मिले"
 
 msgid "Small"
 msgstr "छोटा"
@@ -251,7 +249,7 @@ msgid "On the first screen"
 msgstr "पहली स्क्रीन पर"
 
 msgid "Remember searches"
-msgstr "खोज याद रखें"
+msgstr "खोजें याद रखें"
 
 msgid "Keep a list of the words you look up"
 msgstr "आप जो शब्द ढूंढते हैं, उनकी सूची बनाए रखें"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "रीसेट करें"
 
 msgid "Flashcards reset"
-msgstr "फ्लैशकार्ड रीसेट"
+msgstr "कार्ड रीसेट हुए"
 
 msgid "Settings"
 msgstr "सेटिंग"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "आज समीक्षा के लिए %s"
 
 msgid "Nothing to review"
-msgstr "समीक्षा करने के लिए कुछ नहीं"
+msgstr "दोहराने को कुछ नहीं"
 
 msgid "Browse A–Z"
 msgstr "ए-जेड ब्राउज़ करें"

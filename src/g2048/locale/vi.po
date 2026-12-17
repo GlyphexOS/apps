@@ -5,6 +5,12 @@ msgstr ""
 "Language: vi\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "SCORE"
+msgstr "ĐIỂM"
+
+msgid "BEST"
+msgstr "KỶ LỤC"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · kéo để di chuyển"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Ván mới"
 
 msgid "Keep going"
-msgstr "Tiếp tục đi"
+msgstr "Chơi tiếp"
 
 msgid "No more moves"
 msgstr "Không di chuyển nữa"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Điểm số %s"
 
 msgid " · a new best"
 msgstr " · một kỷ lục mới"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "Chỉ có động tác cuối cùng mới có thể bị hủy bỏ"
 
 msgid "Board size"
-msgstr "Kích thước bảng"
+msgstr "Cỡ bàn"
 
 msgid "The classic game"
 msgstr "Trò chơi cổ điển"

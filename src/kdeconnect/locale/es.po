@@ -14,8 +14,8 @@ msgstr "Quiere emparejar con este lector"
 msgid "Waiting: accept the request on the computer"
 msgstr "En espera: acepta la solicitud en el ordenador"
 
-msgid "Paired · connected%s"
-msgstr "Emparejado · conectado%s"
+msgid "Paired · connected"
+msgstr "Emparejado · conectado"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Emparejado · no se puede alcanzar ahora (¿misma red Wi-Fi? ¿Se está ejecutando KDE Connect?"
@@ -41,14 +41,14 @@ msgstr "error desconocido"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "El Wi-Fi está desactivado o no conectado: los ordenadores solo pueden encontrar el lector en una red Wi-Fi, y no en una red inalámbrica."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Visible como “%s” en KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Visible como “%s” en KDE Connect"
 
 msgid "Rename"
 msgstr "Cambiar nombre"
 
 msgid "Search again"
-msgstr "Vuelve a buscar"
+msgstr "Buscar otra vez"
 
 msgid "Clipboard…"
 msgstr "Portapapeles…"
@@ -66,10 +66,10 @@ msgstr ""
 "Instale KDE Connect en su ordenador (Linux: el paquete kdeconnect; Windows y macOS: kdeconnect.kde.org; GNOME: la extensión GSConnect) y manténgalo en la misma red Wi-Fi que el lector. El lector aparecerá en su lista de dispositivos como “%s”: emparéjelo desde allí o desde aquí."
 
 msgid "Accept"
-msgstr "Acepto"
+msgstr "Aceptar"
 
 msgid "Decline"
-msgstr "Rechazado"
+msgstr "Rechazar"
 
 msgid "Send file"
 msgstr "Enviar archivo"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Más"
 
 msgid "Pair"
-msgstr "Par"
+msgstr "Vincular"
 
 msgid "Files"
 msgstr "Archivos"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Lo que copiaste por último en el lector"
 
 msgid "Sent"
-msgstr "Sent"
+msgstr "Enviado"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Hacer sonar"
 
 msgid "A notification on the computer"
 msgstr "Una notificación en el ordenador"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Aviso enviado"
 
 msgid "Unpair"
-msgstr "Desemparejamiento"
+msgstr "Desvincular"
 
 msgid "Forget this computer"
 msgstr "Olvídate de esta computadora"
 
 msgid "Unpair %s?"
-msgstr "¿Desemparejamiento de %s?"
+msgstr "¿Desvincular %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Ya no puede enviar nada hasta que se vuelva a emparejar."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Copiado"
 
 msgid "Paired"
-msgstr "Emparejado"
+msgstr "Vinculado"
 
 msgid "Accept the request on the computer"
 msgstr "Acepte la solicitud en el ordenador"

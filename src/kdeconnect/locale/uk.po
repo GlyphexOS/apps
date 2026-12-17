@@ -14,8 +14,8 @@ msgstr "Хоче спарувати з цим читачем"
 msgid "Waiting: accept the request on the computer"
 msgstr "Очікування: прийняття запиту на комп'ютері"
 
-msgid "Paired · connected%s"
-msgstr "Спаровано · з'єднано%s"
+msgid "Paired · connected"
+msgstr "Спаровано · з'єднано"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Спарований · зараз недоступний (та ж мережа Wi-Fi? Запускається KDE Connect?"
@@ -41,14 +41,14 @@ msgstr "невідома помилка"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi вимкнено або не з'єднано: комп'ютери можуть знайти считувальник тільки в мережі Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Видно як «%s» в KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Видно як «%s» в KDE Connect"
 
 msgid "Rename"
 msgstr "Перейменувати"
 
 msgid "Search again"
-msgstr "Пошук знову"
+msgstr "Шукати знову"
 
 msgid "Clipboard…"
 msgstr "Буфер обміну…"
@@ -69,7 +69,7 @@ msgid "Accept"
 msgstr "Прийняти"
 
 msgid "Decline"
-msgstr "Відмовляють"
+msgstr "Відхилити"
 
 msgid "Send file"
 msgstr "Надіслати файл"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Більше"
 
 msgid "Pair"
-msgstr "Пара"
+msgstr "Пов'язати"
 
 msgid "Files"
 msgstr "Файли"
@@ -90,7 +90,7 @@ msgid "to %s"
 msgstr "до %s"
 
 msgid "failed: %s"
-msgstr "не вдалося: %s"
+msgstr "помилка: %s"
 
 msgid "Pair with %s?"
 msgstr "Спарувати з %s?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Те, що ви скопіювали останнім часом на зчитувачі"
 
 msgid "Sent"
-msgstr "Відп"
+msgstr "Надіслано"
 
 msgid "Ping"
-msgstr "Пінг"
+msgstr "Подати сигнал"
 
 msgid "A notification on the computer"
 msgstr "Сповіщення на комп'ютері"
 
 msgid "Pinged"
-msgstr "Пінг"
+msgstr "Сигнал надіслано"
 
 msgid "Unpair"
-msgstr "Розпаювання"
+msgstr "Розірвати зв'язок"
 
 msgid "Forget this computer"
 msgstr "Забудьте про цей комп'ютер"
 
 msgid "Unpair %s?"
-msgstr "Розпаювати %s?"
+msgstr "Розірвати зв'язок із %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Він більше не може нічого відправляти, поки ви знову не спаруєте."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Скопійовано"
 
 msgid "Paired"
-msgstr "Спарені"
+msgstr "Пов'язано"
 
 msgid "Accept the request on the computer"
 msgstr "Прийняти запит на комп'ютері"

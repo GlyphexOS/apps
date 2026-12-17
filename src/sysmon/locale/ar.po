@@ -14,8 +14,8 @@ msgstr "على البطارية"
 msgid "Battery"
 msgstr "البطارية"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · الصحة %d%%"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "بقي %s"
 
 msgid "time left: learning"
-msgstr "الوقت المتبقي: التعلم"
+msgstr "الوقت المتبقي: قيد الحساب"
 
 msgid "%d interrupts/s"
 msgstr "%d وقف/ثانية"
 
 msgid "Memory free"
-msgstr "الذاكرة خالية"
+msgstr "الذاكرة الحرة"
 
 msgid "%d MB"
 msgstr "%d ميغابايت"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "حجم هذا التطبيق %d ميغابايت · هذا التطبيق %d كيلوبايت"
 
 msgid "Storage free"
-msgstr "التخزين مجاني"
+msgstr "المساحة الحرة"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "أنا أركض من أجله"
+msgstr "يعمل منذ"
 
 msgid "Wi-Fi"
 msgstr "واي فاي"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "راصد النظام"
 
 msgid "Busiest tasks"
-msgstr "أكثر المهام ازدحاما"
+msgstr "أكثر المهام نشاطًا"
 
 msgid "Hardware"
 msgstr "معدات الحاسوب"

@@ -48,16 +48,16 @@ msgid " joined"
 msgstr " gick med"
 
 msgid " left"
-msgstr " vänster"
+msgstr " lämnade"
 
 msgid " was invited"
-msgstr " var inbjuden"
+msgstr " bjöds in"
 
 msgid " was banned"
-msgstr " blev förbjudet"
+msgstr " stängdes av"
 
 msgid " asked to join"
-msgstr " bad om att få gå med"
+msgstr " vill gå med"
 
 msgid "%s named the room “%s”"
 msgstr "%s har gett rummet namnet ”%s"
@@ -110,8 +110,8 @@ msgstr "%s nya meddelanden · %s"
 msgid "%s invited you to %s"
 msgstr "%s har bjudit in dig till %s"
 
-msgid "no answer for 150 s"
-msgstr "inget svar på 150 s"
+msgid "Not sent: %s"
+msgstr "Inte skickat: %s"
 
 msgid "The file is gone."
 msgstr "Filen är borta."
@@ -140,6 +140,24 @@ msgstr "kan inte skriva %s"
 msgid "could not decrypt: %s"
 msgstr "det gick inte att dekryptera: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Det här kontot har ingen säker säkerhetskopia ännu."
+
+msgid "That is not a valid recovery key."
+msgstr "Det är ingen giltig återställningsnyckel."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Fel återställningsnyckel eller lösenfras."
+
+msgid "Unlock with your recovery key first."
+msgstr "Lås först upp med din återställningsnyckel."
+
+msgid "No key backup on the server."
+msgstr "Ingen säkerhetskopia av nycklar på servern."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Nyckeln passar inte till säkerhetskopian på servern."
+
 msgid "Matrix"
 msgstr "Matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Logga in på ditt konto"
 
 msgid "Homeserver"
-msgstr "Hemserver"
+msgstr "Server"
 
 msgid "Login token"
 msgstr "Inloggningstoken"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Användarnamn"
 
 msgid "@name:matrix.org or name"
-msgstr "@namn:matrix"
+msgstr "@namn:matrix.org eller namn"
 
 msgid "Password"
 msgstr "Lösenord"
@@ -189,7 +207,7 @@ msgid "OK"
 msgstr "Okej"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "This device is verified"
 msgstr "Denna enhet är verifierad"
@@ -258,7 +276,7 @@ msgid "Not now"
 msgstr "Inte nu"
 
 msgid "Declined"
-msgstr "Avslag"
+msgstr "Avvisad"
 
 msgid "Verify"
 msgstr "Verifiera"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Siffror: %s"
 
 msgid "They don't match"
-msgstr "De stämmer inte överens"
+msgstr "De stämmer inte"
 
 msgid "They match"
-msgstr "De matchar"
+msgstr "De stämmer"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Väntar på att din andra enhet ska bekräfta…"
@@ -284,8 +302,11 @@ msgstr "Väntar på att din andra enhet ska bekräfta…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Verifierad. Den här enheten kan nu läsa dina krypterade meddelanden och är betrodd av dina andra enheter."
 
-msgid "Verification stopped%s"
-msgstr "Verifieringen stoppades%s"
+msgid "Verification stopped: %s"
+msgstr "Verifieringen avbröts: %s"
+
+msgid "Verification stopped."
+msgstr "Verifieringen avbröts."
 
 msgid "Close"
 msgstr "Stäng"
@@ -345,7 +366,7 @@ msgid "Room address"
 msgstr "Rummets adress"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
 msgstr "Gå med"
@@ -357,13 +378,13 @@ msgid "From %s"
 msgstr "Från %s"
 
 msgid "muted"
-msgstr "avstängd"
+msgstr "tystad"
 
 msgid "%s invited you."
 msgstr "%s har bjudit in dig."
 
 msgid "Decline"
-msgstr "Avslag"
+msgstr "Neka"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Inga chattar än. Tryck på + för att starta en."
@@ -377,8 +398,10 @@ msgstr "Den chatten är inte tillgänglig"
 msgid "Encrypted · "
 msgstr "Krypterad · "
 
-msgid "%s members"
-msgstr "%s medlemmar"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s medlem"
+msgstr[1] "%s medlemmar"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Svep åt höger eller tryck här för att se äldre meddelanden"
@@ -396,10 +419,10 @@ msgid "Loading the picture…"
 msgstr "Laddar bilden…"
 
 msgid "file"
-msgstr "file"
+msgstr "fil"
 
-msgid "%stap to download"
-msgstr "%stap för att ladda ner"
+msgid "Tap to download"
+msgstr "Tryck för att ladda ner"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Inte skickat: %s (håll ned för att försöka igen)"
@@ -542,11 +565,14 @@ msgstr "Meddelanden: av"
 msgid "Notifications: on"
 msgstr "Meddelanden: på"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Tryck för att göra dem till %s för den här chatten"
+msgid "Tap to turn them on for this chat"
+msgstr "Tryck för att slå på dem för den här chatten"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Tryck för att stänga av dem för den här chatten"
+
+msgid "Members (%s)"
+msgstr "Medlemmar (%s)"
 
 msgid "Leave this chat"
 msgstr "Lämna chatten"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "Du slutar ta emot meddelanden."
 
 msgid "Leave"
-msgstr "Gå"
+msgstr "Lämna"
 
 msgid "Chat"
 msgstr "Chatt"
@@ -611,6 +637,9 @@ msgstr "Andra ser när du läser deras meddelanden, så att du kan se när du ha
 msgid "This device: %s"
 msgstr "Denna enhet: %s"
 
+msgid "verified"
+msgstr "verifierad"
+
 msgid "not verified"
 msgstr "ej verifierad"
 
@@ -654,7 +683,7 @@ msgid "Session name"
 msgstr "Sessionsnamn"
 
 msgid "Renamed"
-msgstr "Namnändrat"
+msgstr "Namn ändrat"
 
 msgid "Sign out this session"
 msgstr "Logga ut från den här sessionen"
@@ -710,11 +739,20 @@ msgstr "Profilbild ändrats"
 msgid "Sending %s…"
 msgstr "Skickar %s…"
 
-msgid "Not sent: %s"
-msgstr "Inte skickat: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Du är inte inloggad med kontot på någon annan enhet."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi ansluten"
+msgid "The key list did not match"
+msgstr "Nyckellistan stämde inte"
 
-msgid "woke up"
-msgstr "vaknade"
+msgid "A key did not match"
+msgstr "En nyckel stämde inte"
+
+msgid "The emoji did not match"
+msgstr "Emojierna stämde inte"
+
+msgid "Only emoji verification is supported"
+msgstr "Bara verifiering med emoji stöds"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Den andra enhetens nyckel stämde inte med vad den hade utlovat"

@@ -90,7 +90,7 @@ msgid "Noto Sans"
 msgstr "노토 산스"
 
 msgid "less than a minute"
-msgstr ""
+msgstr "1분 미만"
 
 msgid "%s day"
 msgid_plural "%s days"
@@ -132,8 +132,8 @@ msgstr "시계가 아직 설정되지 않았습니다"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "다음에 Wi-Fi가 연결될 때 설정됩니다."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "다음 알람 %s · %s 후"
 
 msgid "No alarm set"
 msgstr "알람 설정 없음"
@@ -157,19 +157,19 @@ msgid "Today"
 msgstr "오늘"
 
 msgid "same time"
-msgstr "동시에"
+msgstr "같은 시각"
 
 msgid "Add a city"
 msgstr "도시를 추가합니다"
 
 msgid "Up to five cities: hold one to remove it"
-msgstr ""
+msgstr "도시는 다섯 개까지: 길게 누르면 지워집니다"
 
 msgid "World clock"
 msgstr "세계시계"
 
 msgid "Move up"
-msgstr "올라가"
+msgstr "위로 이동"
 
 msgid "Remove"
 msgstr "제거"
@@ -217,13 +217,13 @@ msgid "REPEAT"
 msgstr "반복한다"
 
 msgid "Label"
-msgstr "라벨"
+msgstr "이름"
 
 msgid "Snooze"
-msgstr "잠깐"
+msgstr "다시 알림"
 
 msgid "Flash the front light"
-msgstr "전방등이 깜박입니다"
+msgstr "화면 조명 깜박이기"
 
 msgid "Delete this alarm"
 msgstr "이 알람을 삭제합니다"
@@ -241,16 +241,16 @@ msgid "%s is done"
 msgstr "%s가 완료되었습니다"
 
 msgid "%s timer"
-msgstr "%s 타이머"
+msgstr "타이머 %s"
 
 msgid "Paused"
 msgstr "일시 정지됨"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "%s에 울립니다 · 앱을 닫거나 리더가 자고 있어도"
 
 msgid "Resume"
-msgstr "다시 시작해"
+msgstr "계속"
 
 msgid "Pause"
 msgstr "일시 정지"
@@ -265,7 +265,7 @@ msgid "−1 min"
 msgstr "-1분"
 
 msgid "QUICK"
-msgstr "빨리요"
+msgstr "빠르게"
 
 msgid "Name: %s"
 msgstr "이름: %s"
@@ -292,7 +292,7 @@ msgid "Continue"
 msgstr "계속"
 
 msgid "Lap"
-msgstr "노트"
+msgstr "랩"
 
 msgid "Reset"
 msgstr "초기화"
@@ -301,7 +301,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "여기에 라운드가 나타납니다. 스톱워치는 앱을 닫거나 리더가 잠자기 상태에 있을 때도 계속 작동합니다."
 
 msgid "LAP"
-msgstr "랩탑"
+msgstr "랩"
 
 msgid "LAP TIME"
 msgstr "랩타임"
@@ -322,13 +322,13 @@ msgid "Lectern did not accept this setting"
 msgstr "레크터는 이 설정을 받아들이지 않았습니다"
 
 msgid "time was up"
-msgstr "시간이 다 됐다"
+msgstr "시간이 다 됨"
 
 msgid "the reader slept"
-msgstr "독자는 자고 있었다"
+msgstr "절전으로 전환됨"
 
 msgid "book closed"
-msgstr "책이 닫혔습니다"
+msgstr "책을 닫음"
 
 msgid "Sleepy cat"
 msgstr "잠자는 고양이"
@@ -340,7 +340,7 @@ msgid "Cup of tea"
 msgstr "차 한잔 드리겠습니다"
 
 msgid "Bookworm"
-msgstr "북워머"
+msgstr "책벌레"
 
 msgid "Sunny day"
 msgstr "맑은 날입니다"
@@ -349,7 +349,7 @@ msgid "Plain clock"
 msgstr "간단한 시계요"
 
 msgid "Lectern's reading timer"
-msgstr "강연대의 독서 타이머"
+msgstr "Lectern 독서 타이머"
 
 msgid "timer this week"
 msgstr "이번주 타이머"
@@ -361,7 +361,7 @@ msgid "read with a timer"
 msgstr "타이머로 읽기"
 
 msgid "average sitting"
-msgstr "평균 앉아"
+msgstr "평균 읽기 시간"
 
 msgid "read until the end"
 msgstr "끝까지 읽어보세요"
@@ -394,7 +394,7 @@ msgid "Off"
 msgstr "끔"
 
 msgid "HISTORY"
-msgstr "역사"
+msgstr "기록"
 
 msgid "Clear"
 msgstr "지우기"

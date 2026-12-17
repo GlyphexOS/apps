@@ -5,6 +5,12 @@ msgstr ""
 "Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "SCORE"
+msgstr "SKOR"
+
+msgid "BEST"
+msgstr "TERBAIK"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · swipe untuk bergerak"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Permainan baru"
 
 msgid "Keep going"
-msgstr "Teruskan"
+msgstr "Lanjutkan"
 
 msgid "No more moves"
 msgstr "Tidak ada lagi gerakan"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Skor %s"
 
 msgid " · a new best"
 msgstr " · rekor baru"

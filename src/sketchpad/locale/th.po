@@ -11,11 +11,8 @@ msgstr "ไม่สามารถบันทึกได้: %s"
 msgid "Saved “%s”"
 msgstr "บันทึก “%s” เสร็จสมบูรณ์แล้ว"
 
-msgid "Sketch %04d-%02d-%02d %02d.%02d"
-msgstr ""
-
 msgid "Sketch"
-msgstr "วาดรูป สกีต๊อก"
+msgstr "ภาพร่าง"
 
 msgid "Name this sketch"
 msgstr "ตั้งชื่อภาพวาดนี้ว่าอะไร"
@@ -33,13 +30,13 @@ msgid "Save your changes?"
 msgstr "บันทึกการเปลี่ยนแปลงหรือไม่?"
 
 msgid "“%s” was changed."
-msgstr ""
+msgstr "“%s” มีการเปลี่ยนแปลง"
 
 msgid "This sketch has not been saved."
 msgstr "ภาพวาดนี้ยังไม่ได้ถูกบันทึกไว้ โปรดดูที่หน้า รูปภาพ"
 
 msgid "Discard"
-msgstr "ทิ้งไพ่ไป เอาออก"
+msgstr "ทิ้ง"
 
 msgid "Cancel"
 msgstr "ยกเลิก"

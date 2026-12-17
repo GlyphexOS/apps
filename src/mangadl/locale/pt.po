@@ -43,19 +43,19 @@ msgid "From chapter – to chapter"
 msgstr "De capítulo – a capítulo"
 
 msgid "For example 1-20"
-msgstr "Por exemplo"
+msgstr "Por exemplo 1-20"
 
 msgid "No such chapters"
 msgstr "Não há esses capítulos"
 
 msgid "Still coming out"
-msgstr "Ainda está saindo"
+msgstr "Ainda em publicação"
 
 msgid "Finished"
 msgstr "Lido"
 
 msgid "On hiatus"
-msgstr "Há um intervalo"
+msgstr "Em pausa"
 
 msgid "Cancelled"
 msgstr "Cancelado"
@@ -105,7 +105,7 @@ msgid "Off"
 msgstr "Desligado"
 
 msgid "Stop following"
-msgstr "Pare de seguir"
+msgstr "Deixar de seguir"
 
 msgid "Followed: you are told about new chapters."
 msgstr "Seguido: você é informado sobre novos capítulos."
@@ -117,7 +117,7 @@ msgid "Read"
 msgstr "Ler"
 
 msgid "Download again"
-msgstr "Faça o download novamente"
+msgstr "Baixar de novo"
 
 msgid "Delete the file"
 msgstr "Apague o arquivo"
@@ -164,8 +164,11 @@ msgstr "Vários idiomas"
 msgid "Languages on MangaDex"
 msgstr "Idiomas em MangaDex"
 
+msgid "Add a source first (Browse)."
+msgstr "Adicione uma fonte primeiro (Explorar)."
+
 msgid "Searching…"
-msgstr "Buscando…"
+msgstr "Procurando…"
 
 msgid "Search all sources"
 msgstr "Pesquisar todas as fontes"
@@ -200,6 +203,34 @@ msgstr "Endereço do repositório"
 msgid "Add"
 msgstr "Adicionar"
 
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Copy the address"
+msgstr "Copie o endereço"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Open in Browser"
+msgstr "Abrir no navegador"
+
+msgid "Where to find repositories"
+msgstr "Onde encontrar repositórios"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Este app vem sem fontes. A comunidade mantém uma lista de repositórios de extensões em:\n"
+"\n"
+"%s\n"
+"\n"
+"Copie lá o endereço de um repositório e adicione-o aqui. O GlyphexOS não tem ligação com esses sites e não os verifica."
+
 msgid "Switch this source off"
 msgstr "Desligue esta fonte"
 
@@ -220,26 +251,32 @@ msgstr "Adicionar um repositório de extensão…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "O endereço que você usa em Mihon ou em um de seus forks"
 
+msgid "A list kept by the community"
+msgstr "Uma lista mantida pela comunidade"
+
 msgid "How sources work"
 msgstr "Como funcionam as fontes"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Este app vem sem fontes. Os sites vêm de <b>repositórios de extensões</b>, os mesmos endereços que o Mihon e seus derivados usam: adicione um aqui e ative os sites que quiser.</p><p>As extensões em si são programas Android e não rodam neste leitor. Mas a maioria cobre centenas de sites feitos com os mesmos poucos sistemas, e este app os entende. Alguns sites não vão funcionar: os que só aceitam navegadores completos e os que escondem as páginas de propósito.</p><p>Você mesmo pode escrever uma fonte em Lua e colocá-la na pasta <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>O GlyphexOS não tem nada a ver com nenhum site ou repositório. Baixe só o que você pode e apoie os autores: compre o que você ama.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Segure um para desligá-lo"
 
+msgid "None yet: add an extension repository"
+msgstr "Nenhuma ainda: adicione um repositório de extensões"
+
 msgid "Stopped: %s"
-msgstr "Parado: %s"
+msgstr "Interrompido: %s"
 
 msgid "making the comic"
-msgstr "fazendo o quadrinho"
+msgstr "criando o quadrinho"
 
 msgid "page %d of %d"
 msgstr "página %d de %d"
 
 msgid "waiting"
-msgstr "esperando"
+msgstr "aguardando"
 
 msgid "Try again"
 msgstr "Tentar de novo"
@@ -262,7 +299,7 @@ msgid "Nothing is being downloaded."
 msgstr "Nada está sendo baixado."
 
 msgid "Go on"
-msgstr "Vá em frente"
+msgstr "Continuar"
 
 msgid "Pause"
 msgstr "Pausar"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "Margens e números de página"
 
 msgid "Split"
-msgstr "Divisão"
+msgstr "Dividir"
 
 msgid "Two pages, the right one first for manga"
 msgstr "Duas páginas, a da direita em primeiro lugar para o mangá"
 
 msgid "Turn"
-msgstr "Vire"
+msgstr "Girar"
 
 msgid "One page, the reader held sideways"
 msgstr "Uma página, o leitor segurava de lado"
@@ -333,9 +370,6 @@ msgstr "Nunca amplie"
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "As páginas pequenas permanecem pequenas; as grandes são sempre encolhidas"
 
-msgid "Leave"
-msgstr "Saia"
-
 msgid "Close wide gaps between rows"
 msgstr "Fechar grandes lacunas entre as fileiras"
 
@@ -361,16 +395,16 @@ msgid "In the page's colour"
 msgstr "Na cor da página"
 
 msgid "White"
-msgstr "Branco"
+msgstr "Brancas"
 
 msgid "Black"
-msgstr "Preto"
+msgstr "Pretas"
 
 msgid "File"
 msgstr "Arquivo"
 
 msgid "Crop"
-msgstr "Cortar"
+msgstr "Recortar"
 
 msgid "How boldly to crop"
 msgstr "Como corajosamente cortar"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "Tamanho"
 
 msgid "Gaps between panels"
-msgstr "Lacunas entre painéis"
+msgstr "Espaço entre os quadros"
 
 msgid "Cut long strips into screens"
 msgstr "Corte tiras longas em telas"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "Gama"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 não muda os tons de cinza; mais é mais escuro"
 
 msgid "Deepen black and white"
 msgstr "Aprofundar o preto e branco"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "Escaneamentos pálidos ficam com pretos reais"
 
 msgid "Smooth screentones"
-msgstr "Tons de tela suaves"
+msgstr "Suavizar retículas"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Contra padrões ondulados em áreas pontilhadas; um pouco mais suave"
 
 msgid "Sharpen"
-msgstr "Afie"
+msgstr "Nitidez"
 
 msgid "Borders"
-msgstr "Fronteiras"
+msgstr "Bordas"
 
 msgid "To fill the screen around the page"
 msgstr "Para preencher a tela ao redor da página"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "Procure novos capítulos"
 
 msgid "Delete chapters you have finished"
-msgstr "Exclua capítulos que você já terminou"
+msgstr "Excluir capítulos terminados"
 
 msgid "Only files this app made"
 msgstr "Apenas arquivos criados por este aplicativo"
+
+msgid "Show adult sources and manga"
+msgstr "Mostrar fontes adultas e mangá"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Imagens menores do MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Mais rápido, e bom o suficiente para esta tela"
-
-msgid "Show adult sources and manga"
-msgstr "Mostrar fontes adultas e mangá"
 
 msgid "Settings"
 msgstr "Configurações"
@@ -541,6 +575,9 @@ msgstr "Sem novos capítulos"
 
 msgid "Its source is switched off."
 msgstr "Sua fonte está desligada."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Este app vem sem fontes. Toque em Explorar para adicionar um repositório de extensões, como os do Mihon, e escolha os sites que quiser."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Encontre um mangá em Browse ou com a pesquisa, depois baixe os capítulos ou siga-o. As séries que você segue serão exibidas aqui, com o número de novos capítulos."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "Capítulo %s"
 
 msgid "One-shot"
-msgstr "Um tiro"
+msgstr "História curta"
 
 msgid "this chapter is encrypted by the site"
 msgstr "este capítulo está criptografado pelo site"

@@ -14,8 +14,8 @@ msgstr "इस रीडर के साथ जोड़ना चाहता 
 msgid "Waiting: accept the request on the computer"
 msgstr "प्रतीक्षा कर रहा है: कंप्यूटर पर अनुरोध स्वीकार करें"
 
-msgid "Paired · connected%s"
-msgstr "जोड़ा · जुड़ा%s"
+msgid "Paired · connected"
+msgstr "जोड़ा · जुड़ा"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "जोड़ा · अब पहुंचने योग्य नहीं है (उसी वाई-फाई? केडीई कनेक्ट चल रहा है?"
@@ -41,14 +41,14 @@ msgstr "अज्ञात त्रुटि"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "वाई-फाई बंद है या कनेक्ट नहीं है: कंप्यूटर केवल वाई-फाई पर रीडर को ढूंढ सकते हैं।"
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "केडीई कनेक्ट%2$s में “%1$s” के रूप में दिखाई देता है"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "KDE Connect में “%s” नाम से दिखता है"
 
 msgid "Rename"
 msgstr "नाम बदलें"
 
 msgid "Search again"
-msgstr "फिर से खोजें"
+msgstr "फिर खोजें"
 
 msgid "Clipboard…"
 msgstr "क्लिपबोर्ड…"
@@ -66,10 +66,10 @@ msgstr ""
 "अपने कंप्यूटर पर केडीई कनेक्ट स्थापित करें (लिनक्स: kdeconnect पैकेज; विंडोज़ और मैकओएस: kdeconnect.kde.org; ग्नोम: जीएसकनेक्ट एक्सटेंशन) और इसे रीडर के रूप में उसी वाई-फाई में रखें। तब रीडर उपकरणों की सूची में “%s” के रूप में दिखाई देगा: इसे वहां से या यहां से जोड़ें।"
 
 msgid "Accept"
-msgstr "स्वीकार"
+msgstr "स्वीकार करें"
 
 msgid "Decline"
-msgstr "अस्वीकार"
+msgstr "अस्वीकार करें"
 
 msgid "Send file"
 msgstr "फ़ाइल भेजें"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "और"
 
 msgid "Pair"
-msgstr "जोड़ा"
+msgstr "जोड़ी बनाएँ"
 
 msgid "Files"
 msgstr "फ़ाइलें"
@@ -90,7 +90,7 @@ msgid "to %s"
 msgstr "%s को"
 
 msgid "failed: %s"
-msgstr "असफल: %s"
+msgstr "विफल: %s"
 
 msgid "Pair with %s?"
 msgstr "%s के साथ जोड़ा?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "आपने रीडर पर आखिरी बार क्या कॉपी किया था"
 
 msgid "Sent"
-msgstr "सेंट"
+msgstr "भेजा गया"
 
 msgid "Ping"
-msgstr "पिंग"
+msgstr "संकेत भेजें"
 
 msgid "A notification on the computer"
 msgstr "कंप्यूटर पर एक अधिसूचना"
 
 msgid "Pinged"
-msgstr "पिंज्ड"
+msgstr "संकेत भेजा गया"
 
 msgid "Unpair"
-msgstr "जोड़ा तोड़ दें"
+msgstr "जोड़ी हटाएँ"
 
 msgid "Forget this computer"
 msgstr "इस कंप्यूटर को भूल जाओ"
 
 msgid "Unpair %s?"
-msgstr "%s का जोड़ा तोड़ें?"
+msgstr "%s से जोड़ी हटाएँ?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "जब तक आप फिर से जोड़ नहीं देते, तब तक यह कुछ भी नहीं भेज सकता है।"
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "कॉपी हुआ"
 
 msgid "Paired"
-msgstr "जोड़ा"
+msgstr "जोड़ी बनी"
 
 msgid "Accept the request on the computer"
 msgstr "कंप्यूटर पर अनुरोध स्वीकार करें"

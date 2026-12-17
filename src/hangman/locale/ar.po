@@ -17,14 +17,38 @@ msgstr "صعب"
 msgid "All"
 msgstr "الكل"
 
+msgid "Animals"
+msgstr "حيوانات"
+
+msgid "Countries"
+msgstr "دول"
+
+msgid "Food"
+msgstr "طعام"
+
+msgid "Books"
+msgstr "كتب"
+
+msgid "Science"
+msgstr "علوم"
+
+msgid "Everyday"
+msgstr "يوميات"
+
 msgid "Your friend's word"
 msgstr "كلمة صديقك"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d فوز · %d خسار · متتالية %d (أفضل %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s خطأ %s متبقية"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "لا يمكنك الخطأ بعد الآن (%s)"
+msgstr[1] "يمكنك الخطأ مرة واحدة بعد (%s)"
+msgstr[2] "يمكنك الخطأ مرتين بعد (%s)"
+msgstr[3] "يمكنك الخطأ %s مرات بعد"
+msgstr[4] "يمكنك الخطأ %s مرة بعد"
+msgstr[5] "يمكنك الخطأ %s مرة بعد"
 
 msgid "Not in the word: %s"
 msgstr "ليس في الكلمة: %s"
@@ -57,7 +81,7 @@ msgid "%s words"
 msgstr "%s كلمات"
 
 msgid "Hangman"
-msgstr "شنق"
+msgstr "الرجل المشنوق"
 
 msgid "Category"
 msgstr "الفئة"
@@ -75,10 +99,10 @@ msgid "Letters and spaces"
 msgstr "الحروف والفراغات"
 
 msgid "Play"
-msgstr "اللعب"
+msgstr "لعب"
 
 msgid "At least two letters"
 msgstr "على الأقل حرفين"
 
 msgid "Give up"
-msgstr "استسلم"
+msgstr "استسلام"

@@ -108,7 +108,7 @@ msgid "Every day"
 msgstr "Щодня"
 
 msgid "Weekdays"
-msgstr "Дні тижня"
+msgstr "Будні"
 
 msgid "Weekends"
 msgstr "Вихідні"
@@ -117,7 +117,7 @@ msgid "Clock"
 msgstr "Годинник"
 
 msgid "Alarms"
-msgstr "Сигналізація"
+msgstr "Будильники"
 
 msgid "Timer"
 msgstr "Таймер"
@@ -134,8 +134,8 @@ msgstr "Годинник ще не встановили"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Цей параметр встановлюється при наступному підключенні до Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Наступний будильник %s · через %s"
 
 msgid "No alarm set"
 msgstr "Нагадування не встановлено"
@@ -159,7 +159,7 @@ msgid "Today"
 msgstr "Сьогодні"
 
 msgid "same time"
-msgstr "в той же час"
+msgstr "той самий час"
 
 msgid "Add a city"
 msgstr "Додати місто"
@@ -171,7 +171,7 @@ msgid "World clock"
 msgstr "Всесвітній годинник"
 
 msgid "Move up"
-msgstr "Піднімайтеся"
+msgstr "Вгору"
 
 msgid "Remove"
 msgstr "Прибрати"
@@ -219,13 +219,13 @@ msgid "REPEAT"
 msgstr "ПОВТОРЮЙТЕ"
 
 msgid "Label"
-msgstr "Мітка"
+msgstr "Назва"
 
 msgid "Snooze"
-msgstr "Днем"
+msgstr "Відкласти"
 
 msgid "Flash the front light"
-msgstr "Блискуче переднє світло"
+msgstr "Блимнути підсвіткою"
 
 msgid "Delete this alarm"
 msgstr "Вилучити це нагадування"
@@ -248,11 +248,11 @@ msgstr "Таймер %s"
 msgid "Paused"
 msgstr "Призупинено"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Задзвонить о %s · навіть якщо закрити застосунок або рідер спить"
 
 msgid "Resume"
-msgstr "Продовжуйте"
+msgstr "Продовжити"
 
 msgid "Pause"
 msgstr "Пауза"
@@ -294,7 +294,7 @@ msgid "Continue"
 msgstr "Продовжити"
 
 msgid "Lap"
-msgstr "Лап"
+msgstr "Коло"
 
 msgid "Reset"
 msgstr "Скинути"
@@ -303,7 +303,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Тут з'являються кола. Хронометр продовжує працювати, коли ви закриваєте програму або пристрій переходить у режим сну."
 
 msgid "LAP"
-msgstr "ЛАП"
+msgstr "КОЛО"
 
 msgid "LAP TIME"
 msgstr "ЧАС ЗА КОЛО"
@@ -324,13 +324,13 @@ msgid "Lectern did not accept this setting"
 msgstr "Лектор не прийняв це налаштування"
 
 msgid "time was up"
-msgstr "час закінчився"
+msgstr "час вийшов"
 
 msgid "the reader slept"
-msgstr "читач сів"
+msgstr "пристрій заснув"
 
 msgid "book closed"
-msgstr "книга закрита"
+msgstr "книгу закрито"
 
 msgid "Sleepy cat"
 msgstr "Сплячий кіт"
@@ -342,7 +342,7 @@ msgid "Cup of tea"
 msgstr "Чашка чаю"
 
 msgid "Bookworm"
-msgstr "Книжковий черв'як"
+msgstr "Книжковий хробак"
 
 msgid "Sunny day"
 msgstr "Сонячний день"
@@ -351,7 +351,7 @@ msgid "Plain clock"
 msgstr "Простий годинник"
 
 msgid "Lectern's reading timer"
-msgstr "Таймер читання лекторію"
+msgstr "Таймер читання Lectern"
 
 msgid "timer this week"
 msgstr "таймер на цей тиждень"
@@ -363,7 +363,7 @@ msgid "read with a timer"
 msgstr "читання з таймером"
 
 msgid "average sitting"
-msgstr "середній сидячий"
+msgstr "середній сеанс"
 
 msgid "read until the end"
 msgstr "читайте до кінця"

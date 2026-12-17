@@ -23,17 +23,17 @@ msgstr "Zwei Spieler"
 msgid "You (%s) vs computer · %s"
 msgstr "Du (%s) gegen Computer · %s"
 
-msgid "Thinking…"
-msgstr "Denkt nach…"
-
-msgid "%s to play"
-msgstr "%s zum Spielen"
-
 msgid "Black"
 msgstr "Schwarz"
 
 msgid "White"
 msgstr "Weiß"
+
+msgid "Thinking…"
+msgstr "Denkt nach…"
+
+msgid "%s to play"
+msgstr "%s am Zug"
 
 msgid "Your move"
 msgstr "Ihr Zug"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "Der Computer gewinnt"
 
 msgid "Look"
-msgstr "Schauen Sie mal"
+msgstr "Ansehen"
 
 msgid "New game"
 msgstr "Neues Spiel"
@@ -71,13 +71,13 @@ msgstr[0] "%s Zug"
 msgstr[1] "%s Züge"
 
 msgid "Thinking time"
-msgstr "Denkzeit"
+msgstr "Bedenkzeit"
 
 msgid "%s s at most"
 msgstr "%s s maximal"
 
 msgid "Moves considered"
-msgstr "Bewegungen berücksichtigt"
+msgstr "Erwogene Züge"
 
 msgid "Randomness"
 msgstr "Zufälligkeit"
@@ -116,7 +116,7 @@ msgid "Who starts"
 msgstr "Wer beginnt"
 
 msgid "You (black)"
-msgstr "Du (schwarz)"
+msgstr "Du (Schwarz)"
 
 msgid "Random"
 msgstr "Zufällig"

@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "не вдалося створити вашу мету on Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Немає файлу “Hardcover client id.txt” у вашій домашній теці."
+msgstr "У вашій теці немає «Hardcover client id.txt»."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Введіть ІД клієнта вашого додатку з жорсткою обкладинкою."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Ваша програма Hardcover не дозволяє входити за допомогою коду. Відредагуйте його на hardcover.app/account/developer-apps і ввімкніть «Надання авторизації пристрою»."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "У вашій програмі Hardcover відсутні права доступу. Відредагуйте його на hardcover %s."
+msgstr "Вашому застосунку Hardcover бракує дозволів. Змініть його на hardcover.app/account/developer-apps і позначте: %s."
 
 msgid "no answer"
 msgstr "відповідь відсутня"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Спочатку введіть ІД клієнта вашої програми Hardcover."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Немає “Hardcover token.txt” у вашій домашній теці."
+msgstr "У вашій теці немає «Hardcover token.txt»."
 
 msgid "Type the token."
 msgstr "Введіть знак."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "no user"
 
 msgid "Want to read"
-msgstr "Хочу читати"
+msgstr "Хочу прочитати"
 
 msgid "Currently reading"
-msgstr "Зараз читається"
+msgstr "Читаю зараз"
 
 msgid "Read"
 msgstr "Читати"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "Призупинено"
 
 msgid "Did not finish"
-msgstr "Не закінчив"
+msgstr "Не дочитано"
 
 msgid "Ignored"
-msgstr "Ігнорується"
+msgstr "Без уваги"
 
 msgid "no results"
 msgstr "результатів немає"
@@ -93,7 +93,7 @@ msgid "%s min ago"
 msgstr "%s хв тому"
 
 msgid "%s h ago"
-msgstr ""
+msgstr "%s год тому"
 
 msgid "%s d ago"
 msgstr "%s днів тому"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Введіть тут токен або збережіть його як «Hardcover token.txt» в домашній папці цього пристрою для читання (через USB або FTP) і прочитайте його з файлу . Файл вилучається, як тільки токен працює."
 
 msgid "Type the token"
-msgstr "Введіть знак"
+msgstr "Ввести токен"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Прочитайте «Hardcover token"
+msgstr "Прочитати «Hardcover token.txt»"
 
 msgid "Back"
 msgstr "Назад"
 
 msgid "Hardcover"
-msgstr "Тверді обкладинки"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Відстежуйте, що ви читаєте, оцінювати і оглядати книги, дотримуватися цілей читання. Поки ви читаєте на цьому Kobo, ваш прогрес переходить до Hardcover сам по собі."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Введіть ІД клієнта"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Прочитайте “Hardcover client id"
+msgstr "Прочитати «Hardcover client id.txt»"
 
 msgid "Sign in with a code"
 msgstr "Ввійдіть за кодом"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Змінити"
 
 msgid "Use a personal token instead"
-msgstr "Замість цього використовуйте особистий токен"
+msgstr "Використати особистий токен"
 
 msgid "Signed in as %s"
 msgstr "Вхід здійснено як %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "Вхід був відхилений на Hardcover."
 
 msgid "Sign-in failed: %s"
-msgstr "Помилка входу: %s"
+msgstr "Не вдалося увійти: %s"
 
 msgid "Signed in"
 msgstr "Вхід здійснений"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ІД клієнта вашого додатку Hardcover"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "З hardcover"
+msgstr "З hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Зберегти"
@@ -254,8 +254,8 @@ msgstr "Підключіться до Wi-Fi, щоб переглянути св�
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "На цій полиці ще нічого немає. Знайдіть книгу в Пошуку або почайте читати її на цьому Kobo."
 
-msgid "%s pages%s"
-msgstr "%s сторінок%s"
+msgid "%s pages"
+msgstr "%s сторінок"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Сторінка %d з %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Пошук зазнав невдачі: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Пошук твердої обкладинки…"
+msgstr "Пошук у Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Знайдіть будь-яку книгу в твердій обкладинці, а потім встановліть її стан, оцініть її або додайте до списку."
@@ -284,14 +284,11 @@ msgstr[0] "%s книга"
 msgstr[1] "%s книги"
 msgstr[2] "%s книг"
 
-msgid "%s pages"
-msgstr "%s сторінок"
-
 msgid "%s readers"
 msgstr "%s читачі"
 
 msgid "Search Hardcover"
-msgstr "Hardcover"
+msgstr "Шукати в Hardcover"
 
 msgid "Everyone"
 msgstr "Всі"
@@ -330,13 +327,13 @@ msgid "Update"
 msgstr "Оновити"
 
 msgid "Journal"
-msgstr "Журнал"
+msgstr "Щоденник"
 
 msgid "Add to list"
 msgstr "Додати до списку"
 
 msgid "Review"
-msgstr "Перегляд"
+msgstr "Відгук"
 
 msgid "On this Kobo: %s · synced"
 msgstr "На цьому Kobo: %s · синхронізовано"
@@ -390,13 +387,13 @@ msgid "The line you want to remember"
 msgstr "Рядок, який ви хочете запам'ятати"
 
 msgid "Quote saved"
-msgstr "Цитата збережена"
+msgstr "Цитату збережено"
 
 msgid "Could not load the journal"
 msgstr "Не вдалося завантажити журнал"
 
 msgid "Reading journal"
-msgstr "Журнал читання"
+msgstr "Щоденник читання"
 
 msgid "%s books"
 msgstr "%s книги"
@@ -411,16 +408,16 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "У вас ще немає списків: створіть їх на hardcover.app."
 
 msgid "Your review"
-msgstr "Ваша рецензія"
+msgstr "Ваш відгук"
 
 msgid "What did you think?"
 msgstr "Що ти думаєш?"
 
 msgid "Publish"
-msgstr "Опубліковано"
+msgstr "Опублікувати"
 
 msgid "Spoilers?"
-msgstr "Спойлери?"
+msgstr "Є спойлери?"
 
 msgid "Does your review reveal the plot?"
 msgstr "Чи розкриває ваша рецензія сюжет?"
@@ -447,7 +444,7 @@ msgid "This list is empty."
 msgstr "Цей список порожній."
 
 msgid "Refreshing…"
-msgstr "Освіжаючий…"
+msgstr "Оновлення…"
 
 msgid "You"
 msgstr "Ви"
@@ -540,16 +537,16 @@ msgid "Nothing yet."
 msgstr "Поки що нічого."
 
 msgid "Sign out%s"
-msgstr "Вихід%s"
+msgstr "Вийти%s"
 
 msgid " · %s pages"
 msgstr " · %s сторінок"
 
 msgid "Linked"
-msgstr "Поєднано"
+msgstr "Пов'язано"
 
 msgid "Search Hardcover…"
-msgstr "Хардкорний фільм…"
+msgstr "Шукати в Hardcover…"
 
 msgid "Search for %s"
 msgstr "Пошук %s"
@@ -564,7 +561,7 @@ msgid "Which book is “%s”?"
 msgstr "Яка книга це «%s»?"
 
 msgid "Synced"
-msgstr "Sync"
+msgstr "Синхронізовано"
 
 msgid "Requests"
 msgstr "Запити"
@@ -573,7 +570,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Безкоштовний член: 5 000 на місяць"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Прихильник: 50,000 на місяць"
+msgstr "Прихильник: 50 000 на місяць"
 
 msgid "Who can see the quotes?"
 msgstr "Хто може бачити цитати?"
@@ -597,7 +594,7 @@ msgid "already syncing"
 msgstr "вже синхронізується"
 
 msgid "waiting for Wi-Fi"
-msgstr "очікування на Wi-Fi"
+msgstr "очікування Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "зберігання запитів на пізніше цього місяця"

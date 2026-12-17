@@ -122,8 +122,8 @@ function Board:draw_self()
     S.text(x + (220 - f:width(label)) // 2, 42, label, f, ui.WHITE)
     S.text(x + (220 - fv:width(value)) // 2, 76, value, fv, ui.WHITE)
   end
-  box(W - BX - 460, "SCORE", tostring(st.score))
-  box(W - BX - 220, "BEST", tostring(st.best[n] or 0))
+  box(W - BX - 460, tr("SCORE"), tostring(st.score))
+  box(W - BX - 220, tr("BEST"), tostring(st.best[n] or 0))
   S.text(BX, 120, trf("%s x %s · swipe to move", n, n), ui.font(24), ui.DARK)
   S.rrect(BX, BY, BOARD, BOARD, 24, 0x88)
   local gap = 16
@@ -154,7 +154,7 @@ local function after_move()
     ui.dialog{ title = "2048!", text = tr("You made the 2048 tile. Keep going for a higher score?"),
       buttons = { { label = tr("New game"), on_tap = function() new_game(); board:redraw("full") end }, { label = tr("Keep going") } } }
   elseif not can_move() then
-    ui.dialog{ title = tr("No more moves"), text = trf("Score %s%s", st.score, (st.score >= (st.best[st.size] or 0) and tr(" · a new best") or "")),
+    ui.dialog{ title = tr("No more moves"), text = trf("Score %s", st.score) .. (st.score >= (st.best[st.size] or 0) and tr(" · a new best") or ""),
       buttons = { { label = tr("Undo the last move"), on_tap = function()
           if st.prev then st.grid, st.score = st.prev.grid, st.prev.score; st.prev = nil; save(); board:redraw("text") end end },
         { label = tr("New game"), on_tap = function() new_game(); board:redraw("full") end } } }

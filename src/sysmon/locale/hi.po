@@ -14,14 +14,14 @@ msgstr "बैटरी पर"
 msgid "Battery"
 msgstr "बैटरी"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · स्वास्थ्य %d%%"
 
 msgid "Power draw"
-msgstr "पावर ड्रा"
+msgstr "बिजली की खपत"
 
 msgid "%s mW"
 msgstr "%s mW"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "%s बाकी"
 
 msgid "time left: learning"
-msgstr "समय बचा है: सीखना"
+msgstr "बचा समय: हिसाब हो रहा है"
 
 msgid "%d interrupts/s"
 msgstr "%d interrupts/s"
 
 msgid "Memory free"
-msgstr "मेमोरी मुक्त"
+msgstr "खाली मेमोरी"
 
 msgid "%d MB"
 msgstr "%d मेगाबाइट"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%d मेगाबाइट · इस एप्लिकेशन %d केबी"
 
 msgid "Storage free"
-msgstr "भंडारण मुफ्त"
+msgstr "खाली जगह"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "दौड़ रहा है"
+msgstr "चालू है"
 
 msgid "Wi-Fi"
 msgstr "वाई-फाई"

@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "همچنین:"
 
 msgid "Did you mean?"
-msgstr "منظورت چی بود؟"
+msgstr "منظورتان این بود؟"
 
 msgid "Starts like it"
-msgstr "اينطوري شروع ميشه"
+msgstr "همین‌گونه آغاز می‌شود"
 
 msgid "“%s” is not in %s"
 msgstr "«%s» در %s نیست"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: هیچ‌کدام روشن نیستند."
 
 msgid "your dictionaries"
-msgstr "لغت‌نامه‌هایتان را"
+msgstr "واژه‌نامه‌های شما"
 
 msgid "Added to favourites"
 msgstr "به مورد علاقه اضافه شد"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "پیشرفت کارت‌های فلش را بازنشانی کنید"
 
 msgid "Card reset"
-msgstr "کارت ریست شد"
+msgstr "کارت بازنشانی شد"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   «%s» شکلی از «%s» است"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "اخیر"
 
 msgid "did you mean?"
-msgstr "منظورتون چی بود؟"
+msgstr "منظورتان این بود؟"
 
 msgid "No matches"
-msgstr "تماشای فیلم"
+msgstr "نتیجه‌ای نیست"
 
 msgid "Look up"
 msgstr "جستجوی واژه"
 
 msgid "box %s"
-msgstr "جعبه %s"
+msgstr "جعبهٔ %s"
 
 msgid "Remove from favourites"
 msgstr "از مورد علاقه ها حذف کنید"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "در %s"
 
 msgid "Recent searches"
-msgstr "جستجوی اخیر"
+msgstr "جستجوهای اخیر"
 
 msgid "Favourites"
 msgstr "موردعلاقه‌ها"
@@ -101,11 +101,11 @@ msgstr "فهرست کلماتی که در حین خواندن جستجو کرد�
 msgid "Flashcards"
 msgstr "کارت‌های مرور"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "کارت‌های یادآوری شما کلمات مورد علاقه شما هستند%s. برای اضافه کردن یک واژه، آن را روی تعریفش علامت بزنید."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "کارت‌های شما واژه‌های دلخواه و واژه‌هایی است که هنگام خواندن جست‌وجو کرده‌اید. برای افزودن، در تعریف واژه به آن ستاره بدهید."
 
-msgid " and the words you looked up while reading"
-msgstr " و کلماتی که در حین خواندن به دنبالشان بودید"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "کارت‌های شما واژه‌های دلخواه شماست. برای افزودن، در تعریف واژه به آن ستاره بدهید."
 
 msgid "OK"
 msgstr "باشه"
@@ -113,26 +113,22 @@ msgstr "باشه"
 msgid "All done"
 msgstr "انجام شد"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "امروز کارتی برای مرور نیست (%s در دستهٔ شما)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"بعدی‌ها در %s روز%s برمی‌گردند."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "بعدی‌ها %s روز دیگر برمی‌گردند."
+msgstr[1] "بعدی‌ها %s روز دیگر برمی‌گردند."
 
 msgid "Review all anyway"
-msgstr "به هر حال همه رو بررسي کنيد"
+msgstr "با این حال مرور همه"
 
 msgid "Done for today"
-msgstr "برای امروز کار تمام شد"
+msgstr "برای امروز تمام شد"
 
 msgid "%d remembered, %d to practise again"
-msgstr ""
+msgstr "%d به یاد مانده، %d برای تمرین دوباره"
 
 msgid "box %s of 5"
 msgstr "جعبه %s از ۵"
@@ -147,7 +143,7 @@ msgid "Do you know what it means?"
 msgstr "ميدوني معنيش چيه؟"
 
 msgid "Card %d of %d"
-msgstr ""
+msgstr "کارت %d از %d"
 
 msgid "Finished"
 msgstr "تمام‌شده"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  شامل"
 
 msgid "Move up"
-msgstr "بالا برو"
+msgstr "بردن به بالا"
 
 msgid "About this dictionary"
 msgstr "در مورد این لغت‌نامه"
@@ -227,10 +223,12 @@ msgstr ""
 "برای روشن یا خاموش کردن لغت‌نامه به آن ضربه بزنید؛ برای حرکت دادن آن به بالا آن را نگه دارید (نتیجه به این ترتیب نمایش داده می‌شود). لسترن از همان لغت‌نامه‌ها استفاده می‌کند."
 
 msgid "Rescan"
-msgstr "برگرد"
+msgstr "پویش دوباره"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s واژه‌نامه پیدا شد"
+msgstr[1] "%s واژه‌نامه پیدا شد"
 
 msgid "Small"
 msgstr "کوچک"
@@ -248,10 +246,10 @@ msgid "Word of the day"
 msgstr "کلمه روز"
 
 msgid "On the first screen"
-msgstr "در اولین صفحه"
+msgstr "در صفحهٔ نخست"
 
 msgid "Remember searches"
-msgstr "جستجوها رو به خاطر بسپار"
+msgstr "به یاد سپردن جستجوها"
 
 msgid "Keep a list of the words you look up"
 msgstr "یک لیست از کلماتی که جستجو می‌کنید داشته باشید"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "بازنشانی"
 
 msgid "Flashcards reset"
-msgstr "کارتهای هشداری بازسازی شدند"
+msgstr "کارت‌ها از نو شدند"
 
 msgid "Settings"
 msgstr "تنظیمات"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s برای بررسی امروز"
 
 msgid "Nothing to review"
-msgstr "چیزی برای بررسی نیست"
+msgstr "چیزی برای مرور نیست"
 
 msgid "Browse A–Z"
 msgstr "مرورگر A–Z"

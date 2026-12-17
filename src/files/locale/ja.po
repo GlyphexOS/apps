@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%sを削除できませんでした"
 
 msgid "missing: %s"
-msgstr "失踪: %s"
+msgstr "見つかりません: %s"
 
 msgid "folders nested too deeply"
 msgstr "深く埋め込まれたフォルダ"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "%sを添付します"
 
 msgid "Attach"
-msgstr "付けて"
+msgstr "添付"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -47,8 +47,9 @@ msgstr "%s がコピーされました:フォルダを開き、貼り付けを�
 msgid "%s to move: open a folder and tap Paste"
 msgstr "移動する %s:フォルダを開き、貼り付けをタップします"
 
-msgid "Delete %s item%s?"
-msgstr "%s 項目%sを削除しますか？"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s個の項目を削除しますか?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "SDカードから削除されます。 これは元に戻せない。"
@@ -74,14 +75,13 @@ msgstr "%s をコピー中: %d%%"
 msgid "Stopped: %s"
 msgstr "停止: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s個の項目を移動しました"
 
-msgid "Moved "
-msgstr "移動しました "
-
-msgid "Copied "
-msgstr "コピーしました "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s個の項目をコピーしました"
 
 msgid "New folder"
 msgstr "新しいフォルダです"
@@ -150,7 +150,7 @@ msgid "No installed app opens this kind of file"
 msgstr "この種類のファイルを開くアプリがインストールされていません"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "常に.%sファイルを開く"
 
 msgid "Reading manager"
 msgstr "読書アプリ"
@@ -159,22 +159,22 @@ msgid "App"
 msgstr "応用"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "今後%sがすべての.%sファイルを開きます"
 
 msgid "Open “%s” with"
 msgstr "“%s”を開くには"
 
 msgid "Forget choice"
-msgstr "選択は忘れろ"
+msgstr "選択を忘れる"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%sファイルは再び標準のアプリで開きます"
 
 msgid "No app opens this kind of file."
 msgstr "この種類のファイルを開くアプリはありません。"
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "アプリを長押しすると、.%sファイルを常にそれで開きます"
 
 msgid "Cannot open “%s”"
 msgstr "“%s”を開けません"
@@ -185,17 +185,18 @@ msgstr "アプリで開く…"
 msgid "Where: %s"
 msgstr "場所: %s"
 
-msgid "Size: %s%s"
-msgstr "寸法: %s%s"
+msgid "Size: %s"
+msgstr "寸法: %s"
 
-msgid " in %d file%s"
-msgstr " %d ファイル %s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%dファイル"
 
 msgid "Changed: %s"
 msgstr "変更点: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "種類: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (常に %s で開く)"

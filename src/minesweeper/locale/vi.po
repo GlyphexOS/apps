@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "Người mới"
 
 msgid "Intermediate"
-msgstr "Giai đoạn trung cấp"
+msgstr "Trung bình"
 
 msgid "Expert"
 msgstr "Chuyên gia"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Tùy chỉnh"
 
 msgid "Cleared!"
-msgstr "Đã sạch!"
+msgstr "Đã gỡ hết!"
 
 msgid "Boom!"
-msgstr "Boom!"
+msgstr "Bùm!"
 
-msgid "Time %s s%s"
-msgstr "Thời gian %s s%s"
+msgid "Time %s s"
+msgstr "Thời gian %s s"
 
 msgid " · a new best time"
 msgstr " · một thời gian tốt nhất mới"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Anh mở một mỏ."
 
 msgid "Look"
-msgstr "Nhìn này"
+msgstr "Xem"
 
 msgid "New game"
 msgstr "Ván mới"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  %s tốt nhất s"
 
 msgid "Flag: on"
-msgstr "Cờ: bật"
+msgstr "Cắm cờ: bật"
 
 msgid "Flag: off"
-msgstr "Cờ: tắt"
+msgstr "Cắm cờ: tắt"
 
 msgid "Level"
 msgstr "Cấp độ"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s mìn%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s mìn"
 
 msgid " · best %s s"
 msgstr " · tốt nhất %s s"

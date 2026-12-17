@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Ein Matrix-Server unter „%s“ kann nicht erreicht werden”. Überprüfen Sie die Adresse und das WLAN."
+msgstr "Ein Matrix-Server unter „%s“ kann nicht erreicht werden. Überprüfen Sie die Adresse und das WLAN."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
 msgstr "Dieser Server erlaubt nur Single-Sign-On. Melden Sie sich auf einem anderen Gerät an, erstellen Sie dort ein Login-Token (oder verwenden Sie „Mit Token anmelden“) und geben Sie es hier ein."
@@ -45,22 +45,22 @@ msgid "%s changed their picture"
 msgstr "%s hat sein/ihr Bild aktualisiert"
 
 msgid " joined"
-msgstr " Mitglied geworden"
+msgstr " ist beigetreten"
 
 msgid " left"
-msgstr " links"
+msgstr " ist gegangen"
 
 msgid " was invited"
-msgstr " Ich war eingeladen"
+msgstr " wurde eingeladen"
 
 msgid " was banned"
-msgstr " wurde verboten"
+msgstr " wurde verbannt"
 
 msgid " asked to join"
-msgstr " Ich habe mich eingeladen gefühlt"
+msgstr " möchte beitreten"
 
 msgid "%s named the room “%s”"
-msgstr "%s hat den Raum „%s“ benannt”"
+msgstr "%s hat den Raum „%s“ benannt"
 
 msgid "%s changed the topic"
 msgstr "%s hat das Thema geändert"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Du"
 
 msgid "sent a picture"
-msgstr "Ich habe ein Bild geschickt"
+msgstr "hat ein Bild geschickt"
 
 msgid "sent %s"
 msgstr "%s gesendet"
@@ -110,8 +110,8 @@ msgstr "%s neue Nachrichten · %s"
 msgid "%s invited you to %s"
 msgstr "%s hat Sie zu %s eingeladen"
 
-msgid "no answer for 150 s"
-msgstr "Keine Antwort für 150 s"
+msgid "Not sent: %s"
+msgstr "Nicht gesendet: %s"
 
 msgid "The file is gone."
 msgstr "Die Datei ist verschwunden."
@@ -140,6 +140,24 @@ msgstr "%s kann nicht geschrieben werden"
 msgid "could not decrypt: %s"
 msgstr "Konnte nicht entschlüsseln: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Dieses Konto hat noch keine sichere Sicherung (Secret Storage)."
+
+msgid "That is not a valid recovery key."
+msgstr "Das ist kein gültiger Wiederherstellungsschlüssel."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Falscher Wiederherstellungsschlüssel oder falsche Passphrase."
+
+msgid "Unlock with your recovery key first."
+msgstr "Entsperre zuerst mit deinem Wiederherstellungsschlüssel."
+
+msgid "No key backup on the server."
+msgstr "Keine Schlüsselsicherung auf dem Server."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Der Sicherungsschlüssel passt nicht zur Sicherung auf dem Server."
+
 msgid "Matrix"
 msgstr "Matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Melden Sie sich in Ihrem Konto an"
 
 msgid "Homeserver"
-msgstr "Homeserver"
+msgstr "Heimserver"
 
 msgid "Login token"
 msgstr "Login-Token"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Benutzername"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org oder Name"
 
 msgid "Password"
 msgstr "Passwort"
@@ -216,7 +234,7 @@ msgid "The recovery key you saved when you set up secure backup (48 letters and 
 msgstr "Der Wiederherstellungsschlüssel, den Sie bei der Einrichtung des sicheren Backups gespeichert haben (48 Buchstaben und Ziffern in Gruppen von 4) oder Ihre Sicherheitskennphrase."
 
 msgid "Not unlocked"
-msgstr "Nicht freigeschaltet"
+msgstr "Nicht entsperrt"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Entsperrt, aber dort war nichts gespeichert"
@@ -261,7 +279,7 @@ msgid "Declined"
 msgstr "Abgelehnt"
 
 msgid "Verify"
-msgstr "Überprüfen"
+msgstr "Verifizieren"
 
 msgid "Connecting to your other device…"
 msgstr "Verbindung mit dem anderen Gerät hergestellt…"
@@ -276,7 +294,7 @@ msgid "They don't match"
 msgstr "Sie stimmen nicht überein"
 
 msgid "They match"
-msgstr "Sie passen zusammen"
+msgstr "Sie stimmen überein"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Warten auf Bestätigung durch Ihr anderes Gerät…"
@@ -284,14 +302,17 @@ msgstr "Warten auf Bestätigung durch Ihr anderes Gerät…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Verifiziert. Dieses Gerät kann nun Ihre verschlüsselten Nachrichten lesen und wird von Ihren anderen Geräten als vertrauenswürdig eingestuft."
 
-msgid "Verification stopped%s"
-msgstr "Verifizierung wurde gestoppt%s"
+msgid "Verification stopped: %s"
+msgstr "Verifizierung abgebrochen: %s"
+
+msgid "Verification stopped."
+msgstr "Verifizierung abgebrochen."
 
 msgid "Close"
 msgstr "Schließen"
 
 msgid "Try again"
-msgstr "Nochmal versuchen"
+msgstr "Noch einmal versuchen"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "Überprüfen Sie dieses Gerät mit einem anderen Gerät, auf dem Sie angemeldet sind (Telefon oder Computer). Sie werden ein paar Emojis vergleichen."
@@ -342,28 +363,28 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "Zimmeradresse"
+msgstr "Adresse des Raums"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Werde Mitglied"
+msgstr "Beitreten"
 
 msgid "Joining…"
-msgstr "Beitreten…"
+msgstr "Trete bei…"
 
 msgid "From %s"
 msgstr "Von %s"
 
 msgid "muted"
-msgstr "Stummgeschaltet"
+msgstr "stumm"
 
 msgid "%s invited you."
 msgstr "%s hat Sie eingeladen."
 
 msgid "Decline"
-msgstr "Absage"
+msgstr "Ablehnen"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Noch keine Chats. Tippen Sie auf +."
@@ -377,8 +398,10 @@ msgstr "Dieser Chat ist nicht verfügbar"
 msgid "Encrypted · "
 msgstr "Verschlüsselt · "
 
-msgid "%s members"
-msgstr "%s Mitglieder"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s Mitglied"
+msgstr[1] "%s Mitglieder"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Wischen Sie nach rechts oder tippen Sie hier für ältere Nachrichten"
@@ -387,7 +410,7 @@ msgid "Beginning of the conversation"
 msgstr "Beginn des Gesprächs"
 
 msgid "a message"
-msgstr "Eine Nachricht"
+msgstr "eine Nachricht"
 
 msgid "Sending…"
 msgstr "Wird gesendet…"
@@ -396,10 +419,10 @@ msgid "Loading the picture…"
 msgstr "Das Bild wird geladen…"
 
 msgid "file"
-msgstr "file"
+msgstr "Datei"
 
-msgid "%stap to download"
-msgstr "%stap zum Herunterladen"
+msgid "Tap to download"
+msgstr "Zum Herunterladen tippen"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Nicht gesendet: %s (halten)"
@@ -450,7 +473,7 @@ msgid "Send"
 msgstr "Senden"
 
 msgid "Send again"
-msgstr "Senden Sie erneut"
+msgstr "Noch einmal senden"
 
 msgid "Reply"
 msgstr "Antwort"
@@ -510,7 +533,7 @@ msgid "Encrypted (end-to-end)"
 msgstr "Verschlüsselt (End-to-End)"
 
 msgid "Event: %s"
-msgstr "Veranstaltung: %s"
+msgstr "Ereignis: %s"
 
 msgid "Write an encrypted message…"
 msgstr "Schreiben Sie eine verschlüsselte Nachricht…"
@@ -542,11 +565,14 @@ msgstr "Benachrichtigungen: aus"
 msgid "Notifications: on"
 msgstr "Benachrichtigungen: eingeschaltet"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Tippen Sie, um sie für diesen Chat auf %s zu setzen"
+msgid "Tap to turn them on for this chat"
+msgstr "Tippe, um sie für diesen Chat einzuschalten"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Tippe, um sie für diesen Chat auszuschalten"
+
+msgid "Members (%s)"
+msgstr "Mitglieder (%s)"
 
 msgid "Leave this chat"
 msgstr "Verlassen Sie diesen Chat"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "Sie erhalten keine Nachrichten mehr."
 
 msgid "Leave"
-msgstr "Gehen Sie"
+msgstr "Verlassen"
 
 msgid "Chat"
 msgstr "Chat"
@@ -610,6 +636,9 @@ msgstr "Andere sehen, wenn du ihre Nachrichten liest und können dir antworten"
 
 msgid "This device: %s"
 msgstr "Dieses Gerät: %s"
+
+msgid "verified"
+msgstr "verifiziert"
 
 msgid "not verified"
 msgstr "Nicht verifiziert"
@@ -710,11 +739,20 @@ msgstr "Profilbild geändert"
 msgid "Sending %s…"
 msgstr "%s wird gesendet…"
 
-msgid "Not sent: %s"
-msgstr "Nicht gesendet: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Du bist mit diesem Konto auf keinem anderen Gerät angemeldet."
 
-msgid "Wi-Fi connected"
-msgstr "WLAN verbunden"
+msgid "The key list did not match"
+msgstr "Die Schlüsselliste stimmte nicht überein"
 
-msgid "woke up"
-msgstr "Ich wachte auf"
+msgid "A key did not match"
+msgstr "Ein Schlüssel stimmte nicht überein"
+
+msgid "The emoji did not match"
+msgstr "Die Emoji stimmten nicht überein"
+
+msgid "Only emoji verification is supported"
+msgstr "Nur die Verifizierung mit Emoji wird unterstützt"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Der Schlüssel des anderen Geräts passte nicht zu seiner Zusage"

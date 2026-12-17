@@ -17,14 +17,33 @@ msgstr "困难"
 msgid "All"
 msgstr "全部"
 
+msgid "Animals"
+msgstr "动物"
+
+msgid "Countries"
+msgstr "国家"
+
+msgid "Food"
+msgstr "食物"
+
+msgid "Books"
+msgstr "书籍"
+
+msgid "Science"
+msgstr "科学"
+
+msgid "Everyday"
+msgstr "日常"
+
 msgid "Your friend's word"
 msgstr "你的朋友说的话"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d胜 · %d负 · 连胜%d(最佳%d)"
 
-msgid "%s wrong %s left"
-msgstr "%s 错误 %s 左"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "还可以猜错 %s 次"
 
 msgid "Not in the word: %s"
 msgstr "不是在字里行间: %s"
@@ -57,7 +76,7 @@ msgid "%s words"
 msgstr "%s 字"
 
 msgid "Hangman"
-msgstr "绞刑人"
+msgstr "猜单词"
 
 msgid "Category"
 msgstr "分类"
@@ -75,7 +94,7 @@ msgid "Letters and spaces"
 msgstr "字母和空格"
 
 msgid "Play"
-msgstr "播放"
+msgstr "开始"
 
 msgid "At least two letters"
 msgstr "至少两个字母"

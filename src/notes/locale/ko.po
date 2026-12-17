@@ -59,11 +59,12 @@ msgstr "북마크: %s"
 msgid "Favourite chapter: %s"
 msgstr "좋아하는 장: %s"
 
-msgid "%s note%s"
-msgstr "%s 노트%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s개의 노트"
 
 msgid "Open book"
-msgstr "책을 펼쳐라"
+msgstr "책 열기"
 
 msgid "Edit note"
 msgstr "노트 편집"
@@ -84,7 +85,7 @@ msgid "Book"
 msgstr "책"
 
 msgid "note"
-msgstr "참고"
+msgstr "메모"
 
 msgid "All"
 msgstr "모두"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%s 하이라이트"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s개의 노트"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s개의 북마크"
 
-msgid "%s favourite%s"
-msgstr "%s 즐겨찾기%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "즐겨찾기 %s개"
 
 msgid "Rename"
 msgstr "이름 바꾸기"

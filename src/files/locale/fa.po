@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "نتوانست %s را حذف کند"
 
 msgid "missing: %s"
-msgstr "گم شده: %s"
+msgstr "نیست: %s"
 
 msgid "folders nested too deeply"
 msgstr "پوشه‌ها بسیار عمیق تودرتو شده‌اند"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "%s را پیوست کنید"
 
 msgid "Attach"
-msgstr "ببنديد"
+msgstr "پیوست کردن"
 
 msgid "Cancel"
 msgstr "لغو"
@@ -47,8 +47,10 @@ msgstr "%s رونوشت شد: پوشه را باز کنید و روی چسبان
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s برای حرکت: پوشه را باز کنید و روی چسباندن ضربه بزنید"
 
-msgid "Delete %s item%s?"
-msgstr "حذف %s مورد%s؟"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s مورد حذف شود؟"
+msgstr[1] "%s مورد حذف شود؟"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "آنها از کارت SD حذف می‌شوند. این کار را نمی‌توان برگرداند."
@@ -57,7 +59,7 @@ msgid "Delete"
 msgstr "حذف"
 
 msgid "Deleted"
-msgstr "حذف شد"
+msgstr "پاک شد"
 
 msgid "%s could not be deleted"
 msgstr "%s را نمی‌توان حذف کرد"
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "در حال رونوشت از %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "متوقف شده: %s"
+msgstr "متوقف شد: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s مورد جابه‌جا شد"
+msgstr[1] "%s مورد جابه‌جا شد"
 
-msgid "Moved "
-msgstr "حرکت کردم "
-
-msgid "Copied "
-msgstr "کپی شد "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s مورد کپی شد"
+msgstr[1] "%s مورد کپی شد"
 
 msgid "New folder"
 msgstr "پوشه جدید"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "هیچ برنامه نصب شده ای این نوع فایل را باز نمی کند"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "همیشه پرونده‌های .%s را باز می‌کند"
 
 msgid "Reading manager"
 msgstr "برنامهٔ مطالعه"
@@ -159,22 +162,22 @@ msgid "App"
 msgstr "اپلیکیشن"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s اکنون همهٔ پرونده‌های .%s را باز می‌کند"
 
 msgid "Open “%s” with"
 msgstr "باز کردن “%s” با"
 
 msgid "Forget choice"
-msgstr "انتخاب رو فراموش کنيد"
+msgstr "فراموش کردن انتخاب"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "پرونده‌های .%s دوباره با برنامهٔ پیش‌فرض باز می‌شوند"
 
 msgid "No app opens this kind of file."
 msgstr "هیچ برنامه‌ای این نوع فایل را باز نمی‌کند."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "برنامه‌ای را نگه دارید تا پرونده‌های .%s همیشه با آن باز شوند"
 
 msgid "Cannot open “%s”"
 msgstr "“%s” را نمی‌توان باز کرد"
@@ -185,17 +188,19 @@ msgstr "باز کردن با…"
 msgid "Where: %s"
 msgstr "کجا: %s"
 
-msgid "Size: %s%s"
-msgstr "اندازه: %s%s"
+msgid "Size: %s"
+msgstr "اندازه: %s"
 
-msgid " in %d file%s"
-msgstr ""
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d پرونده"
+msgstr[1] "%d پرونده"
 
 msgid "Changed: %s"
 msgstr "تغییر یافته: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "نوع: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (همیشه با %s باز می‌شود)"

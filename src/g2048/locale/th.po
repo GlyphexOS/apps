@@ -5,6 +5,12 @@ msgstr ""
 "Language: th\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "SCORE"
+msgstr "คะแนน"
+
+msgid "BEST"
+msgstr "ดีที่สุด"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · คลิกเพื่อย้าย"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "เกมใหม่"
 
 msgid "Keep going"
-msgstr "ไปต่อเลย ไปต่อไป"
+msgstr "เล่นต่อ"
 
 msgid "No more moves"
 msgstr "ไม่มีทางเลือกอื่นแล้ว อย่าไปขยับอีก"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "คะแนน %s"
 
 msgid " · a new best"
 msgstr " · ทำสถิติใหม่"
@@ -42,16 +48,16 @@ msgid "Start a new game?"
 msgstr "เริ่มเกมใหม่เหรอ?"
 
 msgid "Only the last move can be undone"
-msgstr ""
+msgstr "ย้อนได้เฉพาะตาเดินล่าสุด"
 
 msgid "Board size"
-msgstr "ขนาดของกระดาน ขนาดของแผ่น"
+msgstr "ขนาดกระดาน"
 
 msgid "The classic game"
 msgstr "เกมคลาสสิก มันเป็นเกมที่น่าตื่นเต้นมาก"
 
 msgid "More room"
-msgstr ""
+msgstr "พื้นที่มากขึ้น"
 
 msgid "A long game"
 msgstr "เกมที่ยาวนาน มันเป็นเกมที่ยาวนาน"

@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "Hasidut"
 
 msgid "Commentary"
-msgstr ""
+msgstr "Chú giải"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "Halakha"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "Tư tưởng Do Thái"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "Kabbalah"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "Phụng vụ"
 
 msgid "Midrash"
-msgstr ""
+msgstr "Midrash"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "Mishnah"
 
 msgid "Musar"
-msgstr ""
+msgstr "Musar"
 
 msgid "Other"
 msgstr "Khác"
 
 msgid "Reference"
-msgstr ""
+msgstr "Sách tra cứu"
 
 msgid "Responsa"
-msgstr ""
+msgstr "Responsa"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "Đền thờ thứ hai"
 
 msgid "Talmud"
-msgstr ""
+msgstr "Talmud"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "Tanakh"
 
 msgid "Targum"
-msgstr ""
+msgstr "Targum"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "Tosefta"
 
 msgid "saved"
 msgstr "đã được lưu"
@@ -141,6 +141,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
+"Văn bản, bản dịch và liên kết đến từ Sefaria.org, một thư viện phi lợi nhuận về văn bản Do Thái. Mỗi văn bản có giấy phép riêng, hiển thị ở cuối.\n"
+"\n"
+"Phông chữ Hebrew: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Được rồi"
@@ -170,7 +173,7 @@ msgid "Bookmarks"
 msgstr "Dấu trang"
 
 msgid "From Sefaria.org"
-msgstr "Từ Sefaria"
+msgstr "Từ Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "Đang tìm kiếm các bình luận…"
@@ -179,7 +182,7 @@ msgid "Nothing is linked to this passage."
 msgstr "Không có gì liên quan đến đoạn văn này."
 
 msgid "%d places"
-msgstr "%d vị trí"
+msgstr "%d chỗ"
 
 msgid "Commentaries and connections"
 msgstr "Đánh giá và liên kết"
@@ -233,10 +236,10 @@ msgid "Vowels and cantillation marks"
 msgstr "Nguyên âm và dấu cantillation"
 
 msgid "Vowels"
-msgstr "Nguyên âm"
+msgstr "Dấu nguyên âm"
 
 msgid "Letters only"
-msgstr "Chỉ có chữ cái"
+msgstr "Chỉ chữ cái"
 
 msgid "Show"
 msgstr "Hiện"
@@ -245,7 +248,7 @@ msgid "Text size"
 msgstr "Cỡ chữ"
 
 msgid "Hebrew points"
-msgstr "Điểm Hebrew"
+msgstr "Dấu nguyên âm Hebrew"
 
 msgid "Translation language"
 msgstr "Ngôn ngữ dịch thuật"
@@ -269,10 +272,10 @@ msgid "Contents"
 msgstr "Mục lục"
 
 msgid "Marked"
-msgstr "Được rồi"
+msgstr "Đã đánh dấu"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Đánh dấu"
 
 msgid "Bookmark removed"
 msgstr "Đánh dấu đã được gỡ bỏ"
@@ -296,7 +299,7 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "Mỗi phần được tải một lần, vì vậy toàn bộ cuốn sách có thể đọc mà không cần Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "Nó đã được lưu; điều này tải những gì thiếu."
+msgstr "Đã lưu rồi; việc này chỉ tải phần còn thiếu."
 
 msgid "%s is saved"
 msgstr "%s đã được lưu"
@@ -314,7 +317,7 @@ msgid "%d parts could not be loaded"
 msgstr "Không thể tải %d phần"
 
 msgid "no connection"
-msgstr "không kết nối"
+msgstr "không có kết nối"
 
 msgid "The search did not work"
 msgstr "Việc tìm kiếm không thành công"

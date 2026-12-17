@@ -1,7 +1,7 @@
 # Manga Downloads: writing a source
 
-MangaDex is built in, and extension repositories (the addresses Mihon and its
-forks use) add sites made with Madara, MangaThemesia, or anything plain enough
+The app comes without sources and without repositories. Extension repositories
+that you add (the addresses Mihon and its forks use) bring sites made with Madara, MangaThemesia, or anything plain enough
 to guess. For the rest you can write a source in Lua.
 
 Put a file into `~/.local/share/org.glyphex.mangadl/sources/`, for example

@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "Другие древние книги"
 
 msgid "Ancient"
-msgstr "Древний"
+msgstr "Древние тексты"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "Енох, Юбилеи, Яшер, Заветы двенадцати Патриархов…"
@@ -150,13 +150,22 @@ msgid "Get a Bible"
 msgstr "Получите Библию"
 
 msgid "Public domain translations from eBible.org"
-msgstr "Переводы, находящиеся в общественном достоянии, с eBible"
+msgstr "Переводы в общественном достоянии с eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "На eBible.org нет перевода в общественном достоянии, язык: %s. Эти на английском"
 
 msgid "Language"
 msgstr "Язык"
 
 msgid "All languages"
 msgstr "Все языки"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d перевод"
+msgstr[1] "%d перевода"
+msgstr[2] "%d переводов"
 
 msgid "Already installed"
 msgstr "Уже установлен"
@@ -197,10 +206,10 @@ msgid "%s public-domain translations"
 msgstr "%s переводы в общественном достоянии"
 
 msgid "Cross references"
-msgstr "Перекрестные ссылки"
+msgstr "Перекрёстные ссылки"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Установлено  ·  openbible"
+msgstr "Установлено  ·  openbible.info, CC BY (из Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Около 340 000 связей между стихами, отсортированными по голосам. 2 МБ."
@@ -209,7 +218,7 @@ msgid "Installed"
 msgstr "Установлено"
 
 msgid "Cross references (openbible.info)"
-msgstr "Перекрестные ссылки (openbible"
+msgstr "Перекрёстные ссылки (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s перекрестные ссылки"
@@ -296,7 +305,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Вы решаете, что считается Библией"
 
 msgid "  ·  reading"
-msgstr "  ·  чтение"
+msgstr "  ·  читается"
 
 msgid "Remove %s"
 msgstr "Удалить %s"
@@ -343,20 +352,20 @@ msgstr "Нажмите, чтобы прочитать; удерживайте, �
 msgid "Finished: all %s days"
 msgstr "Завершено: все %s дней"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "День %d из %d  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "День %d из %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s дней назад"
 
 msgid "  ·  ahead"
-msgstr "  ·  вперед"
+msgstr "  ·  с опережением"
 
 msgid "  ·  on track"
 msgstr "  ·  на пути"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "День %s"
 
 msgid "  (today)"
 msgstr "  (сегодня)"
@@ -401,7 +410,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "Чтобы добавить новый стих, удерживайте его во время чтения."
 
 msgid "Sort"
-msgstr "Сорт"
+msgstr "Сортировка"
 
 msgid "Newest first"
 msgstr "Сначала самые новые"
@@ -416,7 +425,7 @@ msgid "Bible notes (GlyphexOS)"
 msgstr "Библийные заметки (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Сохранено в Документы/Библейские заметки"
+msgstr "Сохранено в Documents/Bible notes.txt"
 
 msgid "Text"
 msgstr "Текст"
@@ -425,7 +434,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Размер, пробел, шрифт, макет, курсив, параллель"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Апокрифы, Енох, Книга Мормона…: часть Библии, отдельный раздел или скрытое"
+msgstr "Апокрифы, Енох, Книга Мормона…: часть Библии, отдельный раздел или скрыты"
 
 msgid "Cross references to show"
 msgstr "Перекрестные ссылки для показа"
@@ -452,7 +461,7 @@ msgid "Clear the reading history"
 msgstr "Очистить историю чтения"
 
 msgid "Cleared"
-msgstr "Расчистка"
+msgstr "Очищено"
 
 msgid "About"
 msgstr "О программе"
@@ -491,7 +500,7 @@ msgid "Welcome. Download a Bible to begin: over 100 public-domain translations i
 msgstr "Добро пожаловать. Для начала загрузите Библию: более 100 переводов на многие языки, в том числе Библия короля Якова (также с номерами Стронг), Всемирная английская Библия, Американская стандартная версия, Лютер 1912, Китайская унион версия и Reina-Valera."
 
 msgid "CONTINUE READING"
-msgstr "ЧИТАТЬ ДАЛЕЕ"
+msgstr "ПРОДОЛЖИТЬ ЧТЕНИЕ"
 
 msgid "VERSE OF THE DAY"
 msgstr "СТИХ ДНЯ"
@@ -499,8 +508,11 @@ msgstr "СТИХ ДНЯ"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  ДЕНЯ %s ИЗ %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s день%s до наверстывания"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "нужно наверстать %s день"
+msgstr[1] "нужно наверстать %s дня"
+msgstr[2] "нужно наверстать %s дней"
 
 msgid "Books"
 msgstr "Книги"
@@ -509,7 +521,7 @@ msgid "Search"
 msgstr "Поиск"
 
 msgid "Plans"
-msgstr "План"
+msgstr "Планы"
 
 msgid "History"
 msgstr "История"
@@ -557,10 +569,10 @@ msgid "Back"
 msgstr "Назад"
 
 msgid "Marked"
-msgstr "Заметка"
+msgstr "Отмечено"
 
 msgid "Mark"
-msgstr "Марк"
+msgstr "Отметить"
 
 msgid "Bookmark removed"
 msgstr "Закладка удалена"
@@ -599,10 +611,10 @@ msgid "Dark"
 msgstr "Тёмный"
 
 msgid "Underline"
-msgstr "Подчеркнуть"
+msgstr "Подчёркивание"
 
 msgid "Dashed"
-msgstr "Разбитый"
+msgstr "Пунктир"
 
 msgid "Highlight: change or remove"
 msgstr "Выделение: изменить или удалить"
@@ -698,7 +710,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "В переводах, которые их имеют (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Показать"
+msgstr "Показывать слова с номером Стронга"
 
 msgid "A thin line under them"
 msgstr "Тонкая линия под ними"
@@ -707,10 +719,10 @@ msgid "Parallel translation"
 msgstr "Параллельный перевод"
 
 msgid "  ·  on"
-msgstr "  ·  он"
+msgstr "  ·  вкл."
 
 msgid "  ·  off"
-msgstr "  ·  оф"
+msgstr "  ·  выкл."
 
 msgid "None"
 msgstr "Нет"
@@ -734,10 +746,10 @@ msgid "Not a reference I know"
 msgstr "Я не знаю ни одного такого источника"
 
 msgid "Parallel: off"
-msgstr "Параллель: отв"
+msgstr "Параллельно: выкл."
 
 msgid "Parallel: on"
-msgstr "Параллель: в"
+msgstr "Параллельно: вкл."
 
 msgid "Choose a parallel translation in Text"
 msgstr "Выберите параллельный перевод в Текст"
@@ -778,8 +790,11 @@ msgstr "Мудрость и поэзия"
 msgid "The prophets"
 msgstr "Пророки"
 
-msgid "%d verse%s in %s"
-msgstr "%d стих%s в %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d стих в %s"
+msgstr[1] "%d стиха в %s"
+msgstr[2] "%d стихов в %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  нажмите еще раз для всех"
@@ -800,13 +815,13 @@ msgid "All the words"
 msgstr "Все слова"
 
 msgid "The phrase"
-msgstr "Фраза"
+msgstr "Точная фраза"
 
 msgid "Any word"
-msgstr "Любое слово"
+msgstr "Любое из слов"
 
 msgid "Match"
-msgstr "Матч"
+msgstr "Совпадение"
 
 msgid "Whole words"
 msgstr "Целые слова"
@@ -821,7 +836,7 @@ msgid "Other…"
 msgstr "Прочее…"
 
 msgid "In"
-msgstr "В"
+msgstr "Искать в"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Попробуйте: «любить друг друга», «вера надежда милосердие», «G26» (agapē), «H7225»"
@@ -850,8 +865,8 @@ msgstr "Открыть"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  Найдено %s"
 
-msgid "No cross references for this verse%s"
-msgstr "Нет перекрестных ссылок для этого стиха%s"
+msgid "No cross references for this verse"
+msgstr "Нет перекрестных ссылок для этого стиха"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (с достаточным количеством голосов; см)."

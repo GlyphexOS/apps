@@ -9,55 +9,55 @@ msgid "USB power"
 msgstr "USB-voeding"
 
 msgid "on battery"
-msgstr "op batterij"
+msgstr "op de accu"
 
 msgid "Battery"
 msgstr "Batterij"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · gezondheid %d%%"
 
 msgid "Power draw"
-msgstr "Vermogensverlies"
+msgstr "Stroomverbruik"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "nog %s"
 
 msgid "time left: learning"
-msgstr "resterende tijd: leren"
+msgstr "resterende tijd: wordt bepaald"
 
 msgid "%d interrupts/s"
 msgstr "%d interrupts/s"
 
 msgid "Memory free"
-msgstr "Geheugenvrij"
+msgstr "Vrij geheugen"
 
 msgid "%d MB"
 msgstr "%d MB"
 
 msgid "of %d MB · this app %d KB"
-msgstr ""
+msgstr "of %d MB · this app %d KB"
 
 msgid "Storage free"
-msgstr "Opslag gratis"
+msgstr "Vrije opslag"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Vooruitlopen"
+msgstr "Aan sinds"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Systeemmonitor"
 
 msgid "Busiest tasks"
-msgstr "De drukste taken"
+msgstr "Drukste taken"
 
 msgid "Hardware"
 msgstr "Hardware"

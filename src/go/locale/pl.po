@@ -48,13 +48,13 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Punktacja obszaru: żywe kamienie i miejsca, które je otaczają. Małe kwadraty na planszy pokazują, kto co dostaje; kamienie z kwadratem innego koloru są traktowane jako martwe."
 
 msgid "The computer passes"
-msgstr "Komputer przechodzi"
+msgstr "Komputer pasuje"
 
 msgid "The computer gives up."
 msgstr "Komputer się poddaje."
 
 msgid "Go"
-msgstr "Idź"
+msgstr "Przejdź"
 
 msgid "New game"
 msgstr "Nowa gra"
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Naciśnij ponownie"
 
 msgid "Black to play"
-msgstr "Czarne do gry"
+msgstr "Ruch czarnych"
 
 msgid "White to play"
-msgstr "Białe do gry"
+msgstr "Ruch białych"
 
 msgid "Your turn"
 msgstr "Twoja kolej"
 
 msgid "took %d"
-msgstr "zajęło %d"
+msgstr "zbito %d"
 
 msgid "komi %s"
-msgstr "przyjdź do %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: najpierw zagraj gdzie indziej"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d kamieni dla czarnych"
 
 msgid "Board"
-msgstr "Zarząd"
+msgstr "Plansza"
 
 msgid "A quarter of an hour"
 msgstr "Ćwierć godziny"
 
 msgid "Play against"
-msgstr "Zagraj przeciwko"
+msgstr "Przeciwnik"
 
 msgid "The computer"
 msgstr "Komputer"
@@ -114,13 +114,13 @@ msgid "Strength"
 msgstr "Siła"
 
 msgid "You are"
-msgstr "Jesteś"
+msgstr "Grasz"
 
 msgid "Black (begins)"
-msgstr "Czarny (początek)"
+msgstr "Czarne (zaczynają)"
 
 msgid "White"
-msgstr "Biały"
+msgstr "Białe"
 
 msgid "Handicap"
 msgstr "Handicap"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Punkty białe dostają za grę na drugim biegunie"
 
 msgid "Pass"
-msgstr "Przejście"
+msgstr "Pas"
 
 msgid "Pass?"
-msgstr "- Przejść?"
+msgstr "Pasować?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Kiedy obaj przechodzą jeden po drugim, gra się kończy i jest liczona."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Nie ma już nic do zdobycia: przejść."
 
 msgid "Count"
-msgstr "Hrabia"
+msgstr "Policz"
 
 msgid "Even"
-msgstr "Nawet"
+msgstr "Po równo"
 
 msgid "Black leads by %s"
 msgstr "Czarne prowadzą o %s"

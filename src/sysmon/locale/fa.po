@@ -9,55 +9,55 @@ msgid "USB power"
 msgstr "منبع تغذیه USB"
 
 msgid "on battery"
-msgstr "باتری"
+msgstr "با باتری"
 
 msgid "Battery"
 msgstr "باتری"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · سلامت %d%%"
 
 msgid "Power draw"
-msgstr "برنده شدم"
+msgstr "مصرف برق"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "%s مانده"
 
 msgid "time left: learning"
-msgstr "زمان باقیمانده: یادگیری"
+msgstr "زمان مانده: در حال محاسبه"
 
 msgid "%d interrupts/s"
 msgstr "%d قطع/ثانیه"
 
 msgid "Memory free"
-msgstr "حافظه آزاد"
+msgstr "حافظهٔ خالی"
 
 msgid "%d MB"
 msgstr "%d مگابایت"
 
 msgid "of %d MB · this app %d KB"
-msgstr ""
+msgstr "of %d MB · this app %d KB"
 
 msgid "Storage free"
-msgstr "ذخیره سازی رایگان"
+msgstr "فضای خالی"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "داره مياد"
+msgstr "روشن از"
 
 msgid "Wi-Fi"
 msgstr "وای-فای"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "مانیتور سیستم"
 
 msgid "Busiest tasks"
-msgstr "شلوغ‌ترین کارها"
+msgstr "پرکارترین فرایندها"
 
 msgid "Hardware"
 msgstr "سخت افزار"

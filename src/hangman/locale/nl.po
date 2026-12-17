@@ -17,14 +17,34 @@ msgstr "Moeilijk"
 msgid "All"
 msgstr "Alles"
 
+msgid "Animals"
+msgstr "Dieren"
+
+msgid "Countries"
+msgstr "Landen"
+
+msgid "Food"
+msgstr "Eten"
+
+msgid "Books"
+msgstr "Boeken"
+
+msgid "Science"
+msgstr "Wetenschap"
+
+msgid "Everyday"
+msgstr "Alledaags"
+
 msgid "Your friend's word"
 msgstr "Het woord van je vriend"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d gewonnen · %d verloren · streak %d (best %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s verkeerd %s over"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Nog %s fout over"
+msgstr[1] "Nog %s fouten over"
 
 msgid "Not in the word: %s"
 msgstr "Niet in het woord: %s"
@@ -57,7 +77,7 @@ msgid "%s words"
 msgstr "%s woorden"
 
 msgid "Hangman"
-msgstr "De beul"
+msgstr "Galgje"
 
 msgid "Category"
 msgstr "Categorie"
@@ -75,10 +95,10 @@ msgid "Letters and spaces"
 msgstr "Letters en spaties"
 
 msgid "Play"
-msgstr "Speel"
+msgstr "Spelen"
 
 msgid "At least two letters"
 msgstr "Ten minste twee letters"
 
 msgid "Give up"
-msgstr "Geef op"
+msgstr "Opgeven"

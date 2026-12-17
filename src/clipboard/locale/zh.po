@@ -15,16 +15,16 @@ msgid "Copied: paste it with the Paste button"
 msgstr "复制:使用粘贴按钮将其粘贴"
 
 msgid "Unpin"
-msgstr "解除固定"
+msgstr "取消固定"
 
 msgid "Pin"
-msgstr "针"
+msgstr "固定"
 
 msgid "Pinned: it stays in the history"
 msgstr "固定:它会保留在历史记录中"
 
 msgid "Unpinned"
-msgstr "解绑"
+msgstr "已取消固定"
 
 msgid "Edit"
 msgstr "编辑"
@@ -69,7 +69,7 @@ msgid "%s entries"
 msgstr "%s 条目"
 
 msgid "Entries to keep"
-msgstr "要保留的条目"
+msgstr "保留的条目数"
 
 msgid "(only spaces)"
 msgstr "(仅限空格 )"

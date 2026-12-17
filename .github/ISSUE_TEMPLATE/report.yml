@@ -1,0 +1,12 @@
+name: Report an app
+description: It breaks the policies, or contains something that should not be there
+labels: [policy]
+body:
+  - type: input
+    id: app
+    attributes: { label: "Which app?" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: "What is wrong?", description: "If it is about your rights to a work, name the file and the work." }
+    validations: { required: true }

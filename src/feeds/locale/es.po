@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "Copiado"
 
 msgid "Starred"
-msgstr "Con la estrella"
+msgstr "Con estrella"
 
 msgid "Star"
 msgstr "Estrella"
 
 msgid "Kept under Starred"
-msgstr "Mantenido bajo Con estrellas"
+msgstr "Se guarda en Destacados"
 
 msgid "No longer starred"
-msgstr "Ya no protagoniza"
+msgstr "Ya no está destacado"
 
 msgid "Full text"
 msgstr "Texto completo"
@@ -152,11 +152,11 @@ msgstr "Toque para activar o desactivar"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d alimentación"
-msgstr[1] "%d alimentaciones"
+msgstr[0] "%d canal"
+msgstr[1] "%d canales"
 
 msgid "%d on"
-msgstr "%d en"
+msgstr "%d activos"
 
 msgid "Another feed…"
 msgstr "Otro feed…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "La búsqueda de noticias en segundo plano está ahora activada."
 
 msgid "Show what the feed sends"
-msgstr "Muestra lo que envía el feed"
+msgstr "Mostrar lo que envía el feed"
 
 msgid "Always load the whole article"
 msgstr "Carga siempre el artículo completo"
@@ -243,7 +243,7 @@ msgid "As an OPML file in Documents"
 msgstr "Como archivo OPML en Documentos"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Guardado como Documentos/Feeds"
+msgstr "Guardado como Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
 msgstr "Eliminar imágenes cargadas"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "No se ha cargado todavía"
 
 msgid "Last look: %s"
-msgstr "Último look: %s"
+msgstr "Última consulta: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

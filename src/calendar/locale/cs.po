@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "až do %s"
 
 msgid "Repeats"
-msgstr "Opakování"
+msgstr "Opakuje se"
 
 msgid "None"
 msgstr "Žádné"
 
 msgid "When it starts"
-msgstr "Když to začne"
+msgstr "Při začátku"
 
 msgid "5 minutes before"
 msgstr "5 minut před"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "Název"
 
 msgid "Starts"
-msgstr "Začíná"
+msgstr "Začátek"
 
 msgid "At"
-msgstr "At"
+msgstr "Čas"
 
 msgid "Ends"
-msgstr "Končí"
+msgstr "Konec"
 
 msgid "Until and including"
 msgstr "Do a včetně"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Opakujte"
 
 msgid "Repeat until"
-msgstr "Opakujte dokud"
+msgstr "Opakovat do"
 
 msgid "for ever"
 msgstr "navždy"
@@ -141,7 +141,7 @@ msgid "Reminder: %s"
 msgstr "Připomenutí: %s"
 
 msgid "From the calendar “%s”"
-msgstr "Z kalendáře „%s“”"
+msgstr "Z kalendáře „%s“"
 
 msgid "Delete"
 msgstr "Smazat"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Změnit"
 
 msgid "Copy to mine"
-msgstr "- Kopírováno na mé"
+msgstr "Kopírovat do mého"
 
 msgid "Copied to your own events"
 msgstr "Zkopírováno do vašich vlastních událostí"
@@ -171,10 +171,10 @@ msgid "Event"
 msgstr "Událost"
 
 msgid "read %s"
-msgstr "číst %s"
+msgstr "přečteno %s"
 
 msgid "finished %s"
-msgstr "dokončeno %s"
+msgstr "dočteno %s"
 
 msgid "Nothing planned"
 msgstr "Nic v plánu"
@@ -237,7 +237,7 @@ msgid "Hindu holidays"
 msgstr "Hinduistické svátky"
 
 msgid "Holidays"
-msgstr "Dovolená"
+msgstr "Svátky"
 
 msgid "Not loaded: %s"
 msgstr "Nenaloženo: %s"
@@ -279,13 +279,13 @@ msgid "Done"
 msgstr "Hotovo"
 
 msgid "Show how much I read"
-msgstr "Ukažte"
+msgstr "Ukazovat, kolik čtu"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Malý bar v měsíci a knihy dokončené za jeden den"
 
 msgid "Import an .ics file…"
-msgstr "Importovat soubor"
+msgstr "Importovat soubor .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Vyberte soubor kalendáře"
@@ -294,10 +294,10 @@ msgid "Export my events"
 msgstr "Exportovat mé události"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Jako Documents/Calendar"
+msgstr "Jako Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Uloženo jako Documents/Calendar"
+msgstr "Uloženo jako Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Kalendáře"

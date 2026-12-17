@@ -392,7 +392,7 @@ function Library:draw_self()
     elseif tonumber(ub.rating) and tonumber(ub.rating) > 0 then
       stars(tx, ry + 116, ub.rating, 30)
     elseif b.pages and b.pages ~= json.null then
-      S.text(tx, ry + 118, trf("%s pages%s", b.pages, (b.release_year and b.release_year ~= json.null and (" · " .. b.release_year) or "")), ui.font(22), ui.DARK)
+      S.text(tx, ry + 118, trf("%s pages", b.pages) .. (b.release_year and b.release_year ~= json.null and (" · " .. b.release_year) or ""), ui.font(22), ui.DARK)
     end
     S.fill(M, ry + RH - 1, W - 2 * M, 1, ui.LIGHT)
     self.rows[#self.rows + 1] = { y = ry, h = RH, ub = ub }

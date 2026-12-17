@@ -12,7 +12,7 @@ msgid "Technology"
 msgstr "Teknologi"
 
 msgid "Science"
-msgstr "Ilmu Pengetahuan"
+msgstr "Sains"
 
 msgid "Books and culture"
 msgstr "Buku dan budaya"
@@ -83,10 +83,10 @@ msgid "Star"
 msgstr "Bintang"
 
 msgid "Kept under Starred"
-msgstr "Dijaga di bawah Starred"
+msgstr "Disimpan di Berbintang"
 
 msgid "No longer starred"
-msgstr "Tidak lagi dibintangi"
+msgstr "Tidak lagi berbintang"
 
 msgid "Full text"
 msgstr "Teks lengkap"
@@ -150,10 +150,10 @@ msgstr "Tekan untuk menyala atau mati"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d suplai"
+msgstr[0] "%d feed"
 
 msgid "%d on"
-msgstr "%d pada"
+msgstr "%d nyala"
 
 msgid "Another feed…"
 msgstr "Feed lain…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Mencari berita di latar belakang sekarang sudah aktif."
 
 msgid "Show what the feed sends"
-msgstr "Tampilkan apa yang dikirim oleh suplai"
+msgstr "Tampilkan yang dikirim umpan"
 
 msgid "Always load the whole article"
 msgstr "Selalu muat seluruh artikel"
@@ -240,7 +240,7 @@ msgid "As an OPML file in Documents"
 msgstr "Sebagai berkas OPML di Documents"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Disimpan sebagai Documents/Feeds"
+msgstr "Disimpan sebagai Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
 msgstr "Hapus gambar yang dimuat"
@@ -252,7 +252,7 @@ msgid "Settings"
 msgstr "Pengaturan"
 
 msgid "Feeds"
-msgstr "Suapan"
+msgstr "Umpan"
 
 msgid "Choose feeds"
 msgstr "Pilih feed"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "Belum dimuat"
 
 msgid "Last look: %s"
-msgstr "Lihat terakhir: %s"
+msgstr "Terakhir diperiksa: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

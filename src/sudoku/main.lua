@@ -212,7 +212,7 @@ local function check_done()
   if record and st.hints == 0 then st.best[st.level] = math.floor(t) end
   save()
   ui.after(300, function()
-    ui.dialog{ title = tr("Solved!"), text = trf("Time %s%s%s", fmt_time(t), (st.hints > 0 and (trf(" with %s hints", st.hints)) or ""), ((record and st.hints == 0) and tr("\nA new best time.") or "")),
+    ui.dialog{ title = tr("Solved!"), text = trf("Time %s", fmt_time(t)) .. (st.hints > 0 and (trf(" with %s hints", st.hints)) or "") .. ((record and st.hints == 0) and tr("\nA new best time.") or ""),
       buttons = { { label = tr("Look") }, { label = tr("New puzzle"), on_tap = function() new_game() end } } }
   end)
 end

@@ -37,7 +37,7 @@ msgid "Looking for news…"
 msgstr "뉴스를 찾고 있습니다…"
 
 msgid "Nothing new"
-msgstr "새로운 건 없어요"
+msgstr "새 소식 없음"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -77,16 +77,16 @@ msgid "Copied"
 msgstr "복사됨"
 
 msgid "Starred"
-msgstr "별이 빛나는"
+msgstr "별표 있음"
 
 msgid "Star"
 msgstr "별"
 
 msgid "Kept under Starred"
-msgstr "별이 있는"
+msgstr "별표에 보관됨"
 
 msgid "No longer starred"
-msgstr "더 이상 출연하지 않았다"
+msgstr "별표를 뗐습니다"
 
 msgid "Full text"
 msgstr "전체 텍스트"
@@ -116,7 +116,7 @@ msgid "Mark as read"
 msgstr "읽은 것으로 표시합니다"
 
 msgid "Nothing unread."
-msgstr "미읽은 글이 없습니다."
+msgstr "안 읽은 글이 없습니다."
 
 msgid "Nothing here yet."
 msgstr "아직 아무것도 없습니다."
@@ -150,10 +150,10 @@ msgstr "탭하여 켜거나 끄기"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d 피드"
+msgstr[0] "피드 %d개"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d개 켬"
 
 msgid "Another feed…"
 msgstr "또 다른 피드…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "백그라운드에서 뉴스를 찾는 것은 이제 시작되었습니다."
 
 msgid "Show what the feed sends"
-msgstr "피드가 보내는 것을 표시합니다"
+msgstr "피드가 보낸 내용 보이기"
 
 msgid "Always load the whole article"
 msgstr "항상 기사 전체를 로드합니다"
@@ -240,13 +240,13 @@ msgid "As an OPML file in Documents"
 msgstr "문서에서 OPML 파일로"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "다음으로 저장됨 Documents/Feeds"
+msgstr "Documents/Feeds.opml로 저장했습니다"
 
 msgid "Delete loaded pictures"
-msgstr "로드된 사진을 삭제합니다"
+msgstr "불러온 사진 삭제"
 
 msgid "Deleted"
-msgstr "삭제됨"
+msgstr "삭제함"
 
 msgid "Settings"
 msgstr "설정"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "아직 로드되지 않았습니다"
 
 msgid "Last look: %s"
-msgstr "마지막 룩: %s"
+msgstr "마지막 확인: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

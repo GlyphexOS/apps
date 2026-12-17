@@ -108,7 +108,7 @@ local function finish(won)
   if won and st.level ~= "custom" and (not st.best[st.level] or t < st.best[st.level]) then st.best[st.level] = t; record = true; save() end
   board:redraw("text")
   ui.after(400, function()
-    ui.dialog{ title = won and tr("Cleared!") or tr("Boom!"), text = won and (trf("Time %s s%s", t, (record and tr(" · a new best time") or ""))) or tr("You opened a mine."),
+    ui.dialog{ title = won and tr("Cleared!") or tr("Boom!"), text = won and (trf("Time %s s", t) .. (record and tr(" · a new best time") or "")) or tr("You opened a mine."),
       buttons = { { label = tr("Look") }, { label = tr("New game"), on_tap = function() new_game(); ui.redraw_all("full") end } } }
   end)
 end
@@ -217,7 +217,7 @@ function Bar:on_tap(x)
       elseif i == 2 then flag_mode = not flag_mode; self:redraw("fast")
       else
         local opts = {}
-        for _, l in ipairs(LEVELS) do opts[#opts + 1] = { id = l[1], label = l[2], sub = trf("%s x %s, %s mines%s", l[3], l[4], l[5], (st.best[l[1]] and (trf(" · best %s s", st.best[l[1]])) or "")) } end
+        for _, l in ipairs(LEVELS) do opts[#opts + 1] = { id = l[1], label = l[2], sub = trf("%s x %s, %s mines", l[3], l[4], l[5]) .. (st.best[l[1]] and (trf(" · best %s s", st.best[l[1]])) or "") } end
         opts[#opts + 1] = { id = "custom", label = tr("Custom"), sub = trf("%s x %s, %s mines (tap to change)", st.custom.cols, st.custom.rows, st.custom.mines) }
         ui.choose{ title = tr("Level"), options = opts, selected = st.level, on_choose = function(v)
           st.level = v; save()

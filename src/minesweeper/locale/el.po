@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "Αρχάριος"
 
 msgid "Intermediate"
-msgstr "Ενδιάμεσο"
+msgstr "Μέτριο"
 
 msgid "Expert"
 msgstr "Ειδικός"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Προσαρμοσμένο"
 
 msgid "Cleared!"
-msgstr "Ελεύθερος!"
+msgstr "Καθαρίστηκε!"
 
 msgid "Boom!"
 msgstr "Μπουμ!"
 
-msgid "Time %s s%s"
-msgstr ""
+msgid "Time %s s"
+msgstr "Χρόνος %s δ"
 
 msgid " · a new best time"
 msgstr " · ένα νέο καλύτερο χρόνο"
@@ -33,34 +33,34 @@ msgid "You opened a mine."
 msgstr "Άνοιξες ένα ορυχείο."
 
 msgid "Look"
-msgstr "Κοίτα"
+msgstr "Προβολή"
 
 msgid "New game"
 msgstr "Νέο παιχνίδι"
 
 msgid "%s · %s mines left"
-msgstr ""
+msgstr "%s · μένουν %s νάρκες"
 
 msgid "  ·  best %s s"
 msgstr "  ·  καλύτερο %s σ"
 
 msgid "Flag: on"
-msgstr "Σημαία: ενεργοποιημένη"
+msgstr "Σημαία: ναι"
 
 msgid "Flag: off"
-msgstr "Σημαία: απενεργοποιημένη"
+msgstr "Σημαία: όχι"
 
 msgid "Level"
 msgstr "Επίπεδο"
 
-msgid "%s x %s, %s mines%s"
-msgstr ""
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s νάρκες"
 
 msgid " · best %s s"
 msgstr " · καλύτερο %s σ"
 
 msgid "%s x %s, %s mines (tap to change)"
-msgstr ""
+msgstr "%s x %s, %s νάρκες (πατήστε για αλλαγή)"
 
 msgid "Columns, rows, mines"
 msgstr "Στήλες, σειρές, νάρκες"

@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "チェックメイト：コンピュータの勝ち"
 
 msgid "Draw: stalemate"
-msgstr "引き分け"
+msgstr "引き分け: ステイルメイト"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "引き分け：50手目までは捕獲も歩きもしない"
@@ -42,10 +42,10 @@ msgid "Draw: not enough pieces to mate"
 msgstr "引き分け：マッチする駒が足りない"
 
 msgid "Draw: the same position three times"
-msgstr ""
+msgstr "引き分け: 同じ局面が3回"
 
 msgid "Two players"
-msgstr ""
+msgstr "2人で対戦"
 
 msgid "You (%s) vs computer · %s"
 msgstr "あなた (%s) vs コンピュータ · %s"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "考え中…"
 
 msgid "%s to move%s"
-msgstr "%s を %s に移動します"
+msgstr "%sの番%s"
 
 msgid " · check!"
-msgstr " チェック！"
+msgstr " · チェック!"
 
-msgid "Your move%s"
-msgstr "あなたの手は%sです"
+msgid "Your move"
+msgstr "あなたの番です"
 
 msgid " · you are in check!"
 msgstr " チェックだ！"
@@ -81,7 +81,7 @@ msgid "Knight"
 msgstr "ナイト"
 
 msgid "Promote to"
-msgstr "昇進する"
+msgstr "昇格先"
 
 msgid "Game over"
 msgstr "ゲームオーバーだ"
@@ -102,13 +102,13 @@ msgid "moves ahead it may look"
 msgstr "前進するように見えるかもしれません"
 
 msgid "%s plies"
-msgstr "%s の層"
+msgstr "%s手(半手)"
 
 msgid "Thinking time"
-msgstr "考えてみる時間だ"
+msgstr "考える時間"
 
 msgid "the most it thinks per move"
-msgstr ""
+msgstr "1手に考える最長時間"
 
 msgid "Randomness"
 msgstr "ランダム性"
@@ -132,31 +132,31 @@ msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "0以下は引き分けが楽しく、0以上はプレイする"
 
 msgid "avoids (%s)"
-msgstr "避ける (%s)"
+msgstr "避ける(%s)"
 
 msgid "accepts (%s)"
-msgstr "受け入れる (%s)"
+msgstr "受ける (%s)"
 
 msgid "Piece activity"
-msgstr "ピースアクション"
+msgstr "駒の働き"
 
 msgid "how much it values active pieces"
 msgstr "どれだけの価値があるか"
 
 msgid "King safety"
-msgstr "キングセーフティだ"
+msgstr "キングの安全"
 
 msgid "how much it shelters its king"
 msgstr "どれだけ王を庇護しているか"
 
 msgid "Pawn structure"
-msgstr "歩兵構造"
+msgstr "ポーンの形"
 
 msgid "passed, isolated pawns"
-msgstr "歩兵は孤立して通過した"
+msgstr "パスポーン、孤立ポーン"
 
 msgid "Positional weight"
-msgstr "位置重量"
+msgstr "陣形の重み"
 
 msgid "position against material"
 msgstr "物質に対する位置"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "リセット"
 
 msgid "Opening book"
-msgstr "開運図鑑"
+msgstr "定跡書"
 
 msgid "known first moves, for variety"
 msgstr "変わり者のために"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "ヒント"
 
 msgid "Flip"
-msgstr "ふり返せ"
+msgstr "盤を反転"
 
 msgid "More"
 msgstr "その他"
@@ -222,13 +222,13 @@ msgid "Chess"
 msgstr "チェスだよ"
 
 msgid " · two players"
-msgstr ""
+msgstr " · 2人"
 
 msgid "Resign"
-msgstr "辞めてくれ"
+msgstr "投了"
 
 msgid "You resigned"
-msgstr "辞めたんだろうな"
+msgstr "投了しました"
 
 msgid "Hide coordinates"
 msgstr "座標を隠す"

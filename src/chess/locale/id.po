@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Checkmate: komputer menang"
 
 msgid "Draw: stalemate"
-msgstr "Berakhir imbang: jalan buntu"
+msgstr "Seri: pat"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Draw: 50 gerakan tanpa mengambil atau bergerak pion"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Berpikir…"
 
 msgid "%s to move%s"
-msgstr "%s untuk bergerak%s"
+msgstr "Giliran: %s%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · skak!"
 
-msgid "Your move%s"
-msgstr "Gerakan Anda%s"
+msgid "Your move"
+msgstr "Kalian yang ambil alih"
 
 msgid " · you are in check!"
 msgstr " · Anda di cek!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Belum ada langkah"
 
 msgid "Queen"
-msgstr "Ratu"
+msgstr "Menteri"
 
 msgid "Rook"
-msgstr "Menara"
+msgstr "Benteng"
 
 msgid "Bishop"
-msgstr "Uskup"
+msgstr "Gajah"
 
 msgid "Knight"
-msgstr "Ksatria"
+msgstr "Kuda"
 
 msgid "Promote to"
-msgstr "Meningkatkan"
+msgstr "Promosikan jadi"
 
 msgid "Game over"
 msgstr "Game over"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "bergerak maju sepertinya"
 
 msgid "%s plies"
-msgstr "%s layer"
+msgstr "%s setengah langkah"
 
 msgid "Thinking time"
-msgstr "Waktunya berpikir"
+msgstr "Waktu berpikir"
 
 msgid "the most it thinks per move"
 msgstr "paling banyak yang dipikirkan per gerakan"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "peluang dari gerakan acak"
 
 msgid "Draws"
-msgstr "Berakhir imbang"
+msgstr "Seri"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "di bawah 0 ia senang untuk menarik, di atas 0 ia bermain"
@@ -138,7 +138,7 @@ msgid "accepts (%s)"
 msgstr "menerima (%s)"
 
 msgid "Piece activity"
-msgstr "Aktivitas potongan"
+msgstr "Keaktifan buah"
 
 msgid "how much it values active pieces"
 msgstr "seberapa banyak nilainya pada bilah aktif"
@@ -153,10 +153,10 @@ msgid "Pawn structure"
 msgstr "Struktur pion"
 
 msgid "passed, isolated pawns"
-msgstr "pion yang terisolasi"
+msgstr "pion bebas dan terisolasi"
 
 msgid "Positional weight"
-msgstr "Berat posisi"
+msgstr "Bobot posisi"
 
 msgid "position against material"
 msgstr "posisi terhadap material"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Atur ulang"
 
 msgid "Opening book"
-msgstr "Buku dibuka"
+msgstr "Buku pembukaan"
 
 msgid "known first moves, for variety"
 msgstr "yang dikenal langkah pertama, untuk keragaman"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Petunjuk"
 
 msgid "Flip"
-msgstr "Flip"
+msgstr "Balik"
 
 msgid "More"
 msgstr "Lainnya"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · dua pemain"
 
 msgid "Resign"
-msgstr "Mengundurkan diri"
+msgstr "Menyerah"
 
 msgid "You resigned"
-msgstr "Kau mengundurkan diri"
+msgstr "Anda menyerah"
 
 msgid "Hide coordinates"
 msgstr "Sembunyikan koordinat"

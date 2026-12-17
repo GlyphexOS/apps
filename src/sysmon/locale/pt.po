@@ -14,26 +14,26 @@ msgstr "na bateria"
 msgid "Battery"
 msgstr "Bateria"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · saúde %d%%"
 
 msgid "Power draw"
-msgstr "Consumo de energia"
+msgstr "Consumo"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "faltam %s"
 
 msgid "time left: learning"
-msgstr "tempo restante: aprendizagem"
+msgstr "tempo restante: calculando"
 
 msgid "%d interrupts/s"
 msgstr "%d interrupções/s"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "de %d MB · este aplicativo tem %d KB"
 
 msgid "Storage free"
-msgstr "Armazenamento gratuito"
+msgstr "Espaço livre"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Correndo"
+msgstr "Ligado há"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Monitor do sistema"
 
 msgid "Busiest tasks"
-msgstr "As tarefas mais ocupadas"
+msgstr "Tarefas mais ativas"
 
 msgid "Hardware"
 msgstr "Hardware"

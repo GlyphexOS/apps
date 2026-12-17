@@ -72,7 +72,7 @@ local function device_state(d)
   if d.pair == "incoming" then return tr("Wants to pair with this reader") end
   if d.pair == "requested" then return tr("Waiting: accept the request on the computer") end
   if d.paired then
-    if d.connected then return trf("Paired · connected%s", (d.ip and (" · " .. d.ip) or "")) end
+    if d.connected then return tr("Paired · connected") .. (d.ip and (" · " .. d.ip) or "") end
     return tr("Paired · not reachable now (same Wi-Fi? KDE Connect running?)")
   end
   if d.connected then return tr("Found in your network · not paired") end
@@ -92,7 +92,7 @@ function Screen:draw_self()
   local line
   if not st.running then line = trf("Not running: %s", (st.error or tr("unknown error")))
   elseif not wifi.connected then line = tr("Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi.")
-  else line = trf("Visible as “%s” in KDE Connect%s", st.name, (st.ip and (" · " .. st.ip) or "")) end
+  else line = trf("Visible as “%s” in KDE Connect", st.name) .. (st.ip and (" · " .. st.ip) or "") end
   local fs = ui.font(24)
   S.text_wrap(M, 86, line, fs, W - 2 * M, 2, 4, ui.DARK)
   local y = 152

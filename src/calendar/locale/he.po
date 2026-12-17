@@ -96,10 +96,10 @@ msgid "Starts"
 msgstr "מתחיל"
 
 msgid "At"
-msgstr "אט"
+msgstr "שעה"
 
 msgid "Ends"
-msgstr "סוף"
+msgstr "מסתיים"
 
 msgid "Until and including"
 msgstr "עד ולרבות"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "חוזר"
 
 msgid "Repeat until"
-msgstr "חזור על התהליך עד"
+msgstr "חזרה עד"
 
 msgid "for ever"
 msgstr "לנצח"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "שינוי"
 
 msgid "Copy to mine"
-msgstr "הודעה לשלי"
+msgstr "העתקה ליומן שלי"
 
 msgid "Copied to your own events"
 msgstr "מוקלט לאירועים שלך"
@@ -171,10 +171,10 @@ msgid "Event"
 msgstr "אירוע"
 
 msgid "read %s"
-msgstr "קראת %s"
+msgstr "נקרא %s"
 
 msgid "finished %s"
-msgstr "סיימתי %s"
+msgstr "הסתיים %s"
 
 msgid "Nothing planned"
 msgstr "אין תוכניות"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "חגים הינדים"
 
 msgid "Holidays"
-msgstr "חופשות"
+msgstr "חגים"
 
 msgid "Not loaded: %s"
 msgstr "לא עמוס: %s"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "סיום"
 
 msgid "Show how much I read"
-msgstr "תראה כמה אני קורא"
+msgstr "להציג כמה אני קורא/ת"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "כרטיס קטן בחודש, והספרים הסתיימו ביום אחד"
 
 msgid "Import an .ics file…"
-msgstr "ייבוא קובץ"
+msgstr "ייבוא קובץ .ics…"
 
 msgid "Choose a calendar file"
 msgstr "בחר קובץ לוח שנה"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "ייצוא האירועים שלי"
 
 msgid "As Documents/Calendar.ics"
-msgstr "כמסמכים/Calendar"
+msgstr "בשם Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "נשמר כ-Documents/Calendar"
+msgstr "נשמר בשם Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "לוחות שנה"

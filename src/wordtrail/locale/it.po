@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "Macchina da scrivere"
 
 msgid "Stamps"
-msgstr "Francobolli"
+msgstr "Timbri"
 
 msgid "Plain"
-msgstr "Piano"
+msgstr "Semplice"
 
 msgid "Disc"
-msgstr "Disc"
+msgstr "Disco"
 
 msgid "Night"
 msgstr "Notte"
@@ -90,10 +90,10 @@ msgid "Puzzle of the day"
 msgstr "Puzzle del giorno"
 
 msgid "At ease"
-msgstr "A mio agio"
+msgstr "Con calma"
 
 msgid "free"
-msgstr "libero"
+msgstr "gratis"
 
 msgid "All found"
 msgstr "Tutto trovato"
@@ -107,7 +107,7 @@ msgid "Back"
 msgstr "Indietro"
 
 msgid "Another one"
-msgstr "Un altro"
+msgstr "Un'altra"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -133,13 +133,13 @@ msgid "%d in a row"
 msgstr "%d in una riga"
 
 msgid "Already there"
-msgstr "Già lì"
+msgstr "Già trovata"
 
 msgid "Already in the jar"
 msgstr "Già nel barattolo"
 
 msgid "Bonus word!"
-msgstr "Bonus parola!"
+msgstr "Parola extra!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Il barattolo è pieno: 10 monete"
@@ -151,7 +151,7 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "Questo costa %d monete. Le parole bonus riempiono il barattolo."
 
 msgid "Mix"
-msgstr "Mix"
+msgstr "Mescola"
 
 msgid "Letter"
 msgstr "Lettera"
@@ -169,7 +169,7 @@ msgid "Jar %d / 5"
 msgstr "Barattolo %d / 5"
 
 msgid "Bonus words"
-msgstr "Parole bonus"
+msgstr "Parole extra"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Nessuna ancora: parole che sono reali ma non nel cruciverba."
@@ -181,13 +181,13 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Word Trail"
-msgstr "Word Trail"
+msgstr "Scia di parole"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Disegna una linea attraverso le lettere per formare una parola. Puoi anche toccarli uno per uno; tocca due volte l'ultimo per terminare."
 
 msgid "Tiles"
-msgstr "Piastrelle"
+msgstr "Tessere"
 
 msgid "Ring"
 msgstr "Anello"
@@ -201,7 +201,7 @@ msgstr[0] "Si apre con %d stella"
 msgstr[1] "Si apre con %d stelle"
 
 msgid "Looks"
-msgstr "Guarda"
+msgstr "Aspetti"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -268,8 +268,8 @@ msgstr[1] "%d parole"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Fatto. %d giorno di fila"
+msgstr[1] "Fatto. %d giorni di fila"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

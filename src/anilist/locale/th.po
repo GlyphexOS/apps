@@ -21,16 +21,16 @@ msgid "Plan to read"
 msgstr "วางแผนอ่านหนังสือ"
 
 msgid "Completed"
-msgstr "เสร็จสมบูรณ์แล้ว"
+msgstr "เสร็จแล้ว"
 
 msgid "Paused"
 msgstr "หยุดชั่วคราว กำลังพัก"
 
 msgid "Dropped"
-msgstr "ตกลงมาแล้ว ตกลงไปแล้ว"
+msgstr "เลิกอ่าน"
 
 msgid "Rereading"
-msgstr "กำลังอ่านใหม่ๆ อยู่ครับ"
+msgstr "กำลังอ่านซ้ำ"
 
 msgid "Not signed in"
 msgstr "ยังไม่ได้ล็อกอิน ยังไม่เข้าระบบ"
@@ -49,7 +49,7 @@ msgid "chapter %d"
 msgstr "บทที่ %d"
 
 msgid "volume %d"
-msgstr "ขนาดเสียง %d"
+msgstr "เล่ม %d"
 
 msgid "%s is %s"
 msgstr "%s คือ %s"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "หา %s ไม่พบใน AniList: เลือกมันจากรายการของคุณ รายการของคุณ"
 
 msgid "Action"
-msgstr ""
+msgstr "แอ็กชัน"
 
 msgid "Adventure"
 msgstr "การผจญภัย ความเสี่ยงโชค"
 
 msgid "Comedy"
-msgstr ""
+msgstr "ตลก"
 
 msgid "Drama"
 msgstr "ละคร ดราม่า"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "แฟนตาซี ความฝัน"
 
 msgid "Horror"
-msgstr ""
+msgstr "สยองขวัญ"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "ดนตรี"
 
 msgid "Mystery"
-msgstr "ปริศนา ความลึกลับ"
+msgstr "ลึกลับ"
 
 msgid "Psychological"
-msgstr ""
+msgstr "จิตวิทยา"
 
 msgid "Romance"
-msgstr ""
+msgstr "โรแมนติก"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "ไซไฟ"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "ชีวิตประจำวัน"
 
 msgid "Sports"
-msgstr ""
+msgstr "กีฬา"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "เหนือธรรมชาติ"
 
 msgid "Thriller"
-msgstr ""
+msgstr "ระทึกขวัญ"
 
 msgid "Syncing…"
 msgstr "กำลังทำการ sync…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "นิยาย นวนิยาย"
 
 msgid "One-shot"
-msgstr "ยิงครั้งเดียว"
+msgstr "ตอนเดียวจบ"
 
 msgid "Manhwa"
 msgstr "ฮันชุน"
@@ -175,10 +175,10 @@ msgid "not in your lists"
 msgstr "ไม่ได้อยู่ในรายชื่อของคุณ"
 
 msgid "Chapters read"
-msgstr "บทที่อ่าน"
+msgstr "ตอนที่อ่านแล้ว"
 
 msgid "Volumes read"
-msgstr "หน่วยอ่าน จำนวนแผ่น อ่าน"
+msgstr "จำนวนเล่มที่อ่าน"
 
 msgid "Score"
 msgstr "คะแนน"
@@ -187,7 +187,7 @@ msgid "No score"
 msgstr "ไม่มีคะแนน ไม่มีประตู"
 
 msgid "Times reread"
-msgstr "ไทม์สอ่านใหม่ๆ หนังสือเล่มนี้"
+msgstr "จำนวนครั้งที่อ่านซ้ำ"
 
 msgid "Notes"
 msgstr "บันทึกย่อ"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "นำออก"
 
 msgid "Removed"
-msgstr "ลบออกแล้ว เอาออกไป"
+msgstr "เอาออกแล้ว"
 
 msgid "Adaptation"
-msgstr "การปรับตัว"
+msgstr "ฉบับดัดแปลง"
 
 msgid "Prequel"
-msgstr "เรื่องย่อ"
+msgstr "ภาคก่อนหน้า"
 
 msgid "Sequel"
 msgstr "ภาคต่อ"
 
 msgid "Side story"
-msgstr "เรื่องย่อ"
+msgstr "เรื่องเสริม"
 
 msgid "Spin-off"
-msgstr "เรื่องย่อ สปีน-อฟ"
+msgstr "ภาคแยก"
 
 msgid "Alternative"
-msgstr "ทางเลือกอื่นๆ อีกทางหนึ่ง"
+msgstr "ฉบับอื่น"
 
 msgid "Main story"
 msgstr "เรื่องหลัก"
 
 msgid "Same characters"
-msgstr "ตัวละครเหมือนกัน ตัวละครเดียวกัน"
+msgstr "ตัวละครเดียวกัน"
 
 msgid "Source"
-msgstr "แหล่งข่าว"
+msgstr "ผลงานต้นฉบับ"
 
 msgid "Related"
 msgstr "เกี่ยวข้อง"
@@ -247,39 +247,39 @@ msgid "Summary"
 msgstr "สรุป ข้อสรุป บทความสรุป"
 
 msgid "Compilation"
-msgstr "รวบรวม คลิปโป๊ หนังโป๊"
+msgstr "รวมเล่ม"
 
 msgid "Contains"
-msgstr ""
+msgstr "ประกอบด้วย"
 
 msgid "Finished"
 msgstr "อ่านจบ"
 
 msgid "Still coming out"
-msgstr "ยังคงออกมาอยู่ ยังมีอีกเยอะ"
+msgstr "ยังออกต่อเนื่อง"
 
 msgid "Not out yet"
-msgstr "ยังไม่ออกมา ยังไม่มีข่าว"
+msgstr "ยังไม่วางจำหน่าย"
 
 msgid "Cancelled"
 msgstr "ยกเลิกแล้ว"
 
 msgid "On hiatus"
-msgstr "มันมีช่วงเวลาว่าง"
+msgstr "หยุดพัก"
 
 msgid "Length"
 msgstr "ความยาว"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
-msgstr[0] ""
+msgstr[0] "%d เล่ม"
 
 msgid "%d chapter"
 msgid_plural "%d chapters"
-msgstr[0] ""
+msgstr[0] "%d ตอน"
 
 msgid "By"
-msgstr "ลาก่อน"
+msgstr "โดย"
 
 msgid "Genres"
 msgstr "ประเภท"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "เพิ่มเข้าไปในรายการ"
 
 msgid "Read ch. %d"
-msgstr "อ่าน บทที่ %d"
+msgstr "อ่านตอนที่ %d"
 
 msgid "Download"
 msgstr "ดาวน์โหลด"
@@ -303,10 +303,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "ติดตั้ง Manga Downloads จาก App Store เพื่อโหลดบทลงในเครื่องอ่าน"
 
 msgid "spoiler"
-msgstr "เรื่องเล่าลวงตา"
+msgstr "สปอยล์"
 
 msgid "Readers also like"
-msgstr "ผู้อ่านก็ชอบด้วย"
+msgstr "ผู้อ่านยังชอบ"
 
 msgid "Find it on AniList"
 msgstr "หาดูได้ที่ AniList ดูได้ที่นี่"
@@ -318,13 +318,13 @@ msgid "Searching…"
 msgstr "กำลังค้นหา…"
 
 msgid "read to chapter %d"
-msgstr ""
+msgstr "อ่านถึงตอนที่ %d"
 
 msgid "read to volume %d"
 msgstr "อ่านไปยัง Volume %d"
 
 msgid "started"
-msgstr "เริ่มต้น"
+msgstr "เริ่มแล้ว"
 
 msgid "not read yet"
 msgstr "ยังไม่ได้อ่าน ยังไม่มี"
@@ -333,7 +333,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "ไม่พบใน AniList คลิกเพื่อเลือก"
 
 msgid "not synced"
-msgstr "ไม่ได้ปรับสมดุล ไม่เข้ากัน"
+msgstr "ยังไม่ซิงค์"
 
 msgid "matched at the next sync"
 msgstr "ตรงกับการ sync ครั้งต่อไป"
@@ -378,7 +378,10 @@ msgstr ""
 "คัดลอกรหัสผ่านทั้งหมด มันยาวประมาณหนึ่งพันตัวอักษร คัดลอกรหัสผ่านทั้งหมด"
 
 msgid "Signed in as %s"
-msgstr ""
+msgstr "ลงชื่อเข้าใช้เป็น %s"
+
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "คัดลอก%sแล้ว หากใช้ KDE Connect จะมีบนโทรศัพท์หรือคอมพิวเตอร์ของคุณด้วย"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "การเข้าใช้งาน AniList เกิดขึ้นบนโทรศัพท์หรือคอมพิวเตอร์ มีเพียงโต๊กเกอร์ที่มันให้คุณเท่านั้นที่จะมาที่เครื่องอ่าน"
@@ -387,7 +390,7 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. ครั้งเดียว: เปิด anilist.co/settings/developer และสร้างไคลเอนต์ใหม่ ชื่อใดก็ได้; ในฐานะที่อยู่ส่งต่อเขียน https://anilist.co/api/v2/oauth/pin. มันแสดงหมายเลข ID หรือหมายเลขสั้นๆ พิมพ์ลงไปด้านล่าง"
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  เปิดบนโทรศัพท์หรือคอมพิวเตอร์:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3. อนุมัติ และคัดลอก long token ออกไป นำมันมาที่นี่: คัดลอกมันในขณะที่ KDE Connect เชื่อมต่อ (จากนั้นปะ) หรือบันทึกมันเป็นแฟ้มข้อความและวางมันในเอกสารด้วย FTP หรือ USB"
@@ -401,11 +404,32 @@ msgstr "บัญชี ชื่อบัญชี"
 msgid "Looking at the public lists of %s"
 msgstr "กำลังมองหารายชื่อสาธารณะของ %s"
 
+msgid "The sign-in address"
+msgstr "ที่อยู่สำหรับลงชื่อเข้าใช้"
+
 msgid "Type the client ID"
 msgstr "พิมพ์หมายเลขลูกค้า"
 
 msgid "Client ID"
 msgstr "หมายเลขลูกค้า"
+
+msgid "Copy the sign-in address"
+msgstr "คัดลอกที่อยู่สำหรับลงชื่อเข้าใช้"
+
+msgid "The client ID comes first"
+msgstr "ต้องมี ID ไคลเอนต์ก่อน"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "ที่อยู่สำหรับลงชื่อเข้าใช้มี ID ไคลเอนต์ของคุณอยู่ สร้างไคลเอนต์ในหน้านักพัฒนาของ AniList แล้วพิมพ์ ID ที่นี่"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Copy that page's address"
+msgstr "คัดลอกที่อยู่ของหน้านั้น"
+
+msgid "The address"
+msgstr "ที่อยู่"
 
 msgid "Paste the token"
 msgstr "ใส่รหัสเข้าไป เอาออกมา"
@@ -450,7 +474,7 @@ msgid "Romaji"
 msgstr "โรมาจิ"
 
 msgid "Native"
-msgstr "พื้นเมือง"
+msgstr "ภาษาต้นฉบับ"
 
 msgid "not signed in"
 msgstr "ยังไม่ได้ล็อกอิน คุณยังไม่ได้ล็อกอิน"
@@ -492,13 +516,13 @@ msgid "Settings"
 msgstr "การตั้งค่า"
 
 msgid "Trending now"
-msgstr "กำลังฮิตตอนนี้"
+msgstr "กำลังนิยม"
 
 msgid "Most popular"
 msgstr "ยอดนิยมที่สุด ยอดนิยมมากที่สุด"
 
 msgid "Top rated"
-msgstr "อันดับสูงสุด ยอดเยี่ยมมาก"
+msgstr "คะแนนสูงสุด"
 
 msgid "New this year"
 msgstr "ใหม่ในปีนี้"
@@ -519,7 +543,7 @@ msgid "By genre…"
 msgstr "ตามประเภท…"
 
 msgid "Discover"
-msgstr "ค้นพบ"
+msgstr "สำรวจ"
 
 msgid "Search manga"
 msgstr "ค้นหามังงะ"
@@ -538,7 +562,7 @@ msgid "%s on AniList"
 msgstr "%s ใน AniList"
 
 msgid "Loaded"
-msgstr "เตรียมยิงแล้ว"
+msgstr "โหลดแล้ว"
 
 msgid "This list is empty."
 msgstr "รายการนี้ว่างเปล่า ไม่มีสินค้าในชุด"
@@ -553,4 +577,4 @@ msgid "synced %s"
 msgstr "ทำการ sync %s"
 
 msgid "only looking"
-msgstr "แค่มองดู มันก็แค่นั้น"
+msgstr "ดูอย่างเดียว"

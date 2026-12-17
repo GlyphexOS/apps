@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "กระดาษ"
 
 msgid "Pebbles"
-msgstr "กรวดหิน"
+msgstr "ก้อนกรวด"
 
 msgid "Ink"
 msgstr "หมึก"
@@ -18,16 +18,16 @@ msgid "Typewriter"
 msgstr "เครื่องพิมพ์"
 
 msgid "Stamps"
-msgstr "ตรา สติกเกอร์"
+msgstr "ตราประทับ"
 
 msgid "Plain"
-msgstr "ธรรมดาๆ ง่ายๆ"
+msgstr "เรียบง่าย"
 
 msgid "Disc"
-msgstr "ดิสก์"
+msgstr "แผ่นกลม"
 
 msgid "Night"
-msgstr "ราตรีสวัสดิ์ค่ะ"
+msgstr "กลางคืน"
 
 msgid "Flower"
 msgstr "ดอกไม้"
@@ -39,7 +39,7 @@ msgid "Hills"
 msgstr "เขาสูงๆ"
 
 msgid "Waves"
-msgstr ""
+msgstr "คลื่น"
 
 msgid "Starry sky"
 msgstr "ท้องฟ้ามีดวงดาว"
@@ -75,7 +75,7 @@ msgid "The Mountain Hut"
 msgstr "กระท่อมบนเขา หมู่บ้านแห่งความสุข"
 
 msgid "The Market"
-msgstr ""
+msgstr "ตลาด"
 
 msgid "The Observatory"
 msgstr "สถานีวิจัย เดอะ ออสโซเปอร์เซ็ทโวเรียม"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "ปริศนาประจำวัน คำถามของวัน"
 
 msgid "At ease"
-msgstr "ใจเย็นๆ"
+msgstr "ตามสบาย"
 
 msgid "free"
 msgstr "ฟรี"
@@ -106,23 +106,23 @@ msgid "Back"
 msgstr "กลับ"
 
 msgid "Another one"
-msgstr "อีกอันนึง"
+msgstr "อีกหนึ่ง"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
-msgstr[0] ""
+msgstr[0] "ติดต่อกัน %d วัน"
 
 msgid "New look: %s (see Looks)"
 msgstr "รูปลักษณ์ใหม่: %s (ดู รูปลักษณ์)"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "Well done"
-msgstr "เยี่ยมมากๆ ทำได้ดีมาก"
+msgstr "เก่งมาก"
 
 msgid "Perfect"
-msgstr "เยี่ยมเลย ยอดเยี่ยม"
+msgstr "สมบูรณ์แบบ"
 
 msgid "%d points"
 msgstr "%d แต้ม"
@@ -131,13 +131,13 @@ msgid "%d in a row"
 msgstr "%d ในแถว"
 
 msgid "Already there"
-msgstr "อยู่แล้ว อยู่ที่นั่นแล้ว"
+msgstr "พบแล้ว"
 
 msgid "Already in the jar"
 msgstr "อยู่ในขวดแล้ว ใส่ลงไปในกระป๋อง"
 
 msgid "Bonus word!"
-msgstr "คำบอกเล่าพิเศษ!"
+msgstr "คำโบนัส!"
 
 msgid "The jar is full: 10 coins"
 msgstr "ขวดเต็มแล้ว 10 เหรียญ เหรียญละ 10 บาท"
@@ -149,13 +149,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "มันมีค่า %d เหรียญ นี่คือราคาของเหรียญ คำโบนัสเติมขวดให้เต็ม"
 
 msgid "Mix"
-msgstr "ผสม"
+msgstr "สลับ"
 
 msgid "Letter"
-msgstr "จดหมาย จดหมายจดหมาย"
+msgstr "ตัวอักษร"
 
 msgid "Letter · 10"
-msgstr "10"
+msgstr "ตัวอักษร · 10"
 
 msgid "Word"
 msgstr "คำ"
@@ -167,7 +167,7 @@ msgid "Jar %d / 5"
 msgstr "ขวด %d /5ขวด"
 
 msgid "Bonus words"
-msgstr "คำบอกเล่าฟรีๆ คำพูดพิเศษ"
+msgstr "คำโบนัส"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "ยังไม่ได้: คำที่จริง แต่ไม่ได้อยู่ในปริศนา"
@@ -179,39 +179,39 @@ msgid "OK"
 msgstr "โอเค เอาล่ะ"
 
 msgid "Word Trail"
-msgstr "คำสายลม"
+msgstr "เส้นทางคำ"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "วาดเส้นผ่านตัวอักษรเพื่อสร้างคำ. คุณสามารถแตะมันได้ทีละอัน แตะครั้งสุดท้ายสองครั้งเพื่อจบ การทำ"
 
 msgid "Tiles"
-msgstr ""
+msgstr "แผ่นตัวอักษร"
 
 msgid "Ring"
-msgstr "แหวนนะ แหวน"
+msgstr "วงแหวน"
 
 msgid "Backdrop"
 msgstr "ฉากหลัง"
 
 msgid "Opens with %d star"
 msgid_plural "Opens with %d stars"
-msgstr[0] ""
+msgstr[0] "เปิดได้เมื่อมี %d ดาว"
 
 msgid "Looks"
-msgstr ""
+msgstr "รูปลักษณ์"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
 msgstr[0] "คุณมี%dดาว ดาวละเท่าไหร่"
 
 msgid "Letters"
-msgstr "จดหมาย ใบจดหมาย"
+msgstr "ตัวอักษร"
 
 msgid "Words"
 msgstr "คำ คำพูด"
 
 msgid "Kind of words"
-msgstr "คำพูดแบบนั้นแหละ คำพูดที่ไม่ดี"
+msgstr "ประเภทของคำ"
 
 msgid "Everyday words"
 msgstr "คำทั่วไป คำที่ใช้กันทุกวัน"
@@ -223,7 +223,7 @@ msgid "Rare ones too"
 msgstr "หายากด้วย พวกที่หายาก"
 
 msgid "Points"
-msgstr ""
+msgstr "คะแนน"
 
 msgid "Stars"
 msgstr "ดวงดาว ดาว"
@@ -254,7 +254,7 @@ msgstr "คำใน เข้าไป"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] ""
+msgstr[0] "%d ตัวอักษร"
 
 msgid "%d word"
 msgid_plural "%d words"
@@ -262,7 +262,7 @@ msgstr[0] "%d คำ ห้าคำ คำเดียว"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] "เสร็จแล้ว%dวันติดๆกัน กินต่อเนื่อง"
+msgstr[0] "เสร็จแล้ว ติดต่อกัน %d วัน"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"
@@ -283,4 +283,4 @@ msgstr[0] "%d ดาว"
 
 msgid "%d coin"
 msgid_plural "%d coins"
-msgstr[0] ""
+msgstr[0] "%d เหรียญ"

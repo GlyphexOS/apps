@@ -5,6 +5,12 @@ msgstr ""
 "Language: he\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "ניקוד"
+
+msgid "BEST"
+msgstr "שיא"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · הסר את המקשים כדי לזוז"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "משחק חדש"
 
 msgid "Keep going"
-msgstr "תמשיך"
+msgstr "להמשיך"
 
 msgid "No more moves"
 msgstr "אין יותר צעדים"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "תוצאה %s"
 
 msgid " · a new best"
 msgstr " · שיא חדש"

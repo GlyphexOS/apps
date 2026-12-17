@@ -334,7 +334,7 @@ function L.download(B, e)
   local where = to_books and tr("Books/Downloads (it appears in your library)") or tr("the Downloads folder")
   local url = st.url or (e.url ~= "" and e.url) or nil
   local use_app = url and url:match("^https?://") and gx.packages.get("org.glyphex.downloads")
-  ui.dialog{ title = tr("Save this file?"), text = trf("%s\n%s\n\nIt is saved to %s.%s", name, ui.size_text(st.size), where, (use_app and tr("\n\n“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save).") or "")),
+  ui.dialog{ title = tr("Save this file?"), text = trf("%s\n%s\n\nIt is saved to %s.", name, ui.size_text(st.size), where) .. (use_app and tr("\n\n“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save).") or ""),
     buttons = (function()
       local b = { { label = tr("Cancel"), on_tap = function() B.back() end } }
       if use_app then

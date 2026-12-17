@@ -23,17 +23,17 @@ msgstr "שני שחקנים"
 msgid "You (%s) vs computer · %s"
 msgstr "אתה (%s) מול המחשב · %s"
 
-msgid "Thinking…"
-msgstr "חושב…"
-
-msgid "%s to play"
-msgstr "%s לשחק"
-
 msgid "Black"
 msgstr "שחור"
 
 msgid "White"
 msgstr "לבן"
+
+msgid "Thinking…"
+msgstr "חושב…"
+
+msgid "%s to play"
+msgstr "התור: %s"
 
 msgid "Your move"
 msgstr "המסע שלך"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "המחשב מנצח"
 
 msgid "Look"
-msgstr "תראה"
+msgstr "להביט"
 
 msgid "New game"
 msgstr "משחק חדש"
@@ -67,17 +67,17 @@ msgstr "תסתכל קדימה (בכל מקרה)"
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] "צעד אחד"
+msgstr[0] "מסע %s"
 msgstr[1] "%s מסעים"
 
 msgid "Thinking time"
-msgstr "זמן לחשוב"
+msgstr "זמן חשיבה"
 
 msgid "%s s at most"
 msgstr "%s s לכל היותר"
 
 msgid "Moves considered"
-msgstr "החלטות נבחנות"
+msgstr "מסעים שנשקלו"
 
 msgid "Randomness"
 msgstr "אקראיות"
@@ -116,7 +116,7 @@ msgid "Who starts"
 msgstr "מי מתחיל"
 
 msgid "You (black)"
-msgstr "אתה (שחור)"
+msgstr "את/ה (שחור)"
 
 msgid "Random"
 msgstr "אקראי"

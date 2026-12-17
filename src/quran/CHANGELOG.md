@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.1.0 (2026-12-17)
+
+- Asks which translation you want when it is opened for the first time, beginning with the ones in
+  your language.
+- Translations and tafsirs are sorted by language, yours first; each language is called by its own
+  name.
+- The language of the hadith follows the language of the reader until you choose another.
+- Translations: missing texts added and wrong words corrected in all languages.
+
+## 1.0.0 (2026-12-16)
+
+- First version: the Arabic text, 290 translations, tafsirs, hadith, prayer times, Qibla, adhkar and
+  a reading plan.

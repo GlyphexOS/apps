@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d trong số %d"
 
 msgid "One moment"
-msgstr "Chờ chút"
+msgstr "Chờ một chút"
 
 msgid "Page or file %d of %d"
 msgstr "Trang hoặc tập tin %d trong %d"
@@ -36,31 +36,31 @@ msgid "%s grey now (%s)."
 msgstr "%s giờ màu xám (%s)."
 
 msgid "file is"
-msgstr "file is"
+msgstr "tệp"
 
 msgid "files are"
-msgstr "các tập tin là"
+msgstr "tệp"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s thành %s: ít hơn %s %%."
 
 msgid "%s grey already."
 msgstr "%s đã xám."
 
 msgid "file was"
-msgstr "tập tin was"
+msgstr "tệp"
 
 msgid "files were"
-msgstr "tập tin đã"
+msgstr "tệp"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s được để nguyên như cũ (một định dạng không thể ghi hoặc bị hư hại)."
 
 msgid "picture was"
-msgstr "bức ảnh là"
+msgstr "ảnh"
 
 msgid "pictures were"
-msgstr "những bức ảnh là"
+msgstr "ảnh"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Dừng: phần còn lại không thay đổi."
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Vẫn chưa có tập tin EPUB, CBZ hay CBR trong thư viện. (Trang sách PDF và MOBI không thể thay đổi"
 
 msgid "Nothing matches."
-msgstr "Không có gì trùng khớp."
+msgstr "Không có gì khớp."
 
 msgid "High"
 msgstr "Cao"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Làm ảnh của nó xám?"
 
 msgid "Grey already"
-msgstr "Màu xám rồi"
+msgstr "Đã là màu xám"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s không có màu nào trong đó. Không có gì để làm cả."

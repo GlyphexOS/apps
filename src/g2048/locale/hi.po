@@ -5,6 +5,12 @@ msgstr ""
 "Language: hi\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "अंक"
+
+msgid "BEST"
+msgstr "सर्वश्रेष्ठ"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · चलने के लिए स्विच करें"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "नया खेल"
 
 msgid "Keep going"
-msgstr "चलते रहो"
+msgstr "जारी रखें"
 
 msgid "No more moves"
 msgstr "अब और चाल नहीं चलती"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "स्कोर %s"
 
 msgid " · a new best"
 msgstr " · एक नया सर्वश्रेष्ठ"

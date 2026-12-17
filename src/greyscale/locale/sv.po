@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d av %d"
 
 msgid "One moment"
-msgstr "Vänta lite"
+msgstr "Ett ögonblick"
 
 msgid "Page or file %d of %d"
 msgstr "Sida eller fil %d av %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s grå nu (%s)."
 
 msgid "file is"
-msgstr "filen är"
+msgstr "fil"
 
 msgid "files are"
-msgstr "filer är"
+msgstr "filer"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s blev %s: %s%% mindre."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s är redan grått."
 
 msgid "file was"
-msgstr "filen var"
+msgstr "fil"
 
 msgid "files were"
-msgstr "filer var"
+msgstr "filer"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s lämnas som de är (ett format som inte kan skrivas, eller skadat)."
 
 msgid "picture was"
-msgstr "bilden var"
+msgstr "bild"
 
 msgid "pictures were"
-msgstr "bilder var"
+msgstr "bilder"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Stoppad: resten ändrades inte."
@@ -81,7 +81,7 @@ msgid "Not converted"
 msgstr "Inte konverterad"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "Nothing to do"
 msgstr "Inget att göra"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Det finns inga EPUB-, CBZ- eller CBR-filer i biblioteket ännu. (PDF- och MOBI-böcker kan inte ändras"
 
 msgid "Nothing matches."
-msgstr "Inget stämmer överens."
+msgstr "Inget matchar."
 
 msgid "High"
 msgstr "Hög"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Göra bilderna grå?"
 
 msgid "Grey already"
-msgstr "Redan grå"
+msgstr "Redan i grått"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s har ingen färg i sig. Inget att göra."

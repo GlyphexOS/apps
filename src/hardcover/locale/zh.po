@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "您的目标无法创建在 硬皮: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "您的主文件夹中没有“硬皮客户端id.txt ” 。"
+msgstr "你的主文件夹中没有“Hardcover client id.txt”。"
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "键入您的 Hardcover 应用程序的 Client ID。"
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "您的 Hardcover 应用不允许使用代码登录。 在 hardcover.app/account/developer-apps 上编辑它,并打开“设备授权授予 ” 。"
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "您的 Hardcover 应用缺少权限。 在 hardcover %s."
+msgstr "你的 Hardcover 应用缺少权限。请在 hardcover.app/account/developer-apps 编辑并勾选：%s。"
 
 msgid "no answer"
 msgstr "没有回答"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "首先键入您的 Hardcover 应用程序的 Client ID。"
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "您的主文件夹中没有“硬皮证券.txt ” 。"
+msgstr "你的主文件夹中没有“Hardcover token.txt”。"
 
 msgid "Type the token."
 msgstr "输入令牌。"
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "没有用户"
 
 msgid "Want to read"
-msgstr "想读书"
+msgstr "想读"
 
 msgid "Currently reading"
-msgstr "当前正在阅读"
+msgstr "在读"
 
 msgid "Read"
 msgstr "阅读"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "暂停"
 
 msgid "Did not finish"
-msgstr "没有完成"
+msgstr "未读完"
 
 msgid "Ignored"
-msgstr "被忽略"
+msgstr "已忽略"
 
 msgid "no results"
 msgstr "没有结果"
@@ -96,7 +96,7 @@ msgid "%s h ago"
 msgstr "%s 小时前"
 
 msgid "%s d ago"
-msgstr ""
+msgstr "%s 天前"
 
 msgid "Library"
 msgstr "书库"
@@ -141,13 +141,13 @@ msgid "Type the token"
 msgstr "输入令牌"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "阅读“硬皮证券"
+msgstr "读取“Hardcover token.txt”"
 
 msgid "Back"
 msgstr "返回"
 
 msgid "Hardcover"
-msgstr "硬皮书"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "跟踪你读过的书,评分和评论书籍,保持阅读目标。 在这本Kobo上阅读时,您的进度会自动转到硬皮书。"
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "输入客户端ID"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "阅读“硬皮客户端id"
+msgstr "读取“Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "使用代码登录"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "更改"
 
 msgid "Use a personal token instead"
-msgstr "使用个人令牌"
+msgstr "改用个人令牌"
 
 msgid "Signed in as %s"
 msgstr "已以 %s 登录"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "硬皮书的登录被拒绝。"
 
 msgid "Sign-in failed: %s"
-msgstr "登录失败: %s"
+msgstr "登录失败：%s"
 
 msgid "Signed in"
 msgstr "登录"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "您的应用程序的 Client ID"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "来自 hardcover"
+msgstr "来自 hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "保存"
@@ -254,8 +254,8 @@ msgstr "连接到Wi-Fi网络即可查看您的图书。"
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "这个货架上还没有任何东西。 搜索中找到图书,或在Kobo上开始阅读。"
 
-msgid "%s pages%s"
-msgstr "%s页面%s"
+msgid "%s pages"
+msgstr "%s 页"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "页面%d,共%d页"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "搜索失败: %s"
 
 msgid "Searching Hardcover…"
-msgstr "搜索硬皮书…"
+msgstr "正在搜索 Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "查找任何硬皮书籍,然后设置其状态、评分或添加到列表中。"
@@ -282,14 +282,11 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s本书"
 
-msgid "%s pages"
-msgstr "%s 页"
-
 msgid "%s readers"
 msgstr "%s 读者"
 
 msgid "Search Hardcover"
-msgstr "搜索"
+msgstr "在 Hardcover 中搜索"
 
 msgid "Everyone"
 msgstr "大家"
@@ -319,7 +316,7 @@ msgid "PROGRESS"
 msgstr "进展情况"
 
 msgid "page %d of %d"
-msgstr ""
+msgstr "第 %d 页，共 %d 页"
 
 msgid "page %s"
 msgstr "%s 页"
@@ -328,13 +325,13 @@ msgid "Update"
 msgstr "更新"
 
 msgid "Journal"
-msgstr "日记"
+msgstr "日志"
 
 msgid "Add to list"
 msgstr "添加到列表"
 
 msgid "Review"
-msgstr "回顾"
+msgstr "书评"
 
 msgid "On this Kobo: %s · synced"
 msgstr "关于这本Kobo: %s · 同步"
@@ -343,7 +340,7 @@ msgid "Put it on a shelf first"
 msgstr "先把它放在一个架子上，然后再放到另一个架子上"
 
 msgid "Not changed: %s"
-msgstr "未变: %s"
+msgstr "未更改：%s"
 
 msgid "Remove from your shelves?"
 msgstr "从货架上拿走？"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "这本书"
 
 msgid "Your thoughts…"
-msgstr "你的想法…"
+msgstr "你的感想…"
 
 msgid "Who can see it?"
 msgstr "谁能看见它？"
@@ -388,13 +385,13 @@ msgid "The line you want to remember"
 msgstr "您想要记住的那一行"
 
 msgid "Quote saved"
-msgstr "报价已保存"
+msgstr "引文已保存"
 
 msgid "Could not load the journal"
 msgstr "无法加载日志"
 
 msgid "Reading journal"
-msgstr "阅读日记"
+msgstr "阅读日志"
 
 msgid "%s books"
 msgstr "%s 书籍"
@@ -409,7 +406,7 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "您还没有列表:在 hardcover.app."
 
 msgid "Your review"
-msgstr "你的评论"
+msgstr "你的书评"
 
 msgid "What did you think?"
 msgstr "你觉得呢？"
@@ -418,7 +415,7 @@ msgid "Publish"
 msgstr "发布"
 
 msgid "Spoilers?"
-msgstr "预告片？"
+msgstr "包含剧透吗？"
 
 msgid "Does your review reveal the plot?"
 msgstr "你的评论是否揭示了剧情？"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "您的购物车内没有商品。"
 
 msgid "Refreshing…"
-msgstr "清新…"
+msgstr "正在刷新…"
 
 msgid "You"
 msgstr "你"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "还没有."
 
 msgid "Sign out%s"
-msgstr "注销%s"
+msgstr "退出登录%s"
 
 msgid " · %s pages"
 msgstr " · %s 页"
 
 msgid "Linked"
-msgstr "链接"
+msgstr "已关联"
 
 msgid "Search Hardcover…"
-msgstr "搜索 硬皮书…"
+msgstr "在 Hardcover 中搜索…"
 
 msgid "Search for %s"
 msgstr "搜索 %s"
@@ -560,7 +557,7 @@ msgid "Which book is “%s”?"
 msgstr "“%s”是哪本书？"
 
 msgid "Synced"
-msgstr "同步"
+msgstr "已同步"
 
 msgid "Requests"
 msgstr "请求"
@@ -569,7 +566,7 @@ msgid "Free member: 5,000 a month"
 msgstr "免费会员:每月5,000"
 
 msgid "Supporter: 50,000 a month"
-msgstr "支持者:每月50,000"
+msgstr "赞助者：每月 50,000 次"
 
 msgid "Who can see the quotes?"
 msgstr "谁可以看到报价？"
@@ -593,7 +590,7 @@ msgid "already syncing"
 msgstr "已经同步"
 
 msgid "waiting for Wi-Fi"
-msgstr "等待Wi-Fi"
+msgstr "正在等待 Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "保存请求,以待本月晚些时候"

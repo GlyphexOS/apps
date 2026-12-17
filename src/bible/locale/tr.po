@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "Diğer antik kitaplar"
 
 msgid "Ancient"
-msgstr "Eski"
+msgstr "Eski metinler"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "Henok, Jübileler, Yaşer, On İki Peygamberin Vasiyetnameleri…"
@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "Erken Hristiyan yazıları"
 
 msgid "Early Christian"
-msgstr "Erken Hristiyan"
+msgstr "İlk Hristiyanlar"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "Barnabas, Hermas'ın Çobanları, Nikodim'in İncili…"
@@ -99,7 +99,7 @@ msgid "The wisdom books in 60 days"
 msgstr "Bilgelik kitapları 60 günde"
 
 msgid "Job, Psalms, Proverbs, Ecclesiastes, Song of Songs"
-msgstr ""
+msgstr "Eyüp, Mezmurlar, Özdeyişler, Vaiz, Ezgiler Ezgisi"
 
 msgid "%s OT books"
 msgstr "%s OT kitapları"
@@ -150,13 +150,21 @@ msgid "Get a Bible"
 msgstr "İncil al"
 
 msgid "Public domain translations from eBible.org"
-msgstr "eBible"
+msgstr "eBible.org'dan kamu malı çeviriler"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "eBible.org'da %s dilinde kamu malı bir çeviri yok: bunlar İngilizce"
 
 msgid "Language"
 msgstr "Dil"
 
 msgid "All languages"
 msgstr "Tüm diller"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d çeviri"
+msgstr[1] "%d çeviri"
 
 msgid "Already installed"
 msgstr "Çoktan yüklendi"
@@ -197,10 +205,10 @@ msgid "%s public-domain translations"
 msgstr "%s public-domain çevirileri"
 
 msgid "Cross references"
-msgstr "Karşılaştırma"
+msgstr "Çapraz başvurular"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Yüklü  ·  openbible"
+msgstr "Yüklü  ·  openbible.info, CC BY (Treasury of Scripture Knowledge kaynaklı)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Ayetlerin arasında, oylara göre sıralanmış yaklaşık 340.000 bağlantı. 2 MB."
@@ -209,7 +217,7 @@ msgid "Installed"
 msgstr "Yüklü"
 
 msgid "Cross references (openbible.info)"
-msgstr "Cross references (openbible"
+msgstr "Çapraz başvurular (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s çarpık referanslar"
@@ -278,7 +286,7 @@ msgid "Main books"
 msgstr "Ana defterler"
 
 msgid "Own section"
-msgstr "Özel bölüm"
+msgstr "Ayrı bölüm"
 
 msgid "Book by book"
 msgstr "Kitap"
@@ -296,7 +304,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Neyin İncil olduğuna siz karar verin"
 
 msgid "  ·  reading"
-msgstr "  ·  okuma"
+msgstr "  ·  okunuyor"
 
 msgid "Remove %s"
 msgstr "%s'yi kaldırın"
@@ -343,20 +351,20 @@ msgstr "Okumak için dokun; silmek için tut"
 msgid "Finished: all %s days"
 msgstr "Bitti: %s gün"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr ""
+msgid "Day %d of %d  ·  %d%%"
+msgstr "Gün %d / %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  Geride %s gün kaldı"
 
 msgid "  ·  ahead"
-msgstr "  ·  i̇leri"
+msgstr "  ·  önde"
 
 msgid "  ·  on track"
 msgstr "  ·  yolunda"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "Gün %s"
 
 msgid "  (today)"
 msgstr "  (bugün)"
@@ -401,7 +409,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "Okurken bir ayet tutarsanız, bir ayet daha ekleyeceksiniz."
 
 msgid "Sort"
-msgstr "Sort"
+msgstr "Sırala"
 
 msgid "Newest first"
 msgstr "En yeni önce"
@@ -410,13 +418,13 @@ msgid "In Bible order"
 msgstr "İncil sırasına göre"
 
 msgid "Export"
-msgstr "İhracat"
+msgstr "Dışa aktar"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "Bible notes (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Dosyalar/İncil notları"
+msgstr "Documents/Bible notes.txt içine kaydedildi"
 
 msgid "Text"
 msgstr "Metin"
@@ -425,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Boyut, aralıklar, yazı tipi, düzen, ital, paralel"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Apokryph, Enoch, Mormon Kitabı…: İncil’in bir parçası, kendi bölümleri veya gizli"
+msgstr "Apokrifler, Hanok, Mormon Kitabı…: Kutsal Kitap'ın parçası, ayrı bölüm ya da gizli"
 
 msgid "Cross references to show"
 msgstr "Gösterilecek olan karşılaştırmalar"
@@ -452,7 +460,7 @@ msgid "Clear the reading history"
 msgstr "Okuma geçmişini sil"
 
 msgid "Cleared"
-msgstr "Temiz"
+msgstr "Temizlendi"
 
 msgid "About"
 msgstr "Hakkında"
@@ -499,8 +507,10 @@ msgstr "GÜNÜN AYETLERINDEN"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  GÜN %s, %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s gün%s yetişmek için"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "yetişilecek %s gün"
+msgstr[1] "yetişilecek %s gün"
 
 msgid "Books"
 msgstr "Kitaplar"
@@ -557,10 +567,10 @@ msgid "Back"
 msgstr "Geri"
 
 msgid "Marked"
-msgstr "Anlaşıldı"
+msgstr "İşaretli"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "İşaretle"
 
 msgid "Bookmark removed"
 msgstr "İndirim kodu kaldırıldı"
@@ -575,10 +585,10 @@ msgid "Page %d of %d"
 msgstr "Sayfa %d / %d"
 
 msgid "Day %d  ·  reading %d of %d"
-msgstr ""
+msgstr "Gün %d  ·  okuma %d / %d"
 
 msgid "%s  ·  chapter %s of %s"
-msgstr ""
+msgstr "%s  ·  bölüm %s / %s"
 
 msgid "‹ Previous chapter"
 msgstr "‹ Önceki bölüm"
@@ -599,10 +609,10 @@ msgid "Dark"
 msgstr "Koyu"
 
 msgid "Underline"
-msgstr "Alt çizgi"
+msgstr "Altı çizili"
 
 msgid "Dashed"
-msgstr "Çöktü"
+msgstr "Kesik çizgili"
 
 msgid "Highlight: change or remove"
 msgstr "İzle: değiştir veya kaldır"
@@ -698,7 +708,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "Bunları içeren çevirilerde (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Hangi kelimelerin Strong's olduğunu göster"
+msgstr "Strong numarası olan sözcükleri göster"
 
 msgid "A thin line under them"
 msgstr "Altlarında ince bir çizgi"
@@ -707,10 +717,10 @@ msgid "Parallel translation"
 msgstr "Paralel çeviri"
 
 msgid "  ·  on"
-msgstr "  ·  efendim"
+msgstr "  ·  açık"
 
 msgid "  ·  off"
-msgstr "  ·  müdür Yardımcısı"
+msgstr "  ·  kapalı"
 
 msgid "None"
 msgstr "Yok"
@@ -734,10 +744,10 @@ msgid "Not a reference I know"
 msgstr "Bildiğim bir referans yok"
 
 msgid "Parallel: off"
-msgstr "Paralel: off"
+msgstr "Paralel: kapalı"
 
 msgid "Parallel: on"
-msgstr "Paralel: açın"
+msgstr "Paralel: açık"
 
 msgid "Choose a parallel translation in Text"
 msgstr "Metin'de paralel bir çeviri seçin"
@@ -778,8 +788,10 @@ msgstr "Bilgelik ve şiir"
 msgid "The prophets"
 msgstr "Peygamberler"
 
-msgid "%d verse%s in %s"
-msgstr ""
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d ayet, %s içinde"
+msgstr[1] "%d ayet, %s içinde"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  tüm için tekrar dokun"
@@ -800,13 +812,13 @@ msgid "All the words"
 msgstr "Tüm kelimeler"
 
 msgid "The phrase"
-msgstr "Bu cümle"
+msgstr "Tam ifade"
 
 msgid "Any word"
-msgstr "Herhangi bir söz"
+msgstr "Herhangi bir sözcük"
 
 msgid "Match"
-msgstr "Maç"
+msgstr "Eşleşme"
 
 msgid "Whole words"
 msgstr "Tam kelimeler"
@@ -821,7 +833,7 @@ msgid "Other…"
 msgstr "Diğer…"
 
 msgid "In"
-msgstr "In"
+msgstr "Şurada ara"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Deneyin: “birbirini sev”, “inanç umut yardımlaşma”, “G26” (agapē), “H7225”"
@@ -850,8 +862,8 @@ msgstr "Aç"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s bulundu"
 
-msgid "No cross references for this verse%s"
-msgstr "Bu versiyon için%s karşılaştırma referansı bulunmuyor"
+msgid "No cross references for this verse"
+msgstr "Bu ayet için çapraz başvuru yok"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (yeteri kadar oyla; bakınız Ayarlar)."
@@ -887,7 +899,7 @@ msgid "In the King James Version"
 msgstr "Kral James Versiyonu'nda"
 
 msgid "Origin"
-msgstr "Kökeni"
+msgstr "Köken"
 
 msgid "Every verse with %s"
 msgstr "Her ayet %s ile"

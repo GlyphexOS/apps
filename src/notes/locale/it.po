@@ -59,11 +59,13 @@ msgstr "Segnalibro: %s"
 msgid "Favourite chapter: %s"
 msgstr "Capitolo preferito: %s"
 
-msgid "%s note%s"
-msgstr "%s nota%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s nota"
+msgstr[1] "%s note"
 
 msgid "Open book"
-msgstr "Libro aperto"
+msgstr "Apri il libro"
 
 msgid "Edit note"
 msgstr "Modifica nota"
@@ -84,7 +86,7 @@ msgid "Book"
 msgstr "Libro"
 
 msgid "note"
-msgstr "n"
+msgstr "nota"
 
 msgid "All"
 msgstr "Tutto"
@@ -133,18 +135,15 @@ msgid_plural "%s highlights"
 msgstr[0] "%s highlight"
 msgstr[1] "%s punti salienti"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s nota"
-msgstr[1] "%s note"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s segnalibro"
 msgstr[1] "%s segnalibri"
 
-msgid "%s favourite%s"
-msgstr "%s preferito%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s preferito"
+msgstr[1] "%s preferiti"
 
 msgid "Rename"
 msgstr "Rinomina"

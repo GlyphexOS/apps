@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Schackmatt: datorn vinner"
 
 msgid "Draw: stalemate"
-msgstr "Oavgjort: dödläge"
+msgstr "Remi: patt"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Oavgjort: 50 drag utan slag eller bondedrag, med undantag för ett slag eller en bonde"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Tänker…"
 
 msgid "%s to move%s"
-msgstr "%s för att flytta%s"
+msgstr "Vid draget: %s%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · schack!"
 
-msgid "Your move%s"
-msgstr "Ditt drag%s"
+msgid "Your move"
+msgstr "Det är ditt drag"
 
 msgid " · you are in check!"
 msgstr " · du är i schack!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Inga drag ännu"
 
 msgid "Queen"
-msgstr "Drottning"
+msgstr "Dam"
 
 msgid "Rook"
-msgstr "Rök"
+msgstr "Torn"
 
 msgid "Bishop"
-msgstr "Biskop"
+msgstr "Löpare"
 
 msgid "Knight"
-msgstr "Riddare"
+msgstr "Springare"
 
 msgid "Promote to"
-msgstr "Befordra till"
+msgstr "Förvandla till"
 
 msgid "Game over"
 msgstr "Game over"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "går framåt kan det se ut"
 
 msgid "%s plies"
-msgstr "%s lager"
+msgstr "%s halvdrag"
 
 msgid "Thinking time"
-msgstr "Tid att tänka"
+msgstr "Betänketid"
 
 msgid "the most it thinks per move"
 msgstr "det högsta den tänker per drag"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "chans till ett slumpmässigt drag"
 
 msgid "Draws"
-msgstr "Oavgjort"
+msgstr "Remier"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "under 0 är den glad att dra, över 0 spelar den vidare"
@@ -144,19 +144,19 @@ msgid "how much it values active pieces"
 msgstr "hur mycket den värderar aktiva pjäser"
 
 msgid "King safety"
-msgstr "Säkerhet är kung"
+msgstr "Kungens säkerhet"
 
 msgid "how much it shelters its king"
 msgstr "hur mycket den skyddar sin konung"
 
 msgid "Pawn structure"
-msgstr "Bönestruktur"
+msgstr "Bondestruktur"
 
 msgid "passed, isolated pawns"
-msgstr "passerade, isolerade bönder"
+msgstr "fribönder, isolerade bönder"
 
 msgid "Positional weight"
-msgstr "Positionell vikt"
+msgstr "Ställningens vikt"
 
 msgid "position against material"
 msgstr "position mot material"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · två spelare"
 
 msgid "Resign"
-msgstr "Avgå"
+msgstr "Ge upp"
 
 msgid "You resigned"
-msgstr "Du avgick"
+msgstr "Du gav upp"
 
 msgid "Hide coordinates"
 msgstr "Dölj koordinater"

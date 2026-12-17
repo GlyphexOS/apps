@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "jusqu'à %s"
 
 msgid "Repeats"
-msgstr "Répétitions"
+msgstr "Se répète"
 
 msgid "None"
 msgstr "Aucun"
 
 msgid "When it starts"
-msgstr "Quand ça commence"
+msgstr "Au début"
 
 msgid "5 minutes before"
 msgstr "5 minutes avant"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Titre"
 
 msgid "Starts"
-msgstr "Démarre"
+msgstr "Début"
 
 msgid "At"
-msgstr "At"
+msgstr "Heure"
 
 msgid "Ends"
 msgstr "Fin"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Répétez"
 
 msgid "Repeat until"
-msgstr "Répétez jusqu'à ce que"
+msgstr "Répéter jusqu'au"
 
 msgid "for ever"
 msgstr "pour toujours"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Modifier"
 
 msgid "Copy to mine"
-msgstr "Copie à la mienne"
+msgstr "Copier dans mon calendrier"
 
 msgid "Copied to your own events"
 msgstr "Copié dans vos propres événements"
@@ -171,7 +171,7 @@ msgid "Event"
 msgstr "Événement"
 
 msgid "read %s"
-msgstr "lire %s"
+msgstr "%s lu"
 
 msgid "finished %s"
 msgstr "%s terminé"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "Fêtes hindoues"
 
 msgid "Holidays"
-msgstr "Vacances"
+msgstr "Jours fériés"
 
 msgid "Not loaded: %s"
 msgstr "Non chargé: %s"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "Terminé"
 
 msgid "Show how much I read"
-msgstr "Montrez-moi combien je lis"
+msgstr "Montrer combien je lis"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Une petite barre dans le mois, et les livres terminés en un jour"
 
 msgid "Import an .ics file…"
-msgstr "Importer un fichier"
+msgstr "Importer un fichier .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Choisissez un fichier de calendrier"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Exporter mes événements"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Comme Documents/Calendar"
+msgstr "Dans Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Enregistré sous Documents/Calendar"
+msgstr "Enregistré sous Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Calendriers"

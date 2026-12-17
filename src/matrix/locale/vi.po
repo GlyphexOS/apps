@@ -24,7 +24,7 @@ msgid "The server signed this device out."
 msgstr "Máy chủ đã ký ra thiết bị này."
 
 msgid "Invitation"
-msgstr "Mời"
+msgstr "Lời mời"
 
 msgid "Empty room"
 msgstr "Phòng trống"
@@ -45,10 +45,10 @@ msgid "%s changed their picture"
 msgstr "%s đã thay đổi hình họa của mình"
 
 msgid " joined"
-msgstr " tham gia"
+msgstr " đã tham gia"
 
 msgid " left"
-msgstr " trái"
+msgstr " đã rời đi"
 
 msgid " was invited"
 msgstr " được mời"
@@ -57,7 +57,7 @@ msgid " was banned"
 msgstr " bị cấm"
 
 msgid " asked to join"
-msgstr " yêu cầu tham gia"
+msgstr " xin tham gia"
 
 msgid "%s named the room “%s”"
 msgstr "%s đã đặt tên phòng là “%s”"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Bạn"
 
 msgid "sent a picture"
-msgstr "gửi hình ảnh"
+msgstr "đã gửi một ảnh"
 
 msgid "sent %s"
 msgstr "đã gửi %s"
@@ -110,8 +110,8 @@ msgstr "%s tin nhắn mới · %s"
 msgid "%s invited you to %s"
 msgstr "%s đã mời bạn đến %s"
 
-msgid "no answer for 150 s"
-msgstr "không có câu trả lời trong 150 giây"
+msgid "Not sent: %s"
+msgstr "Không gửi: %s"
 
 msgid "The file is gone."
 msgstr "Tập tin đã biến mất."
@@ -140,6 +140,24 @@ msgstr "không thể ghi %s"
 msgid "could not decrypt: %s"
 msgstr "không thể giải mã: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Tài khoản này chưa có bản sao lưu an toàn."
+
+msgid "That is not a valid recovery key."
+msgstr "Đó không phải khóa khôi phục hợp lệ."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Sai khóa khôi phục hoặc cụm mật khẩu."
+
+msgid "Unlock with your recovery key first."
+msgstr "Hãy mở khóa bằng khóa khôi phục trước."
+
+msgid "No key backup on the server."
+msgstr "Không có bản sao lưu khóa trên máy chủ."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Khóa sao lưu không khớp với bản sao lưu trên máy chủ."
+
 msgid "Matrix"
 msgstr "Ma trận"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Truy cập vào tài khoản của bạn"
 
 msgid "Homeserver"
-msgstr "Homeserver"
+msgstr "Máy chủ"
 
 msgid "Login token"
 msgstr "Mã đăng nhập"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Tên người dùng"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org hoặc tên"
 
 msgid "Password"
 msgstr "Mật khẩu"
@@ -216,7 +234,7 @@ msgid "The recovery key you saved when you set up secure backup (48 letters and 
 msgstr "Chìa khóa khôi phục mà bạn đã lưu khi thiết lập sao lưu an toàn (48 chữ cái và số trong nhóm 4), hoặc mật khẩu bảo mật của bạn."
 
 msgid "Not unlocked"
-msgstr "Không mở khóa"
+msgstr "Chưa mở khóa"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Mở khóa, nhưng không có gì được lưu trữ ở đó"
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "Để sau"
 
 msgid "Recovery key"
-msgstr "Chìa khóa khôi phục"
+msgstr "Khóa khôi phục"
 
 msgid "Other device"
 msgstr "Thiết bị khác"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "Không phải bây giờ"
 
 msgid "Declined"
-msgstr "Từ chối"
+msgstr "Đã từ chối"
 
 msgid "Verify"
-msgstr "Kiểm tra lại"
+msgstr "Xác minh"
 
 msgid "Connecting to your other device…"
 msgstr "Đang kết nối với thiết bị khác của bạn…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Số: %s"
 
 msgid "They don't match"
-msgstr "Chúng không giống nhau"
+msgstr "Không khớp"
 
 msgid "They match"
-msgstr "Chúng trùng khớp"
+msgstr "Khớp"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Đang chờ thiết bị khác của bạn xác nhận…"
@@ -284,8 +302,11 @@ msgstr "Đang chờ thiết bị khác của bạn xác nhận…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Kiểm tra lại. Thiết bị này giờ đây có thể đọc các tin nhắn được mã hóa của bạn và được các thiết bị khác của bạn tin tưởng."
 
-msgid "Verification stopped%s"
-msgstr "Việc xác minh đã ngừng%s"
+msgid "Verification stopped: %s"
+msgstr "Đã dừng xác minh: %s"
+
+msgid "Verification stopped."
+msgstr "Đã dừng xác minh."
 
 msgid "Close"
 msgstr "Đóng"
@@ -345,19 +366,19 @@ msgid "Room address"
 msgstr "Địa chỉ phòng"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Hãy tham gia"
+msgstr "Tham gia"
 
 msgid "Joining…"
-msgstr "Đang tham gia…"
+msgstr "Đang vào phòng…"
 
 msgid "From %s"
 msgstr "Từ %s"
 
 msgid "muted"
-msgstr "tắt âm thanh"
+msgstr "đã tắt tiếng"
 
 msgid "%s invited you."
 msgstr "%s đã mời bạn."
@@ -377,8 +398,9 @@ msgstr "Không có cuộc trò chuyện đó"
 msgid "Encrypted · "
 msgstr "Mật mã · "
 
-msgid "%s members"
-msgstr "%s thành viên"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s thành viên"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Chuyển sang phải hoặc nhấn đây để xem các tin nhắn cũ hơn"
@@ -387,7 +409,7 @@ msgid "Beginning of the conversation"
 msgstr "Bắt đầu cuộc trò chuyện"
 
 msgid "a message"
-msgstr "một thông điệp"
+msgstr "một tin nhắn"
 
 msgid "Sending…"
 msgstr "Đang gửi…"
@@ -396,10 +418,10 @@ msgid "Loading the picture…"
 msgstr "Đang tải ảnh…"
 
 msgid "file"
-msgstr "file"
+msgstr "tệp"
 
-msgid "%stap to download"
-msgstr "%stap để tải về"
+msgid "Tap to download"
+msgstr "Chạm để tải xuống"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Không gửi: %s (nắm để thử lại)"
@@ -456,10 +478,10 @@ msgid "Reply"
 msgstr "Trả lời"
 
 msgid "React…"
-msgstr "React…"
+msgstr "Thả cảm xúc…"
 
 msgid "React"
-msgstr "Phản ứng"
+msgstr "Thả cảm xúc"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Đặt ngón cái lên"
@@ -522,7 +544,7 @@ msgid "Send a file"
 msgstr "Gửi tập tin"
 
 msgid "Topic"
-msgstr "Tiêu đề"
+msgstr "Chủ đề"
 
 msgid "End-to-end encrypted"
 msgstr "Đã được mã hóa từ đầu đến cuối"
@@ -542,11 +564,14 @@ msgstr "Thông báo: tắt"
 msgid "Notifications: on"
 msgstr "Thông báo: bật"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Nhấn để biến họ thành %s cho cuộc trò chuyện này"
+msgid "Tap to turn them on for this chat"
+msgstr "Chạm để bật cho cuộc trò chuyện này"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Chạm để tắt cho cuộc trò chuyện này"
+
+msgid "Members (%s)"
+msgstr "Thành viên (%s)"
 
 msgid "Leave this chat"
 msgstr "Rời khỏi cuộc trò chuyện này đi"
@@ -558,7 +583,7 @@ msgid "You stop receiving its messages."
 msgstr "Bạn ngừng nhận được những thông điệp của nó."
 
 msgid "Leave"
-msgstr "Biến đi"
+msgstr "Rời khỏi"
 
 msgid "Chat"
 msgstr "Chat"
@@ -611,6 +636,9 @@ msgstr "Những người khác sẽ thấy khi bạn đọc tin nhắn của h�
 msgid "This device: %s"
 msgstr "Thiết bị này: %s"
 
+msgid "verified"
+msgstr "đã xác minh"
+
 msgid "not verified"
 msgstr "chưa xác nhận"
 
@@ -636,7 +664,7 @@ msgid "%s room keys on this device"
 msgstr "%s chìa khóa phòng trên thiết bị này"
 
 msgid "Sessions"
-msgstr "Các phiên họp"
+msgstr "Phiên đọc"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "Thiết bị đã đăng nhập của bạn: đổi tên, thoát"
@@ -654,7 +682,7 @@ msgid "Session name"
 msgstr "Tên phiên chạy"
 
 msgid "Renamed"
-msgstr "Đổi tên"
+msgstr "Đã đổi tên"
 
 msgid "Sign out this session"
 msgstr "Rời khỏi phiên họp này"
@@ -710,11 +738,20 @@ msgstr "Hình ảnh tài khoản đã thay đổi"
 msgid "Sending %s…"
 msgstr "Đang gửi %s…"
 
-msgid "Not sent: %s"
-msgstr "Không gửi: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Không có thiết bị nào khác đăng nhập tài khoản này."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi đã kết nối"
+msgid "The key list did not match"
+msgstr "Danh sách khóa không khớp"
 
-msgid "woke up"
-msgstr "dậy đi"
+msgid "A key did not match"
+msgstr "Một khóa không khớp"
+
+msgid "The emoji did not match"
+msgstr "Emoji không khớp"
+
+msgid "Only emoji verification is supported"
+msgstr "Chỉ hỗ trợ xác minh bằng emoji"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Khóa của thiết bị kia không khớp với cam kết của nó"

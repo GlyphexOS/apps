@@ -81,16 +81,16 @@ msgid "Copied"
 msgstr "Zkopírováno"
 
 msgid "Starred"
-msgstr "Hvězdné"
+msgstr "S hvězdičkou"
 
 msgid "Star"
 msgstr "Hvězda"
 
 msgid "Kept under Starred"
-msgstr "Kept under Hvězdné"
+msgstr "Uloženo v Oblíbených"
 
 msgid "No longer starred"
-msgstr "Už se v něm neobjevuje"
+msgstr "Už není v oblíbených"
 
 msgid "Full text"
 msgstr "Plný text"
@@ -154,12 +154,12 @@ msgstr "Klepnutím zapnete nebo vypnete"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d krmení"
-msgstr[1] "%d krmení"
-msgstr[2] "%d krmení"
+msgstr[0] "%d kanál"
+msgstr[1] "%d kanály"
+msgstr[2] "%d kanálů"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "zapnuto %d"
 
 msgid "Another feed…"
 msgstr "Další zdroj…"
@@ -189,7 +189,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Hledání zpráv na pozadí je nyní zapnuto."
 
 msgid "Show what the feed sends"
-msgstr "Zobrazí"
+msgstr "Ukázat, co kanál posílá"
 
 msgid "Always load the whole article"
 msgstr "Vždy načíst celý článek"
@@ -246,10 +246,10 @@ msgid "As an OPML file in Documents"
 msgstr "Jako soubor OPML v Dokumentech"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Uloženo jako Dokumenty/Zdroje"
+msgstr "Uloženo jako Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Odstraní načtené obrázky"
+msgstr "Smazat načtené obrázky"
 
 msgid "Deleted"
 msgstr "Smazáno"
@@ -276,7 +276,7 @@ msgid "Not loaded yet"
 msgstr "Zatím nenačteno"
 
 msgid "Last look: %s"
-msgstr "Poslední pohled: %s"
+msgstr "Poslední kontrola: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

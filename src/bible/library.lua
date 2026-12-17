@@ -8,6 +8,7 @@ and cross references (openbible.info, CC BY).
 local ui = require("ui")
 local store = require("store")
 local C = require("core")
+local T = require("tongue")
 local S = gx.screen
 local W, H = ui.W, ui.H
 local M = 40
@@ -147,30 +148,41 @@ end
 
 function L.browse(done)
   local cat = L.catalog()
-  local lang = "English"
+  local function languages()
+    local seen, o = {}, {}
+    for _, e in ipairs(cat) do if not seen[e.language] then seen[e.language] = true; o[#o + 1] = e.language end end
+    return T.sort(o)
+  end
+  -- the reader's language, if eBible.org has a public-domain Bible in it
+  local _, own = languages()
+  local lang = own or "English"
   local scr
   local function items()
     local out = {}
     for _, e in ipairs(cat) do
       if lang == "*" or e.language == lang then
         local have = store.find_installed(e.id)
-        out[#out + 1] = { title = e.title, sub = (lang == "*" and (e.language .. "  ·  ") or "") .. contents(e) ..
+        out[#out + 1] = { title = e.title, sub = (lang == "*" and (T.label(e.language) .. "  ·  ") or "") .. contents(e) ..
           (e.format == "usfm" and tr("  ·  Strong's numbers") or ""), right = have and tr("installed") or nil, e = e }
       end
     end
     return out
   end
-  scr = ui.list_screen{ title = tr("Get a Bible"), subtitle = tr("Public domain translations from eBible.org"), items = items(), item_h = 120,
+  scr = ui.list_screen{ title = tr("Get a Bible"), subtitle = own and tr("Public domain translations from eBible.org") or
+      trf("None in %s is in the public domain at eBible.org: these are in English", gx.i18n.name), items = items(), item_h = 120,
     actions = { { label = tr("Language"), fn = function()
-      local seen, opts = {}, { { id = "*", label = tr("All languages") } }
-      for _, e in ipairs(cat) do if not seen[e.language] then seen[e.language] = true; opts[#opts + 1] = { id = e.language, label = e.language } end end
-      table.sort(opts, function(a, b) if a.id == "*" then return true elseif b.id == "*" then return false end return a.label < b.label end)
+      local opts, n = { { id = "*", label = tr("All languages"), sub = trn("%d translation", "%d translations", #cat) } }, {}
+      for _, e in ipairs(cat) do n[e.language] = (n[e.language] or 0) + 1 end
+      for _, l in ipairs((languages())) do
+        local label = T.label(l)
+        opts[#opts + 1] = { id = l, label = label, sub = (label ~= l and (l .. "  ·  ") or "") .. trn("%d translation", "%d translations", n[l]) }
+      end
       ui.choose{ title = tr("Language"), options = opts, selected = lang, on_choose = function(id) lang = id; scr:set_items(items()); scr.pager.page = 1; scr:redraw("text") end }
     end }, { icon = "refresh", fn = function() L.refresh_catalog(function() cat = L.catalog(); scr:set_items(items()); scr:redraw("text") end) end } } }
   scr.pager.on_item = function(_, it)
     local e = it.e
     if store.find_installed(e.id) then ui.toast(tr("Already installed")) return end
-    ui.dialog{ title = e.title, text = trf("%s\n%s%s\n\nPublic domain, from eBible.org (%s). About 2–6 MB.", e.language, contents(e), (e.format == "usfm" and tr("\n\nThis edition has Strong's numbers on its words: tap a word to see the Hebrew or Greek behind it.") or ""), e.id),
+    ui.dialog{ title = e.title, text = trf("%s\n%s%s\n\nPublic domain, from eBible.org (%s). About 2–6 MB.", T.label(e.language), contents(e), (e.format == "usfm" and tr("\n\nThis edition has Strong's numbers on its words: tap a word to see the Hebrew or Greek behind it.") or ""), e.id),
       buttons = { { label = tr("Cancel") }, { label = tr("Download"), on_tap = function()
         L.install(e, function() scr:set_items(items()); scr:redraw("text"); if done then done() end end)
       end } } }
@@ -365,10 +377,16 @@ end
 function L.screen(done)
   local scr
   local function items()
-    local out = {}
+    local out, langs, at, mine = {}, {}, {}, {}
     for _, b in ipairs(store.installed) do
+      if not at[b.language] then at[b.language] = 0; langs[#langs + 1] = b.language end
+      mine[#mine + 1] = b
+    end
+    for i, l in ipairs((T.sort(langs))) do at[l] = i end           -- by language, the reader's own first
+    table.sort(mine, function(a, b) if a.language ~= b.language then return at[a.language] < at[b.language] end return a.title < b.title end)
+    for _, b in ipairs(mine) do
       if not C.is_pack(b.id) then
-      out[#out + 1] = { title = b.title, sub = b.language .. "  ·  " .. C.short(b.id) .. "  ·  " .. ui.size_text(b.size or 0) ..
+      out[#out + 1] = { title = b.title, sub = T.label(b.language) .. "  ·  " .. C.short(b.id) .. "  ·  " .. ui.size_text(b.size or 0) ..
         (b.id == store.cfg.translation and tr("  ·  reading") or ""), check = b.id == store.cfg.translation,
         fn = function() store.cfg.translation = b.id; store.save_cfg(); scr:set_items(items()); scr:redraw("text"); if done then done() end end,
         long = function(_, r)

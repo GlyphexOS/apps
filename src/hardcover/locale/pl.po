@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "nie można było utworzyć twojego celu na Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Nie ma pliku „Hardcover client id.txt” w folderze domowym."
+msgstr "W twoim folderze nie ma „Hardcover client id.txt”."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Wpisz identyfikator klienta (Client ID) aplikacji Hardcover."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Twoja aplikacja Hardcover nie pozwala na logowanie za pomocą kodu. Zmień ją w hardcover.app/account/developer-apps i włącz opcję „Udzielanie autoryzacji urządzenia”“."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Twojej aplikacji brakuje uprawnień. Zmień ją na hardcover %s."
+msgstr "Twojej aplikacji Hardcover brakuje uprawnień. Edytuj ją na hardcover.app/account/developer-apps i zaznacz: %s."
 
 msgid "no answer"
 msgstr "brak odpowiedzi"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Najpierw wpisz identyfikator Client ID swojej aplikacji z kategorii Edukacja."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Nie ma pliku „Hardcover token.txt” w folderze domowym."
+msgstr "W twoim folderze nie ma „Hardcover token.txt”."
 
 msgid "Type the token."
 msgstr "Wpisz token."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "no user"
 
 msgid "Want to read"
-msgstr "Chcę czytać"
+msgstr "Chcę przeczytać"
 
 msgid "Currently reading"
-msgstr "Obecnie czytam"
+msgstr "Teraz czytam"
 
 msgid "Read"
 msgstr "Czytaj"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "Wstrzymane"
 
 msgid "Did not finish"
-msgstr "Nie skończył"
+msgstr "Nie dokończone"
 
 msgid "Ignored"
-msgstr "Zignorowano"
+msgstr "Ignorowane"
 
 msgid "no results"
 msgstr "brak wyników"
@@ -141,13 +141,13 @@ msgid "Type the token"
 msgstr "Wpisz token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Przeczytaj „Token"
+msgstr "Wczytaj „Hardcover token.txt”"
 
 msgid "Back"
 msgstr "Wstecz"
 
 msgid "Hardcover"
-msgstr "Twardy okład"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Śledź, co czytasz, oceniaj i recenzuj książki, trzymaj się celów czytelniczych. Podczas czytania na tym urządzeniu Kobo, Twoje postępy przechodzą do wersji Hardcover."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Wpisz Client ID"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Przeczytaj „Twarda okładka client id"
+msgstr "Wczytaj „Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "Zaloguj się za pomocą kodu"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Zmień"
 
 msgid "Use a personal token instead"
-msgstr "Zamiast tego użyj osobistego tokenu"
+msgstr "Użyj zamiast tego osobistego tokenu"
 
 msgid "Signed in as %s"
 msgstr "Zalogowany jako %s"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Identyfikator klienta Twojej aplikacji Hardcover"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Z hardcover"
+msgstr "Z hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Zapisz"
@@ -254,8 +254,8 @@ msgstr "Połącz się z siecią Wi-Fi, aby zobaczyć swoje książki."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Na tej półce jeszcze nic. Znajdź książki w wyszukiwarce lub zacznij czytać jedną z nich na tym Kobo."
 
-msgid "%s pages%s"
-msgstr "%s stron%s"
+msgid "%s pages"
+msgstr "%s stron"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Strona %d z %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Wyszukiwanie nie powiodło się: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Szukaj w twardej oprawie…"
+msgstr "Przeszukiwanie Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Znajdź dowolną książkę w twardej oprawie, a następnie ustaw jej status, oceń ją lub dodaj do listy."
@@ -284,14 +284,11 @@ msgstr[0] "%s książka"
 msgstr[1] "%s książki"
 msgstr[2] "%s książek"
 
-msgid "%s pages"
-msgstr "%s stron"
-
 msgid "%s readers"
 msgstr "%s czytelników"
 
 msgid "Search Hardcover"
-msgstr "Hardcover"
+msgstr "Szukaj w Hardcover"
 
 msgid "Everyone"
 msgstr "Wszyscy"
@@ -336,7 +333,7 @@ msgid "Add to list"
 msgstr "Dodaj do listy"
 
 msgid "Review"
-msgstr "Przegląd"
+msgstr "Recenzja"
 
 msgid "On this Kobo: %s · synced"
 msgstr "Na tym Kobo: %s · zsynchronizowano"
@@ -345,7 +342,7 @@ msgid "Put it on a shelf first"
 msgstr "Najpierw umieść ją na półce"
 
 msgid "Not changed: %s"
-msgstr "Bez zmian: %s"
+msgstr "Nie zmieniono: %s"
 
 msgid "Remove from your shelves?"
 msgstr "Usunąć z półek?"
@@ -372,7 +369,7 @@ msgid "this book"
 msgstr "tę książkę"
 
 msgid "Your thoughts…"
-msgstr "Twoje myśli…"
+msgstr "Twoje wrażenia…"
 
 msgid "Who can see it?"
 msgstr "Kto może go zobaczyć?"
@@ -540,16 +537,16 @@ msgid "Nothing yet."
 msgstr "Jeszcze nic."
 
 msgid "Sign out%s"
-msgstr "Wyloguj się %s"
+msgstr "Wyloguj%s"
 
 msgid " · %s pages"
 msgstr " · %s stron"
 
 msgid "Linked"
-msgstr "Połączone"
+msgstr "Powiązano"
 
 msgid "Search Hardcover…"
-msgstr "Hardcover… Search Hardcover…"
+msgstr "Szukaj w Hardcover…"
 
 msgid "Search for %s"
 msgstr "Szukaj %s"
@@ -564,16 +561,16 @@ msgid "Which book is “%s”?"
 msgstr "Którą książką jest „%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Zsynchronizowano"
 
 msgid "Requests"
-msgstr "Wnioski"
+msgstr "Zapytania"
 
 msgid "Free member: 5,000 a month"
-msgstr ""
+msgstr "Darmowe konto: 5000 na miesiąc"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Wspierający: 50,000 miesięcznie"
+msgstr "Wspierający: 50 000 na miesiąc"
 
 msgid "Who can see the quotes?"
 msgstr "Kto może zobaczyć cytaty?"
@@ -597,7 +594,7 @@ msgid "already syncing"
 msgstr "trwa już synchronizacja"
 
 msgid "waiting for Wi-Fi"
-msgstr "czekanie na Wi-Fi"
+msgstr "czeka na Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "zapisywanie wniosków na później w tym miesiącu"

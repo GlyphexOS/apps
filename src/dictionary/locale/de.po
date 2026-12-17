@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Also:"
 
 msgid "Did you mean?"
-msgstr "Haben Sie das gemeint?"
+msgstr "Meintest du?"
 
 msgid "Starts like it"
-msgstr "So fängt es an"
+msgstr "Beginnt genauso"
 
 msgid "“%s” is not in %s"
 msgstr "„%s“ ist nicht in %s enthalten"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "Jedes Wörterbuch: Keins ist eingeschaltet."
 
 msgid "your dictionaries"
-msgstr "Ihre Wörterbücher"
+msgstr "deinen Wörterbüchern"
 
 msgid "Added to favourites"
 msgstr "Zu Favoriten hinzugefügt"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Fortschritt der Karte zurücksetzen"
 
 msgid "Card reset"
-msgstr "Karte zurücksetzen"
+msgstr "Karte zurückgesetzt"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   „%s“ ist eine Form von „%s“"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "Zuletzt"
 
 msgid "did you mean?"
-msgstr "Meinten Sie?"
+msgstr "meintest du?"
 
 msgid "No matches"
-msgstr "Keine Treffer gefunden"
+msgstr "Keine Treffer"
 
 msgid "Look up"
 msgstr "Nachschlagen"
 
 msgid "box %s"
-msgstr "Box %s"
+msgstr "Fach %s"
 
 msgid "Remove from favourites"
 msgstr "Aus Favoriten entfernen"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "in %s"
 
 msgid "Recent searches"
-msgstr "Neueste Suchen"
+msgstr "Letzte Suchen"
 
 msgid "Favourites"
 msgstr "Favoriten"
@@ -101,11 +101,11 @@ msgstr "Die Liste der Wörter, die Sie beim Lesen nachgeschlagen haben, wird gel
 msgid "Flashcards"
 msgstr "Karteikarten"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Ihre Karteikarten sind Ihre Lieblingswörter%s. Um ein Wort hinzuzufügen, klicken Sie auf das Sternchen neben der Definition des Wortes"
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Deine Karteikarten sind deine Lieblingswörter und die Wörter, die du beim Lesen nachgeschlagen hast. Gib einem Wort bei seiner Erklärung einen Stern, um es hinzuzufügen."
 
-msgid " and the words you looked up while reading"
-msgstr " Die Wörter, die Sie beim Lesen nachgeschlagen haben"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Deine Karteikarten sind deine Lieblingswörter. Gib einem Wort bei seiner Erklärung einen Stern, um es hinzuzufügen."
 
 msgid "OK"
 msgstr "OK"
@@ -113,20 +113,16 @@ msgstr "OK"
 msgid "All done"
 msgstr "Alles fertig"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Heute ist keine Karte dran (%s im Stapel)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Die nächsten kommen in %s Tag%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Die nächsten kommen in %s Tag wieder."
+msgstr[1] "Die nächsten kommen in %s Tagen wieder."
 
 msgid "Review all anyway"
-msgstr "Überprüfen Sie trotzdem alles"
+msgstr "Trotzdem alle wiederholen"
 
 msgid "Done for today"
 msgstr "Für heute fertig"
@@ -156,7 +152,7 @@ msgid "Show the meaning"
 msgstr "Zeige die Bedeutung"
 
 msgid "Again"
-msgstr "Noch einmal"
+msgstr "Nochmal"
 
 msgid "I knew it"
 msgstr "Ich wusste es"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  Inklusive"
 
 msgid "Move up"
-msgstr "Gehen Sie nach oben"
+msgstr "Nach oben"
 
 msgid "About this dictionary"
 msgstr "Über dieses Wörterbuch"
@@ -227,10 +223,12 @@ msgstr ""
 "Tippen Sie auf ein Wörterbuch, um es einzu- oder auszuschalten. Lectern verwendet die gleichen Wörterbücher."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Neu einlesen"
 
-msgid "%s dictionar%s found"
-msgstr "%s Wörterbuch%s gefunden"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s Wörterbuch gefunden"
+msgstr[1] "%s Wörterbücher gefunden"
 
 msgid "Small"
 msgstr "Klein"
@@ -251,7 +249,7 @@ msgid "On the first screen"
 msgstr "Auf dem ersten Bildschirm"
 
 msgid "Remember searches"
-msgstr "Suchen speichern"
+msgstr "Suchen merken"
 
 msgid "Keep a list of the words you look up"
 msgstr "Führen Sie eine Liste der Wörter, die Sie nachschlagen, und schreiben Sie diese auf"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s heute zu bewerten"
 
 msgid "Nothing to review"
-msgstr "Nichts zu beschreiben"
+msgstr "Nichts zu wiederholen"
 
 msgid "Browse A–Z"
 msgstr "Durchsuchen Sie A–Z"

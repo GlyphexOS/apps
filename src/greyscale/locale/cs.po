@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d z %d"
 
 msgid "One moment"
-msgstr "Moment"
+msgstr "Okamžik"
 
 msgid "Page or file %d of %d"
 msgstr "Stránka nebo soubor %d z %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s je nyní šedá (%s)."
 
 msgid "file is"
-msgstr "soubor is"
+msgstr "soubor"
 
 msgid "files are"
-msgstr "soubory jsou"
+msgstr "soubory"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s se stalo %s: %s %% méně."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s je již šedá."
 
 msgid "file was"
-msgstr "soubor byl"
+msgstr "soubor"
 
 msgid "files were"
-msgstr "soubory byly"
+msgstr "soubory"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s zůstaly tak, jak jsou (formát, který nelze zapsat nebo je poškozen)."
 
 msgid "picture was"
-msgstr "obrázek byl"
+msgstr "obrázek"
 
 msgid "pictures were"
-msgstr "fotky byly"
+msgstr "obrázky"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Zastaveno: zbytek se nezměnil."
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "Mění se jen obrázky, text, poznámky a vaše místo v knize zůstávají.\n"
 "\n"
-"Nahrazení: místo knihy se objeví šedá verze. Ponechte si obojí: vedle něj je přidáno jako „… (šedá)“”."
+"Nahrazení: místo knihy se objeví šedá verze. Ponechte si obojí: vedle něj je přidáno jako „… (šedá)“."
 
 msgid ""
 "%s\n"
@@ -150,7 +150,7 @@ msgid "Replace"
 msgstr "Vyměňte"
 
 msgid "Search: “%s”"
-msgstr "Hledat: „%s“”"
+msgstr "Hledat: „%s“"
 
 msgid "Search…"
 msgstr "Vyhledat…"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "V knihovně zatím nejsou žádné soubory EPUB, CBZ nebo CBR. (Knihy ve formátu PDF a MOBI nelze měnit"
 
 msgid "Nothing matches."
-msgstr "Nic se neshoduje."
+msgstr "Nic neodpovídá."
 
 msgid "High"
 msgstr "Vysoká"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Chcete?"
 
 msgid "Grey already"
-msgstr "Už je šedá"
+msgstr "Už v šedé"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s v sobě nemá žádnou barvu. Není co dělat."

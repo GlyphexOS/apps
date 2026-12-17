@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "ผ่อนคลาย"
+msgstr "สบายตา"
 
 msgid "Normal"
 msgstr "ปกติ"
 
 msgid "Fast"
-msgstr "เร็ว เร็วมาก"
+msgstr "เร็ว"
 
 msgid "Score %s"
 msgstr "คะแนน %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "ดีที่สุด %s"
 
 msgid ", walls"
-msgstr ", ผนัง"
+msgstr ", มีกำแพง"
 
 msgid ", wraps around"
-msgstr ", ล้อมรอบ"
+msgstr ", ไม่มีกำแพง"
 
 msgid "Game over · tap to play again"
 msgstr "เกมจบ · กดเพื่อเล่นใหม่"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · ผนัง"
 
 msgid " · wraps around"
-msgstr " · คลุมรอบๆ ตัว"
+msgstr " · ไม่มีกำแพง"
 
 msgid "Walls: on"
-msgstr "ผนัง: เปิด"
+msgstr "กำแพง: เปิด"
 
 msgid "Walls: off (wraps around)"
 msgstr "ผนัง: ปิด (ล้อมรอบ)"

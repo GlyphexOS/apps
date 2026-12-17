@@ -108,7 +108,7 @@ msgid "Every day"
 msgstr "Každý den"
 
 msgid "Weekdays"
-msgstr "Ve všední dny"
+msgstr "Všední dny"
 
 msgid "Weekends"
 msgstr "Víkendy"
@@ -117,7 +117,7 @@ msgid "Clock"
 msgstr "Hodiny"
 
 msgid "Alarms"
-msgstr "Alarmy"
+msgstr "Budíky"
 
 msgid "Timer"
 msgstr "Časovač"
@@ -134,8 +134,8 @@ msgstr "Hodiny ještě nejsou nastaveny"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Nastaví se při příštím připojení k síti Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Další budík %s · za %s"
 
 msgid "No alarm set"
 msgstr "Není nastaven žádný budík"
@@ -159,7 +159,7 @@ msgid "Today"
 msgstr "Dnes"
 
 msgid "same time"
-msgstr "ve stejnou dobu"
+msgstr "stejný čas"
 
 msgid "Add a city"
 msgstr "Přidejte město"
@@ -171,7 +171,7 @@ msgid "World clock"
 msgstr "Světové hodiny"
 
 msgid "Move up"
-msgstr "Jdi nahoru"
+msgstr "Posunout nahoru"
 
 msgid "Remove"
 msgstr "Odebrat"
@@ -219,13 +219,13 @@ msgid "REPEAT"
 msgstr "OPAKUJTE"
 
 msgid "Label"
-msgstr "Štítek"
+msgstr "Název"
 
 msgid "Snooze"
-msgstr "Odložení"
+msgstr "Odložit"
 
 msgid "Flash the front light"
-msgstr "Přední světlo bliká"
+msgstr "Bliknout osvětlením"
 
 msgid "Delete this alarm"
 msgstr "Odstranit tento alarm"
@@ -243,16 +243,16 @@ msgid "%s is done"
 msgstr "%s je hotovo"
 
 msgid "%s timer"
-msgstr "%s časovač"
+msgstr "Časovač %s"
 
 msgid "Paused"
 msgstr "Pozastaveno"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Zazvoní v %s · i když aplikaci zavřete nebo čtečka spí"
 
 msgid "Resume"
-msgstr "Pokračujte"
+msgstr "Pokračovat"
 
 msgid "Pause"
 msgstr "Pozastavit"
@@ -294,7 +294,7 @@ msgid "Continue"
 msgstr "Pokračovat"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Kolo"
 
 msgid "Reset"
 msgstr "Obnovit výchozí"
@@ -303,7 +303,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Zde se zobrazují kola. Stopky budou pokračovat v běhu i po zavření aplikace nebo přechodu čtečky do režimu spánku."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "KOLO"
 
 msgid "LAP TIME"
 msgstr "ČAS NA KOLO"
@@ -327,10 +327,10 @@ msgid "time was up"
 msgstr "čas vypršel"
 
 msgid "the reader slept"
-msgstr "čtenář spal"
+msgstr "čtečka se uspala"
 
 msgid "book closed"
-msgstr "kniha uzavřena"
+msgstr "kniha zavřena"
 
 msgid "Sleepy cat"
 msgstr "Ospalá kočka"
@@ -342,7 +342,7 @@ msgid "Cup of tea"
 msgstr "Šálek čaje"
 
 msgid "Bookworm"
-msgstr "Knihomolek"
+msgstr "Knihomol"
 
 msgid "Sunny day"
 msgstr "Slunečný den"
@@ -351,7 +351,7 @@ msgid "Plain clock"
 msgstr "Jednoduché hodiny"
 
 msgid "Lectern's reading timer"
-msgstr "Časovač čtení řečnického pultu"
+msgstr "Časovač čtení v Lecternu"
 
 msgid "timer this week"
 msgstr "časovač tento týden"
@@ -363,7 +363,7 @@ msgid "read with a timer"
 msgstr "číst s časovačem"
 
 msgid "average sitting"
-msgstr "průměrné sezení"
+msgstr "průměrné čtení"
 
 msgid "read until the end"
 msgstr "přečtěte si až do konce"

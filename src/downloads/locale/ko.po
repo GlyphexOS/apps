@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -39,10 +39,10 @@ msgid "Failed: %s"
 msgstr "실패: %s"
 
 msgid "Paused%s"
-msgstr "%s 일시 정지됨"
+msgstr "일시 정지%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
-msgstr ""
+msgstr "  ·  %d%%  ·  %s / %s"
 
 msgid "Waiting: %s"
 msgstr "대기 중: %s"
@@ -53,8 +53,8 @@ msgstr "시작을 기다리고 있습니다"
 msgid "Connecting…"
 msgstr "연결 중…"
 
-msgid "Getting the file list from peers…%s"
-msgstr ""
+msgid "Getting the file list from peers…"
+msgstr "피어에게서 파일 목록을 받는 중…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s 피어"
@@ -65,11 +65,11 @@ msgstr "카드에 있는 데이터 확인 중…"
 msgid "%s of %s"
 msgstr "%2$s의 %1$s입니다"
 
-msgid "%s peers%s"
-msgstr "%s 피어%s"
+msgid "%s peers"
+msgstr "피어 %s"
 
 msgid " (%s seeds)"
-msgstr " (%s 씨앗)"
+msgstr " (시드 %s)"
 
 msgid "That did not work"
 msgstr "그렇게는 안 됐어요"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "다시 시도"
 
 msgid "Resume"
-msgstr "다시 시작해"
+msgstr "계속"
 
 msgid "Pause"
 msgstr "일시 정지"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "삭제"
 
 msgid "Nothing downloading"
-msgstr "다운로드가 없습니다"
+msgstr "다운로드 중인 항목 없음"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  목록에 %s가 있습니다"
@@ -169,7 +169,7 @@ msgid "Download"
 msgstr "다운로드"
 
 msgid "A .torrent file…"
-msgstr ""
+msgstr ".torrent 파일…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "다운로드 폴더 또는 카드의 어디에서든지"
@@ -196,13 +196,13 @@ msgid "From"
 msgstr "출처"
 
 msgid "Pieces"
-msgstr "조각들"
+msgstr "조각"
 
 msgid "%d of %d  (%s each)"
 msgstr "%2$d개 중 %1$d개 (%3$s 각각)"
 
 msgid "Peers"
-msgstr "동료들"
+msgstr "피어"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
 msgstr "%d 연결  ·  알려진 %d  ·  DHT %d 노드"
@@ -226,10 +226,10 @@ msgid "The file list comes from the peers first…"
 msgstr "파일 목록은 피어에서 먼저 나오며, 이후에 각각의 피어가 각자의 목록을 만들어서 표시합니다…"
 
 msgid "  (seed)"
-msgstr "  (씨앗)"
+msgstr "  (시드)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  %d%%가 있다  ·  %s은%s를 받았습니다"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  %d%% 보유  ·  %s 받음"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  차례를 기다리고 있습니다"
@@ -306,9 +306,6 @@ msgstr "토렌트 연결"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "더 많은 것은 빠를 수 있습니다; Wi-Fi는 약 12"
 
-msgid "%s peers"
-msgstr "%s 피어"
-
 msgid "Speed limit"
 msgstr "제한속도"
 
@@ -325,7 +322,7 @@ msgid "Peer exchange"
 msgstr "피어 교환"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "연결된 피어로부터 더 많은 피어에 대해 알아보세요"
+msgstr "연결된 피어에게서 다른 피어 알아내기"
 
 msgid "Clear finished downloads"
 msgstr "완료된 다운로드 지우기"

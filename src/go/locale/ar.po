@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "تسجيل نقاط المنطقة: الأحجار الحية والأماكن المحيطة بها. تبين المربعات الصغيرة على اللوح من يحصل على ماذا؛ وتعتبر الأحجار التي بها مربع اللون الآخر ميتة."
 
 msgid "The computer passes"
-msgstr "ويستجيب الحاسوب"
+msgstr "مرّر الحاسوب دوره"
 
 msgid "The computer gives up."
 msgstr "يستسلم الحاسوب."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "انقر مرة أخرى لتشغيله هناك"
 
 msgid "Black to play"
-msgstr "الأسود يلعب"
+msgstr "الدور للأسود"
 
 msgid "White to play"
-msgstr "الأبيض يلعب"
+msgstr "الدور للأبيض"
 
 msgid "Your turn"
 msgstr "دورك"
 
 msgid "took %d"
-msgstr "استغرق %d"
+msgstr "أُسر %d"
 
 msgid "komi %s"
-msgstr "أنا %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "كو: لعب في مكان آخر أولا"
@@ -96,34 +96,34 @@ msgid "%d stones for Black"
 msgstr "%d حجر للأسود"
 
 msgid "Board"
-msgstr "لوح خشبي"
+msgstr "اللوحة"
 
 msgid "A quarter of an hour"
 msgstr "ربع ساعة"
 
 msgid "Play against"
-msgstr "اللعب ضد"
+msgstr "الخصم"
 
 msgid "The computer"
 msgstr "الحاسوب"
 
 msgid "A friend, on this reader"
-msgstr ""
+msgstr "صديق، على هذا القارئ"
 
 msgid "Strength"
 msgstr "القوة"
 
 msgid "You are"
-msgstr "أنت كذلك"
+msgstr "تلعب بـ"
 
 msgid "Black (begins)"
 msgstr "الأسود (يبدأ)"
 
 msgid "White"
-msgstr "أبيض"
+msgstr "الأبيض"
 
 msgid "Handicap"
-msgstr "الإعاقة"
+msgstr "أفضلية"
 
 msgid "Komi"
 msgstr "كومي"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "النقاط التي يحصل عليها الأبيض للعب في المركز الثاني"
 
 msgid "Pass"
-msgstr "حصل على النجاح"
+msgstr "تمرير"
 
 msgid "Pass?"
-msgstr "مرور؟"
+msgstr "تمرير الدور؟"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "وعندما يمر كلاهما تلو الآخر، تنتهي اللعبة ويتم العد."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "لم يبق شيء للحصول عليه: المرور."
 
 msgid "Count"
-msgstr "العد"
+msgstr "العدّ"
 
 msgid "Even"
-msgstr "زوج"
+msgstr "متعادل"
 
 msgid "Black leads by %s"
 msgstr "الأسود يتقدم بنسبة %s"

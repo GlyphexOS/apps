@@ -38,7 +38,7 @@ msgid "Looking for news…"
 msgstr "खबरों की तलाश में…"
 
 msgid "Nothing new"
-msgstr "नया कुछ नहीं"
+msgstr "कुछ नया नहीं"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "कॉपी हुआ"
 
 msgid "Starred"
-msgstr "स्टारर"
+msgstr "तारांकित"
 
 msgid "Star"
 msgstr "स्टार"
 
 msgid "Kept under Starred"
-msgstr "स्टार्ड के तहत रखा गया"
+msgstr "तारांकित में रखा गया"
 
 msgid "No longer starred"
-msgstr "अब स्टार नहीं है"
+msgstr "अब तारांकित नहीं"
 
 msgid "Full text"
 msgstr "पूरा पाठ"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "पढ़ा चिह्नित करें"
 
 msgid "Nothing unread."
-msgstr "कुछ भी नहीं."
+msgstr "कुछ भी अनपढ़ा नहीं।"
 
 msgid "Nothing here yet."
 msgstr "अभी यहाँ कुछ नहीं है।"
@@ -152,11 +152,11 @@ msgstr "चालू या बंद करने के लिए टैप �
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d फीड"
-msgstr[1] "%d फीड"
+msgstr[0] "%d फ़ीड"
+msgstr[1] "%d फ़ीड"
 
 msgid "%d on"
-msgstr "%d पर"
+msgstr "%d चालू"
 
 msgid "Another feed…"
 msgstr "एक और फीड…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "अब पृष्ठभूमि में समाचारों की तलाश चल रही है।"
 
 msgid "Show what the feed sends"
-msgstr "दिखाएँ कि फ़ीड क्या भेजता है"
+msgstr "दिखाएँ कि फ़ीड क्या भेजती है"
 
 msgid "Always load the whole article"
 msgstr "हमेशा पूरा लेख लोड करें"
@@ -243,19 +243,19 @@ msgid "As an OPML file in Documents"
 msgstr "दस्तावेजों में एक ओपीएमएल फ़ाइल के रूप में"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "इस रूप में सहेजा गया Documents/Feeds"
+msgstr "Documents/Feeds.opml के रूप में सहेजा गया"
 
 msgid "Delete loaded pictures"
-msgstr "लोड की गई छवियों को मिटाएँ"
+msgstr "लोड किए चित्र मिटाएँ"
 
 msgid "Deleted"
-msgstr "हटाया गया"
+msgstr "मिटाया गया"
 
 msgid "Settings"
 msgstr "सेटिंग"
 
 msgid "Feeds"
-msgstr "फीड्स"
+msgstr "फ़ीड"
 
 msgid "Choose feeds"
 msgstr "फ़ीड चुनें"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "अभी लोड नहीं हुआ है"
 
 msgid "Last look: %s"
-msgstr "आखिरी नज़र: %s"
+msgstr "पिछली जाँच: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

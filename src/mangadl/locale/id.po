@@ -41,19 +41,19 @@ msgid "From chapter – to chapter"
 msgstr "Dari bab ke bab"
 
 msgid "For example 1-20"
-msgstr "Contohnya 1-20"
+msgstr "Misalnya 1-20"
 
 msgid "No such chapters"
 msgstr "Tidak ada bab seperti itu"
 
 msgid "Still coming out"
-msgstr "Masih keluar"
+msgstr "Masih terbit"
 
 msgid "Finished"
 msgstr "Selesai"
 
 msgid "On hiatus"
-msgstr "Ada hiatus"
+msgstr "Jeda"
 
 msgid "Cancelled"
 msgstr "Dibatalkan"
@@ -108,7 +108,7 @@ msgid "Followed: you are told about new chapters."
 msgstr "Diikuti: Anda diberitahu tentang bab-bab baru."
 
 msgid "Order"
-msgstr "Ketertiban"
+msgstr "Urutan"
 
 msgid "Read"
 msgstr "Baca"
@@ -123,7 +123,7 @@ msgid "Already in the queue"
 msgstr "Sudah ada di barisan"
 
 msgid "Following"
-msgstr "Berikutnya"
+msgstr "Diikuti"
 
 msgid "Follow"
 msgstr "Ikuti"
@@ -156,10 +156,13 @@ msgid "It is found out again the next time."
 msgstr "Hal ini ditemukan lagi lain kali."
 
 msgid "Several languages"
-msgstr "Berbagai bahasa"
+msgstr "Beberapa bahasa"
 
 msgid "Languages on MangaDex"
-msgstr ""
+msgstr "Bahasa di MangaDex"
+
+msgid "Add a source first (Browse)."
+msgstr "Tambahkan sumber dulu (Jelajahi)."
 
 msgid "Searching…"
 msgstr "Mencari…"
@@ -197,6 +200,34 @@ msgstr "Alamat repositori"
 msgid "Add"
 msgstr "Tambah"
 
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Copy the address"
+msgstr "Salin alamat"
+
+msgid "Copied"
+msgstr "Disalin"
+
+msgid "Open in Browser"
+msgstr "Buka di Browser"
+
+msgid "Where to find repositories"
+msgstr "Tempat mencari repositori"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Aplikasi ini tidak menyertakan sumber. Komunitas mengelola daftar repositori ekstensi di:\n"
+"\n"
+"%s\n"
+"\n"
+"Salin alamat repositori di sana, lalu tambahkan di sini. GlyphexOS tidak ada hubungannya dengan situs-situs ini dan tidak memeriksanya."
+
 msgid "Switch this source off"
 msgstr "Matikan sumber ini"
 
@@ -216,14 +247,20 @@ msgstr "Tambahkan repositori ekstensi…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "Alamat yang Anda gunakan di Mihon atau salah satu cabangnya"
 
+msgid "A list kept by the community"
+msgstr "Daftar yang dikelola komunitas"
+
 msgid "How sources work"
 msgstr "Bagaimana sumber bekerja"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Aplikasi ini tidak menyertakan sumber. Situs berasal dari <b>repositori ekstensi</b>, alamat yang sama dengan yang dipakai Mihon dan turunannya: tambahkan satu di sini dan aktifkan situs yang Anda mau.</p><p>Ekstensinya sendiri adalah program Android dan tidak berjalan di pembaca ini. Namun sebagian besar mencakup ratusan situs yang dibuat dengan beberapa sistem yang sama, dan aplikasi ini memahaminya. Beberapa situs tidak akan jalan: yang hanya menerima browser lengkap dan yang sengaja menyembunyikan halamannya.</p><p>Anda bisa menulis sumber sendiri dalam Lua dan menaruhnya di folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS tidak ada kaitannya dengan situs atau repositori mana pun. Unduh hanya yang diperbolehkan, dan dukung para penulis: belilah yang Anda sukai.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Pegang satu untuk mematikannya"
+
+msgid "None yet: add an extension repository"
+msgstr "Belum ada: tambahkan repositori ekstensi"
 
 msgid "Stopped: %s"
 msgstr "Dihentikan: %s"
@@ -257,7 +294,7 @@ msgid "Nothing is being downloaded."
 msgstr "Tidak ada yang diunduh."
 
 msgid "Go on"
-msgstr "Teruskan"
+msgstr "Lanjut"
 
 msgid "Pause"
 msgstr "Jeda"
@@ -290,13 +327,13 @@ msgid "Margins and page numbers"
 msgstr "Margin dan nomor halaman"
 
 msgid "Split"
-msgstr "Split"
+msgstr "Bagi dua"
 
 msgid "Two pages, the right one first for manga"
 msgstr "Dua halaman, yang kanan pertama untuk manga"
 
 msgid "Turn"
-msgstr "Berbalik"
+msgstr "Putar"
 
 msgid "One page, the reader held sideways"
 msgstr "Satu halaman, pembaca di pegang ke samping"
@@ -327,9 +364,6 @@ msgstr "Jangan pernah memperbesar"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "Halaman-halaman kecil tetap kecil; halaman-halaman besar selalu mengecil"
-
-msgid "Leave"
-msgstr "Pergilah"
 
 msgid "Close wide gaps between rows"
 msgstr "Tutup celah lebar di antara baris"
@@ -365,7 +399,7 @@ msgid "File"
 msgstr "Berkas"
 
 msgid "Crop"
-msgstr "Potong"
+msgstr "Pangkas"
 
 msgid "How boldly to crop"
 msgstr "Betapa beraninya untuk menanam"
@@ -389,7 +423,7 @@ msgid "Size"
 msgstr "Ukuran"
 
 msgid "Gaps between panels"
-msgstr "Kesenjangan antara panel"
+msgstr "Jarak antarpanel"
 
 msgid "Cut long strips into screens"
 msgstr "Potong pita panjang menjadi layar"
@@ -401,7 +435,7 @@ msgid "Gamma"
 msgstr "Gamma"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 tidak mengubah warna abu-abu; lebih tinggi lebih gelap"
 
 msgid "Deepen black and white"
 msgstr "Mendalamkan hitam dan putih"
@@ -410,16 +444,16 @@ msgid "Pale scans get real blacks"
 msgstr "Scans pucat mendapatkan hitam sesungguhnya"
 
 msgid "Smooth screentones"
-msgstr "Tone layar yang halus"
+msgstr "Haluskan raster"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Melawan pola bergelombang di daerah bertitik; sedikit lebih lembut"
 
 msgid "Sharpen"
-msgstr "Ketatkan"
+msgstr "Pertajam"
 
 msgid "Borders"
-msgstr "Perbatasan"
+msgstr "Tepi"
 
 msgid "To fill the screen around the page"
 msgstr "Untuk mengisi layar di sekitar halaman"
@@ -500,19 +534,19 @@ msgid "Look for new chapters"
 msgstr "Carilah bab-bab baru"
 
 msgid "Delete chapters you have finished"
-msgstr "Hapus bab yang sudah Anda selesaikan"
+msgstr "Hapus bab yang sudah selesai"
 
 msgid "Only files this app made"
 msgstr "Hanya berkas yang dibuat oleh aplikasi ini"
+
+msgid "Show adult sources and manga"
+msgstr "Tampilkan sumber dewasa dan manga"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Gambar-gambar yang lebih kecil dari MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Lebih cepat, dan cukup baik untuk layar ini"
-
-msgid "Show adult sources and manga"
-msgstr "Tampilkan sumber dewasa dan manga"
 
 msgid "Settings"
 msgstr "Pengaturan"
@@ -535,6 +569,9 @@ msgstr "Tidak ada bab baru"
 
 msgid "Its source is switched off."
 msgstr "Sumbernya dimatikan."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Aplikasi ini tidak menyertakan sumber. Ketuk Jelajahi untuk menambahkan repositori ekstensi seperti yang dipakai Mihon, lalu pilih situs yang Anda mau."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Cari manga di bawah Browse atau dengan pencarian, lalu unduh bab-babnya atau ikuti. Serial yang Anda ikuti akan muncul di sini, dengan jumlah bab baru."
@@ -561,7 +598,7 @@ msgid "Chapter %s"
 msgstr "Bab %s"
 
 msgid "One-shot"
-msgstr "Satu tembakan"
+msgstr "Cerita lepas"
 
 msgid "this chapter is encrypted by the site"
 msgstr "bab ini terenkripsi oleh situs"

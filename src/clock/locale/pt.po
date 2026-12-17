@@ -133,8 +133,8 @@ msgstr "O relógio ainda não está definido"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Ele é definido na próxima vez que o Wi-Fi se conectar."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Próximo alarme %s · em %s"
 
 msgid "No alarm set"
 msgstr "Não há alarme definido"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Hoje"
 
 msgid "same time"
-msgstr "ao mesmo tempo"
+msgstr "mesma hora"
 
 msgid "Add a city"
 msgstr "Adicione uma cidade"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Relógio mundial"
 
 msgid "Move up"
-msgstr "Suba"
+msgstr "Mover para cima"
 
 msgid "Remove"
 msgstr "Remover"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "REPITA"
 
 msgid "Label"
-msgstr "Etiqueta"
+msgstr "Nome"
 
 msgid "Snooze"
 msgstr "Soneca"
 
 msgid "Flash the front light"
-msgstr "Pisca a luz frontal"
+msgstr "Piscar a luz frontal"
 
 msgid "Delete this alarm"
 msgstr "Apagar este alarme"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s está feito"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Timer %s"
 
 msgid "Paused"
 msgstr "Em pausa"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Toca às %s · mesmo se você fechar o app ou o leitor estiver dormindo"
 
 msgid "Resume"
-msgstr "Retome"
+msgstr "Retomar"
 
 msgid "Pause"
 msgstr "Pausar"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Continuar"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Volta"
 
 msgid "Reset"
 msgstr "Redefinir"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "As voltas aparecem aqui. O cronômetro continua funcionando quando você fecha o aplicativo ou o leitor fica em modo de espera."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "VOLTA"
 
 msgid "LAP TIME"
 msgstr "TEMPO DE VOLTA"
@@ -323,10 +323,10 @@ msgid "Lectern did not accept this setting"
 msgstr "O leito não aceitou essa configuração"
 
 msgid "time was up"
-msgstr "tempo acabou"
+msgstr "o tempo acabou"
 
 msgid "the reader slept"
-msgstr "o leitor dormia"
+msgstr "o leitor foi suspenso"
 
 msgid "book closed"
 msgstr "livro fechado"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "Chávena de chá"
 
 msgid "Bookworm"
-msgstr "Verme da biblioteca"
+msgstr "Rato de biblioteca"
 
 msgid "Sunny day"
 msgstr "Dia ensolarado"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Relógio simples"
 
 msgid "Lectern's reading timer"
-msgstr "Temporizador de leitura do púlpito"
+msgstr "Timer de leitura do Lectern"
 
 msgid "timer this week"
 msgstr "timer esta semana"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "ler com um temporizador"
 
 msgid "average sitting"
-msgstr "média de sentar"
+msgstr "sessão média"
 
 msgid "read until the end"
 msgstr "leia até o fim"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "Desligado"
 
 msgid "HISTORY"
-msgstr "HISTÓRIA"
+msgstr "HISTÓRICO"
 
 msgid "Clear"
 msgstr "Limpar"

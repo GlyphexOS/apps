@@ -56,7 +56,7 @@ local function draw_header()
   S.fill(0, 0, W, GY - 6, ui.WHITE)
   local f = ui.font(30, true)
   S.text(GX, 30, trf("Score %s", score), f)
-  local b = trf("Best %s · %s%s", (st.best[best_key()] or 0), SPEEDS[st.speed][1], (st.walls and tr(", walls") or tr(", wraps around")))
+  local b = trf("Best %s", (st.best[best_key()] or 0)) .. " · " .. SPEEDS[st.speed][1] .. (st.walls and tr(", walls") or tr(", wraps around"))
   S.text(W - GX - ui.font(24):width(b), 36, b, ui.font(24), ui.DARK)
 end
 

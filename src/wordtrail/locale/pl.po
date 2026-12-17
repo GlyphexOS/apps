@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "Papier"
 
 msgid "Pebbles"
-msgstr "Kamyczki"
+msgstr "Kamyki"
 
 msgid "Ink"
 msgstr "Ink"
@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "Maszyna do pisania"
 
 msgid "Stamps"
-msgstr "Znaczki"
+msgstr "Stemple"
 
 msgid "Plain"
-msgstr "Prosty"
+msgstr "Zwykły"
 
 msgid "Disc"
-msgstr "Dysk"
+msgstr "Krążek"
 
 msgid "Night"
 msgstr "Noc"
@@ -90,10 +90,10 @@ msgid "Puzzle of the day"
 msgstr "Puzzle dnia"
 
 msgid "At ease"
-msgstr "Zrelaksuj się"
+msgstr "Bez pośpiechu"
 
 msgid "free"
-msgstr "darmowe"
+msgstr "gratis"
 
 msgid "All found"
 msgstr "Znaleziono wszystko"
@@ -126,7 +126,7 @@ msgid "Well done"
 msgstr "Dobra robota"
 
 msgid "Perfect"
-msgstr "Doskonale"
+msgstr "Idealnie"
 
 msgid "%d points"
 msgstr "%d punktów"
@@ -135,13 +135,13 @@ msgid "%d in a row"
 msgstr "%d w rzędzie"
 
 msgid "Already there"
-msgstr "Już tam jest"
+msgstr "Już znalezione"
 
 msgid "Already in the jar"
 msgstr "Już w słoiku"
 
 msgid "Bonus word!"
-msgstr "Bonusowe słowo!"
+msgstr "Słowo bonusowe!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Słoik jest pełny: 10 monet"
@@ -153,13 +153,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "To kosztuje %d monet. Bonusowe słowa wypełniają słoik."
 
 msgid "Mix"
-msgstr "Mix"
+msgstr "Wymieszaj"
 
 msgid "Letter"
-msgstr "List"
+msgstr "Litera"
 
 msgid "Letter · 10"
-msgstr "List · 10"
+msgstr "Litera · 10"
 
 msgid "Word"
 msgstr "Słowo"
@@ -171,7 +171,7 @@ msgid "Jar %d / 5"
 msgstr "Słoik %d / 5"
 
 msgid "Bonus words"
-msgstr "Bonusowe słowa"
+msgstr "Słowa bonusowe"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Jeszcze żaden: słowa, które są prawdziwe, ale nie w krzyżówce."
@@ -183,7 +183,7 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Word Trail"
-msgstr "Słowo Trail"
+msgstr "Słowny szlak"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Narysuj linię przez litery, aby utworzyć słowo. Możesz też stuknąć je pojedynczo."
@@ -204,7 +204,7 @@ msgstr[1] "Otwiera się z %d gwiazdkami"
 msgstr[2] "Otwiera się z %d gwiazdkami"
 
 msgid "Looks"
-msgstr "Wygląda"
+msgstr "Wygląd"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -262,7 +262,7 @@ msgstr "Słowa w"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d list"
+msgstr[0] "%d litera"
 msgstr[1] "%d litery"
 msgstr[2] "%d liter"
 
@@ -274,9 +274,9 @@ msgstr[2] "%d słów"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Gotowe. %d dzień z rzędu"
+msgstr[1] "Gotowe. %d dni z rzędu"
+msgstr[2] "Gotowe. %d dni z rzędu"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

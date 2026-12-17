@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%d of %d"
-msgstr ""
+msgstr "%d از %d"
 
 msgid "One moment"
-msgstr "یک لحظه صبر کن"
+msgstr "یک لحظه"
 
 msgid "Page or file %d of %d"
-msgstr ""
+msgstr "صفحه یا پروندهٔ %d از %d"
 
 msgid "%s saved so far"
 msgstr "%s تا کنون ذخیره شده است"
@@ -36,37 +36,37 @@ msgid "%s grey now (%s)."
 msgstr "%s حالا خاکستری است (%s)."
 
 msgid "file is"
-msgstr "فایل is"
+msgstr "پرونده"
 
 msgid "files are"
-msgstr "فایل ها"
+msgstr "پرونده"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s شد %s: ‏%s %% کمتر."
 
 msgid "%s grey already."
 msgstr "%s از قبل خاکستری است."
 
 msgid "file was"
-msgstr "فایل was"
+msgstr "پرونده"
 
 msgid "files were"
-msgstr "فایل ها بودند"
+msgstr "پرونده"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s به همان شکلی که هستند باقی می‌مانند (فرمایی که نمی‌توان آن را نوشت یا آسیب دیده است)."
 
 msgid "picture was"
-msgstr "تصویر بود"
+msgstr "تصویر"
 
 msgid "pictures were"
-msgstr "عکس ها بودند"
+msgstr "تصویر"
 
 msgid "Stopped: the rest was not changed."
 msgstr "متوقف شده: بقیه تغییر نکردند."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… و %s مورد دیگر"
 
 msgid "Nothing was changed."
 msgstr "هیچ چیز تغییر نکرده."
@@ -90,7 +90,7 @@ msgid "%s selected"
 msgstr "%s انتخاب شد"
 
 msgid "%s · tap to select"
-msgstr ""
+msgstr "%s · برای انتخاب لمس کنید"
 
 msgid "The originals are replaced: the colours are gone for good."
 msgstr "نسخه‌های اصلی جایگزین می‌شوند: رنگ‌ها برای همیشه از بین می‌روند."
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "هنوز هیچ فایل EPUB، CBZ یا CBR در کتابخانه وجود ندارد. (کتاب‌های PDF و MOBI قابل تغییر نیستند)"
 
 msgid "Nothing matches."
-msgstr "هيچ تطابقي نيست."
+msgstr "چیزی مطابق نیست."
 
 msgid "High"
 msgstr "بالا"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "عکسهاش رو خاکستری کن؟"
 
 msgid "Grey already"
-msgstr "داره خاکستری میشه"
+msgstr "از پیش خاکستری"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s هیچ رنگی ندارد. کاري نميشه کرد."

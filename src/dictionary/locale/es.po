@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "También:"
 
 msgid "Did you mean?"
-msgstr "¿Quiso decir?"
+msgstr "¿Quizá quisiste decir?"
 
 msgid "Starts like it"
-msgstr "Comienza así"
+msgstr "Empieza igual"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” no está en %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: ninguno está activado."
 
 msgid "your dictionaries"
-msgstr "sus diccionarios"
+msgstr "tus diccionarios"
 
 msgid "Added to favourites"
 msgstr "Añadido a favoritos"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Restablecer el progreso de la tarjeta"
 
 msgid "Card reset"
-msgstr "Restablecimiento de la tarjeta"
+msgstr "Tarjeta reiniciada"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” es una forma de “%s”"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "reciente"
 
 msgid "did you mean?"
-msgstr "¿Qué querías decir?"
+msgstr "¿quizá quisiste decir?"
 
 msgid "No matches"
-msgstr "No hay coincidencias"
+msgstr "Sin resultados"
 
 msgid "Look up"
 msgstr "Buscar palabra"
@@ -101,11 +101,11 @@ msgstr "Se borra la lista de palabras que buscaste mientras leías."
 msgid "Flashcards"
 msgstr "Tarjetas de memoria"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr ""
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Tus tarjetas son tus palabras favoritas y las que has buscado mientras leías. Marca una palabra con la estrella en su definición para añadirla."
 
-msgid " and the words you looked up while reading"
-msgstr " y las palabras que buscaste mientras leías"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Tus tarjetas son tus palabras favoritas. Marca una palabra con la estrella en su definición para añadirla."
 
 msgid "OK"
 msgstr "OK"
@@ -113,23 +113,19 @@ msgstr "OK"
 msgid "All done"
 msgstr "Todo hecho"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Hoy no hay tarjetas que repasar (%s en tu mazo)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Los siguientes regresan en %s día%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Las siguientes vuelven en %s día."
+msgstr[1] "Las siguientes vuelven en %s días."
 
 msgid "Review all anyway"
-msgstr "Revisar todo de todos modos"
+msgstr "Repasar todo igualmente"
 
 msgid "Done for today"
-msgstr "Eso es todo por hoy"
+msgstr "Listo por hoy"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d recordó, %d para practicar de nuevo"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  Incluido"
 
 msgid "Move up"
-msgstr "Sube"
+msgstr "Subir"
 
 msgid "About this dictionary"
 msgstr "Acerca de este diccionario"
@@ -227,10 +223,12 @@ msgstr ""
 "Toque un diccionario para activarlo o desactivarlo; manténgalo pulsado para moverlo hacia arriba (los resultados se muestran en este orden). Lectern utiliza los mismos diccionarios."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Volver a buscar"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s diccionario encontrado"
+msgstr[1] "%s diccionarios encontrados"
 
 msgid "Small"
 msgstr "Pequeño"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "Restablecer"
 
 msgid "Flashcards reset"
-msgstr "Tarjetas restablecidas"
+msgstr "Tarjetas reiniciadas"
 
 msgid "Settings"
 msgstr "Ajustes"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s para revisar hoy"
 
 msgid "Nothing to review"
-msgstr "Nada que comentar"
+msgstr "Nada que repasar"
 
 msgid "Browse A–Z"
 msgstr "Buscar A–Z"

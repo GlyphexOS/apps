@@ -21,13 +21,13 @@ msgid "Plan to read"
 msgstr "Kế hoạch đọc"
 
 msgid "Completed"
-msgstr "Hoàn tất"
+msgstr "Đã hoàn thành"
 
 msgid "Paused"
 msgstr "Ngừng"
 
 msgid "Dropped"
-msgstr "Bỏ rơi"
+msgstr "Đã bỏ"
 
 msgid "Rereading"
 msgstr "Đang đọc lại"
@@ -36,7 +36,7 @@ msgid "Not signed in"
 msgstr "Không đăng nhập"
 
 msgid "no connection"
-msgstr "không kết nối"
+msgstr "không có kết nối"
 
 msgid "Not synced: %s"
 msgstr "Not synced: %s"
@@ -49,7 +49,7 @@ msgid "chapter %d"
 msgstr "chương %d"
 
 msgid "volume %d"
-msgstr "volume %d"
+msgstr "tập %d"
 
 msgid "%s is %s"
 msgstr "%s là %s"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "Không tìm thấy %s trên AniList: chọn nó dưới series của bạn"
 
 msgid "Action"
-msgstr ""
+msgstr "Hành động"
 
 msgid "Adventure"
 msgstr "Phiêu lưu"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Hài"
 
 msgid "Drama"
 msgstr "Kịch"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "Tưởng tượng"
 
 msgid "Horror"
-msgstr ""
+msgstr "Kinh dị"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Âm nhạc"
 
 msgid "Mystery"
 msgstr "Bí ẩn"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Tâm lý"
 
 msgid "Romance"
-msgstr ""
+msgstr "Lãng mạn"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Khoa học viễn tưởng"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Đời thường"
 
 msgid "Sports"
-msgstr ""
+msgstr "Thể thao"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Siêu nhiên"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Giật gân"
 
 msgid "Syncing…"
 msgstr "Đang đồng bộ…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "Tiểu thuyết"
 
 msgid "One-shot"
-msgstr "Một phát"
+msgstr "Truyện một kỳ"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -175,10 +175,10 @@ msgid "not in your lists"
 msgstr "không có trong danh sách của anh"
 
 msgid "Chapters read"
-msgstr "Đọc các chương"
+msgstr "Chương đã đọc"
 
 msgid "Volumes read"
-msgstr "Khối lượng đọc"
+msgstr "Số tập đã đọc"
 
 msgid "Score"
 msgstr "Điểm"
@@ -187,7 +187,7 @@ msgid "No score"
 msgstr "Không có điểm"
 
 msgid "Times reread"
-msgstr "Đọc lại tờ Times"
+msgstr "Số lần đọc lại"
 
 msgid "Notes"
 msgstr "Ghi chú"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "Gỡ bỏ"
 
 msgid "Removed"
-msgstr "Bỏ đi"
+msgstr "Đã gỡ"
 
 msgid "Adaptation"
-msgstr "Sự thích nghi"
+msgstr "Chuyển thể"
 
 msgid "Prequel"
-msgstr "Prequel"
+msgstr "Phần trước"
 
 msgid "Sequel"
 msgstr "Phần tiếp theo"
 
 msgid "Side story"
-msgstr "Tầng hầm"
+msgstr "Truyện phụ"
 
 msgid "Spin-off"
-msgstr "Phim phụ"
+msgstr "Ngoại truyện riêng"
 
 msgid "Alternative"
-msgstr "Alternate"
+msgstr "Phiên bản khác"
 
 msgid "Main story"
-msgstr "Câu chuyện chính"
+msgstr "Truyện chính"
 
 msgid "Same characters"
 msgstr "Cùng nhân vật"
 
 msgid "Source"
-msgstr "Nguồn"
+msgstr "Tác phẩm gốc"
 
 msgid "Related"
 msgstr "Liên quan"
@@ -247,28 +247,28 @@ msgid "Summary"
 msgstr "Tóm tắt"
 
 msgid "Compilation"
-msgstr "Biên tập"
+msgstr "Tuyển tập"
 
 msgid "Contains"
-msgstr "Có chứa"
+msgstr "Gồm"
 
 msgid "Finished"
 msgstr "Đã đọc xong"
 
 msgid "Still coming out"
-msgstr "Vẫn còn đang ra"
+msgstr "Vẫn đang ra"
 
 msgid "Not out yet"
-msgstr "Vẫn chưa ra"
+msgstr "Chưa phát hành"
 
 msgid "Cancelled"
 msgstr "Hủy bỏ"
 
 msgid "On hiatus"
-msgstr "Có một khoảng trống"
+msgstr "Tạm ngưng"
 
 msgid "Length"
-msgstr "Chiều dài"
+msgstr "Độ dài"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -279,7 +279,7 @@ msgid_plural "%d chapters"
 msgstr[0] "%d chương"
 
 msgid "By"
-msgstr "Bye"
+msgstr "Tác giả"
 
 msgid "Genres"
 msgstr "Thể loại"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "Thêm vào danh sách"
 
 msgid "Read ch. %d"
-msgstr "Xem ch. %d"
+msgstr "Đọc ch. %d"
 
 msgid "Download"
 msgstr "Tải xuống"
@@ -303,10 +303,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "Cài đặt Manga Downloads từ App Store để tải các chương vào máy đọc."
 
 msgid "spoiler"
-msgstr "spoiler"
+msgstr "tiết lộ nội dung"
 
 msgid "Readers also like"
-msgstr "Người đọc cũng thích"
+msgstr "Độc giả cũng thích"
 
 msgid "Find it on AniList"
 msgstr "Tìm nó trên AniList"
@@ -324,7 +324,7 @@ msgid "read to volume %d"
 msgstr "đọc đến tập %d"
 
 msgid "started"
-msgstr "bắt đầu"
+msgstr "đã bắt đầu"
 
 msgid "not read yet"
 msgstr "chưa đọc"
@@ -333,7 +333,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "không tìm thấy trên AniList, nhấn để chọn"
 
 msgid "not synced"
-msgstr "không đồng bộ"
+msgstr "chưa đồng bộ"
 
 msgid "matched at the next sync"
 msgstr "được tương ứng vào lần đồng bộ tiếp theo"
@@ -380,6 +380,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Đã đăng nhập với tên %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "Đã chép %s. Với KDE Connect, nó cũng có trên điện thoại hoặc máy tính của bạn."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Đăng nhập vào AniList được thực hiện trên điện thoại hoặc máy tính; chỉ có mã mà nó cung cấp cho bạn sẽ xuất hiện trên thiết bị đọc."
 
@@ -387,10 +390,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  Một lần: mở anilist.co/settings/developer và tạo một client mới. Tên bất kỳ; như địa chỉ chuyển hướng viết https://anilist.co/api/v2/oauth/pin. Nó hiển thị một ID, một số ngắn: gõ nó vào dưới đây."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Trên điện thoại hoặc máy tính, mở:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Chấp thuận rồi chép mã dài. Đưa mã vào đây: chép khi KDE Connect đang kết nối (rồi Dán), hoặc lưu thành tệp văn bản và đặt vào Documents qua FTP hoặc USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Mã chỉ được lưu trữ trên máy đọc này và có hiệu lực trong một năm."
@@ -401,11 +404,32 @@ msgstr "Tài khoản"
 msgid "Looking at the public lists of %s"
 msgstr "Đang xem danh sách công cộng của %s"
 
+msgid "The sign-in address"
+msgstr "Địa chỉ đăng nhập"
+
 msgid "Type the client ID"
 msgstr "Nhập ID khách hàng"
 
 msgid "Client ID"
 msgstr "Mã số khách hàng"
+
+msgid "Copy the sign-in address"
+msgstr "Chép địa chỉ đăng nhập"
+
+msgid "The client ID comes first"
+msgstr "Cần ID ứng dụng khách trước"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Địa chỉ đăng nhập chứa ID ứng dụng khách của bạn. Hãy tạo ứng dụng khách trên trang nhà phát triển của AniList rồi nhập ID vào đây."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Copy that page's address"
+msgstr "Chép địa chỉ trang đó"
+
+msgid "The address"
+msgstr "Địa chỉ"
 
 msgid "Paste the token"
 msgstr "Chọn và dán mã"
@@ -450,7 +474,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Tiếng mẹ đẻ"
+msgstr "Ngôn ngữ gốc"
 
 msgid "not signed in"
 msgstr "chưa đăng nhập"
@@ -492,13 +516,13 @@ msgid "Settings"
 msgstr "Cài đặt"
 
 msgid "Trending now"
-msgstr "Xu hướng hiện nay"
+msgstr "Đang thịnh hành"
 
 msgid "Most popular"
 msgstr "Được ưa chuộng nhất"
 
 msgid "Top rated"
-msgstr "Được đánh giá cao nhất"
+msgstr "Điểm cao nhất"
 
 msgid "New this year"
 msgstr "Điều mới mẻ trong năm nay"
@@ -538,7 +562,7 @@ msgid "%s on AniList"
 msgstr "%s trên AniList"
 
 msgid "Loaded"
-msgstr "Đang nạp đạn"
+msgstr "Đã tải"
 
 msgid "This list is empty."
 msgstr "Danh sách này là trống."
@@ -553,4 +577,4 @@ msgid "synced %s"
 msgstr "đã đồng bộ hóa %s"
 
 msgid "only looking"
-msgstr "chỉ nhìn thôi"
+msgstr "chỉ xem"

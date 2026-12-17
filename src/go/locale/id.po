@@ -48,13 +48,13 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Area scoring: batu hidup dan tempat-tempat yang mereka kunjungi. Kotak-kotak kecil di papan menunjukkan siapa yang mendapatkan apa; batu dengan kotak warna lain dianggap mati."
 
 msgid "The computer passes"
-msgstr "Komputernya lulus"
+msgstr "Komputer melewatkan giliran"
 
 msgid "The computer gives up."
 msgstr "Komputer menyerah."
 
 msgid "Go"
-msgstr "Pergi"
+msgstr "Buka"
 
 msgid "New game"
 msgstr "Permainan baru"
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Tekan lagi untuk memainkannya di sana"
 
 msgid "Black to play"
-msgstr "Hitam untuk bermain"
+msgstr "Giliran hitam"
 
 msgid "White to play"
-msgstr "Putih untuk bermain"
+msgstr "Giliran putih"
 
 msgid "Your turn"
 msgstr "Giliran Anda"
 
 msgid "took %d"
-msgstr "memakan waktu %d"
+msgstr "%d ditangkap"
 
 msgid "komi %s"
-msgstr "datanglah %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: mainkan di tempat lain dulu"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d batu untuk Hitam"
 
 msgid "Board"
-msgstr "Board"
+msgstr "Papan"
 
 msgid "A quarter of an hour"
 msgstr "Seperempat jam"
 
 msgid "Play against"
-msgstr "Bermain melawan"
+msgstr "Lawan"
 
 msgid "The computer"
 msgstr "Komputer"
@@ -114,7 +114,7 @@ msgid "Strength"
 msgstr "Kekuatan"
 
 msgid "You are"
-msgstr "Kau benar"
+msgstr "Anda bermain"
 
 msgid "Black (begins)"
 msgstr "Hitam (mulai)"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Poin Putih untuk bermain kedua"
 
 msgid "Pass"
-msgstr "Pass"
+msgstr "Lewat"
 
 msgid "Pass?"
-msgstr "Pass?"
+msgstr "Lewati giliran?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Ketika keduanya melewati satu demi satu, permainan berakhir dan dihitung."
@@ -150,16 +150,16 @@ msgid "Nothing left to gain: pass."
 msgstr "Tidak ada yang tersisa untuk diperoleh: lulus."
 
 msgid "Count"
-msgstr "Count"
+msgstr "Hitung"
 
 msgid "Even"
-msgstr "Sama"
+msgstr "Seimbang"
 
 msgid "Black leads by %s"
-msgstr ""
+msgstr "Hitam unggul %s"
 
 msgid "White leads by %s"
-msgstr ""
+msgstr "Putih unggul %s"
 
 msgid "Rules"
 msgstr "Aturan"

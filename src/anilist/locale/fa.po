@@ -21,30 +21,30 @@ msgid "Plan to read"
 msgstr "برنامه‌ریزی برای خواندن"
 
 msgid "Completed"
-msgstr "تمام شد"
+msgstr "کامل شد"
 
 msgid "Paused"
 msgstr "متوقف شده"
 
 msgid "Dropped"
-msgstr "افتاد"
+msgstr "رهاشده"
 
 msgid "Rereading"
-msgstr "دوباره می خوانم"
+msgstr "بازخوانی"
 
 msgid "Not signed in"
 msgstr "وارد نشده‌اید"
 
 msgid "no connection"
-msgstr "هیچ اتصالی وجود ندارد"
+msgstr "بدون اتصال"
 
 msgid "Not synced: %s"
 msgstr "Not synced: %s"
 
 msgid "%d change sent"
 msgid_plural "%d changes sent"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d تغییر فرستاده شد"
+msgstr[1] "%d تغییر فرستاده شد"
 
 msgid "chapter %d"
 msgstr "فصل %d"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s در AniList پیدا نشد: آن را در زیر سریال خود انتخاب کنید"
 
 msgid "Action"
-msgstr ""
+msgstr "اکشن"
 
 msgid "Adventure"
 msgstr "ماجراجویی"
 
 msgid "Comedy"
-msgstr ""
+msgstr "کمدی"
 
 msgid "Drama"
 msgstr "درام"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "تخیل"
 
 msgid "Horror"
-msgstr ""
+msgstr "ترسناک"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "موسیقی"
 
 msgid "Mystery"
-msgstr "راز"
+msgstr "معمایی"
 
 msgid "Psychological"
-msgstr ""
+msgstr "روان‌شناختی"
 
 msgid "Romance"
-msgstr ""
+msgstr "عاشقانه"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "علمی‌تخیلی"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "زندگی روزمره"
 
 msgid "Sports"
-msgstr ""
+msgstr "ورزشی"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "فراطبیعی"
 
 msgid "Thriller"
-msgstr ""
+msgstr "دلهره‌آور"
 
 msgid "Syncing…"
 msgstr "در حال همگام‌سازی…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "رمان"
 
 msgid "One-shot"
-msgstr "یک شلیک"
+msgstr "داستان تک‌قسمتی"
 
 msgid "Manhwa"
 msgstr "مانوا"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "توی لیست شما نیست"
 
 msgid "Chapters read"
-msgstr "فصل‌ها خوانده می‌شوند"
+msgstr "فصل‌های خوانده‌شده"
 
 msgid "Volumes read"
-msgstr "جلدها خوانده می‌شوند"
+msgstr "جلدهای خوانده‌شده"
 
 msgid "Score"
 msgstr "امتیاز"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "بدون امتیاز"
 
 msgid "Times reread"
-msgstr "تایمز را دوباره بخونید"
+msgstr "دفعات بازخوانی"
 
 msgid "Notes"
 msgstr "یادداشت‌ها"
@@ -212,10 +212,10 @@ msgid "Remove"
 msgstr "برداشتن"
 
 msgid "Removed"
-msgstr "حذف شد"
+msgstr "برداشته شد"
 
 msgid "Adaptation"
-msgstr "سازگاری"
+msgstr "اقتباس"
 
 msgid "Prequel"
 msgstr "پیش‌درآمد"
@@ -224,13 +224,13 @@ msgid "Sequel"
 msgstr "دنباله"
 
 msgid "Side story"
-msgstr "داستان جانبی"
+msgstr "داستان فرعی"
 
 msgid "Spin-off"
-msgstr "اسپین‌آف"
+msgstr "داستان فرعی مستقل"
 
 msgid "Alternative"
-msgstr "جایگزین"
+msgstr "نسخهٔ دیگر"
 
 msgid "Main story"
 msgstr "داستان اصلی"
@@ -239,7 +239,7 @@ msgid "Same characters"
 msgstr "همان شخصیت‌ها"
 
 msgid "Source"
-msgstr "منبع"
+msgstr "اثر اصلی"
 
 msgid "Related"
 msgstr "مرتبط"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "خلاصه"
 
 msgid "Compilation"
-msgstr "گردآوری"
+msgstr "مجموعهٔ گردآوری‌شده"
 
 msgid "Contains"
 msgstr "شامل"
@@ -257,32 +257,32 @@ msgid "Finished"
 msgstr "تمام‌شده"
 
 msgid "Still coming out"
-msgstr "هنوز دارم میام بیرون"
+msgstr "هنوز منتشر می‌شود"
 
 msgid "Not out yet"
-msgstr "هنوز نگذاشته اند"
+msgstr "هنوز منتشر نشده"
 
 msgid "Cancelled"
 msgstr "لغو شد"
 
 msgid "On hiatus"
-msgstr "يه وقفه اي هست"
+msgstr "در وقفه"
 
 msgid "Length"
 msgstr "طول"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d جلد"
+msgstr[1] "%d جلد"
 
 msgid "%d chapter"
 msgid_plural "%d chapters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فصل"
+msgstr[1] "%d فصل"
 
 msgid "By"
-msgstr "سلام"
+msgstr "نویسنده"
 
 msgid "Genres"
 msgstr "ژانرها"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "اضافه کردن به لیست"
 
 msgid "Read ch. %d"
-msgstr "فصل را بخوانید. %d"
+msgstr "خواندن فصل %d"
 
 msgid "Download"
 msgstr "دانلود"
@@ -306,10 +306,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "برای بارگذاری فصل‌ها روی خواننده، Manga Downloads را از App Store نصب کنید."
 
 msgid "spoiler"
-msgstr "اسپویلر"
+msgstr "لو رفتن داستان"
 
 msgid "Readers also like"
-msgstr "خوانندگان هم این کار را دوست دارند"
+msgstr "خوانندگان این‌ها را هم می‌پسندند"
 
 msgid "Find it on AniList"
 msgstr "در AniList پیداش کنید"
@@ -336,7 +336,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "در AniList پیدا نشد، برای انتخاب ضربه بزنید"
 
 msgid "not synced"
-msgstr "همگام نشده است"
+msgstr "همگام نشده"
 
 msgid "matched at the next sync"
 msgstr "در همگام‌سازی بعدی تطابق پیدا می‌کنند"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "با نام %s وارد شده‌اید"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s کپی شد. با KDE Connect در تلفن یا رایانهٔ شما هم هست."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "ورود به AniList از طریق تلفن یا کامپیوتر انجام می‌شود؛ تنها توکن که آن را به شما می‌دهد بر روی خواننده قرار می‌گیرد."
 
@@ -390,7 +393,7 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  یکبار: anilist.co/settings/developer را باز کنید و یک مشتری جدید ایجاد کنید. هر نامی؛ به عنوان آدرس بازگردانی https://anilist.co/api/v2/oauth/pin. این یک شناسه، یک عدد کوتاه را نشان می‌دهد: آن را در زیر تایپ کنید."
 
 msgid "2.  On the phone or computer open:"
-msgstr "۲"
+msgstr "2.  روی گوشی یا رایانه باز کنید:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3.  تأیید و کپی کردن نشانه طولانی. آن را به اینجا بیاورید: هنگامی که KDE Connect پیوند داده شده است، رونوشت کنید (سپس چسباندن)، یا به عنوان یک پرونده متنی ذخیره کنید و با FTP یا USB در سندها قرار دهید."
@@ -404,11 +407,32 @@ msgstr "حساب"
 msgid "Looking at the public lists of %s"
 msgstr "در حال نگاه کردن به فهرست‌های عمومی %s"
 
+msgid "The sign-in address"
+msgstr "نشانی ورود"
+
 msgid "Type the client ID"
 msgstr "شناسه مشتری را تایپ کنید"
 
 msgid "Client ID"
 msgstr "شناسه مشتری"
+
+msgid "Copy the sign-in address"
+msgstr "کپی نشانی ورود"
+
+msgid "The client ID comes first"
+msgstr "اول شناسهٔ کارخواه"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "نشانی ورود شناسهٔ کارخواه شما را دارد. کارخواه را در صفحهٔ توسعه‌دهندگان AniList بسازید و شناسه‌اش را اینجا بنویسید."
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Copy that page's address"
+msgstr "کپی نشانی آن صفحه"
+
+msgid "The address"
+msgstr "نشانی"
 
 msgid "Paste the token"
 msgstr "علامت را بچسبانید"
@@ -435,7 +459,7 @@ msgid "Not found: %s"
 msgstr ": %s"
 
 msgid "Sign out"
-msgstr "خروج"
+msgstr "خروج از حساب"
 
 msgid "Sign out?"
 msgstr "خارج شدن؟"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "روماجی"
 
 msgid "Native"
-msgstr "بومی"
+msgstr "زبان اصلی"
 
 msgid "not signed in"
 msgstr "وارد نشده‌اید"
@@ -495,7 +519,7 @@ msgid "Settings"
 msgstr "تنظیمات"
 
 msgid "Trending now"
-msgstr "اکنون در حال محبوبیت است"
+msgstr "پرطرفدار اکنون"
 
 msgid "Most popular"
 msgstr "محبوب ترین"
@@ -522,15 +546,15 @@ msgid "By genre…"
 msgstr "بر اساس سبک…"
 
 msgid "Discover"
-msgstr "کشف"
+msgstr "کاوش"
 
 msgid "Search manga"
 msgstr "جستجوی مانگا"
 
 msgid "%d manga"
 msgid_plural "%d manga"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d مانگا"
+msgstr[1] "%d مانگا"
 
 msgid "Mean score %s"
 msgstr "میانگین نمره %s"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "%s در AniList"
 
 msgid "Loaded"
-msgstr "پر شده"
+msgstr "بار شد"
 
 msgid "This list is empty."
 msgstr "این فهرست خالی است."
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s همگام‌سازی شد"
 
 msgid "only looking"
-msgstr "فقط نگاه مي کنم"
+msgstr "فقط دیدن"

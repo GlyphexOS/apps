@@ -246,7 +246,10 @@ local function add_by_address(after)
 end
 
 local function catalogue()
-  local cat = require("catalog")
+  local cat = {}
+  for _, g in ipairs(require("catalog")) do                    -- the group in the reader's language first
+    table.insert(cat, gx.i18n.code ~= "en" and g.name:find(gx.i18n.name, 1, true) and 1 or #cat + 1, g)
+  end
   local scr
   local changed = {}
   local function group(g)

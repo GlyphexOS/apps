@@ -19,7 +19,7 @@ local PAGES = gx.package.cache_dir .. "/pages"
 
 Q.state = {
   opt = { -- downloads
-          together = "chapter", keep_awake = true, background = true, notify = true, check_hours = 24, adult = false, data_saver = false, delete_read = false, langs = { "en" }, sort_new = true,
+          together = "chapter", keep_awake = true, background = true, notify = true, check_hours = 24, adult = false, data_saver = false, delete_read = false, langs = { gx.i18n.code }, sort_new = true,
           -- the comics made of them (the names are those of Kindle Comic Converter's options)
           format = "cbz", crop = "numbers", crop_power = 2, spread = "split", fit = "upscale", panel_gaps = "leave", strips = true, gamma = 1.0, contrast = true, smooth = false, sharpen = false, png = false, quality = 85,
           borders = "none", direction = "auto", width = 1072, height = 1448 },
@@ -27,12 +27,20 @@ Q.state = {
 }
 do
   local t = json.decode(gx.fs.read("state.json") or "")
+  -- until 1.0 MangaDex was preset: who used it keeps it, like a source of their own
+  if type(t) == "table" and not t.no_preset then
+    local used = false
+    for _, l in ipairs({ t.follow or {}, t.queue or {} }) do for _, x in ipairs(l) do if x.src == "mangadex" then used = true end end end
+    for k in pairs(t.got or {}) do if k:match("^mangadex|") then used = true end end
+    if used then t.sources = t.sources or {}; table.insert(t.sources, 1, { id = "mangadex", name = "MangaDex", lang = "all", url = "https://mangadex.org" }) end
+  end
   if type(t) == "table" then for k, v in pairs(t) do if k == "opt" then for a, b in pairs(v) do Q.state.opt[a] = b end else Q.state[k] = v end end end
 end
 local opt = Q.state.opt
 function Q.save()
   local st = {}
   for k, v in pairs(Q.state) do st[k] = v end
+  st.no_preset = true
   -- sources: only what describes them
   st.sources = json.array({})
   for i, s in ipairs(Q.state.sources) do st.sources[i] = { id = s.id, name = s.name, lang = s.lang, url = s.url, nsfw = s.nsfw, engine = s.engine, dir = s.dir } end
@@ -48,15 +56,23 @@ S.adult, S.data_saver, S.Dex.langs = opt.adult, opt.data_saver, opt.langs
 local own
 function Q.sources()
   own = own or S.own()
-  local out = { S.Dex }
+  local out = {}
   for _, s in ipairs(own) do out[#out + 1] = s end
-  for _, s in ipairs(Q.state.sources) do s.on_detect = function() Q.save() end; out[#out + 1] = s end
+  for _, s in ipairs(Q.state.sources) do 
+    if S.is_dex(s.url) then                      -- one entry, however many languages are on
+      if not out.dex then out.dex = true; out[#out + 1] = S.Dex end
+    else s.on_detect = function() Q.save() end; out[#out + 1] = s end
+  end
   return out
 end
 function Q.source(id) for _, s in ipairs(Q.sources()) do if s.id == id then return s end end end
 function Q.source_on(s) for i, x in ipairs(Q.state.sources) do if x.url == s.url and x.lang == s.lang then return i end end end
 function Q.toggle_source(s)
   local i = Q.source_on(s)
+  if S.is_dex(s.url) and s.lang and s.lang ~= "all" then       -- its languages are a choice of the app
+    for k = #opt.langs, 1, -1 do if opt.langs[k] == s.lang then table.remove(opt.langs, k) end end
+    if not i then opt.langs[#opt.langs + 1] = s.lang end
+  end
   if i then table.remove(Q.state.sources, i) else table.insert(Q.state.sources, { id = s.id, name = s.name, lang = s.lang, url = s.url, nsfw = s.nsfw }) end
   Q.save()
 end
@@ -200,7 +216,7 @@ local function load_pages(j, src)
           nexti = nexti + 1
           running = running + 1
           local h = { ["User-Agent"] = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36", Accept = "image/jpeg,image/png,image/webp,image/*;q=0.8" }
-          if src.builtin then h["User-Agent"] = nil end
+          if src.api then h["User-Agent"] = nil end
           for a, b in pairs(headers or {}) do h[a] = b end
           local tries = 0
           local function one()

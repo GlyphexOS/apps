@@ -5,6 +5,12 @@ msgstr ""
 "Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "PUNTOS"
+
+msgid "BEST"
+msgstr "RÉCORD"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · desliza para mover"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Nueva partida"
 
 msgid "Keep going"
-msgstr "Sigue adelante"
+msgstr "Seguir jugando"
 
 msgid "No more moves"
 msgstr "No más movimientos"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Puntuación %s"
 
 msgid " · a new best"
 msgstr " · un nuevo récord"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "Solo se puede deshacer la última jugada, es decir,"
 
 msgid "Board size"
-msgstr "Tamaño de la tabla"
+msgstr "Tamaño del tablero"
 
 msgid "The classic game"
 msgstr "El clásico juego de cartas"

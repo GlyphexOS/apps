@@ -21,7 +21,7 @@ msgid "Zoom 4×"
 msgstr "Увеличение 4×"
 
 msgid "Fit"
-msgstr "Пригодно"
+msgstr "Вписать"
 
 msgid "Rotate"
 msgstr "Повернуть"
@@ -64,8 +64,11 @@ msgstr "Фотография удаляется с SD-карты."
 msgid "Could not delete"
 msgstr "Не удалось"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s изображение"
+msgstr[1] "%s изображения"
+msgstr[2] "%s изображений"
 
 msgid "All pictures"
 msgstr "Все фотографии"
@@ -75,6 +78,3 @@ msgstr "Галерея"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Фотографий пока нет. Поместите фотографии в папку Pictures (с компьютера, FTP или загрузок браузера), и они появятся здесь."
-
-msgid "%s picture%s"
-msgstr "%s картинка%s"

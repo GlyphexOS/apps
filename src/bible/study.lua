@@ -138,8 +138,7 @@ local function show_results(query, opts, results, total, per)
   local b, tid = C.current()
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   local filter
-  local header = scr:add(ui.Header{ title = "“" .. query .. "”", subtitle = trf("%d verse%s in %s", total,
-    total == 1 and "" or "s", C.short(tid)) })
+  local header = scr:add(ui.Header{ title = "“" .. query .. "”", subtitle = trn("%d verse in %s", "%d verses in %s", total, C.short(tid)) })
   -- distribution of hits
   local books = {}
   for _, bk in ipairs(C.all_books().list) do if per[bk.code] then books[#books + 1] = { code = bk.code, n = per[bk.code], t = bk.testament } end end
@@ -339,7 +338,7 @@ function Study.xrefs(code, ch, v)
   local b = C.current()
   local items = xref_items(list, b)
   local scr = ui.list_screen{ title = tr("Cross references"), subtitle = trf("%s  ·  %s found", C.ref_text(code, ch, v), #items), items = items,
-    item_h = 180, empty = trf("No cross references for this verse%s", ((store.cfg.xref_min or 5) > 0 and tr(" (with enough votes; see Settings).") or ".")),
+    item_h = 180, empty = tr("No cross references for this verse") .. ((store.cfg.xref_min or 5) > 0 and tr(" (with enough votes; see Settings).") or "."),
     draw_item = function(it, x, y, w, h)
       S.fill(x, y, w, h, ui.WHITE)
       local fr, ft, fv = ui.font(24, true), ui.font(24), ui.font(18)

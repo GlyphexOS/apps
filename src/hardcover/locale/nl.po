@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "je doel kon niet worden gemaakt op Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Geen “Hardcover client id.txt” in uw thuismap."
+msgstr "Geen ‘Hardcover client id.txt’ in je map."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Typ de klant-id van uw e-commerce app in het veld Client-ID."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Je Hardcover-app staat niet toe dat je inlogt met een code, dus moet je een code invoeren. Bewerk het op hardcover.app/account/developer-apps en schakel “Apparaatautorisatie verlenen” in."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Uw app heeft geen machtigingen. Bewerk het op hardcover %s."
+msgstr "Je Hardcover-app mist rechten. Bewerk hem op hardcover.app/account/developer-apps en vink aan: %s."
 
 msgid "no answer"
 msgstr "geen antwoord"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Typ eerst de Client ID van uw e-commerce app in en klik op 'Volgende'."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Geen “Hardcover token.txt” in je homemap."
+msgstr "Geen ‘Hardcover token.txt’ in je map."
 
 msgid "Type the token."
 msgstr "Typ het token."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "geen gebruiker"
 
 msgid "Want to read"
-msgstr "Wil lezen"
+msgstr "Wil ik lezen"
 
 msgid "Currently reading"
-msgstr "Momenteel aan het lezen"
+msgstr "Nu aan het lezen"
 
 msgid "Read"
 msgstr "Lezen"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "Gepauzeerd"
 
 msgid "Did not finish"
-msgstr "Niet afgemaakt"
+msgstr "Niet uitgelezen"
 
 msgid "Ignored"
 msgstr "Genegeerd"
@@ -138,10 +138,10 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Typ het token hier, of sla het op als “Hardcover token.txt” in de homemap van deze reader (via USB of FTP) en lees het uit het bestand. Het bestand wordt verwijderd zodra het token werkt."
 
 msgid "Type the token"
-msgstr "Typ het token"
+msgstr "Token typen"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Lees “Hardcover token"
+msgstr "‘Hardcover token.txt’ lezen"
 
 msgid "Back"
 msgstr "Terug"
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Typ de klant-id"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Lees “Hardcover client id"
+msgstr "‘Hardcover client id.txt’ lezen"
 
 msgid "Sign in with a code"
 msgstr "Meld u aan met een code"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Wijzigen"
 
 msgid "Use a personal token instead"
-msgstr "Gebruik in plaats daarvan een persoonlijk token"
+msgstr "In plaats daarvan een persoonlijk token gebruiken"
 
 msgid "Signed in as %s"
 msgstr "Aangemeld als %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "Aanmelding werd geweigerd op Hardcover."
 
 msgid "Sign-in failed: %s"
-msgstr "Aanmelden mislukt: %s"
+msgstr "Inloggen mislukt: %s"
 
 msgid "Signed in"
 msgstr "Ingelogd"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Client ID van uw mobiele app"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Van hardcover"
+msgstr "Van hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Opslaan"
@@ -254,8 +254,8 @@ msgstr "Maak verbinding met wifi om je boeken te bekijken."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Nog niets op deze plank. Zoek boeken in Zoeken, of begin er een te lezen op deze Kobo."
 
-msgid "%s pages%s"
-msgstr "%s pagina's%s"
+msgid "%s pages"
+msgstr "%s pagina's"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Pagina %d van %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Zoeken mislukt: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Hardcover…"
+msgstr "Hardcover doorzoeken…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Zoek een boek op Hardcover, stel de status in, beoordeel het of voeg het toe aan een lijst."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s boek"
 msgstr[1] "%s boeken"
 
-msgid "%s pages"
-msgstr "%s pagina's"
-
 msgid "%s readers"
 msgstr "%s lezers"
 
 msgid "Search Hardcover"
-msgstr "Zoeken Hardcover"
+msgstr "Zoeken op Hardcover"
 
 msgid "Everyone"
 msgstr "Iedereen"
@@ -335,7 +332,7 @@ msgid "Add to list"
 msgstr "Aan de lijst toevoegen"
 
 msgid "Review"
-msgstr "Beoordeling"
+msgstr "Recensie"
 
 msgid "On this Kobo: %s · synced"
 msgstr "Op deze Kobo: %s · gesynchroniseerd"
@@ -371,7 +368,7 @@ msgid "this book"
 msgstr "dit boek"
 
 msgid "Your thoughts…"
-msgstr "Jouw gedachten…"
+msgstr "Je gedachten…"
 
 msgid "Who can see it?"
 msgstr "Wie kan het zien?"
@@ -389,7 +386,7 @@ msgid "The line you want to remember"
 msgstr "De regel die je wilt onthouden"
 
 msgid "Quote saved"
-msgstr "Offerte opgeslagen"
+msgstr "Citaat opgeslagen"
 
 msgid "Could not load the journal"
 msgstr "Het logboek kan niet worden geladen"
@@ -410,7 +407,7 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "Je hebt nog geen lijsten: maak er een op hardcover.app."
 
 msgid "Your review"
-msgstr "Uw review"
+msgstr "Jouw recensie"
 
 msgid "What did you think?"
 msgstr "Wat vond je ervan?"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "Deze lijst is leeg."
 
 msgid "Refreshing…"
-msgstr "Verfrissend…"
+msgstr "Vernieuwen…"
 
 msgid "You"
 msgstr "Jij"
@@ -538,7 +535,7 @@ msgid "Nothing yet."
 msgstr "Nog niets."
 
 msgid "Sign out%s"
-msgstr "Afmelden %s"
+msgstr "Uitloggen%s"
 
 msgid " · %s pages"
 msgstr " · %s pagina's"
@@ -547,7 +544,7 @@ msgid "Linked"
 msgstr "Gekoppeld"
 
 msgid "Search Hardcover…"
-msgstr "Zoeken Hardcover…"
+msgstr "Zoeken op Hardcover…"
 
 msgid "Search for %s"
 msgstr "Zoek naar %s"
@@ -562,16 +559,16 @@ msgid "Which book is “%s”?"
 msgstr "Welk boek is “%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Gesynchroniseerd"
 
 msgid "Requests"
-msgstr "Verzoeken"
+msgstr "Aanvragen"
 
 msgid "Free member: 5,000 a month"
 msgstr "Gratis lid: 5"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Supporter: 50"
+msgstr "Supporter: 50.000 per maand"
 
 msgid "Who can see the quotes?"
 msgstr "Wie kan de offertes zien?"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "al aan het synchroniseren"
 
 msgid "waiting for Wi-Fi"
-msgstr "wachten op wifi"
+msgstr "wacht op wifi"
 
 msgid "saving requests for later this month"
 msgstr "ik bewaar verzoeken voor later deze maand"

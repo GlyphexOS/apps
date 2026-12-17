@@ -23,17 +23,17 @@ msgstr "Dva hráči"
 msgid "You (%s) vs computer · %s"
 msgstr "Vy (%s) vs počítač · %s"
 
-msgid "Thinking…"
-msgstr "Přemýšlí…"
-
-msgid "%s to play"
-msgstr "%s k přehrání"
-
 msgid "Black"
 msgstr "Černá"
 
 msgid "White"
 msgstr "Bílá"
+
+msgid "Thinking…"
+msgstr "Přemýšlí…"
+
+msgid "%s to play"
+msgstr "Na tahu: %s"
 
 msgid "Your move"
 msgstr "Tvůj tah"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "Počítač vyhrává"
 
 msgid "Look"
-msgstr "Podívejte"
+msgstr "Podívat se"
 
 msgid "New game"
 msgstr "Nová hra"
@@ -72,13 +72,13 @@ msgstr[1] "%s tahy"
 msgstr[2] "%s tahů"
 
 msgid "Thinking time"
-msgstr "Čas na přemýšlení"
+msgstr "Čas na rozmyšlenou"
 
 msgid "%s s at most"
 msgstr "%s s nanejvýš"
 
 msgid "Moves considered"
-msgstr "Tahy zvažovány"
+msgstr "Zvažované tahy"
 
 msgid "Randomness"
 msgstr "Náhoda"
@@ -117,7 +117,7 @@ msgid "Who starts"
 msgstr "Kdo začíná"
 
 msgid "You (black)"
-msgstr "Ty (černá)"
+msgstr "Vy (černé)"
 
 msgid "Random"
 msgstr "Náhodně"

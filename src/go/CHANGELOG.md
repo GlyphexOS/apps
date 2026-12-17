@@ -1,0 +1,10 @@
+# Changelog
+
+## 1.0.1 (2026-12-17)
+
+- Translations: missing texts added and wrong words corrected in all languages.
+
+## 1.0.0 (2026-12-17)
+
+- First version: 9 x 9, 13 x 13 and 19 x 19 boards, handicap, automatic counting, against the
+  computer or a friend.

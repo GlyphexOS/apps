@@ -5,6 +5,12 @@ msgstr ""
 "Language: zh\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "SCORE"
+msgstr "得分"
+
+msgid "BEST"
+msgstr "最佳"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · 滑动移动"
 
@@ -20,8 +26,8 @@ msgstr "继续"
 msgid "No more moves"
 msgstr "没有更多的动作"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "分数 %s"
 
 msgid " · a new best"
 msgstr " · 创造新的最佳"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "只有最后一步才能撤销，所以只能撤消最后一步"
 
 msgid "Board size"
-msgstr "板子大小"
+msgstr "棋盘大小"
 
 msgid "The classic game"
 msgstr "经典的游戏"

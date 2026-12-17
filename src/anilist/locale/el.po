@@ -27,16 +27,16 @@ msgid "Paused"
 msgstr "Σε παύση"
 
 msgid "Dropped"
-msgstr "Έπεσε"
+msgstr "Εγκαταλείφθηκε"
 
 msgid "Rereading"
-msgstr "Ξαναδίνω"
+msgstr "Ξαναδιαβάζω"
 
 msgid "Not signed in"
 msgstr "Δεν έχετε συνδεθεί"
 
 msgid "no connection"
-msgstr "δεν υπάρχει σύνδεση"
+msgstr "χωρίς σύνδεση"
 
 msgid "Not synced: %s"
 msgstr "Δεν συγχρονίζεται: %s"
@@ -47,25 +47,25 @@ msgstr[0] "%d αλλαγή στάλθηκε"
 msgstr[1] "%d αλλαγές αποστέλλονται"
 
 msgid "chapter %d"
-msgstr ""
+msgstr "κεφάλαιο %d"
 
 msgid "volume %d"
-msgstr ""
+msgstr "τόμος %d"
 
 msgid "%s is %s"
-msgstr ""
+msgstr "Το %s είναι το %s"
 
 msgid "%s was not found on AniList: choose it under Your series"
 msgstr "Το %s δεν βρέθηκε στη λίστα επιλέξτε το από τη σειρά σας"
 
 msgid "Action"
-msgstr ""
+msgstr "Δράση"
 
 msgid "Adventure"
 msgstr "Περιπέτεια"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Κωμωδία"
 
 msgid "Drama"
 msgstr "Δράμα"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "Φαντασία"
 
 msgid "Horror"
-msgstr ""
+msgstr "Τρόμος"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Μουσική"
 
 msgid "Mystery"
 msgstr "Μυστήριο"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Ψυχολογικό"
 
 msgid "Romance"
-msgstr ""
+msgstr "Ρομαντικό"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Επιστημονική φαντασία"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Καθημερινή ζωή"
 
 msgid "Sports"
-msgstr ""
+msgstr "Αθλητικά"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Υπερφυσικό"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Θρίλερ"
 
 msgid "Syncing…"
 msgstr "Συγχρονισμός…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Μυθιστόρημα"
 
 msgid "One-shot"
-msgstr "Μία βολή"
+msgstr "Αυτοτελής ιστορία"
 
 msgid "Manhwa"
 msgstr "Μάνχουα"
@@ -131,7 +131,7 @@ msgid "Manhua"
 msgstr "Μάνχουα"
 
 msgid "vol. %s"
-msgstr ""
+msgstr "τόμος %s"
 
 msgid "ch. %s"
 msgstr "κ. %s"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "το κατάλυμα δεν υπάρχει στις λίστες σας"
 
 msgid "Chapters read"
-msgstr "Διαβάζω κεφάλαια"
+msgstr "Κεφάλαια που διαβάστηκαν"
 
 msgid "Volumes read"
-msgstr "Οι τόμοι διαβάζονται"
+msgstr "Τόμοι που διαβάστηκαν"
 
 msgid "Score"
 msgstr "Βαθμολογία"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Δεν υπάρχει σκορ"
 
 msgid "Times reread"
-msgstr "Ξαναδείτε τους Τάιμς"
+msgstr "Φορές που ξαναδιαβάστηκε"
 
 msgid "Notes"
 msgstr "Σημειώσεις"
@@ -197,7 +197,7 @@ msgid "Private"
 msgstr "Ιδιωτικό"
 
 msgid "Only you see it on AniList"
-msgstr ""
+msgstr "Το βλέπετε μόνο εσείς στο AniList"
 
 msgid "Remove from my lists"
 msgstr "Κατάργηση από τις λίστες μου"
@@ -215,22 +215,22 @@ msgid "Removed"
 msgstr "Αφαιρέθηκε"
 
 msgid "Adaptation"
-msgstr "Προσαρμογή"
+msgstr "Διασκευή"
 
 msgid "Prequel"
-msgstr "Ένα πρίκουελ"
+msgstr "Προηγούμενη ιστορία"
 
 msgid "Sequel"
 msgstr "Συνέχεια"
 
 msgid "Side story"
-msgstr "Παράλληλη ιστορία"
+msgstr "Παράπλευρη ιστορία"
 
 msgid "Spin-off"
-msgstr "Εξάρτηση"
+msgstr "Παράγωγο έργο"
 
 msgid "Alternative"
-msgstr "Εναλλακτική λύση"
+msgstr "Εναλλακτική εκδοχή"
 
 msgid "Main story"
 msgstr "Κύρια ιστορία"
@@ -239,7 +239,7 @@ msgid "Same characters"
 msgstr "Ίδιοι χαρακτήρες"
 
 msgid "Source"
-msgstr "Πηγή"
+msgstr "Πρωτότυπο έργο"
 
 msgid "Related"
 msgstr "Σχετικά"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "Περίληψη"
 
 msgid "Compilation"
-msgstr "Συλλογή"
+msgstr "Συλλογική έκδοση"
 
 msgid "Contains"
 msgstr "Περιέχει"
@@ -257,19 +257,19 @@ msgid "Finished"
 msgstr "Ολοκληρωμένα"
 
 msgid "Still coming out"
-msgstr "Ακόμα βγαίνουν"
+msgstr "Κυκλοφορεί ακόμη"
 
 msgid "Not out yet"
-msgstr "Δεν έχει βγει ακόμα"
+msgstr "Δεν κυκλοφόρησε ακόμη"
 
 msgid "Cancelled"
 msgstr "Ακυρώθηκε"
 
 msgid "On hiatus"
-msgstr "Έχουμε ένα διάλειμμα"
+msgstr "Σε παύση"
 
 msgid "Length"
-msgstr "Μήκος"
+msgstr "Έκταση"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -282,7 +282,7 @@ msgstr[0] "%d κεφάλαιο"
 msgstr[1] "%d κεφάλαια"
 
 msgid "By"
-msgstr "Γεια"
+msgstr "Από"
 
 msgid "Genres"
 msgstr "Είδη"
@@ -309,10 +309,10 @@ msgid "spoiler"
 msgstr "σπόιλερ"
 
 msgid "Readers also like"
-msgstr "Επίσης αρέσει στους αναγνώστες"
+msgstr "Αρέσουν επίσης στους αναγνώστες"
 
 msgid "Find it on AniList"
-msgstr ""
+msgstr "Εύρεση στο AniList"
 
 msgid "Search"
 msgstr "Αναζήτηση"
@@ -321,10 +321,10 @@ msgid "Searching…"
 msgstr "Αναζήτηση…"
 
 msgid "read to chapter %d"
-msgstr ""
+msgstr "διαβάστηκε ως το κεφάλαιο %d"
 
 msgid "read to volume %d"
-msgstr ""
+msgstr "διαβάστηκε ως τον τόμο %d"
 
 msgid "started"
 msgstr "ξεκίνησε"
@@ -336,7 +336,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "δεν βρέθηκε στη λίστα πατήστε για να επιλέξετε"
 
 msgid "not synced"
-msgstr "δεν συγχρονίζεται"
+msgstr "χωρίς συγχρονισμό"
 
 msgid "matched at the next sync"
 msgstr "αντιστοιχίζονται στον επόμενο συγχρονισμό"
@@ -360,7 +360,7 @@ msgid "Your series"
 msgstr "Η σειρά σας"
 
 msgid "The comics of your library and what they are on AniList"
-msgstr ""
+msgstr "Τα κόμικς της βιβλιοθήκης σας και σε τι αντιστοιχούν στο AniList"
 
 msgid "No comic series in the library yet."
 msgstr "Δεν υπάρχουν ακόμα σειρές κόμικς στη βιβλιοθήκη."
@@ -381,7 +381,10 @@ msgstr ""
 "Αντιγράψτε ολόκληρο το διακριτικό."
 
 msgid "Signed in as %s"
-msgstr ""
+msgstr "Σύνδεση ως %s"
+
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "Αντιγράφηκε: %s. Με το KDE Connect υπάρχει και στο τηλέφωνο ή στον υπολογιστή σας."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Η σύνδεση στο γίνεται από ένα τηλέφωνο ή έναν υπολογιστή."
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. Μία φορά: ανοίξτε την τοποθεσία και δημιουργήστε ένα νέο πρόγραμμα-πελάτη. Οποιοδήποτε όνομα. Εμφανίζει ένα αναγνωριστικό, έναν σύντομο αριθμό: πληκτρολογήστε τον παρακάτω."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Στο τηλέφωνο ή τον υπολογιστή ανοίξτε:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Εγκρίνετε και αντιγράψτε το μεγάλο διακριτικό. Φέρτε το εδώ: αντιγράψτε το όσο είναι συνδεδεμένο το KDE Connect (μετά Επικόλληση) ή αποθηκεύστε το ως αρχείο κειμένου στον φάκελο Documents με FTP ή USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Το διατηρείται μόνο σε αυτόν τον αναγνώστη και είναι έγκυρο για ένα χρόνο."
@@ -402,13 +405,34 @@ msgid "Account"
 msgstr "Λογαριασμός"
 
 msgid "Looking at the public lists of %s"
-msgstr ""
+msgstr "Βλέπετε τις δημόσιες λίστες του χρήστη %s"
+
+msgid "The sign-in address"
+msgstr "Η διεύθυνση σύνδεσης"
 
 msgid "Type the client ID"
 msgstr "Πληκτρολογήστε το αναγνωριστικό του πελάτη"
 
 msgid "Client ID"
 msgstr "Αναγνωριστικό πελάτη"
+
+msgid "Copy the sign-in address"
+msgstr "Αντιγραφή διεύθυνσης σύνδεσης"
+
+msgid "The client ID comes first"
+msgstr "Πρώτα το αναγνωριστικό πελάτη"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Η διεύθυνση σύνδεσης περιέχει το αναγνωριστικό πελάτη σας. Δημιουργήστε τον πελάτη στη σελίδα προγραμματιστών του AniList και γράψτε εδώ το αναγνωριστικό του."
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Copy that page's address"
+msgstr "Αντιγραφή διεύθυνσης αυτής της σελίδας"
+
+msgid "The address"
+msgstr "Η διεύθυνση"
 
 msgid "Paste the token"
 msgstr "Επικολλήστε το σημάδι"
@@ -435,7 +459,7 @@ msgid "Not found: %s"
 msgstr "Δεν βρέθηκε: %s"
 
 msgid "Sign out"
-msgstr "Έξοδος"
+msgstr "Αποσύνδεση"
 
 msgid "Sign out?"
 msgstr "Έχετε αποσυνδεθεί;"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Ρομάτζι"
 
 msgid "Native"
-msgstr "Αυτόχθονες"
+msgstr "Γλώσσα πρωτοτύπου"
 
 msgid "not signed in"
 msgstr "δεν έχετε συνδεθεί"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Ρυθμίσεις"
 
 msgid "Trending now"
-msgstr "Τώρα"
+msgstr "Δημοφιλή τώρα"
 
 msgid "Most popular"
 msgstr "Τα πιο δημοφιλή"
 
 msgid "Top rated"
-msgstr "Κορυφαία βαθμολογία"
+msgstr "Με την καλύτερη βαθμολογία"
 
 msgid "New this year"
 msgstr "Νέα φέτος"
@@ -533,7 +557,7 @@ msgstr[0] "%d μάνγκο"
 msgstr[1] "%d μάνγκα"
 
 msgid "Mean score %s"
-msgstr ""
+msgstr "Μέση βαθμολογία %s"
 
 msgid "Years"
 msgstr "Χρόνια"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "%s στη λίστα Ανιλίστα"
 
 msgid "Loaded"
-msgstr "Φορτωμένο"
+msgstr "Φορτώθηκε"
 
 msgid "This list is empty."
 msgstr "Αυτή η λίστα είναι κενή."
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "συγχρονίστηκε το %s"
 
 msgid "only looking"
-msgstr "απλά κοιτάζω"
+msgstr "μόνο προβολή"

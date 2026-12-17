@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "ズーム4倍"
 
 msgid "Fit"
-msgstr "フィット"
+msgstr "全体表示"
 
 msgid "Rotate"
-msgstr "回転して"
+msgstr "回転"
 
 msgid "Details"
 msgstr "詳細"
@@ -64,8 +64,9 @@ msgstr "画像はSDカードから削除されます。"
 msgid "Could not delete"
 msgstr "削除できませんでした"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "画像%s枚"
 
 msgid "All pictures"
 msgstr "すべての写真"
@@ -75,6 +76,3 @@ msgstr "ギャラリー"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "まだ写真はありません。 画像をPicturesフォルダに保存すると（コンピュータ、FTP、ブラウザのダウンロード）ここに表示されます。"
-
-msgid "%s picture%s"
-msgstr "%s 画像 %s"

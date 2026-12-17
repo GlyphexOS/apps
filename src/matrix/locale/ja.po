@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HDにGlyphexOSを搭載"
 
 msgid "Sign-in failed: %s"
-msgstr "ログインに失敗しました: %s"
+msgstr "サインインできませんでした: %s"
 
 msgid "Cannot reach that server."
 msgstr "サーバに接続できません。"
@@ -24,10 +24,10 @@ msgid "The server signed this device out."
 msgstr "サーバはこのデバイスにサインアウトしました。"
 
 msgid "Invitation"
-msgstr "招待状です"
+msgstr "招待"
 
 msgid "Empty room"
-msgstr "部屋が空いている"
+msgstr "空のルーム"
 
 msgid " and %s others"
 msgstr " 他にも %s 人がいます"
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s が写真を更新しました"
 
 msgid " joined"
-msgstr " 加入しました"
+msgstr "さんが参加しました"
 
 msgid " left"
-msgstr " 左"
+msgstr "さんが退出しました"
 
 msgid " was invited"
-msgstr " 招待されたんです"
+msgstr "さんが招待されました"
 
 msgid " was banned"
-msgstr " 禁止されたんです"
+msgstr "さんが禁止されました"
 
 msgid " asked to join"
-msgstr " 加入を申し出たんです"
+msgstr "さんが参加を希望しています"
 
 msgid "%s named the room “%s”"
 msgstr "%s が部屋の名前を “%s” にしました"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "あなた"
 
 msgid "sent a picture"
-msgstr "写真送った"
+msgstr "画像を送信しました"
 
 msgid "sent %s"
 msgstr "%sを送信しました"
@@ -110,8 +110,8 @@ msgstr "%s 新しいメッセージ · %s"
 msgid "%s invited you to %s"
 msgstr "%s から %s への招待が入りました"
 
-msgid "no answer for 150 s"
-msgstr "150秒間は応答がない"
+msgid "Not sent: %s"
+msgstr "送信されなかった: %s"
 
 msgid "The file is gone."
 msgstr "ファイルは消えた。"
@@ -140,6 +140,24 @@ msgstr "%sに書き込めません"
 msgid "could not decrypt: %s"
 msgstr "復号できませんでした: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "このアカウントには安全なバックアップがまだありません。"
+
+msgid "That is not a valid recovery key."
+msgstr "有効な回復キーではありません。"
+
+msgid "Wrong recovery key or passphrase."
+msgstr "回復キーまたはパスフレーズが違います。"
+
+msgid "Unlock with your recovery key first."
+msgstr "先に回復キーでロックを解除してください。"
+
+msgid "No key backup on the server."
+msgstr "サーバーに鍵のバックアップがありません。"
+
+msgid "The backup key does not match the backup on the server."
+msgstr "バックアップの鍵がサーバーのバックアップと一致しません。"
+
 msgid "Matrix"
 msgstr "マトリックス"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "アカウントにログインしてください"
 
 msgid "Homeserver"
-msgstr "ホームサーバー"
+msgstr "サーバー"
 
 msgid "Login token"
 msgstr "ログイントークン"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "ユーザー名"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org または名前"
 
 msgid "Password"
 msgstr "パスワード"
@@ -207,16 +225,16 @@ msgid "Recovery key or security passphrase"
 msgstr "復旧鍵またはセキュリティパスフレーズ"
 
 msgid "EsTc …"
-msgstr ""
+msgstr "EsTc …"
 
 msgid "Unlock"
-msgstr "ロック解除して"
+msgstr "ロック解除"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "セキュリティバックアップを設定したときに保存した復元鍵（48文字と数字の4つのグループ）またはセキュリティパスフレーズ。"
 
 msgid "Not unlocked"
-msgstr "ロック解除されていません"
+msgstr "ロックを解除できませんでした"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "ロック解除されたが、何も保存されていなかった"
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "あとで"
 
 msgid "Recovery key"
-msgstr "復旧キーだ"
+msgstr "復旧キー"
 
 msgid "Other device"
 msgstr "他のデバイス"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "今はしない"
 
 msgid "Declined"
-msgstr "拒否"
+msgstr "拒否しました"
 
 msgid "Verify"
-msgstr "確認する"
+msgstr "検証"
 
 msgid "Connecting to your other device…"
 msgstr "他のデバイスに接続中…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "数字: %s"
 
 msgid "They don't match"
-msgstr "合わないよ"
+msgstr "一致しない"
 
 msgid "They match"
-msgstr "似ているわね"
+msgstr "一致する"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "他のデバイスからの確認を待っています…"
@@ -284,14 +302,17 @@ msgstr "他のデバイスからの確認を待っています…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "確認済みです。 このデバイスは、暗号化されたメッセージを読み取ることができ、他のデバイスから信頼されています。"
 
-msgid "Verification stopped%s"
-msgstr ""
+msgid "Verification stopped: %s"
+msgstr "検証を中止しました: %s"
+
+msgid "Verification stopped."
+msgstr "検証を中止しました。"
 
 msgid "Close"
 msgstr "閉じる"
 
 msgid "Try again"
-msgstr "もう一度"
+msgstr "もう一度試す"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "ログインしている他のデバイス（携帯電話またはコンピュータ）でこのデバイスを確認してください。 いくつかのイメージを比較する。"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "チャット"
 
 msgid "New chat with…"
-msgstr "チャットの新しい相手…"
+msgstr "新しいチャット…"
 
 msgid "Start a chat with"
 msgstr "チャットを始める"
@@ -342,28 +363,28 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "部屋の住所"
+msgstr "ルームのアドレス"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "参加してくれ"
+msgstr "参加"
 
 msgid "Joining…"
-msgstr "参加中…"
+msgstr "参加しています…"
 
 msgid "From %s"
 msgstr "%s からです"
 
 msgid "muted"
-msgstr "音が消えた"
+msgstr "通知オフ"
 
 msgid "%s invited you."
 msgstr "%s から招待を受けました。"
 
 msgid "Decline"
-msgstr "断る"
+msgstr "拒否"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "まだチャットはありません。 ＋をタップして始める。"
@@ -377,8 +398,9 @@ msgstr "チャットは利用できません"
 msgid "Encrypted · "
 msgstr "暗号化 · "
 
-msgid "%s members"
-msgstr "%sメンバー"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "メンバー%s人"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "古いメッセージは右にスワイプまたはここをタップしてください"
@@ -387,7 +409,7 @@ msgid "Beginning of the conversation"
 msgstr "会話の始まり"
 
 msgid "a message"
-msgstr "メッセージです"
+msgstr "メッセージ"
 
 msgid "Sending…"
 msgstr "送信中…"
@@ -398,8 +420,8 @@ msgstr "画像を読み込んでいます…"
 msgid "file"
 msgstr "ファイル"
 
-msgid "%stap to download"
-msgstr "ダウンロードするには %stap を押します"
+msgid "Tap to download"
+msgstr "タップしてダウンロード"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "送信されなかった: %s (再試行のために押してください)"
@@ -450,16 +472,16 @@ msgid "Send"
 msgstr "送る"
 
 msgid "Send again"
-msgstr "もう一度送ってみろ"
+msgstr "もう一度送信"
 
 msgid "Reply"
 msgstr "返信"
 
 msgid "React…"
-msgstr "反応…"
+msgstr "リアクション…"
 
 msgid "React"
-msgstr "反応しろ"
+msgstr "リアクション"
 
 msgid "👍  Thumbs up"
 msgstr "👍  親指を上げて"
@@ -522,7 +544,7 @@ msgid "Send a file"
 msgstr "ファイルを送ってくれ"
 
 msgid "Topic"
-msgstr "話題"
+msgstr "トピック"
 
 msgid "End-to-end encrypted"
 msgstr "エンドツーエンド暗号化"
@@ -542,11 +564,14 @@ msgstr "通知：オフ"
 msgid "Notifications: on"
 msgstr "通知:オン"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "彼らをタップすると、このチャットの %s に変更します"
+msgid "Tap to turn them on for this chat"
+msgstr "タップするとこのチャットでオンになります"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "タップするとこのチャットでオフになります"
+
+msgid "Members (%s)"
+msgstr "メンバー(%s)"
 
 msgid "Leave this chat"
 msgstr "このチャットを終わらせて"
@@ -558,7 +583,7 @@ msgid "You stop receiving its messages."
 msgstr "あなたはそのメッセージを受け取ることができなくなります。"
 
 msgid "Leave"
-msgstr "出て行け"
+msgstr "退出"
 
 msgid "Chat"
 msgstr "チャット"
@@ -611,6 +636,9 @@ msgstr "あなたがメッセージを読んだとき、他の人はそれを見
 msgid "This device: %s"
 msgstr "このデバイスは: %s"
 
+msgid "verified"
+msgstr "検証済み"
+
 msgid "not verified"
 msgstr "確認されていません"
 
@@ -636,7 +664,7 @@ msgid "%s room keys on this device"
 msgstr "このデバイスに %s のルームキーがある"
 
 msgid "Sessions"
-msgstr "セッションズ"
+msgstr "セッション"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "ログインしたデバイス: 名前を変更、ログアウト"
@@ -710,11 +738,20 @@ msgstr "プロフィール画像が変更されました"
 msgid "Sending %s…"
 msgstr "%s を送信中…"
 
-msgid "Not sent: %s"
-msgstr "送信されなかった: %s"
+msgid "You have no other device signed in to this account."
+msgstr "このアカウントにサインインしている端末はほかにありません。"
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi接続済み"
+msgid "The key list did not match"
+msgstr "鍵の一覧が一致しませんでした"
 
-msgid "woke up"
-msgstr "起きたよ"
+msgid "A key did not match"
+msgstr "鍵が一致しませんでした"
+
+msgid "The emoji did not match"
+msgstr "絵文字が一致しませんでした"
+
+msgid "Only emoji verification is supported"
+msgstr "対応しているのは絵文字による検証だけです"
+
+msgid "The other device's key did not match its commitment"
+msgstr "相手の端末の鍵が、事前に示された値と一致しませんでした"

@@ -1,0 +1,10 @@
+# Changelog
+
+## 1.0.1 (2026-12-17)
+
+- Translations: missing texts added and wrong words corrected in all languages.
+
+## 1.0.0 (2026-12-17)
+
+- First version: month, week and list, repeating events, reminders that wake the reader, holidays,
+  calendars as .ics files.

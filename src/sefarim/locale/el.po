@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "Χασιδισμός"
 
 msgid "Commentary"
-msgstr ""
+msgstr "Σχολιασμός"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "Χαλαχά"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "Εβραϊκή σκέψη"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "Καμπάλα"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "Λειτουργικά"
 
 msgid "Midrash"
-msgstr ""
+msgstr "Μιδράς"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "Μισνά"
 
 msgid "Musar"
-msgstr ""
+msgstr "Μουσάρ"
 
 msgid "Other"
 msgstr "Άλλα"
 
 msgid "Reference"
-msgstr ""
+msgstr "Έργα αναφοράς"
 
 msgid "Responsa"
-msgstr ""
+msgstr "Ρεσπόνσα"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "Δεύτερος Ναός"
 
 msgid "Talmud"
-msgstr ""
+msgstr "Ταλμούδ"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "Τανάχ"
 
 msgid "Targum"
-msgstr ""
+msgstr "Ταργκούμ"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "Τοσεφτά"
 
 msgid "saved"
 msgstr "αποθηκεύτηκε"
@@ -130,7 +130,7 @@ msgid "Original and translation, size, vowels, language"
 msgstr "Πρωτότυπο και μετάφραση, μέγεθος, φωνήεντα, γλώσσα"
 
 msgid "Books saved for reading without Wi-Fi"
-msgstr ""
+msgstr "Βιβλία αποθηκευμένα για ανάγνωση χωρίς Wi-Fi"
 
 msgid "About"
 msgstr "Σχετικά"
@@ -143,6 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
+"Τα κείμενα, οι μεταφράσεις και οι συνδέσεις προέρχονται από το Sefaria.org, μια μη κερδοσκοπική βιβλιοθήκη εβραϊκών κειμένων. Κάθε κείμενο έχει τη δική του άδεια, που φαίνεται στο τέλος του.\n"
+"\n"
+"Εβραϊκή γραμματοσειρά: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -151,7 +154,7 @@ msgid "Settings"
 msgstr "Ρυθμίσεις"
 
 msgid "CONTINUE READING"
-msgstr "ΣΥΝΕΧΊΣΤΕ ΝΑ ΔΙΑΒΆΖΕΤΕ"
+msgstr "ΣΥΝΕΧΕΙΑ ΑΝΑΓΝΩΣΗΣ"
 
 msgid "TODAY'S LEARNING"
 msgstr "Η ΣΗΜΕΡΙΝΉ ΜΆΘΗΣΗ"
@@ -172,7 +175,7 @@ msgid "Bookmarks"
 msgstr "Σελιδοδείκτες"
 
 msgid "From Sefaria.org"
-msgstr "Από το Σεφαρία"
+msgstr "Από το Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "Ψάχνω τα σχόλια…"
@@ -181,7 +184,7 @@ msgid "Nothing is linked to this passage."
 msgstr "Τίποτα δεν συνδέεται με αυτό το απόσπασμα."
 
 msgid "%d places"
-msgstr ""
+msgstr "%d σημεία"
 
 msgid "Commentaries and connections"
 msgstr "Σχόλια και συνδέσεις"
@@ -226,7 +229,7 @@ msgid "Original and translation"
 msgstr "Πρωτότυπο και μετάφραση"
 
 msgid "Original only"
-msgstr "Μόνο πρωτότυπο"
+msgstr "Μόνο το πρωτότυπο"
 
 msgid "Translation only"
 msgstr "Μόνο μετάφραση"
@@ -235,7 +238,7 @@ msgid "Vowels and cantillation marks"
 msgstr "Φωνήεντα και σημάδια κλίσης"
 
 msgid "Vowels"
-msgstr "Φωνήγματα"
+msgstr "Φωνήεντα"
 
 msgid "Letters only"
 msgstr "Μόνο γράμματα"
@@ -247,7 +250,7 @@ msgid "Text size"
 msgstr "Μέγεθος κειμένου"
 
 msgid "Hebrew points"
-msgstr "Εβραϊκά σημεία"
+msgstr "Εβραϊκά φωνηεντικά σημεία"
 
 msgid "Translation language"
 msgstr "Γλώσσα μετάφρασης"
@@ -274,7 +277,7 @@ msgid "Marked"
 msgstr "Σημειωμένο"
 
 msgid "Mark"
-msgstr "Μάρκο"
+msgstr "Σήμανση"
 
 msgid "Bookmark removed"
 msgstr "Ο σελιδοδείκτης καταργήθηκε"
@@ -295,10 +298,10 @@ msgid "Save %s on the reader?"
 msgstr "Αποθήκευση %s στο πρόγραμμα ανάγνωσης;"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr ""
+msgstr "Κάθε μέρος φορτώνεται μία φορά, ώστε όλο το βιβλίο να διαβάζεται χωρίς Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "Έχει ήδη αποθηκευτεί."
+msgstr "Είναι ήδη αποθηκευμένο· φορτώνεται μόνο ό,τι λείπει."
 
 msgid "%s is saved"
 msgstr "Το %s αποθηκεύεται"
@@ -313,10 +316,10 @@ msgid "Another book is being saved"
 msgstr "Ένα άλλο βιβλίο σώζεται"
 
 msgid "%d parts could not be loaded"
-msgstr ""
+msgstr "%d μέρη δεν φορτώθηκαν"
 
 msgid "no connection"
-msgstr "δεν υπάρχει σύνδεση"
+msgstr "χωρίς σύνδεση"
 
 msgid "The search did not work"
 msgstr "Η αναζήτηση δεν βρήκε το επιθυμητό αποτέλεσμα"

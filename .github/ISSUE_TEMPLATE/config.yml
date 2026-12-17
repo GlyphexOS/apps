@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A problem with GlyphexOS itself
+    url: https://github.com/GlyphexOS/GlyphexOS/issues/new/choose
+    about: Display, battery, sleep, Wi-Fi, the library, reading books, updates
+  - name: How do I ...?
+    url: https://glyphexos.github.io/docs/
+    about: Guides for using GlyphexOS and for writing apps

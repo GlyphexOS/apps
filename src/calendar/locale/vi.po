@@ -51,7 +51,7 @@ msgid "None"
 msgstr "Không có"
 
 msgid "When it starts"
-msgstr "Khi nó bắt đầu"
+msgstr "Khi bắt đầu"
 
 msgid "5 minutes before"
 msgstr "5 phút trước"
@@ -96,7 +96,7 @@ msgid "Starts"
 msgstr "Bắt đầu"
 
 msgid "At"
-msgstr "At"
+msgstr "Giờ"
 
 msgid "Ends"
 msgstr "Kết thúc"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Lặp lại"
 
 msgid "Repeat until"
-msgstr "Lặp lại cho đến khi"
+msgstr "Lặp lại đến"
 
 msgid "for ever"
 msgstr "vĩnh viễn"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Thay đổi"
 
 msgid "Copy to mine"
-msgstr "Rõ rồi"
+msgstr "Sao chép vào lịch của tôi"
 
 msgid "Copied to your own events"
 msgstr "Sao chép vào các sự kiện của bạn"
@@ -171,13 +171,13 @@ msgid "Event"
 msgstr "Sự kiện"
 
 msgid "read %s"
-msgstr "đọc %s"
+msgstr "đã đọc %s"
 
 msgid "finished %s"
-msgstr "hoàn tất %s"
+msgstr "đã đọc xong %s"
 
 msgid "Nothing planned"
-msgstr "Không có kế hoạch"
+msgstr "Chưa có kế hoạch"
 
 msgid "and %d more"
 msgstr "và %d nữa"
@@ -235,7 +235,7 @@ msgid "Hindu holidays"
 msgstr "Ngày lễ Hindu"
 
 msgid "Holidays"
-msgstr "Ngày nghỉ"
+msgstr "Ngày lễ"
 
 msgid "Not loaded: %s"
 msgstr "Không tải: %s"
@@ -277,13 +277,13 @@ msgid "Done"
 msgstr "Xong"
 
 msgid "Show how much I read"
-msgstr "Cho thấy tôi đọc bao nhiêu"
+msgstr "Hiện tôi đọc bao nhiêu"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Một cái bar nhỏ trong tháng, và những cuốn sách kết thúc trong một ngày"
 
 msgid "Import an .ics file…"
-msgstr "Nhập một tập tin"
+msgstr "Nhập tệp .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Chọn một tập tin lịch"
@@ -292,10 +292,10 @@ msgid "Export my events"
 msgstr "Xuất khẩu sự kiện của tôi"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Như Documents/Calendar"
+msgstr "Thành Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Lưu dưới dạng Documents/Calendar"
+msgstr "Đã lưu thành Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Lịch"

@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "هدف شما را نمی‌توان در Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "هیچ “Hardcover client id.txt” در پوشه اصلی شما وجود ندارد."
+msgstr "«Hardcover client id.txt» در پوشهٔ شما نیست."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "شناسه مشتری را برای برنامه Hardcover خود وارد کنید."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "این به نظر یک شناسه مشتری نمی‌آید: آن را که در زیر برنامه‌ی خود در hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "هیچ اتصالی وجود ندارد"
+msgstr "بدون اتصال"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Hardcover این شناسه مشتری را نمی‌داند. آن را در زیر برنامه خود در hardcover.app/account/developer-apps چک کنید، سپس برای تایپ مجدد به “Change” ضربه بزنید."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "برنامه Hardcover شما اجازه ورود با کد را نمی دهد. ویرایش آن در hardcover.app/account/developer-apps و فعال کردن “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "برنامه Hardcover شما مجوزهای لازم را ندارد. ویرایش آن در hardcover %s."
+msgstr "برنامهٔ Hardcover شما چند مجوز کم دارد. آن را در hardcover.app/account/developer-apps ویرایش کنید و این‌ها را تیک بزنید: %s."
 
 msgid "no answer"
 msgstr "جوابی نیست"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "ابتدا شناسه مشتری نرم‌افزار Hardcover خود را تایپ کنید."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "هیچ “Hardcover token.txt” در پوشه اصلی شما وجود ندارد."
+msgstr "«Hardcover token.txt» در پوشهٔ شما نیست."
 
 msgid "Type the token."
 msgstr "توکن را تایپ کنید."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "هیچ کاربری"
 
 msgid "Want to read"
-msgstr "میخوام بخونم"
+msgstr "می‌خواهم بخوانم"
 
 msgid "Currently reading"
-msgstr "در حال حاضر می‌خوانم"
+msgstr "در حال خواندن"
 
 msgid "Read"
 msgstr "خواندن"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "متوقف شده"
 
 msgid "Did not finish"
-msgstr "کارم تموم نشد"
+msgstr "نیمه‌کاره ماند"
 
 msgid "Ignored"
-msgstr "نادیده گرفته شد"
+msgstr "نادیده گرفته"
 
 msgid "no results"
 msgstr "هیچ نتیجه ای"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "توکن را در اینجا تایپ کنید، یا آن را به عنوان “Hardcover token.txt” در پوشه اصلی این خواننده (از طریق USB یا FTP) ذخیره کنید و از فایل بخوانید. پس از اینکه نشانه کار کرد، پرونده حذف می‌شود."
 
 msgid "Type the token"
-msgstr "توکن را تایپ کنید"
+msgstr "نوشتن توکن"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "“Hardcover token"
+msgstr "خواندن «Hardcover token.txt»"
 
 msgid "Back"
 msgstr "بازگشت"
 
 msgid "Hardcover"
-msgstr "جلد سخت"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "دنبال کنید که چه می‌خوانید، کتاب‌ها را رتبه بندی و بررسی کنید، اهداف خواندنی خود را حفظ کنید. در حالی که روی این کتابخوان کوبو می‌خوانید، پیشرفت شما به خودی خود به جلد سخت منتقل می‌شود."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "شناسه مشتری را وارد کنید"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "«کاربر id"
+msgstr "خواندن «Hardcover client id.txt»"
 
 msgid "Sign in with a code"
 msgstr "با یک کد وارد شوید"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "تغییر"
 
 msgid "Use a personal token instead"
-msgstr "در عوض از توکن شخصی استفاده کنید"
+msgstr "استفاده از توکن شخصی"
 
 msgid "Signed in as %s"
 msgstr "با نام %s وارد شده‌اید"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "ورود به کتاب در نسخه سخت‌کتاب رد شد."
 
 msgid "Sign-in failed: %s"
-msgstr "ورود به سیستم شکست خورد: %s"
+msgstr "ورود ناموفق: %s"
 
 msgid "Signed in"
 msgstr "وارد شدم"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "شناسه مشتری نرم‌افزار Hardcover شماست"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "از hardcover"
+msgstr "از hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "ذخیره"
@@ -254,11 +254,11 @@ msgstr "برای دیدن کتاب‌هایتان به وای‌فای متصل 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "هنوز چیزی روی این قفسه نیست. کتابی را در بخش جستجوی این کتابخانه پیدا کنید، یا شروع به خواندن آن روی این دستگاه کوبو کنید."
 
-msgid "%s pages%s"
-msgstr "%s صفحه%s"
+msgid "%s pages"
+msgstr "%s صفحه"
 
 msgid "‹  Page %d of %d  ›"
-msgstr ""
+msgstr "‹  صفحهٔ %d از %d  ›"
 
 msgid "Refresh"
 msgstr "تازه‌سازی"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "جستجوی ناموفق: %s"
 
 msgid "Searching Hardcover…"
-msgstr "در حال جستجو برای جلد سخت…"
+msgstr "در حال جست‌وجو در Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "هر کتابی را که در Hardcover است پیدا کنید، سپس وضعیت آن را تنظیم کنید، رتبه بندی کنید یا به یک لیست اضافه کنید."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s کتاب"
 msgstr[1] "%s کتاب"
 
-msgid "%s pages"
-msgstr "%s صفحه"
-
 msgid "%s readers"
 msgstr "%s خوانندگان"
 
 msgid "Search Hardcover"
-msgstr "جستجوی جلد سخت"
+msgstr "جست‌وجو در Hardcover"
 
 msgid "Everyone"
 msgstr "همه"
@@ -305,10 +302,10 @@ msgid "Book"
 msgstr "کتاب"
 
 msgid "Hardcover: ★ %.2f (%s ratings)"
-msgstr ""
+msgstr "Hardcover: ★ %.2f (%s امتیاز)"
 
 msgid "YOUR SHELF"
-msgstr "قفسه تو"
+msgstr "قفسهٔ شما"
 
 msgid "Remove"
 msgstr "برداشتن"
@@ -320,7 +317,7 @@ msgid "PROGRESS"
 msgstr "پیشرفت"
 
 msgid "page %d of %d"
-msgstr ""
+msgstr "صفحهٔ %d از %d"
 
 msgid "page %s"
 msgstr "صفحه %s"
@@ -329,22 +326,22 @@ msgid "Update"
 msgstr "به‌روزرسانی"
 
 msgid "Journal"
-msgstr "روزنامه"
+msgstr "روزنگار"
 
 msgid "Add to list"
 msgstr "اضافه کردن به لیست"
 
 msgid "Review"
-msgstr "بازنگری"
+msgstr "نقد"
 
 msgid "On this Kobo: %s · synced"
-msgstr ""
+msgstr "در این کوبو: %s · همگام شد"
 
 msgid "Put it on a shelf first"
 msgstr "اول بذارش روی قفسه، بعدش میذارم توی یک قفسه"
 
 msgid "Not changed: %s"
-msgstr "تغییر نکرده: %s"
+msgstr "تغییر نکرد: %s"
 
 msgid "Remove from your shelves?"
 msgstr "از قفسه هاتون برداريدش؟"
@@ -371,7 +368,7 @@ msgid "this book"
 msgstr "این کتاب"
 
 msgid "Your thoughts…"
-msgstr "افکار شما…"
+msgstr "نظر شما…"
 
 msgid "Who can see it?"
 msgstr "کی میتونه ببینه؟"
@@ -389,13 +386,13 @@ msgid "The line you want to remember"
 msgstr "خطی که می خواهید به خاطر بسپارید"
 
 msgid "Quote saved"
-msgstr "نقل قول ذخیره شد"
+msgstr "نقل‌قول ذخیره شد"
 
 msgid "Could not load the journal"
 msgstr "روزنامه را نمی‌توان بار کرد"
 
 msgid "Reading journal"
-msgstr "روزنامه خواندن"
+msgstr "دفتر مطالعه"
 
 msgid "%s books"
 msgstr "%s کتابها"
@@ -416,10 +413,10 @@ msgid "What did you think?"
 msgstr "نظرت چيه؟"
 
 msgid "Publish"
-msgstr "منتشر کن"
+msgstr "انتشار"
 
 msgid "Spoilers?"
-msgstr "خب?"
+msgstr "داستان را لو می‌دهد؟"
 
 msgid "Does your review reveal the plot?"
 msgstr "آیا نقد شما داستان را آشکار می‌کند؟"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "این فهرست خالی است."
 
 msgid "Refreshing…"
-msgstr "تازه کننده…"
+msgstr "در حال تازه‌سازی…"
 
 msgid "You"
 msgstr "شما"
@@ -461,7 +458,7 @@ msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this
 msgstr "هنوز هدف خواندنی نداریم. یکی را در hardcover.app تنظیم کنید (برای مثال: امسال ۲۴ کتاب) و آن را اینجا دنبال کنید."
 
 msgid "%d of %d %s · %s to %s"
-msgstr ""
+msgstr "%d از %d %s · %s تا %s"
 
 msgid "while you read, every 15 minutes"
 msgstr "هر ۱۵ دقیقه، در حالی که می‌خوانید"
@@ -485,12 +482,12 @@ msgid "Last sync %s"
 msgstr "آخرین همگام‌سازی %s"
 
 msgid "Not synced yet"
-msgstr "هنوز همگام‌سازی نشده است"
+msgstr "هنوز همگام نشده"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s کتاب پیوند خورد"
+msgstr[1] "%s کتاب پیوند خورد"
 
 msgid "Sync now"
 msgstr "هم‌اکنون همگام سازی کنید"
@@ -523,7 +520,7 @@ msgid "new highlights go to your reading journal (%s)"
 msgstr "مشخصه‌های جدید به مجله خواندنی شما (%s) می‌روند"
 
 msgid "%d of %d requests used this month"
-msgstr ""
+msgstr "این ماه %d از %d درخواست استفاده شده"
 
 msgid "NEEDS A MATCH (%s)"
 msgstr "به یک تطابق (%s) نیاز دارد"
@@ -538,16 +535,16 @@ msgid "Nothing yet."
 msgstr "هنوز هيچي."
 
 msgid "Sign out%s"
-msgstr "%s خارج شوید"
+msgstr "خروج%s"
 
 msgid " · %s pages"
 msgstr " · %s صفحه"
 
 msgid "Linked"
-msgstr "پیوند"
+msgstr "پیوند خورد"
 
 msgid "Search Hardcover…"
-msgstr "جستجوی جلد سخت…"
+msgstr "جست‌وجو در Hardcover…"
 
 msgid "Search for %s"
 msgstr "برای %s جستجو کنید"
@@ -562,13 +559,13 @@ msgid "Which book is “%s”?"
 msgstr "کدام کتاب «%s» است؟"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "همگام شد"
 
 msgid "Requests"
-msgstr "درخواست ها"
+msgstr "درخواست‌ها"
 
 msgid "Free member: 5,000 a month"
-msgstr ""
+msgstr "عضو رایگان: ۵٬۰۰۰ در ماه"
 
 msgid "Supporter: 50,000 a month"
 msgstr "حامی: 50,000 در ماه"
@@ -583,7 +580,7 @@ msgid "This reader stops syncing. Your data on Hardcover stays."
 msgstr "این خواننده از همگام‌سازی متوقف می‌شود. داده‌های شما روی کاغذ سخت باقی می‌مانند."
 
 msgid "Sign out"
-msgstr "خروج"
+msgstr "خروج از حساب"
 
 msgid "not sent: %s"
 msgstr "فرستاده نشد: %s"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "هم‌اکنون در حال همگام‌سازی است"
 
 msgid "waiting for Wi-Fi"
-msgstr "منتظر وای-فای"
+msgstr "در انتظار Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "درخواست ها برای اواخر این ماه ذخیره می شوند"

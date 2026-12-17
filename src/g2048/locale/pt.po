@@ -5,6 +5,12 @@ msgstr ""
 "Language: pt\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "PONTOS"
+
+msgid "BEST"
+msgstr "RECORDE"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · deslize para mover"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Novo jogo"
 
 msgid "Keep going"
-msgstr "Continuem"
+msgstr "Continuar"
 
 msgid "No more moves"
 msgstr "Não há mais movimentos"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Pontuação %s"
 
 msgid " · a new best"
 msgstr " · um novo recorde"
@@ -42,10 +48,10 @@ msgid "Start a new game?"
 msgstr "Quer começar um novo jogo?"
 
 msgid "Only the last move can be undone"
-msgstr ""
+msgstr "Só o último lance pode ser desfeito"
 
 msgid "Board size"
-msgstr "Tamanho da placa"
+msgstr "Tamanho do tabuleiro"
 
 msgid "The classic game"
 msgstr "O jogo clássico"

@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "这里还没有任何内容。"
 
 msgid "New tab"
-msgstr "新选项卡"
+msgstr "新标签页"
 
 msgid "Tabs (%s)"
 msgstr "标签页(%s )"
@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "复制页面地址"
 
 msgid "Address copied"
-msgstr "地址复制"
+msgstr "地址已复制"
 
 msgid "Remove bookmark"
 msgstr "删除书签"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "离开读者视图"
 
 msgid "Reader view"
-msgstr "读者视角"
+msgstr "阅读视图"
 
 msgid "Full page (styles, pictures)"
 msgstr "全页(样式、图片 )"
@@ -120,7 +120,7 @@ msgstr ""
 "请检查您输入的地址是否正确。"
 
 msgid "Stopped"
-msgstr "停止"
+msgstr "已停止"
 
 msgid "Loading was stopped."
 msgstr "装载已停止。"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"将保存到 %s。"
 
 msgid ""
 "\n"
@@ -247,7 +251,7 @@ msgid "Choose"
 msgstr "选择"
 
 msgid "Start page"
-msgstr "首页"
+msgstr "起始页"
 
 msgid "Tabs (hold one to close it)"
 msgstr "选项卡(按住一个选项卡即可关闭它)"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "关"
 
 msgid "The site's"
-msgstr "网站的"
+msgstr "网站自带"
 
 msgid "Always sans-serif"
 msgstr "总是无衬线体"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "字体"
 
 msgid "Identify as"
-msgstr "确定为"
+msgstr "标识为"
 
 msgid "Clear cookies"
 msgstr "清除cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s 存储 · 将您从站点注销"
 
 msgid "Clear cookies?"
-msgstr "清除cookies？"
+msgstr "清除 Cookie？"
 
 msgid "You will be logged out of every site."
 msgstr "您将从所有站点注销。"
@@ -536,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "%s个广告被阻止"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%s隐私"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo 简体版"
@@ -560,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "桌面全屏(小文字)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "诚实(GlyphexOS )"
+msgstr "如实（GlyphexOS）"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "说明它是什么;一些网站发送更简单的页面"

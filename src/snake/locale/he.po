@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Relaxed"
-msgstr "נרגע"
+msgstr "מרווח"
 
 msgid "Normal"
 msgstr "רגיל"
 
 msgid "Fast"
-msgstr "מהר"
+msgstr "מהיר"
 
 msgid "Score %s"
 msgstr "תוצאה %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "שיא %s"
 
 msgid ", walls"
-msgstr ", קירות"
+msgstr ", עם קירות"
 
 msgid ", wraps around"
-msgstr ", מלטפת"
+msgstr ", בלי קירות"
 
 msgid "Game over · tap to play again"
 msgstr "משחק נגמר · לחץ כדי לשחק שוב"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · קירות"
 
 msgid " · wraps around"
-msgstr " · עטוף"
+msgstr " · בלי קירות"
 
 msgid "Walls: on"
-msgstr "קירות: על"
+msgstr "קירות: כן"
 
 msgid "Walls: off (wraps around)"
 msgstr "קירות: כבויים (מסביב)"

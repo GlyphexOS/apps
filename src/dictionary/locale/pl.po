@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Również:"
 
 msgid "Did you mean?"
-msgstr "Czy miałeś na myśli?"
+msgstr "Czy chodziło o?"
 
 msgid "Starts like it"
-msgstr "Zaczyna się tak"
+msgstr "Zaczyna się tak samo"
 
 msgid "“%s” is not in %s"
 msgstr "„%s” nie znajduje się w %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: żaden słownik nie jest włączony."
 
 msgid "your dictionaries"
-msgstr "twoje słowniki"
+msgstr "twoich słownikach"
 
 msgid "Added to favourites"
 msgstr "Dodano do ulubionych"
@@ -39,10 +39,10 @@ msgid "Reset flashcard progress"
 msgstr "Zresetuj postęp kartki"
 
 msgid "Card reset"
-msgstr "Reset karty"
+msgstr "Fiszka wyzerowana"
 
 msgid "   ·   “%s” is a form of “%s”"
-msgstr "   ·   „%s” jest formą „%s"
+msgstr "   ·   „%s” jest formą „%s”"
 
 msgid "Type a word"
 msgstr "Wpisz słowo"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "ostatnio"
 
 msgid "did you mean?"
-msgstr "czy miałeś na myśli?"
+msgstr "czy chodziło o?"
 
 msgid "No matches"
-msgstr "Brak zapałek"
+msgstr "Brak wyników"
 
 msgid "Look up"
 msgstr "Sprawdź słowo"
 
 msgid "box %s"
-msgstr "pole %s"
+msgstr "przegródka %s"
 
 msgid "Remove from favourites"
 msgstr "Usuń z ulubionych"
@@ -101,11 +101,11 @@ msgstr "Lista słów, które przeszukiwałeś podczas czytania zostanie wyczyszc
 msgid "Flashcards"
 msgstr "Fiszki"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Twoje fiszek to twoje ulubione słowa%s. Aby dodać słowo, zaznacz je gwiazdką na jego definicji."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Twoje fiszki to ulubione słowa i słowa sprawdzone podczas czytania. Oznacz słowo gwiazdką przy definicji, aby je dodać."
 
-msgid " and the words you looked up while reading"
-msgstr " słowa, które szukałeś podczas czytania"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Twoje fiszki to ulubione słowa. Oznacz słowo gwiazdką przy definicji, aby je dodać."
 
 msgid "OK"
 msgstr "OK"
@@ -113,23 +113,20 @@ msgstr "OK"
 msgid "All done"
 msgstr "Wszystko gotowe"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Dziś nie ma fiszek do powtórki (%s w talii)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Następne powracają w %s dzień%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Następne wrócą za %s dzień."
+msgstr[1] "Następne wrócą za %s dni."
+msgstr[2] "Następne wrócą za %s dni."
 
 msgid "Review all anyway"
-msgstr "Przejrzyj wszystko mimo to"
+msgstr "Mimo to powtórz wszystko"
 
 msgid "Done for today"
-msgstr "Na dziś skończyłem"
+msgstr "Na dziś koniec"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d zapamiętało, %d ponownie ćwiczyło"
@@ -186,7 +183,7 @@ msgid "  ·  included"
 msgstr "  ·  w zestawie"
 
 msgid "Move up"
-msgstr "Ruszaj się"
+msgstr "W górę"
 
 msgid "About this dictionary"
 msgstr "O tym słowniku"
@@ -227,10 +224,13 @@ msgstr ""
 "Dotknij słownika, aby go włączyć lub wyłączyć; przytrzymaj, aby przenieść go do góry (wyniki są wyświetlane w tej kolejności). Lectern używa tych samych słowników."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Wczytaj ponownie"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "Znaleziono %s słownik"
+msgstr[1] "Znaleziono %s słowniki"
+msgstr[2] "Znaleziono %s słowników"
 
 msgid "Small"
 msgstr "Mały"
@@ -251,7 +251,7 @@ msgid "On the first screen"
 msgstr "Na pierwszym ekranie"
 
 msgid "Remember searches"
-msgstr "Zapamiętaj wyszukiwania"
+msgstr "Pamiętaj wyszukiwania"
 
 msgid "Keep a list of the words you look up"
 msgstr "Prowadź listę słów, które sprawdzasz i zaznacz je na liście"
@@ -275,7 +275,7 @@ msgid "Reset"
 msgstr "Przywróć"
 
 msgid "Flashcards reset"
-msgstr "Fiszki zresetowane"
+msgstr "Wyzerowano fiszki"
 
 msgid "Settings"
 msgstr "Ustawienia"
@@ -299,7 +299,7 @@ msgid "%s to review today"
 msgstr "%s do przejrzenia dzisiaj"
 
 msgid "Nothing to review"
-msgstr "Nic do przejrzenia"
+msgstr "Nie ma nic do powtórki"
 
 msgid "Browse A–Z"
 msgstr "Przeglądaj od A do Z"

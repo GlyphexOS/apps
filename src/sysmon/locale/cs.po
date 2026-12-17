@@ -14,32 +14,32 @@ msgstr "na baterii"
 msgid "Battery"
 msgstr "Baterie"
 
-msgid "%d mV · %s%s"
-msgstr "%d mV · %s %s"
+msgid "%d mV · %s"
+msgstr "%d mV · %s "
 
 msgid " · health %d%%"
 msgstr " · zdraví %d%%"
 
 msgid "Power draw"
-msgstr "Odběr energie"
+msgstr "Spotřeba"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "zbývá %s"
 
 msgid "time left: learning"
-msgstr "zbývající čas: učení"
+msgstr "zbývající čas: zjišťuje se"
 
 msgid "%d interrupts/s"
 msgstr "%d přerušení/s"
 
 msgid "Memory free"
-msgstr "Uvolněte paměť"
+msgstr "Volná paměť"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "velikost souboru %d MB · tato aplikace %d KB"
 
 msgid "Storage free"
-msgstr "Skladování zdarma"
+msgstr "Volné místo"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Běžím za"
+msgstr "Zapnuto"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Monitor systému"
 
 msgid "Busiest tasks"
-msgstr "Nejvytíženější úkoly"
+msgstr "Nejvytíženější úlohy"
 
 msgid "Hardware"
 msgstr "Hardware"

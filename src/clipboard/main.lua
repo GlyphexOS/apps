@@ -107,7 +107,7 @@ local function items()
 end
 
 local function build()
-  root = ui.list_screen{ title = tr("Clipboard"), no_push = true, item_h = 128, on_back = function() gx.exit() end,
+  root = ui.list_screen{ title = tr("Clipboard"), no_push = true, item_h = 128,
     empty = tr("Nothing copied yet.\n\nCopy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."),
     actions = {
       { label = tr("New"), fn = function()
@@ -121,6 +121,7 @@ local function build()
       { icon = "settings", fn = function(rect) settings_menu(rect) end },
     },
     items = items() }
+  root.header.back = false        -- the first screen: Back in the top bar closes the app
   ui.set_root(root)
 end
 

@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Gebiedsscoring: levende stenen en de plaatsen die ze omringen. De kleine vierkantjes op het bord laten zien wie wat krijgt; stenen met het vierkant van de andere kleur worden als dood beschouwd."
 
 msgid "The computer passes"
-msgstr "De computer gaat door"
+msgstr "De computer past"
 
 msgid "The computer gives up."
 msgstr "De computer geeft het op."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Tik nogmaals om daar af te spelen"
 
 msgid "Black to play"
-msgstr "Zwart om te spelen"
+msgstr "Zwart aan zet"
 
 msgid "White to play"
-msgstr "Wit om te spelen"
+msgstr "Wit aan zet"
 
 msgid "Your turn"
 msgstr "Jouw beurt"
 
 msgid "took %d"
-msgstr "het duurde %d"
+msgstr "%d geslagen"
 
 msgid "komi %s"
-msgstr "kom naar %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: speel eerst ergens anders"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "Een kwartier"
 
 msgid "Play against"
-msgstr "Tegen spelen"
+msgstr "Tegenstander"
 
 msgid "The computer"
 msgstr "De computer"
@@ -111,13 +111,13 @@ msgid "A friend, on this reader"
 msgstr "Een vriend, op deze lezer"
 
 msgid "Strength"
-msgstr "Kracht"
+msgstr "Sterkte"
 
 msgid "You are"
-msgstr "Dat ben je wel"
+msgstr "Je speelt met"
 
 msgid "Black (begins)"
-msgstr "Zwart (begin)"
+msgstr "Zwart (begint)"
 
 msgid "White"
 msgstr "Wit"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Wit krijgt punten voor het tweede spel"
 
 msgid "Pass"
-msgstr "Pas"
+msgstr "Passen"
 
 msgid "Pass?"
-msgstr "Pass?"
+msgstr "Passen?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Als beide de ene na de andere passeren, is het spel afgelopen en wordt geteld."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Niets meer te winnen: doorgeven."
 
 msgid "Count"
-msgstr "Graaf"
+msgstr "Tellen"
 
 msgid "Even"
-msgstr "Even"
+msgstr "Gelijk"
 
 msgid "Black leads by %s"
 msgstr "Zwart leidt met %s"

@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Выйти из режима чтения"
 
 msgid "Reader view"
-msgstr "Вид сбоку"
+msgstr "Режим чтения"
 
 msgid "Full page (styles, pictures)"
 msgstr "Полная страница (стили, картинки)"
@@ -120,7 +120,7 @@ msgstr ""
 "Проверьте адрес на наличие опечаток."
 
 msgid "Stopped"
-msgstr "Остановился"
+msgstr "Остановлено"
 
 msgid "Loading was stopped."
 msgstr "Загрузка была остановлена."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Файл сохраняется в %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Очистить"
 
 msgid "Clear history?"
-msgstr "Чистая история?"
+msgstr "Очистить историю?"
 
 msgid "Every visited page is forgotten."
 msgstr "Каждая посещенная страница забывается."
@@ -289,16 +293,16 @@ msgid "Smallest"
 msgstr "Самый маленький"
 
 msgid "Small"
-msgstr "Мелкий"
+msgstr "Маленький"
 
 msgid "Normal"
 msgstr "Обычный"
 
 msgid "Large"
-msgstr "Крупный"
+msgstr "Большой"
 
 msgid "Larger"
-msgstr "Больше"
+msgstr "Крупнее"
 
 msgid "Largest"
 msgstr "Самый большой"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Выкл."
 
 msgid "The site's"
-msgstr "Сайта"
+msgstr "Как на сайте"
 
 msgid "Always sans-serif"
 msgstr "Всегда беззаурядный"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Шрифт"
 
 msgid "Identify as"
-msgstr "Идентифицируйте как"
+msgstr "Представляться как"
 
 msgid "Clear cookies"
 msgstr "Очистить файлы cookie"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s stored · выводит вас из системы сайтов"
 
 msgid "Clear cookies?"
-msgstr "Очистить файлы cookie?"
+msgstr "Удалить файлы cookie?"
 
 msgid "You will be logged out of every site."
 msgstr "Вы будете выведены из всех сайтов."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Куки-файлы удалены"
 
 msgid "Clear history"
-msgstr "Чистая история"
+msgstr "Очистить историю"
 
 msgid "History cleared"
 msgstr "История очищена"
@@ -538,7 +542,7 @@ msgstr[1] "%s объявления заблокированы"
 msgstr[2] "%s объявлений заблокировано"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sПриватно"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -562,7 +566,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Полные настольные страницы (маленький текст)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Честный (GlyphexOS)"
+msgstr "Честно (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Показывает, что это; некоторые сайты посылают более простые страницы"

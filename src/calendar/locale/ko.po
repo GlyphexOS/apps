@@ -30,7 +30,7 @@ msgid "Every week"
 msgstr "매주요"
 
 msgid "Every two weeks"
-msgstr ""
+msgstr "2주마다"
 
 msgid "Every month, on this date"
 msgstr "매달 이 날짜에요"
@@ -45,7 +45,7 @@ msgid "until %s"
 msgstr "%s까지"
 
 msgid "Repeats"
-msgstr "반복한다"
+msgstr "반복"
 
 msgid "None"
 msgstr "없음"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "제목"
 
 msgid "Starts"
-msgstr "시작한다"
+msgstr "시작"
 
 msgid "At"
-msgstr "에이트"
+msgstr "시각"
 
 msgid "Ends"
-msgstr "끝났다"
+msgstr "끝"
 
 msgid "Until and including"
 msgstr "까지 포함"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "반복한다"
 
 msgid "Repeat until"
-msgstr "끝날 때까지 반복하세요"
+msgstr "반복 종료"
 
 msgid "for ever"
 msgstr "영원히"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "메모"
 
 msgid "New event"
-msgstr "새로운 이벤트입니다"
+msgstr "새 일정"
 
 msgid "Change the event"
 msgstr "이벤트를 변경하세요"
@@ -162,19 +162,19 @@ msgid "Change"
 msgstr "변경"
 
 msgid "Copy to mine"
-msgstr "내가 읽었어"
+msgstr "내 달력에 복사"
 
 msgid "Copied to your own events"
 msgstr "귀하의 이벤트에 복사되었습니다"
 
 msgid "Event"
-msgstr "이벤트"
+msgstr "일정"
 
 msgid "read %s"
-msgstr "%s를 읽습니다"
+msgstr "%s 읽음"
 
 msgid "finished %s"
-msgstr "%s 완료"
+msgstr "%s 완독"
 
 msgid "Nothing planned"
 msgstr "일정 없음"
@@ -235,7 +235,7 @@ msgid "Hindu holidays"
 msgstr "힌두교 공휴일"
 
 msgid "Holidays"
-msgstr "휴일"
+msgstr "공휴일"
 
 msgid "Not loaded: %s"
 msgstr "로드되지 않음: %s"
@@ -277,13 +277,13 @@ msgid "Done"
 msgstr "완료"
 
 msgid "Show how much I read"
-msgstr "내가 얼마나 많이 읽었는지 보여줘"
+msgstr "내가 읽은 양 보이기"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "한 달에 작은 바, 그리고 책을 하루에 끝났다"
 
 msgid "Import an .ics file…"
-msgstr ""
+msgstr ".ics 파일 가져오기…"
 
 msgid "Choose a calendar file"
 msgstr "달력 파일을 선택합니다"
@@ -292,10 +292,10 @@ msgid "Export my events"
 msgstr "내 이벤트 내보내기"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Documents/Calendar"
+msgstr "Documents/Calendar.ics로"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Documents/Calendar"
+msgstr "Documents/Calendar.ics로 저장했습니다"
 
 msgid "Calendars"
 msgstr "달력"

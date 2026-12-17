@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d מתוך %d"
 
 msgid "One moment"
-msgstr "חכה רגע"
+msgstr "רק רגע"
 
 msgid "Page or file %d of %d"
 msgstr "עמוד או קובץ %d מתוך %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s אפור עכשיו (%s)."
 
 msgid "file is"
-msgstr "הקובץ הוא"
+msgstr "קובץ"
 
 msgid "files are"
-msgstr "קבצים הם"
+msgstr "קבצים"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s הפך ל%s: %s%% פחות."
@@ -48,25 +48,25 @@ msgid "%s grey already."
 msgstr "%s כבר אפור."
 
 msgid "file was"
-msgstr "הקובץ היה"
+msgstr "קובץ"
 
 msgid "files were"
-msgstr "קבצים היו"
+msgstr "קבצים"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s נשאר כפי שהוא (פורמט שלא ניתן לכתוב בו, או שבור)."
 
 msgid "picture was"
-msgstr "התמונה הייתה"
+msgstr "תמונה"
 
 msgid "pictures were"
-msgstr "תמונות היו"
+msgstr "תמונות"
 
 msgid "Stopped: the rest was not changed."
 msgstr "עצרו: השאר לא השתנה."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… ועוד %s"
 
 msgid "Nothing was changed."
 msgstr "שום דבר לא השתנה."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "העתק האפורים הולכים ל\"תמונות/קנה מידה אפור\"; המקוריים נשארים."
 
 msgid "Convert"
-msgstr "המיר"
+msgstr "המרה"
 
 msgid "Pictures"
 msgstr "תמונות"
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "עדיין אין קבצי EPUB, CBZ או CBR בספרייה. (ספרים בפורמט PDF ו-MOBI אינם יכולים להשתנות"
 
 msgid "Nothing matches."
-msgstr "שום דבר לא מתאים."
+msgstr "אין התאמות."
 
 msgid "High"
-msgstr "גבוה"
+msgstr "גבוהה"
 
 msgid "Largest files"
 msgstr "הקבצים הגדולים ביותר"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "תעשה את התמונות שלה אפורות?"
 
 msgid "Grey already"
-msgstr "כבר גריי"
+msgstr "כבר אפור"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "ל-%s אין צבע. אין מה לעשות."

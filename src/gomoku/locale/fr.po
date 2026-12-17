@@ -23,17 +23,17 @@ msgstr "Deux joueurs"
 msgid "You (%s) vs computer · %s"
 msgstr "Vous (%s) contre l'ordinateur · %s"
 
+msgid "Black"
+msgstr "Noirs"
+
+msgid "White"
+msgstr "Blancs"
+
 msgid "Thinking…"
 msgstr "Réflexion…"
 
 msgid "%s to play"
-msgstr "%s à jouer"
-
-msgid "Black"
-msgstr "Noir"
-
-msgid "White"
-msgstr "Blanc"
+msgstr "Au tour de : %s"
 
 msgid "Your move"
 msgstr "Votre tour"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "L'ordinateur gagne"
 
 msgid "Look"
-msgstr "Regarde"
+msgstr "Regarder"
 
 msgid "New game"
 msgstr "Nouvelle partie"
@@ -71,13 +71,13 @@ msgstr[0] "%s coup"
 msgstr[1] "%s coups"
 
 msgid "Thinking time"
-msgstr "Le temps de réfléchir"
+msgstr "Temps de réflexion"
 
 msgid "%s s at most"
 msgstr "%s s au maximum"
 
 msgid "Moves considered"
-msgstr "Déplacements envisagés"
+msgstr "Coups examinés"
 
 msgid "Randomness"
 msgstr "Le hasard"
@@ -116,7 +116,7 @@ msgid "Who starts"
 msgstr "Qui commence"
 
 msgid "You (black)"
-msgstr "Vous (noir)"
+msgstr "Vous (noirs)"
 
 msgid "Random"
 msgstr "Au hasard"

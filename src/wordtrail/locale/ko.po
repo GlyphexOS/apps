@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "타자기"
 
 msgid "Stamps"
-msgstr "우표"
+msgstr "도장"
 
 msgid "Plain"
-msgstr "간단해요"
+msgstr "단순"
 
 msgid "Disc"
-msgstr "디스크"
+msgstr "원판"
 
 msgid "Night"
 msgstr "밤"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "오늘의 퍼즐"
 
 msgid "At ease"
-msgstr "편안해요"
+msgstr "느긋하게"
 
 msgid "free"
 msgstr "무료"
@@ -106,7 +106,7 @@ msgid "Back"
 msgstr "뒤로"
 
 msgid "Another one"
-msgstr "또 하나요"
+msgstr "하나 더"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -119,10 +119,10 @@ msgid "Done"
 msgstr "완료"
 
 msgid "Well done"
-msgstr "잘했어요"
+msgstr "잘했습니다"
 
 msgid "Perfect"
-msgstr "완벽해요"
+msgstr "완벽"
 
 msgid "%d points"
 msgstr "%d 포인트"
@@ -131,7 +131,7 @@ msgid "%d in a row"
 msgstr "행에서 %d"
 
 msgid "Already there"
-msgstr "이미 왔어요"
+msgstr "이미 찾았습니다"
 
 msgid "Already in the jar"
 msgstr "항아리에 이미 들어있어요"
@@ -149,13 +149,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "이것은 %d 동전이 든다. 보너스 단어로 항아리를 채워라."
 
 msgid "Mix"
-msgstr "믹스"
+msgstr "섞기"
 
 msgid "Letter"
-msgstr "편지"
+msgstr "글자"
 
 msgid "Letter · 10"
-msgstr "편지 · 10"
+msgstr "글자 · 10"
 
 msgid "Word"
 msgstr "단어"
@@ -179,7 +179,7 @@ msgid "OK"
 msgstr "좋아요"
 
 msgid "Word Trail"
-msgstr "단어 트레일"
+msgstr "낱말 길"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "글자들 사이에 선을 그려 단어를 만드세요. 또한 하나씩 탭할 수도 있으며, 마지막을 두 번 탭하면 완료됩니다."
@@ -188,7 +188,7 @@ msgid "Tiles"
 msgstr "타일"
 
 msgid "Ring"
-msgstr "반지"
+msgstr "고리"
 
 msgid "Backdrop"
 msgstr "배경"
@@ -198,20 +198,20 @@ msgid_plural "Opens with %d stars"
 msgstr[0] "%d개의 별로 시작합니다"
 
 msgid "Looks"
-msgstr "보이네요"
+msgstr "모양"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
 msgstr[0] "별이 %d개 있습니다"
 
 msgid "Letters"
-msgstr "편지"
+msgstr "글자"
 
 msgid "Words"
 msgstr "단어"
 
 msgid "Kind of words"
-msgstr "뭐라고 하는 거야"
+msgstr "단어 종류"
 
 msgid "Everyday words"
 msgstr "일상적인 단어"
@@ -254,7 +254,7 @@ msgstr "단어들을 넣어라"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d자"
+msgstr[0] "글자 %d개"
 
 msgid "%d word"
 msgid_plural "%d words"
@@ -262,7 +262,7 @@ msgstr[0] "%d개의 단어"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
+msgstr[0] "완료. %d일 연속"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "75,000 free books, mostly English classics"
-msgstr "75"
+msgstr "75.000 δωρεάν βιβλία, κυρίως αγγλικά κλασικά"
 
 msgid "Classics, carefully typeset and proofread"
 msgstr "Κλασικά, προσεκτικά τυπογραφημένα και διορθωμένα"
@@ -60,7 +60,7 @@ msgid "Comics"
 msgstr "Κόμικς"
 
 msgid "Pulp magazines"
-msgstr "Περιοδικά χαρτοπολτού"
+msgstr "Περιοδικά pulp"
 
 msgid "Cookbooks"
 msgstr "Βιβλία μαγειρικής"
@@ -72,7 +72,7 @@ msgid "Books under Creative Commons licences"
 msgstr "Βιβλία υπό άδειες Χρησιμοποιούνται με άδεια χρήσης"
 
 msgid "Research papers, as PDF"
-msgstr ""
+msgstr "Επιστημονικές εργασίες, σε PDF"
 
 msgid "Computer science"
 msgstr "Επιστήμη των υπολογιστών"
@@ -102,10 +102,10 @@ msgid "Comics and manga server"
 msgstr "Κόμικς και Διακομιστής κόμικς και Μάνγκα"
 
 msgid "calibre OPDS PHP server"
-msgstr ""
+msgstr "διακομιστής calibre OPDS PHP"
 
 msgid "Another OPDS catalogue"
-msgstr ""
+msgstr "Άλλος κατάλογος OPDS"
 
 msgid "By its address"
 msgstr "Με τη διεύθυνσή του"
@@ -132,7 +132,7 @@ msgid "Read"
 msgstr "Διάβασμα"
 
 msgid "Looking…"
-msgstr "Ψάχνοντας…"
+msgstr "Αναζήτηση…"
 
 msgid "Download"
 msgstr "Λήψη"
@@ -211,6 +211,9 @@ msgid ""
 "\n"
 "The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
 msgstr ""
+"%s\n"
+"\n"
+"Η συσκευή και ο υπολογιστής πρέπει να είναι στο ίδιο Wi-Fi. Ανοίγει η διεύθυνση σε περιηγητή;"
 
 msgid "Remove this server"
 msgstr "Αφαιρέστε αυτόν το διακομιστή"
@@ -267,7 +270,7 @@ msgid "the server wants a user name and password (or refuses these)"
 msgstr "ο διακομιστής ζητά όνομα χρήστη και κωδικό πρόσβασης (ή τα αρνείται)"
 
 msgid "the server answered %d"
-msgstr ""
+msgstr "ο διακομιστής απάντησε %d"
 
 msgid "not a catalogue"
 msgstr "δεν είναι κατάλογος"
@@ -276,7 +279,7 @@ msgid "Show"
 msgstr "Εμφάνιση"
 
 msgid "this is not a catalogue (OPDS)"
-msgstr ""
+msgstr "δεν είναι κατάλογος (OPDS)"
 
 msgid "this catalogue has no search"
 msgstr "αυτός ο κατάλογος δεν έχει αναζήτηση"

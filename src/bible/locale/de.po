@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "Andere antike Bücher"
 
 msgid "Ancient"
-msgstr "Uralt"
+msgstr "Alte Schriften"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "Henoch, Jubiläen, Jascher, die Testamente der Zwölf Patriarchen…"
@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "Frühchristliche Schriften"
 
 msgid "Early Christian"
-msgstr "Frühchrist"
+msgstr "Frühes Christentum"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "Barnabas, der Hirte des Hermas, das Evangelium von Nikodemus…"
@@ -63,7 +63,7 @@ msgid "The whole Bible in a year"
 msgstr "Die ganze Bibel in einem Jahr"
 
 msgid "Genesis to Revelation, 3–4 chapters a day"
-msgstr ""
+msgstr "1. Mose bis Offenbarung, 3–4 Kapitel am Tag"
 
 msgid "Old and New Testament together"
 msgstr "Altes und Neues Testament zusammen"
@@ -99,7 +99,7 @@ msgid "The wisdom books in 60 days"
 msgstr "Die Weisheitsbücher in 60 Tagen"
 
 msgid "Job, Psalms, Proverbs, Ecclesiastes, Song of Songs"
-msgstr ""
+msgstr "Hiob, Psalmen, Sprüche, Prediger, Hoheslied"
 
 msgid "%s OT books"
 msgstr "%s OT-Bücher"
@@ -150,13 +150,21 @@ msgid "Get a Bible"
 msgstr "Hol dir eine Bibel"
 
 msgid "Public domain translations from eBible.org"
-msgstr "Öffentlich zugängliche Übersetzungen von eBible"
+msgstr "Gemeinfreie Übersetzungen von eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "Auf eBible.org ist keine auf %s gemeinfrei: Diese sind auf Englisch"
 
 msgid "Language"
 msgstr "Sprache"
 
 msgid "All languages"
 msgstr "Alle Sprachen"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d Übersetzung"
+msgstr[1] "%d Übersetzungen"
 
 msgid "Already installed"
 msgstr "Bereits installiert"
@@ -200,7 +208,7 @@ msgid "Cross references"
 msgstr "Querverweise"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Installiert  ·  openbible"
+msgstr "Installiert  ·  openbible.info, CC BY (aus dem Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Etwa 340.000 Links zwischen Versen, nach Stimmen sortiert. 2 MB."
@@ -209,7 +217,7 @@ msgid "Installed"
 msgstr "Installiert"
 
 msgid "Cross references (openbible.info)"
-msgstr "Querverweise (openbible"
+msgstr "Querverweise (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s Querverweise"
@@ -296,7 +304,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Sie entscheiden, was als Bibel gilt"
 
 msgid "  ·  reading"
-msgstr "  ·  Lesen"
+msgstr "  ·  wird gelesen"
 
 msgid "Remove %s"
 msgstr "%s entfernen"
@@ -343,20 +351,20 @@ msgstr "Tippen Sie, um es zu lesen; halten Sie, um es zu entfernen"
 msgid "Finished: all %s days"
 msgstr "Fertig: alle %s Tage"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "Tag %d von %d  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "Tag %d von %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s Tage zurück"
 
 msgid "  ·  ahead"
-msgstr "  ·  Vorwärts"
+msgstr "  ·  voraus"
 
 msgid "  ·  on track"
 msgstr "  ·  Auf Kurs"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "Tag %s"
 
 msgid "  (today)"
 msgstr "  (heute)"
@@ -401,7 +409,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "Halten Sie beim Lesen einen Vers gedrückt, um einen neuen hinzuzufügen"
 
 msgid "Sort"
-msgstr "Sort"
+msgstr "Sortieren"
 
 msgid "Newest first"
 msgstr "Neueste zuerst"
@@ -410,13 +418,13 @@ msgid "In Bible order"
 msgstr "In biblischer Reihenfolge"
 
 msgid "Export"
-msgstr "Export"
+msgstr "Exportieren"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "Bibelnotizen (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Gespeichert unter Dokumente/Bible notes"
+msgstr "In Documents/Bible notes.txt gespeichert"
 
 msgid "Text"
 msgstr "Text"
@@ -425,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Größe, Abstand, Schriftart, Layout, Kursivschrift, Parallel"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Apokryphen, Henoch, Buch Mormon…: Teil der Bibel, ein eigener Abschnitt oder verborgen"
+msgstr "Apokryphen, Henoch, Buch Mormon…: Teil der Bibel, eigener Bereich oder ausgeblendet"
 
 msgid "Cross references to show"
 msgstr "Querverweise zu zeigen"
@@ -452,7 +460,7 @@ msgid "Clear the reading history"
 msgstr "Den Leseverlauf löschen"
 
 msgid "Cleared"
-msgstr "Freigegeben"
+msgstr "Gelöscht"
 
 msgid "About"
 msgstr "Info"
@@ -491,7 +499,7 @@ msgid "Welcome. Download a Bible to begin: over 100 public-domain translations i
 msgstr "Herzlich willkommen. Laden Sie sich eine Bibel herunter, um loszulegen: über 100 gemeinfreie Übersetzungen in vielen Sprachen, darunter die King James Version (auch mit Strongs Zahlen), die World English Bible, die American Standard Version, Luther 1912, die Chinese Union Version und die Reina-Valera."
 
 msgid "CONTINUE READING"
-msgstr "LESEN SIE WEITER"
+msgstr "WEITERLESEN"
 
 msgid "VERSE OF THE DAY"
 msgstr "VERS DES TAGES"
@@ -499,8 +507,10 @@ msgstr "VERS DES TAGES"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  TAG %s VON %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s Tag%s bis zum Nachholen"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "%s Tag aufzuholen"
+msgstr[1] "%s Tage aufzuholen"
 
 msgid "Books"
 msgstr "Bücher"
@@ -557,10 +567,10 @@ msgid "Back"
 msgstr "Zurück"
 
 msgid "Marked"
-msgstr "Markiert"
+msgstr "Gemerkt"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Merken"
 
 msgid "Bookmark removed"
 msgstr "Lesezeichen entfernt"
@@ -599,10 +609,10 @@ msgid "Dark"
 msgstr "Dunkel"
 
 msgid "Underline"
-msgstr "Unterstreichen"
+msgstr "Unterstrichen"
 
 msgid "Dashed"
-msgstr "Gestreift"
+msgstr "Gestrichelt"
 
 msgid "Highlight: change or remove"
 msgstr "Markierung: ändern oder entfernen"
@@ -698,7 +708,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "In Übersetzungen, die sie haben (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Zeigen Sie"
+msgstr "Wörter mit Strong-Nummer kennzeichnen"
 
 msgid "A thin line under them"
 msgstr "Eine dünne Linie darunter"
@@ -707,10 +717,10 @@ msgid "Parallel translation"
 msgstr "Parallelübersetzung"
 
 msgid "  ·  on"
-msgstr "  ·  Herr"
+msgstr "  ·  an"
 
 msgid "  ·  off"
-msgstr "  ·  Abt"
+msgstr "  ·  aus"
 
 msgid "None"
 msgstr "Keine"
@@ -734,7 +744,7 @@ msgid "Not a reference I know"
 msgstr "Keine Referenz kenne ich"
 
 msgid "Parallel: off"
-msgstr "Parallel: abgeschaltet"
+msgstr "Parallel: aus"
 
 msgid "Parallel: on"
 msgstr "Parallel: an"
@@ -778,8 +788,10 @@ msgstr "Weisheit & Poesie"
 msgid "The prophets"
 msgstr "Die Propheten"
 
-msgid "%d verse%s in %s"
-msgstr "%d Vers%s in %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d Vers in %s"
+msgstr[1] "%d Verse in %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  Tippen Sie erneut für alle"
@@ -794,19 +806,19 @@ msgid "Words, a phrase, or a Strong's number (G26)"
 msgstr "Wörter, eine Phrase oder eine Strong'sche Zahl (G26)"
 
 msgid "Find"
-msgstr "Finden"
+msgstr "Suchen"
 
 msgid "All the words"
 msgstr "Alle Wörter"
 
 msgid "The phrase"
-msgstr "Der Satz"
+msgstr "Die Wortfolge"
 
 msgid "Any word"
-msgstr "Jedes Wort"
+msgstr "Irgendein Wort"
 
 msgid "Match"
-msgstr "Spiel"
+msgstr "Treffer"
 
 msgid "Whole words"
 msgstr "Ganze Wörter"
@@ -821,7 +833,7 @@ msgid "Other…"
 msgstr "Sonstiges…"
 
 msgid "In"
-msgstr "In"
+msgstr "Suchen in"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Versuchen Sie: „Liebe einander“, „Glaube Hoffnung Liebe“, „G26“ (agapē), „H7225“"
@@ -850,8 +862,8 @@ msgstr "Öffnen"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s gefunden"
 
-msgid "No cross references for this verse%s"
-msgstr "Keine Querverweise für diesen Vers%s"
+msgid "No cross references for this verse"
+msgstr "Keine Querverweise für diesen Vers"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (mit genügend Stimmen; siehe Einstellungen)."

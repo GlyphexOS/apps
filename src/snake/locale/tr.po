@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Relaxed"
-msgstr "Gevşek"
+msgstr "Ferah"
 
 msgid "Normal"
 msgstr "Normal"
@@ -17,14 +17,14 @@ msgstr "Hızlı"
 msgid "Score %s"
 msgstr "Puan %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "En iyi %s"
 
 msgid ", walls"
-msgstr ", duvarlar"
+msgstr ", duvarlı"
 
 msgid ", wraps around"
-msgstr ", etrafına sarılır"
+msgstr ", duvarsız"
 
 msgid "Game over · tap to play again"
 msgstr "Oyun bitti · tekrar oynamak için dokun"
@@ -42,7 +42,7 @@ msgid " · walls"
 msgstr " · duvarlar"
 
 msgid " · wraps around"
-msgstr " · etrafına sarılır"
+msgstr " · duvarsız"
 
 msgid "Walls: on"
 msgstr "Duvarlar: açık"

@@ -59,11 +59,12 @@ msgstr "书签: %s"
 msgid "Favourite chapter: %s"
 msgstr "最喜欢的章节: %s"
 
-msgid "%s note%s"
-msgstr "%s 注释%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s"
 
 msgid "Open book"
-msgstr "打开书"
+msgstr "打开书籍"
 
 msgid "Edit note"
 msgstr "编辑注释"
@@ -84,7 +85,7 @@ msgid "Book"
 msgstr "书"
 
 msgid "note"
-msgstr "注"
+msgstr "笔记"
 
 msgid "All"
 msgstr "全部"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%s个亮点"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s个书签"
 
-msgid "%s favourite%s"
-msgstr "%s 收藏夹%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s 个收藏"
 
 msgid "Rename"
 msgstr "重命名"

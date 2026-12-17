@@ -37,7 +37,7 @@ msgid "Looking for news…"
 msgstr "寻找新闻…"
 
 msgid "Nothing new"
-msgstr "没什么新鲜的"
+msgstr "没有新内容"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -77,16 +77,16 @@ msgid "Copied"
 msgstr "已复制"
 
 msgid "Starred"
-msgstr "明星"
+msgstr "已加星"
 
 msgid "Star"
 msgstr "星"
 
 msgid "Kept under Starred"
-msgstr "保存在星级"
+msgstr "已保存到星标"
 
 msgid "No longer starred"
-msgstr "不再主演"
+msgstr "已取消星标"
 
 msgid "Full text"
 msgstr "全文"
@@ -150,10 +150,10 @@ msgstr "点击以打开或关闭"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d个饲料"
+msgstr[0] "%d 个订阅源"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d 个已开启"
 
 msgid "Another feed…"
 msgstr "另一个饲料…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "现在在后台查找新闻已打开。"
 
 msgid "Show what the feed sends"
-msgstr "显示源发送的内容"
+msgstr "显示订阅源发送的内容"
 
 msgid "Always load the whole article"
 msgstr "总是加载整篇文章"
@@ -240,10 +240,10 @@ msgid "As an OPML file in Documents"
 msgstr "作为文档中的OPML文件"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "保存为 Documents/Feeds"
+msgstr "已保存为 Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "删除加载的图片"
+msgstr "删除已加载的图片"
 
 msgid "Deleted"
 msgstr "已删除"
@@ -252,7 +252,7 @@ msgid "Settings"
 msgstr "设置"
 
 msgid "Feeds"
-msgstr "饲料"
+msgstr "订阅源"
 
 msgid "Choose feeds"
 msgstr "选择源"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "尚未加载"
 
 msgid "Last look: %s"
-msgstr "最后一瞥: %s"
+msgstr "上次检查：%s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

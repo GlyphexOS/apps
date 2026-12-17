@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "Phóng to 4x"
 
 msgid "Fit"
-msgstr "Đẹp"
+msgstr "Vừa khít"
 
 msgid "Rotate"
-msgstr "Quay lại"
+msgstr "Xoay"
 
 msgid "Details"
 msgstr "Chi tiết"
@@ -64,8 +64,9 @@ msgstr "Bức ảnh sẽ bị xóa khỏi thẻ SD."
 msgid "Could not delete"
 msgstr "Không thể xoá"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s ảnh"
 
 msgid "All pictures"
 msgstr "Tất cả hình ảnh"
@@ -75,6 +76,3 @@ msgstr "Phòng trưng bày"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Vẫn chưa có hình ảnh. Đặt ảnh vào thư mục Pictures (trên máy tính, FTP hoặc tải về của trình duyệt) và chúng sẽ xuất hiện ở đây."
-
-msgid "%s picture%s"
-msgstr "%s ảnh%s"

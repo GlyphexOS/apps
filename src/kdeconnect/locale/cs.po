@@ -14,8 +14,8 @@ msgstr "Chce se spárovat s touto čtečkou"
 msgid "Waiting: accept the request on the computer"
 msgstr "Čekání: přijmout požadavek na počítači"
 
-msgid "Paired · connected%s"
-msgstr "Spárováno · připojeno%s"
+msgid "Paired · connected"
+msgstr "Spárováno · připojeno"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Spárováno · nyní nedostupné (stejná Wi-Fi? KDE Connect běží?"
@@ -41,14 +41,14 @@ msgstr "neznámá chyba"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi je vypnuté nebo není připojeno: počítače mohou najít čtečku pouze v síti Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Viditelné jako „%s“ v KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Viditelné jako „%s“ v KDE Connect"
 
 msgid "Rename"
 msgstr "Přejmenovat"
 
 msgid "Search again"
-msgstr "Zkuste hledat znovu"
+msgstr "Hledat znovu"
 
 msgid "Clipboard…"
 msgstr "Schránka…"
@@ -69,7 +69,7 @@ msgid "Accept"
 msgstr "Přijmout"
 
 msgid "Decline"
-msgstr "Zamítnuto"
+msgstr "Odmítnout"
 
 msgid "Send file"
 msgstr "Odeslat soubor"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Další"
 
 msgid "Pair"
-msgstr "Pár"
+msgstr "Spárovat"
 
 msgid "Files"
 msgstr "Soubory"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "od %s"
 
 msgid "to %s"
-msgstr "to %s"
+msgstr "do %s"
 
 msgid "failed: %s"
-msgstr "selhalo: %s"
+msgstr "chyba: %s"
 
 msgid "Pair with %s?"
 msgstr "Spárovat s %s?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Co jste naposledy zkopírovali do čtečky"
 
 msgid "Sent"
-msgstr "Posl"
+msgstr "Odesláno"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Prozvonit"
 
 msgid "A notification on the computer"
 msgstr "Oznámení na počítači"
 
 msgid "Pinged"
-msgstr "Pingováno"
+msgstr "Prozvoněno"
 
 msgid "Unpair"
-msgstr "Oddělit"
+msgstr "Zrušit párování"
 
 msgid "Forget this computer"
 msgstr "Zapomeňte na tento počítač"
 
 msgid "Unpair %s?"
-msgstr "Zrušit párování %s?"
+msgstr "Zrušit párování s %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Nemůže již nic posílat, dokud se znovu nespárujete."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Zkopírováno"
 
 msgid "Paired"
-msgstr "Spárované"
+msgstr "Spárováno"
 
 msgid "Accept the request on the computer"
 msgstr "Přijměte požadavek v počítači"

@@ -27,7 +27,7 @@ msgid "Paused"
 msgstr "En pausa"
 
 msgid "Dropped"
-msgstr "Se dejó caer"
+msgstr "Abandonado"
 
 msgid "Rereading"
 msgstr "Releyendo"
@@ -36,7 +36,7 @@ msgid "Not signed in"
 msgstr "No ha iniciado sesión"
 
 msgid "no connection"
-msgstr "no hay conexión"
+msgstr "sin conexión"
 
 msgid "Not synced: %s"
 msgstr "No sincronizado: %s"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "No se encontró %s en AniList: elige la serie que quieras ver en Tu serie"
 
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 msgid "Adventure"
 msgstr "Aventura"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Comedia"
 
 msgid "Drama"
 msgstr "Drama"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "Fantasía"
 
 msgid "Horror"
-msgstr ""
+msgstr "Terror"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Música"
 
 msgid "Mystery"
 msgstr "Misterio"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psicológico"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romance"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Ciencia ficción"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Vida cotidiana"
 
 msgid "Sports"
-msgstr ""
+msgstr "Deportes"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Sobrenatural"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Suspense"
 
 msgid "Syncing…"
 msgstr "Sincronizando…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Novela"
 
 msgid "One-shot"
-msgstr "Una sola vez"
+msgstr "Historia corta"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -179,7 +179,7 @@ msgid "Chapters read"
 msgstr "Capítulos leídos"
 
 msgid "Volumes read"
-msgstr "Leí los volúmenes"
+msgstr "Volúmenes leídos"
 
 msgid "Score"
 msgstr "Puntuación"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Sin puntuación"
 
 msgid "Times reread"
-msgstr "Releemos los Times"
+msgstr "Veces releído"
 
 msgid "Notes"
 msgstr "Notas"
@@ -224,22 +224,22 @@ msgid "Sequel"
 msgstr "Secuela"
 
 msgid "Side story"
-msgstr "Una historia secundaria"
+msgstr "Historia paralela"
 
 msgid "Spin-off"
-msgstr "Spin-off"
+msgstr "Derivada"
 
 msgid "Alternative"
-msgstr "Alternativa"
+msgstr "Versión alternativa"
 
 msgid "Main story"
 msgstr "Historia principal"
 
 msgid "Same characters"
-msgstr "Mismo personaje"
+msgstr "Mismos personajes"
 
 msgid "Source"
-msgstr "Fuente"
+msgstr "Obra original"
 
 msgid "Related"
 msgstr "Relacionado"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "Resumen"
 
 msgid "Compilation"
-msgstr "Compilación"
+msgstr "Recopilación"
 
 msgid "Contains"
 msgstr "Contiene"
@@ -257,19 +257,19 @@ msgid "Finished"
 msgstr "Terminado"
 
 msgid "Still coming out"
-msgstr "Todavía está saliendo"
+msgstr "Sigue publicándose"
 
 msgid "Not out yet"
-msgstr "Todavía no está disponible"
+msgstr "Aún no publicado"
 
 msgid "Cancelled"
 msgstr "Cancelado"
 
 msgid "On hiatus"
-msgstr "Hay un intervalo"
+msgstr "En pausa"
 
 msgid "Length"
-msgstr "Longitud"
+msgstr "Extensión"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -282,7 +282,7 @@ msgstr[0] "%d capítulo"
 msgstr[1] "%d capítulos"
 
 msgid "By"
-msgstr "Por"
+msgstr "De"
 
 msgid "Genres"
 msgstr "Géneros"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "Agregar a una lista"
 
 msgid "Read ch. %d"
-msgstr "Lea el cap. %d"
+msgstr "Leer cap. %d"
 
 msgid "Download"
 msgstr "Descargar"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "spoiler"
 
 msgid "Readers also like"
-msgstr "A los lectores también les gusta"
+msgstr "También gusta a los lectores"
 
 msgid "Find it on AniList"
 msgstr "Encuéntralo en AniList"
@@ -327,7 +327,7 @@ msgid "read to volume %d"
 msgstr "leer en el volumen %d"
 
 msgid "started"
-msgstr "comenzó"
+msgstr "empezado"
 
 msgid "not read yet"
 msgstr "no leído todavía"
@@ -336,7 +336,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "si no se encuentra en AniList, toque para elegir"
 
 msgid "not synced"
-msgstr "no sincronizado"
+msgstr "sin sincronizar"
 
 msgid "matched at the next sync"
 msgstr "se emparejarán en la próxima sincronización"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Ha iniciado sesión como %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s está copiada. Con KDE Connect también está en tu teléfono u ordenador."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Iniciar sesión en AniList se hace desde un teléfono o una computadora; solo el token que te da entra al lector."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. Una vez: abre anilist.co/settings/developer y crea un nuevo cliente. Cualquier nombre; como dirección de redirección escriba https://anilist.co/api/v2/oauth/pin. Muestra un ID, un número corto: escríbelo abajo."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  En el teléfono o el ordenador abre:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Aprueba y copia el token largo. Tráelo aquí: cópialo con KDE Connect vinculado (y luego Pegar), o guárdalo como archivo de texto en la carpeta Documents por FTP o USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "El token se guarda solo en este lector y es válido durante un año."
@@ -404,11 +407,32 @@ msgstr "Cuenta"
 msgid "Looking at the public lists of %s"
 msgstr "Buscando en las listas públicas de %s"
 
+msgid "The sign-in address"
+msgstr "La dirección de acceso"
+
 msgid "Type the client ID"
 msgstr "Escriba el ID del cliente"
 
 msgid "Client ID"
 msgstr "ID"
+
+msgid "Copy the sign-in address"
+msgstr "Copiar la dirección de acceso"
+
+msgid "The client ID comes first"
+msgstr "Primero el ID de cliente"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "La dirección de acceso contiene tu ID de cliente. Crea el cliente en la página para desarrolladores de AniList y escribe aquí su ID."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Copy that page's address"
+msgstr "Copiar la dirección de esa página"
+
+msgid "The address"
+msgstr "La dirección"
 
 msgid "Paste the token"
 msgstr "Pega el token"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Nativo"
+msgstr "Idioma original"
 
 msgid "not signed in"
 msgstr "no has iniciado sesión"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Ajustes"
 
 msgid "Trending now"
-msgstr "Tendencias ahora"
+msgstr "Tendencias"
 
 msgid "Most popular"
 msgstr "Más populares"
 
 msgid "Top rated"
-msgstr "Mejor valorado"
+msgstr "Mejor valorados"
 
 msgid "New this year"
 msgstr "Novedades de este año"
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s sincronizado"
 
 msgid "only looking"
-msgstr "solo mirando"
+msgstr "solo mirar"

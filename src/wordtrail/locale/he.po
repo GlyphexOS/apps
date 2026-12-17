@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "נייר"
 
 msgid "Pebbles"
-msgstr "סלע"
+msgstr "חלוקי נחל"
 
 msgid "Ink"
 msgstr "דיו"
@@ -18,16 +18,16 @@ msgid "Typewriter"
 msgstr "מכונת כתיבה"
 
 msgid "Stamps"
-msgstr "בולים"
+msgstr "חותמות"
 
 msgid "Plain"
 msgstr "פשוט"
 
 msgid "Disc"
-msgstr "דיסק"
+msgstr "דיסקה"
 
 msgid "Night"
-msgstr "לילה טוב"
+msgstr "לילה"
 
 msgid "Flower"
 msgstr "פרח"
@@ -90,18 +90,18 @@ msgid "Puzzle of the day"
 msgstr "חידת היום"
 
 msgid "At ease"
-msgstr "תירגעו"
+msgstr "בנחת"
 
 msgid "free"
-msgstr "חופשי"
+msgstr "חינם"
 
 msgid "All found"
 msgstr "נמצאו כולם"
 
 msgid "%d word, and %s more that were not in the crossword."
 msgid_plural "%d words, and %s more that were not in the crossword."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "מילה %d, ועוד %s שלא היו בתשבץ."
+msgstr[1] "%d מילים, ועוד %s שלא היו בתשבץ."
 
 msgid "Back"
 msgstr "חזרה"
@@ -121,7 +121,7 @@ msgid "Done"
 msgstr "סיום"
 
 msgid "Well done"
-msgstr "עבודה טובה"
+msgstr "כל הכבוד"
 
 msgid "Perfect"
 msgstr "מושלם"
@@ -133,13 +133,13 @@ msgid "%d in a row"
 msgstr "%d בשורה"
 
 msgid "Already there"
-msgstr "כבר שם"
+msgstr "כבר נמצאה"
 
 msgid "Already in the jar"
 msgstr "כבר בצנצנת"
 
 msgid "Bonus word!"
-msgstr "מילה בונוס!"
+msgstr "מילת בונוס!"
 
 msgid "The jar is full: 10 coins"
 msgstr "הצנצנת מלאה: 10 מטבעות"
@@ -154,10 +154,10 @@ msgid "Mix"
 msgstr "ערבוב"
 
 msgid "Letter"
-msgstr "מכתב"
+msgstr "אות"
 
 msgid "Letter · 10"
-msgstr "מכתב · 10"
+msgstr "אות · 10"
 
 msgid "Word"
 msgstr "מילה"
@@ -169,7 +169,7 @@ msgid "Jar %d / 5"
 msgstr "צנצנת %d / 5"
 
 msgid "Bonus words"
-msgstr "מילים בונוס"
+msgstr "מילות בונוס"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "עדיין אין: מילים אמיתיות אבל לא במילה המשותפת."
@@ -181,13 +181,13 @@ msgid "OK"
 msgstr "בסדר"
 
 msgid "Word Trail"
-msgstr "מילה"
+msgstr "שביל המילים"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "שים קו דרך האותיות כדי ליצור מילה. ניתן גם ללחוץ עליהם אחד אחרי השני; לחץ פעמיים על האחרון כדי לסיים."
 
 msgid "Tiles"
-msgstr "ריצוף"
+msgstr "אריחים"
 
 msgid "Ring"
 msgstr "טבעת"
@@ -201,7 +201,7 @@ msgstr[0] "נפתח עם כוכב אחד"
 msgstr[1] "נפתח עם %d כוכבים"
 
 msgid "Looks"
-msgstr "נראה"
+msgstr "מראות"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -209,13 +209,13 @@ msgstr[0] "יש לך כוכב אחד"
 msgstr[1] "יש לך %d כוכבים"
 
 msgid "Letters"
-msgstr "מכתבים"
+msgstr "אותיות"
 
 msgid "Words"
 msgstr "מילים"
 
 msgid "Kind of words"
-msgstr "סוג של מילים"
+msgstr "סוג המילים"
 
 msgid "Everyday words"
 msgstr "מילים של יום יומי"
@@ -258,7 +258,7 @@ msgstr "מילים פנימה"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "מכתב אחד"
+msgstr[0] "אות %d"
 msgstr[1] "%d אותיות"
 
 msgid "%d word"
@@ -268,8 +268,8 @@ msgstr[1] "%d מילים"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "בוצע. יום %d ברצף"
+msgstr[1] "בוצע. %d ימים ברצף"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

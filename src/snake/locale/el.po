@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Relaxed"
-msgstr "Χαλαρή"
+msgstr "Άνετο"
 
 msgid "Normal"
 msgstr "Κανονικό"
@@ -15,16 +15,16 @@ msgid "Fast"
 msgstr "Γρήγορα"
 
 msgid "Score %s"
-msgstr ""
+msgstr "Σκορ %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "Καλύτερο %s"
 
 msgid ", walls"
-msgstr ", τοίχους"
+msgstr ", με τοίχους"
 
 msgid ", wraps around"
-msgstr ", τυλίγει γύρω"
+msgstr ", χωρίς τοίχους"
 
 msgid "Game over · tap to play again"
 msgstr "Το παιχνίδι τελείωσε · πατήστε για να παίξετε ξανά"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · τοίχους"
 
 msgid " · wraps around"
-msgstr " · τυλίγει γύρω"
+msgstr " · χωρίς τοίχους"
 
 msgid "Walls: on"
-msgstr "Τοίχοι: επάνω"
+msgstr "Τοίχοι: ναι"
 
 msgid "Walls: off (wraps around)"
 msgstr "Τοίχοι: κλειστά (τυλίγεται γύρω)"

@@ -18,7 +18,7 @@ local CDN = "https://cdn.jsdelivr.net/gh/"
 local DATA = gx.package.data_dir
 
 store.state = { mode = "translation", size = 30, translations = {}, transliteration = false, history = {}, marks = {}, method = "mwl", hanafi = false,
-                adjust = {}, hijri_adjust = 0, alarms = {}, alarm_ids = {}, tafsir = nil, memorised = {}, tasbih = {}, hadith_lang = "eng" }
+                adjust = {}, hijri_adjust = 0, alarms = {}, alarm_ids = {}, tafsir = nil, memorised = {}, tasbih = {}, hadith_lang = ({ ar = "ara", fr = "fra", id = "ind", tr = "tur", ru = "rus" })[gx.i18n.code] or "eng" }
 do
   local t = json.decode(gx.fs.read("state.json") or "")
   if type(t) == "table" then for k, v in pairs(t) do store.state[k] = v end end

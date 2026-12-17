@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "カスタム"
 
 msgid "Cleared!"
-msgstr "クリア！"
+msgstr "クリア!"
 
 msgid "Boom!"
-msgstr "うわー！"
+msgstr "ドカン!"
 
-msgid "Time %s s%s"
-msgstr "時間 %s s%s"
+msgid "Time %s s"
+msgstr "時間 %s s"
 
 msgid " · a new best time"
 msgstr " 新記録"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "あなたは鉱山を開いた。"
 
 msgid "Look"
-msgstr "見て"
+msgstr "盤を見る"
 
 msgid "New game"
 msgstr "新しいゲーム"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  最高の %s s"
 
 msgid "Flag: on"
-msgstr "フラッグ：オン"
+msgstr "旗: オン"
 
 msgid "Flag: off"
-msgstr "フラグ:オフ"
+msgstr "旗: オフ"
 
 msgid "Level"
 msgstr "レベル"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s mine%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s mine"
 
 msgid " · best %s s"
 msgstr " ·ベスト %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "列、行、地雷"
 
 msgid "Play"
-msgstr "プレイして"
+msgstr "プレイ"

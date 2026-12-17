@@ -27,7 +27,7 @@ msgid "Paused"
 msgstr "Dijeda"
 
 msgid "Dropped"
-msgstr "Terjatuh"
+msgstr "Ditinggalkan"
 
 msgid "Rereading"
 msgstr "Membaca ulang"
@@ -36,7 +36,7 @@ msgid "Not signed in"
 msgstr "Tidak terdaftar"
 
 msgid "no connection"
-msgstr "tidak ada koneksi"
+msgstr "tidak ada sambungan"
 
 msgid "Not synced: %s"
 msgstr "Not synced: %s"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s tidak ditemukan di AniList: pilih di bawah Serial Anda"
 
 msgid "Action"
-msgstr ""
+msgstr "Aksi"
 
 msgid "Adventure"
 msgstr "Petualangan"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Komedi"
 
 msgid "Drama"
 msgstr "Drama"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "Fantasi"
 
 msgid "Horror"
-msgstr ""
+msgstr "Horor"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 msgid "Mystery"
 msgstr "Misteri"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psikologis"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romansa"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Fiksi ilmiah"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Kehidupan sehari-hari"
 
 msgid "Sports"
-msgstr ""
+msgstr "Olahraga"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Supranatural"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Cerita tegang"
 
 msgid "Syncing…"
 msgstr "Menyaring… Mensinkronkan…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "Novel"
 
 msgid "One-shot"
-msgstr "Satu tembakan"
+msgstr "Cerita lepas"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -154,7 +154,7 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Saving…"
-msgstr "Saving…"
+msgstr "Menyimpan…"
 
 msgid "Saved"
 msgstr "Tersimpan"
@@ -175,19 +175,19 @@ msgid "not in your lists"
 msgstr "tidak ada di daftar Anda"
 
 msgid "Chapters read"
-msgstr "Baca bab-babnya"
+msgstr "Bab yang dibaca"
 
 msgid "Volumes read"
 msgstr "Volume dibaca"
 
 msgid "Score"
-msgstr "Skor"
+msgstr "Nilai"
 
 msgid "No score"
 msgstr "Tidak ada skor"
 
 msgid "Times reread"
-msgstr "Times baca lagi"
+msgstr "Kali dibaca ulang"
 
 msgid "Notes"
 msgstr "Catatan"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "Hilangkan"
 
 msgid "Removed"
-msgstr "Dibuang"
+msgstr "Dihapus"
 
 msgid "Adaptation"
 msgstr "Adaptasi"
 
 msgid "Prequel"
-msgstr "Prequel"
+msgstr "Cerita sebelumnya"
 
 msgid "Sequel"
-msgstr "Sequel"
+msgstr "Sekuel"
 
 msgid "Side story"
 msgstr "Cerita sampingan"
 
 msgid "Spin-off"
-msgstr "Spin-off"
+msgstr "Cerita turunan"
 
 msgid "Alternative"
-msgstr "Alternatif"
+msgstr "Versi alternatif"
 
 msgid "Main story"
 msgstr "Cerita utama"
 
 msgid "Same characters"
-msgstr "Karakter yang sama"
+msgstr "Tokoh yang sama"
 
 msgid "Source"
-msgstr "Sumber"
+msgstr "Karya asli"
 
 msgid "Related"
 msgstr "Terkait"
@@ -247,25 +247,25 @@ msgid "Summary"
 msgstr "Ringkasan"
 
 msgid "Compilation"
-msgstr "Kompilasi"
+msgstr "Kumpulan"
 
 msgid "Contains"
-msgstr "Berisi"
+msgstr "Memuat"
 
 msgid "Finished"
 msgstr "Selesai"
 
 msgid "Still coming out"
-msgstr "Masih keluar"
+msgstr "Masih terbit"
 
 msgid "Not out yet"
-msgstr "Belum keluar"
+msgstr "Belum terbit"
 
 msgid "Cancelled"
 msgstr "Dibatalkan"
 
 msgid "On hiatus"
-msgstr "Ada hiatus"
+msgstr "Jeda"
 
 msgid "Length"
 msgstr "Panjang"
@@ -279,7 +279,7 @@ msgid_plural "%d chapters"
 msgstr[0] "%d bab"
 
 msgid "By"
-msgstr "Bye"
+msgstr "Oleh"
 
 msgid "Genres"
 msgstr "Genre"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "Tambahkan ke daftar"
 
 msgid "Read ch. %d"
-msgstr "Baca bab. %d"
+msgstr "Baca bab %d"
 
 msgid "Download"
 msgstr "Unduh"
@@ -303,10 +303,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "Pasang Manga Downloads dari App Store untuk memuat bab-bab ke dalam pembaca."
 
 msgid "spoiler"
-msgstr "spoiler"
+msgstr "bocoran cerita"
 
 msgid "Readers also like"
-msgstr "Pembaca juga menyukainya"
+msgstr "Pembaca juga suka"
 
 msgid "Find it on AniList"
 msgstr "Dapatkan di AniList"
@@ -333,7 +333,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "tidak ditemukan pada AniList, tap untuk memilih"
 
 msgid "not synced"
-msgstr "tidak tersinkronisasi"
+msgstr "belum disinkronkan"
 
 msgid "matched at the next sync"
 msgstr "yang cocok pada sinkronisasi berikutnya"
@@ -380,6 +380,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Terdaftar sebagai %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s disalin. Dengan KDE Connect, juga ada di ponsel atau komputer Anda."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Memasukkan data ke AniList dilakukan di telepon atau komputer; hanya token yang diberikan akan masuk ke pembaca."
 
@@ -387,10 +390,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  Sekali: buka anilist.co/settings/developer dan buat klien baru. Nama apapun; sebagai alamat redirect tulis https://anilist.co/api/v2/oauth/pin. Ini menunjukkan ID, sebuah nomor pendek: ketik di bawah."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Di ponsel atau komputer, buka:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Setujui, lalu salin token yang panjang. Bawa ke sini: salin saat KDE Connect tersambung (lalu Tempel), atau simpan sebagai file teks di folder Documents lewat FTP atau USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Token hanya disimpan pada pembaca ini dan berlaku selama satu tahun."
@@ -401,11 +404,32 @@ msgstr "Akun"
 msgid "Looking at the public lists of %s"
 msgstr "Melihat daftar publik dari %s"
 
+msgid "The sign-in address"
+msgstr "Alamat masuk"
+
 msgid "Type the client ID"
 msgstr "Masukkan ID klien"
 
 msgid "Client ID"
 msgstr "ID Klien"
+
+msgid "Copy the sign-in address"
+msgstr "Salin alamat masuk"
+
+msgid "The client ID comes first"
+msgstr "ID klien dulu"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Alamat masuk memuat ID klien Anda. Buat klien di halaman pengembang AniList, lalu ketik ID-nya di sini."
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Copy that page's address"
+msgstr "Salin alamat halaman itu"
+
+msgid "The address"
+msgstr "Alamatnya"
 
 msgid "Paste the token"
 msgstr "Tepekkan tokennya"
@@ -450,7 +474,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Pribumi"
+msgstr "Bahasa asli"
 
 msgid "not signed in"
 msgstr "anda belum terdaftar"
@@ -492,13 +516,13 @@ msgid "Settings"
 msgstr "Pengaturan"
 
 msgid "Trending now"
-msgstr "Trending sekarang"
+msgstr "Sedang tren"
 
 msgid "Most popular"
 msgstr "Paling populer"
 
 msgid "Top rated"
-msgstr "Rating tertinggi"
+msgstr "Nilai tertinggi"
 
 msgid "New this year"
 msgstr "Baru tahun ini"
@@ -538,7 +562,7 @@ msgid "%s on AniList"
 msgstr "%s di AniList"
 
 msgid "Loaded"
-msgstr "Diisi"
+msgstr "Dimuat"
 
 msgid "This list is empty."
 msgstr "Daftar ini kosong."

@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s ist jetzt grau (%s)."
 
 msgid "file is"
-msgstr "Datei ist"
+msgstr "Datei"
 
 msgid "files are"
-msgstr "Dateien sind"
+msgstr "Dateien"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s wurde zu %s: %s %% weniger."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s ist bereits grau."
 
 msgid "file was"
-msgstr "Datei war"
+msgstr "Datei"
 
 msgid "files were"
-msgstr "Dateien waren"
+msgstr "Dateien"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s bleiben so, wie sie sind (ein Format, das nicht geschrieben werden kann oder beschädigt ist)."
 
 msgid "picture was"
-msgstr "Bild war"
+msgstr "Bild"
 
 msgid "pictures were"
-msgstr "Bilder waren"
+msgstr "Bilder"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Gestoppt: der Rest wurde nicht geändert."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Die grauen Kopien gehen in Bilder/Graustufen, die Originale bleiben."
 
 msgid "Convert"
-msgstr "Umrechnen"
+msgstr "Umwandeln"
 
 msgid "Pictures"
 msgstr "Bilder"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "Nur die Bilder ändern sich, Texte, Notizen und Ihr Platz im Buch bleiben.\n"
 "\n"
-"Ersetzen: Die graue Version nimmt den Platz des Buches ein. Behalten Sie beides: Es wird als „… (grau)“ daneben hinzugefügt”."
+"Ersetzen: Die graue Version nimmt den Platz des Buches ein. Behalten Sie beides: Es wird als „… (grau)“ daneben hinzugefügt."
 
 msgid ""
 "%s\n"
@@ -150,7 +150,7 @@ msgid "Replace"
 msgstr "Ersetzen"
 
 msgid "Search: “%s”"
-msgstr "Suche: „%s“”"
+msgstr "Suche: „%s“"
 
 msgid "Search…"
 msgstr "Suche…"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Es sind noch keine EPUB-, CBZ- oder CBR-Dateien in der Bibliothek vorhanden. (PDF- und MOBI-Bücher können nicht geändert werden"
 
 msgid "Nothing matches."
-msgstr "Nichts stimmt überein."
+msgstr "Nichts gefunden."
 
 msgid "High"
 msgstr "Hoch"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Seine Bilder grau machen?"
 
 msgid "Grey already"
-msgstr "Grau schon"
+msgstr "Schon grau"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s hat keine Farbe. Nichts zu tun."

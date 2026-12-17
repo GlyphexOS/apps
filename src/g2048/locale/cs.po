@@ -5,6 +5,12 @@ msgstr ""
 "Language: cs\n"
 "Plural-Forms: nplurals=3; plural=0;\n"
 
+msgid "SCORE"
+msgstr "SKÓRE"
+
+msgid "BEST"
+msgstr "REKORD"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · Přejetím se přesunete"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Nová hra"
 
 msgid "Keep going"
-msgstr "Pokračujte"
+msgstr "Hrát dál"
 
 msgid "No more moves"
 msgstr "Už žádné další tahy"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Skóre %s"
 
 msgid " · a new best"
 msgstr " · nový rekord"

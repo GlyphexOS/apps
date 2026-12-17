@@ -9,19 +9,19 @@ msgid "USB power"
 msgstr "Питание через USB"
 
 msgid "on battery"
-msgstr "на батарее"
+msgstr "от батареи"
 
 msgid "Battery"
 msgstr "Батарея"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · здоровье %d%%"
 
 msgid "Power draw"
-msgstr "Отвод мощности"
+msgstr "Потребление"
 
 msgid "%s mW"
 msgstr "%s мВт"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "осталось %s"
 
 msgid "time left: learning"
-msgstr "время осталось: обучение"
+msgstr "осталось: вычисляется"
 
 msgid "%d interrupts/s"
 msgstr "%d прерываний/с"
 
 msgid "Memory free"
-msgstr "Свободная память"
+msgstr "Свободно в памяти"
 
 msgid "%d MB"
 msgstr "%d Мб"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%d МБ · это приложение %d Кб"
 
 msgid "Storage free"
-msgstr "Хранение бесплатно"
+msgstr "Свободно на карте"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f ГБ"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f ГБ"
 
 msgid "Running for"
-msgstr "Бег за"
+msgstr "Работает"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Системный монитор"
 
 msgid "Busiest tasks"
-msgstr "Самые загруженные задачи"
+msgstr "Самые активные задачи"
 
 msgid "Hardware"
 msgstr "Аппаратное обеспечение"

@@ -108,7 +108,7 @@ msgid "Every day"
 msgstr "Каждый день"
 
 msgid "Weekdays"
-msgstr "Бухгалтерские дни"
+msgstr "Будни"
 
 msgid "Weekends"
 msgstr "По выходным"
@@ -117,7 +117,7 @@ msgid "Clock"
 msgstr "Часы"
 
 msgid "Alarms"
-msgstr "Сигнализация"
+msgstr "Будильники"
 
 msgid "Timer"
 msgstr "Таймер"
@@ -134,8 +134,8 @@ msgstr "Часы еще не установлены"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Он устанавливается при следующем подключении к Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Следующий будильник %s · через %s"
 
 msgid "No alarm set"
 msgstr "Будильник не установлен"
@@ -159,7 +159,7 @@ msgid "Today"
 msgstr "Сегодня"
 
 msgid "same time"
-msgstr "одно и то же время"
+msgstr "то же время"
 
 msgid "Add a city"
 msgstr "Добавить город"
@@ -171,7 +171,7 @@ msgid "World clock"
 msgstr "Всемирные часы"
 
 msgid "Move up"
-msgstr "Двигайся вверх"
+msgstr "Вверх"
 
 msgid "Remove"
 msgstr "Убрать"
@@ -219,13 +219,13 @@ msgid "REPEAT"
 msgstr "ПОВТОРИТЕ"
 
 msgid "Label"
-msgstr "Этикетка"
+msgstr "Название"
 
 msgid "Snooze"
-msgstr "Днём"
+msgstr "Отложить"
 
 msgid "Flash the front light"
-msgstr "Вспышка переднего фонаря"
+msgstr "Мигнуть подсветкой"
 
 msgid "Delete this alarm"
 msgstr "Удалить эту напоминание"
@@ -248,11 +248,11 @@ msgstr "Таймер %s"
 msgid "Paused"
 msgstr "На паузе"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Зазвонит в %s · даже если закрыть приложение или ридер спит"
 
 msgid "Resume"
-msgstr "Возобновить"
+msgstr "Продолжить"
 
 msgid "Pause"
 msgstr "Пауза"
@@ -294,7 +294,7 @@ msgid "Continue"
 msgstr "Продолжить"
 
 msgid "Lap"
-msgstr "Лап"
+msgstr "Круг"
 
 msgid "Reset"
 msgstr "Сбросить"
@@ -303,7 +303,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Здесь отображаются круги. Хронометр продолжает работать, когда вы закрываете приложение или считывающее устройство переходит в спящий режим."
 
 msgid "LAP"
-msgstr "ЛАП"
+msgstr "КРУГ"
 
 msgid "LAP TIME"
 msgstr "ВРЕМЯ КРУГА"
@@ -324,10 +324,10 @@ msgid "Lectern did not accept this setting"
 msgstr "Лектерн не принял эту настройку"
 
 msgid "time was up"
-msgstr "время истекло"
+msgstr "время вышло"
 
 msgid "the reader slept"
-msgstr "читатель спал"
+msgstr "устройство уснуло"
 
 msgid "book closed"
 msgstr "книга закрыта"
@@ -351,7 +351,7 @@ msgid "Plain clock"
 msgstr "Простые часы"
 
 msgid "Lectern's reading timer"
-msgstr "Таймер чтения лектория"
+msgstr "Таймер чтения Lectern"
 
 msgid "timer this week"
 msgstr "таймер на этой неделе"
@@ -363,7 +363,7 @@ msgid "read with a timer"
 msgstr "читать с таймером"
 
 msgid "average sitting"
-msgstr "среднее сидение"
+msgstr "средний сеанс"
 
 msgid "read until the end"
 msgstr "читать до конца"

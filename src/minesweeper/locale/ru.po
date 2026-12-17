@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "Новичок"
 
 msgid "Intermediate"
-msgstr "Средний уровень"
+msgstr "Средний"
 
 msgid "Expert"
 msgstr "Эксперт"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Своё"
 
 msgid "Cleared!"
-msgstr "Чисто!"
+msgstr "Разминировано!"
 
 msgid "Boom!"
 msgstr "Бум!"
 
-msgid "Time %s s%s"
-msgstr "Время %s с%s"
+msgid "Time %s s"
+msgstr "Время %s с"
 
 msgid " · a new best time"
 msgstr " · новое лучшее время"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Вы открыли шахту."
 
 msgid "Look"
-msgstr "Послушай"
+msgstr "Посмотреть"
 
 msgid "New game"
 msgstr "Новая игра"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  лучший %s с"
 
 msgid "Flag: on"
-msgstr "Флаг: вкл"
+msgstr "Флаг: вкл."
 
 msgid "Flag: off"
-msgstr "Флаг: отключен"
+msgstr "Флаг: выкл."
 
 msgid "Level"
 msgstr "Уровень"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s мин%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s мин"
 
 msgid " · best %s s"
 msgstr " · лучший %s с"

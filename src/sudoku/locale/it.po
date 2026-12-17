@@ -28,8 +28,8 @@ msgstr "  ·  il migliore %s"
 msgid "Solved!"
 msgstr "Risolto!"
 
-msgid "Time %s%s%s"
-msgstr ""
+msgid "Time %s"
+msgstr "Tempo %s"
 
 msgid " with %s hints"
 msgstr " con %s suggerimenti"
@@ -45,13 +45,13 @@ msgid "Look"
 msgstr "Guarda"
 
 msgid "New puzzle"
-msgstr "Nuovo puzzle"
+msgstr "Nuovo sudoku"
 
 msgid "Notes: on"
-msgstr "Note: on"
+msgstr "Note: sì"
 
 msgid "Notes: off"
-msgstr "Note: off"
+msgstr "Note: no"
 
 msgid "Erase"
 msgstr "Cancella"
@@ -75,10 +75,10 @@ msgid "Mistakes: hidden"
 msgstr "Errori: nascosti"
 
 msgid "Tap to change"
-msgstr "Toccare per cambiare"
+msgstr "Tocca per cambiare"
 
 msgid "Check the board"
-msgstr "Controlla la scheda"
+msgstr "Controlla la griglia"
 
 msgid "No mistakes so far"
 msgstr "Nessun errore finora"

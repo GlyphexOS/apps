@@ -49,13 +49,13 @@ msgid "No such chapters"
 msgstr "Böyle bölümler yok"
 
 msgid "Still coming out"
-msgstr "Hala çıkıyor"
+msgstr "Yayımı sürüyor"
 
 msgid "Finished"
 msgstr "Bitti"
 
 msgid "On hiatus"
-msgstr "Bir ara var"
+msgstr "Ara verildi"
 
 msgid "Cancelled"
 msgstr "İptal edildi"
@@ -105,19 +105,19 @@ msgid "Off"
 msgstr "Kapalı"
 
 msgid "Stop following"
-msgstr "Beni takip etmeyi bırak"
+msgstr "Takibi bırak"
 
 msgid "Followed: you are told about new chapters."
 msgstr "Sonra: yeni bölümler hakkında size bilgi verilir."
 
 msgid "Order"
-msgstr "Düzen"
+msgstr "Sıra"
 
 msgid "Read"
 msgstr "Oku"
 
 msgid "Download again"
-msgstr "Tekrar indirin"
+msgstr "Yeniden indir"
 
 msgid "Delete the file"
 msgstr "Dosyayı sil"
@@ -126,7 +126,7 @@ msgid "Already in the queue"
 msgstr "Kuyruğa girdim bile"
 
 msgid "Following"
-msgstr "İzliyorum"
+msgstr "Takip edilenler"
 
 msgid "Follow"
 msgstr "Takip et"
@@ -159,10 +159,13 @@ msgid "It is found out again the next time."
 msgstr "Bir sonraki sefere tekrar ortaya çıkar."
 
 msgid "Several languages"
-msgstr "Çeşitli dillerde"
+msgstr "Birkaç dil"
 
 msgid "Languages on MangaDex"
 msgstr "MangaDex'te diller"
+
+msgid "Add a source first (Browse)."
+msgstr "Önce bir kaynak ekleyin (Göz at)."
 
 msgid "Searching…"
 msgstr "Aranıyor…"
@@ -200,6 +203,34 @@ msgstr "Depo adresi"
 msgid "Add"
 msgstr "Ekle"
 
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Copy the address"
+msgstr "Adresi kopyala"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Open in Browser"
+msgstr "Tarayıcıda aç"
+
+msgid "Where to find repositories"
+msgstr "Depolar nerede bulunur"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Bu uygulama kaynaksız gelir. Topluluk, eklenti depolarının listesini şurada tutuyor:\n"
+"\n"
+"%s\n"
+"\n"
+"Oradan bir deponun adresini kopyalayın, sonra buraya ekleyin. GlyphexOS'un bu sitelerle ilgisi yoktur ve onları denetlemez."
+
 msgid "Switch this source off"
 msgstr "Bu kaynağı kapat"
 
@@ -220,26 +251,32 @@ msgstr "Bir uzantıyı ekle…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "Mihon'da veya onun bir kolunda kullandığınız adres"
 
+msgid "A list kept by the community"
+msgstr "Topluluğun tuttuğu bir liste"
+
 msgid "How sources work"
 msgstr "Kaynaklar nasıl çalışır"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Bu uygulama kaynaksız gelir. Siteler <b>eklenti depolarından</b> gelir; Mihon ve türevlerinin kullandığı adreslerin aynısı: buraya bir tane ekleyin ve istediğiniz siteleri açın.</p><p>Eklentilerin kendisi Android programıdır ve bu okuyucuda çalışmaz. Ama çoğu, aynı birkaç sistemle yapılmış yüzlerce siteyi kapsar ve bu uygulama o sistemleri anlar. Bazı siteler çalışmaz: yalnızca tam tarayıcıları kabul edenler ve sayfalarını bilerek gizleyenler.</p><p>Lua ile kendiniz bir kaynak yazıp <i>.local/share/org.glyphex.mangadl/sources</i> klasörüne koyabilirsiniz.</p><p>GlyphexOS'un hiçbir site veya depoyla ilgisi yoktur. Yalnızca izinli olduğunuz şeyleri indirin ve yazarları destekleyin: sevdiğinizi satın alın.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Kapatmak için bir tanesini tut"
+
+msgid "None yet: add an extension repository"
+msgstr "Henüz yok: bir eklenti deposu ekleyin"
 
 msgid "Stopped: %s"
 msgstr "Durduruldu: %s"
 
 msgid "making the comic"
-msgstr "çizgi romanı yapmak"
+msgstr "çizgi roman hazırlanıyor"
 
 msgid "page %d of %d"
-msgstr ""
+msgstr "sayfa %d / %d"
 
 msgid "waiting"
-msgstr "bekle"
+msgstr "bekliyor"
 
 msgid "Try again"
 msgstr "Yeniden dene"
@@ -262,7 +299,7 @@ msgid "Nothing is being downloaded."
 msgstr "Hiçbir şey indiriliyor değil."
 
 msgid "Go on"
-msgstr "Hadi"
+msgstr "Devam et"
 
 msgid "Pause"
 msgstr "Duraklat"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "Kenar ve sayfa numaraları"
 
 msgid "Split"
-msgstr "Bölünmüş"
+msgstr "Böl"
 
 msgid "Two pages, the right one first for manga"
 msgstr "İki sayfa, manga için sağdaki ilk"
 
 msgid "Turn"
-msgstr "Dön"
+msgstr "Döndür"
 
 msgid "One page, the reader held sideways"
 msgstr "Bir sayfa, okuyucu tarafından yan yana tutuldu"
@@ -332,9 +369,6 @@ msgstr "Sakın büyütme"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "Küçük sayfalar küçük kalır; büyük olanlar her zaman küçülür"
-
-msgid "Leave"
-msgstr "Git"
 
 msgid "Close wide gaps between rows"
 msgstr "Sıralar arasındaki geniş boşlukları kapatın"
@@ -370,7 +404,7 @@ msgid "File"
 msgstr "Dosya"
 
 msgid "Crop"
-msgstr "Çevir"
+msgstr "Kırp"
 
 msgid "How boldly to crop"
 msgstr "Ne kadar cesurca ekilmiştir"
@@ -385,7 +419,7 @@ msgid "Also over dirty scans"
 msgstr "Ayrıca kirli taramalar"
 
 msgid "Double pages"
-msgstr "İki sayfa"
+msgstr "Çift sayfalar"
 
 msgid "Reading direction"
 msgstr "Okuma yönünde"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "Boyut"
 
 msgid "Gaps between panels"
-msgstr "Paneller arasında boşluklar"
+msgstr "Paneller arası boşluk"
 
 msgid "Cut long strips into screens"
 msgstr "Uzun şeritleri ekranlara kesin"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "Gamma"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 gri tonları değiştirmez; daha yükseği daha koyudur"
 
 msgid "Deepen black and white"
 msgstr "Siyah ve beyaz derinleşir"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "Solgun taramalar gerçek siyahlar elde eder"
 
 msgid "Smooth screentones"
-msgstr "Süper ekran tonları"
+msgstr "Tramları yumuşat"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Noktalı alanlardaki dalgalı desenlere karşı; biraz yumuşak"
 
 msgid "Sharpen"
-msgstr "Kesin"
+msgstr "Keskinlik"
 
 msgid "Borders"
-msgstr "Sınırlar"
+msgstr "Kenarlar"
 
 msgid "To fill the screen around the page"
 msgstr "Ekranı sayfanın etrafında doldurmak için"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "Yeni bölümleri arayın"
 
 msgid "Delete chapters you have finished"
-msgstr "Bitirdiğiniz bölümleri sil"
+msgstr "Bitirilen bölümleri sil"
 
 msgid "Only files this app made"
 msgstr "Sadece bu uygulama tarafından oluşturulan dosyalar"
+
+msgid "Show adult sources and manga"
+msgstr "Erkek kaynakları ve manga göster"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "MangaDex'ten daha küçük resimler"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Daha hızlı ve bu ekran için yeterince iyi"
-
-msgid "Show adult sources and manga"
-msgstr "Erkek kaynakları ve manga göster"
 
 msgid "Settings"
 msgstr "Ayarlar"
@@ -541,6 +575,9 @@ msgstr "Yeni bölüm yok"
 
 msgid "Its source is switched off."
 msgstr "Kaynağı kapatıldı."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Bu uygulama kaynaksız gelir. Mihon'un kullandığı türden bir eklenti deposu eklemek için Göz at'a dokunun ve istediğiniz siteleri seçin."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Arama veya Araştırma altında bir manga bul, sonra bölümleri indirin ya da izleyin. Dizileri izlediğinizde, burada yeni bölüm sayısı ile birlikte gösteriliyor."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "%s"
 
 msgid "One-shot"
-msgstr "Tek atış"
+msgstr "Tek bölümlük"
 
 msgid "this chapter is encrypted by the site"
 msgstr "bu bölüm site tarafından şifrelenmiştir"

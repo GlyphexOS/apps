@@ -30,6 +30,8 @@ local EMOJI = { "Dog", "Cat", "Lion", "Horse", "Unicorn", "Pig", "Elephant", "Ra
   "Scissors", "Lock", "Key", "Hammer", "Telephone", "Flag", "Train", "Bicycle", "Aeroplane", "Rocket", "Trophy", "Ball",
   "Guitar", "Trumpet", "Bell", "Anchor", "Headphones", "Folder", "Pin" }
 V.EMOJI_NAMES = EMOJI
+-- the same words in the language of the reader, as the other app shows them
+local LOCAL = gx.i18n and require("sas_emoji")(gx.i18n.code or "") or EMOJI
 -- the pictures (shown since GlyphexOS 0.11 has an emoji font), in the spec's order
 V.EMOJI_CHARS = { "🐶", "🐱", "🦁", "🐎", "🦄", "🐷", "🐘", "🐰", "🐼", "🐓", "🐧", "🐢", "🐟", "🐙", "🦋", "🌷", "🌳",
   "🌵", "🍄", "🌏", "🌙", "☁", "🔥", "🍌", "🍎", "🍓", "🌽", "🍕", "🎂", "❤", "😀", "🤖", "🎩", "👓", "🔧", "🎅", "👍",
@@ -67,7 +69,7 @@ function V.active()
   return true
 end
 
-function V.init(user, device) me, my_device = user, device end
+function V.init(user, device) me, my_device = user, device; V.state, V.reason = nil, nil; t = {} end
 
 function V.cancel(reason, code)
   if t.id and V.state ~= "done" then send("m.key.verification.cancel", { code = code or "m.user", reason = reason or "Cancelled" }, t.device) end
@@ -79,7 +81,7 @@ end
 
 function V.start()
   local others = crypto.device_list(me)
-  if #others == 0 then return nil, "You have no other device signed in to this account." end
+  if #others == 0 then return nil, tr("You have no other device signed in to this account.") end
   -- a new request replaces whatever was open
   if running() and t.id then send("m.key.verification.cancel", { code = "m.user", reason = "Replaced by a new request" }, t.device) end
   t = { id = mx.b64(mx.random(12), false, true), we_requested = true }
@@ -128,7 +130,7 @@ local function compute_sas()
   V.emoji, V.emoji_chars = {}, {}
   for i = 0, 6 do
     local idx = (bits >> (48 - 6 * (i + 1))) & 63
-    V.emoji[#V.emoji + 1] = EMOJI[idx + 1]
+    V.emoji[#V.emoji + 1] = LOCAL[idx + 1]
     V.emoji_chars = V.emoji_chars or {}
     V.emoji_chars[i + 1] = V.EMOJI_CHARS[idx + 1]
   end
@@ -159,14 +161,14 @@ local function check_their_mac()
   local ids = {}
   for kid in pairs(c.mac or {}) do ids[#ids + 1] = kid end
   table.sort(ids)
-  if mac_of(table.concat(ids, ","), base .. "KEY_IDS") ~= c.keys then V.cancel("The key list did not match", "m.key_mismatch") return false end
+  if mac_of(table.concat(ids, ","), base .. "KEY_IDS") ~= c.keys then V.cancel(tr("The key list did not match"), "m.key_mismatch") return false end
   local dev = crypto.devices_of(me)[t.device]
   for kid, m in pairs(c.mac or {}) do
     local key
     local id = kid:match("^ed25519:(.+)$")
     if id == t.device then key = dev and dev.ed
     elseif id == crypto.master_key() then key = crypto.master_key() end
-    if key and mac_of(key, base .. kid) ~= m then V.cancel("A key did not match", "m.key_mismatch") return false end
+    if key and mac_of(key, base .. kid) ~= m then V.cancel(tr("A key did not match"), "m.key_mismatch") return false end
   end
   return true
 end
@@ -185,7 +187,7 @@ end
 
 function V.confirm(match)
   if V.state ~= "keys" then return end
-  if not match then V.cancel("The emoji did not match", "m.mismatched_sas") return end
+  if not match then V.cancel(tr("The emoji did not match"), "m.mismatched_sas") return end
   V.state = "confirmed"
   send_mac()
   changed()
@@ -234,7 +236,7 @@ function V.on_event(typ, c, sender)
     V.state = "ready"
     send_start()
   elseif typ == "m.key.verification.start" then
-    if c.method ~= "m.sas.v1" then V.cancel("Only emoji verification is supported", "m.unknown_method") return end
+    if c.method ~= "m.sas.v1" then V.cancel(tr("Only emoji verification is supported"), "m.unknown_method") return end
     if t.we_started then
       -- both sent start: the smaller device id wins
       if (c.from_device or "") > my_device then return end
@@ -259,7 +261,7 @@ function V.on_event(typ, c, sender)
     t.their_key = c.key
     if t.we_started then
       if mx.b64(mx.sha256(c.key .. mx.tojson(t.start, true))) ~= t.commitment then
-        V.cancel("The other device's key did not match its commitment", "m.mismatched_commitment") return
+        V.cancel(tr("The other device's key did not match its commitment"), "m.mismatched_commitment") return
       end
       t.sas:set_their_key(c.key)
     else

@@ -132,8 +132,8 @@ msgstr "Jam belum diatur"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Ini akan ditetapkan pada saat Wi-Fi terhubung berikutnya."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Alarm berikutnya %s · dalam %s"
 
 msgid "No alarm set"
 msgstr "Tidak ada alarm yang ditetapkan"
@@ -157,7 +157,7 @@ msgid "Today"
 msgstr "Hari ini"
 
 msgid "same time"
-msgstr "pada waktu yang sama"
+msgstr "waktu sama"
 
 msgid "Add a city"
 msgstr "Tambahkan kota"
@@ -169,7 +169,7 @@ msgid "World clock"
 msgstr "Jam dunia"
 
 msgid "Move up"
-msgstr "Bergerak ke atas"
+msgstr "Pindah ke atas"
 
 msgid "Remove"
 msgstr "Hilangkan"
@@ -217,13 +217,13 @@ msgid "REPEAT"
 msgstr "ULANGI"
 
 msgid "Label"
-msgstr "Label"
+msgstr "Nama"
 
 msgid "Snooze"
-msgstr "Snooze"
+msgstr "Tunda"
 
 msgid "Flash the front light"
-msgstr "Lampu depan berkedip"
+msgstr "Kedipkan lampu depan"
 
 msgid "Delete this alarm"
 msgstr "Hapus alarm ini"
@@ -241,16 +241,16 @@ msgid "%s is done"
 msgstr "%s selesai"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Timer %s"
 
 msgid "Paused"
 msgstr "Dijeda"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Berbunyi pukul %s · meski aplikasi ditutup atau pembaca tidur"
 
 msgid "Resume"
-msgstr "Teruskan"
+msgstr "Lanjutkan"
 
 msgid "Pause"
 msgstr "Jeda"
@@ -292,7 +292,7 @@ msgid "Continue"
 msgstr "Lanjutkan"
 
 msgid "Lap"
-msgstr ""
+msgstr "Putaran"
 
 msgid "Reset"
 msgstr "Atur ulang"
@@ -301,7 +301,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Lap muncul di sini. Stopwatch tetap berjalan ketika Anda menutup aplikasi atau pembaca tidur."
 
 msgid "LAP"
-msgstr "LAPTOP"
+msgstr "PUTARAN"
 
 msgid "LAP TIME"
 msgstr "LAP TIME"
@@ -325,7 +325,7 @@ msgid "time was up"
 msgstr "waktu habis"
 
 msgid "the reader slept"
-msgstr "pembaca tidur"
+msgstr "perangkat tidur"
 
 msgid "book closed"
 msgstr "buku ditutup"
@@ -340,7 +340,7 @@ msgid "Cup of tea"
 msgstr "Secangkir teh"
 
 msgid "Bookworm"
-msgstr "Bookworm"
+msgstr "Kutu buku"
 
 msgid "Sunny day"
 msgstr "Hari yang cerah"
@@ -349,7 +349,7 @@ msgid "Plain clock"
 msgstr "Jam biasa"
 
 msgid "Lectern's reading timer"
-msgstr "Timer bacaan lencana"
+msgstr "Timer membaca Lectern"
 
 msgid "timer this week"
 msgstr "timer minggu ini"
@@ -361,7 +361,7 @@ msgid "read with a timer"
 msgstr "baca dengan timer"
 
 msgid "average sitting"
-msgstr "duduk rata-rata"
+msgstr "rata-rata sesi"
 
 msgid "read until the end"
 msgstr "baca sampai akhir"
@@ -394,7 +394,7 @@ msgid "Off"
 msgstr "Mati"
 
 msgid "HISTORY"
-msgstr "SEJARAH"
+msgstr "RIWAYAT"
 
 msgid "Clear"
 msgstr "Bersihkan"

@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Cờ mat: máy tính thắng"
 
 msgid "Draw: stalemate"
-msgstr "Hòa: bế tắc"
+msgstr "Hòa: hết nước đi"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Trận hòa: 50 nước không có đánh hay di chuyển Tốt"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Đang nghĩ…"
 
 msgid "%s to move%s"
-msgstr "%s để di chuyển%s"
+msgstr "Đến lượt: %s%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · chiếu!"
 
-msgid "Your move%s"
-msgstr "Lượt của anh%s"
+msgid "Your move"
+msgstr "Lần tới của anh"
 
 msgid " · you are in check!"
 msgstr " · Bạn đã chấp!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Chưa có động thái nào"
 
 msgid "Queen"
-msgstr "Nữ hoàng"
+msgstr "Hậu"
 
 msgid "Rook"
-msgstr "Nổi"
+msgstr "Xe"
 
 msgid "Bishop"
-msgstr "Giám mục"
+msgstr "Tượng"
 
 msgid "Knight"
-msgstr "Knight"
+msgstr "Mã"
 
 msgid "Promote to"
-msgstr "Tăng chức đi"
+msgstr "Phong cấp thành"
 
 msgid "Game over"
 msgstr "Trò chơi kết thúc"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "có thể trông như vậy"
 
 msgid "%s plies"
-msgstr "%s lớp"
+msgstr "%s nửa nước"
 
 msgid "Thinking time"
-msgstr "Thời gian suy nghĩ"
+msgstr "Thời gian nghĩ"
 
 msgid "the most it thinks per move"
 msgstr "số lần nó nghĩ nhiều nhất mỗi nước đi"
@@ -138,25 +138,25 @@ msgid "accepts (%s)"
 msgstr "chấp nhận (%s)"
 
 msgid "Piece activity"
-msgstr "Hoạt động mảnh"
+msgstr "Độ năng động của quân"
 
 msgid "how much it values active pieces"
 msgstr "nó đánh giá mảnh hoạt động như thế nào"
 
 msgid "King safety"
-msgstr "An toàn cho vua"
+msgstr "An toàn của vua"
 
 msgid "how much it shelters its king"
 msgstr "nó che chở vua của mình như thế nào"
 
 msgid "Pawn structure"
-msgstr "Cấu trúc quân bài"
+msgstr "Cấu trúc tốt"
 
 msgid "passed, isolated pawns"
-msgstr "đi qua, quân bài cô lập"
+msgstr "tốt thông và tốt cô lập"
 
 msgid "Positional weight"
-msgstr "Trọng lượng vị trí"
+msgstr "Trọng số thế trận"
 
 msgid "position against material"
 msgstr "vị trí đối với vật liệu"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Đặt lại"
 
 msgid "Opening book"
-msgstr "Cuốn sách mở đầu"
+msgstr "Sách khai cuộc"
 
 msgid "known first moves, for variety"
 msgstr "đầu tiên là những nước đi đã biết, vì sự đa dạng"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Gợi ý"
 
 msgid "Flip"
-msgstr "Lật"
+msgstr "Lật bàn cờ"
 
 msgid "More"
 msgstr "Thêm nữa"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · hai người chơi"
 
 msgid "Resign"
-msgstr "Từ chức đi"
+msgstr "Xin thua"
 
 msgid "You resigned"
-msgstr "Anh từ chức đi"
+msgstr "Bạn đã xin thua"
 
 msgid "Hide coordinates"
 msgstr "Ẩn tọa độ"

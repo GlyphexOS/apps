@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%s를 삭제할 수 없습니다"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "없음: %s"
 
 msgid "folders nested too deeply"
 msgstr "폴더가 너무 깊이 중첩되어 있습니다"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "%s를 첨부합니다"
 
 msgid "Attach"
-msgstr "붙여"
+msgstr "첨부"
 
 msgid "Cancel"
 msgstr "취소"
@@ -47,8 +47,9 @@ msgstr "%s 복사됨: 폴더를 열고 붙여넣기를 누릅니다"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "이동할 %s: 폴더를 열고 붙여넣기를 누릅니다"
 
-msgid "Delete %s item%s?"
-msgstr "%s 항목%s을?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "항목 %s개를 삭제할까요?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "이러한 파일은 SD 카드에서 삭제됩니다. 이것은 실행 취소할 수 없습니다."
@@ -57,7 +58,7 @@ msgid "Delete"
 msgstr "삭제"
 
 msgid "Deleted"
-msgstr "삭제됨"
+msgstr "삭제함"
 
 msgid "%s could not be deleted"
 msgstr "%s를 삭제할 수 없습니다"
@@ -74,14 +75,13 @@ msgstr "%s 복사 중: %d%%"
 msgid "Stopped: %s"
 msgstr "중지됨: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "항목 %s개를 이동했습니다"
 
-msgid "Moved "
-msgstr "이동했습니다 "
-
-msgid "Copied "
-msgstr "복사됨 "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "항목 %s개를 복사했습니다"
 
 msgid "New folder"
 msgstr "새 폴더"
@@ -150,7 +150,7 @@ msgid "No installed app opens this kind of file"
 msgstr "이 파일 형식을 여는 설치된 앱이 없습니다"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr ".%s 파일을 항상 열기"
 
 msgid "Reading manager"
 msgstr "독서 앱"
@@ -159,22 +159,22 @@ msgid "App"
 msgstr "앱"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "이제 %s이(가) 모든 .%s 파일을 엽니다"
 
 msgid "Open “%s” with"
 msgstr "“%s”를 다음으로 엽니다"
 
 msgid "Forget choice"
-msgstr "선택은 잊어버려"
+msgstr "선택 잊기"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%s 파일은 다시 기본 앱으로 열립니다"
 
 msgid "No app opens this kind of file."
 msgstr "이 유형의 파일을 여는 앱이 없습니다."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "앱을 길게 누르면 .%s 파일을 항상 그 앱으로 엽니다"
 
 msgid "Cannot open “%s”"
 msgstr "“%s”를 열 수 없습니다"
@@ -185,17 +185,18 @@ msgstr "다른 앱으로 열기…"
 msgid "Where: %s"
 msgstr "장소: %s"
 
-msgid "Size: %s%s"
-msgstr "크기: %s%s"
+msgid "Size: %s"
+msgstr "크기: %s"
 
-msgid " in %d file%s"
-msgstr " %d 파일%s에 있습니다"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d 파일"
 
 msgid "Changed: %s"
 msgstr "변경됨: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "종류: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (항상 %s로 열림)"

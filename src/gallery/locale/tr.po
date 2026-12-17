@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "4x"
 
 msgid "Fit"
-msgstr "Uygun"
+msgstr "Sığdır"
 
 msgid "Rotate"
-msgstr "Çevir"
+msgstr "Döndür"
 
 msgid "Details"
 msgstr "Ayrıntılar"
@@ -64,8 +64,10 @@ msgstr "Resim SD kartından silinir."
 msgid "Could not delete"
 msgstr "Silemedim"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s resim"
+msgstr[1] "%s resim"
 
 msgid "All pictures"
 msgstr "Tüm resimler"
@@ -75,6 +77,3 @@ msgstr "Galeri"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Henüz resim yok. Resimleri (bilgisayar, FTP veya Tarayıcının indirmeleri ile) Resimler klasörüne koyun ve burada görüntüleneceklerdir."
-
-msgid "%s picture%s"
-msgstr "%s resim%s"

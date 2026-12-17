@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "حتى %s"
 
 msgid "Repeats"
-msgstr "تكرار"
+msgstr "يتكرر"
 
 msgid "None"
 msgstr "بلا"
 
 msgid "When it starts"
-msgstr "عندما تبدأ"
+msgstr "عند البدء"
 
 msgid "5 minutes before"
 msgstr "قبل 5 دقائق"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "العنوان"
 
 msgid "Starts"
-msgstr "هيا بنا"
+msgstr "يبدأ"
 
 msgid "At"
-msgstr "ع"
+msgstr "الوقت"
 
 msgid "Ends"
-msgstr "تنتهي"
+msgstr "ينتهي"
 
 msgid "Until and including"
 msgstr "حتى نهاية الفترة المشمولة بهذا التقرير"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "أكرر"
 
 msgid "Repeat until"
-msgstr "كرر العملية حتى"
+msgstr "التكرار حتى"
 
 msgid "for ever"
 msgstr "إلى الأبد"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "تغيير"
 
 msgid "Copy to mine"
-msgstr "نسخة إلى بريدي"
+msgstr "نسخ إلى تقويمي"
 
 msgid "Copied to your own events"
 msgstr "نُسخت إلى أحداثك الخاصة"
@@ -171,10 +171,10 @@ msgid "Event"
 msgstr "حدث"
 
 msgid "read %s"
-msgstr "اقرأ %s"
+msgstr "قُرئ %s"
 
 msgid "finished %s"
-msgstr "انتهى %s"
+msgstr "أُنهي %s"
 
 msgid "Nothing planned"
 msgstr "لا شيء مخطط"
@@ -210,7 +210,7 @@ msgid "Add"
 msgstr "إضافة"
 
 msgid "Loading the calendar…"
-msgstr ""
+msgstr "جارٍ تحميل التقويم…"
 
 msgid "Not added"
 msgstr "لم يضاف"
@@ -240,7 +240,7 @@ msgid "Hindu holidays"
 msgstr "العطلات الهندوسية"
 
 msgid "Holidays"
-msgstr "العطلات"
+msgstr "الأعياد"
 
 msgid "Not loaded: %s"
 msgstr "غير محملة: %s"
@@ -282,13 +282,13 @@ msgid "Done"
 msgstr "تم"
 
 msgid "Show how much I read"
-msgstr "أظهر لي كم أقرأ"
+msgstr "إظهار مقدار قراءتي"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "تناولت شريحة صغيرة في الشهر، وانتهى الكتاب في يوم واحد"
 
 msgid "Import an .ics file…"
-msgstr "استيراد ملف"
+msgstr "استيراد ملف .ics…"
 
 msgid "Choose a calendar file"
 msgstr "اختار ملف تقويم"
@@ -297,10 +297,10 @@ msgid "Export my events"
 msgstr "تصدير أحداثي"
 
 msgid "As Documents/Calendar.ics"
-msgstr "كما هو في Documents/Calendar"
+msgstr "باسم Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "تم حفظها بوصفها Documents/Calendar"
+msgstr "حُفظ باسم Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "التقويمات"

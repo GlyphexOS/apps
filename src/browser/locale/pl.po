@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "Nic tutaj jeszcze nie ma."
 
 msgid "New tab"
-msgstr "Nowa zakładka"
+msgstr "Nowa karta"
 
 msgid "Tabs (%s)"
 msgstr "Tabs (%s)"
@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "Skopiuj adres strony"
 
 msgid "Address copied"
-msgstr "Adres skopiowany"
+msgstr "Skopiowano adres"
 
 msgid "Remove bookmark"
 msgstr "Usuń zakładkę"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Opuść widok czytnika"
 
 msgid "Reader view"
-msgstr "Widok czytnika"
+msgstr "Widok czytania"
 
 msgid "Full page (styles, pictures)"
 msgstr "Pełna strona (style, zdjęcia)"
@@ -120,7 +120,7 @@ msgstr ""
 "Sprawdź, czy wpisałeś adres poprawnie."
 
 msgid "Stopped"
-msgstr "Zatrzymałem się"
+msgstr "Zatrzymano"
 
 msgid "Loading was stopped."
 msgstr "Ładowanie zostało zatrzymane."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Zostanie zapisany w %s."
 
 msgid ""
 "\n"
@@ -265,13 +269,13 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Zakładki (przytrzymaj)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Brak jeszcze zakładek. Otwórz menu na stronie i wybierz „Dodaj do zakładek tę stronę“”."
+msgstr "Brak jeszcze zakładek. Otwórz menu na stronie i wybierz „Dodaj do zakładek tę stronę”."
 
 msgid "Clear"
 msgstr "Wyczyść"
 
 msgid "Clear history?"
-msgstr "Czysta historia?"
+msgstr "Wyczyścić historię?"
 
 msgid "Every visited page is forgotten."
 msgstr "Każda odwiedzona strona jest zapomniana."
@@ -313,10 +317,10 @@ msgid "Word or phrase"
 msgstr "Słowo lub fraza"
 
 msgid "Find"
-msgstr "Znajdź"
+msgstr "Szukaj"
 
 msgid "Found “%s”. Use Find again for the next one."
-msgstr "Znaleziono „%s“”. Użyj ponownie Znajdź, aby znaleźć następny."
+msgstr "Znaleziono „%s”. Użyj ponownie Znajdź, aby znaleźć następny."
 
 msgid "“%s” is not on this page"
 msgstr "„%s” nie znajduje się na tej stronie"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Wył."
 
 msgid "The site's"
-msgstr "Strona"
+msgstr "Jak na stronie"
 
 msgid "Always sans-serif"
 msgstr "Zawsze sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Czcionka"
 
 msgid "Identify as"
-msgstr "Zidentyfikuj jako"
+msgstr "Przedstawiaj się jako"
 
 msgid "Clear cookies"
 msgstr "Wyczyść pliki cookie"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s przechowywany · wylogowuje Cię z witryn"
 
 msgid "Clear cookies?"
-msgstr "Czyszczenie plików cookie?"
+msgstr "Wyczyścić ciasteczka?"
 
 msgid "You will be logged out of every site."
 msgstr "Zostaniesz wylogowany ze wszystkich stron."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Pliki cookie wyczyszczone"
 
 msgid "Clear history"
-msgstr "Czysta historia"
+msgstr "Wyczyść historię"
 
 msgid "History cleared"
 msgstr "Historia wyczyszczona"
@@ -460,7 +464,7 @@ msgid "Search with %s"
 msgstr "Szukaj za pomocą %s"
 
 msgid "Go"
-msgstr "Idź"
+msgstr "Przejdź"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
 msgstr "Wpisz słowa do wyszukiwania z %s lub adres taki jak gutenberg.org."
@@ -538,7 +542,7 @@ msgstr[1] "%s reklamy zablokowane"
 msgstr[2] "%s reklam zablokowanych"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrywatnie"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -562,7 +566,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Pełne strony komputera (mały tekst)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Uczciwie (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Mówi co to jest; niektóre strony wysyłają prostsze strony"

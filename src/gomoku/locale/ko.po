@@ -23,26 +23,26 @@ msgstr "플레이어 두 명"
 msgid "You (%s) vs computer · %s"
 msgstr "당신 (%s) 대 컴퓨터 · %s"
 
+msgid "Black"
+msgstr "흑"
+
+msgid "White"
+msgstr "백"
+
 msgid "Thinking…"
 msgstr "생각 중…"
 
 msgid "%s to play"
-msgstr "%s를 재생합니다"
-
-msgid "Black"
-msgstr "검은색"
-
-msgid "White"
-msgstr "흰색"
+msgstr "%s 차례"
 
 msgid "Your move"
 msgstr "당신 차례야"
 
 msgid "Five or more in a row wins"
-msgstr ""
+msgstr "다섯 개 이상 이으면 이깁니다"
 
 msgid "Exactly five in a row wins"
-msgstr ""
+msgstr "정확히 다섯 개를 이으면 이깁니다"
 
 msgid "%s wins"
 msgstr "%s가 이겼습니다"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "컴퓨터가 이긴다"
 
 msgid "Look"
-msgstr "보세요"
+msgstr "판 보기"
 
 msgid "New game"
 msgstr "새 게임"
@@ -70,13 +70,13 @@ msgid_plural "%s moves"
 msgstr[0] "%s수"
 
 msgid "Thinking time"
-msgstr "생각할 시간이야"
+msgstr "생각 시간"
 
 msgid "%s s at most"
 msgstr "최대 %s s"
 
 msgid "Moves considered"
-msgstr "움직임을 고려해 보세요"
+msgstr "검토하는 수"
 
 msgid "Randomness"
 msgstr "무작위성"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "이 리더에 있는 친구"
 
 msgid "Who starts"
-msgstr "누가 시작하죠"
+msgstr "누가 먼저"
 
 msgid "You (black)"
-msgstr "당신이요"
+msgstr "나(흑)"
 
 msgid "Random"
 msgstr "무작위"
@@ -124,7 +124,7 @@ msgid "Rules"
 msgstr "규칙"
 
 msgid "Five or more in a row"
-msgstr ""
+msgstr "다섯 개 이상 잇기"
 
 msgid "Exactly five"
 msgstr "정확히 다섯 명이요"

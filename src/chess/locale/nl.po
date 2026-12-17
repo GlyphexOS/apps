@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Schaakmat: de computer wint"
 
 msgid "Draw: stalemate"
-msgstr "Onjuist: patstelling"
+msgstr "Remise: pat"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Remise: 50 zetten zonder een pion- of slagzet, zonder dat er een slachting plaatsvindt"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Denkt na…"
 
 msgid "%s to move%s"
-msgstr "%s om%s te verplaatsen"
+msgstr "%s aan zet%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · schaak!"
 
-msgid "Your move%s"
-msgstr "Jouw zet%s"
+msgid "Your move"
+msgstr "Jouw beurt"
 
 msgid " · you are in check!"
 msgstr " · je bent in schaak!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Nog geen zetten"
 
 msgid "Queen"
-msgstr "Koningin"
+msgstr "Dame"
 
 msgid "Rook"
-msgstr "Rook"
+msgstr "Toren"
 
 msgid "Bishop"
-msgstr "Bisschop"
+msgstr "Loper"
 
 msgid "Knight"
-msgstr "Ridder"
+msgstr "Paard"
 
 msgid "Promote to"
-msgstr "Promoot naar"
+msgstr "Promoveren tot"
 
 msgid "Game over"
 msgstr "Game over"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "lijkt het"
 
 msgid "%s plies"
-msgstr "%s lagen"
+msgstr "%s halve zetten"
 
 msgid "Thinking time"
-msgstr "Denktijd"
+msgstr "Bedenktijd"
 
 msgid "the most it thinks per move"
 msgstr "het is het hoogst wat het denkt per zet"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "kans op een willekeurige zet"
 
 msgid "Draws"
-msgstr "Draws"
+msgstr "Remises"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "onder 0 tekent hij graag, boven 0 speelt hij door"
@@ -138,25 +138,25 @@ msgid "accepts (%s)"
 msgstr "accepteert (%s)"
 
 msgid "Piece activity"
-msgstr "Stuk activiteit"
+msgstr "Activiteit van de stukken"
 
 msgid "how much it values active pieces"
 msgstr "hoeveel waarde het hecht aan actieve stukken"
 
 msgid "King safety"
-msgstr "Veiligheid is koning"
+msgstr "Veiligheid van de koning"
 
 msgid "how much it shelters its king"
 msgstr "hoeveel het zijn koning beschermt"
 
 msgid "Pawn structure"
-msgstr "Pionstructuur"
+msgstr "Pionnenstructuur"
 
 msgid "passed, isolated pawns"
-msgstr "gepasseerde, geïsoleerde pionnen"
+msgstr "vrijpionnen, geïsoleerde pionnen"
 
 msgid "Positional weight"
-msgstr "Positiegewicht"
+msgstr "Gewicht van de stelling"
 
 msgid "position against material"
 msgstr "positie tegen materiaal"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Hint"
 
 msgid "Flip"
-msgstr "Draai om"
+msgstr "Draaien"
 
 msgid "More"
 msgstr "Meer"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · twee spelers"
 
 msgid "Resign"
-msgstr "Neem ontslag"
+msgstr "Opgeven"
 
 msgid "You resigned"
-msgstr "Je hebt ontslag genomen"
+msgstr "Je hebt opgegeven"
 
 msgid "Hide coordinates"
 msgstr "Coördinaten verbergen"

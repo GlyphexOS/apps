@@ -12,7 +12,7 @@ msgid "Technology"
 msgstr "فناوری"
 
 msgid "Science"
-msgstr "علوم"
+msgstr "علم"
 
 msgid "Books and culture"
 msgstr "کتاب و فرهنگ"
@@ -28,8 +28,8 @@ msgstr "مقالات و کتاب‌های طولانی"
 
 msgid "%d new article"
 msgid_plural "%d new articles"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d مقالهٔ تازه"
+msgstr[1] "%d مقالهٔ تازه"
 
 msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
 msgstr "وای‌فای خاموش است. برای دریافت اخبار، آن را در نوار بالایی فعال کنید."
@@ -38,7 +38,7 @@ msgid "Looking for news…"
 msgstr "به دنبال اخبار…"
 
 msgid "Nothing new"
-msgstr "چیز جدیدی نیست"
+msgstr "چیز تازه‌ای نیست"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "کپی شد"
 
 msgid "Starred"
-msgstr "ستاره دار"
+msgstr "ستاره‌دار"
 
 msgid "Star"
 msgstr "ستاره"
 
 msgid "Kept under Starred"
-msgstr "در دسته بندی ستاره دار نگه داشته شد"
+msgstr "در ستاره‌دارها نگه داشته شد"
 
 msgid "No longer starred"
-msgstr "دیگر ستاره نیست"
+msgstr "دیگر ستاره‌دار نیست"
 
 msgid "Full text"
 msgstr "متن کامل"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "علامت بعنوان خوانده"
 
 msgid "Nothing unread."
-msgstr "هیچ چیز نخوانده ای نیست."
+msgstr "چیزی نخوانده نمانده."
 
 msgid "Nothing here yet."
 msgstr "هنوز چیزی اینجا نیست."
@@ -152,11 +152,11 @@ msgstr "برای روشن یا خاموش کردن آن را لمس کنید"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d تغذیه"
-msgstr[1] "%d تغذیه"
+msgstr[0] "%d خوراک"
+msgstr[1] "%d خوراک"
 
 msgid "%d on"
-msgstr "%d در"
+msgstr "%d روشن"
 
 msgid "Another feed…"
 msgstr "یک تغذیه دیگر…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "اکنون جستجو برای اخبار در پس زمینه فعال شده است."
 
 msgid "Show what the feed sends"
-msgstr "نشان دادن آنچه که تغذیه ارسال می‌کند"
+msgstr "نمایش آنچه خوراک می‌فرستد"
 
 msgid "Always load the whole article"
 msgstr "همیشه کل مقاله را بارگذاری کنید"
@@ -243,19 +243,19 @@ msgid "As an OPML file in Documents"
 msgstr "به عنوان یک فایل OPML در Documents"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "ذخیره شده به عنوان Documents/Feeds"
+msgstr "به نام Documents/Feeds.opml ذخیره شد"
 
 msgid "Delete loaded pictures"
-msgstr "تصاویر بارگذاری شده را حذف کنید"
+msgstr "پاک کردن تصویرهای دریافتی"
 
 msgid "Deleted"
-msgstr "حذف شد"
+msgstr "پاک شد"
 
 msgid "Settings"
 msgstr "تنظیمات"
 
 msgid "Feeds"
-msgstr "تغذیه"
+msgstr "خوراک‌ها"
 
 msgid "Choose feeds"
 msgstr "تغذیه ها را انتخاب کنید"
@@ -273,12 +273,12 @@ msgid "Not loaded yet"
 msgstr "هنوز بارگذاری نشده است"
 
 msgid "Last look: %s"
-msgstr "آخرین نگاه: %s"
+msgstr "آخرین بررسی: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d خوراک افزوده شد"
+msgstr[1] "%d خوراک افزوده شد"
 
 msgid "not a feed"
 msgstr "تغذیه نیست"

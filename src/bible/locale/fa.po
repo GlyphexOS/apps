@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "نوشته‌های مسیحی اولیه"
 
 msgid "Early Christian"
-msgstr "مسیحیان اولیه"
+msgstr "مسیحیت آغازین"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "بارناباس، چوپان هرما، انجیل نیکودیم…"
@@ -150,13 +150,21 @@ msgid "Get a Bible"
 msgstr "انجیل بگیر"
 
 msgid "Public domain translations from eBible.org"
-msgstr "ترجمه‌های عمومی از eBible"
+msgstr "ترجمه‌های مالکیت عمومی از eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "در eBible.org هیچ ترجمهٔ %s در مالکیت عمومی نیست: این‌ها انگلیسی‌اند"
 
 msgid "Language"
 msgstr "زبان"
 
 msgid "All languages"
 msgstr "تمام زبانها"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d ترجمه"
+msgstr[1] "%d ترجمه"
 
 msgid "Already installed"
 msgstr "از قبل نصب شده است"
@@ -197,10 +205,10 @@ msgid "%s public-domain translations"
 msgstr "%s ترجمه‌های عمومی"
 
 msgid "Cross references"
-msgstr "مراجع متقابل"
+msgstr "ارجاع‌های متقابل"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "نصب‌شده  ·  openbible"
+msgstr "نصب شده  ·  openbible.info، پروانهٔ CC BY (از Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "حدود 340,000 پیوند بین آیات، مرتب شده بر اساس رای. 2 مگابایت."
@@ -209,7 +217,7 @@ msgid "Installed"
 msgstr "نصب‌شده"
 
 msgid "Cross references (openbible.info)"
-msgstr "بازتاب‌ها (openbible"
+msgstr "ارجاع‌های متقابل (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s مراجع متقابل"
@@ -278,7 +286,7 @@ msgid "Main books"
 msgstr "دفترچه های اصلی"
 
 msgid "Own section"
-msgstr "بخش اختصاصی"
+msgstr "بخش جداگانه"
 
 msgid "Book by book"
 msgstr "کتاب به کتاب"
@@ -296,7 +304,7 @@ msgid "You decide what counts as the Bible"
 msgstr "شما تصمیم بگیرید که چه چیزی به عنوان انجیل محسوب می‌شود"
 
 msgid "  ·  reading"
-msgstr "  ·  خواندن"
+msgstr "  ·  در حال خواندن"
 
 msgid "Remove %s"
 msgstr "حذف %s"
@@ -343,20 +351,20 @@ msgstr "برای خواندن آن را لمس کنید؛ برای حذف نگه
 msgid "Finished: all %s days"
 msgstr "تمام شد: %s روز"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr ""
+msgid "Day %d of %d  ·  %d%%"
+msgstr "روز %d از %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s روز باقی مانده"
 
 msgid "  ·  ahead"
-msgstr "  ·  برو"
+msgstr "  ·  جلوتر"
 
 msgid "  ·  on track"
 msgstr "  ·  در مسیر درست"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "روز %s"
 
 msgid "  (today)"
 msgstr "  (امروز)"
@@ -401,7 +409,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "برای اضافه کردن آیه ای، هنگام خواندن آن را نگه دارید."
 
 msgid "Sort"
-msgstr "مرتب کردن"
+msgstr "مرتب‌سازی"
 
 msgid "Newest first"
 msgstr "اول جدیدترین"
@@ -410,13 +418,13 @@ msgid "In Bible order"
 msgstr "به ترتیب کتاب مقدس"
 
 msgid "Export"
-msgstr "صادرات"
+msgstr "برون‌ریزی"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "Bible notes (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "ذخیره شده در اسناد/نکات انجیل"
+msgstr "در Documents/Bible notes.txt ذخیره شد"
 
 msgid "Text"
 msgstr "متن"
@@ -425,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "اندازه، فاصله، قلم، طرح، کج، موازی"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "کتاب‌های گمشده، انوخ، کتاب مورمون…: بخشی از انجیل، بخش خاص خودشان یا مخفی"
+msgstr "آپوکریفا، خنوخ، کتاب مورمون…: بخشی از کتاب مقدس، بخشی جداگانه یا پنهان"
 
 msgid "Cross references to show"
 msgstr "نمایش مراجع متقابل"
@@ -452,7 +460,7 @@ msgid "Clear the reading history"
 msgstr "تاریخچه خواندن را پاک کنید"
 
 msgid "Cleared"
-msgstr "آماده"
+msgstr "پاک شد"
 
 msgid "About"
 msgstr "درباره"
@@ -491,7 +499,7 @@ msgid "Welcome. Download a Bible to begin: over 100 public-domain translations i
 msgstr "خوش آمدید. برای شروع یک انجیل را دانلود کنید: بیش از ۱۰۰ ترجمه عمومی در بسیاری از زبان‌ها، از جمله نسخه پادشاه جیمز (همچنین با اعداد استرانگ)، انجیل جهانی انگلیسی، نسخه استاندارد آمریکایی، لوتر ۱۹۱۲، نسخه اتحادیه چینی و رینا-والرا."
 
 msgid "CONTINUE READING"
-msgstr "به خواندن ادامه دهید"
+msgstr "ادامهٔ خواندن"
 
 msgid "VERSE OF THE DAY"
 msgstr "آیه روز"
@@ -499,8 +507,10 @@ msgstr "آیه روز"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  روز %s از %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s روز%s تا رسیدن به هدف"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "%s روز عقب‌مانده"
+msgstr[1] "%s روز عقب‌مانده"
 
 msgid "Books"
 msgstr "کتاب‌ها"
@@ -509,7 +519,7 @@ msgid "Search"
 msgstr "جستجو"
 
 msgid "Plans"
-msgstr "نقشه ها"
+msgstr "برنامه‌ها"
 
 msgid "History"
 msgstr "تاریخچه"
@@ -542,7 +552,7 @@ msgid "%s pages left in chapter"
 msgstr "%s صفحه در فصل باقی مانده است"
 
 msgid "Reading %d of %d today"
-msgstr ""
+msgstr "امروز خواندن %d از %d"
 
 msgid "%s %s is not in this translation. Tap the middle of the page and choose another one."
 msgstr "%s %s در این ترجمه نیست. به وسط صفحه ضربه بزنید و یکی دیگر را انتخاب کنید."
@@ -557,10 +567,10 @@ msgid "Back"
 msgstr "بازگشت"
 
 msgid "Marked"
-msgstr "مشخصه"
+msgstr "نشان‌شده"
 
 msgid "Mark"
-msgstr "مارک"
+msgstr "نشانه‌گذاری"
 
 msgid "Bookmark removed"
 msgstr "چوب الف حذف شد"
@@ -575,7 +585,7 @@ msgid "Page %d of %d"
 msgstr "صفحهٔ %d از %d"
 
 msgid "Day %d  ·  reading %d of %d"
-msgstr ""
+msgstr "روز %d  ·  خواندن %d از %d"
 
 msgid "%s  ·  chapter %s of %s"
 msgstr "%s  ·  فصل %s از %s"
@@ -599,10 +609,10 @@ msgid "Dark"
 msgstr "تیره"
 
 msgid "Underline"
-msgstr "خط زیر"
+msgstr "زیرخط"
 
 msgid "Dashed"
-msgstr "از بین رفت"
+msgstr "خط‌چین"
 
 msgid "Highlight: change or remove"
 msgstr "روشن کردن: تغییر یا حذف"
@@ -698,7 +708,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "در ترجمه‌هایی که آنها را دارند (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "نشان دهید که کدام کلمات دارای استرنج هستند"
+msgstr "نمایش واژه‌هایی که شمارهٔ Strong دارند"
 
 msgid "A thin line under them"
 msgstr "یک خط نازک زیر آن ها"
@@ -707,10 +717,10 @@ msgid "Parallel translation"
 msgstr "ترجمه موازی"
 
 msgid "  ·  on"
-msgstr "  ·  بله"
+msgstr "  ·  روشن"
 
 msgid "  ·  off"
-msgstr "  ·  افسر"
+msgstr "  ·  خاموش"
 
 msgid "None"
 msgstr "هیچ‌کدام"
@@ -734,7 +744,7 @@ msgid "Not a reference I know"
 msgstr "من هیچ مرجعی نمیشناسم"
 
 msgid "Parallel: off"
-msgstr "موازی: off"
+msgstr "موازی: خاموش"
 
 msgid "Parallel: on"
 msgstr "موازی: روشن"
@@ -778,8 +788,10 @@ msgstr "حکمت و شعر"
 msgid "The prophets"
 msgstr "پیامبران"
 
-msgid "%d verse%s in %s"
-msgstr ""
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d آیه در %s"
+msgstr[1] "%d آیه در %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  برای همه دوباره ضربه بزنید"
@@ -800,13 +812,13 @@ msgid "All the words"
 msgstr "همه کلمات"
 
 msgid "The phrase"
-msgstr "عبارت"
+msgstr "خود عبارت"
 
 msgid "Any word"
-msgstr "هر کلمه اي"
+msgstr "هر یک از واژه‌ها"
 
 msgid "Match"
-msgstr "ميخ"
+msgstr "تطبیق"
 
 msgid "Whole words"
 msgstr "کلمات کامل"
@@ -821,7 +833,7 @@ msgid "Other…"
 msgstr "دیگر…"
 
 msgid "In"
-msgstr "ان"
+msgstr "جستجو در"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "سعی کنید: «همدیگر را دوست بدارید»، «ایمان امید خیرخواهی»، «G26» (agapē)، «H7225»"
@@ -850,8 +862,8 @@ msgstr "باز کردن"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s پیدا شد"
 
-msgid "No cross references for this verse%s"
-msgstr "هیچ مراجع متقابلی برای این آیه%s وجود ندارد"
+msgid "No cross references for this verse"
+msgstr "این آیه ارجاع متقابلی ندارد"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (با آرای کافی؛ تنظیمات را ببینید)."
@@ -887,7 +899,7 @@ msgid "In the King James Version"
 msgstr "در نسخه پادشاه جیمز"
 
 msgid "Origin"
-msgstr "منشأ"
+msgstr "ریشه"
 
 msgid "Every verse with %s"
 msgstr "هر آیه با %s"

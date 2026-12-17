@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%2$d件中%1$d件目です"
 
 msgid "One moment"
-msgstr "ちょっと待って"
+msgstr "お待ちください"
 
 msgid "Page or file %d of %d"
 msgstr "ページまたはファイル%d / %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%sは現在灰色 (%s) です。"
 
 msgid "file is"
-msgstr "ファイルは"
+msgstr "ファイル"
 
 msgid "files are"
-msgstr "ファイルは"
+msgstr "ファイル"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s が %s に変更されました: %s%% 減少。"
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s は既にグレーです。"
 
 msgid "file was"
-msgstr "ファイルは"
+msgstr "ファイル"
 
 msgid "files were"
-msgstr "ファイルは"
+msgstr "ファイル"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%sはそのまま残されています（書き込めないフォーマット、あるいは損傷している）。"
 
 msgid "picture was"
-msgstr "写真は"
+msgstr "画像"
 
 msgid "pictures were"
-msgstr "写真は"
+msgstr "画像"
 
 msgid "Stopped: the rest was not changed."
 msgstr "停止:残りは変更されなかった。"
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "ライブラリにはまだEPUB、CBZ、CBRファイルがありません。 （PDFやMOBIの本は変更できません"
 
 msgid "Nothing matches."
-msgstr "何も一致しない。"
+msgstr "一致するものがありません。"
 
 msgid "High"
-msgstr "ハイ"
+msgstr "高"
 
 msgid "Largest files"
 msgstr "最大のファイル"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "写真を灰色にする？"
 
 msgid "Grey already"
-msgstr "もうグレーだよ"
+msgstr "すでにグレー"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%sには色がありません。 何もしないで."

@@ -304,29 +304,40 @@ end
 
 local function account()
   local id = A.state.client or ""
+  local function address() return "https://anilist.co/api/v2/oauth/authorize?client_id=" .. (id ~= "" and id or "ID") .. "&response_type=token" end
+  local function copy(text, what)
+    gx.clipboard.set(text)
+    ui.toast(trf("%s is copied. With KDE Connect it is on your phone or computer too.", what), 4000)
+  end
+  local DEV = "https://anilist.co/settings/developer"
   local blocks = {
     { text = tr("Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."), font = ui.font(28), after = 22 },
     { text = tr("1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."), font = ui.font(28), after = 16 },
     { text = tr("2.  On the phone or computer open:"), font = ui.font(28), after = 8 },
-    { text = "https://anilist.co/api/v2/oauth/authorize?client_id=" .. (id ~= "" and id or "ID") .. "&response_type=token", font = ui.font(26, true), after = 16 },
+    { runs = { { text = address(), font = ui.font(26, true), link = "sign-in" } }, after = 16 },
     { text = tr("3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."), font = ui.font(28), after = 22 },
     { text = tr("The token is kept on this reader only and is good for a year."), font = ui.font(24), gray = ui.DARK },
   }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   scr:add(ui.Header{ title = tr("Account"), subtitle = A.user() and (A.signed_in() and trf("Signed in as %s", A.user().name) or trf("Looking at the public lists of %s", A.user().name)) or nil })
-  scr:add(flow.View{ x = 0, y = 112, w = W, h = 820, blocks = blocks })
+  scr:add(flow.View{ x = 0, y = 112, w = W, h = 820, blocks = blocks, on_link = function() copy(address(), tr("The sign-in address")) end })
   local function b(i, label, fn, style)
     local x = scr:add(ui.Button{ x = M + ((i - 1) % 2) * ((W - 2 * M + 16) // 2), y = 950 + ((i - 1) // 2) * 104, w = (W - 2 * M - 16) // 2, h = 88, label = label, style = style or "outline", font = ui.font(26, true) })
     x.on_tap = fn
   end
   b(1, tr("Type the client ID"), function() ui.ask_text{ title = tr("Client ID"), text = id, done_label = tr("Save"), on_done = function(t) A.state.client = t:match("%d+"); A.save(); ui.pop_screen(); account() end } end)
-  b(2, tr("Paste the token"), function() ui.clipboard_picker{ title = tr("Which one is the token?"), on_pick = function(t) take_token(t) end } end, "filled")
-  b(3, tr("Token from a file"), function() gx.files.pick{ title = tr("The file with the token"), types = "text" } end)
-  b(4, tr("Only a user name"), function() ui.ask_text{ title = tr("AniList user name"), done_label = tr("Show"), allow_empty = false, on_done = function(t)
+  b(2, tr("Copy the sign-in address"), function()
+    if id ~= "" then copy(address(), tr("The sign-in address")) return end
+    ui.dialog{ title = tr("The client ID comes first"), text = tr("The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."),
+      buttons = { { label = tr("Cancel") }, { label = tr("Copy that page's address"), on_tap = function() copy(DEV, tr("The address")) end } } }
+  end)
+  b(3, tr("Paste the token"), function() ui.clipboard_picker{ title = tr("Which one is the token?"), on_pick = function(t) take_token(t) end } end, "filled")
+  b(4, tr("Token from a file"), function() gx.files.pick{ title = tr("The file with the token"), types = "text" } end)
+  b(5, tr("Only a user name"), function() ui.ask_text{ title = tr("AniList user name"), done_label = tr("Show"), allow_empty = false, on_done = function(t)
     A.use_name(t, function(u, err)
       if not u then ui.toast(trf("Not found: %s", err or "?"), 3000) return end
       A.load_lists(function() while ui.screen_depth() > 0 do ui.pop_screen() end home.rebuild(); home:redraw("text") end) end) end } end)
-  if A.user() then b(5, tr("Sign out"), function() ui.confirm{ title = tr("Sign out?"), text = tr("The token and the lists are deleted from the reader; AniList keeps everything."), ok = tr("Sign out"), on_ok = function() A.sign_out(); ui.pop_screen(); redraw_home() end } end) end
+  if A.user() then b(6, tr("Sign out"), function() ui.confirm{ title = tr("Sign out?"), text = tr("The token and the lists are deleted from the reader; AniList keeps everything."), ok = tr("Sign out"), on_ok = function() A.sign_out(); ui.pop_screen(); redraw_home() end } end) end
   ui.push_screen(scr)
 end
 

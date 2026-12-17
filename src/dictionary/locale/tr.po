@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Ayrıca:"
 
 msgid "Did you mean?"
-msgstr "Yani?"
+msgstr "Bunu mu demek istediniz?"
 
 msgid "Starts like it"
-msgstr "İşte böyle başlar"
+msgstr "Aynı başlıyor"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” %s'de yok"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: hiçbiri aktif değil."
 
 msgid "your dictionaries"
-msgstr "sözlüklerinizi"
+msgstr "sözlükleriniz"
 
 msgid "Added to favourites"
 msgstr "Favorilere eklendi"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Flashcard ilerlemesini geri yükle"
 
 msgid "Card reset"
-msgstr "Kart yeniden başlatıldı"
+msgstr "Kart sıfırlandı"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” “%s” nin bir şeklidir"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "son"
 
 msgid "did you mean?"
-msgstr "yani?"
+msgstr "bunu mu demek istediniz?"
 
 msgid "No matches"
-msgstr "Oyuncak yok"
+msgstr "Sonuç yok"
 
 msgid "Look up"
 msgstr "Sözlükte ara"
 
 msgid "box %s"
-msgstr "%s kutusu"
+msgstr "kutu %s"
 
 msgid "Remove from favourites"
 msgstr "Favorilerden kaldır"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "%s'de"
 
 msgid "Recent searches"
-msgstr "Son aramalarınız"
+msgstr "Son aramalar"
 
 msgid "Favourites"
 msgstr "Favoriler"
@@ -101,11 +101,11 @@ msgstr "Okurken baktığınız kelimeler listesi temizlenir."
 msgid "Flashcards"
 msgstr "Flashcards"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Kartlarınız en sevdiğiniz kelimeler%s. Tanımına bir yıldız ekleyerek kelimeyi ekleyebilirsiniz."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Kartlarınız, sık kullandığınız sözcükler ve okurken baktığınız sözcüklerdir. Eklemek için bir sözcüğün tanımında yıldıza dokunun."
 
-msgid " and the words you looked up while reading"
-msgstr " okurken aradığınız kelimeler"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Kartlarınız, sık kullandığınız sözcüklerdir. Eklemek için bir sözcüğün tanımında yıldıza dokunun."
 
 msgid "OK"
 msgstr "Tamam"
@@ -113,23 +113,19 @@ msgstr "Tamam"
 msgid "All done"
 msgstr "Tamam"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Bugün tekrar edilecek kart yok (destenizde %s)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Bir sonrakiler %s gün%s'de geri gelir."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Sonrakiler %s gün sonra gelir."
+msgstr[1] "Sonrakiler %s gün sonra gelir."
 
 msgid "Review all anyway"
-msgstr "Yine de hepsini gözden geçir"
+msgstr "Yine de tümünü tekrarla"
 
 msgid "Done for today"
-msgstr "Bugün için bitti"
+msgstr "Bugünlük bitti"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d hatırladı, %d tekrar uygulamak için"
@@ -156,7 +152,7 @@ msgid "Show the meaning"
 msgstr "Anlamı göster"
 
 msgid "Again"
-msgstr "Tekrar"
+msgstr "Yeniden"
 
 msgid "I knew it"
 msgstr "Biliyordum"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  dahil"
 
 msgid "Move up"
-msgstr "Yukarıya çık"
+msgstr "Yukarı taşı"
 
 msgid "About this dictionary"
 msgstr "Bu sözlük hakkında"
@@ -227,10 +223,12 @@ msgstr ""
 "Bir sözlüğü açmak veya kapatmak için ona dokunun; yukarı taşımak için onu tutunuz (sonuçlar bu sırada gösterilir). Lectern de aynı sözlükleri kullanır."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Yeniden tara"
 
-msgid "%s dictionar%s found"
-msgstr "%s sözlük%s bulundu"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s sözlük bulundu"
+msgstr[1] "%s sözlük bulundu"
 
 msgid "Small"
 msgstr "Küçük"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "Sıfırla"
 
 msgid "Flashcards reset"
-msgstr "Kartlar yeniden başlatıldı"
+msgstr "Kartlar sıfırlandı"
 
 msgid "Settings"
 msgstr "Ayarlar"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "Bugün incelemeniz gereken %s"
 
 msgid "Nothing to review"
-msgstr "İnceleyeceğim bir şey yok"
+msgstr "Tekrarlanacak bir şey yok"
 
 msgid "Browse A–Z"
 msgstr "A–Z"

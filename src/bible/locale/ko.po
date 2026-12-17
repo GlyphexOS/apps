@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "초기 기독교 서적"
 
 msgid "Early Christian"
-msgstr "초기 기독교인"
+msgstr "초기 기독교"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "바나바, 헤르마의 목자, 니고데모의 복음…"
@@ -150,13 +150,20 @@ msgid "Get a Bible"
 msgstr "성경을 가져와요"
 
 msgid "Public domain translations from eBible.org"
-msgstr "eBible"
+msgstr "eBible.org의 퍼블릭 도메인 번역본"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "eBible.org에는 %s 공개 도메인 번역이 없습니다. 다음은 영어 번역입니다"
 
 msgid "Language"
 msgstr "언어"
 
 msgid "All languages"
 msgstr "모든 언어"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "번역 %d개"
 
 msgid "Already installed"
 msgstr "이미 설치되었습니다"
@@ -197,10 +204,10 @@ msgid "%s public-domain translations"
 msgstr "%s 공공 도메인 번역"
 
 msgid "Cross references"
-msgstr "상호 참조"
+msgstr "관련 구절"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "설치됨  ·  openbible"
+msgstr "설치됨  ·  openbible.info, CC BY (Treasury of Scripture Knowledge 기반)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "약 340,000개의 구절 사이의 링크가 있으며, 투표에 따라 정렬되어 있습니다. 2 MB."
@@ -209,7 +216,7 @@ msgid "Installed"
 msgstr "설치됨"
 
 msgid "Cross references (openbible.info)"
-msgstr "교차 참조 (openbible"
+msgstr "관련 구절(openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s 상호 참조"
@@ -278,7 +285,7 @@ msgid "Main books"
 msgstr "메인 도서"
 
 msgid "Own section"
-msgstr "자체 섹션"
+msgstr "별도 구역"
 
 msgid "Book by book"
 msgstr "책 하나하나를"
@@ -296,7 +303,7 @@ msgid "You decide what counts as the Bible"
 msgstr "무엇이 성경인지는 당신이 결정하세요"
 
 msgid "  ·  reading"
-msgstr "  ·  읽기"
+msgstr "  ·  읽는 중"
 
 msgid "Remove %s"
 msgstr "%s를 제거합니다"
@@ -343,20 +350,20 @@ msgstr "읽으려면 탭하십시오"
 msgid "Finished: all %s days"
 msgstr "완료됨: %s 일 전부"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr ""
+msgid "Day %d of %d  ·  %d%%"
+msgstr "%d일째 / %d일  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  %s 일 남았습니다"
 
 msgid "  ·  ahead"
-msgstr "  ·  앞으로"
+msgstr "  ·  앞서 있음"
 
 msgid "  ·  on track"
 msgstr "  ·  트랙에"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "%s일째"
 
 msgid "  (today)"
 msgstr "  (오늘)"
@@ -416,7 +423,7 @@ msgid "Bible notes (GlyphexOS)"
 msgstr "성경 노트 (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "저장된 곳은 Documents/Bible notes"
+msgstr "Documents/Bible notes.txt에 저장했습니다"
 
 msgid "Text"
 msgstr "텍스트"
@@ -425,7 +432,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "크기, 간격, 글꼴, 레이아웃, 이탈리스크, 평행"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "외경, 에녹서, 몰몬경…: 성경의 일부, 그들만의 부분 또는 숨겨진 부분"
+msgstr "외경, 에녹서, 몰몬경…: 성경의 일부, 별도 구역 또는 숨김"
 
 msgid "Cross references to show"
 msgstr "보여줄 상호 참조"
@@ -452,7 +459,7 @@ msgid "Clear the reading history"
 msgstr "읽기 기록을 지우세요"
 
 msgid "Cleared"
-msgstr "청소가 끝났어요"
+msgstr "지웠습니다"
 
 msgid "About"
 msgstr "정보"
@@ -491,16 +498,17 @@ msgid "Welcome. Download a Bible to begin: over 100 public-domain translations i
 msgstr "환영합니다. 시작하기 위해 성경을 다운로드하세요: 킹제임스번역(Strong의 번호도 포함), 세계영어성경, 미국표준번역, 루터1912, 중국연합번역, 레이나발레라 등 여러 언어로 된 100개 이상의 공공 도메인 번역본을 다운로드할 수 있습니다."
 
 msgid "CONTINUE READING"
-msgstr "계속 읽어보세요"
+msgstr "이어서 읽기"
 
 msgid "VERSE OF THE DAY"
 msgstr "오늘의 말씀"
 
 msgid "%s  ·  DAY %s OF %s"
-msgstr ""
+msgstr "%s  ·  %s일째 / %s일"
 
-msgid "%s day%s to catch up"
-msgstr "%s일%s이 남았습니다"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "밀린 분량 %s일"
 
 msgid "Books"
 msgstr "책"
@@ -557,10 +565,10 @@ msgid "Back"
 msgstr "뒤로"
 
 msgid "Marked"
-msgstr "표시되어 있습니다"
+msgstr "표시됨"
 
 msgid "Mark"
-msgstr "마크"
+msgstr "책갈피"
 
 msgid "Bookmark removed"
 msgstr "북마크가 제거되었습니다"
@@ -575,10 +583,10 @@ msgid "Page %d of %d"
 msgstr "%d / %d쪽"
 
 msgid "Day %d  ·  reading %d of %d"
-msgstr ""
+msgstr "%d일째  ·  읽기 %d / %d"
 
 msgid "%s  ·  chapter %s of %s"
-msgstr ""
+msgstr "%s  ·  %s장 / %s장"
 
 msgid "‹ Previous chapter"
 msgstr "‹ 이전 장"
@@ -602,7 +610,7 @@ msgid "Underline"
 msgstr "밑줄"
 
 msgid "Dashed"
-msgstr "떨어졌다"
+msgstr "점선"
 
 msgid "Highlight: change or remove"
 msgstr "하이라이트: 변경 또는 제거"
@@ -698,7 +706,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "그것들을 가진 번역본 (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "어떤 단어가 Strong's를 가지고 있는지 보여주세요"
+msgstr "스트롱 번호가 있는 단어 표시"
 
 msgid "A thin line under them"
 msgstr "밑에 얇은 선이 있다"
@@ -707,10 +715,10 @@ msgid "Parallel translation"
 msgstr "병행 통역"
 
 msgid "  ·  on"
-msgstr "  ·  켜짐"
+msgstr "  ·  켬"
 
 msgid "  ·  off"
-msgstr "  ·  직장에서"
+msgstr "  ·  끔"
 
 msgid "None"
 msgstr "없음"
@@ -734,10 +742,10 @@ msgid "Not a reference I know"
 msgstr "제가 아는 참고 자료는 없습니다"
 
 msgid "Parallel: off"
-msgstr "병렬: 꺼짐"
+msgstr "나란히: 끔"
 
 msgid "Parallel: on"
-msgstr "병렬: 켜짐"
+msgstr "나란히: 켬"
 
 msgid "Choose a parallel translation in Text"
 msgstr "텍스트에서 평행 번역을 선택합니다"
@@ -778,8 +786,9 @@ msgstr "지혜와 시"
 msgid "The prophets"
 msgstr "선지자들"
 
-msgid "%d verse%s in %s"
-msgstr "%3$s의 %1$d절%2$s입니다"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d절, %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  모든 다시 누르십시오"
@@ -800,13 +809,13 @@ msgid "All the words"
 msgstr "모든 단어들을 읽어보세요"
 
 msgid "The phrase"
-msgstr "그 문구"
+msgstr "정확한 구절"
 
 msgid "Any word"
-msgstr "뭐든지요"
+msgstr "아무 단어나"
 
 msgid "Match"
-msgstr "맞아요"
+msgstr "일치 방식"
 
 msgid "Whole words"
 msgstr "전체 단어"
@@ -821,7 +830,7 @@ msgid "Other…"
 msgstr "기타…"
 
 msgid "In"
-msgstr "인"
+msgstr "검색 범위"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "“서로 사랑하라”, “믿음 희망 사랑”, “G26” (agapē), “H7225”를 시도해 보세요"
@@ -850,8 +859,8 @@ msgstr "열기"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  %s 찾음"
 
-msgid "No cross references for this verse%s"
-msgstr "이 절%s에 대한 상호 참조가 없습니다"
+msgid "No cross references for this verse"
+msgstr "이 절에는 참조 구절이 없습니다"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (충분한 투표를 받았을 경우; 설정 참조)."
@@ -887,7 +896,7 @@ msgid "In the King James Version"
 msgstr "킹제임스번역에서"
 
 msgid "Origin"
-msgstr "기원"
+msgstr "어원"
 
 msgid "Every verse with %s"
 msgstr "모든 구절은 %s로 시작한다"

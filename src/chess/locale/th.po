@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "ชิกเมท: คอมพิวเตอร์ชนะ"
 
 msgid "Draw: stalemate"
-msgstr "เสมอ: ยังติดขัดอยู่"
+msgstr "เสมอ: อับ"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "เสมอ: 50 การย้ายโดยไม่มีการจับหรือย้ายโขดหิน"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "กำลังคิด…"
 
 msgid "%s to move%s"
-msgstr "%s ที่จะย้าย%s"
+msgstr "ตาของ%s%s"
 
 msgid " · check!"
-msgstr " เช็ค!"
+msgstr " · รุก!"
 
-msgid "Your move%s"
-msgstr "ตอนนี้คุณได้ย้ายไปที่%s แล้ว"
+msgid "Your move"
+msgstr "นายไปเถอะ"
 
 msgid " · you are in check!"
 msgstr " · นายชนะแล้ว!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "ยังไม่มีการย้าย ยังไม่มีใครย้าย"
 
 msgid "Queen"
-msgstr "ราชินี"
+msgstr "ควีน"
 
 msgid "Rook"
-msgstr "ระเบิด"
+msgstr "เรือ"
 
 msgid "Bishop"
-msgstr "บิชอป ท่านบิชอป"
+msgstr "บิชอป"
 
 msgid "Knight"
-msgstr "อัศวิน พระอัศวิน"
+msgstr "ม้า"
 
 msgid "Promote to"
-msgstr "เลื่อนตำแหน่งไป"
+msgstr "เลื่อนขั้นเป็น"
 
 msgid "Game over"
 msgstr "เกมจบ หมดเวลาแล้ว"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "ก้าวไปข้างหน้ามันอาจดูเหมือน"
 
 msgid "%s plies"
-msgstr "%s ชั้น"
+msgstr "%s ครึ่งตา"
 
 msgid "Thinking time"
-msgstr "คิดให้ดีๆนะคะ เวลาคิด"
+msgstr "เวลาคิด"
 
 msgid "the most it thinks per move"
 msgstr "มากที่สุดที่มันคิดว่าต้องทำในแต่ละการเคลื่อนไหว"
@@ -126,37 +126,37 @@ msgid "chance of a random move"
 msgstr "โอกาสในการสุ่มย้าย"
 
 msgid "Draws"
-msgstr "เสมอกัน แพ้กัน"
+msgstr "เสมอ"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "ใต้0มันจะชอบเอาชนะ แต่เหนือ0มันก็ยังเล่นต่อไป"
 
 msgid "avoids (%s)"
-msgstr "หลีกเลี่ยง (%s)"
+msgstr "เลี่ยง (%s)"
 
 msgid "accepts (%s)"
-msgstr "ยอมรับ (%s) ครับ"
+msgstr "ยอมรับ (%s)"
 
 msgid "Piece activity"
-msgstr "กิจกรรมชิ้นงาน"
+msgstr "ความคล่องตัวของหมาก"
 
 msgid "how much it values active pieces"
 msgstr "มันให้ค่ากับชิ้นส่วนที่อยู่บนโต๊ะเท่าไหร่"
 
 msgid "King safety"
-msgstr "ความปลอดภัยของกษัตริย์"
+msgstr "ความปลอดภัยของคิง"
 
 msgid "how much it shelters its king"
 msgstr "มันปกป้องกษัตริย์ของมันได้มากแค่ไหน"
 
 msgid "Pawn structure"
-msgstr "โครงสร้างของลูกเต๋า"
+msgstr "โครงสร้างเบี้ย"
 
 msgid "passed, isolated pawns"
-msgstr "ผ่านไป, โจมตีโดดเดี่ยว"
+msgstr "เบี้ยผ่านและเบี้ยเดี่ยว"
 
 msgid "Positional weight"
-msgstr "น้ำหนักตำแหน่ง นั่นคือน้ำหนักที่เราตั้งไว้"
+msgstr "น้ำหนักของตำแหน่ง"
 
 msgid "position against material"
 msgstr "สถานที่ต่อวัสดุ"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "รีเซ็ต"
 
 msgid "Opening book"
-msgstr "เปิดหนังสือ หนังสือเปิด"
+msgstr "ตำราเปิดหมาก"
 
 msgid "known first moves, for variety"
 msgstr "เคลื่อนไหวแรกที่รู้จักกันดี เพื่อความหลากหลาย"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "คำใบ้"
 
 msgid "Flip"
-msgstr "พลิก พลิกกลับ"
+msgstr "กลับกระดาน"
 
 msgid "More"
 msgstr "เพิ่มเติม"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · นักเล่นสองคน ผู้เล่นสองคน"
 
 msgid "Resign"
-msgstr "ลาออก ลาออกซะ"
+msgstr "ยอมแพ้"
 
 msgid "You resigned"
-msgstr "คุณลาออกแล้ว ลาออกแล้ว"
+msgstr "คุณยอมแพ้"
 
 msgid "Hide coordinates"
 msgstr "ซ่อนพิกัด ปิดปฏิทิน"

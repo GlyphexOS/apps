@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "שח-מט: המחשב מנצח"
 
 msgid "Draw: stalemate"
-msgstr "תיקו: מצב של חסימה"
+msgstr "תיקו: פט"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "תיקו: 50 מסעים ללא כיבוש או מסע רגלי"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "חושב…"
 
 msgid "%s to move%s"
-msgstr "%s להזיז%s"
+msgstr "התור: %s%s"
 
 msgid " · check!"
-msgstr " · וודאו!"
+msgstr " · שח!"
 
-msgid "Your move%s"
-msgstr "המסע שלך%s"
+msgid "Your move"
+msgstr "המסע שלך"
 
 msgid " · you are in check!"
 msgstr " · אתה בשקט!"
@@ -75,13 +75,13 @@ msgid "Rook"
 msgstr "צריח"
 
 msgid "Bishop"
-msgstr "בישוף"
+msgstr "רץ"
 
 msgid "Knight"
-msgstr "אביר"
+msgstr "פרש"
 
 msgid "Promote to"
-msgstr "קידם את זה"
+msgstr "הכתרה ל"
 
 msgid "Game over"
 msgstr "המשחק נגמר"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "עולה קדימה"
 
 msgid "%s plies"
-msgstr "%s שכבות"
+msgstr "%s חצאי מסעים"
 
 msgid "Thinking time"
-msgstr "זמן לחשוב"
+msgstr "זמן חשיבה"
 
 msgid "the most it thinks per move"
 msgstr "היותר שהוא חושב על כל מסע"
@@ -138,7 +138,7 @@ msgid "accepts (%s)"
 msgstr "מקבל (%s)"
 
 msgid "Piece activity"
-msgstr "פעילות של חפצים"
+msgstr "פעילות הכלים"
 
 msgid "how much it values active pieces"
 msgstr "כמה הוא מעריך חתיכות פעילים"
@@ -150,13 +150,13 @@ msgid "how much it shelters its king"
 msgstr "כמה היא מחזיקה את מלך שלה"
 
 msgid "Pawn structure"
-msgstr "מבנה של רגלי רגלים"
+msgstr "מבנה הרגלים"
 
 msgid "passed, isolated pawns"
-msgstr "רגילים מבודדים, עבר"
+msgstr "רגלים חופשיים ומבודדים"
 
 msgid "Positional weight"
-msgstr "משקל תפיסתי"
+msgstr "משקל העמדה"
 
 msgid "position against material"
 msgstr "עמדתי כנגד החומר"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "איפוס"
 
 msgid "Opening book"
-msgstr "ספר פתיחה"
+msgstr "ספר פתיחות"
 
 msgid "known first moves, for variety"
 msgstr "ידוע מהלכים ראשונים, למגוון"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "רמז"
 
 msgid "Flip"
-msgstr "הפוך"
+msgstr "היפוך הלוח"
 
 msgid "More"
 msgstr "עוד"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · שני שחקנים"
 
 msgid "Resign"
-msgstr "התפטר"
+msgstr "כניעה"
 
 msgid "You resigned"
-msgstr "התפטרת"
+msgstr "נכנעת"
 
 msgid "Hide coordinates"
 msgstr "להסתיר קואורדינטות"

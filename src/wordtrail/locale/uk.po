@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "Папір"
 
 msgid "Pebbles"
-msgstr "Глибокий"
+msgstr "Галька"
 
 msgid "Ink"
 msgstr "Чорнил"
@@ -18,7 +18,7 @@ msgid "Typewriter"
 msgstr "Пишуча машинка"
 
 msgid "Stamps"
-msgstr "Марки"
+msgstr "Штампи"
 
 msgid "Plain"
 msgstr "Простий"
@@ -27,7 +27,7 @@ msgid "Disc"
 msgstr "Диск"
 
 msgid "Night"
-msgstr "Ноч"
+msgstr "Ніч"
 
 msgid "Flower"
 msgstr "Квітка"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "Головоломка дня"
 
 msgid "At ease"
-msgstr "Спокійно"
+msgstr "Без поспіху"
 
 msgid "free"
 msgstr "безкоштовно"
@@ -108,7 +108,7 @@ msgid "Back"
 msgstr "Назад"
 
 msgid "Another one"
-msgstr "Ще один"
+msgstr "Ще одне"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -123,7 +123,7 @@ msgid "Done"
 msgstr "Готово"
 
 msgid "Well done"
-msgstr "Молодець"
+msgstr "Чудова робота"
 
 msgid "Perfect"
 msgstr "Чудово"
@@ -135,13 +135,13 @@ msgid "%d in a row"
 msgstr "%d в рядку"
 
 msgid "Already there"
-msgstr "Вже там"
+msgstr "Уже знайдено"
 
 msgid "Already in the jar"
 msgstr "Вже в банку"
 
 msgid "Bonus word!"
-msgstr "Додаткове слово!"
+msgstr "Бонусне слово!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Склянка повна: 10 монет"
@@ -153,13 +153,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "Це коштує %d монет. Бонусні слова заповнюють банку."
 
 msgid "Mix"
-msgstr "Мікс"
+msgstr "Перемішати"
 
 msgid "Letter"
-msgstr "Лист"
+msgstr "Літера"
 
 msgid "Letter · 10"
-msgstr "Лист · 10"
+msgstr "Літера · 10"
 
 msgid "Word"
 msgstr "Слово"
@@ -171,7 +171,7 @@ msgid "Jar %d / 5"
 msgstr "Ящик %d / 5"
 
 msgid "Bonus words"
-msgstr "Додаткові слова"
+msgstr "Бонусні слова"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Поки що немає: слова, які є справжніми, але не в кросворді."
@@ -183,19 +183,19 @@ msgid "OK"
 msgstr "Гаразд"
 
 msgid "Word Trail"
-msgstr "Слід слів"
+msgstr "Словесна стежка"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Накресліть лінію через літери, щоб утворити слово. Ви також можете натиснути їх по одному; натисніть останній двічі, щоб закінчити."
 
 msgid "Tiles"
-msgstr "Плитки"
+msgstr "Фішки"
 
 msgid "Ring"
 msgstr "Кільце"
 
 msgid "Backdrop"
-msgstr "Фон"
+msgstr "Тло"
 
 msgid "Opens with %d star"
 msgid_plural "Opens with %d stars"
@@ -204,7 +204,7 @@ msgstr[1] "Відкривається з %d-ма зірками"
 msgstr[2] "Відкривається з %d-ма зірками"
 
 msgid "Looks"
-msgstr "Погляд"
+msgstr "Оформлення"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -213,13 +213,13 @@ msgstr[1] "У вас є %d зірки"
 msgstr[2] "У вас %d зірок"
 
 msgid "Letters"
-msgstr "Листи"
+msgstr "Літери"
 
 msgid "Words"
 msgstr "Слова"
 
 msgid "Kind of words"
-msgstr "Які слова"
+msgstr "Вид слів"
 
 msgid "Everyday words"
 msgstr "Повсякденні слова"
@@ -262,7 +262,7 @@ msgstr "Вставити слова"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d лист"
+msgstr[0] "%d літера"
 msgstr[1] "%d літери"
 msgstr[2] "%d літер"
 
@@ -274,9 +274,9 @@ msgstr[2] "%d слів"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Готово. %d день поспіль"
+msgstr[1] "Готово. %d дні поспіль"
+msgstr[2] "Готово. %d днів поспіль"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

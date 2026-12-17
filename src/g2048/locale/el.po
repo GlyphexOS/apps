@@ -5,8 +5,14 @@ msgstr ""
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "ΣΚΟΡ"
+
+msgid "BEST"
+msgstr "ΡΕΚΟΡ"
+
 msgid "%s x %s · swipe to move"
-msgstr ""
+msgstr "%s x %s · σύρετε για μετακίνηση"
 
 msgid "You made the 2048 tile. Keep going for a higher score?"
 msgstr "Έφτιαξες το πλακίδιο 2048. Συνεχίστε για ένα υψηλότερο σκορ;?"
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Νέο παιχνίδι"
 
 msgid "Keep going"
-msgstr "Συνέχισε"
+msgstr "Συνέχεια"
 
 msgid "No more moves"
 msgstr "Δεν υπάρχουν άλλες κινήσεις"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Σκορ %s"
 
 msgid " · a new best"
 msgstr " · ένα νέο ρεκόρ"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "Μόνο η τελευταία κίνηση μπορεί να αναιρεθεί και"
 
 msgid "Board size"
-msgstr "Μέγεθος σανίδας"
+msgstr "Μέγεθος ταμπλό"
 
 msgid "The classic game"
 msgstr "Το κλασικό παιχνίδι"

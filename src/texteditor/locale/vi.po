@@ -14,8 +14,8 @@ msgstr "Đã lưu"
 msgid "New text"
 msgstr "Văn bản mới"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Dòng %d–%d trên %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Chèn một dòng dưới đây"
 
 msgid "Duplicate line"
-msgstr "Đường chéo"
+msgstr "Nhân đôi dòng"
 
 msgid "Delete line"
 msgstr "Xoá dòng"
@@ -60,7 +60,7 @@ msgid "Continued from the top"
 msgstr "Tiếp tục từ trên xuống dưới"
 
 msgid "“%s” not found"
-msgstr "Không tìm thấy “%s"
+msgstr "Không tìm thấy “%s”"
 
 msgid "Find"
 msgstr "Tìm"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Lưu thay đổi vào %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "Nếu không."
+msgstr "Nếu không, thay đổi của bạn sẽ mất."
 
 msgid "Don't save"
-msgstr "Đừng tiết kiệm"
+msgstr "Không lưu"
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Đi"
 
 msgid "Find next"
-msgstr "Tìm tiếp theo"
+msgstr "Tìm tiếp"
 
 msgid "Don't wrap long lines"
 msgstr "Đừng bao quanh các dòng dài"
 
 msgid "Wrap long lines"
-msgstr "Bọc vòng sợi dài"
+msgstr "Ngắt dòng dài"
 
 msgid "Proportional font"
 msgstr "Phông chữ tỷ lệ"

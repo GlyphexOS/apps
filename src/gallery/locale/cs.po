@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "Zoom 4×"
 
 msgid "Fit"
-msgstr "Fit"
+msgstr "Přizpůsobit"
 
 msgid "Rotate"
-msgstr "Otočte"
+msgstr "Otočit"
 
 msgid "Details"
 msgstr "Podrobnosti"
@@ -64,8 +64,11 @@ msgstr "Snímek je odstraněn z SD karty a nahraje se do paměti telefonu."
 msgid "Could not delete"
 msgstr "Nelze odstranit"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s obrázek"
+msgstr[1] "%s obrázky"
+msgstr[2] "%s obrázků"
 
 msgid "All pictures"
 msgstr "Všechny obrázky"
@@ -75,6 +78,3 @@ msgstr "Galerie"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Zatím žádné obrázky. Umístěte obrázky do složky Obrázky (pomocí počítače, FTP nebo stahování v prohlížeči) a objeví se zde."
-
-msgid "%s picture%s"
-msgstr "%s obrázek%s"

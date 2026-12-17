@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Beginner"
-msgstr "Acemi"
+msgstr "Başlangıç"
 
 msgid "Easy"
 msgstr "Kolay"
@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "Uzman"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "Hamle başına en çok on iki saniye düşünür"
 
 msgid "A draw"
 msgstr "Berabere"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Alanı puanlama: Yaşayan taşlar ve etraflarındaki yerler. Tahtadaki küçük kareler kimin ne aldığını gösterir; diğer renkteki kareli taşlar ölü kabul edilir."
 
 msgid "The computer passes"
-msgstr "Bilgisayar geçer"
+msgstr "Bilgisayar pas geçti"
 
 msgid "The computer gives up."
 msgstr "Bilgisayar pes eder."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Orada oynamak için tekrar dokun"
 
 msgid "Black to play"
-msgstr "Siyah oynar"
+msgstr "Sıra siyahta"
 
 msgid "White to play"
-msgstr "Beyaz oynar"
+msgstr "Sıra beyazda"
 
 msgid "Your turn"
 msgstr "Sıra sende"
 
 msgid "took %d"
-msgstr "%d"
+msgstr "%d esir"
 
 msgid "komi %s"
-msgstr "%s geldi"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: Önce başka bir yerde oyna"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "Bir çeyrek saat"
 
 msgid "Play against"
-msgstr "Karşısında oyna"
+msgstr "Rakip"
 
 msgid "The computer"
 msgstr "Bilgisayar"
@@ -114,7 +114,7 @@ msgid "Strength"
 msgstr "Güç"
 
 msgid "You are"
-msgstr "Sen öylesin"
+msgstr "Siz"
 
 msgid "Black (begins)"
 msgstr "Siyah (başlar)"
@@ -123,7 +123,7 @@ msgid "White"
 msgstr "Beyaz"
 
 msgid "Handicap"
-msgstr "Handikap"
+msgstr "Avans"
 
 msgid "Komi"
 msgstr "Hadi"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Beyaz ikinci oynadığında puan alır"
 
 msgid "Pass"
-msgstr "Geçti"
+msgstr "Pas"
 
 msgid "Pass?"
-msgstr "- Geçtin mi?"
+msgstr "Pas geçilsin mi?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Her ikisi de birbirinin ardından geçerse, oyun biter ve sayılmaya başlanır."
@@ -150,16 +150,16 @@ msgid "Nothing left to gain: pass."
 msgstr "Kazanacak bir şey kalmadı: geç."
 
 msgid "Count"
-msgstr "Kont"
+msgstr "Say"
 
 msgid "Even"
-msgstr "Çift"
+msgstr "Eşit"
 
 msgid "Black leads by %s"
-msgstr ""
+msgstr "Siyah %s önde"
 
 msgid "White leads by %s"
-msgstr ""
+msgstr "Beyaz %s önde"
 
 msgid "Rules"
 msgstr "Kurallar"

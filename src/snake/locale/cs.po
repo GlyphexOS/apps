@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "Uvolněný"
+msgstr "Volné"
 
 msgid "Normal"
 msgstr "Běžné"
@@ -17,14 +17,14 @@ msgstr "Rychle"
 msgid "Score %s"
 msgstr "Skóre %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "Nejlepší %s"
 
 msgid ", walls"
-msgstr ", stěny"
+msgstr ", se stěnami"
 
 msgid ", wraps around"
-msgstr ", obtéká"
+msgstr ", bez stěn"
 
 msgid "Game over · tap to play again"
 msgstr "Hra skončila · klepnutím přehrajete hru znovu"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · stěny"
 
 msgid " · wraps around"
-msgstr " · obtéká"
+msgstr " · bez stěn"
 
 msgid "Walls: on"
-msgstr "Stěny: zap"
+msgstr "Zdi: zap."
 
 msgid "Walls: off (wraps around)"
 msgstr "Stěny: vypnuto (zavírá)"

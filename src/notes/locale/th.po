@@ -59,11 +59,12 @@ msgstr "เครื่องหมาย: %s"
 msgid "Favourite chapter: %s"
 msgstr "บทโปรด: %s"
 
-msgid "%s note%s"
-msgstr "%s ข้อความ%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s นิตยสาร"
 
 msgid "Open book"
-msgstr "เปิดหนังสือ หนังสือเปิด"
+msgstr "เปิดหนังสือ"
 
 msgid "Edit note"
 msgstr "แก้ไขโน้ต แก้ไขข้อความ"
@@ -84,7 +85,7 @@ msgid "Book"
 msgstr "หนังสือ"
 
 msgid "note"
-msgstr "ข้อควรจำ"
+msgstr "บันทึก"
 
 msgid "All"
 msgstr "ทั้งหมด"
@@ -123,7 +124,7 @@ msgid "My notes"
 msgstr "สมุดบันทึกของฉัน"
 
 msgid "Book notes"
-msgstr ""
+msgstr "บันทึกจากหนังสือ"
 
 msgid "(empty)"
 msgstr "(ว่าง)"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%s จุดเด่น"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s นิตยสาร"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s คั่นหน้า"
 
-msgid "%s favourite%s"
-msgstr "%s โปรด%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "รายการโปรด %s"
 
 msgid "Rename"
 msgstr "เปลี่ยนชื่อ"

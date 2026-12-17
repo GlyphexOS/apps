@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "Zoom 4×"
 
 msgid "Fit"
-msgstr "Pasvorm"
+msgstr "Passend"
 
 msgid "Rotate"
-msgstr "Draai"
+msgstr "Draaien"
 
 msgid "Details"
 msgstr "Details"
@@ -64,8 +64,10 @@ msgstr "De foto wordt verwijderd van de SD-kaart en de foto wordt niet meer geto
 msgid "Could not delete"
 msgstr "Kan niet verwijderen"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s afbeelding"
+msgstr[1] "%s afbeeldingen"
 
 msgid "All pictures"
 msgstr "Alle foto's"
@@ -75,6 +77,3 @@ msgstr "Galerij"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Nog geen foto's. Zet afbeeldingen in de map Afbeeldingen (met een computer, FTP of de downloads van de browser) en ze verschijnen hier."
-
-msgid "%s picture%s"
-msgstr "%s afbeelding%s"

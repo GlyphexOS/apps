@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "Hasidut"
 
 msgid "Commentary"
-msgstr ""
+msgstr "Yorumlar"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "Halaha"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "Yahudi düşüncesi"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "Kabala"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "Dualar"
 
 msgid "Midrash"
-msgstr ""
+msgstr "Midraş"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "Mişna"
 
 msgid "Musar"
-msgstr ""
+msgstr "Musar"
 
 msgid "Other"
 msgstr "Diğer"
 
 msgid "Reference"
-msgstr ""
+msgstr "Başvuru kaynakları"
 
 msgid "Responsa"
-msgstr ""
+msgstr "Responsa"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "İkinci Tapınak"
 
 msgid "Talmud"
-msgstr ""
+msgstr "Talmud"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "Tanah"
 
 msgid "Targum"
-msgstr ""
+msgstr "Targum"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "Tosefta"
 
 msgid "saved"
 msgstr "kaydedildi"
@@ -175,7 +175,7 @@ msgid "Bookmarks"
 msgstr "Yer imleri"
 
 msgid "From Sefaria.org"
-msgstr "Sefaria"
+msgstr "Sefaria.org'dan"
 
 msgid "Looking up the commentaries…"
 msgstr "Yorumlara bakıyorum…"
@@ -229,7 +229,7 @@ msgid "Original and translation"
 msgstr "Orijinal ve çeviri"
 
 msgid "Original only"
-msgstr "Sadece orijinal"
+msgstr "Yalnızca özgün metin"
 
 msgid "Translation only"
 msgstr "Sadece çeviri"
@@ -238,10 +238,10 @@ msgid "Vowels and cantillation marks"
 msgstr "Sesler ve kantillasyon işaretleri"
 
 msgid "Vowels"
-msgstr "Sesli harfler"
+msgstr "Ünlü işaretleri"
 
 msgid "Letters only"
-msgstr "Sadece mektuplar"
+msgstr "Yalnızca harfler"
 
 msgid "Show"
 msgstr "Göster"
@@ -250,7 +250,7 @@ msgid "Text size"
 msgstr "Metin boyutu"
 
 msgid "Hebrew points"
-msgstr "İbranice noktalar"
+msgstr "İbranice ünlü işaretleri"
 
 msgid "Translation language"
 msgstr "Çeviri dili"
@@ -274,10 +274,10 @@ msgid "Contents"
 msgstr "İçindekiler"
 
 msgid "Marked"
-msgstr "Anlaşıldı"
+msgstr "İşaretli"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "İşaretle"
 
 msgid "Bookmark removed"
 msgstr "İndirim kodu kaldırıldı"
@@ -301,13 +301,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "Her bölüm bir kez yüklenir, böylece kitabın tamamı Wi-Fi olmadan okunabilir."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "Bu çoktan kaydedildi; bu eksik olan kısmı yükler."
+msgstr "Zaten kayıtlı; bu, eksik olanı indirir."
 
 msgid "%s is saved"
 msgstr "%s kaydedildi"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s: %d / %d"
 
 msgid "There is no text here."
 msgstr "Burada metin yok."

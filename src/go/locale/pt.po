@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Toque novamente para reproduzir lá"
 
 msgid "Black to play"
-msgstr "Pretas para jogar"
+msgstr "Pretas jogam"
 
 msgid "White to play"
-msgstr "Brancas para jogar"
+msgstr "Brancas jogam"
 
 msgid "Your turn"
 msgstr "Sua vez"
 
 msgid "took %d"
-msgstr "levou %d"
+msgstr "%d capturadas"
 
 msgid "komi %s"
-msgstr "venha %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: jogar em outro lugar primeiro"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d pedras para as Pretas"
 
 msgid "Board"
-msgstr "Conselho"
+msgstr "Tabuleiro"
 
 msgid "A quarter of an hour"
 msgstr "Um quarto de hora"
 
 msgid "Play against"
-msgstr "Jogue contra"
+msgstr "Jogar contra"
 
 msgid "The computer"
 msgstr "O computador"
@@ -111,16 +111,16 @@ msgid "A friend, on this reader"
 msgstr "Um amigo, neste leitor"
 
 msgid "Strength"
-msgstr "Força"
+msgstr "Nível"
 
 msgid "You are"
-msgstr "Você está"
+msgstr "Você joga com"
 
 msgid "Black (begins)"
-msgstr "Preto (começa)"
+msgstr "Pretas (começam)"
 
 msgid "White"
-msgstr "Branco"
+msgstr "Brancas"
 
 msgid "Handicap"
 msgstr "Handicap"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Pontos que as Brancas ganham por jogar em segundo"
 
 msgid "Pass"
-msgstr "Passe"
+msgstr "Passar"
 
 msgid "Pass?"
-msgstr "Passou?"
+msgstr "Passar?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Quando ambos passam um após o outro, o jogo termina e é contado."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Não resta nada a ganhar: passe."
 
 msgid "Count"
-msgstr "Conde"
+msgstr "Contar"
 
 msgid "Even"
-msgstr "Mesmo"
+msgstr "Empatados"
 
 msgid "Black leads by %s"
 msgstr "As pretas estão à frente por %s"

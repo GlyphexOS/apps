@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Salga de la vista de lector"
 
 msgid "Reader view"
-msgstr "Vista de lector"
+msgstr "Vista de lectura"
 
 msgid "Full page (styles, pictures)"
 msgstr "Página completa (estilos, imágenes)"
@@ -120,7 +120,7 @@ msgstr ""
 "Compruebe la dirección y busque errores tipográficos."
 
 msgid "Stopped"
-msgstr "Se detuvo"
+msgstr "Detenido"
 
 msgid "Loading was stopped."
 msgstr "La carga se detuvo."
@@ -129,7 +129,7 @@ msgid "This page could not be loaded"
 msgstr "La página que buscas no se ha podido encontrar"
 
 msgid "Try again"
-msgstr "Reintentar"
+msgstr "Intentar de nuevo"
 
 msgid "Continue anyway (not secure)"
 msgstr "Continuar de todos modos (no seguro)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Se guarda en %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Borrar"
 
 msgid "Clear history?"
-msgstr "¿Cómo borrar la historia?"
+msgstr "¿Borrar el historial?"
 
 msgid "Every visited page is forgotten."
 msgstr "Cada página visitada se olvida."
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Palabra o frase"
 
 msgid "Find"
-msgstr "Encontrar"
+msgstr "Buscar"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "Se encontró “%s”. Vuelva a usar Buscar para la siguiente y así sucesivamente."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "No"
 
 msgid "The site's"
-msgstr "El sitio"
+msgstr "La del sitio"
 
 msgid "Always sans-serif"
 msgstr "Siempre sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Fuente"
 
 msgid "Identify as"
-msgstr "Identificar como"
+msgstr "Identificarse como"
 
 msgid "Clear cookies"
 msgstr "Borrar cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s almacenado · cierra la sesión de los sitios"
 
 msgid "Clear cookies?"
-msgstr "¿Cómo borrar las cookies?"
+msgstr "¿Borrar las cookies?"
 
 msgid "You will be logged out of every site."
 msgstr "Se cerrará su sesión en todos los sitios y se le desconectará de todos los sitios"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Las cookies se han borrado"
 
 msgid "Clear history"
-msgstr "Historia clara"
+msgstr "Borrar el historial"
 
 msgid "History cleared"
 msgstr "Historial borrado"
@@ -517,7 +521,7 @@ msgid "Text"
 msgstr "Texto"
 
 msgid "Done"
-msgstr "Listo"
+msgstr "Hecho"
 
 msgid "End of the page"
 msgstr "Fin de la página"
@@ -537,7 +541,7 @@ msgstr[0] "%s anuncio bloqueado"
 msgstr[1] "%s anuncios bloqueados"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivado"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Páginas de escritorio completas (texto pequeño)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Sincero (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Dice lo que es; algunos sitios envían páginas más simples"

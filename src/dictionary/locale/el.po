@@ -9,19 +9,19 @@ msgid "Also:"
 msgstr "Επίσης:"
 
 msgid "Did you mean?"
-msgstr "Εννοούσατε;"
+msgstr "Μήπως εννοείτε;"
 
 msgid "Starts like it"
-msgstr "Έτσι ξεκινάει"
+msgstr "Αρχίζει το ίδιο"
 
 msgid "“%s” is not in %s"
-msgstr ""
+msgstr "Το «%s» δεν υπάρχει στο %s"
 
 msgid "any dictionary: none is switched on."
 msgstr "οποιοδήποτε λεξικό: δεν είναι ενεργοποιημένο κανένα."
 
 msgid "your dictionaries"
-msgstr "τα λεξικά σας"
+msgstr "λεξικά σας"
 
 msgid "Added to favourites"
 msgstr "Προστέθηκε στα αγαπημένα"
@@ -39,10 +39,10 @@ msgid "Reset flashcard progress"
 msgstr "Επαναφορά προόδου κάρτας"
 
 msgid "Card reset"
-msgstr "Επαναφέρετε την κάρτα"
+msgstr "Η κάρτα μηδενίστηκε"
 
 msgid "   ·   “%s” is a form of “%s”"
-msgstr ""
+msgstr "   ·   Το «%s» είναι τύπος του «%s»"
 
 msgid "Type a word"
 msgstr "Πληκτρολογήστε μια λέξη"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "πρόσφατα"
 
 msgid "did you mean?"
-msgstr "εννοούσατε;"
+msgstr "μήπως εννοείτε;"
 
 msgid "No matches"
-msgstr "Δεν υπάρχουν σπίρτα"
+msgstr "Κανένα αποτέλεσμα"
 
 msgid "Look up"
 msgstr "Αναζήτηση λέξης"
@@ -101,11 +101,11 @@ msgstr "Η λίστα των λέξεων που αναζητήσατε κατά
 msgid "Flashcards"
 msgstr "Κάρτες"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr ""
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Οι κάρτες σας είναι οι αγαπημένες σας λέξεις και όσες αναζητήσατε διαβάζοντας. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
 
-msgid " and the words you looked up while reading"
-msgstr " και τις λέξεις που αναζητήσατε ενώ διαβάζατε"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Οι κάρτες σας είναι οι αγαπημένες σας λέξεις. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -113,26 +113,25 @@ msgstr "Εντάξει"
 msgid "All done"
 msgstr "Έγινε"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Δεν υπάρχει κάρτα για επανάληψη σήμερα (%s στη στοίβα σας)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Οι επόμενες επιστρέφουν σε %s ημέρα."
+msgstr[1] "Οι επόμενες επιστρέφουν σε %s ημέρες."
 
 msgid "Review all anyway"
-msgstr "Επανεξέτασε τα όλα έτσι κι αλλιώς"
+msgstr "Επανάληψη όλων παρ' όλα αυτά"
 
 msgid "Done for today"
-msgstr "Τελειώσαμε για σήμερα"
+msgstr "Τέλος για σήμερα"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d θυμήθηκα, %d να εξασκηθείτε και πάλι"
 
 msgid "box %s of 5"
-msgstr ""
+msgstr "κουτί %s από 5"
 
 msgid "new card"
 msgstr "νέα κάρτα"
@@ -183,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  περιλαμβάνεται"
 
 msgid "Move up"
-msgstr "Κουνήσου"
+msgstr "Προς τα πάνω"
 
 msgid "About this dictionary"
 msgstr "Σχετικά με αυτό το λεξικό"
@@ -206,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Λεξικά"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr ""
+msgstr "Δεν έχει εγκατασταθεί λεξικό. Αντιγράψτε ένα λεξικό StarDict (αρχεία .ifo, .idx και .dict ή .dict.dz) στον φάκελο Dictionaries (/home/reader/Dictionaries) με USB ή FTP."
 
 msgid "Help"
 msgstr "Βοήθεια"
@@ -219,12 +218,17 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
+"Το GlyphexOS διαβάζει λεξικά StarDict: αντιγράψτε τα αρχεία .ifo, .idx και .dict (ή .dict.dz), σε φάκελο ή σκόρπια, στον φάκελο Dictionaries της κάρτας (/home/reader/Dictionaries) με USB ή FTP και πατήστε «Νέα σάρωση».\n"
+"\n"
+"Πατήστε ένα λεξικό για να το ενεργοποιήσετε ή απενεργοποιήσετε· κρατήστε το για να ανέβει (τα αποτελέσματα εμφανίζονται με αυτή τη σειρά). Το Lectern χρησιμοποιεί τα ίδια λεξικά."
 
 msgid "Rescan"
-msgstr "Ανασύρετε"
+msgstr "Νέα σάρωση"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "Βρέθηκε %s λεξικό"
+msgstr[1] "Βρέθηκαν %s λεξικά"
 
 msgid "Small"
 msgstr "Μικρό"
@@ -245,10 +249,10 @@ msgid "On the first screen"
 msgstr "Στην πρώτη οθόνη"
 
 msgid "Remember searches"
-msgstr "Να θυμάστε τις αναζητήσεις σας"
+msgstr "Απομνημόνευση αναζητήσεων"
 
 msgid "Keep a list of the words you look up"
-msgstr ""
+msgstr "Λίστα με τις λέξεις που αναζητάτε"
 
 msgid "Words from your books in flashcards"
 msgstr "Λέξεις από τα βιβλία σας σε κάρτες"
@@ -269,7 +273,7 @@ msgid "Reset"
 msgstr "Επαναφορά"
 
 msgid "Flashcards reset"
-msgstr "Οι κάρτες επαναφοράς"
+msgstr "Οι κάρτες μηδενίστηκαν"
 
 msgid "Settings"
 msgstr "Ρυθμίσεις"
@@ -293,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s για να αξιολογήσετε σήμερα"
 
 msgid "Nothing to review"
-msgstr "Δεν υπάρχει τίποτα να αξιολογήσετε"
+msgstr "Τίποτα για επανάληψη"
 
 msgid "Browse A–Z"
 msgstr "Περιήγηση Α–Ω"

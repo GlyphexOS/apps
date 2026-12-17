@@ -14,8 +14,8 @@ msgstr "Quer emparelhar com este leitor"
 msgid "Waiting: accept the request on the computer"
 msgstr "Aguardando: aceitar a solicitação no computador"
 
-msgid "Paired · connected%s"
-msgstr "Emparelhado · conectado a%s"
+msgid "Paired · connected"
+msgstr "Emparelhado · conectado a"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Emparelhado · não acessível agora (mesmo Wi-Fi? KDE Connect em execução?"
@@ -41,14 +41,14 @@ msgstr "erro desconhecido"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "O Wi-Fi está desligado ou não conectado: os computadores só podem encontrar o leitor em uma conexão Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Visível como “%s” no KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Visível como “%s” no KDE Connect"
 
 msgid "Rename"
 msgstr "Renomear"
 
 msgid "Search again"
-msgstr "Tente novamente"
+msgstr "Buscar de novo"
 
 msgid "Clipboard…"
 msgstr "Área de transferência…"
@@ -69,7 +69,7 @@ msgid "Accept"
 msgstr "Aceitar"
 
 msgid "Decline"
-msgstr "Recusa"
+msgstr "Recusar"
 
 msgid "Send file"
 msgstr "Enviar arquivo"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Mais"
 
 msgid "Pair"
-msgstr "Par"
+msgstr "Parear"
 
 msgid "Files"
 msgstr "Arquivos"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "O que você copiou por último no leitor"
 
 msgid "Sent"
-msgstr "Sent"
+msgstr "Enviado"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Fazer tocar"
 
 msgid "A notification on the computer"
 msgstr "Uma notificação no computador"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Aviso enviado"
 
 msgid "Unpair"
-msgstr "Desemparelhado"
+msgstr "Desparear"
 
 msgid "Forget this computer"
 msgstr "Esqueça este computador"
 
 msgid "Unpair %s?"
-msgstr "Desemparelhar %s?"
+msgstr "Desparear %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Ele não pode mais enviar nada até que você emparelhe novamente."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Copiado"
 
 msgid "Paired"
-msgstr "Emparelhados"
+msgstr "Pareado"
 
 msgid "Accept the request on the computer"
 msgstr "Aceite o pedido no computador"

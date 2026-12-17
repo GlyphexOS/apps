@@ -6,16 +6,34 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Легкий"
+msgstr "Легко"
 
 msgid "Normal"
 msgstr "Звичайний"
 
 msgid "Hard"
-msgstr "Складний"
+msgstr "Складно"
 
 msgid "All"
 msgstr "Усі"
+
+msgid "Animals"
+msgstr "Тварини"
+
+msgid "Countries"
+msgstr "Країни"
+
+msgid "Food"
+msgstr "Їжа"
+
+msgid "Books"
+msgstr "Книги"
+
+msgid "Science"
+msgstr "Наука"
+
+msgid "Everyday"
+msgstr "Повсякденне"
 
 msgid "Your friend's word"
 msgstr "Слово твого друга"
@@ -23,8 +41,11 @@ msgstr "Слово твого друга"
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d перемог · %d програшів · серія %d (найкраща %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s неправильно %s залишилося"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Залишилася %s помилка"
+msgstr[1] "Залишилося %s помилки"
+msgstr[2] "Залишилося %s помилок"
 
 msgid "Not in the word: %s"
 msgstr "Не в слові: %s"
@@ -57,7 +78,7 @@ msgid "%s words"
 msgstr "%s слів"
 
 msgid "Hangman"
-msgstr "Повішальник"
+msgstr "Шибениця"
 
 msgid "Category"
 msgstr "Категорія"
@@ -75,10 +96,10 @@ msgid "Letters and spaces"
 msgstr "Букви і пробіли"
 
 msgid "Play"
-msgstr "Відтворити"
+msgstr "Грати"
 
 msgid "At least two letters"
 msgstr "Принаймні дві літери"
 
 msgid "Give up"
-msgstr "Здавайтеся"
+msgstr "Здатися"

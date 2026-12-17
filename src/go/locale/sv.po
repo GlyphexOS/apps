@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Områdespoäng: levande stenar och de platser som omger dem. De små rutorna på brädet visar vem som får vad; stenar med den andra färgens ruta räknas som döda."
 
 msgid "The computer passes"
-msgstr "Datorn passerar"
+msgstr "Datorn passar"
 
 msgid "The computer gives up."
 msgstr "Datorn ger upp."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Tryck igen för att spela upp där"
 
 msgid "Black to play"
-msgstr "Svart att spela"
+msgstr "Svarts drag"
 
 msgid "White to play"
-msgstr "Vit att spela"
+msgstr "Vits drag"
 
 msgid "Your turn"
 msgstr "Din tur"
 
 msgid "took %d"
-msgstr "tog %d"
+msgstr "%d slagna"
 
 msgid "komi %s"
-msgstr "kom till %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: spela någon annanstans först"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d stenar för svart"
 
 msgid "Board"
-msgstr "Styrelse"
+msgstr "Bräde"
 
 msgid "A quarter of an hour"
 msgstr "En kvart"
 
 msgid "Play against"
-msgstr "Spela mot"
+msgstr "Motståndare"
 
 msgid "The computer"
 msgstr "Datorn"
@@ -114,7 +114,7 @@ msgid "Strength"
 msgstr "Styrka"
 
 msgid "You are"
-msgstr "Det är du"
+msgstr "Du spelar"
 
 msgid "Black (begins)"
 msgstr "Svart (börjar)"
@@ -123,7 +123,7 @@ msgid "White"
 msgstr "Vit"
 
 msgid "Handicap"
-msgstr "Handikap"
+msgstr "Handikapp"
 
 msgid "Komi"
 msgstr "Kom igen"
@@ -135,7 +135,7 @@ msgid "Pass"
 msgstr "Pass"
 
 msgid "Pass?"
-msgstr "Pass?"
+msgstr "Passa?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "När båda passerar efter varandra är spelet slut och räknas."
@@ -150,7 +150,7 @@ msgid "Nothing left to gain: pass."
 msgstr "Inget kvar att vinna: pass."
 
 msgid "Count"
-msgstr "Greve"
+msgstr "Räkna"
 
 msgid "Even"
 msgstr "Jämnt"

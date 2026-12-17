@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "%s anhängen"
 
 msgid "Attach"
-msgstr "Anbringen"
+msgstr "Anhängen"
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -47,8 +47,10 @@ msgstr "%s kopiert: Öffnen Sie einen Ordner und tippen Sie auf Einfügen"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s zu verschieben: Öffnen Sie einen Ordner und tippen Sie auf Einfügen"
 
-msgid "Delete %s item%s?"
-msgstr "%s item%s löschen?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s Element löschen?"
+msgstr[1] "%s Elemente löschen?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Sie werden von der SD-Karte gelöscht. Dies kann nicht rückgängig gemacht werden."
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "%s wird kopiert: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Stopped: %s"
+msgstr "Abgebrochen: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s Element verschoben"
+msgstr[1] "%s Elemente verschoben"
 
-msgid "Moved "
-msgstr "Wir sind umgezogen "
-
-msgid "Copied "
-msgstr "Kopiert "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s Element kopiert"
+msgstr[1] "%s Elemente kopiert"
 
 msgid "New folder"
 msgstr "Neuer Ordner"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Es ist keine App installiert, die diese Art von Datei öffnen kann"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Öffnet .%s-Dateien immer"
 
 msgid "Reading manager"
 msgstr "Lese-App"
@@ -159,25 +162,25 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s öffnet jetzt alle .%s-Dateien"
 
 msgid "Open “%s” with"
 msgstr "Öffnen Sie „%s“ mit"
 
 msgid "Forget choice"
-msgstr "Vergessen Sie die Wahl"
+msgstr "Auswahl vergessen"
 
 msgid ".%s files open with the default app again"
-msgstr "%s-Dateien werden wieder mit der Standardanwendung geöffnet"
+msgstr ".%s-Dateien öffnet wieder die Standard-App"
 
 msgid "No app opens this kind of file."
 msgstr "Keine App öffnet diese Art von Datei."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Halte eine App gedrückt, um .%s-Dateien immer damit zu öffnen"
 
 msgid "Cannot open “%s”"
-msgstr "„%s“ kann nicht geöffnet werden”"
+msgstr "„%s“ kann nicht geöffnet werden"
 
 msgid "Open with…"
 msgstr "Öffnen mit…"
@@ -185,17 +188,19 @@ msgstr "Öffnen mit…"
 msgid "Where: %s"
 msgstr "Wo: %s"
 
-msgid "Size: %s%s"
-msgstr "Größe: %s%s"
+msgid "Size: %s"
+msgstr "Größe: %s"
 
-msgid " in %d file%s"
-msgstr " in %d Datei%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d Datei"
+msgstr[1] "%d Dateien"
 
 msgid "Changed: %s"
 msgstr "Geändert: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Typ: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (wird immer mit %s geöffnet)"

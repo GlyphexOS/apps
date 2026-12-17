@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "क्षेत्र स्कोर: जीवित पत्थर और उन जगहों को वे घेरते हैं। बोर्ड पर छोटे वर्ग दिखाते हैं कि कौन क्या पाता है; दूसरे रंग के वर्ग वाले पत्थरों को मृत माना जाता है।"
 
 msgid "The computer passes"
-msgstr "कंप्यूटर पास हो जाता है"
+msgstr "कंप्यूटर ने पास किया"
 
 msgid "The computer gives up."
 msgstr "कंप्यूटर हार जाता है।"
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "वहां खेलने के लिए फिर से टैप करें"
 
 msgid "Black to play"
-msgstr "खेलने के लिए काला"
+msgstr "काले की बारी"
 
 msgid "White to play"
-msgstr "सफेद खेलने के लिए"
+msgstr "सफ़ेद की बारी"
 
 msgid "Your turn"
 msgstr "आपकी बारी"
 
 msgid "took %d"
-msgstr "%d"
+msgstr "%d पकड़े"
 
 msgid "komi %s"
-msgstr "%s के रूप में"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "को: पहले कहीं और खेलो"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "एक घंटे का एक चौथाई"
 
 msgid "Play against"
-msgstr "इसके खिलाफ खेलें"
+msgstr "विरोधी"
 
 msgid "The computer"
 msgstr "कंप्यूटर"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "एक दोस्त, इस रीडर पर"
 
 msgid "Strength"
-msgstr "शक्ति"
+msgstr "ताकत"
 
 msgid "You are"
-msgstr "आप हैं"
+msgstr "आप खेलते हैं"
 
 msgid "Black (begins)"
-msgstr "काला (शुरूआत)"
+msgstr "काला (शुरू करता है)"
 
 msgid "White"
 msgstr "सफ़ेद"
 
 msgid "Handicap"
-msgstr "हैण्डीकैप"
+msgstr "हैंडीकैप"
 
 msgid "Komi"
 msgstr "कोमी"
@@ -135,7 +135,7 @@ msgid "Pass"
 msgstr "पास"
 
 msgid "Pass?"
-msgstr "पास?"
+msgstr "पास करें?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "जब दोनों एक दूसरे के बाद पास हो जाते हैं, तो खेल समाप्त हो जाता है और गिनती की जाती है।"
@@ -153,7 +153,7 @@ msgid "Count"
 msgstr "गिनती"
 
 msgid "Even"
-msgstr "भी"
+msgstr "बराबर"
 
 msgid "Black leads by %s"
 msgstr "काला %s से आगे है"

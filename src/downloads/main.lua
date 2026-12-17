@@ -65,7 +65,7 @@ local function status_line(j)
   if st == "queued" then return j.err and (trf("Waiting: %s", j.err)) or tr("Waiting to start") end
   if st == "connecting" then return tr("Connecting…") end
   if st == "metadata" then
-    return trf("Getting the file list from peers…%s", ((j.peers or 0) > 0 and (trf("  ·  %s peers", j.peers)) or ""))
+    return tr("Getting the file list from peers…") .. ((j.peers or 0) > 0 and (trf("  ·  %s peers", j.peers)) or "")
   end
   if st == "checking" then return tr("Checking the data on the card…") end
   local parts = {}
@@ -76,7 +76,7 @@ local function status_line(j)
   parts[#parts + 1] = speed(j.rate)
   parts[#parts + 1] = eta(j)
   if j.kind == "torrent" then
-    parts[#parts + 1] = trf("%s peers%s", (j.peers or 0), ((j.seeds or 0) > 0 and (trf(" (%s seeds)", j.seeds)) or ""))
+    parts[#parts + 1] = trf("%s peers", (j.peers or 0)) .. ((j.seeds or 0) > 0 and (trf(" (%s seeds)", j.seeds)) or "")
   end
   local out = {}
   for _, p in ipairs(parts) do if p then out[#out + 1] = p end end
@@ -366,7 +366,7 @@ function show_job(id)
     elseif tab == "peers" then
       for _, p in ipairs(dl.peers(id)) do
         items[#items + 1] = { title = p.client .. (p.seed and tr("  (seed)") or ""),
-          sub = trf("%s  ·  has %d%%  ·  %s received%s", p.ip, math.floor(p.progress * 100), size(p.got), p.choked and tr("  ·  waiting for its turn") or ""),
+          sub = trf("%s  ·  has %d%%  ·  %s received", p.ip, math.floor(p.progress * 100), size(p.got)) .. (p.choked and tr("  ·  waiting for its turn") or ""),
           right = speed(p.rate) }
       end
       if #items == 0 then items[1] = { title = tr("No peer connected right now"), gray = ui.DARK } end

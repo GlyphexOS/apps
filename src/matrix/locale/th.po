@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS บน Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "การล็อกอินล้มเหลว: %s"
+msgstr "ลงชื่อเข้าใช้ไม่สำเร็จ: %s"
 
 msgid "Cannot reach that server."
 msgstr "ติดต่อเซิร์ฟเวอร์นั้นไม่ได้ เข้าถึงไม่ได้"
@@ -24,10 +24,10 @@ msgid "The server signed this device out."
 msgstr "เซิร์ฟเวอร์ได้เซ็นออกจากอุปกรณ์นี้แล้ว เครื่องมือนี้ถูกลบออกจากระบบ"
 
 msgid "Invitation"
-msgstr "เชิญชวน"
+msgstr "คำเชิญ"
 
 msgid "Empty room"
-msgstr "ห้องว่าง ไม่มีใครอยู่"
+msgstr "ห้องว่าง"
 
 msgid " and %s others"
 msgstr " และ %s คนอื่นๆ"
@@ -39,7 +39,7 @@ msgid "Waiting for the key to this message…"
 msgstr "กำลังรอกุญแจสำหรับข้อความนี้…"
 
 msgid "%s is now %s"
-msgstr ""
+msgstr "ตอนนี้ %s ใช้ชื่อ %s"
 
 msgid "%s changed their picture"
 msgstr "%s เปลี่ยนรูปภาพของเขา/เธอ"
@@ -48,16 +48,16 @@ msgid " joined"
 msgstr " เข้าร่วม"
 
 msgid " left"
-msgstr " ทางซ้าย"
+msgstr " ออกไป"
 
 msgid " was invited"
-msgstr " ผมได้รับเชิญมาร่วมงานด้วย"
+msgstr " ได้รับเชิญ"
 
 msgid " was banned"
-msgstr " ถูกห้ามใช้"
+msgstr " ถูกห้ามเข้า"
 
 msgid " asked to join"
-msgstr " ขอเข้าร่วมด้วย"
+msgstr " ขอเข้าร่วม"
 
 msgid "%s named the room “%s”"
 msgstr "%s ตั้งชื่อห้องว่า “%s”"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "คุณ"
 
 msgid "sent a picture"
-msgstr "สั่งรูปมา ถ่ายมาให้ดู"
+msgstr "ส่งภาพ"
 
 msgid "sent %s"
 msgstr "ส่ง %s"
@@ -110,8 +110,8 @@ msgstr "%s ข้อความใหม่ · %s"
 msgid "%s invited you to %s"
 msgstr "%s ได้เชิญคุณเข้าร่วม %s"
 
-msgid "no answer for 150 s"
-msgstr "ไม่มีคำตอบใน 150 วินาที"
+msgid "Not sent: %s"
+msgstr "ยังไม่ส่ง: %s"
 
 msgid "The file is gone."
 msgstr "ไฟล์หายไปแล้ว แฟ้มหายไปแล้ว"
@@ -140,6 +140,24 @@ msgstr "ไม่สามารถเขียน %s ได้"
 msgid "could not decrypt: %s"
 msgstr "ไม่สามารถถอดรหัส: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "บัญชีนี้ยังไม่มีข้อมูลสำรองที่ปลอดภัย"
+
+msgid "That is not a valid recovery key."
+msgstr "นี่ไม่ใช่กุญแจกู้คืนที่ถูกต้อง"
+
+msgid "Wrong recovery key or passphrase."
+msgstr "กุญแจกู้คืนหรือวลีรหัสผ่านไม่ถูกต้อง"
+
+msgid "Unlock with your recovery key first."
+msgstr "ปลดล็อกด้วยกุญแจกู้คืนก่อน"
+
+msgid "No key backup on the server."
+msgstr "ไม่มีข้อมูลสำรองของกุญแจบนเซิร์ฟเวอร์"
+
+msgid "The backup key does not match the backup on the server."
+msgstr "กุญแจสำรองไม่ตรงกับข้อมูลสำรองบนเซิร์ฟเวอร์"
+
 msgid "Matrix"
 msgstr "แมทริกซ์ เมทริกซ์"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "ล็อกอินเข้าบัญชีของคุณ"
 
 msgid "Homeserver"
-msgstr "เซิร์ฟเวอร์บ้าน"
+msgstr "เซิร์ฟเวอร์"
 
 msgid "Login token"
 msgstr "ล็อกอินโทเค็น"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "ชื่อผู้ใช้"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org หรือชื่อ"
 
 msgid "Password"
 msgstr "รหัสผ่าน"
@@ -189,7 +207,7 @@ msgid "OK"
 msgstr "โอเค เอาล่ะ"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "This device is verified"
 msgstr "อุปกรณ์นี้ได้รับการยืนยันแล้ว"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc…"
 
 msgid "Unlock"
-msgstr "เปิดประตู ล็อคประตู"
+msgstr "ปลดล็อก"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "กุญแจการฟื้นฟูที่คุณบันทึกไว้เมื่อคุณตั้งค่าการบำรุงรักษาอย่างปลอดภัย (48 ตัวอักษรและตัวเลขในกลุ่มละ4ตัว) หรือรหัสผ่านความปลอดภัยของคุณ"
 
 msgid "Not unlocked"
-msgstr "ยังไม่เปิดล็อค ไม่ได้ล็อค"
+msgstr "ยังไม่ได้ปลดล็อก"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "เปิดแล้ว แต่ไม่มีอะไรถูกเก็บไว้ที่นั่น"
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "ภายหลัง"
 
 msgid "Recovery key"
-msgstr "กุญแจฟื้นฟู"
+msgstr "กุญแจกู้คืน"
 
 msgid "Other device"
 msgstr "อุปกรณ์อื่นๆ เครื่องอื่นๆ"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "ไว้ก่อน"
 
 msgid "Declined"
-msgstr "ปฏิเสธ ขอร้องให้ยกเลิก"
+msgstr "ปฏิเสธแล้ว"
 
 msgid "Verify"
-msgstr "ตรวจสอบ ตรวจสอบแล้ว"
+msgstr "ยืนยัน"
 
 msgid "Connecting to your other device…"
 msgstr "กำลังเชื่อมต่อกับอุปกรณ์อื่นของคุณ…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "ตัวเลข: %s"
 
 msgid "They don't match"
-msgstr "มันไม่ตรงกัน มันไม่เหมือนกัน"
+msgstr "ไม่ตรงกัน"
 
 msgid "They match"
-msgstr "มันตรงกัน มันเหมือนกัน"
+msgstr "ตรงกัน"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "กำลังรอให้อุปกรณ์อื่นของคุณยืนยัน…"
@@ -284,8 +302,11 @@ msgstr "กำลังรอให้อุปกรณ์อื่นของ
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "ตรวจสอบแล้ว ขอยืนยัน อุปกรณ์นี้สามารถอ่านข้อความที่เข้ารหัสของคุณได้แล้ว และได้รับการไว้วางใจจากอุปกรณ์อื่นๆ ของคุณ"
 
-msgid "Verification stopped%s"
-msgstr "การตรวจสอบหยุด%s"
+msgid "Verification stopped: %s"
+msgstr "หยุดการยืนยัน: %s"
+
+msgid "Verification stopped."
+msgstr "หยุดการยืนยันแล้ว"
 
 msgid "Close"
 msgstr "ปิด"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "คุย โทรศัพท์ อีเมล"
 
 msgid "New chat with…"
-msgstr "คุยใหม่กับ…"
+msgstr "แชตใหม่กับ…"
 
 msgid "Start a chat with"
 msgstr "เริ่มคุยกับ"
@@ -342,13 +363,13 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "ที่อยู่ห้อง หมายเลขโทรศัพท์"
+msgstr "ที่อยู่ห้อง"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "เข้าร่วมด้วย"
+msgstr "เข้าร่วม"
 
 msgid "Joining…"
 msgstr "กำลังเข้าร่วม…"
@@ -357,13 +378,13 @@ msgid "From %s"
 msgstr "จาก %s"
 
 msgid "muted"
-msgstr "ปิดเสียง"
+msgstr "ปิดเสียงแล้ว"
 
 msgid "%s invited you."
-msgstr ""
+msgstr "%s เชิญคุณ"
 
 msgid "Decline"
-msgstr "ปฏิเสธ ขอปฏิเสธ"
+msgstr "ปฏิเสธ"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "ยังไม่มีการแชท ยังไม่มีคนโทรมา คลิก + เพื่อเริ่มต้นใหม่ กดที่นี่เพื่อเริ่มต้น"
@@ -377,8 +398,9 @@ msgstr "ไม่มีช่องโทรศัพท์สำหรับส
 msgid "Encrypted · "
 msgstr "เข้ารหัส · "
 
-msgid "%s members"
-msgstr "สมาชิก %s"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "สมาชิก %s คน"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "คลิกขวาหรือแตะที่นี่สำหรับข้อความเก่ากว่า"
@@ -387,7 +409,7 @@ msgid "Beginning of the conversation"
 msgstr "เริ่มต้นการสนทนา เริ่มต้นการพูดคุย"
 
 msgid "a message"
-msgstr "ข้อความหนึ่ง ข้อความเดียว"
+msgstr "ข้อความ"
 
 msgid "Sending…"
 msgstr "กำลังส่ง…"
@@ -396,10 +418,10 @@ msgid "Loading the picture…"
 msgstr "กำลังโหลดภาพ…"
 
 msgid "file"
-msgstr "file"
+msgstr "ไฟล์"
 
-msgid "%stap to download"
-msgstr "%stap to download"
+msgid "Tap to download"
+msgstr "แตะเพื่อดาวน์โหลด"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "ยังไม่ส่ง: %s (กดเพื่อลองใหม่)"
@@ -450,16 +472,16 @@ msgid "Send"
 msgstr "ส่ง ส่งเลย"
 
 msgid "Send again"
-msgstr "ส่งใหม่ อีกครั้ง"
+msgstr "ส่งอีกครั้ง"
 
 msgid "Reply"
 msgstr "ตอบกลับ ขอบคุณ"
 
 msgid "React…"
-msgstr "แสดงปฏิกิริยา…"
+msgstr "แสดงความรู้สึก…"
 
 msgid "React"
-msgstr "รีแอคท์"
+msgstr "แสดงความรู้สึก"
 
 msgid "👍  Thumbs up"
 msgstr "👍  โป้งขึ้น ขอบคุณมากๆ"
@@ -542,11 +564,14 @@ msgstr "แจ้งเตือน: ปิด"
 msgid "Notifications: on"
 msgstr "การแจ้งเตือน: เปิด"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "คลิกเพื่อเปลี่ยนพวกเขาเป็น %s สำหรับบทสนทนานี้"
+msgid "Tap to turn them on for this chat"
+msgstr "แตะเพื่อเปิดสำหรับแชตนี้"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "แตะเพื่อปิดสำหรับแชตนี้"
+
+msgid "Members (%s)"
+msgstr "สมาชิก (%s)"
 
 msgid "Leave this chat"
 msgstr "ออกจากแชทนี้ซะ ไปซะ"
@@ -558,7 +583,7 @@ msgid "You stop receiving its messages."
 msgstr "คุณจะหยุดรับข้อความจากมัน."
 
 msgid "Leave"
-msgstr ""
+msgstr "ออก"
 
 msgid "Chat"
 msgstr "คุยโทรศัพท์ โชว์"
@@ -611,6 +636,9 @@ msgstr "คนอื่นๆจะเห็นเมื่อคุณอ่า
 msgid "This device: %s"
 msgstr "อุปกรณ์นี้: %s"
 
+msgid "verified"
+msgstr "ยืนยันแล้ว"
+
 msgid "not verified"
 msgstr "ยังไม่ได้ตรวจสอบ"
 
@@ -636,7 +664,7 @@ msgid "%s room keys on this device"
 msgstr "กุญแจห้อง %s บนอุปกรณ์นี้"
 
 msgid "Sessions"
-msgstr "เซสชัน เซสชั่น"
+msgstr "จำนวนครั้งที่อ่าน"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "อุปกรณ์ที่คุณได้ล็อกอิน: เปลี่ยนชื่อ, ออกจากระบบ"
@@ -654,7 +682,7 @@ msgid "Session name"
 msgstr "ชื่อวาระการทำงาน"
 
 msgid "Renamed"
-msgstr "เปลี่ยนชื่อ"
+msgstr "เปลี่ยนชื่อแล้ว"
 
 msgid "Sign out this session"
 msgstr "ออกจากวาระการทำงานนี้ ออกจากระบบ"
@@ -710,11 +738,20 @@ msgstr "รูปโปรไฟล์เปลี่ยนไปแล้ว �
 msgid "Sending %s…"
 msgstr "กำลังส่ง %s…"
 
-msgid "Not sent: %s"
-msgstr "ยังไม่ส่ง: %s"
+msgid "You have no other device signed in to this account."
+msgstr "ไม่มีอุปกรณ์อื่นที่ลงชื่อเข้าใช้บัญชีนี้"
 
-msgid "Wi-Fi connected"
-msgstr "เชื่อมต่อ Wi-Fi เสร็จสมบูรณ์แล้ว"
+msgid "The key list did not match"
+msgstr "รายการกุญแจไม่ตรงกัน"
 
-msgid "woke up"
-msgstr "ตื่นแล้ว"
+msgid "A key did not match"
+msgstr "มีกุญแจที่ไม่ตรงกัน"
+
+msgid "The emoji did not match"
+msgstr "อีโมจิไม่ตรงกัน"
+
+msgid "Only emoji verification is supported"
+msgstr "รองรับเฉพาะการยืนยันด้วยอีโมจิ"
+
+msgid "The other device's key did not match its commitment"
+msgstr "กุญแจของอุปกรณ์อีกเครื่องไม่ตรงกับที่แจ้งไว้"

@@ -48,16 +48,16 @@ msgid " joined"
 msgstr " bergabung"
 
 msgid " left"
-msgstr " kiri"
+msgstr " keluar"
 
 msgid " was invited"
 msgstr " diundang"
 
 msgid " was banned"
-msgstr " dilarang"
+msgstr " dilarang masuk"
 
 msgid " asked to join"
-msgstr " diminta bergabung"
+msgstr " minta bergabung"
 
 msgid "%s named the room “%s”"
 msgstr "%s menamai ruangan “%s”"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Anda"
 
 msgid "sent a picture"
-msgstr "mengirimkan gambar"
+msgstr "mengirim gambar"
 
 msgid "sent %s"
 msgstr "%s dikirim"
@@ -110,8 +110,8 @@ msgstr "%s pesan baru · %s"
 msgid "%s invited you to %s"
 msgstr "%s mengundang Anda ke %s"
 
-msgid "no answer for 150 s"
-msgstr "tidak ada jawaban selama 150 detik"
+msgid "Not sent: %s"
+msgstr "Tidak dikirim: %s"
 
 msgid "The file is gone."
 msgstr "Berkasnya hilang."
@@ -140,6 +140,24 @@ msgstr "tidak dapat menulis %s"
 msgid "could not decrypt: %s"
 msgstr "tidak dapat mendekripsi: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Akun ini belum punya cadangan aman."
+
+msgid "That is not a valid recovery key."
+msgstr "Itu bukan kunci pemulihan yang sah."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Kunci pemulihan atau frasa sandi salah."
+
+msgid "Unlock with your recovery key first."
+msgstr "Buka dulu dengan kunci pemulihan Anda."
+
+msgid "No key backup on the server."
+msgstr "Tidak ada cadangan kunci di server."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Kunci cadangan tidak cocok dengan cadangan di server."
+
 msgid "Matrix"
 msgstr "Matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Log masuk ke akun Anda"
 
 msgid "Homeserver"
-msgstr "Homeserver"
+msgstr "Server"
 
 msgid "Login token"
 msgstr "Token login"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Nama pengguna"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@nama:matrix.org atau nama"
 
 msgid "Password"
 msgstr "Kata sandi"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc…"
 
 msgid "Unlock"
-msgstr "Buka"
+msgstr "Buka kunci"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "Kunci pemulihan yang Anda simpan saat Anda mengatur cadangan aman (48 huruf dan angka dalam kelompok 4), atau frasa sandi keamanan Anda."
 
 msgid "Not unlocked"
-msgstr "Tidak terkunci"
+msgstr "Tidak terbuka"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Terkunci, tapi tidak ada yang tersimpan di sana"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Numbers: %s"
 
 msgid "They don't match"
-msgstr "Mereka tidak cocok"
+msgstr "Tidak cocok"
 
 msgid "They match"
-msgstr "Mereka cocok"
+msgstr "Cocok"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Menanti perangkat lain untuk mengkonfirmasi…"
@@ -284,8 +302,11 @@ msgstr "Menanti perangkat lain untuk mengkonfirmasi…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Verifikasi. Perangkat ini sekarang dapat membaca pesan terenkripsi Anda dan dipercaya oleh perangkat lain."
 
-msgid "Verification stopped%s"
-msgstr "Verifikasi dihentikan%s"
+msgid "Verification stopped: %s"
+msgstr "Verifikasi dihentikan: %s"
+
+msgid "Verification stopped."
+msgstr "Verifikasi dihentikan."
 
 msgid "Close"
 msgstr "Tutup"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "Chats"
 
 msgid "New chat with…"
-msgstr "Chat baru dengan…"
+msgstr "Obrolan baru dengan…"
 
 msgid "Start a chat with"
 msgstr "Mulai berbicara dengan"
@@ -342,13 +363,13 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "Alamat kamar"
+msgstr "Alamat ruang"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Bergabunglah"
+msgstr "Gabung"
 
 msgid "Joining…"
 msgstr "Bergabung…"
@@ -357,13 +378,13 @@ msgid "From %s"
 msgstr "Dari %s"
 
 msgid "muted"
-msgstr "muted"
+msgstr "dibisukan"
 
 msgid "%s invited you."
 msgstr "%s mengundangmu."
 
 msgid "Decline"
-msgstr "Ditolak"
+msgstr "Tolak"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Belum ada obrolan. Tekan + untuk memulainya."
@@ -377,8 +398,9 @@ msgstr "Percakapan itu tidak tersedia"
 msgid "Encrypted · "
 msgstr "Dienkripsi · "
 
-msgid "%s members"
-msgstr "%s anggota"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s anggota"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Seret ke kanan atau tekan di sini untuk pesan yang lebih tua"
@@ -387,7 +409,7 @@ msgid "Beginning of the conversation"
 msgstr "Percakapan dimulai"
 
 msgid "a message"
-msgstr "pesan"
+msgstr "sebuah pesan"
 
 msgid "Sending…"
 msgstr "Mengirim…"
@@ -398,8 +420,8 @@ msgstr "Memuat gambar…"
 msgid "file"
 msgstr "file"
 
-msgid "%stap to download"
-msgstr "%stap untuk diunduh"
+msgid "Tap to download"
+msgstr "Ketuk untuk mengunduh"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Tidak dikirim: %s (pegang untuk mencoba lagi)"
@@ -456,10 +478,10 @@ msgid "Reply"
 msgstr "Balas"
 
 msgid "React…"
-msgstr "Reaksikan…"
+msgstr "Beri reaksi…"
 
 msgid "React"
-msgstr "Reaksi"
+msgstr "Beri reaksi"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Jempol ke atas"
@@ -510,7 +532,7 @@ msgid "Encrypted (end-to-end)"
 msgstr "Dienkripsi (akhir-ke-akhir)"
 
 msgid "Event: %s"
-msgstr "Event: %s"
+msgstr "Peristiwa: %s"
 
 msgid "Write an encrypted message…"
 msgstr "Tulis pesan terenkripsi…"
@@ -542,11 +564,14 @@ msgstr "Notifikasi: off"
 msgid "Notifications: on"
 msgstr "Notifikasi: on"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Tekan untuk mengubah mereka menjadi %s untuk obrolan ini"
+msgid "Tap to turn them on for this chat"
+msgstr "Ketuk untuk menyalakannya di obrolan ini"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Ketuk untuk mematikannya di obrolan ini"
+
+msgid "Members (%s)"
+msgstr "Anggota (%s)"
 
 msgid "Leave this chat"
 msgstr "Tinggalkan obrolan ini"
@@ -558,7 +583,7 @@ msgid "You stop receiving its messages."
 msgstr "Anda berhenti menerima pesannya."
 
 msgid "Leave"
-msgstr "Pergilah"
+msgstr "Keluar"
 
 msgid "Chat"
 msgstr "Chat"
@@ -611,6 +636,9 @@ msgstr "Orang lain melihat ketika Anda membaca pesan mereka"
 msgid "This device: %s"
 msgstr "Perangkat ini: %s"
 
+msgid "verified"
+msgstr "terverifikasi"
+
 msgid "not verified"
 msgstr "belum diverifikasi"
 
@@ -654,7 +682,7 @@ msgid "Session name"
 msgstr "Nama sesi"
 
 msgid "Renamed"
-msgstr "Diubah nama"
+msgstr "Nama diganti"
 
 msgid "Sign out this session"
 msgstr "Keluar dari sesi ini"
@@ -710,11 +738,20 @@ msgstr "Gambar profil berubah"
 msgid "Sending %s…"
 msgstr "Mengirim %s…"
 
-msgid "Not sent: %s"
-msgstr "Tidak dikirim: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Tidak ada perangkat lain yang masuk ke akun ini."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi terhubung"
+msgid "The key list did not match"
+msgstr "Daftar kunci tidak cocok"
 
-msgid "woke up"
-msgstr "bangun"
+msgid "A key did not match"
+msgstr "Sebuah kunci tidak cocok"
+
+msgid "The emoji did not match"
+msgstr "Emoji tidak cocok"
+
+msgid "Only emoji verification is supported"
+msgstr "Hanya verifikasi emoji yang didukung"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Kunci perangkat lain tidak cocok dengan yang dijanjikannya"

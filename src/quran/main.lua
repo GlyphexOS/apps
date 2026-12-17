@@ -556,6 +556,8 @@ home:add(Home{ x = 0, y = 112, w = W, h = H - 112 })
 
 set_alarms()
 ui.set_root(home)
+-- which translation: asked when the app is opened for the first time
+ui.after(50, function() R.first_time(function() home:redraw("text") end) end)
 ui.every_minute(function() if ui.screen_depth() == 0 and not ui.paused and not ui.top_overlay() then home:redraw("text") end end)
 ui.run{
   on_quit = function() store.save() end,

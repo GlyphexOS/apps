@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "your goal cannot be created on Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Không có “Hardcover client id.txt” trong thư mục home của bạn."
+msgstr "Không có “Hardcover client id.txt” trong thư mục của bạn."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Nhập ID Khách hàng của ứng dụng Hardcover."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "Trông nó không giống với ID Khách hàng: sao chép cái được hiển thị dưới ứng dụng của bạn tại hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "không kết nối"
+msgstr "không có kết nối"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Kiểm tra nó dưới ứng dụng của bạn tại hardcover.app/account/developer-apps, sau đó nhấn “Change” để nhập lại. Hardcover không biết ID Khách hàng này."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Ứng dụng Hardcover của bạn không cho phép đăng nhập bằng mã. Sửa nó tại hardcover.app/account/developer-apps và bật “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Ứng dụng Hardcover của bạn thiếu quyền truy cập. Sửa nó tại hardcover %s."
+msgstr "Ứng dụng Hardcover của bạn thiếu quyền. Hãy sửa tại hardcover.app/account/developer-apps và đánh dấu: %s."
 
 msgid "no answer"
 msgstr "không trả lời"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Đầu tiên nhập ID khách hàng của ứng dụng Hardcover."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Không có “Hardcover token.txt” trong thư mục home của bạn."
+msgstr "Không có “Hardcover token.txt” trong thư mục của bạn."
 
 msgid "Type the token."
 msgstr "Nhập ký hiệu."
@@ -69,7 +69,7 @@ msgid "Want to read"
 msgstr "Muốn đọc"
 
 msgid "Currently reading"
-msgstr "Hiện đang đọc"
+msgstr "Đang đọc"
 
 msgid "Read"
 msgstr "Đọc"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "Ngừng"
 
 msgid "Did not finish"
-msgstr "Chưa xong"
+msgstr "Bỏ dở"
 
 msgid "Ignored"
-msgstr "Bỏ qua"
+msgstr "Đã bỏ qua"
 
 msgid "no results"
 msgstr "không có kết quả"
@@ -93,7 +93,7 @@ msgid "%s min ago"
 msgstr "%s phút trước"
 
 msgid "%s h ago"
-msgstr ""
+msgstr "%s giờ trước"
 
 msgid "%s d ago"
 msgstr "%s ngày trước"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Nhập mã token ở đây, hoặc lưu nó với tên “Hardcover token.txt” trong thư mục chủ của máy đọc (bằng USB hoặc FTP) và đọc từ file. Tập tin sẽ bị xóa khi token hoạt động."
 
 msgid "Type the token"
-msgstr "Nhập ký hiệu"
+msgstr "Nhập mã token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Xem “Hardcover token"
+msgstr "Đọc “Hardcover token.txt”"
 
 msgid "Back"
 msgstr "Quay lại"
 
 msgid "Hardcover"
-msgstr "Chất liệu"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Theo dõi những gì bạn đọc, đánh giá và bình luận sách, giữ mục tiêu đọc. Trong khi bạn đọc trên Kobo này, tiến độ của bạn sẽ tự động chuyển sang Hardcover."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Nhập ID Khách hàng"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Xem “Hardcover client id"
+msgstr "Đọc “Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "Đăng nhập bằng mã"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Thay đổi"
 
 msgid "Use a personal token instead"
-msgstr "Thay vào đó"
+msgstr "Dùng token cá nhân thay thế"
 
 msgid "Signed in as %s"
 msgstr "Đã đăng nhập với tên %s"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ID khách hàng của ứng dụng Hardcover của bạn"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Từ hardcover"
+msgstr "Từ hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Lưu"
@@ -254,8 +254,8 @@ msgstr "Kết nối với Wi-Fi để xem sách của bạn."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Chưa có gì trên kệ này. Tìm sách trong Tìm kiếm, hoặc bắt đầu đọc một cuốn sách trên Kobo này."
 
-msgid "%s pages%s"
-msgstr "%s trang%s"
+msgid "%s pages"
+msgstr "%s trang"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Trang %d của %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Tìm kiếm thất bại: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Đang tìm kiếm sách cứng…"
+msgstr "Đang tìm trên Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Tìm bất kỳ cuốn sách nào trên Hardcover, sau đó đặt trạng thái của nó, đánh giá nó hoặc thêm vào danh sách."
@@ -282,14 +282,11 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s cuốn sách"
 
-msgid "%s pages"
-msgstr "%s trang"
-
 msgid "%s readers"
 msgstr "%s đọc"
 
 msgid "Search Hardcover"
-msgstr "Hardcover"
+msgstr "Tìm trên Hardcover"
 
 msgid "Everyone"
 msgstr "Mọi người"
@@ -307,7 +304,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "Chất liệu: ★ %.2f (%s ratings)"
 
 msgid "YOUR SHELF"
-msgstr "KỆ CỦA ANH"
+msgstr "KỆ CỦA BẠN"
 
 msgid "Remove"
 msgstr "Gỡ bỏ"
@@ -328,13 +325,13 @@ msgid "Update"
 msgstr "Cập nhật"
 
 msgid "Journal"
-msgstr "Tạp chí"
+msgstr "Nhật ký đọc"
 
 msgid "Add to list"
 msgstr "Thêm vào danh sách"
 
 msgid "Review"
-msgstr "Lời bình"
+msgstr "Nhận xét"
 
 msgid "On this Kobo: %s · synced"
 msgstr "Về Kobo này: %s · đồng bộ"
@@ -349,7 +346,7 @@ msgid "Remove from your shelves?"
 msgstr "- Lấy khỏi kệ hàng của anh?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr ""
+msgstr "Xếp hạng, nhận xét và các lần đọc cuốn sách này của bạn trên Hardcover sẽ bị xóa."
 
 msgid "Page you are on"
 msgstr "Trang bạn đang xem"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "cuốn sách này"
 
 msgid "Your thoughts…"
-msgstr "Ý nghĩ của anh…"
+msgstr "Cảm nghĩ của bạn…"
 
 msgid "Who can see it?"
 msgstr "Ai có thể thấy nó?"
@@ -388,13 +385,13 @@ msgid "The line you want to remember"
 msgstr "Câu bạn muốn nhớ"
 
 msgid "Quote saved"
-msgstr "Lời trích dẫn đã được lưu"
+msgstr "Đã lưu trích dẫn"
 
 msgid "Could not load the journal"
 msgstr "Không thể tải nhật ký"
 
 msgid "Reading journal"
-msgstr "Đọc nhật ký"
+msgstr "Nhật ký đọc"
 
 msgid "%s books"
 msgstr "%s books"
@@ -409,16 +406,16 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "Bạn chưa có danh sách: tạo một danh sách trên hardcover.app."
 
 msgid "Your review"
-msgstr "Đánh giá của bạn"
+msgstr "Nhận xét của bạn"
 
 msgid "What did you think?"
 msgstr "Anh nghĩ sao?"
 
 msgid "Publish"
-msgstr "Công bố"
+msgstr "Đăng"
 
 msgid "Spoilers?"
-msgstr "Thông tin gây sốc?"
+msgstr "Có tiết lộ nội dung không?"
 
 msgid "Does your review reveal the plot?"
 msgstr "Liệu bài đánh giá của bạn có tiết lộ cốt truyện không?"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "Danh sách này là trống."
 
 msgid "Refreshing…"
-msgstr "Thư giãn…"
+msgstr "Đang làm mới…"
 
 msgid "You"
 msgstr "Bạn"
@@ -484,7 +481,7 @@ msgid "Last sync %s"
 msgstr "Đồng bộ cuối cùng %s"
 
 msgid "Not synced yet"
-msgstr "Vẫn chưa đồng bộ"
+msgstr "Chưa đồng bộ"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "Chưa có gì cả."
 
 msgid "Sign out%s"
-msgstr "Ra khỏi hệ thống %s"
+msgstr "Đăng xuất%s"
 
 msgid " · %s pages"
 msgstr " · %s trang"
 
 msgid "Linked"
-msgstr "Liên kết"
+msgstr "Đã liên kết"
 
 msgid "Search Hardcover…"
-msgstr "Tìm kiếm Hardcover…"
+msgstr "Tìm trên Hardcover…"
 
 msgid "Search for %s"
 msgstr "Tìm kiếm %s"
@@ -560,7 +557,7 @@ msgid "Which book is “%s”?"
 msgstr "“%s” là cuốn sách nào?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Đã đồng bộ"
 
 msgid "Requests"
 msgstr "Yêu cầu"
@@ -569,7 +566,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Thành viên miễn phí: 5"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Hỗ trợ: 50"
+msgstr "Người ủng hộ: 50.000 mỗi tháng"
 
 msgid "Who can see the quotes?"
 msgstr "Ai có thể xem các câu trích dẫn?"
@@ -593,7 +590,7 @@ msgid "already syncing"
 msgstr "đã đồng bộ"
 
 msgid "waiting for Wi-Fi"
-msgstr "chờ Wi-Fi"
+msgstr "đang chờ Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "đang lưu yêu cầu cho tháng này"

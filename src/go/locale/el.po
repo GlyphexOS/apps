@@ -39,16 +39,16 @@ msgid "The computer wins"
 msgstr "Ο υπολογιστής κερδίζει"
 
 msgid "By %d points."
-msgstr ""
+msgstr "Με διαφορά %d πόντων."
 
 msgid "By %s points."
-msgstr ""
+msgstr "Με διαφορά %s πόντων."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
 msgstr "Βαθμολόγηση περιοχής: ζωντανές πέτρες και τα μέρη που τις περιβάλλουν. Τα μικρά τετράγωνα στο ταμπλό δείχνουν ποιος παίρνει τι."
 
 msgid "The computer passes"
-msgstr "Ο υπολογιστής περνάει"
+msgstr "Ο υπολογιστής πάει πάσο"
 
 msgid "The computer gives up."
 msgstr "Ο υπολογιστής τα παρατάει."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Πατήστε ξανά για να παίξετε εκεί"
 
 msgid "Black to play"
-msgstr "Μαύρο για να παίξει"
+msgstr "Παίζουν τα μαύρα"
 
 msgid "White to play"
-msgstr "Τα λευκά παίζουν"
+msgstr "Παίζουν τα λευκά"
 
 msgid "Your turn"
 msgstr "Η σειρά σας"
 
 msgid "took %d"
-msgstr ""
+msgstr "%d αιχμάλωτοι"
 
 msgid "komi %s"
-msgstr "ήρθε το %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Κ: παίξε κάπου αλλού πρώτα"
@@ -93,16 +93,16 @@ msgid "None"
 msgstr "Κανένα"
 
 msgid "%d stones for Black"
-msgstr ""
+msgstr "%d πέτρες για τα μαύρα"
 
 msgid "Board"
-msgstr "Πίνακας"
+msgstr "Ταμπλό"
 
 msgid "A quarter of an hour"
 msgstr "Ένα τέταρτο της ώρας"
 
 msgid "Play against"
-msgstr "Παίξτε εναντίον"
+msgstr "Αντίπαλος"
 
 msgid "The computer"
 msgstr "Ο υπολογιστής"
@@ -114,13 +114,13 @@ msgid "Strength"
 msgstr "Δύναμη"
 
 msgid "You are"
-msgstr "Εσύ είσαι"
+msgstr "Παίζετε με"
 
 msgid "Black (begins)"
-msgstr "Μαύρο (αρχίζει)"
+msgstr "Μαύρα (ξεκινούν)"
 
 msgid "White"
-msgstr "Λευκό"
+msgstr "Λευκά"
 
 msgid "Handicap"
 msgstr "Χάντικαπ"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Πόντοι που παίρνουν τα λευκά για το δεύτερο παιχνίδι"
 
 msgid "Pass"
-msgstr "Πέρασε"
+msgstr "Πάσο"
 
 msgid "Pass?"
-msgstr "- Πέρασες;"
+msgstr "Πάσο;"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Όταν και οι δύο περάσουν το ένα μετά το άλλο, το παιχνίδι τελειώνει και μετράται."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Δεν έχει απομείνει τίποτα να κερδίσει: πέρασε."
 
 msgid "Count"
-msgstr "Κόμη"
+msgstr "Καταμέτρηση"
 
 msgid "Even"
-msgstr "Ακόμα"
+msgstr "Ισοδύναμα"
 
 msgid "Black leads by %s"
 msgstr "Τα μαύρα προηγούνται κατά %s"

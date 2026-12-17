@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Также:"
 
 msgid "Did you mean?"
-msgstr "Вы имели в виду?"
+msgstr "Возможно, вы искали?"
 
 msgid "Starts like it"
-msgstr "Начинается так"
+msgstr "Начинается так же"
 
 msgid "“%s” is not in %s"
 msgstr "«%s» не в %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "любой словарь: ни один не включен."
 
 msgid "your dictionaries"
-msgstr "ваши словари"
+msgstr "ваших словарях"
 
 msgid "Added to favourites"
 msgstr "Добавлено в избранное"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Сброс прогресса флешкарты"
 
 msgid "Card reset"
-msgstr "Сброс карты"
+msgstr "Карточка сброшена"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   «%s» является формой «%s»"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "недавний"
 
 msgid "did you mean?"
-msgstr "вы имели в виду?"
+msgstr "возможно, вы искали?"
 
 msgid "No matches"
-msgstr "Нет совпадений"
+msgstr "Ничего не найдено"
 
 msgid "Look up"
 msgstr "Найти в словаре"
 
 msgid "box %s"
-msgstr "ящик %s"
+msgstr "ячейка %s"
 
 msgid "Remove from favourites"
 msgstr "Удалить из избранного"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "в %s"
 
 msgid "Recent searches"
-msgstr "Последние поиски"
+msgstr "Недавние запросы"
 
 msgid "Favourites"
 msgstr "Избранное"
@@ -101,11 +101,11 @@ msgstr "Список слов, которые вы искали во время 
 msgid "Flashcards"
 msgstr "Картинки"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Ваши флешкарты - это ваши любимые слова%s. Чтобы добавить слово, нажмите звездочку рядом с его определением."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Ваши карточки: избранные слова и слова, которые вы искали при чтении. Чтобы добавить слово, отметьте его звездой в словарной статье."
 
-msgid " and the words you looked up while reading"
-msgstr " и слова, которые вы искали во время чтения"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Ваши карточки: избранные слова. Чтобы добавить слово, отметьте его звездой в словарной статье."
 
 msgid "OK"
 msgstr "Ладно"
@@ -113,23 +113,20 @@ msgstr "Ладно"
 msgid "All done"
 msgstr "Все сделано"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Сегодня повторять нечего (карточек: %s)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Следующие вернуться через %s день%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Следующие вернутся через %s день."
+msgstr[1] "Следующие вернутся через %s дня."
+msgstr[2] "Следующие вернутся через %s дней."
 
 msgid "Review all anyway"
-msgstr "Просмотреть все в любом случае"
+msgstr "Всё равно повторить всё"
 
 msgid "Done for today"
-msgstr "На сегодня сделано"
+msgstr "На сегодня всё"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d запомнили, %d повторили"
@@ -156,7 +153,7 @@ msgid "Show the meaning"
 msgstr "Показать значение"
 
 msgid "Again"
-msgstr "Опять"
+msgstr "Ещё раз"
 
 msgid "I knew it"
 msgstr "Я знал это"
@@ -186,7 +183,7 @@ msgid "  ·  included"
 msgstr "  ·  входит"
 
 msgid "Move up"
-msgstr "Двигайся вверх"
+msgstr "Вверх"
 
 msgid "About this dictionary"
 msgstr "О словаре"
@@ -227,19 +224,22 @@ msgstr ""
 "Нажмите на словарь, чтобы включить или выключить его; удерживайте, чтобы переместить его вверх (результаты отображаются в этом порядке). Лектерн использует те же словари."
 
 msgid "Rescan"
-msgstr "Рескан"
+msgstr "Прочитать заново"
 
-msgid "%s dictionar%s found"
-msgstr "%s словарь%s найден"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "Найден %s словарь"
+msgstr[1] "Найдено %s словаря"
+msgstr[2] "Найдено %s словарей"
 
 msgid "Small"
-msgstr "Мелкий"
+msgstr "Маленький"
 
 msgid "Medium"
 msgstr "Средний"
 
 msgid "Large"
-msgstr "Крупный"
+msgstr "Большой"
 
 msgid "Text size"
 msgstr "Размер текста"
@@ -251,7 +251,7 @@ msgid "On the first screen"
 msgstr "На первом экране"
 
 msgid "Remember searches"
-msgstr "Запомнить поиски"
+msgstr "Запоминать поиск"
 
 msgid "Keep a list of the words you look up"
 msgstr "Ведите список слов, которые вы ищете"
@@ -275,7 +275,7 @@ msgid "Reset"
 msgstr "Сбросить"
 
 msgid "Flashcards reset"
-msgstr "Сброс флешкарт"
+msgstr "Карточки сброшены"
 
 msgid "Settings"
 msgstr "Настройки"
@@ -299,7 +299,7 @@ msgid "%s to review today"
 msgstr "%s для просмотра сегодня"
 
 msgid "Nothing to review"
-msgstr "Нет ничего"
+msgstr "Повторять нечего"
 
 msgid "Browse A–Z"
 msgstr "Просмотр от А до Я"

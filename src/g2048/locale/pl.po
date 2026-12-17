@@ -5,6 +5,12 @@ msgstr ""
 "Language: pl\n"
 "Plural-Forms: nplurals=3; plural=0;\n"
 
+msgid "SCORE"
+msgstr "WYNIK"
+
+msgid "BEST"
+msgstr "REKORD"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · przesuń palcem, aby się przenieść"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Nowa gra"
 
 msgid "Keep going"
-msgstr "Idź dalej"
+msgstr "Graj dalej"
 
 msgid "No more moves"
 msgstr "Koniec z ruchami"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Wynik %s"
 
 msgid " · a new best"
 msgstr " · nowy rekord"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "Tylko ostatni ruch może zostać cofnięty"
 
 msgid "Board size"
-msgstr "Rozmiar deski"
+msgstr "Rozmiar planszy"
 
 msgid "The classic game"
 msgstr "Klasyczna gra"

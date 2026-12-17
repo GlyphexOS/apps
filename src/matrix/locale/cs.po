@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Nelze se dostat na server Matrix na „%s“”. Zkontrolujte adresu a Wi-Fi."
+msgstr "Nelze se dostat na server Matrix na „%s“. Zkontrolujte adresu a Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
 msgstr "Tento server umožňuje pouze jednotné přihlašování. Přihlaste se na jiném zařízení, vytvořte si tam přihlašovací token (nebo použijte možnost „Přihlásit pomocí tokenu“) a zadejte jej sem."
@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS na Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "Přihlášení se nezdařilo: %s"
+msgstr "Přihlášení selhalo: %s"
 
 msgid "Cannot reach that server."
 msgstr "K tomuto serveru nelze přistupovat."
@@ -45,22 +45,22 @@ msgid "%s changed their picture"
 msgstr "%s si aktualizoval"
 
 msgid " joined"
-msgstr " připojil"
+msgstr " se připojuje"
 
 msgid " left"
-msgstr " vlevo"
+msgstr " odchází"
 
 msgid " was invited"
-msgstr " byl pozván"
+msgstr " má pozvánku"
 
 msgid " was banned"
-msgstr " byl zakázán"
+msgstr " má zákaz vstupu"
 
 msgid " asked to join"
-msgstr " požádal o připojení"
+msgstr " žádá o vstup"
 
 msgid "%s named the room “%s”"
-msgstr "%s pojmenovaly místnost „%s“”"
+msgstr "%s pojmenovaly místnost „%s“"
 
 msgid "%s changed the topic"
 msgstr "%s změnil téma"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Vy"
 
 msgid "sent a picture"
-msgstr "poslal fotku"
+msgstr "poslal(a) obrázek"
 
 msgid "sent %s"
 msgstr "odesláno %s"
@@ -110,8 +110,8 @@ msgstr "%s nových zpráv · %s"
 msgid "%s invited you to %s"
 msgstr "%s vás pozval na %s"
 
-msgid "no answer for 150 s"
-msgstr "žádná odpověď na 150 s"
+msgid "Not sent: %s"
+msgstr "Neodeslané: %s"
 
 msgid "The file is gone."
 msgstr "Soubor je pryč."
@@ -140,6 +140,24 @@ msgstr "nelze zapsat %s"
 msgid "could not decrypt: %s"
 msgstr "nelze dešifrovat: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Tento účet ještě nemá zabezpečenou zálohu."
+
+msgid "That is not a valid recovery key."
+msgstr "To není platný obnovovací klíč."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Chybný obnovovací klíč nebo heslová fráze."
+
+msgid "Unlock with your recovery key first."
+msgstr "Nejdřív odemkněte obnovovacím klíčem."
+
+msgid "No key backup on the server."
+msgstr "Na serveru není záloha klíčů."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Klíč zálohy neodpovídá záloze na serveru."
+
 msgid "Matrix"
 msgstr "Matrix"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Přihlaste se ke svému účtu"
 
 msgid "Homeserver"
-msgstr "Domácí server"
+msgstr "Server"
 
 msgid "Login token"
 msgstr "Přihlašovací token"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Uživatelské jméno"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@jméno:matrix.org nebo jméno"
 
 msgid "Password"
 msgstr "Heslo"
@@ -216,7 +234,7 @@ msgid "The recovery key you saved when you set up secure backup (48 letters and 
 msgstr "Obnovovací klíč, který jste uložili při nastavování zabezpečeného zálohování (48 písmen a číslic ve skupinách po čtyřech), nebo bezpečnostní heslo."
 
 msgid "Not unlocked"
-msgstr "Není odemčené"
+msgstr "Neodemčeno"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Odemčené, ale nic tam nebylo uloženo"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "Teď ne"
 
 msgid "Declined"
-msgstr "Zamítnuto"
+msgstr "Odmítnuto"
 
 msgid "Verify"
-msgstr "Ověřte"
+msgstr "Ověřit"
 
 msgid "Connecting to your other device…"
 msgstr "Připojování k vašemu druhému zařízení…"
@@ -276,7 +294,7 @@ msgid "They don't match"
 msgstr "Neshodují se"
 
 msgid "They match"
-msgstr "Hodí se"
+msgstr "Shodují se"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Čekám na potvrzení od vašeho druhého zařízení…"
@@ -284,8 +302,11 @@ msgstr "Čekám na potvrzení od vašeho druhého zařízení…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Ověřeno. Toto zařízení nyní může číst vaše šifrované zprávy a je důvěryhodné pro ostatní zařízení."
 
-msgid "Verification stopped%s"
-msgstr "Ověření zastaveno %s"
+msgid "Verification stopped: %s"
+msgstr "Ověření přerušeno: %s"
+
+msgid "Verification stopped."
+msgstr "Ověření přerušeno."
 
 msgid "Close"
 msgstr "Zavřít"
@@ -342,16 +363,16 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "Adresa pokoje"
+msgstr "Adresa místnosti"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Přidejte se"
+msgstr "Připojit se"
 
 msgid "Joining…"
-msgstr "Připojuji se…"
+msgstr "Vstupuje se…"
 
 msgid "From %s"
 msgstr "Od %s"
@@ -363,7 +384,7 @@ msgid "%s invited you."
 msgstr "%s vás pozval."
 
 msgid "Decline"
-msgstr "Zamítnuto"
+msgstr "Odmítnout"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Zatím žádné chaty. Klepnutím na + spustíte nový."
@@ -377,8 +398,11 @@ msgstr "Tento chat není k dispozici"
 msgid "Encrypted · "
 msgstr "Šifrované · "
 
-msgid "%s members"
-msgstr "%s členů"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s člen"
+msgstr[1] "%s členové"
+msgstr[2] "%s členů"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Přejeďte prstem doprava nebo klepněte sem pro zobrazení starších zpráv"
@@ -396,10 +420,10 @@ msgid "Loading the picture…"
 msgstr "Načítám obrázek…"
 
 msgid "file"
-msgstr "file"
+msgstr "soubor"
 
-msgid "%stap to download"
-msgstr "%stap ke stažení"
+msgid "Tap to download"
+msgstr "Klepnutím stáhnete"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Neodeslané: %s (podržte pro opakování)"
@@ -450,7 +474,7 @@ msgid "Send"
 msgstr "Odeslat"
 
 msgid "Send again"
-msgstr "Odeslat znovu"
+msgstr "Poslat znovu"
 
 msgid "Reply"
 msgstr "Odpověď"
@@ -459,7 +483,7 @@ msgid "React…"
 msgstr "Reagovat…"
 
 msgid "React"
-msgstr "Reag"
+msgstr "Reagovat"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Palce nahoru"
@@ -542,11 +566,14 @@ msgstr "Oznámení: vypnuto"
 msgid "Notifications: on"
 msgstr "Oznámení: zapnuto"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Klepnutím na ně je pro tento chat změníte na %s"
+msgid "Tap to turn them on for this chat"
+msgstr "Klepnutím je pro tento chat zapnete"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Klepnutím je pro tento chat vypnete"
+
+msgid "Members (%s)"
+msgstr "Členové (%s)"
 
 msgid "Leave this chat"
 msgstr "Opusťte tento chat"
@@ -558,7 +585,7 @@ msgid "You stop receiving its messages."
 msgstr "Přestanete dostávat jeho zprávy."
 
 msgid "Leave"
-msgstr "Odejděte"
+msgstr "Odejít"
 
 msgid "Chat"
 msgstr "Chat"
@@ -606,10 +633,13 @@ msgid "Send read receipts"
 msgstr "Odesílání potvrzení o přečtení"
 
 msgid "Others see when you read their messages"
-msgstr ""
+msgstr "Ostatní uvidí, kdy jste jejich zprávy přečetli"
 
 msgid "This device: %s"
 msgstr "Toto zařízení: %s"
+
+msgid "verified"
+msgstr "ověřeno"
 
 msgid "not verified"
 msgstr "neověřeno"
@@ -636,7 +666,7 @@ msgid "%s room keys on this device"
 msgstr "%s klíče pokoje na tomto zařízení"
 
 msgid "Sessions"
-msgstr "Sessions"
+msgstr "Relace"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "Vaše přihlášená zařízení: přejmenovat, odhlásit"
@@ -710,11 +740,20 @@ msgstr "Změnil jsem svůj profilový obrázek"
 msgid "Sending %s…"
 msgstr "Odesílání %s…"
 
-msgid "Not sent: %s"
-msgstr "Neodeslané: %s"
+msgid "You have no other device signed in to this account."
+msgstr "K tomuto účtu není přihlášené žádné další zařízení."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi připojeno"
+msgid "The key list did not match"
+msgstr "Seznam klíčů se neshodoval"
 
-msgid "woke up"
-msgstr "probudil"
+msgid "A key did not match"
+msgstr "Klíč se neshodoval"
+
+msgid "The emoji did not match"
+msgstr "Emoji se neshodovala"
+
+msgid "Only emoji verification is supported"
+msgstr "Podporuje se jen ověření pomocí emoji"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Klíč druhého zařízení neodpovídal tomu, co oznámilo"

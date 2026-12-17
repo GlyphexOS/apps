@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "%s तक"
 
 msgid "Repeats"
-msgstr "दोहराता है"
+msgstr "दोहराव"
 
 msgid "None"
 msgstr "कोई नहीं"
 
 msgid "When it starts"
-msgstr "जब यह शुरू हो जाएगा"
+msgstr "शुरू होने पर"
 
 msgid "5 minutes before"
 msgstr "5मिनट पहले"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "शीर्षक"
 
 msgid "Starts"
-msgstr "शुरू होती है"
+msgstr "शुरू"
 
 msgid "At"
-msgstr "ए"
+msgstr "समय"
 
 msgid "Ends"
-msgstr "अंत"
+msgstr "समाप्त"
 
 msgid "Until and including"
 msgstr "तक और शामिल है"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "दोहराओ"
 
 msgid "Repeat until"
-msgstr "तब तक दोहराएं जब तक कि"
+msgstr "कब तक दोहराएँ"
 
 msgid "for ever"
 msgstr "हमेशा के लिए"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "नोट"
 
 msgid "New event"
-msgstr "नई घटना"
+msgstr "नया कार्यक्रम"
 
 msgid "Change the event"
 msgstr "घटना बदलें"
@@ -162,19 +162,19 @@ msgid "Change"
 msgstr "बदलें"
 
 msgid "Copy to mine"
-msgstr "मेरे पास नक़ल"
+msgstr "मेरे कैलेंडर में कॉपी करें"
 
 msgid "Copied to your own events"
 msgstr "अपनी ही घटनाओं में नक़ल कर लिया गया है"
 
 msgid "Event"
-msgstr "घटना"
+msgstr "कार्यक्रम"
 
 msgid "read %s"
 msgstr "%s पढ़ा"
 
 msgid "finished %s"
-msgstr "%s समाप्त"
+msgstr "%s पूरा किया"
 
 msgid "Nothing planned"
 msgstr "कोई योजना नहीं"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "हिंदू छुट्टियां"
 
 msgid "Holidays"
-msgstr "छुट्टियां"
+msgstr "त्योहार"
 
 msgid "Not loaded: %s"
 msgstr "लोड नहीं: %s"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "हो गया"
 
 msgid "Show how much I read"
-msgstr "दिखाओ कि मैंने कितना पढ़ा है"
+msgstr "दिखाएँ कि मैं कितना पढ़ता/पढ़ती हूँ"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "महीने में एक छोटी सी बार, और किताबें एक दिन में समाप्त हो गईं"
 
 msgid "Import an .ics file…"
-msgstr "एक"
+msgstr ".ics फ़ाइल आयात करें…"
 
 msgid "Choose a calendar file"
 msgstr "एक पंचांग फ़ाइल चुनें"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "मेरी घटनाओं का निर्यात करें"
 
 msgid "As Documents/Calendar.ics"
-msgstr "जैसे कि दस्तावेज़/कैलेंडर"
+msgstr "Documents/Calendar.ics के रूप में"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Documents/Calendar"
+msgstr "Documents/Calendar.ics के रूप में सहेजा गया"
 
 msgid "Calendars"
 msgstr "कैलेंडर"

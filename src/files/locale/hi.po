@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%s को मिटाया नहीं जा सका"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "नहीं मिला: %s"
 
 msgid "folders nested too deeply"
 msgstr "फ़ोल्डर बहुत गहराई से नेस्ट किए गए हैं"
@@ -47,8 +47,10 @@ msgstr "%s की नक़ल की गई: एक फ़ोल्डर ख�
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s को खिसकाएँ: एक फ़ोल्डर खोलें और चिपकाएँ पर टैप करें"
 
-msgid "Delete %s item%s?"
-msgstr "%s वस्तु%s मिटाएँ?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s आइटम हटाएँ?"
+msgstr[1] "%s आइटम हटाएँ?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "वे एसडी कार्ड से मिटा दिए जाते हैं। यह पहले जैसा नहीं हो सकता है।"
@@ -57,7 +59,7 @@ msgid "Delete"
 msgstr "हटाएँ"
 
 msgid "Deleted"
-msgstr "हटाया गया"
+msgstr "मिटाया गया"
 
 msgid "%s could not be deleted"
 msgstr "%s को मिटाया नहीं जा सका"
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "%s की नक़ल कर रहा है: %d%%"
 
 msgid "Stopped: %s"
-msgstr "रोक दिया: %s"
+msgstr "रुका: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s आइटम ले जाया गया"
+msgstr[1] "%s आइटम ले जाए गए"
 
-msgid "Moved "
-msgstr "खिसका दिया गया "
-
-msgid "Copied "
-msgstr "कॉपी हुआ "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s आइटम कॉपी हुआ"
+msgstr[1] "%s आइटम कॉपी हुए"
 
 msgid "New folder"
 msgstr "नया फ़ोल्डर"
@@ -150,31 +153,31 @@ msgid "No installed app opens this kind of file"
 msgstr "कोई भी स्थापित एप्लिकेशन इस तरह की फ़ाइल को नहीं खोलता है"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr ".%s फ़ाइलें हमेशा खोलता है"
 
 msgid "Reading manager"
 msgstr "पठन ऐप"
 
 msgid "App"
-msgstr ""
+msgstr "ऐप"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s अब हर .%s फ़ाइल खोलेगा"
 
 msgid "Open “%s” with"
 msgstr "“%s” को इस के साथ खोलें"
 
 msgid "Forget choice"
-msgstr "विकल्प भूल जाओ"
+msgstr "चुनाव भूल जाएँ"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%s फ़ाइलें फिर से डिफ़ॉल्ट ऐप में खुलेंगी"
 
 msgid "No app opens this kind of file."
 msgstr "कोई भी ऐप इस तरह की फ़ाइल को नहीं खोलता है।"
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr ".%s फ़ाइलें हमेशा उसी से खोलने के लिए किसी ऐप को दबाए रखें"
 
 msgid "Cannot open “%s”"
 msgstr "“%s” को खोल नहीं सकता"
@@ -185,17 +188,19 @@ msgstr "इससे खोलें…"
 msgid "Where: %s"
 msgstr "कहाँ: %s"
 
-msgid "Size: %s%s"
-msgstr "आकार: %s%s"
+msgid "Size: %s"
+msgstr "आकार: %s"
 
-msgid " in %d file%s"
-msgstr " %d फ़ाइल में%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d फ़ाइल"
+msgstr[1] "%d फ़ाइलें"
 
 msgid "Changed: %s"
 msgstr "बदल गया: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "प्रकार: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (हमेशा %s के साथ खोला जाता है)"

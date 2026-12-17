@@ -52,8 +52,7 @@ local function plans_screen()
         if not open then sub = trf("Finished: all %s days", total)
         else
           local behind = cal - done
-          sub = trf("Day %d of %d  ·  %d%%%s", open, total, math.floor(100 * done / total),
-            behind > 1 and (trf("  ·  %s days behind", behind)) or (behind <= 0 and tr("  ·  ahead") or tr("  ·  on track")))
+          sub = trf("Day %d of %d  ·  %d%%", open, total, math.floor(100 * done / total)) .. (behind > 1 and (trf("  ·  %s days behind", behind)) or (behind <= 0 and tr("  ·  ahead") or tr("  ·  on track")))
         end
       end
       out[#out + 1] = { title = p.name, sub = sub, check = st ~= nil, p = p }
@@ -66,7 +65,7 @@ local function plans_screen()
     local open, cal = C.plan_today(p.id)
     local list = {}
     for d = 1, #days do
-      list[#list + 1] = { title = trf("Day %s%s", d, (d == cal and tr("  (today)") or "")), sub = C.reading_text(days[d]), check = st.done[d] == true, d = d }
+      list[#list + 1] = { title = trf("Day %s", d) .. (d == cal and tr("  (today)") or ""), sub = C.reading_text(days[d]), check = st.done[d] == true, d = d }
     end
     local s2
     s2 = ui.list_screen{ title = p.name, subtitle = tr("Tap a day to read it; hold to mark it"), items = list, item_h = 116,
@@ -256,7 +255,7 @@ function Home:draw_self()
         S.rrect_outline(M, y, W - 2 * M, 120, 24, 2, ui.BLACK)
         S.text(M + 30, y + 16, trf("%s  ·  DAY %s OF %s", (p.name:upper()), open, total), fl, ui.DARK)
         S.text_ellipsis(M + 30, y + 50, C.reading_text(C.plan_days(p.id)[open]), ui.font(28, true), W - 2 * M - 60)
-        if cal - open > 0 then S.text(M + 30, y + 86, trf("%s day%s to catch up", (cal - open), (cal - open == 1 and "" or "s")), ui.font(20), ui.DARK) end
+        if cal - open > 0 then S.text(M + 30, y + 86, trn("%s day to catch up", "%s days to catch up", cal - open), ui.font(20), ui.DARK) end
         local pid, day = p.id, open
         self.zones[#self.zones + 1] = { y = y, h = 120, fn = function() R.open_plan(pid, day) end }
         y = y + 140

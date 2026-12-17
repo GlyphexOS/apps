@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "your goal could not be created on Hardcover: %s"
-msgstr ""
+msgstr "target Anda tidak dapat dibuat di Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Tidak ada “Hardcover client id.txt” di folder home Anda."
+msgstr "Tidak ada “Hardcover client id.txt” di folder Anda."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Masukkan ID Klien dari aplikasi Hardcover Anda."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "Itu tidak terlihat seperti ID Klien: salin yang ditampilkan di bawah aplikasi Anda di hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "tidak ada koneksi"
+msgstr "tidak ada sambungan"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Hardcover tidak tahu ID Klien ini. Periksa di bawah aplikasi Anda di hardcover.app/account/developer-apps, lalu tekan “Change” untuk mengetiknya lagi."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Aplikasi Hardcover Anda tidak mengizinkan log in dengan kode. Sunting di hardcover.app/account/developer-apps dan aktifkan “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Aplikasi Hardcover Anda tidak memiliki izin. Sunting di hardcover %s."
+msgstr "Aplikasi Hardcover Anda kekurangan izin. Ubah di hardcover.app/account/developer-apps dan centang: %s."
 
 msgid "no answer"
 msgstr "tidak ada jawaban"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Pertama, ketik ID Klien dari aplikasi Hardcover Anda."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Tidak ada “Hardcover token.txt” di folder home Anda."
+msgstr "Tidak ada “Hardcover token.txt” di folder Anda."
 
 msgid "Type the token."
 msgstr "Masukkan token."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "tidak ada pengguna"
 
 msgid "Want to read"
-msgstr "Ingin membaca"
+msgstr "Ingin dibaca"
 
 msgid "Currently reading"
-msgstr "Saat ini sedang membaca"
+msgstr "Sedang dibaca"
 
 msgid "Read"
 msgstr "Baca"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "Dijeda"
 
 msgid "Did not finish"
-msgstr "Belum selesai"
+msgstr "Tidak selesai"
 
 msgid "Ignored"
 msgstr "Diabaikan"
@@ -138,10 +138,10 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Ketik token di sini, atau simpan sebagai “Hardcover token.txt” di folder utama pembaca ini (melalui USB atau FTP) dan baca dari file. Berkas tersebut dihapus setelah token bekerja."
 
 msgid "Type the token"
-msgstr "Masukkan token"
+msgstr "Ketik token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Baca “Hardcover token"
+msgstr "Baca “Hardcover token.txt”"
 
 msgid "Back"
 msgstr "Kembali"
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Masukkan ID Klien"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Baca “Hardcover client id"
+msgstr "Baca “Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "Daftar masuk dengan kode"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Ubah"
 
 msgid "Use a personal token instead"
-msgstr "Gunakan token pribadi sebagai gantinya"
+msgstr "Pakai token pribadi saja"
 
 msgid "Signed in as %s"
 msgstr "Terdaftar sebagai %s"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ID klien dari aplikasi Hardcover Anda"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Dari hardcover"
+msgstr "Dari hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Simpan"
@@ -254,8 +254,8 @@ msgstr "Sambungkan ke Wi-Fi untuk melihat buku Anda."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Belum ada apa-apa di rak ini. Cari buku di Search, atau mulailah membaca satu di Kobo ini."
 
-msgid "%s pages%s"
-msgstr "%s halaman%s"
+msgid "%s pages"
+msgstr "%s halaman"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Halaman %d dari %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Pencarian gagal: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Mencari Hardcover…"
+msgstr "Mencari di Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Cari buku manapun di Hardcover, kemudian atur statusnya, tingkatkan atau tambahkan ke daftar."
@@ -282,14 +282,11 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s buku"
 
-msgid "%s pages"
-msgstr "%s halaman"
-
 msgid "%s readers"
 msgstr "%s pembaca"
 
 msgid "Search Hardcover"
-msgstr "Hardcover"
+msgstr "Cari di Hardcover"
 
 msgid "Everyone"
 msgstr "Semua orang"
@@ -307,7 +304,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "Hardcover: ★ %.2f (%s rating)"
 
 msgid "YOUR SHELF"
-msgstr "RACK ANDA"
+msgstr "RAK ANDA"
 
 msgid "Remove"
 msgstr "Hilangkan"
@@ -334,7 +331,7 @@ msgid "Add to list"
 msgstr "Tambahkan ke daftar"
 
 msgid "Review"
-msgstr "Review"
+msgstr "Ulasan"
 
 msgid "On this Kobo: %s · synced"
 msgstr "Pada Kobo ini: %s · disensorkan"
@@ -343,7 +340,7 @@ msgid "Put it on a shelf first"
 msgstr "Letakkan di rak dulu"
 
 msgid "Not changed: %s"
-msgstr "Tidak berubah: %s"
+msgstr "Tidak diubah: %s"
 
 msgid "Remove from your shelves?"
 msgstr "- Singkirkan dari rak-rak Anda?"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "buku ini"
 
 msgid "Your thoughts…"
-msgstr "Pikiran Anda… Pemikiran Anda…"
+msgstr "Kesan Anda…"
 
 msgid "Who can see it?"
 msgstr "Siapa yang bisa melihatnya?"
@@ -415,10 +412,10 @@ msgid "What did you think?"
 msgstr "Apa yang Anda pikirkan?"
 
 msgid "Publish"
-msgstr "Publik"
+msgstr "Terbitkan"
 
 msgid "Spoilers?"
-msgstr "Spoiler?"
+msgstr "Ada bocoran cerita?"
 
 msgid "Does your review reveal the plot?"
 msgstr "Apakah ulasan Anda mengungkapkan plot?"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "Daftar ini kosong."
 
 msgid "Refreshing…"
-msgstr "Menyegarkan…"
+msgstr "Memuat ulang…"
 
 msgid "You"
 msgstr "Anda"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "Belum ada apa-apa."
 
 msgid "Sign out%s"
-msgstr "Keluar %s"
+msgstr "Keluar%s"
 
 msgid " · %s pages"
 msgstr " · %s halaman"
 
 msgid "Linked"
-msgstr "Terhubung"
+msgstr "Tertaut"
 
 msgid "Search Hardcover…"
-msgstr "Cari Hardcover…"
+msgstr "Cari di Hardcover…"
 
 msgid "Search for %s"
 msgstr "Cari %s"
@@ -560,7 +557,7 @@ msgid "Which book is “%s”?"
 msgstr "Buku mana yang “%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Disinkronkan"
 
 msgid "Requests"
 msgstr "Permintaan"
@@ -569,7 +566,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Anggota gratis: 5"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Pendukung: 50"
+msgstr "Pendukung: 50.000 sebulan"
 
 msgid "Who can see the quotes?"
 msgstr "Siapa yang bisa melihat kutipan?"

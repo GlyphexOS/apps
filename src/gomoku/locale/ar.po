@@ -23,17 +23,17 @@ msgstr "لاعبان"
 msgid "You (%s) vs computer · %s"
 msgstr "أنت (%s) ضد الحاسوب · %s"
 
+msgid "Black"
+msgstr "الأسود"
+
+msgid "White"
+msgstr "الأبيض"
+
 msgid "Thinking…"
 msgstr "يفكر…"
 
 msgid "%s to play"
-msgstr "%s لللعب"
-
-msgid "Black"
-msgstr "أسود"
-
-msgid "White"
-msgstr "أبيض"
+msgstr "الدور: %s"
 
 msgid "Your move"
 msgstr "أنت تحرك"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "يفوز الحاسوب"
 
 msgid "Look"
-msgstr "انظر"
+msgstr "إلقاء نظرة"
 
 msgid "New game"
 msgstr "لعبة جديدة"
@@ -67,21 +67,21 @@ msgstr "انظر إلى الأمام (على الأكثر)"
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] "صفر من التحركات"
-msgstr[1] "حركة واحدة"
-msgstr[2] "حركتان"
-msgstr[3] "%s حركات"
-msgstr[4] "%s خطوة"
-msgstr[5] "%s خطوة"
+msgstr[0] "%s نقلات"
+msgstr[1] "نقلة واحدة (%s)"
+msgstr[2] "نقلتان (%s)"
+msgstr[3] "%s نقلات"
+msgstr[4] "%s نقلة"
+msgstr[5] "%s نقلة"
 
 msgid "Thinking time"
-msgstr "وقت للتفكير"
+msgstr "وقت التفكير"
 
 msgid "%s s at most"
 msgstr "%s ثانية على الأكثر"
 
 msgid "Moves considered"
-msgstr "تم النظر في التحركات"
+msgstr "النقلات المدروسة"
 
 msgid "Randomness"
 msgstr "العشوائية"
@@ -108,7 +108,7 @@ msgid "Thinks a few seconds"
 msgstr "يفكر لثواني قليلة"
 
 msgid "Opponent"
-msgstr "المعارض"
+msgstr "الخصم"
 
 msgid "The computer"
 msgstr "الحاسوب"
@@ -120,7 +120,7 @@ msgid "Who starts"
 msgstr "من يبدأ"
 
 msgid "You (black)"
-msgstr "أنت (أسود)"
+msgstr "أنت (الأسود)"
 
 msgid "Random"
 msgstr "عشوائي"

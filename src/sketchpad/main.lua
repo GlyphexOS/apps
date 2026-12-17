@@ -139,7 +139,7 @@ local function open_canvas(name)
     end
     if name then write(name); return end
     local t = gx.time.localtime()
-    local default = t and trf("Sketch %04d-%02d-%02d %02d.%02d", t.year, t.month, t.day, t.hour, t.min) or tr("Sketch")
+    local default = t and string.format("%s %04d-%02d-%02d %02d.%02d", tr("Sketch"), t.year, t.month, t.day, t.hour, t.min) or tr("Sketch")
     ui.ask_text{ title = tr("Name this sketch"), text = default, done_label = tr("Save"), allow_empty = false, max_len = 60,
       validate = function(v)
         local nm = sanitize(v)

@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s şimdi gri (%s)."
 
 msgid "file is"
-msgstr "dosya is"
+msgstr "dosya"
 
 msgid "files are"
-msgstr "dosyaları"
+msgstr "dosya"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s, %s oldu: %s %% az."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s zaten gri."
 
 msgid "file was"
-msgstr "dosya was"
+msgstr "dosya"
 
 msgid "files were"
-msgstr "dosyalar vardı"
+msgstr "dosya"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s olduğu gibi bırakıldı (yazılamayan bir biçimde veya hasar görmüş)."
 
 msgid "picture was"
-msgstr "resim var"
+msgstr "resim"
 
 msgid "pictures were"
-msgstr "resimler vardı"
+msgstr "resim"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Durduruldu: gerisi değişmedi."
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Kütüphanede henüz EPUB, CBZ veya CBR dosyaları yok. (PDF ve MOBI kitapları değiştirilemez"
 
 msgid "Nothing matches."
-msgstr "Hiçbir şey eşleşmedi."
+msgstr "Eşleşen yok."
 
 msgid "High"
 msgstr "Yüksek"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Resimlerini gri mi yapsın?"
 
 msgid "Grey already"
-msgstr "Grey zaten"
+msgstr "Zaten gri"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s'de renk yok. Yapacak bir şey yok."

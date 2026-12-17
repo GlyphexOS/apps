@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d كيلوبايت/ثانية"
@@ -18,7 +18,7 @@ msgid "%s min left"
 msgstr "تبقى %s دقيقة"
 
 msgid "%d h %02d left"
-msgstr ""
+msgstr "بقي %d س %02d د"
 
 msgid "%s days left"
 msgstr "تبقى %s يوما"
@@ -39,7 +39,7 @@ msgid "Failed: %s"
 msgstr "فشل: %s"
 
 msgid "Paused%s"
-msgstr "تم إيقاف %s"
+msgstr "متوقف مؤقتًا%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
 msgstr "  ·  %d%%  ·  %s من %s"
@@ -53,8 +53,8 @@ msgstr "في انتظار البدء"
 msgid "Connecting…"
 msgstr "جارٍ الاتصال…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "يجري الحصول على قائمة الملفات من الأقران…%s"
+msgid "Getting the file list from peers…"
+msgstr "يجري الحصول على قائمة الملفات من الأقران…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s من الأقران"
@@ -65,11 +65,11 @@ msgstr "أتحقق من البيانات الموجودة على البطاقة�
 msgid "%s of %s"
 msgstr "%s من %s"
 
-msgid "%s peers%s"
-msgstr "%s من الأقران%s"
+msgid "%s peers"
+msgstr "%s أقران"
 
 msgid " (%s seeds)"
-msgstr " (%s بذور)"
+msgstr " (%s باذر)"
 
 msgid "That did not work"
 msgstr "لم ينجح ذلك"
@@ -84,10 +84,10 @@ msgid "Download added"
 msgstr "تم إضافة تنزيل"
 
 msgid "Try again"
-msgstr "حاول مجددًا"
+msgstr "إعادة المحاولة"
 
 msgid "Resume"
-msgstr "سيرتك الذاتية"
+msgstr "استئناف"
 
 msgid "Pause"
 msgstr "إيقاف مؤقت"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "حذف"
 
 msgid "Nothing downloading"
-msgstr "لا شيء يتم تنزيله"
+msgstr "لا يوجد تنزيل جارٍ"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s في القائمة"
@@ -169,7 +169,7 @@ msgid "Download"
 msgstr "تنزيل"
 
 msgid "A .torrent file…"
-msgstr "ملف"
+msgstr "ملف .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "من ملفاتك المنسدلة أو أي مكان على البطاقة"
@@ -193,10 +193,10 @@ msgid "Saved to"
 msgstr "لقد تم حفظه إلى"
 
 msgid "From"
-msgstr "من"
+msgstr "المصدر"
 
 msgid "Pieces"
-msgstr "قطع"
+msgstr "الأجزاء"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d من %d  (%s لكل)"
@@ -220,16 +220,16 @@ msgid "Files"
 msgstr "الملفات"
 
 msgid "Trackers"
-msgstr "أجهزة التتبع"
+msgstr "المتتبعات"
 
 msgid "The file list comes from the peers first…"
 msgstr "تأتي قائمة الملفات من الأقران أولا…"
 
 msgid "  (seed)"
-msgstr "  (بذور)"
+msgstr "  (باذر)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr ""
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  لديه %d%%  ·  استُلم %s"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  في انتظار دورها"
@@ -306,9 +306,6 @@ msgstr "اتصالات التورنت"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "ويمكن أن يكون العدد أكبر من ذلك أسرع؛ ويتوفر في شبكة Wi-Fi مساحة لحوالي 12"
 
-msgid "%s peers"
-msgstr "%s من الأقران"
-
 msgid "Speed limit"
 msgstr "الحد الأقصى للسرعة"
 
@@ -325,7 +322,7 @@ msgid "Peer exchange"
 msgstr "تبادل الأقران"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "اعرف المزيد عن الأقران من الأقران المتصلين"
+msgstr "التعرف على أقران آخرين من المتصلين"
 
 msgid "Clear finished downloads"
 msgstr "إزالة الملفات المنقولة التي تم تنزيلها"

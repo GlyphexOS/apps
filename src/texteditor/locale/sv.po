@@ -14,8 +14,8 @@ msgstr "Sparat"
 msgid "New text"
 msgstr "Ny text"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Rader %d–%d av %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Infoga en rad nedanför"
 
 msgid "Duplicate line"
-msgstr "Dubbelrad"
+msgstr "Dubblera raden"
 
 msgid "Delete line"
 msgstr "Radera rad"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "”%s” hittades inte"
 
 msgid "Find"
-msgstr "Hitta"
+msgstr "Sök"
 
 msgid "Save as"
 msgstr "Spara som"
@@ -84,7 +84,7 @@ msgid "Save changes to %s?"
 msgstr "Spara ändringar till %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "Dina ändringar går förlorade annars."
+msgstr "Annars går dina ändringar förlorade."
 
 msgid "Don't save"
 msgstr "Spara inte"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Gå"
 
 msgid "Find next"
-msgstr "Hitta nästa"
+msgstr "Sök nästa"
 
 msgid "Don't wrap long lines"
 msgstr "Snurra inte om långa linjer"
 
 msgid "Wrap long lines"
-msgstr "Slå om långa linjer"
+msgstr "Radbryt långa rader"
 
 msgid "Proportional font"
 msgstr "Proportionellt teckensnitt"

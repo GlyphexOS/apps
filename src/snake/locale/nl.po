@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Relaxed"
-msgstr "Ontspannen"
+msgstr "Luchtig"
 
 msgid "Normal"
 msgstr "Normaal"
@@ -17,14 +17,14 @@ msgstr "Snel"
 msgid "Score %s"
 msgstr "Score %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "Beste %s"
 
 msgid ", walls"
-msgstr ", muren"
+msgstr ", met muren"
 
 msgid ", wraps around"
-msgstr ", omhult"
+msgstr ", zonder muren"
 
 msgid "Game over · tap to play again"
 msgstr "Game over · tik om opnieuw te spelen"
@@ -42,7 +42,7 @@ msgid " · walls"
 msgstr " · muren"
 
 msgid " · wraps around"
-msgstr " · omhult"
+msgstr " · zonder muren"
 
 msgid "Walls: on"
 msgstr "Muren: aan"

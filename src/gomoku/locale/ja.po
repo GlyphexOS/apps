@@ -18,16 +18,10 @@ msgid "Custom"
 msgstr "カスタム"
 
 msgid "Two players"
-msgstr ""
+msgstr "2人で対戦"
 
 msgid "You (%s) vs computer · %s"
 msgstr "あなた (%s) vs コンピュータ · %s"
-
-msgid "Thinking…"
-msgstr "考え中…"
-
-msgid "%s to play"
-msgstr "プレイするには %s が必要です"
 
 msgid "Black"
 msgstr "黒"
@@ -35,14 +29,20 @@ msgstr "黒"
 msgid "White"
 msgstr "白"
 
+msgid "Thinking…"
+msgstr "考え中…"
+
+msgid "%s to play"
+msgstr "%sの番"
+
 msgid "Your move"
 msgstr "あなたの番です"
 
 msgid "Five or more in a row wins"
-msgstr ""
+msgstr "5つ以上並べると勝ち"
 
 msgid "Exactly five in a row wins"
-msgstr ""
+msgstr "ちょうど5つ並べると勝ち"
 
 msgid "%s wins"
 msgstr "%s が勝ち"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "コンピュータが勝つ"
 
 msgid "Look"
-msgstr "見て"
+msgstr "盤を見る"
 
 msgid "New game"
 msgstr "新しいゲーム"
@@ -67,16 +67,16 @@ msgstr "前を見ろ"
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] "%s手目"
+msgstr[0] "%s手"
 
 msgid "Thinking time"
-msgstr "考えてみる時間だ"
+msgstr "考える時間"
 
 msgid "%s s at most"
 msgstr "最大で %s s"
 
 msgid "Moves considered"
-msgstr "考えてるぞ"
+msgstr "検討する手の数"
 
 msgid "Randomness"
 msgstr "ランダム性"
@@ -91,10 +91,10 @@ msgid "Gomoku"
 msgstr "五目"
 
 msgid "five or more"
-msgstr ""
+msgstr "5つ以上"
 
 msgid "exactly five"
-msgstr ""
+msgstr "ちょうど5つ"
 
 msgid "Level"
 msgstr "レベル"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "友達がこのリーダーにいる"
 
 msgid "Who starts"
-msgstr "誰が始める"
+msgstr "先手"
 
 msgid "You (black)"
-msgstr "あなた（黒人）"
+msgstr "あなた(黒)"
 
 msgid "Random"
 msgstr "ランダム"
@@ -124,19 +124,19 @@ msgid "Rules"
 msgstr "ルール"
 
 msgid "Five or more in a row"
-msgstr ""
+msgstr "5つ以上並べる"
 
 msgid "Exactly five"
-msgstr ""
+msgstr "ちょうど5つ"
 
 msgid "Exactly five (overlines do not win)"
-msgstr ""
+msgstr "ちょうど5つ(長連は勝ちになりません)"
 
 msgid "Statistics"
 msgstr "統計"
 
 msgid "%s won, %s lost at %s"
-msgstr ""
+msgstr "%s勝 %s敗(%s)"
 
 msgid "No games yet"
 msgstr "まだゲームはない"

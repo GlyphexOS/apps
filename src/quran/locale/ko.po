@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "메카"
 
 msgid "Madina"
-msgstr ""
+msgstr "메디나"
 
 msgid "Fajr"
-msgstr "화재"
+msgstr "파즈르"
 
 msgid "Sunrise"
 msgstr "일출"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "에스라"
 
 msgid "Maghrib"
-msgstr "마그리브"
+msgstr "마그립"
 
 msgid "Isha"
 msgstr "난 이사야"
 
 msgid "Prayer time"
-msgstr "기도 시간입니다"
+msgstr "예배 시간"
 
 msgid "Where are you?"
-msgstr "어디에 있니?"
+msgstr "어디에 계신가요?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "귀하의 시간대에 있는 도시; 그것은이 리더에 남아있다"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "방법"
 
 msgid "Fajr %s°"
-msgstr "불 %s°"
+msgstr "파즈르 %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "이샤는 마그리브 후 %d 분입니다"
 
 msgid "Isha %s°"
-msgstr "나는 %s°였다"
+msgstr "이샤 %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "파즈르와 이샤가 어떻게 작동하는지"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "샤피, 말리키, 한발리"
 
 msgid "Adjust by minutes"
-msgstr "분 단위로 조정합니다"
+msgstr "분 단위로 조정"
 
 msgid "To match your mosque"
 msgstr "너희 모스크와 잘 어울려"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "조정"
 
 msgid "The month began"
-msgstr "한 달이 시작되었다"
+msgstr "달이 시작됨"
 
 msgid "2 days later"
 msgstr "2일 후"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "하루 후에요"
 
 msgid "As calculated"
-msgstr "계산대로요"
+msgstr "계산대로"
 
 msgid "1 day earlier"
 msgstr "1일 전"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "한 번"
 
 msgid "Morning adhkar"
-msgstr "아침 adhkar"
+msgstr "아침 아드카르"
 
 msgid "Evening adhkar"
-msgstr "저녁 adhkar"
+msgstr "저녁 아드카르"
 
 msgid "Duas of the Quran"
 msgstr "꾸란의 두아스"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "찬양"
 
 msgid "Phrase"
-msgstr "문장"
+msgstr "구절"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "셀 때는 아무데나 탭합니다  ·  전체의 %d"
@@ -304,7 +304,7 @@ msgid "They are loaded again when you open them"
 msgstr "열면 다시 로드됩니다"
 
 msgid "Delete them?"
-msgstr "삭제하시겠습니까?"
+msgstr "삭제할까요?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "번역, 북마크 및 노트가 남아 있습니다."
@@ -313,7 +313,7 @@ msgid "Delete"
 msgstr "삭제"
 
 msgid "Deleted"
-msgstr "삭제됨"
+msgstr "삭제함"
 
 msgid "About"
 msgstr "정보"
@@ -331,7 +331,7 @@ msgstr ""
 "기도 시간과 히즈라 달력은 계산되므로, 그것들이 다를 때는 당신의 사원을 따르십시오."
 
 msgid "CONTINUE READING"
-msgstr "계속 읽어보세요"
+msgstr "이어서 읽기"
 
 msgid "START READING"
 msgstr "읽기 시작해"
@@ -355,7 +355,7 @@ msgid "Bookmarks"
 msgstr "북마크"
 
 msgid "Duas"
-msgstr "둘, 셋"
+msgstr "두아"
 
 msgid "Adhkar"
 msgstr "아드카르"
@@ -367,7 +367,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "%s에서 밝혀졌습니다  ·  %d절"
 
 msgid "prostration"
-msgstr "엎드려"
+msgstr "사즈다(엎드려 절하기)"
 
 msgid "Explained together with verse %d"
 msgstr "%d절과 함께 설명합니다"
@@ -402,11 +402,18 @@ msgstr "메모를 추가합니다"
 msgid "Every translation"
 msgstr "모든 번역"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "번역 %d개"
+
 msgid "academic, by a non-Muslim"
 msgstr "학문적이고, 비무슬림에 의해"
 
 msgid "get"
-msgstr "얻다"
+msgstr "받기"
+
+msgid "Connect to Wi-Fi first"
+msgstr "먼저 Wi-Fi에 연결하세요"
 
 msgid "Loading %s…"
 msgstr "%s 읽는 중…"
@@ -417,17 +424,29 @@ msgstr "%s가 준비되었습니다"
 msgid "Remove %s"
 msgstr "%s를 제거합니다"
 
-msgid "Another language…"
-msgstr "다른 언어…"
+msgid "On this reader"
+msgstr "이 리더기에요"
 
-msgid "Get a translation…"
-msgstr "번역 가져오기…"
+msgid "Transliteration"
+msgstr "음역"
 
-msgid "290 translations in 97 languages"
-msgstr "97개 언어로 290개의 번역"
+msgid "To download: %s"
+msgstr "다운로드 가능: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "따라 읽을 수 있도록 로마자로 적은 아랍어"
+
+msgid "Arabic only"
+msgstr "아랍어만"
+
+msgid "Which translation?"
+msgstr "어떤 번역으로 할까요?"
 
 msgid "Translations"
 msgstr "번역"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "각 절 아래에 표시되며 리더에 저장됩니다"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "각 구절 아래에 최대 세 개까지; 하나를 누르면 제거합니다"
@@ -453,15 +472,6 @@ msgstr "번역 및 철자"
 msgid "none"
 msgstr "없음"
 
-msgid "Choose a translation?"
-msgstr "번역을 선택하시겠습니까?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "아랍어 텍스트가 리더에 있습니다. 97개의 언어로 된 번역은 Wi-Fi를 통해 로드되고 여기에 남아있을 수 있습니다."
-
-msgid "Choose"
-msgstr "선택"
-
 msgid "This is the beginning"
 msgstr "이것이 시작입니다"
 
@@ -475,23 +485,23 @@ msgid "Show all"
 msgstr "모두 보기"
 
 msgid "Memorise"
-msgstr "외우세요"
+msgstr "외우기"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "암송한 다음 구절을 탭하여 확인하세요."
 
 msgid "Marked"
-msgstr "표시되어 있습니다"
+msgstr "표시됨"
 
 msgid "Mark"
-msgstr "마크"
+msgstr "책갈피"
 
 msgid "%d verse"
 msgid_plural "%d verses"
 msgstr[0] "%d절"
 
 msgid "Juz %d"
-msgstr "이미 %d"
+msgstr "주즈 %d"
 
 msgid "Page %d"
 msgstr "페이지 %d"
@@ -512,7 +522,7 @@ msgid "There are 604 pages."
 msgstr "604페이지가 있다."
 
 msgid "No longer memorised"
-msgstr "더 이상 기억되지 않습니다"
+msgstr "암기 목록에서 뺐습니다"
 
 msgid "I know it by heart"
 msgstr "난 그걸 외우고 있어요"
@@ -533,7 +543,7 @@ msgid "Rabi al-Thani"
 msgstr "라비 알타니"
 
 msgid "Jumada al-Ula"
-msgstr "훌라"
+msgstr "주마다 알울라"
 
 msgid "Jumada al-Akhirah"
 msgstr "주마다 알아키라"

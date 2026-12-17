@@ -9,37 +9,37 @@ msgid "USB power"
 msgstr "Daya USB"
 
 msgid "on battery"
-msgstr "pada baterai"
+msgstr "dengan baterai"
 
 msgid "Battery"
 msgstr "Baterai"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · kesehatan %d%%"
 
 msgid "Power draw"
-msgstr "Kekalahan"
+msgstr "Pemakaian daya"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "sisa %s"
 
 msgid "time left: learning"
-msgstr "waktu tersisa: belajar"
+msgstr "sisa waktu: sedang dihitung"
 
 msgid "%d interrupts/s"
 msgstr "%d interrupts/s"
 
 msgid "Memory free"
-msgstr "Memori bebas"
+msgstr "Memori kosong"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "berat aplikasi ini %d MB · aplikasi ini %d KB"
 
 msgid "Storage free"
-msgstr "Gratis penyimpanan"
+msgstr "Penyimpanan kosong"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Lari untuk"
+msgstr "Menyala selama"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Monitor Sistem"
 
 msgid "Busiest tasks"
-msgstr "Tugas yang paling sibuk"
+msgstr "Tugas tersibuk"
 
 msgid "Hardware"
 msgstr "Perangkat keras"

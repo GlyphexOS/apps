@@ -5,6 +5,12 @@ msgstr ""
 "Language: sv\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "POÄNG"
+
+msgid "BEST"
+msgstr "REKORD"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · svep för att flytta"
 
@@ -20,8 +26,8 @@ msgstr "Fortsätt"
 msgid "No more moves"
 msgstr "Inga fler drag"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Poäng %s"
 
 msgid " · a new best"
 msgstr " · ett nytt rekord"
@@ -42,10 +48,10 @@ msgid "Start a new game?"
 msgstr "Vill du starta ett nytt spel?"
 
 msgid "Only the last move can be undone"
-msgstr ""
+msgstr "Bara det senaste draget kan ångras"
 
 msgid "Board size"
-msgstr "Styrelsestorlek"
+msgstr "Brädets storlek"
 
 msgid "The classic game"
 msgstr "Det klassiska spelet"

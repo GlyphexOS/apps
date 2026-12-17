@@ -15,16 +15,16 @@ msgid "Copied: paste it with the Paste button"
 msgstr "ถูกคัดลอก: ปะมันด้วยปุ่มปะ ใช้ปุ่มปะเพื่อปะ"
 
 msgid "Unpin"
-msgstr "ถอดกุญแจออก ปลดปุ่ม"
+msgstr "เลิกปักหมุด"
 
 msgid "Pin"
-msgstr "หมายเลข PIN"
+msgstr "ปักหมุด"
 
 msgid "Pinned: it stays in the history"
 msgstr "ติดไว้: มันจะอยู่ในประวัติการใช้งาน"
 
 msgid "Unpinned"
-msgstr "ยกเลิกกำหนดไว้ ไม่ติด"
+msgstr "เลิกปักหมุดแล้ว"
 
 msgid "Edit"
 msgstr "แก้ไข"
@@ -69,7 +69,7 @@ msgid "%s entries"
 msgstr "รายการ %s"
 
 msgid "Entries to keep"
-msgstr "รายการที่ต้องเก็บไว้"
+msgstr "จำนวนรายการที่เก็บ"
 
 msgid "(only spaces)"
 msgstr "(ใช้เฉพาะช่องว่าง)"

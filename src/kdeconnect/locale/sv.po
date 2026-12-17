@@ -14,8 +14,8 @@ msgstr "Vill para ihop med den här läsaren"
 msgid "Waiting: accept the request on the computer"
 msgstr "Väntar: acceptera begäran på datorn"
 
-msgid "Paired · connected%s"
-msgstr "Parad · ansluten%s"
+msgid "Paired · connected"
+msgstr "Parad · ansluten"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Parkopplad · inte nåbar just nu (samma Wi-Fi? KDE Connect körs?"
@@ -41,14 +41,14 @@ msgstr "okänt fel"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi är avstängt eller inte anslutet: datorer kan bara hitta läsaren via Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Synlig som ”%s” i KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Synlig som ”%s” i KDE Connect"
 
 msgid "Rename"
 msgstr "Byt namn"
 
 msgid "Search again"
-msgstr "Gör en ny sökning"
+msgstr "Sök igen"
 
 msgid "Clipboard…"
 msgstr "Urklipp…"
@@ -66,10 +66,10 @@ msgstr ""
 "Installera KDE Connect på din dator (Linux: kdeconnect-paketet; Windows och macOS: kdeconnect.kde.org; GNOME: GSConnect-tillägget) och förvara den i samma Wi-Fi som läsaren. Läsaren visas då i sin lista över enheter som ”%s”: para ihop den därifrån eller härifrån."
 
 msgid "Accept"
-msgstr "Jag accepterar"
+msgstr "Godta"
 
 msgid "Decline"
-msgstr "Avslag"
+msgstr "Neka"
 
 msgid "Send file"
 msgstr "Skicka fil"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Mer"
 
 msgid "Pair"
-msgstr "Par"
+msgstr "Para ihop"
 
 msgid "Files"
 msgstr "Filer"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Det du kopierade senast på läsaren"
 
 msgid "Sent"
-msgstr "Avsl"
+msgstr "Skickat"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Pinga"
 
 msgid "A notification on the computer"
 msgstr "En avisering på datorn"
 
 msgid "Pinged"
-msgstr "Spänning"
+msgstr "Signal skickad"
 
 msgid "Unpair"
-msgstr "Ta bort paret"
+msgstr "Ta bort parkoppling"
 
 msgid "Forget this computer"
 msgstr "Glöm den här datorn"
 
 msgid "Unpair %s?"
-msgstr "Ta bort %s?"
+msgstr "Ta bort parkopplingen med %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Den kan inte längre skicka något förrän du kopplar ihop den igen."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Kopierat"
 
 msgid "Paired"
-msgstr "Parade"
+msgstr "Ihopparad"
 
 msgid "Accept the request on the computer"
 msgstr "Acceptera begäran på datorn"

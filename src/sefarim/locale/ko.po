@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "하시디즘"
 
 msgid "Commentary"
-msgstr ""
+msgstr "주석"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "할라카"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "유대 사상"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "카발라"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "전례"
 
 msgid "Midrash"
-msgstr ""
+msgstr "미드라시"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "미슈나"
 
 msgid "Musar"
-msgstr ""
+msgstr "무사르"
 
 msgid "Other"
 msgstr "기타"
 
 msgid "Reference"
-msgstr ""
+msgstr "참고 문헌"
 
 msgid "Responsa"
-msgstr ""
+msgstr "레스폰사"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "제2성전"
 
 msgid "Talmud"
-msgstr ""
+msgstr "탈무드"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "타나크"
 
 msgid "Targum"
-msgstr ""
+msgstr "타르굼"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "토세프타"
 
 msgid "saved"
 msgstr "저장되었습니다"
@@ -152,7 +152,7 @@ msgid "Settings"
 msgstr "설정"
 
 msgid "CONTINUE READING"
-msgstr "계속 읽어보세요"
+msgstr "이어서 읽기"
 
 msgid "TODAY'S LEARNING"
 msgstr "오늘의 학습"
@@ -173,7 +173,7 @@ msgid "Bookmarks"
 msgstr "북마크"
 
 msgid "From Sefaria.org"
-msgstr "출처 Sefaria"
+msgstr "출처: Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "댓글을 보는 중…"
@@ -182,7 +182,7 @@ msgid "Nothing is linked to this passage."
 msgstr "이 구절과 연결된 것은 없습니다."
 
 msgid "%d places"
-msgstr "%d 곳"
+msgstr "%d곳"
 
 msgid "Commentaries and connections"
 msgstr "논평과 연결"
@@ -227,7 +227,7 @@ msgid "Original and translation"
 msgstr "원본과 번역"
 
 msgid "Original only"
-msgstr "원본만"
+msgstr "원문만"
 
 msgid "Translation only"
 msgstr "번역만 가능합니다"
@@ -236,10 +236,10 @@ msgid "Vowels and cantillation marks"
 msgstr "모음과 변화모음"
 
 msgid "Vowels"
-msgstr "모음"
+msgstr "모음 부호"
 
 msgid "Letters only"
-msgstr "편지만 가능합니다"
+msgstr "글자만"
 
 msgid "Show"
 msgstr "보기"
@@ -248,7 +248,7 @@ msgid "Text size"
 msgstr "글자 크기"
 
 msgid "Hebrew points"
-msgstr "히브리어 포인트"
+msgstr "히브리어 모음 부호"
 
 msgid "Translation language"
 msgstr "번역 언어"
@@ -272,10 +272,10 @@ msgid "Contents"
 msgstr "차례"
 
 msgid "Marked"
-msgstr "표시되어 있습니다"
+msgstr "표시됨"
 
 msgid "Mark"
-msgstr "마크"
+msgstr "책갈피"
 
 msgid "Bookmark removed"
 msgstr "북마크가 제거되었습니다"
@@ -299,13 +299,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "각 부분은 한 번만 로드되므로 Wi-Fi 없이도 전체 책을 읽을 수 있습니다."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "이미 저장되어 있으며, 누락된 부분을 로드합니다."
+msgstr "이미 저장되어 있습니다. 빠진 부분만 불러옵니다."
 
 msgid "%s is saved"
 msgstr "%s가 저장되었습니다"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s: %d / %d"
 
 msgid "There is no text here."
 msgstr "여기에는 텍스트가 없습니다."
@@ -317,7 +317,7 @@ msgid "%d parts could not be loaded"
 msgstr "%d 파트를 로드할 수 없습니다"
 
 msgid "no connection"
-msgstr "연결이 안 됩니다"
+msgstr "연결 없음"
 
 msgid "The search did not work"
 msgstr "검색이 실패했습니다"

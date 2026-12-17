@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "ไม่สามารถลบ %s ได้ ลบไม่ได้"
 
 msgid "missing: %s"
-msgstr "หายไป: %s"
+msgstr "ไม่พบ: %s"
 
 msgid "folders nested too deeply"
 msgstr "โฟลเดอร์ที่ฝังอยู่ลึกเกินไป"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "ติดไว้กับ %s"
 
 msgid "Attach"
-msgstr "ติดตั้ง"
+msgstr "แนบ"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -47,8 +47,9 @@ msgstr "%s คัดลอก: เปิดโฟลเดอร์และก�
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s ที่จะย้าย: เปิดโฟลเดอร์และกดปักหมุด ปักหมุด"
 
-msgid "Delete %s item%s?"
-msgstr "ลบ %s รายการ%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "ลบ %s รายการหรือไม่"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "พวกเขาจะถูกลบออกจากแคดดิ้สบ์ SD และจะไม่สามารถเข้าถึงได้อีกต่อไป นี่เป็นสิ่งที่ไม่สามารถทำซ้ำได้ มันเป็นเรื่องที่ต้องทำ"
@@ -63,7 +64,7 @@ msgid "%s could not be deleted"
 msgstr "ไม่สามารถลบ %s ได้ ทำให้ไม่สามารถเข้าถึงไฟล์ได้"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "Paste %s"
 msgstr "ติด %s"
@@ -74,14 +75,13 @@ msgstr "กำลังคัดลอก %s: %d%%"
 msgid "Stopped: %s"
 msgstr "หยุด: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "ย้ายแล้ว %s รายการ"
 
-msgid "Moved "
-msgstr "ย้ายแล้ว "
-
-msgid "Copied "
-msgstr "คัดลอกแล้ว "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "คัดลอกแล้ว %s รายการ"
 
 msgid "New folder"
 msgstr "โฟลเดอร์ใหม่"
@@ -150,31 +150,31 @@ msgid "No installed app opens this kind of file"
 msgstr "ไม่มีแอพพลิเคชั่นที่ติดตั้งไว้เปิดแฟ้มประเภทนี้"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "เปิดไฟล์ .%s เสมอ"
 
 msgid "Reading manager"
 msgstr "แอปอ่านหนังสือ"
 
 msgid "App"
-msgstr ""
+msgstr "แอป"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "ตอนนี้ %s จะเปิดไฟล์ .%s ทุกไฟล์"
 
 msgid "Open “%s” with"
 msgstr "เปิด “%s” ด้วย"
 
 msgid "Forget choice"
-msgstr "ลืมตัวเลือกซะ อย่าคิดถึงตัวเลือก"
+msgstr "ลืมตัวเลือก"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "ไฟล์ .%s กลับไปเปิดด้วยแอปเริ่มต้น"
 
 msgid "No app opens this kind of file."
 msgstr "ไม่มีแอปพลิเคชันที่จะเปิดแฟ้มประเภทนี้ได้."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "กดแอปค้างไว้เพื่อให้เปิดไฟล์ .%s ด้วยแอปนั้นเสมอ"
 
 msgid "Cannot open “%s”"
 msgstr "ไม่สามารถเปิด “%s” ได้"
@@ -185,17 +185,18 @@ msgstr "เปิดด้วย…"
 msgid "Where: %s"
 msgstr "สถานที่: %s"
 
-msgid "Size: %s%s"
-msgstr "ขนาด: %s%s"
+msgid "Size: %s"
+msgstr "ขนาด: %s"
 
-msgid " in %d file%s"
-msgstr " ใน %d แฟ้ม%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d แฟ้ม จำนวนแฟ้ม"
 
 msgid "Changed: %s"
 msgstr "เปลี่ยนแปลง: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "ชนิด: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (เปิดด้วย %s เสมอ)"

@@ -37,7 +37,7 @@ msgid "Looking for news…"
 msgstr "Đang tìm tin tức…"
 
 msgid "Nothing new"
-msgstr "Không có gì mới cả"
+msgstr "Không có gì mới"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -77,16 +77,16 @@ msgid "Copied"
 msgstr "Đã sao chép"
 
 msgid "Starred"
-msgstr "Được đánh giá"
+msgstr "Có sao"
 
 msgid "Star"
 msgstr "Sao"
 
 msgid "Kept under Starred"
-msgstr "Giữ dưới Starred"
+msgstr "Giữ trong mục Gắn sao"
 
 msgid "No longer starred"
-msgstr "Không còn đóng vai chính"
+msgstr "Đã bỏ gắn sao"
 
 msgid "Full text"
 msgstr "Văn bản đầy đủ"
@@ -116,7 +116,7 @@ msgid "Mark as read"
 msgstr "Đánh dấu đã đọc"
 
 msgid "Nothing unread."
-msgstr "Không có gì chưa đọc cả."
+msgstr "Không có gì chưa đọc."
 
 msgid "Nothing here yet."
 msgstr "Vẫn chưa có gì ở đây."
@@ -150,10 +150,10 @@ msgstr "Nhấn để bật hoặc tắt"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d nguồn"
+msgstr[0] "%d nguồn tin"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d đang bật"
 
 msgid "Another feed…"
 msgstr "Một nguồn khác nữa…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Tìm kiếm tin tức trong nền hiện đang được bật."
 
 msgid "Show what the feed sends"
-msgstr "Hiển thị những gì nguồn gốc gửi"
+msgstr "Hiện những gì nguồn tin gửi"
 
 msgid "Always load the whole article"
 msgstr "Luôn tải toàn bộ bài viết"
@@ -240,10 +240,10 @@ msgid "As an OPML file in Documents"
 msgstr "Là một tập tin OPML trong Documents"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Lưu dưới dạng Documents/Feeds"
+msgstr "Đã lưu thành Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Xoá ảnh đã tải"
+msgstr "Xóa ảnh đã tải"
 
 msgid "Deleted"
 msgstr "Đã xóa"
@@ -252,7 +252,7 @@ msgid "Settings"
 msgstr "Cài đặt"
 
 msgid "Feeds"
-msgstr "Sản phẩm"
+msgstr "Nguồn tin"
 
 msgid "Choose feeds"
 msgstr "Chọn nguồn"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "Chưa tải"
 
 msgid "Last look: %s"
-msgstr "Lối nhìn cuối cùng: %s"
+msgstr "Kiểm tra lần cuối: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

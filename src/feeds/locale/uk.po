@@ -81,16 +81,16 @@ msgid "Copied"
 msgstr "Скопійовано"
 
 msgid "Starred"
-msgstr "Зі зірками"
+msgstr "Із зіркою"
 
 msgid "Star"
 msgstr "Зірка"
 
 msgid "Kept under Starred"
-msgstr "Зберігається під Starred"
+msgstr "Збережено в «Позначених»"
 
 msgid "No longer starred"
-msgstr "Більше не з'являється в фільмах"
+msgstr "Позначку знято"
 
 msgid "Full text"
 msgstr "Повний текст"
@@ -120,7 +120,7 @@ msgid "Mark as read"
 msgstr "Позначити як прочитане"
 
 msgid "Nothing unread."
-msgstr "Немає нічого непрочитаного."
+msgstr "Непрочитаного немає."
 
 msgid "Nothing here yet."
 msgstr "Тут ще нічого немає."
@@ -154,12 +154,12 @@ msgstr "Натисніть, щоб ввімкнути або вимкнути"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d подача"
-msgstr[1] "%d подачі"
-msgstr[2] "%d каналів"
+msgstr[0] "%d стрічка"
+msgstr[1] "%d стрічки"
+msgstr[2] "%d стрічок"
 
 msgid "%d on"
-msgstr "%d на"
+msgstr "увімкнено: %d"
 
 msgid "Another feed…"
 msgstr "Ще одна подача…"
@@ -189,7 +189,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Пошук новин у фоновому режимі тепер ввімкнено."
 
 msgid "Show what the feed sends"
-msgstr "Показати"
+msgstr "Показувати те, що надсилає стрічка"
 
 msgid "Always load the whole article"
 msgstr "Завжди завантажуйте всю статтю"
@@ -246,10 +246,10 @@ msgid "As an OPML file in Documents"
 msgstr "Як файл OPML в Documents"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Збережено як Documents/Feeds"
+msgstr "Збережено як Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Вилучити завантажені зображення"
+msgstr "Видалити завантажені зображення"
 
 msgid "Deleted"
 msgstr "Видалено"
@@ -258,7 +258,7 @@ msgid "Settings"
 msgstr "Налаштування"
 
 msgid "Feeds"
-msgstr "Подачі"
+msgstr "Стрічки"
 
 msgid "Choose feeds"
 msgstr "Виберіть подачі"
@@ -276,7 +276,7 @@ msgid "Not loaded yet"
 msgstr "Ще не завантажено"
 
 msgid "Last look: %s"
-msgstr "Останнє враження: %s"
+msgstr "Остання перевірка: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

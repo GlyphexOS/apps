@@ -17,14 +17,33 @@ msgstr "어려움"
 msgid "All"
 msgstr "모두"
 
+msgid "Animals"
+msgstr "동물"
+
+msgid "Countries"
+msgstr "나라"
+
+msgid "Food"
+msgstr "음식"
+
+msgid "Books"
+msgstr "책"
+
+msgid "Science"
+msgstr "과학"
+
+msgid "Everyday"
+msgstr "일상"
+
 msgid "Your friend's word"
 msgstr "친구 말이야"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d승 · %d패 · 연속 %d승(베스트 %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s 잘못된 %s 남았습니다"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "%s번 더 틀려도 됩니다"
 
 msgid "Not in the word: %s"
 msgstr "단어에서 아닙니다: %s"
@@ -57,7 +76,7 @@ msgid "%s words"
 msgstr "%s 단어"
 
 msgid "Hangman"
-msgstr "행형"
+msgstr "행맨"
 
 msgid "Category"
 msgstr "분류"
@@ -75,10 +94,10 @@ msgid "Letters and spaces"
 msgstr "문자와 공백"
 
 msgid "Play"
-msgstr "플레이"
+msgstr "시작"
 
 msgid "At least two letters"
 msgstr "적어도 두 글자는 있어야 합니다"
 
 msgid "Give up"
-msgstr "포기해"
+msgstr "포기"

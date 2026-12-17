@@ -14,8 +14,8 @@ msgstr "Will mit diesem Leser koppeln"
 msgid "Waiting: accept the request on the computer"
 msgstr "Warten: Akzeptieren Sie die Anforderung auf dem Computer"
 
-msgid "Paired · connected%s"
-msgstr "Gepaart · verbunden%s"
+msgid "Paired · connected"
+msgstr "Gepaart · verbunden"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Gekoppelt · jetzt nicht erreichbar (gleiches WLAN? KDE Connect läuft?"
@@ -41,14 +41,14 @@ msgstr "Unbekannter Fehler"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "WLAN ist ausgeschaltet oder nicht verbunden: Computer können das Lesegerät nur über WLAN finden."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Sichtbar als „%s“ in KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Sichtbar als „%s“ in KDE Connect"
 
 msgid "Rename"
 msgstr "Umbenennen"
 
 msgid "Search again"
-msgstr "Bitte versuchen Sie es erneut"
+msgstr "Erneut suchen"
 
 msgid "Clipboard…"
 msgstr "Zwischenablage…"
@@ -66,10 +66,10 @@ msgstr ""
 "Installieren Sie KDE Connect auf Ihrem Computer (Linux: das kdeconnect-Paket; Windows und macOS: kdeconnect.kde.org; GNOME: die GSConnect-Erweiterung) und stellen Sie sicher, dass es sich im selben WLAN wie der Reader befindet. Der Reader erscheint dann in der Geräteliste als „%s“: Koppeln Sie ihn von dort oder von hier."
 
 msgid "Accept"
-msgstr "Akzeptieren"
+msgstr "Annehmen"
 
 msgid "Decline"
-msgstr "Absage"
+msgstr "Ablehnen"
 
 msgid "Send file"
 msgstr "Datei senden"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Mehr"
 
 msgid "Pair"
-msgstr "Paar"
+msgstr "Koppeln"
 
 msgid "Files"
 msgstr "Dateien"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "von %s"
 
 msgid "to %s"
-msgstr "zu %s"
+msgstr "an %s"
 
 msgid "failed: %s"
-msgstr "failed: %s"
+msgstr "fehlgeschlagen: %s"
 
 msgid "Pair with %s?"
 msgstr "Mit %s koppeln?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Was Sie zuletzt auf den Reader kopiert haben"
 
 msgid "Sent"
-msgstr "Sent"
+msgstr "Gesendet"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Anklingeln"
 
 msgid "A notification on the computer"
 msgstr "Eine Benachrichtigung auf dem Computer"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Angeklingelt"
 
 msgid "Unpair"
-msgstr "Entpaaren"
+msgstr "Entkoppeln"
 
 msgid "Forget this computer"
 msgstr "Vergessen Sie diesen Computer"
 
 msgid "Unpair %s?"
-msgstr "%s trennen?"
+msgstr "%s entkoppeln?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Es kann nichts mehr senden, bis Sie es erneut koppeln."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Kopiert"
 
 msgid "Paired"
-msgstr "Gepaart"
+msgstr "Gekoppelt"
 
 msgid "Accept the request on the computer"
 msgstr "Akzeptieren Sie die Anforderung auf dem Computer"

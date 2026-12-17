@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d จาก %d"
 
 msgid "One moment"
-msgstr "รอเดี๋ยวนะคะ เดี๋ยวก่อน"
+msgstr "รอสักครู่"
 
 msgid "Page or file %d of %d"
 msgstr "หน้าหรือแฟ้ม %d จากทั้งหมด %d หน้า"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s ตอนนี้เป็นสีเทา (%s)"
 
 msgid "file is"
-msgstr "แฟ้มคือ"
+msgstr "ไฟล์"
 
 msgid "files are"
-msgstr "แฟ้มมี"
+msgstr "ไฟล์"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s กลายเป็น %s: ลดลง %s%% น้อยลง"
@@ -48,25 +48,25 @@ msgid "%s grey already."
 msgstr "%s สีเทาอยู่แล้ว สีเทา"
 
 msgid "file was"
-msgstr "แฟ้ม was"
+msgstr "ไฟล์"
 
 msgid "files were"
-msgstr "แฟ้มถูก"
+msgstr "ไฟล์"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s ถูกทิ้งไว้ในสภาพเดิม (รูปแบบที่เขียนไม่ได้หรือเสียหาย)"
 
 msgid "picture was"
-msgstr "รูปภาพคือ"
+msgstr "ภาพ"
 
 msgid "pictures were"
-msgstr "รูปภาพเป็น"
+msgstr "ภาพ"
 
 msgid "Stopped: the rest was not changed."
 msgstr "หยุด: ส่วนที่เหลือไม่ถูกเปลี่ยนแปลง ส่วนอื่นๆ ไม่มีการเปลี่ยนแปลง"
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… และอีก %s"
 
 msgid "Nothing was changed."
 msgstr "ไม่มีอะไรเปลี่ยนแปลงไปเลย ไม่มีอะไรเปลี่ยนแปลงไป"
@@ -81,7 +81,7 @@ msgid "Not converted"
 msgstr "ยังไม่ได้เปลี่ยนแปลง ไม่ได้เปลี่ยนแปลง"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "Nothing to do"
 msgstr "ไม่มีอะไรต้องทำหรอก ไม่มีอะไรต้องทำ"
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "สำเนาสีเทาจะไปยัง ภาพ/สัญลักษณ์สีเทา ส่วนต้นฉบับจะอยู่"
 
 msgid "Convert"
-msgstr "เปลี่ยน"
+msgstr "แปลง"
 
 msgid "Pictures"
 msgstr "รูปภาพ"
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "ยังไม่มีแฟ้ม EPUB, CBZ หรือ CBR ในห้องสมุด ยังไม่มีเลย (หนังสือ PDF และ MOBI สามารถเปลี่ยนแปลงได้)"
 
 msgid "Nothing matches."
-msgstr "ไม่มีอะไรตรงกันเลย ไม่มีอะไรตรงกัน"
+msgstr "ไม่มีรายการที่ตรงกัน"
 
 msgid "High"
-msgstr "สูงมาก"
+msgstr "สูง"
 
 msgid "Largest files"
 msgstr "แฟ้มที่มีขนาดใหญ่ที่สุด"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "ทำรูปเป็นสีเทาเหรอ?"
 
 msgid "Grey already"
-msgstr "เกรย์แล้ว"
+msgstr "เป็นสีเทาอยู่แล้ว"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s ไม่มีสีในตัวมันเอง. ไม่มีอะไรต้องทำหรอก ไม่มีอะไรต้องทำ"

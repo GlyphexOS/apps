@@ -48,7 +48,7 @@ msgid "Save"
 msgstr "Speichern"
 
 msgid "The book is no longer in the library"
-msgstr ""
+msgstr "Das Buch ist nicht mehr in der Bibliothek"
 
 msgid "Cannot open the book"
 msgstr "Das Buch kann nicht geöffnet werden"
@@ -59,8 +59,10 @@ msgstr "Lesezeichen: %s"
 msgid "Favourite chapter: %s"
 msgstr "Lieblings-Kapitel: %s"
 
-msgid "%s note%s"
-msgstr "%s Anmerkung%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s Anmerkung"
+msgstr[1] "%s Anmerkungen"
 
 msgid "Open book"
 msgstr "Buch öffnen"
@@ -84,7 +86,7 @@ msgid "Book"
 msgstr "Buch"
 
 msgid "note"
-msgstr "Hinweis"
+msgstr "Notiz"
 
 msgid "All"
 msgstr "Alle"
@@ -133,18 +135,15 @@ msgid_plural "%s highlights"
 msgstr[0] "%s Highlight"
 msgstr[1] "%s Highlights"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s Anmerkung"
-msgstr[1] "%s Anmerkungen"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s Lesezeichen"
 msgstr[1] "%s Lesezeichen"
 
-msgid "%s favourite%s"
-msgstr "%s Favorit%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s Favorit"
+msgstr[1] "%s Favoriten"
 
 msgid "Rename"
 msgstr "Umbenennen"

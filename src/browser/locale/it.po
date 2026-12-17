@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Esci dalla vista di lettura"
 
 msgid "Reader view"
-msgstr "Vista lettore"
+msgstr "Modalità lettura"
 
 msgid "Full page (styles, pictures)"
 msgstr "Pagina intera (stili, immagini)"
@@ -120,7 +120,7 @@ msgstr ""
 "Controlla che l'indirizzo non sia stato digitato male."
 
 msgid "Stopped"
-msgstr "Si è fermato"
+msgstr "Fermato"
 
 msgid "Loading was stopped."
 msgstr "Il caricamento è stato interrotto."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Viene salvato in %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Cancella"
 
 msgid "Clear history?"
-msgstr "La storia è chiara?"
+msgstr "Cancellare la cronologia?"
 
 msgid "Every visited page is forgotten."
 msgstr "Ogni pagina visitata viene dimenticata."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Avanti e indietro"
 
 msgid "Smallest"
-msgstr "Più piccolo"
+msgstr "Il più piccolo"
 
 msgid "Small"
 msgstr "Piccolo"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Parola o frase"
 
 msgid "Find"
-msgstr "Trova"
+msgstr "Cerca"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "Trovato “%s”. Usare nuovamente Trova per il prossimo."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "No"
 
 msgid "The site's"
-msgstr "Il sito"
+msgstr "Quello del sito"
 
 msgid "Always sans-serif"
 msgstr "Sempre sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Carattere"
 
 msgid "Identify as"
-msgstr "Identificare come"
+msgstr "Identificati come"
 
 msgid "Clear cookies"
 msgstr "Cancella i cookie"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "I cookie sono stati cancellati"
 
 msgid "Clear history"
-msgstr "Storia chiara"
+msgstr "Cancella cronologia"
 
 msgid "History cleared"
 msgstr "La cronologia è stata cancellata"
@@ -537,7 +541,7 @@ msgstr[0] "%s annuncio bloccato"
 msgstr[1] "%s annunci bloccati"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivata"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Pagine desktop complete (testo piccolo)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Onesto (GlyphexOS)"
+msgstr "Sincero (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Dice quello che è; alcuni siti inviano pagine più semplici"

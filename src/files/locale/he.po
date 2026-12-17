@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "הצטרף ל %s"
 
 msgid "Attach"
-msgstr "תוסיפו"
+msgstr "צירוף"
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -47,8 +47,10 @@ msgstr "%s הודפס: פתחו תיקיה ולחצו על הדבקה"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s להזיז: פתחו תיקיה ולחצו על הדבקה"
 
-msgid "Delete %s item%s?"
-msgstr "האם למחוק את %s item%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "למחוק פריט %s?"
+msgstr[1] "למחוק %s פריטים?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "הם נמחקים מכרטיס ה-SD, והם נשארים על המחשב. זה לא ניתן לבטל."
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "עותק %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "עצרה: %s"
+msgstr "נעצר: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "פריט %s הועבר"
+msgstr[1] "%s פריטים הועברו"
 
-msgid "Moved "
-msgstr "עברנו "
-
-msgid "Copied "
-msgstr "הועתק "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "פריט %s הועתק"
+msgstr[1] "%s פריטים הועתקו"
 
 msgid "New folder"
 msgstr "תיקיה חדשה"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "אין שום אפליקציה מותקנת לפתוח את הקובץ הזה"
 
 msgid "Always opens .%s files"
-msgstr "תמיד פותח קובצי %s"
+msgstr "פותח תמיד קובצי ‎.%s"
 
 msgid "Reading manager"
 msgstr "מנהל קריאה"
@@ -159,22 +162,22 @@ msgid "App"
 msgstr "תל אביב"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "‏%s פותח מעכשיו כל קובץ ‎.%s"
 
 msgid "Open “%s” with"
 msgstr "פתוח “%s” עם"
 
 msgid "Forget choice"
-msgstr "שכח מהבחירה"
+msgstr "לשכוח את הבחירה"
 
 msgid ".%s files open with the default app again"
-msgstr "קבצי %s נפתחים שוב עם התוכנית ברירת המחדל"
+msgstr "קובצי ‎.%s נפתחים שוב באפליקציית ברירת המחדל"
 
 msgid "No app opens this kind of file."
 msgstr "אף אפליקציה לא פותחת קובץ מסוג זה."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr "החזיקו את היישום כדי תמיד לפתוח קבצים בפורמט %s איתו"
+msgstr "לחיצה ארוכה על אפליקציה כדי לפתוח בה תמיד קובצי ‎.%s"
 
 msgid "Cannot open “%s”"
 msgstr "לא ניתן לפתוח את “%s”"
@@ -185,17 +188,19 @@ msgstr "פתיחה באמצעות…"
 msgid "Where: %s"
 msgstr "איפה: %s"
 
-msgid "Size: %s%s"
-msgstr "גודל: %s%s"
+msgid "Size: %s"
+msgstr "גודל: %s"
 
-msgid " in %d file%s"
-msgstr " ב-%d קבצים%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "תיקיה אחת"
+msgstr[1] "%d קבצים"
 
 msgid "Changed: %s"
 msgstr "שונה: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "סוג: ‎.%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (תמיד נפתח עם %s)"

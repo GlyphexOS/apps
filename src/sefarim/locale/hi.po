@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "हसीदुत"
 
 msgid "Commentary"
-msgstr ""
+msgstr "टीकाएँ"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "हलाखा"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "यहूदी चिंतन"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "कबाला"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "प्रार्थनाएँ"
 
 msgid "Midrash"
-msgstr ""
+msgstr "मिद्राश"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "मिश्ना"
 
 msgid "Musar"
-msgstr ""
+msgstr "मुसार"
 
 msgid "Other"
 msgstr "अन्य"
 
 msgid "Reference"
-msgstr ""
+msgstr "संदर्भ ग्रंथ"
 
 msgid "Responsa"
-msgstr ""
+msgstr "रेस्पोंसा"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "द्वितीय मंदिर"
 
 msgid "Talmud"
-msgstr ""
+msgstr "तल्मूद"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "तनख़"
 
 msgid "Targum"
-msgstr ""
+msgstr "तरगुम"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "तोसेफ़्ता"
 
 msgid "saved"
 msgstr "सहेजा गया"
@@ -66,7 +66,7 @@ msgid "More results…"
 msgstr "और भी परिणाम…"
 
 msgid "Searching…"
-msgstr "खोज रहे हैं…"
+msgstr "खोज जारी है…"
 
 msgid "Not found"
 msgstr "नहीं मिला"
@@ -175,7 +175,7 @@ msgid "Bookmarks"
 msgstr "बुकमार्क"
 
 msgid "From Sefaria.org"
-msgstr "सेफारिया"
+msgstr "Sefaria.org से"
 
 msgid "Looking up the commentaries…"
 msgstr "टिप्पणियों को देख रहा हूँ…"
@@ -184,7 +184,7 @@ msgid "Nothing is linked to this passage."
 msgstr "इस खण्ड से कुछ भी जुड़ा नहीं है।"
 
 msgid "%d places"
-msgstr "%d स्थान"
+msgstr "%d जगहें"
 
 msgid "Commentaries and connections"
 msgstr "टिप्पणियाँ और कनेक्शन"
@@ -238,10 +238,10 @@ msgid "Vowels and cantillation marks"
 msgstr "स्वर और कण्ठीकरण चिह्न"
 
 msgid "Vowels"
-msgstr "स्वर"
+msgstr "स्वर चिह्न"
 
 msgid "Letters only"
-msgstr "सिर्फ अक्षर"
+msgstr "केवल अक्षर"
 
 msgid "Show"
 msgstr "दिखाएँ"
@@ -250,7 +250,7 @@ msgid "Text size"
 msgstr "पाठ का आकार"
 
 msgid "Hebrew points"
-msgstr "हिब्रू अंक"
+msgstr "हिब्रू स्वर चिह्न"
 
 msgid "Translation language"
 msgstr "अनुवाद भाषा"
@@ -274,10 +274,10 @@ msgid "Contents"
 msgstr "विषय-सूची"
 
 msgid "Marked"
-msgstr "मार्क किया गया"
+msgstr "चिह्नित"
 
 msgid "Mark"
-msgstr "मार्क"
+msgstr "चिह्न लगाएँ"
 
 msgid "Bookmark removed"
 msgstr "पसंद हटाया गया"
@@ -301,13 +301,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "हर भाग एक बार लोड किया जाता है, इसलिए पूरी किताब को वाई-फाई के बिना पढ़ा जा सकता है।"
 
 msgid "It is already saved; this loads what is missing."
-msgstr "यह पहले से ही सहेजा गया है; यह लोड करता है जो लापता है।"
+msgstr "यह पहले से सहेजा है; इससे केवल बाकी हिस्सा लोड होगा।"
 
 msgid "%s is saved"
 msgstr "%s सहेजा गया है"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s: %d / %d"
 
 msgid "There is no text here."
 msgstr "यहाँ कोई पाठ नहीं है।"
@@ -319,7 +319,7 @@ msgid "%d parts could not be loaded"
 msgstr "%d भागों को लोड नहीं किया जा सका"
 
 msgid "no connection"
-msgstr "कोई कनेक्शन नहीं"
+msgstr "कनेक्शन नहीं"
 
 msgid "The search did not work"
 msgstr "खोज काम नहीं की"

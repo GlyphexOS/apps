@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "مبتدئ"
 
 msgid "Intermediate"
-msgstr "المستوى المتوسط"
+msgstr "متوسط"
 
 msgid "Expert"
 msgstr "خبير"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "مخصص"
 
 msgid "Cleared!"
-msgstr "لقد تم إخلاء الطريق!"
+msgstr "تم التنظيف!"
 
 msgid "Boom!"
 msgstr "بوم!"
 
-msgid "Time %s s%s"
-msgstr "التوقيت %s ثانية%s"
+msgid "Time %s s"
+msgstr "التوقيت %s ثانية"
 
 msgid " · a new best time"
 msgstr " · أفضل وقت جديد"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "لقد فتحت منجماً."
 
 msgid "Look"
-msgstr "انظر"
+msgstr "إلقاء نظرة"
 
 msgid "New game"
 msgstr "لعبة جديدة"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  أفضل %s س"
 
 msgid "Flag: on"
-msgstr "العلم: قيد التشغيل"
+msgstr "العلم: نعم"
 
 msgid "Flag: off"
-msgstr "العلم: معطل"
+msgstr "العلم: لا"
 
 msgid "Level"
 msgstr "المستوى"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s، %s ألغام%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s، %s ألغام"
 
 msgid " · best %s s"
 msgstr " · أفضل %s س"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "أعمدة، صفوف، ألغام"
 
 msgid "Play"
-msgstr "اللعب"
+msgstr "لعب"

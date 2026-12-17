@@ -652,13 +652,13 @@ end
 function flashcards()
   local all, due = deck()
   if #all == 0 then
-    ui.dialog{ title = tr("Flashcards"), text = trf("Your flashcards are your favourite words%s. Star a word on its definition to add it.", (cfg.book_cards and tr(" and the words you looked up while reading") or "")), buttons = { { label = tr("OK") } } }
+    ui.dialog{ title = tr("Flashcards"), text = cfg.book_cards and tr("Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it.") or tr("Your flashcards are your favourite words. Star a word on its definition to add it."), buttons = { { label = tr("OK") } } }
     return
   end
   if #due == 0 then
     local nxt
     for _, w in ipairs(all) do local c = cards[w]; if c and (not nxt or c.due < nxt) then nxt = c.due end end
-    ui.dialog{ title = tr("All done"), text = trf("No card to review today (%s in your deck).%s", #all, (nxt and (trf("\n\nThe next ones come back in %s day%s.", (nxt - today()), (nxt - today() == 1 and "" or "s"))) or "")),
+    ui.dialog{ title = tr("All done"), text = trf("No card to review today (%s in your deck).", #all) .. (nxt and ("\n\n" .. trn("The next ones come back in %s day.", "The next ones come back in %s days.", nxt - today())) or ""),
       buttons = { { label = tr("Review all anyway"), on_tap = function()
         for _, w in ipairs(all) do cards[w] = cards[w] or { box = 0, due = 0 }; cards[w].due = 0 end
         flashcards() end }, { label = tr("OK") } } }
@@ -852,7 +852,7 @@ function dictionaries()
       ui.dialog{ title = tr("Adding dictionaries"), text = tr("GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n\nTap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."), buttons = { { label = tr("OK") } } }
     end }, { label = tr("Rescan"), fn = function()
       local n = gx.dict.rescan()
-      ui.toast(trf("%s dictionar%s found", n, (n == 1 and "y" or "ies")))
+      ui.toast(trn("%s dictionary found", "%s dictionaries found", n))
       scr:set_items(items()); scr:redraw("text")
     end } } }
 end

@@ -1,0 +1,23 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  apps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: sudo apt-get update -qq && sudo apt-get install -qq -y lua5.4 gettext
+      - name: Manifests, icons, changelogs, Lua, translations
+        run: |
+          if [ "${{ github.event_name }}" = pull_request ]; then
+            python3 tools/check_apps.py --base "origin/${{ github.base_ref }}"
+          else
+            python3 tools/check_apps.py
+          fi
+      - name: Tests
+        run: lua5.4 tools/matrix_test.lua

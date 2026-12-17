@@ -30,7 +30,7 @@ msgid "Every week"
 msgstr "毎週ですよ"
 
 msgid "Every two weeks"
-msgstr ""
+msgstr "2週間ごと"
 
 msgid "Every month, on this date"
 msgstr "毎月この日に"
@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "%sまで"
 
 msgid "Repeats"
-msgstr "繰り返す"
+msgstr "繰り返し"
 
 msgid "None"
 msgstr "なし"
 
 msgid "When it starts"
-msgstr "始まったらね"
+msgstr "開始時"
 
 msgid "5 minutes before"
 msgstr "5分前に"
@@ -81,7 +81,7 @@ msgid "OK"
 msgstr "わかった"
 
 msgid "Hour"
-msgstr ""
+msgstr "時"
 
 msgid "Minutes"
 msgstr "分かりました"
@@ -93,22 +93,22 @@ msgid "Title"
 msgstr "タイトル"
 
 msgid "Starts"
-msgstr "始動だ"
+msgstr "開始"
 
 msgid "At"
-msgstr "『アトム』 『A"
+msgstr "時刻"
 
 msgid "Ends"
-msgstr "終わりだ"
+msgstr "終了"
 
 msgid "Until and including"
-msgstr ""
+msgstr "この日まで(当日を含む)"
 
 msgid "Repeat"
 msgstr "繰り返す"
 
 msgid "Repeat until"
-msgstr "繰り返し"
+msgstr "繰り返しの終わり"
 
 msgid "for ever"
 msgstr "永遠に"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "メモ"
 
 msgid "New event"
-msgstr "新しいイベント"
+msgstr "新しい予定"
 
 msgid "Change the event"
 msgstr "イベントを変更してください"
@@ -162,22 +162,22 @@ msgid "Change"
 msgstr "変更"
 
 msgid "Copy to mine"
-msgstr "私のも"
+msgstr "自分のカレンダーにコピー"
 
 msgid "Copied to your own events"
 msgstr "あなたのイベントにコピーされました"
 
 msgid "Event"
-msgstr "イベント"
+msgstr "予定"
 
 msgid "read %s"
-msgstr "%s を読み込む"
+msgstr "%sを読んだ"
 
 msgid "finished %s"
-msgstr "%s 完了"
+msgstr "%sを読了"
 
 msgid "Nothing planned"
-msgstr "予定はありません"
+msgstr "予定なし"
 
 msgid "and %d more"
 msgstr "と %d 以上"
@@ -235,7 +235,7 @@ msgid "Hindu holidays"
 msgstr "ヒンドゥー教の祝日"
 
 msgid "Holidays"
-msgstr "休日だよね"
+msgstr "祝日"
 
 msgid "Not loaded: %s"
 msgstr "未装載: %s"
@@ -268,7 +268,7 @@ msgid "Load the calendars again"
 msgstr "カレンダーを再ロードしてください"
 
 msgid "Done by itself when you open the app and a day has passed"
-msgstr ""
+msgstr "前回から1日たっていれば、アプリを開いたときに自動で行います"
 
 msgid "Loading…"
 msgstr "読み込み中…"
@@ -277,13 +277,13 @@ msgid "Done"
 msgstr "完了"
 
 msgid "Show how much I read"
-msgstr "読んだ本の数を見せてくれ"
+msgstr "読んだ量を表示"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "月に一度の小さなバーで、本は一日で終わった"
 
 msgid "Import an .ics file…"
-msgstr ""
+msgstr ".icsファイルを読み込む…"
 
 msgid "Choose a calendar file"
 msgstr "カレンダーファイルを選択してください"
@@ -292,10 +292,10 @@ msgid "Export my events"
 msgstr "私のイベントをエクスポートします"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Documents/Calendar"
+msgstr "Documents/Calendar.icsとして"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Documents/Calendar"
+msgstr "Documents/Calendar.icsとして保存しました"
 
 msgid "Calendars"
 msgstr "カレンダー"

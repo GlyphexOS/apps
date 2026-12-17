@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Şah mat: Bilgisayar kazanır"
 
 msgid "Draw: stalemate"
-msgstr "Beraberlik: çıkmaz"
+msgstr "Berabere: pat"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Tahmin: 50 hamle, yakalama veya piyon hareketi olmadan"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Düşünüyor…"
 
 msgid "%s to move%s"
-msgstr "%s hareket için%s"
+msgstr "Sıra: %s%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · şah!"
 
-msgid "Your move%s"
-msgstr "Sizin hamleniz%s"
+msgid "Your move"
+msgstr "Hareket senin"
 
 msgid " · you are in check!"
 msgstr " · Şimdi kontrol altındasın!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Henüz hareket yok"
 
 msgid "Queen"
-msgstr "Kraliçe"
+msgstr "Vezir"
 
 msgid "Rook"
-msgstr "- Tepe"
+msgstr "Kale"
 
 msgid "Bishop"
-msgstr "Bishop"
+msgstr "Fil"
 
 msgid "Knight"
-msgstr "Şövalye"
+msgstr "At"
 
 msgid "Promote to"
-msgstr "Teşvik et"
+msgstr "Şuna terfi ettir"
 
 msgid "Game over"
 msgstr "Oyun bitti"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "ileriye doğru hareket ediyor gibi görünebilir"
 
 msgid "%s plies"
-msgstr "%s katman"
+msgstr "%s yarım hamle"
 
 msgid "Thinking time"
-msgstr "Düşünme zamanı"
+msgstr "Düşünme süresi"
 
 msgid "the most it thinks per move"
 msgstr "her hamlede en fazla düşündüğü kadar"
@@ -126,25 +126,25 @@ msgid "chance of a random move"
 msgstr "rastgele bir hareket şansı"
 
 msgid "Draws"
-msgstr "Beraber"
+msgstr "Beraberlik"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "0'ın altında kazanmaktan mutludur, 0'ın üzerinde oynamaya devam eder"
 
 msgid "avoids (%s)"
-msgstr "(%s)'den kaçınır"
+msgstr "kaçınır (%s)"
 
 msgid "accepts (%s)"
-msgstr "kabul edilir (%s)"
+msgstr "kabul eder (%s)"
 
 msgid "Piece activity"
-msgstr "Taş aktivitesi"
+msgstr "Taş etkinliği"
 
 msgid "how much it values active pieces"
 msgstr "aktif taşları ne kadar değerlendiriyor"
 
 msgid "King safety"
-msgstr "Kral güvenlik"
+msgstr "Şah güvenliği"
 
 msgid "how much it shelters its king"
 msgstr "kralını ne kadar çok koruyor"
@@ -153,10 +153,10 @@ msgid "Pawn structure"
 msgstr "Piyon yapısı"
 
 msgid "passed, isolated pawns"
-msgstr "geçen, izole piyonlar"
+msgstr "geçer ve yalnız piyonlar"
 
 msgid "Positional weight"
-msgstr "Pozisyon ağırlığı"
+msgstr "Konum ağırlığı"
 
 msgid "position against material"
 msgstr "maddeye karşı pozisyon"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "İpucu"
 
 msgid "Flip"
-msgstr "Dönüştür"
+msgstr "Çevir"
 
 msgid "More"
 msgstr "Daha fazla"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · iki oyuncu"
 
 msgid "Resign"
-msgstr "İstifa et"
+msgstr "Terk et"
 
 msgid "You resigned"
-msgstr "İstifa ettin"
+msgstr "Oyunu terk ettiniz"
 
 msgid "Hide coordinates"
 msgstr "Koordinatları gizle"

@@ -24,10 +24,10 @@ msgid "The server signed this device out."
 msgstr "서버가 이 장치에 사인 아웃했습니다."
 
 msgid "Invitation"
-msgstr "초대장입니다"
+msgstr "초대"
 
 msgid "Empty room"
-msgstr "방이 비어있다"
+msgstr "빈 방"
 
 msgid " and %s others"
 msgstr " 그리고 %s 다른 사람"
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s 님이 사진을 변경했습니다"
 
 msgid " joined"
-msgstr " 합류"
+msgstr " 님이 들어왔습니다"
 
 msgid " left"
-msgstr " 왼쪽"
+msgstr " 님이 나갔습니다"
 
 msgid " was invited"
-msgstr " 초대되었습니다"
+msgstr " 님이 초대되었습니다"
 
 msgid " was banned"
-msgstr " 금지되었습니다"
+msgstr " 님이 차단되었습니다"
 
 msgid " asked to join"
-msgstr " 참여를 요청했다"
+msgstr "님이 참여를 요청했습니다"
 
 msgid "%s named the room “%s”"
 msgstr "%s 님이 방 이름을 “%s”로 지정했습니다"
@@ -110,8 +110,8 @@ msgstr "%s개의 새 메시지 · %s"
 msgid "%s invited you to %s"
 msgstr "%s 님이 %s 에 초대했습니다"
 
-msgid "no answer for 150 s"
-msgstr "150초 동안 대답이 없습니다"
+msgid "Not sent: %s"
+msgstr "보내지 않음: %s"
 
 msgid "The file is gone."
 msgstr "파일이 사라졌어요."
@@ -140,6 +140,24 @@ msgstr "%s에 쓸 수 없습니다"
 msgid "could not decrypt: %s"
 msgstr "암호를 해독할 수 없음: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "이 계정에는 아직 보안 백업이 없습니다."
+
+msgid "That is not a valid recovery key."
+msgstr "올바른 복구 키가 아닙니다."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "복구 키 또는 암호 문구가 틀렸습니다."
+
+msgid "Unlock with your recovery key first."
+msgstr "먼저 복구 키로 잠금을 해제하세요."
+
+msgid "No key backup on the server."
+msgstr "서버에 키 백업이 없습니다."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "백업 키가 서버의 백업과 맞지 않습니다."
+
 msgid "Matrix"
 msgstr "매트릭스"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "계정에 로그인합니다"
 
 msgid "Homeserver"
-msgstr "홈서버"
+msgstr "서버"
 
 msgid "Login token"
 msgstr "로그인 토큰"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "사용자 이름"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org 또는 이름"
 
 msgid "Password"
 msgstr "비밀번호"
@@ -216,7 +234,7 @@ msgid "The recovery key you saved when you set up secure backup (48 letters and 
 msgstr "보안 백업을 설정할 때 저장한 복구 키(48자와 숫자로 이루어진 4개 그룹) 또는 보안 암호."
 
 msgid "Not unlocked"
-msgstr "잠금 해제되지 않았습니다"
+msgstr "잠금이 풀리지 않음"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "잠금이 해제되었지만, 아무것도 저장되어 있지 않았습니다"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "나중에"
 
 msgid "Declined"
-msgstr "거절"
+msgstr "거절함"
 
 msgid "Verify"
-msgstr "확인해 보세요"
+msgstr "인증"
 
 msgid "Connecting to your other device…"
 msgstr "다른 장치에 연결 중…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "숫자: %s"
 
 msgid "They don't match"
-msgstr "일치하지 않아요"
+msgstr "일치하지 않습니다"
 
 msgid "They match"
-msgstr "맞아요"
+msgstr "일치합니다"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "다른 장치의 확인을 기다리는 중…"
@@ -284,8 +302,11 @@ msgstr "다른 장치의 확인을 기다리는 중…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "확인되었습니다. 이제 이 장치는 암호화된 메시지를 읽을 수 있으며 다른 장치에서 신뢰할 수 있습니다."
 
-msgid "Verification stopped%s"
-msgstr "%s 검증이 중단되었습니다"
+msgid "Verification stopped: %s"
+msgstr "인증이 중지됨: %s"
+
+msgid "Verification stopped."
+msgstr "인증이 중지되었습니다."
 
 msgid "Close"
 msgstr "닫기"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "채팅"
 
 msgid "New chat with…"
-msgstr "와 함께하는 새로운 채팅…"
+msgstr "새 대화…"
 
 msgid "Start a chat with"
 msgstr "와 대화를 시작하세요"
@@ -345,25 +366,25 @@ msgid "Room address"
 msgstr "방 주소"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "가입해요"
+msgstr "참여"
 
 msgid "Joining…"
-msgstr "참여 중…"
+msgstr "참여하는 중…"
 
 msgid "From %s"
 msgstr "%s 로부터"
 
 msgid "muted"
-msgstr "음소거"
+msgstr "알림 꺼짐"
 
 msgid "%s invited you."
 msgstr "%s 님이 당신을 초대했습니다."
 
 msgid "Decline"
-msgstr "거절합니다"
+msgstr "거절"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "아직 채팅이 없습니다. +를 눌러서 시작하세요."
@@ -377,8 +398,9 @@ msgstr "해당 채팅을 사용할 수 없습니다"
 msgid "Encrypted · "
 msgstr "암호화 · "
 
-msgid "%s members"
-msgstr "%s 회원"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "구성원 %s명"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "오래된 메시지를 보려면 오른쪽으로 쓸어넘기거나 여기를 탭하십시오"
@@ -396,10 +418,10 @@ msgid "Loading the picture…"
 msgstr "그림 로드 중…"
 
 msgid "file"
-msgstr "file"
+msgstr "파일"
 
-msgid "%stap to download"
-msgstr "다운로드할 %stap입니다"
+msgid "Tap to download"
+msgstr "눌러서 다운로드"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "보내지 않음: %s (다시 시도하려면 누르기)"
@@ -450,16 +472,16 @@ msgid "Send"
 msgstr "보내"
 
 msgid "Send again"
-msgstr "다시 보내"
+msgstr "다시 보내기"
 
 msgid "Reply"
 msgstr "응답해"
 
 msgid "React…"
-msgstr "반응…"
+msgstr "반응 남기기…"
 
 msgid "React"
-msgstr "반응하라"
+msgstr "반응 남기기"
 
 msgid "👍  Thumbs up"
 msgstr "👍  엄지손가락을 들어"
@@ -522,7 +544,7 @@ msgid "Send a file"
 msgstr "파일을 보내세요"
 
 msgid "Topic"
-msgstr "토픽"
+msgstr "주제"
 
 msgid "End-to-end encrypted"
 msgstr "엔드투엔드 암호화"
@@ -542,11 +564,14 @@ msgstr "알림: 꺼짐"
 msgid "Notifications: on"
 msgstr "알림: 켜짐"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "이 채팅에 대해 %s로 전환하려면 누르십시오"
+msgid "Tap to turn them on for this chat"
+msgstr "누르면 이 대화에서 켜집니다"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "누르면 이 대화에서 꺼집니다"
+
+msgid "Members (%s)"
+msgstr "구성원 (%s)"
 
 msgid "Leave this chat"
 msgstr "이 채팅을 떠나세요"
@@ -558,7 +583,7 @@ msgid "You stop receiving its messages."
 msgstr "메시지를 받는 것도 그만두고."
 
 msgid "Leave"
-msgstr "가요"
+msgstr "나가기"
 
 msgid "Chat"
 msgstr "채팅"
@@ -611,6 +636,9 @@ msgstr "다른 사람들은 당신이 그들의 메시지를 읽을 때 보게 �
 msgid "This device: %s"
 msgstr "이 장치: %s"
 
+msgid "verified"
+msgstr "인증됨"
+
 msgid "not verified"
 msgstr "검증되지 않음"
 
@@ -654,7 +682,7 @@ msgid "Session name"
 msgstr "세션 이름"
 
 msgid "Renamed"
-msgstr "이름을 바꾸었습니다"
+msgstr "이름을 바꿈"
 
 msgid "Sign out this session"
 msgstr "이 세션에서 로그아웃하십시오"
@@ -710,11 +738,20 @@ msgstr "프로필 사진이 변경되었습니다"
 msgid "Sending %s…"
 msgstr "%s 보내는 중…"
 
-msgid "Not sent: %s"
-msgstr "보내지 않음: %s"
+msgid "You have no other device signed in to this account."
+msgstr "이 계정으로 로그인한 다른 기기가 없습니다."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi 연결"
+msgid "The key list did not match"
+msgstr "키 목록이 일치하지 않습니다"
 
-msgid "woke up"
-msgstr "깨어났다"
+msgid "A key did not match"
+msgstr "키가 일치하지 않습니다"
+
+msgid "The emoji did not match"
+msgstr "이모지가 일치하지 않습니다"
+
+msgid "Only emoji verification is supported"
+msgstr "이모지 인증만 지원합니다"
+
+msgid "The other device's key did not match its commitment"
+msgstr "다른 기기의 키가 미리 알린 값과 다릅니다"

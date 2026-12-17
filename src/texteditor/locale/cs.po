@@ -14,8 +14,8 @@ msgstr "Uloženo"
 msgid "New text"
 msgstr "Nový text"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Řádky %d–%d z %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Vložit řádek níže"
 
 msgid "Duplicate line"
-msgstr "Duplicitní řádek"
+msgstr "Zdvojit řádek"
 
 msgid "Delete line"
 msgstr "Odstranit řádek"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "„%s“ nebyl nalezen"
 
 msgid "Find"
-msgstr "Najít"
+msgstr "Hledat"
 
 msgid "Save as"
 msgstr "Uložit jako"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Uložit změny do %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "V opačném případě budou vaše změny ztraceny."
+msgstr "Jinak o změny přijdete."
 
 msgid "Don't save"
-msgstr "Nešetřete"
+msgstr "Neukládat"
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -114,7 +114,7 @@ msgid "Don't wrap long lines"
 msgstr "Nezavírejte dlouhé linky"
 
 msgid "Wrap long lines"
-msgstr "Obal dlouhé šňůry"
+msgstr "Zalamovat dlouhé řádky"
 
 msgid "Proportional font"
 msgstr "Proporcionální písmo"

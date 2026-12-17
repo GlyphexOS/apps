@@ -12,7 +12,7 @@ msgid "New tab"
 msgstr "Νέα καρτέλα"
 
 msgid "Tabs (%s)"
-msgstr ""
+msgstr "Καρτέλες (%s)"
 
 msgid "Bookmarks"
 msgstr "Σελιδοδείκτες"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Αποχωρήστε από την προβολή αναγνώστη"
 
 msgid "Reader view"
-msgstr "Προβολή αναγνώστη"
+msgstr "Προβολή ανάγνωσης"
 
 msgid "Full page (styles, pictures)"
 msgstr "Πλήρης σελίδα (στυλ, εικόνες)"
@@ -75,7 +75,7 @@ msgid "Close browser"
 msgstr "Κλείστε το πρόγραμμα περιήγησης"
 
 msgid "Search with %s or type an address"
-msgstr ""
+msgstr "Αναζητήστε με %s ή γράψτε διεύθυνση"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
 msgstr "Ιδιωτική περιήγηση: δεν διατηρείται ιστορικό και τα ξεχνιούνται όταν κλείνετε το πρόγραμμα περιήγησης."
@@ -129,19 +129,19 @@ msgid "This page could not be loaded"
 msgstr "Η σελίδα δεν βρέθηκε"
 
 msgid "Try again"
-msgstr "Δοκιμάστε ξανά"
+msgstr "Νέα προσπάθεια"
 
 msgid "Continue anyway (not secure)"
 msgstr "Συνεχίστε ούτως ή άλλως (δεν είναι ασφαλές)"
 
 msgid "Open an archived copy (Wayback Machine)"
-msgstr ""
+msgstr "Άνοιγμα αρχειοθετημένου αντιγράφου (Wayback Machine)"
 
 msgid "How to connect"
 msgstr "Πώς να συνδεθείτε"
 
 msgid "Turn Wi-Fi on"
-msgstr ""
+msgstr "Ενεργοποίηση Wi-Fi"
 
 msgid "Hold the Wi-Fi icon on the home screen to choose a network"
 msgstr "Πατήστε παρατεταμένα το εικονίδιο στην αρχική οθόνη για να επιλέξετε ένα δίκτυο"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Αποθηκεύεται στο %s."
 
 msgid ""
 "\n"
@@ -232,7 +236,7 @@ msgid "Download complete"
 msgstr "Η λήψη ολοκληρώθηκε"
 
 msgid "%s (%s) is in %s"
-msgstr ""
+msgstr "Το %s (%s) είναι στον φάκελο %s"
 
 msgid "Saved: %s"
 msgstr "Αποθηκεύτηκε: %s"
@@ -247,7 +251,7 @@ msgid "Choose"
 msgstr "Επιλογή"
 
 msgid "Start page"
-msgstr "Σελίδα έναρξης"
+msgstr "Αρχική σελίδα"
 
 msgid "Tabs (hold one to close it)"
 msgstr "Καρτέλες (κρατήστε πατημένο ένα για να το κλείσετε)"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Εκκαθάριση"
 
 msgid "Clear history?"
-msgstr "Καθαρό ιστορικό;"
+msgstr "Διαγραφή ιστορικού;"
 
 msgid "Every visited page is forgotten."
 msgstr "Κάθε σελίδα που επισκέπτεστε ξεχνιέται."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Ανενεργό"
 
 msgid "The site's"
-msgstr "Η ιστοσελίδα του"
+msgstr "Του ιστότοπου"
 
 msgid "Always sans-serif"
 msgstr "Πάντα χωρίς σερίφια"
@@ -358,7 +362,7 @@ msgid "Fixed headers, pop-ups and consent banners"
 msgstr "Σταθερές κεφαλίδες, αναδυόμενα παράθυρα και πανό συγκατάθεσης"
 
 msgid "Ask sites not to track (DNT, GPC)"
-msgstr ""
+msgstr "Αίτημα να μη με παρακολουθούν οι ιστότοποι (DNT, GPC)"
 
 msgid "Block third-party cookies"
 msgstr "Αποκλεισμός τρίτων"
@@ -367,7 +371,7 @@ msgid "Stops most cross-site tracking"
 msgstr "Διακόπτει την παρακολούθηση μεταξύ ιστότοπων"
 
 msgid "Accept cookies"
-msgstr ""
+msgstr "Αποδοχή cookies"
 
 msgid "Needed to stay logged in"
 msgstr "Χρειάζεται να παραμείνει συνδεδεμένος"
@@ -376,7 +380,7 @@ msgid "Needed by many sites and browser checks; off: faster, quieter pages"
 msgstr "Απαιτείται από πολλούς ιστότοπους και ελέγχους του προγράμματος περιήγησης"
 
 msgid "Use secure connections first (HTTPS)"
-msgstr ""
+msgstr "Πρώτα ασφαλείς συνδέσεις (HTTPS)"
 
 msgid "Light mode for every site"
 msgstr "Λειτουργία φωτισμού για κάθε χώρο"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Γραμματοσειρά"
 
 msgid "Identify as"
-msgstr "Προσδιορίστε ως"
+msgstr "Αναγνώριση ως"
 
 msgid "Clear cookies"
 msgstr "Καθαρισμός των μπισκότων"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s αποθηκεύτηκε · σας αποσυνδέει από ιστότοπους"
 
 msgid "Clear cookies?"
-msgstr "Διαγραφή των μπισκότων;"
+msgstr "Διαγραφή cookies;"
 
 msgid "You will be logged out of every site."
 msgstr "Θα αποσυνδεθείτε από όλους τους ιστότοπους και θα αποσυνδεθείτε από όλες τις εφαρμογές"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Τα έχουν διαγραφεί"
 
 msgid "Clear history"
-msgstr "Καθαρή ιστορία"
+msgstr "Διαγραφή ιστορικού"
 
 msgid "History cleared"
 msgstr "Το ιστορικό καθαρίστηκε"
@@ -434,6 +438,9 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
+"Η μηχανή ιστού του ίδιου του GlyphexOS: HTML, CSS (με flexbox, media queries και μεταβλητές), εικόνες (JPEG, PNG, GIF), ασφαλείς συνδέσεις (TLS 1.2), cookies, φόρμες, αποκλεισμός διαφημίσεων και προβολή ανάγνωσης.\n"
+"\n"
+"Εκτελεί JavaScript (QuickJS: σύγχρονη JavaScript, DOM, fetch, WebSockets, canvas, αποθήκευση), οπότε οι περισσότεροι ιστότοποι και έλεγχοι περιηγητή λειτουργούν. Δεν υπάρχει WebGL, βίντεο ή ήχος, και οι σελίδες ξανασχεδιάζονται το πολύ δύο φορές το δευτερόλεπτο στο E Ink. Απενεργοποιήστε τη JavaScript σε αυτές τις ρυθμίσεις για πιο γρήγορη και ήσυχη ανάγνωση."
 
 msgid "Browser settings"
 msgstr "Ρυθμίσεις προγράμματος περιήγησης"
@@ -460,7 +467,7 @@ msgid "Go"
 msgstr "Μετάβαση"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr ""
+msgstr "Γράψτε λέξεις για αναζήτηση με %s ή μια διεύθυνση όπως gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Αναζήτηση ή εισάγετε τη διεύθυνση"
@@ -493,7 +500,7 @@ msgid "File"
 msgstr "Αρχείο"
 
 msgid "This is a file, not a web page (%s, %s)."
-msgstr ""
+msgstr "Αυτό είναι αρχείο, όχι ιστοσελίδα (%s, %s)."
 
 msgid "unknown type"
 msgstr "άγνωστος τύπος"
@@ -505,7 +512,7 @@ msgid "This button does nothing here"
 msgstr "Αυτό το κουμπί δεν κάνει τίποτα εδώ"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr ""
+msgstr "Αυτό το κουμπί χρειάζεται JavaScript (ανενεργή στις ρυθμίσεις του περιηγητή)"
 
 msgid "Password"
 msgstr "Κωδικός"
@@ -534,7 +541,7 @@ msgstr[0] "%s διαφήμιση αποκλείστηκε"
 msgstr[1] "%s διαφημίσεις αποκλείστηκαν"
 
 msgid "%sPrivate"
-msgstr ""
+msgstr "%sΙδιωτικά"
 
 msgid "DuckDuckGo Lite"
 msgstr "Αναζήτηση με βάση το ιστορικό περιήγησης"
@@ -546,19 +553,19 @@ msgid "Google (basic)"
 msgstr "(βασικά)"
 
 msgid "Phone (Chrome on Android)"
-msgstr ""
+msgstr "Τηλέφωνο (Chrome σε Android)"
 
 msgid "Phone-sized pages; best layout on this screen"
 msgstr "Σελίδες μεγέθους τηλεφώνου"
 
 msgid "Computer (Chrome on Windows)"
-msgstr ""
+msgstr "Υπολογιστής (Chrome σε Windows)"
 
 msgid "Full desktop pages (small text)"
 msgstr "Πλήρεις σελίδες υπολογιστή (μικρό κείμενο)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Ειλικρινής (ΓλυφέξΟΣ)"
+msgstr "Ειλικρινές (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Λέει τι είναι"

@@ -5,6 +5,12 @@ msgstr ""
 "Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "PUNKTE"
+
+msgid "BEST"
+msgstr "REKORD"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · Wischen zum Bewegen"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Neues Spiel"
 
 msgid "Keep going"
-msgstr "Mach weiter"
+msgstr "Weiterspielen"
 
 msgid "No more moves"
 msgstr "Keine Züge mehr"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Punktzahl %s"
 
 msgid " · a new best"
 msgstr " · ein neuer Bestwert"

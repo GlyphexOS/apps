@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS על Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "כניסתו למערכת נכשלה: %s"
+msgstr "ההתחברות נכשלה: %s"
 
 msgid "Cannot reach that server."
 msgstr "לא ניתן להגיע לשרת הזה."
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s החליף את התמונות שלו"
 
 msgid " joined"
-msgstr " הצטרף"
+msgstr " הצטרף/ה"
 
 msgid " left"
-msgstr " שמאל"
+msgstr " עזב/ה"
 
 msgid " was invited"
-msgstr " הוזמנתי"
+msgstr " הוזמן/ה"
 
 msgid " was banned"
-msgstr " אסורה"
+msgstr " נחסם/ה"
 
 msgid " asked to join"
-msgstr " ביקש להצטרף"
+msgstr " מבקש/ת להצטרף"
 
 msgid "%s named the room “%s”"
 msgstr "%s קרא לחדר “%s”"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "את/ה"
 
 msgid "sent a picture"
-msgstr "שלחתי תמונה"
+msgstr "שלח/ה תמונה"
 
 msgid "sent %s"
 msgstr "שלחתי %s"
@@ -110,8 +110,8 @@ msgstr "%s הודעות חדשות · %s"
 msgid "%s invited you to %s"
 msgstr "%s הזמין אותך ל-%s"
 
-msgid "no answer for 150 s"
-msgstr "אין תשובה למשך 150 שניות"
+msgid "Not sent: %s"
+msgstr "לא נשלח: %s"
 
 msgid "The file is gone."
 msgstr "התיק נעלם."
@@ -140,6 +140,24 @@ msgstr "לא ניתן לכתוב %s"
 msgid "could not decrypt: %s"
 msgstr "לא ניתן לפצח: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "לחשבון הזה עדיין אין גיבוי מאובטח."
+
+msgid "That is not a valid recovery key."
+msgstr "זה אינו מפתח שחזור תקין."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "מפתח שחזור או סיסמה שגויים."
+
+msgid "Unlock with your recovery key first."
+msgstr "פתחו קודם עם מפתח השחזור."
+
+msgid "No key backup on the server."
+msgstr "אין גיבוי מפתחות בשרת."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "מפתח הגיבוי אינו מתאים לגיבוי שבשרת."
+
 msgid "Matrix"
 msgstr "המטריקס"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "היכנס לחשבון שלך"
 
 msgid "Homeserver"
-msgstr "שרת בית"
+msgstr "שרת"
 
 msgid "Login token"
 msgstr "תו התקשורת"
@@ -159,13 +177,13 @@ msgid "User name"
 msgstr "שם משתמש"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "‎@name:matrix.org או שם בלבד"
 
 msgid "Password"
 msgstr "סיסמה"
 
 msgid "Sign in"
-msgstr "כניסה"
+msgstr "התחברות"
 
 msgid "Sign in with a password instead"
 msgstr "במקום זאת, כנס עם סיסמה"
@@ -210,7 +228,7 @@ msgid "EsTc …"
 msgstr "EsTc…"
 
 msgid "Unlock"
-msgstr "תפתחי"
+msgstr "פתיחת הנעילה"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "מפתח ההחזר ששמרתם כאשר הקמתם גיבוי אמין (48 אותיות ומספרים בקבוצות של 4), או ביטוי הסיסמה האבטחה שלכם."
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "מאוחר יותר"
 
 msgid "Recovery key"
-msgstr "מפתח שיקום"
+msgstr "מפתח שחזור"
 
 msgid "Other device"
 msgstr "מכשיר אחר"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "לא עכשיו"
 
 msgid "Declined"
-msgstr "נדחתה"
+msgstr "נדחה"
 
 msgid "Verify"
-msgstr "אבדוק"
+msgstr "אימות"
 
 msgid "Connecting to your other device…"
 msgstr "מתחבר למכשיר האחר שלך…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "מספרים: %s"
 
 msgid "They don't match"
-msgstr "הם לא מתאימים"
+msgstr "הם לא זהים"
 
 msgid "They match"
-msgstr "הם מתאימים"
+msgstr "הם זהים"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "מחכה למכשיר האחר שלך לאשר… אני מחכה למכשיר האחר שלך לאשר…"
@@ -284,14 +302,17 @@ msgstr "מחכה למכשיר האחר שלך לאשר… אני מחכה למכ
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "אושר. המכשיר הזה יכול עכשיו לקרוא את ההודעות המוצפן שלך והוא מוסמך על ידי המכשירים האחרים שלך."
 
-msgid "Verification stopped%s"
-msgstr "האותור נעצר%s"
+msgid "Verification stopped: %s"
+msgstr "האימות נעצר: %s"
+
+msgid "Verification stopped."
+msgstr "האימות נעצר."
 
 msgid "Close"
 msgstr "סגירה"
 
 msgid "Try again"
-msgstr "נסו שוב"
+msgstr "לנסות שוב"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "וודאו את המכשיר הזה עם מכשיר אחר אליו אתם מחוברים (טלפון או מחשב). תשווה כמה אמוג'ים."
@@ -324,13 +345,13 @@ msgid "Chats"
 msgstr "צ'אטים"
 
 msgid "New chat with…"
-msgstr "צ'אט חדש עם…"
+msgstr "צ׳אט חדש עם…"
 
 msgid "Start a chat with"
 msgstr "התחל שיחה עם"
 
 msgid "A Matrix ID looks like @name:server"
-msgstr ""
+msgstr "מזהה Matrix נראה כך: ‎@name:server"
 
 msgid "Creating the chat…"
 msgstr "יצירת הצ'אט…"
@@ -345,10 +366,10 @@ msgid "Room address"
 msgstr "כתובת החדר"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "הצטרף"
+msgstr "הצטרפות"
 
 msgid "Joining…"
 msgstr "מצטרף…"
@@ -357,7 +378,7 @@ msgid "From %s"
 msgstr "מ-%s"
 
 msgid "muted"
-msgstr "כבוי"
+msgstr "מושתק"
 
 msgid "%s invited you."
 msgstr "%s הזמין אותך."
@@ -377,8 +398,10 @@ msgstr "הצ'אט הזה אינו זמין"
 msgid "Encrypted · "
 msgstr "· "
 
-msgid "%s members"
-msgstr "%s חברים"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "חבר %s"
+msgstr[1] "%s חברים"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "הזז ימינה או הקש כאן עבור הודעות ישנות יותר"
@@ -398,8 +421,8 @@ msgstr "אני טוען את התמונה…"
 msgid "file"
 msgstr "קובץ"
 
-msgid "%stap to download"
-msgstr "%stap להוריד"
+msgid "Tap to download"
+msgstr "הקישו להורדה"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "לא נשלח: %s (החזיקו כדי לנסות שוב)"
@@ -450,16 +473,16 @@ msgid "Send"
 msgstr "שלח"
 
 msgid "Send again"
-msgstr "שלח שוב"
+msgstr "שליחה חוזרת"
 
 msgid "Reply"
 msgstr "תשובה"
 
 msgid "React…"
-msgstr "להגיב…"
+msgstr "תגובה…"
 
 msgid "React"
-msgstr "להגיב"
+msgstr "תגובה"
 
 msgid "👍  Thumbs up"
 msgstr "👍  אגודל למעלה"
@@ -542,11 +565,14 @@ msgstr "הודעות: כבה"
 msgid "Notifications: on"
 msgstr "הודעות: על"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "לחץ כדי להפוך אותם ל %s עבור צ'אט זה"
+msgid "Tap to turn them on for this chat"
+msgstr "הקישו כדי להפעיל אותן בצ'אט הזה"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "הקישו כדי לכבות אותן בצ'אט הזה"
+
+msgid "Members (%s)"
+msgstr "חברים (%s)"
 
 msgid "Leave this chat"
 msgstr "עזוב את הצ'אט הזה"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "אתה מפסיק לקבל את ההודעות שלו."
 
 msgid "Leave"
-msgstr "עזוב"
+msgstr "יציאה"
 
 msgid "Chat"
 msgstr "צ'אט"
@@ -611,6 +637,9 @@ msgstr "אחרים רואים כאשר אתה קורא את ההודעות של�
 msgid "This device: %s"
 msgstr "המכשיר הזה: %s"
 
+msgid "verified"
+msgstr "מאומת"
+
 msgid "not verified"
 msgstr "לא אושר"
 
@@ -636,7 +665,7 @@ msgid "%s room keys on this device"
 msgstr "%s מפתחות חדר על המכשיר הזה"
 
 msgid "Sessions"
-msgstr "סדנת משחקים"
+msgstr "פרקי קריאה"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "המכשירים שבהם נכנסת: שינוי שם, צא"
@@ -654,7 +683,7 @@ msgid "Session name"
 msgstr "שם הישיבה"
 
 msgid "Renamed"
-msgstr "שונה השם"
+msgstr "השם שונה"
 
 msgid "Sign out this session"
 msgstr "צא מהישיבה הזו"
@@ -663,7 +692,7 @@ msgid "Your password (to confirm)"
 msgstr "הסיסמה שלך (לאישור)"
 
 msgid "Sign out"
-msgstr "יציאה"
+msgstr "יציאה מהחשבון"
 
 msgid "Signed out"
 msgstr "יוצאת"
@@ -710,11 +739,20 @@ msgstr "תמונת הפרופיל השתנתה"
 msgid "Sending %s…"
 msgstr "שליחת %s…"
 
-msgid "Not sent: %s"
-msgstr "לא נשלח: %s"
+msgid "You have no other device signed in to this account."
+msgstr "אין מכשיר אחר שמחובר לחשבון הזה."
 
-msgid "Wi-Fi connected"
-msgstr "חיבור Wi-Fi מחובר"
+msgid "The key list did not match"
+msgstr "רשימת המפתחות לא תאמה"
 
-msgid "woke up"
-msgstr "התעוררתי"
+msgid "A key did not match"
+msgstr "מפתח לא תאם"
+
+msgid "The emoji did not match"
+msgstr "האימוג'י לא תאמו"
+
+msgid "Only emoji verification is supported"
+msgstr "נתמך רק אימות באמצעות אימוג'י"
+
+msgid "The other device's key did not match its commitment"
+msgstr "המפתח של המכשיר השני לא תאם את התחייבותו"

@@ -38,7 +38,7 @@ msgid "Looking for news…"
 msgstr "מחפש חדשות…"
 
 msgid "Nothing new"
-msgstr "שום דבר חדש"
+msgstr "אין חדש"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "הועתק"
 
 msgid "Starred"
-msgstr "עם כוכבים"
+msgstr "מסומן בכוכב"
 
 msgid "Star"
 msgstr "כוכב"
 
 msgid "Kept under Starred"
-msgstr "תחת כוכבים"
+msgstr "נשמר תחת מסומנים בכוכב"
 
 msgid "No longer starred"
-msgstr "לא משחק יותר"
+msgstr "כבר לא מסומן בכוכב"
 
 msgid "Full text"
 msgstr "הטקסט המלא"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "סימן כקראתי"
 
 msgid "Nothing unread."
-msgstr "אין שום דבר לא קראתי."
+msgstr "אין פריטים שלא נקראו."
 
 msgid "Nothing here yet."
 msgstr "עדיין אין כאן כלום."
@@ -152,11 +152,11 @@ msgstr "לוחץ כדי להדליק או לכבות"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "הזנה אחת"
-msgstr[1] "%d הזנות"
+msgstr[0] "ערוץ %d"
+msgstr[1] "%d ערוצים"
 
 msgid "%d on"
-msgstr "%d ב"
+msgstr "%d פועלים"
 
 msgid "Another feed…"
 msgstr "עוד זרימה…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "החיפוש אחר חדשות ברקע עכשיו פועל."
 
 msgid "Show what the feed sends"
-msgstr "מראה מה הזרימה שולחת"
+msgstr "להציג את מה שהערוץ שולח"
 
 msgid "Always load the whole article"
 msgstr "תמיד להעלות את כל המאמר"
@@ -243,10 +243,10 @@ msgid "As an OPML file in Documents"
 msgstr "כקובץ OPML במסמכים"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "נשמר כ-Documents/Feeds"
+msgstr "נשמר בשם Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "מחיקת תמונות שהועמסו"
+msgstr "מחיקת תמונות שנטענו"
 
 msgid "Deleted"
 msgstr "נמחק"
@@ -255,7 +255,7 @@ msgid "Settings"
 msgstr "הגדרות"
 
 msgid "Feeds"
-msgstr "זרמים"
+msgstr "ערוצים"
 
 msgid "Choose feeds"
 msgstr "בחר זרמים"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "עדיין לא טעון"
 
 msgid "Last look: %s"
-msgstr "מבט אחרון: %s"
+msgstr "בדיקה אחרונה: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

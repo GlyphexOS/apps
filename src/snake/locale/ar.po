@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "استرخاء"
+msgstr "مريح"
 
 msgid "Normal"
 msgstr "عادي"
 
 msgid "Fast"
-msgstr "سريعاً"
+msgstr "سريع"
 
 msgid "Score %s"
 msgstr "النتيجة %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "الأفضل %s"
 
 msgid ", walls"
-msgstr ", الجدران"
+msgstr "، بجدران"
 
 msgid ", wraps around"
-msgstr ", يلتف حول"
+msgstr "، بلا جدران"
 
 msgid "Game over · tap to play again"
 msgstr "انتهت اللعبة · انقر للعب مرة أخرى"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · الجدران"
 
 msgid " · wraps around"
-msgstr " · يلتف حول"
+msgstr " · بلا جدران"
 
 msgid "Walls: on"
-msgstr "الجدران: على"
+msgstr "الجدران: نعم"
 
 msgid "Walls: off (wraps around)"
 msgstr "الجدران: مطفأة (تلتف حولها)"

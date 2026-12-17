@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d من %d"
 
 msgid "One moment"
-msgstr "لحظة"
+msgstr "لحظة من فضلك"
 
 msgid "Page or file %d of %d"
 msgstr "الصفحة أو الملف %d من %d"
@@ -36,37 +36,37 @@ msgid "%s grey now (%s)."
 msgstr "%s رمادي الآن (%s)."
 
 msgid "file is"
-msgstr "الملف هو"
+msgstr "ملف"
 
 msgid "files are"
-msgstr "الملفات هي"
+msgstr "ملفات"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s أصبح %s: أقل بنسبة %s %%."
 
 msgid "%s grey already."
 msgstr "%s رمادي بالفعل."
 
 msgid "file was"
-msgstr "كان الملف"
+msgstr "ملف"
 
 msgid "files were"
-msgstr "كانت الملفات"
+msgstr "ملفات"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "تركت %s كما هي (شكل لا يمكن كتابته أو متلف)."
 
 msgid "picture was"
-msgstr "كانت الصورة"
+msgstr "صورة"
 
 msgid "pictures were"
-msgstr "كانت الصور"
+msgstr "صور"
 
 msgid "Stopped: the rest was not changed."
 msgstr "توقفت: لم يتغير الباقي، ولم تتغير أي بيانات أخرى."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… و%s أخرى"
 
 msgid "Nothing was changed."
 msgstr "لم يتغير شيء."
@@ -115,6 +115,9 @@ msgid ""
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
+"تتغير الصور فقط؛ ويبقى النص والملاحظات ومكانك في الكتاب.\n"
+"\n"
+"استبدال: تحل النسخة الرمادية محل الكتاب. الاحتفاظ بالاثنين: تُضاف بجانبه باسم \"… (رمادي)\"."
 
 msgid ""
 "%s\n"
@@ -186,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "لا توجد ملفات EPUB أو CBZ أو CBR في المكتبة بعد. (لا يمكن تغيير الكتب في شكل PDF و MOBI)"
 
 msgid "Nothing matches."
-msgstr "لا يوجد تطابق."
+msgstr "لا شيء مطابق."
 
 msgid "High"
-msgstr "مرتفع"
+msgstr "عالية"
 
 msgid "Largest files"
 msgstr "أكبر الملفات حجما"

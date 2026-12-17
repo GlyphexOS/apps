@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Ngoài ra:"
 
 msgid "Did you mean?"
-msgstr "Ý anh là sao?"
+msgstr "Có phải ý bạn là?"
 
 msgid "Starts like it"
-msgstr "Bắt đầu như thế này"
+msgstr "Bắt đầu giống vậy"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” không nằm trong %s"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Đặt lại tiến độ thẻ nhớ"
 
 msgid "Card reset"
-msgstr "Thẻ đã được khởi động lại"
+msgstr "Đã đặt lại thẻ"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” là một dạng của “%s”"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "gần đây"
 
 msgid "did you mean?"
-msgstr "ý anh là sao?"
+msgstr "có phải ý bạn là?"
 
 msgid "No matches"
-msgstr "Không có keo"
+msgstr "Không có kết quả"
 
 msgid "Look up"
 msgstr "Tra từ"
@@ -101,11 +101,11 @@ msgstr "Danh sách các từ mà bạn đã tìm kiếm khi đọc sẽ bị xó
 msgid "Flashcards"
 msgstr "Tấm nhớ"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Trò chơi thẻ ghi nhớ của bạn là những từ%s yêu thích nhất của bạn. Đặt một ngôn ngữ trên định nghĩa của nó để thêm vào."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Thẻ học của bạn là các từ yêu thích và các từ bạn đã tra khi đọc. Đánh dấu sao cho một từ ở phần định nghĩa để thêm nó."
 
-msgid " and the words you looked up while reading"
-msgstr " và những từ bạn tìm kiếm khi đọc"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Thẻ học của bạn là các từ yêu thích. Đánh dấu sao cho một từ ở phần định nghĩa để thêm nó."
 
 msgid "OK"
 msgstr "Được rồi"
@@ -113,23 +113,18 @@ msgstr "Được rồi"
 msgid "All done"
 msgstr "Đã xong rồi"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Hôm nay không có thẻ cần ôn (%s trong bộ thẻ)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Những người tiếp theo sẽ trở lại trong %s ngày%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Các thẻ tiếp theo sẽ trở lại sau %s ngày."
 
 msgid "Review all anyway"
-msgstr "Dù sao thì cũng phải xem lại tất cả"
+msgstr "Vẫn ôn tất cả"
 
 msgid "Done for today"
-msgstr "Hôm nay xong rồi"
+msgstr "Xong cho hôm nay"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d nhớ, %d luyện tập lại"
@@ -156,7 +151,7 @@ msgid "Show the meaning"
 msgstr "Cho thấy ý nghĩa"
 
 msgid "Again"
-msgstr "Lần nữa"
+msgstr "Lại"
 
 msgid "I knew it"
 msgstr "Tôi biết rồi"
@@ -186,7 +181,7 @@ msgid "  ·  included"
 msgstr "  ·  bao gồm"
 
 msgid "Move up"
-msgstr "Đi lên"
+msgstr "Chuyển lên"
 
 msgid "About this dictionary"
 msgstr "Về từ điển này"
@@ -227,10 +222,11 @@ msgstr ""
 "Nhấn vào một từ điển để bật hoặc tắt nó; giữ nó để di chuyển lên (kết quả được hiển thị theo thứ tự này). Lectern sử dụng cùng một từ điển."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Quét lại"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "Tìm thấy %s từ điển"
 
 msgid "Small"
 msgstr "Nhỏ"
@@ -251,13 +247,13 @@ msgid "On the first screen"
 msgstr "Trên màn hình đầu tiên"
 
 msgid "Remember searches"
-msgstr "Nhớ tìm kiếm"
+msgstr "Nhớ các lần tìm"
 
 msgid "Keep a list of the words you look up"
 msgstr "Để lại danh sách các từ bạn tìm kiếm"
 
 msgid "Words from your books in flashcards"
-msgstr ""
+msgstr "Từ trong sách của bạn thành thẻ học"
 
 msgid "Not only favourites"
 msgstr "Không chỉ là những người yêu thích"
@@ -275,7 +271,7 @@ msgid "Reset"
 msgstr "Đặt lại"
 
 msgid "Flashcards reset"
-msgstr "Thẻ nhớ được khởi động lại"
+msgstr "Đã đặt lại thẻ"
 
 msgid "Settings"
 msgstr "Cài đặt"
@@ -299,7 +295,7 @@ msgid "%s to review today"
 msgstr "%s để xem xét hôm nay"
 
 msgid "Nothing to review"
-msgstr "Không có gì để đánh giá"
+msgstr "Không có gì để ôn"
 
 msgid "Browse A–Z"
 msgstr "Xem A–Z"

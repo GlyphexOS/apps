@@ -14,8 +14,8 @@ msgstr "저장됨"
 msgid "New text"
 msgstr "새로운 텍스트"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "%d–%d행 / %d행"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "아래에 줄을 삽입합니다"
 
 msgid "Duplicate line"
-msgstr "줄을 중복합니다"
+msgstr "줄 복제"
 
 msgid "Delete line"
 msgstr "줄을 삭제합니다"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "변경 사항을 %s로 저장하시겠습니까?"
 
 msgid "Your changes are lost otherwise."
-msgstr "그렇지 않으면 변경 내용이 손실됩니다."
+msgstr "그렇지 않으면 바꾼 내용이 사라집니다."
 
 msgid "Don't save"
-msgstr "저축하지 마세요"
+msgstr "저장 안 함"
 
 msgid "Cancel"
 msgstr "취소"
@@ -114,7 +114,7 @@ msgid "Don't wrap long lines"
 msgstr "긴 줄을 둘러싸지 마세요"
 
 msgid "Wrap long lines"
-msgstr "긴 선을 감싸라"
+msgstr "긴 줄 바꿈"
 
 msgid "Proportional font"
 msgstr "비례 글꼴"

@@ -89,7 +89,16 @@ end
 
 -- ---------------------------------------------------------------- start
 
+--- Forget everything in memory (signed out). Until 1.2 the next sign-in of the same
+--- run went on with the old account: the new device had the old one's keys, and what
+--- other devices sent it, the secrets after verifying among them, could not be read.
+function C.reset()
+  me, my_device, pkey, acct, ident = nil, nil, nil, nil, nil
+  for _, t in ipairs({ olm_cache, igs_cache, ogs_cache, querying, waiting_keys, seen }) do for k in pairs(t) do t[k] = nil end end
+end
+
 function C.init(user_id, device_id)
+  C.reset()
   me, my_device = user_id, device_id
   pkey = store.pickle_key()
   local c = cs()
@@ -205,15 +214,34 @@ local function first_key(k)
   for id, v in pairs(k and k.keys or {}) do return v, id end
 end
 
+-- One question per user at a time. Asked again while an answer is on its way, the user is
+-- asked about once more afterwards: that answer may be older than the change. (Until 1.2 the
+-- second question was dropped, so a verification that finished while the first one ran
+-- never showed: "not verified" on a verified device.)
 function C.query(users, cb)
-  local q = {}
-  local n = 0
-  for _, u in ipairs(users) do if not querying[u] then q[u] = mx.array({}); querying[u] = true; n = n + 1 end end
-  if n == 0 then if cb then cb(true) end return end
+  local q, n = {}, 0
+  for _, u in ipairs(users) do
+    if querying[u] then table.insert(querying[u], cb or false); cb = nil
+    else q[u] = mx.array({}); querying[u] = {}; n = n + 1 end
+  end
+  if n == 0 then return end
+  for u in pairs(q) do cs().outdated[u] = nil end          -- changes from here on count for the next question
   api.call("POST", "/_matrix/client/v3/keys/query", { device_keys = q, timeout = 10000 }, function(ok, data)
-    for u in pairs(q) do querying[u] = nil end
+    local again, waiting = {}, {}
+    for u in pairs(q) do
+      for _, f in ipairs(querying[u] or {}) do waiting[#waiting + 1] = f; again[u] = true end
+      querying[u] = nil
+      if ok and cs().outdated and cs().outdated[u] then again[u] = true end
+      if not ok and cs().outdated then cs().outdated[u] = true end
+    end
+    if next(again) then
+      local l = {}
+      for u in pairs(again) do l[#l + 1] = u end
+      C.query(l, function(...) for _, f in ipairs(waiting) do if f then f(...) end end end)
+    end
     if not ok then if cb then cb(false, data) end return end
     local c = cs()
+    if not c.cross then return end                         -- signed out meanwhile
     for u in pairs(q) do
       local x = c.cross[u] or {}
       local mk = data.master_keys and data.master_keys[u]
@@ -225,7 +253,6 @@ function C.query(users, cb)
       x.master_raw = mk
       c.cross[u] = x
       store_devices(u, data.device_keys and data.device_keys[u] or {})
-      c.outdated[u] = nil
     end
     store.save("crypto")
     if cb then cb(true) end
@@ -339,8 +366,8 @@ local function unwedge(user, sender_key)
       if d.curve == sender_key then
         C.log("Olm: session with", user, id, "is broken; starting a new one")
         C.send_encrypted_to_devices({ { user = user, id = id, curve = d.curve, ed = d.ed } }, "m.dummy", {}, nil, true)
-        -- and ask for the room keys we are missing again
-        if C.on_session_repaired then C.on_session_repaired(user) end
+        -- and ask again for what was in the messages we could not read
+        if C.on_session_repaired then C.on_session_repaired(user, id) end
         return
       end
     end
@@ -667,8 +694,10 @@ function C.on_to_device(events)
 end
 
 function C.on_sync(resp)
-  local counts = resp.device_one_time_keys_count or {}
-  local n = counts.signed_curve25519 or 0
+  -- a server may leave the counts out when nothing changed: that is not "none left"
+  local counts = resp.device_one_time_keys_count
+  local n = counts and (counts.signed_curve25519 or 0) or (cs().otks and acct:max_one_time_keys() or 0)
+  if counts then cs().otks = true end
   local fb = resp.device_unused_fallback_key_types
   if fb and type(fb) == "table" then
     local has = false
@@ -724,14 +753,14 @@ end
 function C.unlock_secret_storage(text, account_data)
   local def = account_data["m.secret_storage.default_key"]
   local key_id = def and def.key
-  if not key_id then return nil, "This account has no secure backup (secret storage) yet." end
+  if not key_id then return nil, tr("This account has no secure backup (secret storage) yet.") end
   local info = account_data["m.secret_storage.key." .. key_id] or {}
   local key = C.decode_recovery_key(text)
   if not key and info.passphrase and info.passphrase.algorithm == "m.pbkdf2" then
     key = mx.pbkdf2(text, info.passphrase.salt, info.passphrase.iterations, (info.passphrase.bits or 256) // 8)
   end
-  if not key then return nil, "That is not a valid recovery key." end
-  if not check_ssss_key(key, info) then return nil, "Wrong recovery key or passphrase." end
+  if not key then return nil, tr("That is not a valid recovery key.") end
+  if not check_ssss_key(key, info) then return nil, tr("Wrong recovery key or passphrase.") end
   local got = {}
   for _, name in ipairs({ "m.cross_signing.master", "m.cross_signing.self_signing", "m.cross_signing.user_signing", "m.megolm_backup.v1" }) do
     local s = decrypt_secret(key, key_id, name, account_data)
@@ -779,7 +808,24 @@ function C.cross_sign_device(device_id, cb)
   api.call("POST", "/_matrix/client/v3/keys/signatures/upload", body, function(ok) if cb then cb(ok) end end)
 end
 
-function C.is_verified() return cs().cross_signed == true or (C.devices_of(me)[my_device] or {}).cross_signed == true end
+--- Is this device signed with the account's self-signing key? Signed by us, or by the
+--- device we were verified with (then the server's copy of our keys carries the signature).
+function C.is_verified()
+  if not me or not cs().devices then return false end
+  return cs().cross_signed == true or (C.devices_of(me)[my_device] or {}).cross_signed == true
+end
+
+--- After a verification: the other device uploads its signature a moment later, and says
+--- so only if /sync runs. Ask until it is there (at most for a few minutes).
+function C.await_verified(after)
+  local tries = 0
+  local function step()
+    if not me or C.is_verified() then return end
+    tries = tries + 1
+    C.query({ me }, function() if not C.is_verified() and tries < 12 then after(math.min(tries * 3000, 30000), step) end end)
+  end
+  step()
+end
 function C.master_key() return (cs().cross[me] or {}).master end
 
 -- ---------------------------------------------------------------- key backup
@@ -812,13 +858,13 @@ local function restore_sessions(rooms, version_info)
 end
 
 function C.restore_backup(cb)
-  if not C.backup_key() then cb(false, "Unlock with your recovery key first.") return end
+  if not C.backup_key() then cb(false, tr("Unlock with your recovery key first.")) return end
   api.call("GET", "/_matrix/client/v3/room_keys/version", nil, function(ok, v)
-    if not ok then cb(false, "No key backup on the server.") return end
+    if not ok then cb(false, tr("No key backup on the server.")) return end
     local key = C.backup_key()
     local _, pub = mx.pk_decryption(key)
     if v.auth_data and v.auth_data.public_key and pub ~= v.auth_data.public_key:gsub("=+$", "") then
-      cb(false, "The backup key does not match the backup on the server.") return
+      cb(false, tr("The backup key does not match the backup on the server.")) return
     end
     cs().backup_version = v.version
     api.call("GET", "/_matrix/client/v3/room_keys/keys", nil, function(ok2, data)
@@ -858,17 +904,36 @@ end
 
 -- ---------------------------------------------------------------- secret sharing (after verifying another device)
 
+local SECRETS = { "m.cross_signing.master", "m.cross_signing.self_signing", "m.cross_signing.user_signing", "m.megolm_backup.v1" }
 local secret_requests = {}
+--- Ask a verified device for the secrets we lack. They are asked for again when its Olm
+--- session with us was repaired or at the next start, for a day: the answers can get lost
+--- in a broken session (the log of 0.13 shows exactly that), and were never asked for twice.
 function C.request_secrets(device_id)
-  local names = { "m.cross_signing.master", "m.cross_signing.self_signing", "m.cross_signing.user_signing", "m.megolm_backup.v1" }
-  local msgs = { [me] = {} }
-  for _, name in ipairs(names) do
-    local id = txn()
-    secret_requests[id] = name
-    msgs[me][device_id] = { name = name, action = "request", requesting_device_id = my_device, request_id = id }
-    C.send_to_devices("m.secret.request", msgs)
-    msgs = { [me] = {} }
+  cs().secrets_from = { device = device_id, time = gx.time.now() }
+  store.save("crypto")
+  for _, name in ipairs(SECRETS) do
+    if not C.secret(name) then
+      local id = txn()
+      secret_requests[id] = name
+      C.send_to_devices("m.secret.request", { [me] = { [device_id] = { name = name, action = "request", requesting_device_id = my_device, request_id = id } } })
+    end
   end
+end
+
+function C.missing_secrets()
+  for _, name in ipairs(SECRETS) do if not C.secret(name) then return true end end
+  return false
+end
+
+function C.retry_secrets()
+  local f = cs().secrets_from
+  if not f then return end
+  if not C.missing_secrets() or gx.time.now() - (f.time or 0) > 86400 then cs().secrets_from = nil; store.save("crypto") return end
+  local t = f.time
+  C.log("asking", f.device, "again for the secrets that are missing")
+  C.request_secrets(f.device)
+  cs().secrets_from.time = t
 end
 
 function C.secret_for_request(request_id) return secret_requests[request_id] end

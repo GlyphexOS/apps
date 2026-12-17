@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "リラックスして"
+msgstr "ゆったり"
 
 msgid "Normal"
 msgstr "標準"
 
 msgid "Fast"
-msgstr "早く"
+msgstr "速い"
 
 msgid "Score %s"
 msgstr "得点 %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "ベスト %s"
 
 msgid ", walls"
-msgstr "壁"
+msgstr "、壁あり"
 
 msgid ", wraps around"
-msgstr "巻き上げる"
+msgstr "、壁なし"
 
 msgid "Game over · tap to play again"
 msgstr "ゲームオーバー ·タップして再プレイ"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " 壁"
 
 msgid " · wraps around"
-msgstr " 巻き上げる"
+msgstr " · 壁なし"
 
 msgid "Walls: on"
-msgstr "『ワールド・オブ・ウォー』：登場"
+msgstr "壁: オン"
 
 msgid "Walls: off (wraps around)"
 msgstr "壁：オフ（巻き上げる）"

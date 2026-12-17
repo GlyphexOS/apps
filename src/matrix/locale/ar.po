@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS على Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "فشل التسجيل: %s"
+msgstr "فشل تسجيل الدخول: %s"
 
 msgid "Cannot reach that server."
 msgstr "لا يمكن الوصول إلى ذلك الخادم."
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s غيرت صورتها"
 
 msgid " joined"
-msgstr " انضمت"
+msgstr " انضم"
 
 msgid " left"
-msgstr " يسرى"
+msgstr " غادر"
 
 msgid " was invited"
-msgstr " ووجهت الدعوة"
+msgstr " تمت دعوته"
 
 msgid " was banned"
-msgstr " تم حظر"
+msgstr " تم حظره"
 
 msgid " asked to join"
-msgstr " طلبت الانضمام"
+msgstr " طلب الانضمام"
 
 msgid "%s named the room “%s”"
 msgstr "أسم %s الغرفة “%s”"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "أنت"
 
 msgid "sent a picture"
-msgstr "أرسلت صورة"
+msgstr "أرسل صورة"
 
 msgid "sent %s"
 msgstr "أرسلت %s"
@@ -110,8 +110,8 @@ msgstr "%s رسالة جديدة · %s"
 msgid "%s invited you to %s"
 msgstr "دعاك %s إلى %s"
 
-msgid "no answer for 150 s"
-msgstr "لم يرد أي رد لمدة 150 ثانية"
+msgid "Not sent: %s"
+msgstr "لم يرسل: %s"
 
 msgid "The file is gone."
 msgstr "الملف اختفى."
@@ -140,6 +140,24 @@ msgstr "لا يمكن كتابة %s"
 msgid "could not decrypt: %s"
 msgstr "لم يتسن فك التشفير: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "لا يملك هذا الحساب نسخة احتياطية آمنة بعد."
+
+msgid "That is not a valid recovery key."
+msgstr "هذا ليس مفتاح استرداد صالحًا."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "مفتاح الاسترداد أو عبارة المرور غير صحيحة."
+
+msgid "Unlock with your recovery key first."
+msgstr "افتح القفل أولًا بمفتاح الاسترداد."
+
+msgid "No key backup on the server."
+msgstr "لا توجد نسخة احتياطية للمفاتيح على الخادم."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "مفتاح النسخة الاحتياطية لا يطابق النسخة على الخادم."
+
 msgid "Matrix"
 msgstr "ماتريكس"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "تسجيل الدخول إلى حسابك"
 
 msgid "Homeserver"
-msgstr "الخادم المنزلي"
+msgstr "الخادم"
 
 msgid "Login token"
 msgstr "رمز الدخول"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "اسم المستخدم"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "‎@name:matrix.org أو الاسم فقط"
 
 msgid "Password"
 msgstr "كلمة المرور"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc…"
 
 msgid "Unlock"
-msgstr "فك القفل"
+msgstr "فتح القفل"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "مفتاح الاسترداد الذي حفظته عندما قمت بإنشاء النسخ الاحتياطي الآمن (48 حرفاً ورقماً في مجموعات من أربعة)، أو عبارة المرور الأمنية."
 
 msgid "Not unlocked"
-msgstr "لم يتم فتح القفل"
+msgstr "لم يُفتح القفل"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "تم فتحه، ولكن لم يكن هناك شيء مخزن فيه"
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "لاحقًا"
 
 msgid "Recovery key"
-msgstr "مفتاح استرداد البيانات"
+msgstr "مفتاح الاسترداد"
 
 msgid "Other device"
 msgstr "جهاز آخر"
@@ -258,10 +276,10 @@ msgid "Not now"
 msgstr "ليس الآن"
 
 msgid "Declined"
-msgstr "رُفض الطلب"
+msgstr "مرفوض"
 
 msgid "Verify"
-msgstr "التحقق"
+msgstr "تحقق"
 
 msgid "Connecting to your other device…"
 msgstr "اتصال بجهازك الآخر…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "الأرقام: %s"
 
 msgid "They don't match"
-msgstr "لا يتطابقان"
+msgstr "غير متطابقة"
 
 msgid "They match"
-msgstr "إنهما متطابقان"
+msgstr "متطابقة"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "في انتظار تأكيد جهازك الآخر…"
@@ -284,14 +302,17 @@ msgstr "في انتظار تأكيد جهازك الآخر…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "تم التحقق من صحة المعلومات. يمكن لهذا الجهاز الآن قراءة رسائلك المشفرة، وتثق به أجهزةك الأخرى."
 
-msgid "Verification stopped%s"
-msgstr "توقف التحقق %s"
+msgid "Verification stopped: %s"
+msgstr "توقّف التحقق: %s"
+
+msgid "Verification stopped."
+msgstr "توقّف التحقق."
 
 msgid "Close"
 msgstr "إغلاق"
 
 msgid "Try again"
-msgstr "حاول مجددًا"
+msgstr "إعادة المحاولة"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "تحقق من هذا الجهاز بجهاز آخر حيث أنت مسجل (هاتف أو حاسوب). ستقوم بمقارنة بعض الرموز التعبيرية."
@@ -330,7 +351,7 @@ msgid "Start a chat with"
 msgstr "ابدأ محادثة مع"
 
 msgid "A Matrix ID looks like @name:server"
-msgstr ""
+msgstr "يبدو معرّف Matrix هكذا: ‎@name:server"
 
 msgid "Creating the chat…"
 msgstr "إنشاء الدردشة…"
@@ -345,25 +366,25 @@ msgid "Room address"
 msgstr "عنوان الغرفة"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "انضموا"
+msgstr "انضمام"
 
 msgid "Joining…"
-msgstr "الانضمام إلى…"
+msgstr "جارٍ الانضمام…"
 
 msgid "From %s"
 msgstr "من %s"
 
 msgid "muted"
-msgstr "مكتم"
+msgstr "مكتوم"
 
 msgid "%s invited you."
 msgstr "لقد دعاك %s."
 
 msgid "Decline"
-msgstr "انخفاض"
+msgstr "رفض"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "لا توجد محادثات بعد. انقر فوق + لبدء إحداها."
@@ -377,8 +398,14 @@ msgstr "هذا الدردشة غير متاح"
 msgid "Encrypted · "
 msgstr "مشفرة · "
 
-msgid "%s members"
-msgstr "%s أعضاء"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "لا أعضاء (%s)"
+msgstr[1] "عضو واحد (%s)"
+msgstr[2] "عضوان (%s)"
+msgstr[3] "%s أعضاء"
+msgstr[4] "%s عضوًا"
+msgstr[5] "%s عضو"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "امسحوا إلى اليمين أو انقر هنا للرسائل الأقدم"
@@ -387,7 +414,7 @@ msgid "Beginning of the conversation"
 msgstr "بداية المحادثة"
 
 msgid "a message"
-msgstr "أرسل رسالة"
+msgstr "رسالة"
 
 msgid "Sending…"
 msgstr "إرسال…"
@@ -396,10 +423,10 @@ msgid "Loading the picture…"
 msgstr "تحميل الصورة…"
 
 msgid "file"
-msgstr "file"
+msgstr "ملف"
 
-msgid "%stap to download"
-msgstr "%stap للتنزيل"
+msgid "Tap to download"
+msgstr "انقر للتنزيل"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "لم يرسل: %s (احمل لإعادة المحاولة)"
@@ -450,16 +477,16 @@ msgid "Send"
 msgstr "إرسال"
 
 msgid "Send again"
-msgstr "أرسل مرة أخرى"
+msgstr "إعادة الإرسال"
 
 msgid "Reply"
 msgstr "الرد"
 
 msgid "React…"
-msgstr "رد الفعل…"
+msgstr "تفاعل…"
 
 msgid "React"
-msgstr "رد الفعل"
+msgstr "تفاعل"
 
 msgid "👍  Thumbs up"
 msgstr "👍  إبهام إلى الأعلى"
@@ -513,7 +540,7 @@ msgid "Event: %s"
 msgstr "الحدث: %s"
 
 msgid "Write an encrypted message…"
-msgstr ""
+msgstr "اكتب رسالة مشفّرة…"
 
 msgid "Write a message…"
 msgstr "أكتب رسالة…"
@@ -522,7 +549,7 @@ msgid "Send a file"
 msgstr "إرسال ملف"
 
 msgid "Topic"
-msgstr "موضوع"
+msgstr "الموضوع"
 
 msgid "End-to-end encrypted"
 msgstr "تشفير من النهاية إلى النهاية"
@@ -542,11 +569,14 @@ msgstr "الإخطارات: غير موجودة"
 msgid "Notifications: on"
 msgstr "الإخطارات: تشغيل"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "انقر لتحويلهم إلى %s لهذا الدردشة"
+msgid "Tap to turn them on for this chat"
+msgstr "انقر لتشغيلها لهذه المحادثة"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "انقر لإيقافها لهذه المحادثة"
+
+msgid "Members (%s)"
+msgstr "الأعضاء (%s)"
 
 msgid "Leave this chat"
 msgstr "اترك هذا الدردشة"
@@ -558,7 +588,7 @@ msgid "You stop receiving its messages."
 msgstr "وتتوقف عن تلقي رسائله."
 
 msgid "Leave"
-msgstr "إجازة"
+msgstr "مغادرة"
 
 msgid "Chat"
 msgstr "الدردشة"
@@ -611,6 +641,9 @@ msgstr "يرى الآخرون عندما تقرأ رسائلهم، ويعرفو�
 msgid "This device: %s"
 msgstr "هذا الجهاز: %s"
 
+msgid "verified"
+msgstr "تم التحقق منه"
+
 msgid "not verified"
 msgstr "لم يتم التحقق"
 
@@ -636,7 +669,7 @@ msgid "%s room keys on this device"
 msgstr "%s مفاتيح الغرفة على هذا الجهاز"
 
 msgid "Sessions"
-msgstr "الدورات"
+msgstr "الجلسات"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "أجهزةك المسجلة: أعيد تسميتها، خروج"
@@ -654,7 +687,7 @@ msgid "Session name"
 msgstr "اسم الجلسة"
 
 msgid "Renamed"
-msgstr "أعيد تسميته"
+msgstr "تغيّر الاسم"
 
 msgid "Sign out this session"
 msgstr "أخرج من هذه الجلسة"
@@ -702,7 +735,7 @@ msgid "Settings"
 msgstr "الإعدادات"
 
 msgid "Uploading your picture…"
-msgstr ""
+msgstr "جارٍ رفع صورتك…"
 
 msgid "Profile picture changed"
 msgstr "تغيرت صورة الحساب"
@@ -710,11 +743,20 @@ msgstr "تغيرت صورة الحساب"
 msgid "Sending %s…"
 msgstr "إرسال %s…"
 
-msgid "Not sent: %s"
-msgstr "لم يرسل: %s"
+msgid "You have no other device signed in to this account."
+msgstr "لا يوجد جهاز آخر مسجّل الدخول بهذا الحساب."
 
-msgid "Wi-Fi connected"
-msgstr "اتصال لاسلكي متاح"
+msgid "The key list did not match"
+msgstr "قائمة المفاتيح غير متطابقة"
 
-msgid "woke up"
-msgstr "استيقظت"
+msgid "A key did not match"
+msgstr "أحد المفاتيح غير مطابق"
+
+msgid "The emoji did not match"
+msgstr "الرموز التعبيرية غير متطابقة"
+
+msgid "Only emoji verification is supported"
+msgstr "التحقق بالرموز التعبيرية فقط مدعوم"
+
+msgid "The other device's key did not match its commitment"
+msgstr "مفتاح الجهاز الآخر لا يطابق ما التزم به"

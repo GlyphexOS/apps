@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Mekka"
 
 msgid "Madina"
-msgstr ""
+msgstr "Medyna"
 
 msgid "Fajr"
-msgstr "Ogień"
+msgstr "Fadżr"
 
 msgid "Sunrise"
 msgstr "Wschód słońca"
@@ -30,7 +30,7 @@ msgid "Isha"
 msgstr "Isha"
 
 msgid "Prayer time"
-msgstr "Czas modlitwy"
+msgstr "Pora modlitwy"
 
 msgid "Where are you?"
 msgstr "Gdzie jesteś?"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Metoda"
 
 msgid "Fajr %s°"
-msgstr "Ogień %s°"
+msgstr "Fadżr %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Isha %d min po Maghrib"
 
 msgid "Isha %s°"
-msgstr "Było %s°"
+msgstr "Isza %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Jak wypracowywane są Fajr i Isha"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Szafici, Malikici, Hanbalici"
 
 msgid "Adjust by minutes"
-msgstr "Dostosuj minuty"
+msgstr "Koryguj o minuty"
 
 msgid "To match your mosque"
 msgstr "Aby pasował do meczetu"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 dzień później"
 
 msgid "As calculated"
-msgstr "Zgodnie z obliczeniami"
+msgstr "Według obliczeń"
 
 msgid "1 day earlier"
 msgstr "1 dzień wcześniej"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "Raz"
 
 msgid "Morning adhkar"
-msgstr "Poranny adhkar"
+msgstr "Poranny zikr"
 
 msgid "Evening adhkar"
-msgstr "Wieczór adhkar"
+msgstr "Wieczorny zikr"
 
 msgid "Duas of the Quran"
 msgstr "Duas z Koranu"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "Tasbih"
 
 msgid "Phrase"
-msgstr "Zwrot"
+msgstr "Fragment wersetu"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "Dotknij w dowolnym miejscu  ·  %d w sumie"
@@ -357,10 +357,10 @@ msgid "Bookmarks"
 msgstr "Zakładki"
 
 msgid "Duas"
-msgstr "Dwa"
+msgstr "Dua"
 
 msgid "Adhkar"
-msgstr "Adhkar"
+msgstr "Zikr"
 
 msgid "Hijri calendar"
 msgstr "Kalendarz hidżry"
@@ -369,7 +369,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "Ujawniono w %s  ·  %d wersetów"
 
 msgid "prostration"
-msgstr "prostration"
+msgstr "pokłon (sadżda)"
 
 msgid "Explained together with verse %d"
 msgstr "Wyjaśnione razem z wersetem %d"
@@ -404,11 +404,20 @@ msgstr "Dodaj notatkę"
 msgid "Every translation"
 msgstr "Każde tłumaczenie"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d przekład"
+msgstr[1] "%d przekłady"
+msgstr[2] "%d przekładów"
+
 msgid "academic, by a non-Muslim"
 msgstr "akademicki, napisany przez nie-muzułmanina"
 
 msgid "get"
-msgstr "get"
+msgstr "pobierz"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Najpierw połącz się z siecią Wi-Fi"
 
 msgid "Loading %s…"
 msgstr "Ładuję %s…"
@@ -419,17 +428,29 @@ msgstr "%s jest gotowy"
 msgid "Remove %s"
 msgstr "Usuń %s"
 
-msgid "Another language…"
-msgstr "Inny język…"
+msgid "On this reader"
+msgstr "Na tym czytniku"
 
-msgid "Get a translation…"
-msgstr "Pobierz tłumaczenie…"
+msgid "Transliteration"
+msgstr "Transliteracja"
 
-msgid "290 translations in 97 languages"
-msgstr "290 tłumaczeń na 97 języków"
+msgid "To download: %s"
+msgstr "Do pobrania: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Arabski tekst literami łacińskimi, do śledzenia"
+
+msgid "Arabic only"
+msgstr "Tylko arabski"
+
+msgid "Which translation?"
+msgstr "Który przekład?"
 
 msgid "Translations"
 msgstr "Tłumaczenia"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Pokazuje się pod każdym wersetem i zostaje na czytniku"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Do trzech pod każdym wersetem; przytrzymaj jeden, aby go usunąć"
@@ -455,15 +476,6 @@ msgstr "Tłumaczenia i transliteracja"
 msgid "none"
 msgstr "brak"
 
-msgid "Choose a translation?"
-msgstr "Chcesz wybrać tłumaczenie?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Tekst arabski znajduje się na czytniku. Tłumaczenia w 97 językach można załadować przez Wi-Fi i pozostać tutaj."
-
-msgid "Choose"
-msgstr "Wybierz"
-
 msgid "This is the beginning"
 msgstr "To jest początek"
 
@@ -477,16 +489,16 @@ msgid "Show all"
 msgstr "Pokaż wszystko"
 
 msgid "Memorise"
-msgstr "Zapamiętaj"
+msgstr "Ucz się na pamięć"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Odpowiedz, a następnie stuknij werset, aby go sprawdzić."
 
 msgid "Marked"
-msgstr "Zaznaczone"
+msgstr "Zaznaczono"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Zaznacz"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -495,7 +507,7 @@ msgstr[1] "%d wersety"
 msgstr[2] "%d wersetów"
 
 msgid "Juz %d"
-msgstr "Już %d"
+msgstr "Dżuz %d"
 
 msgid "Page %d"
 msgstr "Strona %d"
@@ -510,13 +522,13 @@ msgid "Page of the mushaf (1–604)"
 msgstr "Strona muszafa (1–604)"
 
 msgid "Go"
-msgstr "Idź"
+msgstr "Przejdź"
 
 msgid "There are 604 pages."
 msgstr "Jest 604 stron."
 
 msgid "No longer memorised"
-msgstr "Nie jest już zapamiętywany"
+msgstr "Już nie na pamięć"
 
 msgid "I know it by heart"
 msgstr "Znam ją na pamięć"
@@ -537,7 +549,7 @@ msgid "Rabi al-Thani"
 msgstr "Rabi al-Thani"
 
 msgid "Jumada al-Ula"
-msgstr "Allah al-Ula"
+msgstr "Dżumada al-Ula"
 
 msgid "Jumada al-Akhirah"
 msgstr "Jumada al-Akhirah"

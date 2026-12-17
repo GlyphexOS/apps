@@ -14,8 +14,8 @@ msgstr "ذخیره شد"
 msgid "New text"
 msgstr "متن جدید"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "سطر %d–%d از %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "یک خط در زیر وارد کنید"
 
 msgid "Duplicate line"
-msgstr "خط تکراری"
+msgstr "تکرار سطر"
 
 msgid "Delete line"
 msgstr "حذف خط"
@@ -51,7 +51,7 @@ msgid "This is a binary file: editing it would damage it"
 msgstr "این یک فایل باینری است: ویرایش آن باعث آسیب دیدن آن خواهد شد"
 
 msgid "Lines %d–%d"
-msgstr ""
+msgstr "سطرهای %d–%d"
 
 msgid "The file is large: edit it part by part (tap a line)"
 msgstr "فایل بزرگ است: آن را قسمت به قسمت ویرایش کنید (خطی را فشار دهید)"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "ذخیره تغییرات در %s؟"
 
 msgid "Your changes are lost otherwise."
-msgstr "در غیر این صورت تغییرات شما از بین خواهد رفت."
+msgstr "وگرنه تغییرهای شما از دست می‌رود."
 
 msgid "Don't save"
-msgstr "پس انداز نکنید"
+msgstr "ذخیره نکن"
 
 msgid "Cancel"
 msgstr "لغو"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "برو"
 
 msgid "Find next"
-msgstr "پیدا کردن بعدی"
+msgstr "یافتن بعدی"
 
 msgid "Don't wrap long lines"
 msgstr "خط‌های طولانی را نپوشانید"
 
 msgid "Wrap long lines"
-msgstr "خطوط بلند را بپیچید"
+msgstr "شکستن سطرهای بلند"
 
 msgid "Proportional font"
 msgstr "قلم متناسب"

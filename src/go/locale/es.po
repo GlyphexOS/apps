@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Puntuación de área: piedras vivas y los lugares que las rodean. Las pequeñas casillas del tablero muestran quién obtiene qué; las piedras con la casilla del otro color se toman como muertas."
 
 msgid "The computer passes"
-msgstr "La computadora pasa"
+msgstr "El ordenador pasa"
 
 msgid "The computer gives up."
 msgstr "La computadora se rinde."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Toca de nuevo para reproducir allí"
 
 msgid "Black to play"
-msgstr "Negro para jugar"
+msgstr "Juegan negras"
 
 msgid "White to play"
-msgstr "Blancas para jugar"
+msgstr "Juegan blancas"
 
 msgid "Your turn"
 msgstr "Tu turno"
 
 msgid "took %d"
-msgstr "tardó %d"
+msgstr "%d capturadas"
 
 msgid "komi %s"
-msgstr "comienza %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: primero toca en otro sitio"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "Un cuarto de hora"
 
 msgid "Play against"
-msgstr "Juega contra"
+msgstr "Jugar contra"
 
 msgid "The computer"
 msgstr "El ordenador"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "Un amigo, en este lector"
 
 msgid "Strength"
-msgstr "Fuerza"
+msgstr "Nivel"
 
 msgid "You are"
-msgstr "Lo eres"
+msgstr "Juegas con"
 
 msgid "Black (begins)"
-msgstr "Negro (comienza)"
+msgstr "Negras (empiezan)"
 
 msgid "White"
-msgstr "Blanco"
+msgstr "Blancas"
 
 msgid "Handicap"
-msgstr "Handicap"
+msgstr "Hándicap"
 
 msgid "Komi"
 msgstr "Komi"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Puntos que obtienen las blancas por jugar en segundo lugar"
 
 msgid "Pass"
-msgstr "Pase"
+msgstr "Pasar"
 
 msgid "Pass?"
-msgstr "¿Paso?"
+msgstr "¿Pasar?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Cuando ambos pasan uno tras otro, el juego termina y se cuenta."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "No queda nada que ganar: pase."
 
 msgid "Count"
-msgstr "Conde"
+msgstr "Contar"
 
 msgid "Even"
-msgstr "Par"
+msgstr "Igualados"
 
 msgid "Black leads by %s"
 msgstr "Las negras van por %s"

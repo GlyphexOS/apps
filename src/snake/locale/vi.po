@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "Thư giãn"
+msgstr "Thoáng"
 
 msgid "Normal"
 msgstr "Bình thường"
@@ -17,14 +17,14 @@ msgstr "Nhanh"
 msgid "Score %s"
 msgstr "Điểm số %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "Tốt nhất %s"
 
 msgid ", walls"
-msgstr ", tường"
+msgstr ", có tường"
 
 msgid ", wraps around"
-msgstr ", bao quanh"
+msgstr ", không tường"
 
 msgid "Game over · tap to play again"
 msgstr "Game over · nhấn để chơi lại"
@@ -42,7 +42,7 @@ msgid " · walls"
 msgstr " · tường"
 
 msgid " · wraps around"
-msgstr " · bao quanh"
+msgstr " · không tường"
 
 msgid "Walls: on"
 msgstr "Tường: bật"

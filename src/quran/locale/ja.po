@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "メッカ"
 
 msgid "Madina"
-msgstr ""
+msgstr "メディナ"
 
 msgid "Fajr"
-msgstr "火"
+msgstr "ファジュル"
 
 msgid "Sunrise"
 msgstr "日の出"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "アスル"
 
 msgid "Maghrib"
-msgstr "朝食"
+msgstr "マグリブ"
 
 msgid "Isha"
 msgstr "イーシャ"
 
 msgid "Prayer time"
-msgstr "祈りの時間です"
+msgstr "礼拝の時間"
 
 msgid "Where are you?"
-msgstr "どこにいるの？"
+msgstr "今どちらにいますか?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "あなたのタイムゾーンの都市; このリーダーに残る"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "方法"
 
 msgid "Fajr %s°"
-msgstr "火は %s°"
+msgstr "ファジュル %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "イスラーム暦のマグリブの後 %d分"
 
 msgid "Isha %s°"
-msgstr "私は %s°だった"
+msgstr "イシャー %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "ファジュルとイッシャーの計算方法"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "調整して"
 
 msgid "The month began"
-msgstr "月が始まりました"
+msgstr "月の始まり"
 
 msgid "2 days later"
 msgstr "2日後"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1日後"
 
 msgid "As calculated"
-msgstr "計算通りだ"
+msgstr "計算どおり"
 
 msgid "1 day earlier"
 msgstr "1日前"
@@ -162,13 +162,13 @@ msgid "%d times"
 msgstr "%d 回"
 
 msgid "Once"
-msgstr "一度"
+msgstr "1回だけ"
 
 msgid "Morning adhkar"
-msgstr "おはようございます"
+msgstr "朝のズィクル"
 
 msgid "Evening adhkar"
-msgstr "夕方のアドカー"
+msgstr "夕べのズィクル"
 
 msgid "Duas of the Quran"
 msgstr "クルアーンの祈り"
@@ -238,13 +238,13 @@ msgid "30 days"
 msgstr "30日間"
 
 msgid "a juz a day"
-msgstr ""
+msgstr "1日1ジュズ"
 
 msgid "7 days"
 msgstr "7日間"
 
 msgid "a manzil a day"
-msgstr ""
+msgstr "1日1マンズィル"
 
 msgid "60 days"
 msgstr "60日間"
@@ -256,7 +256,7 @@ msgid "6 months"
 msgstr "6ヶ月"
 
 msgid "a year"
-msgstr ""
+msgstr "1年"
 
 msgid "Day %d of %d"
 msgstr "%2$d日目の%1$d日目"
@@ -304,7 +304,7 @@ msgid "They are loaded again when you open them"
 msgstr "開くと再ロードされ、開いた時に表示される"
 
 msgid "Delete them?"
-msgstr "削除しますか？"
+msgstr "削除しますか?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "翻訳、ブックマーク、ノートは残る。"
@@ -331,7 +331,7 @@ msgstr ""
 "礼拝の時刻とヒジュラ暦は計算に基づいている。"
 
 msgid "CONTINUE READING"
-msgstr "読み続けて"
+msgstr "続きを読む"
 
 msgid "START READING"
 msgstr "読んでみて"
@@ -355,10 +355,10 @@ msgid "Bookmarks"
 msgstr "ブックマーク"
 
 msgid "Duas"
-msgstr "二つ目"
+msgstr "ドゥアー"
 
 msgid "Adhkar"
-msgstr "アドッカー"
+msgstr "ズィクル"
 
 msgid "Hijri calendar"
 msgstr "ヒジュラ暦"
@@ -367,7 +367,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "%sで明らかにされた  ·  %d 節"
 
 msgid "prostration"
-msgstr "伏し"
+msgstr "サジダ(平伏)"
 
 msgid "Explained together with verse %d"
 msgstr "%d節と共に説明する"
@@ -402,11 +402,18 @@ msgstr "メモを追加します"
 msgid "Every translation"
 msgstr "翻訳すべて"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "翻訳%d件"
+
 msgid "academic, by a non-Muslim"
 msgstr "学術的なもので、非ムスリムによるものです"
 
 msgid "get"
-msgstr "ゲット"
+msgstr "取得"
+
+msgid "Connect to Wi-Fi first"
+msgstr "まずWi-Fiに接続してください"
 
 msgid "Loading %s…"
 msgstr "%s を読み込んでいます…"
@@ -417,20 +424,32 @@ msgstr "%s が準備完了です"
 msgid "Remove %s"
 msgstr "%sを削除します"
 
-msgid "Another language…"
-msgstr "別の言語… もう一つの言語…"
+msgid "On this reader"
+msgstr "このリーダーで"
 
-msgid "Get a translation…"
-msgstr "翻訳を取得…"
+msgid "Transliteration"
+msgstr "翻字"
 
-msgid "290 translations in 97 languages"
-msgstr "97の言語で290翻訳"
+msgid "To download: %s"
+msgstr "ダウンロードできます: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "アラビア語をローマ字で。読みながら追えます"
+
+msgid "Arabic only"
+msgstr "アラビア語のみ"
+
+msgid "Which translation?"
+msgstr "どの翻訳にしますか?"
 
 msgid "Translations"
 msgstr "翻訳"
 
+msgid "It is shown under each verse and stays on the reader"
+msgstr "各節の下に表示され、リーダーに保存されます"
+
 msgid "Up to three under each verse; hold one to remove it"
-msgstr ""
+msgstr "各節の下に3つまで。長押しで外します"
 
 msgid "Verse by verse with translation"
 msgstr "翻訳もある"
@@ -453,15 +472,6 @@ msgstr "翻訳と音写"
 msgid "none"
 msgstr "いません"
 
-msgid "Choose a translation?"
-msgstr "翻訳を選択しますか？"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "アラビア語のテキストが読み取り装置に表示されています。 97の言語の翻訳はWi-Fiを介してロードされ、ここに保存される。"
-
-msgid "Choose"
-msgstr "選ぶ"
-
 msgid "This is the beginning"
 msgstr "これが始まりだ"
 
@@ -475,23 +485,23 @@ msgid "Show all"
 msgstr "すべて表示する"
 
 msgid "Memorise"
-msgstr "覚えておけ"
+msgstr "暗記"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "朗読し、その後タップして確認する。"
 
 msgid "Marked"
-msgstr "いいぞ"
+msgstr "しおり済み"
 
 msgid "Mark"
-msgstr "マーク"
+msgstr "しおり"
 
 msgid "%d verse"
 msgid_plural "%d verses"
 msgstr[0] "%d節"
 
 msgid "Juz %d"
-msgstr "もう %d です"
+msgstr "ジュズ%d"
 
 msgid "Page %d"
 msgstr "%d ページ"
@@ -512,7 +522,7 @@ msgid "There are 604 pages."
 msgstr "604ページあり."
 
 msgid "No longer memorised"
-msgstr "もはや記憶されていない"
+msgstr "暗記済みから外しました"
 
 msgid "I know it by heart"
 msgstr "暗記してるんだよ"
@@ -533,7 +543,7 @@ msgid "Rabi al-Thani"
 msgstr "ラビー・アル＝サーニー"
 
 msgid "Jumada al-Ula"
-msgstr "ジュマダ・アル＝ウーラ"
+msgstr "ジュマーダー・ウーラー"
 
 msgid "Jumada al-Akhirah"
 msgstr "ジュマダ・アル＝アッキラー"

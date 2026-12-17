@@ -27,10 +27,10 @@ msgid "Paused"
 msgstr "בשיחה"
 
 msgid "Dropped"
-msgstr "נפלתי"
+msgstr "ננטש"
 
 msgid "Rereading"
-msgstr "אני קורא מחדש"
+msgstr "בקריאה חוזרת"
 
 msgid "Not signed in"
 msgstr "לא נכנסת"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s לא נמצא בAniList: בחר אותו תחת הסדרה שלך"
 
 msgid "Action"
-msgstr ""
+msgstr "פעולה"
 
 msgid "Adventure"
 msgstr "הרפתקה"
 
 msgid "Comedy"
-msgstr ""
+msgstr "קומדיה"
 
 msgid "Drama"
 msgstr "דרמה"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "פנטזיה"
 
 msgid "Horror"
-msgstr ""
+msgstr "אימה"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "מוזיקה"
 
 msgid "Mystery"
 msgstr "מסתורין"
 
 msgid "Psychological"
-msgstr ""
+msgstr "פסיכולוגי"
 
 msgid "Romance"
-msgstr ""
+msgstr "רומנטיקה"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "מדע בדיוני"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "חיי היום יום"
 
 msgid "Sports"
-msgstr ""
+msgstr "ספורט"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "על-טבעי"
 
 msgid "Thriller"
-msgstr ""
+msgstr "מתח"
 
 msgid "Syncing…"
 msgstr "סנכרון…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "רומן"
 
 msgid "One-shot"
-msgstr "ירי אחד"
+msgstr "סיפור קצר"
 
 msgid "Manhwa"
 msgstr "מאנגה"
@@ -131,7 +131,7 @@ msgid "Manhua"
 msgstr "מאנגה"
 
 msgid "vol. %s"
-msgstr ""
+msgstr "כרך %s"
 
 msgid "ch. %s"
 msgstr "בן-גוריון. %s"
@@ -155,7 +155,7 @@ msgid "OK"
 msgstr "בסדר"
 
 msgid "Saving…"
-msgstr "שומרת…"
+msgstr "שומר…"
 
 msgid "Saved"
 msgstr "נשמר"
@@ -176,19 +176,19 @@ msgid "not in your lists"
 msgstr "לא ברשימתכם"
 
 msgid "Chapters read"
-msgstr "פרקים נקראים"
+msgstr "פרקים שנקראו"
 
 msgid "Volumes read"
-msgstr "כרכים נקראים"
+msgstr "כרכים שנקראו"
 
 msgid "Score"
-msgstr "ניקוד"
+msgstr "ציון"
 
 msgid "No score"
 msgstr "אין נקודות"
 
 msgid "Times reread"
-msgstr "קרא מחדש את הטיימס"
+msgstr "קריאות חוזרות"
 
 msgid "Notes"
 msgstr "הערות"
@@ -215,31 +215,31 @@ msgid "Removed"
 msgstr "הוסר"
 
 msgid "Adaptation"
-msgstr "הסתגלות"
+msgstr "עיבוד"
 
 msgid "Prequel"
-msgstr "פרק ראשון"
+msgstr "סיפור קודם"
 
 msgid "Sequel"
-msgstr "סרט המשך"
+msgstr "המשך"
 
 msgid "Side story"
-msgstr "סיפור משני"
+msgstr "סיפור צדדי"
 
 msgid "Spin-off"
-msgstr "ספין-אוף"
+msgstr "סדרת בת"
 
 msgid "Alternative"
-msgstr "אלטרנטיבה"
+msgstr "גרסה חלופית"
 
 msgid "Main story"
-msgstr "הסיפור העיקרי"
+msgstr "הסיפור הראשי"
 
 msgid "Same characters"
-msgstr "אותם דמויות"
+msgstr "אותן דמויות"
 
 msgid "Source"
-msgstr "מקור"
+msgstr "יצירת המקור"
 
 msgid "Related"
 msgstr "קשורים"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "סיכום"
 
 msgid "Compilation"
-msgstr "אוסף"
+msgstr "אוסף מקובץ"
 
 msgid "Contains"
 msgstr "מכיל"
@@ -257,16 +257,16 @@ msgid "Finished"
 msgstr "הסתיים"
 
 msgid "Still coming out"
-msgstr "עדיין יוצאת"
+msgstr "עדיין יוצא לאור"
 
 msgid "Not out yet"
-msgstr "עדיין לא יצא"
+msgstr "טרם יצא לאור"
 
 msgid "Cancelled"
 msgstr "בוטלה"
 
 msgid "On hiatus"
-msgstr "יש הפסקה"
+msgstr "בהפסקה"
 
 msgid "Length"
 msgstr "אורך"
@@ -282,7 +282,7 @@ msgstr[0] "פרק %d"
 msgstr[1] "%d פרקים"
 
 msgid "By"
-msgstr "ביי"
+msgstr "מאת"
 
 msgid "Genres"
 msgstr "ז'אנרים"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "הוסף לרשימה"
 
 msgid "Read ch. %d"
-msgstr "קרא פרק. %d"
+msgstr "קריאת פרק %d"
 
 msgid "Download"
 msgstr "הורדה"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "ספוילר"
 
 msgid "Readers also like"
-msgstr "גם הקוראים אוהבים"
+msgstr "הקוראים אוהבים גם"
 
 msgid "Find it on AniList"
 msgstr "תמצאו אותו בAniList"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "נכנסת כ-%s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s הועתק. עם KDE Connect זה נמצא גם בטלפון או במחשב שלך."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "ההרשמה ל-AniList מתבצעת בטלפון או במחשב; רק הטוקבקים שהיא נותנת לך מגיעים אל הקריאה."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "פעם אחת: פתחו את anilist.co/settings/developer ויצרו לקוח חדש. כל שם; ככתובת הפניה כתוב https://anilist.co/api/v2/oauth/pin. הוא מראה זיהוי, מספר קצר: הקלידו אותו למטה."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  בטלפון או במחשב פתחו:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  אשרו והעתיקו את האסימון הארוך. העבירו אותו לכאן: העתיקו אותו כש-KDE Connect מחובר (ואז הדבקה), או שמרו אותו כקובץ טקסט בתיקייה Documents באמצעות FTP או USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "הטוקבקים נשמרים רק על הקריאה הזו והם תקפים למשך שנה."
@@ -404,11 +407,32 @@ msgstr "חשבון"
 msgid "Looking at the public lists of %s"
 msgstr "מסתכלת ברשימת הציבור של %s"
 
+msgid "The sign-in address"
+msgstr "כתובת הכניסה"
+
 msgid "Type the client ID"
 msgstr "הקלידו את מזהה הלקוח"
 
 msgid "Client ID"
 msgstr "לקוח ID"
+
+msgid "Copy the sign-in address"
+msgstr "העתקת כתובת הכניסה"
+
+msgid "The client ID comes first"
+msgstr "קודם מזהה הלקוח"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "כתובת הכניסה כוללת את מזהה הלקוח שלך. צרו את הלקוח בדף המפתחים של AniList והקלידו כאן את המזהה."
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Copy that page's address"
+msgstr "העתקת כתובת הדף"
+
+msgid "The address"
+msgstr "הכתובת"
 
 msgid "Paste the token"
 msgstr "הדבק את התג"
@@ -435,7 +459,7 @@ msgid "Not found: %s"
 msgstr "לא נמצא: %s"
 
 msgid "Sign out"
-msgstr "יציאה"
+msgstr "יציאה מהחשבון"
 
 msgid "Sign out?"
 msgstr "יוצאת?"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "רומאגי"
 
 msgid "Native"
-msgstr "ילידי"
+msgstr "שפת המקור"
 
 msgid "not signed in"
 msgstr "לא נכנסת"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "הגדרות"
 
 msgid "Trending now"
-msgstr "מגמה עכשיו"
+msgstr "פופולרי עכשיו"
 
 msgid "Most popular"
 msgstr "הפופולרי ביותר"
 
 msgid "Top rated"
-msgstr "דירוג גבוה ביותר"
+msgstr "הדירוג הגבוה ביותר"
 
 msgid "New this year"
 msgstr "חדש השנה"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "%s בAniList"
 
 msgid "Loaded"
-msgstr "טעון"
+msgstr "נטען"
 
 msgid "This list is empty."
 msgstr "הרשימה הזו ריקה."
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "סנכרן %s"
 
 msgid "only looking"
-msgstr "רק מסתכל"
+msgstr "צפייה בלבד"

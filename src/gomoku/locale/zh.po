@@ -21,19 +21,19 @@ msgid "Two players"
 msgstr "两个玩家"
 
 msgid "You (%s) vs computer · %s"
-msgstr ""
+msgstr "你（%s）对电脑 · %s"
+
+msgid "Black"
+msgstr "黑方"
+
+msgid "White"
+msgstr "白方"
 
 msgid "Thinking…"
 msgstr "思考中…"
 
 msgid "%s to play"
-msgstr "%s 要玩"
-
-msgid "Black"
-msgstr "黑色"
-
-msgid "White"
-msgstr "白色"
+msgstr "轮到%s"
 
 msgid "Your move"
 msgstr "下一步是你的"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "电脑赢了"
 
 msgid "Look"
-msgstr "听着"
+msgstr "看看棋盘"
 
 msgid "New game"
 msgstr "新游戏"
@@ -67,16 +67,16 @@ msgstr "向前看(最多)"
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] "%s步"
+msgstr[0] "%s 步"
 
 msgid "Thinking time"
-msgstr "思考的时间"
+msgstr "思考时间"
 
 msgid "%s s at most"
 msgstr "最多可达 %s s"
 
 msgid "Moves considered"
-msgstr "考虑过移动"
+msgstr "考虑的着法"
 
 msgid "Randomness"
 msgstr "随机性"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "一个朋友在这个读者"
 
 msgid "Who starts"
-msgstr "谁先开场"
+msgstr "谁先行"
 
 msgid "You (black)"
-msgstr "你(黑人 )"
+msgstr "你（黑方）"
 
 msgid "Random"
 msgstr "随机"

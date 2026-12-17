@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Inoltre:"
 
 msgid "Did you mean?"
-msgstr "Intendevi?"
+msgstr "Forse cercavi?"
 
 msgid "Starts like it"
-msgstr "Comincia così"
+msgstr "Inizia allo stesso modo"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” non è in %s"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Resetta il progresso della flashcard"
 
 msgid "Card reset"
-msgstr "Reimpostazione della scheda"
+msgstr "Scheda azzerata"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” è una forma di “%s”"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "recent"
 
 msgid "did you mean?"
-msgstr "intendevi?"
+msgstr "forse cercavi?"
 
 msgid "No matches"
-msgstr "Nessun fiammifero"
+msgstr "Nessun risultato"
 
 msgid "Look up"
 msgstr "Cerca la parola"
 
 msgid "box %s"
-msgstr "casella %s"
+msgstr "scatola %s"
 
 msgid "Remove from favourites"
 msgstr "Rimuovi dai preferiti"
@@ -101,11 +101,11 @@ msgstr "L'elenco delle parole che hai cercato durante la lettura viene cancellat
 msgid "Flashcards"
 msgstr "Flashcards"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr ""
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Le tue schede sono le parole preferite e quelle cercate durante la lettura. Metti una stella a una parola nella sua definizione per aggiungerla."
 
-msgid " and the words you looked up while reading"
-msgstr " le parole che hai cercato mentre leggevi"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Le tue schede sono le parole preferite. Metti una stella a una parola nella sua definizione per aggiungerla."
 
 msgid "OK"
 msgstr "OK"
@@ -113,23 +113,19 @@ msgstr "OK"
 msgid "All done"
 msgstr "Tutto fatto"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Nessuna scheda da ripassare oggi (%s nel mazzo)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"I prossimi torneranno in %s giorno%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Le prossime tornano tra %s giorno."
+msgstr[1] "Le prossime tornano tra %s giorni."
 
 msgid "Review all anyway"
-msgstr "Rivedi tutto comunque"
+msgstr "Ripassa comunque tutto"
 
 msgid "Done for today"
-msgstr "Per oggi è tutto"
+msgstr "Finito per oggi"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d ricordato, %d per praticare di nuovo"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  Incluso"
 
 msgid "Move up"
-msgstr "Muoviti"
+msgstr "Sposta su"
 
 msgid "About this dictionary"
 msgstr "Informazioni su questo dizionario"
@@ -227,10 +223,12 @@ msgstr ""
 "Toccare un dizionario per attivarlo o disattivarlo; tenerlo premuto per spostarlo verso l'alto (i risultati vengono visualizzati in questo ordine). Lectern utilizza gli stessi dizionari."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Rileggi la scheda"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s dizionario trovato"
+msgstr[1] "%s dizionari trovati"
 
 msgid "Small"
 msgstr "Piccolo"
@@ -248,7 +246,7 @@ msgid "Word of the day"
 msgstr "Parola del giorno"
 
 msgid "On the first screen"
-msgstr "Sulla prima schermata"
+msgstr "Nella prima schermata"
 
 msgid "Remember searches"
 msgstr "Ricorda le ricerche"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "Ripristina"
 
 msgid "Flashcards reset"
-msgstr "Flashcards reset"
+msgstr "Schede azzerate"
 
 msgid "Settings"
 msgstr "Impostazioni"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s da recensire oggi"
 
 msgid "Nothing to review"
-msgstr "Niente da recensire"
+msgstr "Niente da ripassare"
 
 msgid "Browse A–Z"
 msgstr "Sfoglia dalla A alla Z"

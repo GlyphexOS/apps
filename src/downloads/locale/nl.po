@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -39,7 +39,7 @@ msgid "Failed: %s"
 msgstr "Mislukt: %s"
 
 msgid "Paused%s"
-msgstr "%s gepauzeerd"
+msgstr "Gepauzeerd%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
 msgstr "  ·  %d%%  ·  %s van %s"
@@ -53,8 +53,8 @@ msgstr "Wachten om te starten"
 msgid "Connecting…"
 msgstr "Verbinden…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "De bestandslijst wordt opgehaald van peers…%s"
+msgid "Getting the file list from peers…"
+msgstr "De bestandslijst wordt opgehaald van peers…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s peers"
@@ -65,8 +65,8 @@ msgstr "De gegevens op de kaart worden gecontroleerd…"
 msgid "%s of %s"
 msgstr "%s van %s"
 
-msgid "%s peers%s"
-msgstr "%s peers%s"
+msgid "%s peers"
+msgstr "%s peers"
 
 msgid " (%s seeds)"
 msgstr " (%s seeds)"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "Opnieuw proberen"
 
 msgid "Resume"
-msgstr "Ga verder"
+msgstr "Hervatten"
 
 msgid "Pause"
 msgstr "Pauze"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "Verwijderen"
 
 msgid "Nothing downloading"
-msgstr "Niets downloaden"
+msgstr "Er wordt niets gedownload"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s in de lijst"
@@ -169,7 +169,7 @@ msgid "Download"
 msgstr "Downloaden"
 
 msgid "A .torrent file…"
-msgstr "Een"
+msgstr "Een .torrent-bestand…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "Vanuit je Downloads of ergens anders op de kaart"
@@ -193,10 +193,10 @@ msgid "Saved to"
 msgstr "Opgeslagen naar"
 
 msgid "From"
-msgstr "Van"
+msgstr "Afkomstig van"
 
 msgid "Pieces"
-msgstr "Stuks"
+msgstr "Delen"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d van %d  (%s elk)"
@@ -226,10 +226,10 @@ msgid "The file list comes from the peers first…"
 msgstr "De bestandslijst komt eerst van de peers…"
 
 msgid "  (seed)"
-msgstr "  (zaad)"
+msgstr "  (seed)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  heeft %d%%  ·  %s ontving%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  heeft %d%%  ·  %s ontving"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  wachten op zijn beurt"
@@ -306,9 +306,6 @@ msgstr "Torrent-verbindingen"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "Meer kan sneller; Wi-Fi heeft ruimte voor ongeveer 12"
 
-msgid "%s peers"
-msgstr "%s peers"
-
 msgid "Speed limit"
 msgstr "Snelheidslimiet"
 
@@ -325,7 +322,7 @@ msgid "Peer exchange"
 msgstr "Peer exchange"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "Leer meer over peers van de verbonden peers"
+msgstr "Meer peers leren kennen via de verbonden peers"
 
 msgid "Clear finished downloads"
 msgstr "Voltooide downloads wissen"

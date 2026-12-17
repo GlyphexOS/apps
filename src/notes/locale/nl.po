@@ -30,7 +30,7 @@ msgid "Delete “%s”?"
 msgstr "“%s” verwijderen?"
 
 msgid "The note is deleted from the SD card."
-msgstr ""
+msgstr "De notitie wordt van de SD-kaart verwijderd."
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -59,11 +59,13 @@ msgstr "Bookmark: %s"
 msgid "Favourite chapter: %s"
 msgstr "Favoriete hoofdstuk: %s"
 
-msgid "%s note%s"
-msgstr "%s opmerking%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s notitie"
+msgstr[1] "%s noten"
 
 msgid "Open book"
-msgstr "Open boek"
+msgstr "Boek openen"
 
 msgid "Edit note"
 msgstr "Notitie bewerken"
@@ -84,7 +86,7 @@ msgid "Book"
 msgstr "Boek"
 
 msgid "note"
-msgstr "opm"
+msgstr "notitie"
 
 msgid "All"
 msgstr "Alles"
@@ -133,18 +135,15 @@ msgid_plural "%s highlights"
 msgstr[0] "%s hoogtepunt"
 msgstr[1] "%s hoogtepunten"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s notitie"
-msgstr[1] "%s noten"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s bladwijzer"
 msgstr[1] "%s bladwijzers"
 
-msgid "%s favourite%s"
-msgstr "%s favoriet%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s favoriet"
+msgstr[1] "%s favorieten"
 
 msgid "Rename"
 msgstr "Naam wijzigen"

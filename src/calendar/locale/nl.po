@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "tot %s"
 
 msgid "Repeats"
-msgstr "Herhaalt"
+msgstr "Herhaalt zich"
 
 msgid "None"
 msgstr "Geen"
 
 msgid "When it starts"
-msgstr "Als het begint"
+msgstr "Bij het begin"
 
 msgid "5 minutes before"
 msgstr "5 minuten voor"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Titel"
 
 msgid "Starts"
-msgstr "Start"
+msgstr "Begin"
 
 msgid "At"
-msgstr "At"
+msgstr "Tijd"
 
 msgid "Ends"
 msgstr "Einde"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Herhaal"
 
 msgid "Repeat until"
-msgstr "Herhaal tot"
+msgstr "Herhalen tot"
 
 msgid "for ever"
 msgstr "voor altijd"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "Notitie"
 
 msgid "New event"
-msgstr "Nieuw evenement"
+msgstr "Nieuwe afspraak"
 
 msgid "Change the event"
 msgstr "Wijzig de gebeurtenis"
@@ -162,19 +162,19 @@ msgid "Change"
 msgstr "Wijzigen"
 
 msgid "Copy to mine"
-msgstr "Kopie naar de mijne"
+msgstr "Kopiëren naar de mijne"
 
 msgid "Copied to your own events"
 msgstr "Gekopieerd naar uw eigen evenementen"
 
 msgid "Event"
-msgstr "Event"
+msgstr "Afspraak"
 
 msgid "read %s"
-msgstr "%s lezen"
+msgstr "%s gelezen"
 
 msgid "finished %s"
-msgstr "%s is voltooid"
+msgstr "%s uitgelezen"
 
 msgid "Nothing planned"
 msgstr "Niets gepland"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "Hindoe-feestdagen"
 
 msgid "Holidays"
-msgstr "Vakantie"
+msgstr "Feestdagen"
 
 msgid "Not loaded: %s"
 msgstr "Niet geladen: %s"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "Klaar"
 
 msgid "Show how much I read"
-msgstr "Laat zien hoeveel ik lees"
+msgstr "Tonen hoeveel ik lees"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Een kleine bar in de maand, en de boeken op een dag af"
 
 msgid "Import an .ics file…"
-msgstr "Een"
+msgstr "Een .ics-bestand importeren…"
 
 msgid "Choose a calendar file"
 msgstr "Kies een agendabestand"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Exporteer mijn evenementen"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Als Documenten/Calendar"
+msgstr "Als Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Opgeslagen als Documenten/Calendar"
+msgstr "Opgeslagen als Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Kalenders"
@@ -320,7 +320,7 @@ msgid "Today"
 msgstr "Vandaag"
 
 msgid "No events in that file."
-msgstr ""
+msgstr "Geen afspraken in dat bestand."
 
 msgid "Add %d event?"
 msgid_plural "Add %d events?"

@@ -29,8 +29,7 @@ local function card_values()
   local left = (st.ready and st.minutes_left) or (b.minutes_left and b.minutes_left >= 0 and b.minutes_left)
   local up = (sys.uptime_ms or gx.uptime()) // 1000
   local cards = {
-    { tr("Battery"), b.percent .. "%", trf("%d mV · %s%s", b.voltage_mv, state,
-        st.health and trf(" · health %d%%", st.health) or "") },
+    { tr("Battery"), b.percent .. "%", trf("%d mV · %s", b.voltage_mv, state) .. (st.health and trf(" · health %d%%", st.health) or "") },
     { tr("Power draw"), trf("%s mW", math.abs(b.power_mw or 0)), trf("%+d mA · %s", b.current_ma or 0,
         left and (trf("%s left", ui.hours_minutes(left))) or tr("time left: learning")) },
     { "CPU", string.format("%.1f%%", load.cpu or 0), trf("%d interrupts/s", load.irq_per_s or 0) },

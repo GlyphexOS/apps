@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "4x ज़ूम"
 
 msgid "Fit"
-msgstr "फिट"
+msgstr "स्क्रीन पर फिट"
 
 msgid "Rotate"
-msgstr "घुमाएं"
+msgstr "घुमाएँ"
 
 msgid "Details"
 msgstr "विवरण"
@@ -64,8 +64,10 @@ msgstr "तस्वीर एसडी कार्ड से मिटाई �
 msgid "Could not delete"
 msgstr "मिटाया नहीं जा सका"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s चित्र"
+msgstr[1] "%s चित्र"
 
 msgid "All pictures"
 msgstr "सभी तस्वीरें"
@@ -75,6 +77,3 @@ msgstr "गैलरी"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "अभी तक कोई तस्वीर नहीं है। तस्वीरें फ़ोल्डर में चित्रों (एक कंप्यूटर, एफटीपी या ब्राउज़र के डाउनलोड) और वे यहाँ दिखाई देंगे।"
-
-msgid "%s picture%s"
-msgstr "%s चित्र%s"

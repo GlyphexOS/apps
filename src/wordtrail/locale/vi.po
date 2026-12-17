@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "Giấy"
 
 msgid "Pebbles"
-msgstr "Đá sỏi"
+msgstr "Sỏi"
 
 msgid "Ink"
 msgstr "Mực"
@@ -18,16 +18,16 @@ msgid "Typewriter"
 msgstr "Máy in"
 
 msgid "Stamps"
-msgstr "tem"
+msgstr "Con dấu"
 
 msgid "Plain"
 msgstr "Đơn giản"
 
 msgid "Disc"
-msgstr "Đĩa"
+msgstr "Đĩa tròn"
 
 msgid "Night"
-msgstr "Đêm nay"
+msgstr "Đêm"
 
 msgid "Flower"
 msgstr "Hoa"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "Câu đố của ngày"
 
 msgid "At ease"
-msgstr "Thư giãn"
+msgstr "Thong thả"
 
 msgid "free"
 msgstr "miễn phí"
@@ -106,7 +106,7 @@ msgid "Back"
 msgstr "Quay lại"
 
 msgid "Another one"
-msgstr "Một cái nữa"
+msgstr "Thêm một cái nữa"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -119,10 +119,10 @@ msgid "Done"
 msgstr "Xong"
 
 msgid "Well done"
-msgstr "Tốt lắm"
+msgstr "Giỏi lắm"
 
 msgid "Perfect"
-msgstr "Tuyệt vời"
+msgstr "Hoàn hảo"
 
 msgid "%d points"
 msgstr "%d điểm"
@@ -131,13 +131,13 @@ msgid "%d in a row"
 msgstr "%d trong một hàng"
 
 msgid "Already there"
-msgstr "Đã đến rồi"
+msgstr "Đã tìm thấy rồi"
 
 msgid "Already in the jar"
 msgstr "Đã có trong lọ rồi"
 
 msgid "Bonus word!"
-msgstr "Một từ thêm!"
+msgstr "Từ thưởng!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Thùng đầy: 10 đồng xu"
@@ -152,10 +152,10 @@ msgid "Mix"
 msgstr "Trộn"
 
 msgid "Letter"
-msgstr "Thư"
+msgstr "Chữ cái"
 
 msgid "Letter · 10"
-msgstr "Thư · 10"
+msgstr "Chữ cái · 10"
 
 msgid "Word"
 msgstr "Từ"
@@ -167,7 +167,7 @@ msgid "Jar %d / 5"
 msgstr "Thùng %d / 5"
 
 msgid "Bonus words"
-msgstr "Từ phụ"
+msgstr "Từ thưởng"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Vẫn chưa: những từ có thật nhưng không nằm trong câu đố."
@@ -179,39 +179,39 @@ msgid "OK"
 msgstr "Được rồi"
 
 msgid "Word Trail"
-msgstr "Đường đi của từ"
+msgstr "Đường Chữ"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Vẽ một đường xuyên qua các chữ cái để tạo thành một từ. Bạn cũng có thể nhấn chúng từng cái một; nhấn lần cuối hai lần để kết thúc."
 
 msgid "Tiles"
-msgstr "Gạch"
+msgstr "Quân chữ"
 
 msgid "Ring"
-msgstr "Nhẫn"
+msgstr "Vòng tròn"
 
 msgid "Backdrop"
-msgstr "Nền"
+msgstr "Phông nền"
 
 msgid "Opens with %d star"
 msgid_plural "Opens with %d stars"
 msgstr[0] "Mở ra với %d sao"
 
 msgid "Looks"
-msgstr "Nhìn kìa"
+msgstr "Giao diện"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
 msgstr[0] "Bạn có %d sao"
 
 msgid "Letters"
-msgstr "Thư từ"
+msgstr "Chữ cái"
 
 msgid "Words"
 msgstr "Từ ngữ"
 
 msgid "Kind of words"
-msgstr "Một số từ ngữ"
+msgstr "Loại từ"
 
 msgid "Everyday words"
 msgstr "Từ vựng hằng ngày"
@@ -262,7 +262,7 @@ msgstr[0] "%d từ"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
+msgstr[0] "Xong. %d ngày liên tiếp"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

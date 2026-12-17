@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s 将棋落下"
 
 msgid "White"
-msgstr "白色"
+msgstr "白方"
 
 msgid "Black"
-msgstr "黑色"
+msgstr "黑方"
 
 msgid "Checkmate: you win!"
 msgstr "将棋:你赢了！"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "计算机胜利"
 
 msgid "Draw: stalemate"
-msgstr "平局：僵局"
+msgstr "和棋：逼和"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "平局:50步,不包括俘虏或兵移动"
@@ -48,19 +48,19 @@ msgid "Two players"
 msgstr "两个玩家"
 
 msgid "You (%s) vs computer · %s"
-msgstr ""
+msgstr "你（%s）对电脑 · %s"
 
 msgid "Thinking…"
 msgstr "思考中…"
 
 msgid "%s to move%s"
-msgstr "%s 要移动%s"
+msgstr "轮到%s%s"
 
 msgid " · check!"
-msgstr " · 检查！"
+msgstr " · 将军！"
 
-msgid "Your move%s"
-msgstr "你的移动%s"
+msgid "Your move"
+msgstr "下一步是你的"
 
 msgid " · you are in check!"
 msgstr " · 你是检查！"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "还没有移动"
 
 msgid "Queen"
-msgstr "女王"
+msgstr "后"
 
 msgid "Rook"
-msgstr "塔楼"
+msgstr "车"
 
 msgid "Bishop"
-msgstr "主教"
+msgstr "象"
 
 msgid "Knight"
-msgstr "骑士"
+msgstr "马"
 
 msgid "Promote to"
-msgstr "晋升到"
+msgstr "升变为"
 
 msgid "Game over"
 msgstr "游戏结束"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "向前推进"
 
 msgid "%s plies"
-msgstr "%s 层"
+msgstr "%s 个半回合"
 
 msgid "Thinking time"
-msgstr "思考的时间"
+msgstr "思考时间"
 
 msgid "the most it thinks per move"
 msgstr "最大它认为每次移动"
@@ -126,37 +126,37 @@ msgid "chance of a random move"
 msgstr "随机移动的机会"
 
 msgid "Draws"
-msgstr "平局"
+msgstr "和棋"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "低于0它很乐意抽奖,高于0它继续玩"
 
 msgid "avoids (%s)"
-msgstr "避免 ( %s )"
+msgstr "避免（%s）"
 
 msgid "accepts (%s)"
-msgstr "接受 ( %s )"
+msgstr "接受（%s）"
 
 msgid "Piece activity"
-msgstr "活动"
+msgstr "棋子活跃度"
 
 msgid "how much it values active pieces"
 msgstr "多少它重视有效的棋子"
 
 msgid "King safety"
-msgstr "国王安全"
+msgstr "王的安全"
 
 msgid "how much it shelters its king"
 msgstr "如何庇护它的国王"
 
 msgid "Pawn structure"
-msgstr "兵结构"
+msgstr "兵形"
 
 msgid "passed, isolated pawns"
-msgstr "通过,孤立的兵"
+msgstr "通路兵、孤兵"
 
 msgid "Positional weight"
-msgstr "位置权重"
+msgstr "局面权重"
 
 msgid "position against material"
 msgstr "对物质的立场"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "重置"
 
 msgid "Opening book"
-msgstr "开本"
+msgstr "开局库"
 
 msgid "known first moves, for variety"
 msgstr "已知的第一步,为了多样性"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "提示"
 
 msgid "Flip"
-msgstr "翻开"
+msgstr "翻转棋盘"
 
 msgid "More"
 msgstr "更多"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · 两个玩家"
 
 msgid "Resign"
-msgstr "辞职"
+msgstr "认输"
 
 msgid "You resigned"
-msgstr "你辞职了"
+msgstr "你认输了"
 
 msgid "Hide coordinates"
 msgstr "隐藏坐标"

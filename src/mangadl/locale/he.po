@@ -49,13 +49,13 @@ msgid "No such chapters"
 msgstr "אין פרקים כאלה"
 
 msgid "Still coming out"
-msgstr "עדיין יוצאת"
+msgstr "עדיין יוצא לאור"
 
 msgid "Finished"
 msgstr "הסתיים"
 
 msgid "On hiatus"
-msgstr "יש הפסקה"
+msgstr "בהפסקה"
 
 msgid "Cancelled"
 msgstr "בוטלה"
@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "להוריד %d פרקים?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr ""
+msgstr "זה לוקח זמן ותופס מקום בכרטיס. זה ממשיך ברקע."
 
 msgid "From … to …"
 msgstr "מ"
@@ -105,7 +105,7 @@ msgid "Off"
 msgstr "כבוי"
 
 msgid "Stop following"
-msgstr "תפסיקו לעקוב אחריי"
+msgstr "הפסקת מעקב"
 
 msgid "Followed: you are told about new chapters."
 msgstr "לאחר מכן: אתה אומר על פרקים חדשים."
@@ -117,7 +117,7 @@ msgid "Read"
 msgstr "לקרוא"
 
 msgid "Download again"
-msgstr "הורד שוב"
+msgstr "הורדה חוזרת"
 
 msgid "Delete the file"
 msgstr "מחק את הקובץ"
@@ -126,7 +126,7 @@ msgid "Already in the queue"
 msgstr "כבר בתור"
 
 msgid "Following"
-msgstr "אחריך"
+msgstr "במעקב"
 
 msgid "Follow"
 msgstr "מעקב"
@@ -159,10 +159,13 @@ msgid "It is found out again the next time."
 msgstr "זה נגלה שוב בפעם הבאה."
 
 msgid "Several languages"
-msgstr "מספר שפות"
+msgstr "כמה שפות"
 
 msgid "Languages on MangaDex"
 msgstr "שפות באתר MangaDex"
+
+msgid "Add a source first (Browse)."
+msgstr "הוסיפו קודם מקור (עיון)."
 
 msgid "Searching…"
 msgstr "מחפש…"
@@ -200,6 +203,34 @@ msgstr "כתובת המאגר"
 msgid "Add"
 msgstr "הוספה"
 
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Copy the address"
+msgstr "העתק את הכתובת"
+
+msgid "Copied"
+msgstr "הועתק"
+
+msgid "Open in Browser"
+msgstr "פתיחה בדפדפן"
+
+msgid "Where to find repositories"
+msgstr "איפה מוצאים מאגרים"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"האפליקציה מגיעה בלי מקורות. הקהילה מנהלת רשימה של מאגרי הרחבות בכתובת:\n"
+"\n"
+"%s\n"
+"\n"
+"העתיקו משם כתובת של מאגר והוסיפו אותה כאן. ל-GlyphexOS אין קשר לאתרים האלה והיא אינה בודקת אותם."
+
 msgid "Switch this source off"
 msgstr "כבה את המקור הזה"
 
@@ -220,29 +251,35 @@ msgstr "הוסף מאגר הרחבות…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "הכתובת בה משתמשים ב-Mihon או באחד מהזרעים שלה"
 
+msgid "A list kept by the community"
+msgstr "רשימה שהקהילה מנהלת"
+
 msgid "How sources work"
 msgstr "איך עובדים המקורות"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>האפליקציה מגיעה בלי מקורות. האתרים מגיעים מ<b>מאגרי הרחבות</b>, אותן כתובות שבהן משתמשים Mihon ונגזרותיו: הוסיפו כאן אחד והפעילו את האתרים הרצויים.</p><p>ההרחבות עצמן הן תוכנות אנדרואיד ואינן פועלות בקורא הזה. אבל רובן מכסות מאות אתרים שנבנו באותן כמה מערכות, והאפליקציה מבינה אותן. חלק מהאתרים לא יעבדו: אלה שמכניסים רק דפדפנים מלאים ואלה שמסתירים את הדפים בכוונה.</p><p>אפשר לכתוב מקור בעצמכם ב-Lua ולהניח אותו בתיקייה <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>ל-GlyphexOS אין קשר לשום אתר או מאגר. הורידו רק מה שמותר לכם, ותמכו ביוצרים: קנו את מה שאתם אוהבים.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "החזיקו אחד כדי לכבות אותו, והשני כדי להפעיל אותו מחדש"
 
+msgid "None yet: add an extension repository"
+msgstr "עדיין אין: הוסיפו מאגר הרחבות"
+
 msgid "Stopped: %s"
-msgstr "עצרה: %s"
+msgstr "נעצר: %s"
 
 msgid "making the comic"
-msgstr "כתיבה של קומיקס"
+msgstr "הקומיקס נוצר"
 
 msgid "page %d of %d"
 msgstr "עמוד %d מתוך %d"
 
 msgid "waiting"
-msgstr "מחכה"
+msgstr "בהמתנה"
 
 msgid "Try again"
-msgstr "נסו שוב"
+msgstr "לנסות שוב"
 
 msgid "Do this one next"
 msgstr "תעשה את זה בפעם הבאה"
@@ -262,7 +299,7 @@ msgid "Nothing is being downloaded."
 msgstr "שום דבר לא מוריד."
 
 msgid "Go on"
-msgstr "קדימה"
+msgstr "המשך"
 
 msgid "Pause"
 msgstr "השהיה"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "שולי דף ומספרי עמודים"
 
 msgid "Split"
-msgstr "התפצלות"
+msgstr "פיצול"
 
 msgid "Two pages, the right one first for manga"
 msgstr "שני דפים, הראשון הימני למאנגה"
 
 msgid "Turn"
-msgstr "פנה"
+msgstr "סיבוב"
 
 msgid "One page, the reader held sideways"
 msgstr "דף אחד, הקוראים מחזיקים אותו בצד"
@@ -332,9 +369,6 @@ msgstr "לעולם אל תגדילו"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "דפים קטנים נשארים קטנים; גדולים תמיד מתכווצים"
-
-msgid "Leave"
-msgstr "עזוב"
 
 msgid "Close wide gaps between rows"
 msgstr "סגירת הפערים הרחבים בין השורות"
@@ -370,7 +404,7 @@ msgid "File"
 msgstr "תיק"
 
 msgid "Crop"
-msgstr "צל"
+msgstr "חיתוך"
 
 msgid "How boldly to crop"
 msgstr "כמה נועז לגדל"
@@ -385,7 +419,7 @@ msgid "Also over dirty scans"
 msgstr "גם על סריקות מלוכלכות"
 
 msgid "Double pages"
-msgstr "דפים כפולים"
+msgstr "עמודים כפולים"
 
 msgid "Reading direction"
 msgstr "כיוון קריאה"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "גודל"
 
 msgid "Gaps between panels"
-msgstr "פער בין הלוחות"
+msgstr "רווחים בין המשבצות"
 
 msgid "Cut long strips into screens"
 msgstr "חותכים רצועות ארוכות למסכי מחשב"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "גאמה"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "גרסה 1"
+msgstr "1.0 לא משנה את גווני האפור; יותר פירושו כהה יותר"
 
 msgid "Deepen black and white"
 msgstr "תעמיק בשחור-לבן"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "סריקות חיוורות מקבלות שחור אמיתי"
 
 msgid "Smooth screentones"
-msgstr "צלילי מסך חלקים"
+msgstr "החלקת רשתות דפוס"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "נגד דפוסים גלויים באזורים מנקודות; מעט רכה יותר"
 
 msgid "Sharpen"
-msgstr "חדיר"
+msgstr "חידוד"
 
 msgid "Borders"
-msgstr "גבולות"
+msgstr "שוליים"
 
 msgid "To fill the screen around the page"
 msgstr "כדי למלא את המסך סביב הדף"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "חפש פרקים חדשים"
 
 msgid "Delete chapters you have finished"
-msgstr "מחיקת פרקים שסיימת"
+msgstr "למחוק פרקים שסיימת"
 
 msgid "Only files this app made"
 msgstr "רק קבצים שהתוכנה הזו יצרה"
+
+msgid "Show adult sources and manga"
+msgstr "להראות מקורות למבוגרים ומאנגה"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "תמונות קטנות יותר מ-MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "מהיר יותר, ועושה את העבודה שלו על המסך הזה"
-
-msgid "Show adult sources and manga"
-msgstr "להראות מקורות למבוגרים ומאנגה"
 
 msgid "Settings"
 msgstr "הגדרות"
@@ -541,6 +575,9 @@ msgstr "אין פרקים חדשים"
 
 msgid "Its source is switched off."
 msgstr "מקורו כבוי."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "האפליקציה מגיעה בלי מקורות. הקישו על עיון כדי להוסיף מאגר הרחבות מהסוג ש-Mihon משתמש בו, ובחרו את האתרים הרצויים."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "מצא מאנגה בתוך חיפוש או באמצעות החיפוש, ואז הורד פרקים או עקוב אחריה. הסדרות שאתה עוקב אחרן מופיעות כאן, עם מספר הפרקים החדשים."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "פרק %s"
 
 msgid "One-shot"
-msgstr "ירי אחד"
+msgstr "סיפור קצר"
 
 msgid "this chapter is encrypted by the site"
 msgstr "פרק זה מוצפן על ידי האתר"

@@ -11,17 +11,24 @@ Matrix client: what is kept on the card (in the app's private data folder,
                  room (so the app opens instantly; /sync fills in the rest)
   pickle.key     a random key that encrypts the pickles
 
-Writes are atomic (a .tmp file renamed over the old one) and batched.
+Writes are atomic: the new file is complete under another name before the old
+one goes, and a start that finds only the new one uses it. Changes of the keys
+are written within a second (store.on_dirty): an Olm session that falls back
+to an older state cannot read what was sent to it in between.
 ]]
 
 local mx = require("matrix")
 local store = {}
 
 local function read_json(name)
-  local t = gx.fs.read(name)
-  if not t or t == "" then return nil end
-  local v = mx.json(t)
-  return type(v) == "table" and v or nil
+  for _, n in ipairs({ name, name .. ".tmp" }) do            -- .tmp: stopped between removing and renaming
+    local t = gx.fs.read(n)
+    local v = t and t ~= "" and mx.json(t)
+    if type(v) == "table" then
+      if n ~= name then gx.log("store: " .. name .. " recovered from " .. n) end
+      return v
+    end
+  end
 end
 
 local function write_json(name, value)
@@ -50,20 +57,26 @@ store.crypto = read_json("crypto.json") or {}
 store.rooms = read_json("rooms.json") or {}
 
 local dirty = {}
+store.on_dirty = nil             -- fn(): something waits to be written (main.lua starts a short timer)
 function store.save(which, now)
+  local first = not next(dirty)
   dirty[which] = true
-  if now then store.flush() end
+  if now then store.flush() elseif first and store.on_dirty then store.on_dirty() end
 end
+function store.is_dirty() return next(dirty) ~= nil end
 
+-- The keys first and the sync token last: stopped in between, the server sends the same
+-- events again, instead of events being marked as seen whose keys were never written.
 function store.flush()
-  if dirty.session then write_json("session.json", store.session) end
-  if dirty.crypto then write_json("crypto.json", store.crypto) end
-  if dirty.rooms then write_json("rooms.json", store.rooms) end
+  local d = dirty
   dirty = {}
+  if d.crypto then write_json("crypto.json", store.crypto) end
+  if d.rooms then write_json("rooms.json", store.rooms) end
+  if d.session then write_json("session.json", store.session) end
 end
 
 function store.wipe()
-  for _, n in ipairs({ "session.json", "crypto.json", "rooms.json", "pickle.key" }) do gx.fs.remove(n) end
+  for _, n in ipairs({ "session.json", "crypto.json", "rooms.json", "pickle.key" }) do gx.fs.remove(n); gx.fs.remove(n .. ".tmp") end
   store.session, store.crypto, store.rooms = {}, {}, {}
   dirty = {}
 end

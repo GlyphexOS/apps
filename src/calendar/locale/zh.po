@@ -51,7 +51,7 @@ msgid "None"
 msgstr "无"
 
 msgid "When it starts"
-msgstr "当它开始时"
+msgstr "开始时"
 
 msgid "5 minutes before"
 msgstr "5分钟前"
@@ -96,7 +96,7 @@ msgid "Starts"
 msgstr "开始"
 
 msgid "At"
-msgstr "阿特"
+msgstr "时间"
 
 msgid "Ends"
 msgstr "结束"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "笔记"
 
 msgid "New event"
-msgstr "新事件"
+msgstr "新日程"
 
 msgid "Change the event"
 msgstr "更改活动"
@@ -162,22 +162,22 @@ msgid "Change"
 msgstr "更改"
 
 msgid "Copy to mine"
-msgstr "复制到我的"
+msgstr "复制到我的日历"
 
 msgid "Copied to your own events"
 msgstr "复制到您自己的活动中"
 
 msgid "Event"
-msgstr "事件"
+msgstr "日程"
 
 msgid "read %s"
-msgstr "读取 %s"
+msgstr "读了 %s"
 
 msgid "finished %s"
-msgstr "完成 %s"
+msgstr "读完 %s"
 
 msgid "Nothing planned"
-msgstr "暂无安排"
+msgstr "没有安排"
 
 msgid "and %d more"
 msgstr "并且 %d 更多"
@@ -235,7 +235,7 @@ msgid "Hindu holidays"
 msgstr "印度教节日"
 
 msgid "Holidays"
-msgstr "假期"
+msgstr "节假日"
 
 msgid "Not loaded: %s"
 msgstr "未装载: %s"
@@ -283,7 +283,7 @@ msgid "A small bar in the month, and the books finished on a day"
 msgstr "一个月里有一个小酒吧,书在一天内都写完了"
 
 msgid "Import an .ics file…"
-msgstr "导入一个"
+msgstr "导入 .ics 文件…"
 
 msgid "Choose a calendar file"
 msgstr "选择日历文件"
@@ -292,10 +292,10 @@ msgid "Export my events"
 msgstr "导出我的活动"
 
 msgid "As Documents/Calendar.ics"
-msgstr "如Documents/Calendar"
+msgstr "保存为 Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "保存为Documents/Calendar"
+msgstr "已保存为 Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "日历"

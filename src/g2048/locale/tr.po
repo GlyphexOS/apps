@@ -5,6 +5,12 @@ msgstr ""
 "Language: tr\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "SCORE"
+msgstr "PUAN"
+
+msgid "BEST"
+msgstr "REKOR"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · hareket etmek için kaydırın"
 
@@ -20,8 +26,8 @@ msgstr "Devam et"
 msgid "No more moves"
 msgstr "Daha fazla hareket yok"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Puan %s"
 
 msgid " · a new best"
 msgstr " · yeni bir rekor"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "Sadece son hareket geri alınabilir"
 
 msgid "Board size"
-msgstr "Tahta büyüklüğü"
+msgstr "Tahta boyutu"
 
 msgid "The classic game"
 msgstr "Klasik oyun"

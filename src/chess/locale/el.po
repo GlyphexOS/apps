@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Προσαρμοσμένο"
 
 msgid "%s wins by checkmate"
-msgstr ""
+msgstr "Κερδίζουν %s με ματ"
 
 msgid "White"
-msgstr "Λευκό"
+msgstr "Λευκά"
 
 msgid "Black"
-msgstr "Μαύρο"
+msgstr "Μαύρα"
 
 msgid "Checkmate: you win!"
 msgstr "Ματ: κερδίζετε!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Ματ: ο υπολογιστής κερδίζει"
 
 msgid "Draw: stalemate"
-msgstr "Ισοπαλία: αδιέξοδο"
+msgstr "Ισοπαλία: πατ"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Ισοπαλία: 50 κινήσεις χωρίς αιχμαλωσία ή κίνηση πιόνου"
@@ -48,19 +48,19 @@ msgid "Two players"
 msgstr "Δύο παίκτες"
 
 msgid "You (%s) vs computer · %s"
-msgstr ""
+msgstr "Εσείς (%s) εναντίον υπολογιστή · %s"
 
 msgid "Thinking…"
 msgstr "Σκέφτεται…"
 
 msgid "%s to move%s"
-msgstr "%s για να μετακινήσετε%s"
+msgstr "Σειρά: %s%s"
 
 msgid " · check!"
-msgstr " · έλεγχος!"
+msgstr " · σαχ!"
 
-msgid "Your move%s"
-msgstr ""
+msgid "Your move"
+msgstr "Η σειρά σου"
 
 msgid " · you are in check!"
 msgstr " · είστε σε τσακ!"
@@ -69,16 +69,16 @@ msgid "No moves yet"
 msgstr "Καμία κίνηση ακόμα"
 
 msgid "Queen"
-msgstr "Ντάμα"
+msgstr "Βασίλισσα"
 
 msgid "Rook"
 msgstr "Πύργος"
 
 msgid "Bishop"
-msgstr "Πίσκοπος"
+msgstr "Αξιωματικός"
 
 msgid "Knight"
-msgstr "Ιππότης"
+msgstr "Ίππος"
 
 msgid "Promote to"
 msgstr "Προαγωγή σε"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "κινείται προς τα εμπρός"
 
 msgid "%s plies"
-msgstr "%s στρώματα"
+msgstr "%s ημικινήσεις"
 
 msgid "Thinking time"
-msgstr "Ώρα για σκέψη"
+msgstr "Χρόνος σκέψης"
 
 msgid "the most it thinks per move"
 msgstr "το πολύ που σκέφτεται ανά κίνηση"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "πιθανότητα μιας τυχαίας κίνησης"
 
 msgid "Draws"
-msgstr "Ισοπαλία"
+msgstr "Ισοπαλίες"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "κάτω από το 0 είναι ευτυχής να κάνει ισοπαλία, πάνω από το 0 παίζει"
@@ -138,25 +138,25 @@ msgid "accepts (%s)"
 msgstr "δέχεται (%s)"
 
 msgid "Piece activity"
-msgstr "Δραστηριότητα κομματιού"
+msgstr "Δραστηριότητα κομματιών"
 
 msgid "how much it values active pieces"
 msgstr "πόσο εκτιμά τα ενεργά κομμάτια"
 
 msgid "King safety"
-msgstr "Βασιλική ασφάλεια"
+msgstr "Ασφάλεια βασιλιά"
 
 msgid "how much it shelters its king"
 msgstr "πόσο πολύ προστατεύει τον βασιλιά της"
 
 msgid "Pawn structure"
-msgstr "Δομή πιόνων"
+msgstr "Δομή πιονιών"
 
 msgid "passed, isolated pawns"
-msgstr "πέρασαν, απομονωμένα πιόνια"
+msgstr "ελεύθερα και απομονωμένα πιόνια"
 
 msgid "Positional weight"
-msgstr "Θέση βάρους"
+msgstr "Βάρος θέσης"
 
 msgid "position against material"
 msgstr "θέση ενάντια στο υλικό"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Επαναφορά"
 
 msgid "Opening book"
-msgstr "Άνοιγμα βιβλίου"
+msgstr "Βιβλίο ανοιγμάτων"
 
 msgid "known first moves, for variety"
 msgstr "γνωστές πρώτες κινήσεις, για ποικιλία"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Υπόδειξη"
 
 msgid "Flip"
-msgstr "Αναποδογύρισε"
+msgstr "Αναστροφή"
 
 msgid "More"
 msgstr "Περισσότερα"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · δύο παίκτες"
 
 msgid "Resign"
-msgstr "Παραιτήσου"
+msgstr "Εγκατάλειψη"
 
 msgid "You resigned"
-msgstr "Παραιτήθηκες"
+msgstr "Εγκαταλείψατε"
 
 msgid "Hide coordinates"
 msgstr "Απόκρυψη συντεταγμένων"

@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Мекка"
 
 msgid "Madina"
-msgstr ""
+msgstr "Медина"
 
 msgid "Fajr"
-msgstr "Огн"
+msgstr "Фаджр"
 
 msgid "Sunrise"
 msgstr "Восход солнца"
@@ -33,7 +33,7 @@ msgid "Prayer time"
 msgstr "Время молитвы"
 
 msgid "Where are you?"
-msgstr "Где ты?"
+msgstr "Где вы находитесь?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "Города в вашем часовом поясе; он остается на этом читателе"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Метод"
 
 msgid "Fajr %s°"
-msgstr "Огонь %s°"
+msgstr "Фаджр %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Иша %d мин после Магриба"
 
 msgid "Isha %s°"
-msgstr "Было %s°"
+msgstr "Иша %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Как работают Фаджр и Иша"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Шафии, Малики, Ханбали"
 
 msgid "Adjust by minutes"
-msgstr "Корректировать по минутам"
+msgstr "Сдвинуть на минуты"
 
 msgid "To match your mosque"
 msgstr "Чтобы соответствовать вашей мечети"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "Регулировка"
 
 msgid "The month began"
-msgstr "Начал месяц"
+msgstr "Месяц начался"
 
 msgid "2 days later"
 msgstr "2 дня спустя"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 день спустя"
 
 msgid "As calculated"
-msgstr "Как рассчитано"
+msgstr "По расчёту"
 
 msgid "1 day earlier"
 msgstr "1 день раньше"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "Один раз"
 
 msgid "Morning adhkar"
-msgstr "Утренний адхкар"
+msgstr "Утренние азкары"
 
 msgid "Evening adhkar"
-msgstr "Вечерний адхкар"
+msgstr "Вечерние азкары"
 
 msgid "Duas of the Quran"
 msgstr "Дуа из Корана"
@@ -333,7 +333,7 @@ msgstr ""
 "Время молитвы и календарь хиджры рассчитываются; следуйте за своей мечетью, где они расходятся."
 
 msgid "CONTINUE READING"
-msgstr "ЧИТАТЬ ДАЛЕЕ"
+msgstr "ПРОДОЛЖИТЬ ЧТЕНИЕ"
 
 msgid "START READING"
 msgstr "НАЧНИТЕ ЧИТАТЬ"
@@ -357,10 +357,10 @@ msgid "Bookmarks"
 msgstr "Закладки"
 
 msgid "Duas"
-msgstr "Второе"
+msgstr "Дуа"
 
 msgid "Adhkar"
-msgstr "Адхар"
+msgstr "Азкары"
 
 msgid "Hijri calendar"
 msgstr "Календарь хиджры"
@@ -369,7 +369,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "Раскрыто в %s  ·  %d стихов"
 
 msgid "prostration"
-msgstr "простертие"
+msgstr "земной поклон"
 
 msgid "Explained together with verse %d"
 msgstr "Объясняется вместе со стихом %d"
@@ -404,11 +404,20 @@ msgstr "Добавить примечание"
 msgid "Every translation"
 msgstr "Каждый перевод"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d перевод"
+msgstr[1] "%d перевода"
+msgstr[2] "%d переводов"
+
 msgid "academic, by a non-Muslim"
 msgstr "академическое, немусульманин"
 
 msgid "get"
-msgstr "получить"
+msgstr "скачать"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Сначала подключитесь к Wi-Fi"
 
 msgid "Loading %s…"
 msgstr "Загрузить %s…"
@@ -419,17 +428,29 @@ msgstr "%s готов"
 msgid "Remove %s"
 msgstr "Удалить %s"
 
-msgid "Another language…"
-msgstr "Другой язык…"
+msgid "On this reader"
+msgstr "На этом прочтителе"
 
-msgid "Get a translation…"
-msgstr "Получить перевод…"
+msgid "Transliteration"
+msgstr "Транслитерация"
 
-msgid "290 translations in 97 languages"
-msgstr "290 переводов на 97 языках"
+msgid "To download: %s"
+msgstr "Можно скачать: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Арабский текст латинскими буквами, чтобы следить за чтением"
+
+msgid "Arabic only"
+msgstr "Только арабский"
+
+msgid "Which translation?"
+msgstr "Какой перевод?"
 
 msgid "Translations"
 msgstr "Переводы"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Он показывается под каждым аятом и остаётся на ридере"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "До трех под каждым стихом; удерживайте один, чтобы удалить его"
@@ -455,15 +476,6 @@ msgstr "Переводы и транслитерация"
 msgid "none"
 msgstr "нет"
 
-msgid "Choose a translation?"
-msgstr "Выбрать перевод?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "На считывателе находится арабский текст. Переводы на 97 языках можно загрузить через Wi-Fi и остаться здесь."
-
-msgid "Choose"
-msgstr "Выбрать"
-
 msgid "This is the beginning"
 msgstr "Это начало"
 
@@ -477,16 +489,16 @@ msgid "Show all"
 msgstr "Показать все"
 
 msgid "Memorise"
-msgstr "Запоминай"
+msgstr "Заучивать"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Прочитайте, а затем нажмите стих, чтобы проверить его."
 
 msgid "Marked"
-msgstr "Заметка"
+msgstr "Отмечено"
 
 msgid "Mark"
-msgstr "Марк"
+msgstr "Отметить"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -495,7 +507,7 @@ msgstr[1] "%d стиха"
 msgstr[2] "%d стихов"
 
 msgid "Juz %d"
-msgstr "Уже %d"
+msgstr "Джуз %d"
 
 msgid "Page %d"
 msgstr "Страница %d"
@@ -516,7 +528,7 @@ msgid "There are 604 pages."
 msgstr "В книге 604 страницы."
 
 msgid "No longer memorised"
-msgstr "Больше не запоминается"
+msgstr "Больше не выучено"
 
 msgid "I know it by heart"
 msgstr "Я знаю его наизусть"
@@ -537,7 +549,7 @@ msgid "Rabi al-Thani"
 msgstr "Раби аль-Тани"
 
 msgid "Jumada al-Ula"
-msgstr "Джумада аль-Ула"
+msgstr "Джумада аль-уля"
 
 msgid "Jumada al-Akhirah"
 msgstr "Джумада аль-Ахира"

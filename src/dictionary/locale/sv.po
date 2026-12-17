@@ -12,7 +12,7 @@ msgid "Did you mean?"
 msgstr "Menade du?"
 
 msgid "Starts like it"
-msgstr "Det börjar så här"
+msgstr "Börjar likadant"
 
 msgid "“%s” is not in %s"
 msgstr "”%s” finns inte i %s"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Återställ bildkortsförlopp"
 
 msgid "Card reset"
-msgstr "Kort återställs"
+msgstr "Kortet nollställt"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   ”%s” är en form av ”%s"
@@ -54,13 +54,13 @@ msgid "did you mean?"
 msgstr "menade du?"
 
 msgid "No matches"
-msgstr "Inga matchningar"
+msgstr "Inga träffar"
 
 msgid "Look up"
 msgstr "Slå upp"
 
 msgid "box %s"
-msgstr "box %s"
+msgstr "fack %s"
 
 msgid "Remove from favourites"
 msgstr "Ta bort från favoriter"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "i %s"
 
 msgid "Recent searches"
-msgstr "Senaste sökningarna"
+msgstr "Senaste sökningar"
 
 msgid "Favourites"
 msgstr "Favoriter"
@@ -101,11 +101,11 @@ msgstr "Listan över ord som du har slagit upp medan du läste rensas."
 msgid "Flashcards"
 msgstr "Kort"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Dina bildkort är dina favoritord%s. Stämpla ett ord på dess definition för att lägga till det i listan."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Dina kort är dina favoritord och orden du har slagit upp när du läst. Ge ett ord en stjärna vid dess förklaring för att lägga till det."
 
-msgid " and the words you looked up while reading"
-msgstr " och de ord du letade upp när du läste"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Dina kort är dina favoritord. Ge ett ord en stjärna vid dess förklaring för att lägga till det."
 
 msgid "OK"
 msgstr "Okej"
@@ -113,20 +113,16 @@ msgstr "Okej"
 msgid "All done"
 msgstr "Allt är klart"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Inga kort att repetera i dag (%s i din hög)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Nästa kommer i %s dag%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Nästa kommer tillbaka om %s dag."
+msgstr[1] "Nästa kommer tillbaka om %s dagar."
 
 msgid "Review all anyway"
-msgstr "Granska allt ändå"
+msgstr "Repetera alla ändå"
 
 msgid "Done for today"
 msgstr "Klart för idag"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  ingår"
 
 msgid "Move up"
-msgstr "Gå uppåt"
+msgstr "Flytta upp"
 
 msgid "About this dictionary"
 msgstr "Om den här ordboken"
@@ -227,10 +223,12 @@ msgstr ""
 "Tryck på en ordlista för att sätta på eller stänga av den. Lectern använder samma ordböcker."
 
 msgid "Rescan"
-msgstr "Återuppta"
+msgstr "Läs in igen"
 
-msgid "%s dictionar%s found"
-msgstr "%s ordlistan%s hittades"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s ordbok hittades"
+msgstr[1] "%s ordböcker hittades"
 
 msgid "Small"
 msgstr "Liten"
@@ -248,10 +246,10 @@ msgid "Word of the day"
 msgstr "Dagens ord"
 
 msgid "On the first screen"
-msgstr "På den första skärmen"
+msgstr "På första skärmen"
 
 msgid "Remember searches"
-msgstr "Komma ihåg sökningar"
+msgstr "Kom ihåg sökningar"
 
 msgid "Keep a list of the words you look up"
 msgstr "Föra en lista över de ord du slår upp, och lägg till dem i din ordbok"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "Återställ"
 
 msgid "Flashcards reset"
-msgstr "Flashcards återställd"
+msgstr "Korten nollställda"
 
 msgid "Settings"
 msgstr "Inställningar"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s att recensera idag"
 
 msgid "Nothing to review"
-msgstr "Inget att recensera"
+msgstr "Inget att repetera"
 
 msgid "Browse A–Z"
 msgstr "Bläddra A–Ö"

@@ -14,8 +14,8 @@ msgstr "Opgeslagen"
 msgid "New text"
 msgstr "Nieuwe tekst"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Regels %d–%d van %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Voeg hieronder een regel in"
 
 msgid "Duplicate line"
-msgstr "Dubbele lijn"
+msgstr "Regel verdubbelen"
 
 msgid "Delete line"
 msgstr "Verwijder de regel"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "“%s” niet gevonden"
 
 msgid "Find"
-msgstr "Vinden"
+msgstr "Zoeken"
 
 msgid "Save as"
 msgstr "Opslaan als"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Wijzigingen opslaan naar %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "Anders gaan uw wijzigingen verloren."
+msgstr "Anders gaan je wijzigingen verloren."
 
 msgid "Don't save"
-msgstr "Niet sparen"
+msgstr "Niet opslaan"
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Ga"
 
 msgid "Find next"
-msgstr "Zoek volgende"
+msgstr "Volgende zoeken"
 
 msgid "Don't wrap long lines"
 msgstr "Wikkel geen lange lijnen"
 
 msgid "Wrap long lines"
-msgstr "Wikkel lange lijnen"
+msgstr "Lange regels afbreken"
 
 msgid "Proportional font"
 msgstr "Proportioneel lettertype"

@@ -106,7 +106,7 @@ msgid "Every day"
 msgstr "每天"
 
 msgid "Weekdays"
-msgstr "平日"
+msgstr "工作日"
 
 msgid "Weekends"
 msgstr "周末"
@@ -115,7 +115,7 @@ msgid "Clock"
 msgstr "时钟"
 
 msgid "Alarms"
-msgstr "报警器"
+msgstr "闹钟"
 
 msgid "Timer"
 msgstr "计时器"
@@ -132,8 +132,8 @@ msgstr "时钟尚未设置"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "下次连接时将设置为无线网络。"
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "下一个闹钟 %s · %s后"
 
 msgid "No alarm set"
 msgstr "没有设置闹钟"
@@ -157,7 +157,7 @@ msgid "Today"
 msgstr "今天"
 
 msgid "same time"
-msgstr "同时"
+msgstr "时间相同"
 
 msgid "Add a city"
 msgstr "添加一个城市"
@@ -169,7 +169,7 @@ msgid "World clock"
 msgstr "世界时钟"
 
 msgid "Move up"
-msgstr "上去"
+msgstr "上移"
 
 msgid "Remove"
 msgstr "移除"
@@ -217,13 +217,13 @@ msgid "REPEAT"
 msgstr "重复"
 
 msgid "Label"
-msgstr "标签"
+msgstr "名称"
 
 msgid "Snooze"
-msgstr "休息"
+msgstr "稍后提醒"
 
 msgid "Flash the front light"
-msgstr "前灯闪烁"
+msgstr "闪烁前光"
 
 msgid "Delete this alarm"
 msgstr "删除此闹钟"
@@ -241,16 +241,16 @@ msgid "%s is done"
 msgstr "%s 完成"
 
 msgid "%s timer"
-msgstr "%s 计时器"
+msgstr "计时器 %s"
 
 msgid "Paused"
 msgstr "暂停"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "%s 响铃 · 即使关闭应用或阅读器休眠"
 
 msgid "Resume"
-msgstr "简历"
+msgstr "继续"
 
 msgid "Pause"
 msgstr "暂停"
@@ -265,7 +265,7 @@ msgid "−1 min"
 msgstr "-1分钟"
 
 msgid "QUICK"
-msgstr "快点"
+msgstr "快捷"
 
 msgid "Name: %s"
 msgstr "名称: %s"
@@ -292,7 +292,7 @@ msgid "Continue"
 msgstr "继续"
 
 msgid "Lap"
-msgstr "拉普兰"
+msgstr "计圈"
 
 msgid "Reset"
 msgstr "重置"
@@ -301,7 +301,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "圈数会在这里显示。 当您关闭应用程序或读卡器进入睡眠状态时,秒表仍会继续运行。"
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "计圈"
 
 msgid "LAP TIME"
 msgstr "圈速"
@@ -322,13 +322,13 @@ msgid "Lectern did not accept this setting"
 msgstr "Lectern 没有接受这一设置"
 
 msgid "time was up"
-msgstr "时间到了"
+msgstr "时间到"
 
 msgid "the reader slept"
-msgstr "读者睡着了"
+msgstr "阅读器已休眠"
 
 msgid "book closed"
-msgstr "书封闭"
+msgstr "书已关闭"
 
 msgid "Sleepy cat"
 msgstr "睡猫"
@@ -349,7 +349,7 @@ msgid "Plain clock"
 msgstr "简单的时钟"
 
 msgid "Lectern's reading timer"
-msgstr "讲台的阅读计时器"
+msgstr "Lectern 的阅读计时器"
 
 msgid "timer this week"
 msgstr "计时器本周"
@@ -361,7 +361,7 @@ msgid "read with a timer"
 msgstr "用定时器读取"
 
 msgid "average sitting"
-msgstr "平均坐"
+msgstr "平均每次"
 
 msgid "read until the end"
 msgstr "读到最后"
@@ -394,7 +394,7 @@ msgid "Off"
 msgstr "关"
 
 msgid "HISTORY"
-msgstr "历史"
+msgstr "历史记录"
 
 msgid "Clear"
 msgstr "清除"

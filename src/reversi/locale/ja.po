@@ -24,7 +24,7 @@ msgid "Expert"
 msgstr "エキスパート"
 
 msgid "Thinks up to six seconds, plays the end perfectly"
-msgstr ""
+msgstr "最大6秒考え、終盤は完璧に指します"
 
 msgid "A draw"
 msgstr "引き分け"
@@ -63,19 +63,19 @@ msgid "The game is over"
 msgstr "ゲームオーバーだ"
 
 msgid "Black to play"
-msgstr "黒が勝ち"
+msgstr "黒の番"
 
 msgid "White to play"
-msgstr "白が勝ち"
+msgstr "白の番"
 
 msgid "Your turn"
 msgstr "あなたの番"
 
 msgid "Two players"
-msgstr ""
+msgstr "2人で対戦"
 
 msgid "Play against"
-msgstr "相手に対してプレイする"
+msgstr "対戦相手"
 
 msgid "The computer"
 msgstr "コンピューター"
@@ -90,13 +90,13 @@ msgid "You are"
 msgstr "あなたは"
 
 msgid "Black (begins)"
-msgstr "黒（始め）"
+msgstr "黒(先手)"
 
 msgid "White"
 msgstr "白"
 
 msgid "Show where one can play"
-msgstr "遊べる場所を見せてくれ"
+msgstr "置ける場所を表示"
 
 msgid "Yes"
 msgstr "はい"
@@ -114,7 +114,7 @@ msgid "Rules"
 msgstr "ルール"
 
 msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
-msgstr ""
+msgstr "相手の石を自分の石ではさむように置くと、はさまれた石はすべて自分の色に変わります。置ける場所がなければパスです。2人とも置けなくなったら終わりで、石の多い方が勝ちです。隅の石は裏返されません。"
 
 msgid "OK"
 msgstr "わかった"

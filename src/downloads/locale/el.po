@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
-msgstr ""
+msgstr "%d KB/s"
 
 msgid "%s s left"
 msgstr "Απομένουν %s"
@@ -39,10 +39,10 @@ msgid "Failed: %s"
 msgstr "Αποτυχία: %s"
 
 msgid "Paused%s"
-msgstr "Σε παύση το %s"
+msgstr "Σε παύση%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
-msgstr ""
+msgstr "  ·  %d%%  ·  %s από %s"
 
 msgid "Waiting: %s"
 msgstr "Αναμονή: %s"
@@ -53,8 +53,8 @@ msgstr "Περιμένω να ξεκινήσω"
 msgid "Connecting…"
 msgstr "Σύνδεση…"
 
-msgid "Getting the file list from peers…%s"
-msgstr ""
+msgid "Getting the file list from peers…"
+msgstr "Λήψη της λίστας αρχείων από άλλους χρήστες…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s ομότιμους"
@@ -65,11 +65,11 @@ msgstr "Έλεγχος των στοιχείων της κάρτας…"
 msgid "%s of %s"
 msgstr "%s από %s"
 
-msgid "%s peers%s"
-msgstr ""
+msgid "%s peers"
+msgstr "%s ομότιμοι"
 
 msgid " (%s seeds)"
-msgstr ""
+msgstr " (%s διαμοιραστές)"
 
 msgid "That did not work"
 msgstr "Αυτό δεν λειτούργησε"
@@ -84,10 +84,10 @@ msgid "Download added"
 msgstr "Η λήψη προστέθηκε"
 
 msgid "Try again"
-msgstr "Δοκιμάστε ξανά"
+msgstr "Νέα προσπάθεια"
 
 msgid "Resume"
-msgstr "Συνέχισε"
+msgstr "Συνέχιση"
 
 msgid "Pause"
 msgstr "Παύση"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "Διαγραφή"
 
 msgid "Nothing downloading"
-msgstr "Δεν χρειάζεται να κάνετε λήψη"
+msgstr "Δεν γίνεται λήψη"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s στη λίστα"
@@ -150,6 +150,11 @@ msgid ""
 "\n"
 "Torrents here only download: nothing is uploaded or shared back."
 msgstr ""
+"Πατήστε + για λήψη αρχείου από σύνδεσμο, σύνδεσμο magnet ή αρχείο .torrent.\n"
+"\n"
+"Οι λήψεις συνεχίζονται όταν βγείτε από την εφαρμογή· θα λάβετε ειδοποίηση όταν τελειώσουν. Τα βιβλία πηγαίνουν κατευθείαν στη βιβλιοθήκη σας.\n"
+"\n"
+"Τα torrent εδώ μόνο κατεβαίνουν: τίποτα δεν ανεβαίνει ούτε μοιράζεται."
 
 msgid "The copied link"
 msgstr "Ο αντιγραμμένος σύνδεσμος"
@@ -164,13 +169,13 @@ msgid "Download"
 msgstr "Λήψη"
 
 msgid "A .torrent file…"
-msgstr "Ένα"
+msgstr "Ένα αρχείο .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "Από τις Λήψεις σας ή οπουδήποτε στην κάρτα"
 
 msgid "Choose a torrent"
-msgstr ""
+msgstr "Επιλέξτε torrent"
 
 msgid "Add a download"
 msgstr "Προσθέστε μια λήψη"
@@ -188,19 +193,19 @@ msgid "Saved to"
 msgstr "Αποθηκεύτηκε"
 
 msgid "From"
-msgstr "Από"
+msgstr "Προέλευση"
 
 msgid "Pieces"
 msgstr "Κομμάτια"
 
 msgid "%d of %d  (%s each)"
-msgstr ""
+msgstr "%d από %d  (%s το καθένα)"
 
 msgid "Peers"
-msgstr "Ομότιμους"
+msgstr "Ομότιμοι"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
-msgstr ""
+msgstr "%d συνδεδεμένοι  ·  %d γνωστοί  ·  DHT %d κόμβοι"
 
 msgid "Private"
 msgstr "Ιδιωτικό"
@@ -215,16 +220,16 @@ msgid "Files"
 msgstr "Αρχεία"
 
 msgid "Trackers"
-msgstr "Εντοπιστές"
+msgstr "Ιχνηλάτες"
 
 msgid "The file list comes from the peers first…"
 msgstr "Η λίστα αρχείων προέρχεται από τους ομότιμους πρώτα…"
 
 msgid "  (seed)"
-msgstr "  (σπόρος)"
+msgstr "  (διαμοιραστής)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr ""
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  έχει %d%%  ·  ελήφθησαν %s"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  περιμένοντας τη σειρά του"
@@ -296,13 +301,10 @@ msgid "Files at the same time"
 msgstr "Αρχεία ταυτόχρονα"
 
 msgid "Torrent connections"
-msgstr ""
+msgstr "Συνδέσεις torrent"
 
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "Τα περισσότερα μπορούν να είναι πιο γρήγορα"
-
-msgid "%s peers"
-msgstr "%s ομότιμους"
 
 msgid "Speed limit"
 msgstr "Όριο ταχύτητας"
@@ -320,7 +322,7 @@ msgid "Peer exchange"
 msgstr "Ανταλλαγή από ομοτίμους"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "Μάθετε περισσότερα για τους ομότιμους από αυτούς που είναι συνδεδεμένοι"
+msgstr "Εύρεση κι άλλων ομότιμων από τους συνδεδεμένους"
 
 msgid "Clear finished downloads"
 msgstr "Καθαρισμός ολοκληρωμένων λήψεων"
@@ -346,6 +348,13 @@ msgid ""
 "\n"
 "Only download what you are allowed to."
 msgstr ""
+"Διαχειριστής λήψεων και πελάτης BitTorrent για το GlyphexOS.\n"
+"\n"
+"Σύνδεσμοι: http και https, με συνέχιση. Torrent: αρχεία .torrent και σύνδεσμοι magnet, tracker HTTP και UDP, το DHT (μόνο ανάγνωση) και ανταλλαγή ομότιμων. Κάθε κομμάτι ελέγχεται με το hash του.\n"
+"\n"
+"Τα torrent εδώ μόνο κατεβαίνουν: τίποτα δεν προσφέρεται σε άλλους, και μόλις ολοκληρωθεί ένα torrent οι συνδέσεις του κλείνουν.\n"
+"\n"
+"Κατεβάζετε μόνο ό,τι επιτρέπεται."
 
 msgid "OK"
 msgstr "Εντάξει"

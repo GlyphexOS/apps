@@ -164,7 +164,7 @@ local function item_title(it)
   if it.kind == "highlight" then return "“" .. (it.text or "") .. "”" end
   if it.kind == "bookmark" then return trf("Bookmark: %s", (it.label or ann.describe(it))) end
   if it.kind == "favorite" then return trf("Favourite chapter: %s", (it.chapter or "")) end
-  return trf("%s note%s", ann.SCOPE_LABEL[it.scope or "page"], (it.scope == "chapter" and it.chapter and (": " .. it.chapter) or ""))
+  return trf("%s note", ann.SCOPE_LABEL[it.scope or "page"]) .. (it.scope == "chapter" and it.chapter and (": " .. it.chapter) or "")
 end
 
 local function item_actions(store, it, after)
@@ -355,7 +355,7 @@ list = root:add(ui.Pager{ x = 0, y = TOP + TABS, w = W, h = H - TOP - TABS, item
       if it.highlights > 0 then parts[#parts + 1] = trn("%s highlight", "%s highlights", it.highlights) end
       if it.notes > 0 then parts[#parts + 1] = trn("%s note", "%s notes", it.notes) end
       if it.bookmarks > 0 then parts[#parts + 1] = trn("%s bookmark", "%s bookmarks", it.bookmarks) end
-      if it.favorites > 0 then parts[#parts + 1] = trf("%s favourite%s", it.favorites, (it.favorites == 1 and "" or "s")) end
+      if it.favorites > 0 then parts[#parts + 1] = trn("%s favourite", "%s favourites", it.favorites) end
       S.text_ellipsis(tx, y + h - 44, table.concat(parts, " · "), ui.font(22), w - tx - M, ui.MID)
       S.fill(M, y + h - 1, w - 2 * M, 1, ui.LIGHT)
     else

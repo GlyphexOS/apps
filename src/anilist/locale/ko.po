@@ -21,22 +21,22 @@ msgid "Plan to read"
 msgstr "읽기 계획을 세우세요"
 
 msgid "Completed"
-msgstr "완료되었습니다"
+msgstr "완료"
 
 msgid "Paused"
 msgstr "일시 정지됨"
 
 msgid "Dropped"
-msgstr "떨어졌다"
+msgstr "그만둠"
 
 msgid "Rereading"
-msgstr "다시 읽고 있어요"
+msgstr "다시 읽는 중"
 
 msgid "Not signed in"
 msgstr "로그인되지 않았습니다"
 
 msgid "no connection"
-msgstr "연결이 안 됩니다"
+msgstr "연결 없음"
 
 msgid "Not synced: %s"
 msgstr "동기화되지 않음: %s"
@@ -49,7 +49,7 @@ msgid "chapter %d"
 msgstr "장 %d"
 
 msgid "volume %d"
-msgstr "볼륨 %d"
+msgstr "%d권"
 
 msgid "%s is %s"
 msgstr "%s 은 %s입니다"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s를 AniList에서 찾을 수 없습니다"
 
 msgid "Action"
-msgstr ""
+msgstr "액션"
 
 msgid "Adventure"
 msgstr "모험"
 
 msgid "Comedy"
-msgstr ""
+msgstr "코미디"
 
 msgid "Drama"
 msgstr "드라마"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "판타지"
 
 msgid "Horror"
-msgstr ""
+msgstr "공포"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "마법소녀"
 
 msgid "Mecha"
-msgstr ""
+msgstr "메카"
 
 msgid "Music"
-msgstr ""
+msgstr "음악"
 
 msgid "Mystery"
-msgstr "신비"
+msgstr "미스터리"
 
 msgid "Psychological"
-msgstr ""
+msgstr "심리"
 
 msgid "Romance"
-msgstr ""
+msgstr "로맨스"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "SF"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "일상"
 
 msgid "Sports"
-msgstr ""
+msgstr "스포츠"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "초자연"
 
 msgid "Thriller"
-msgstr ""
+msgstr "스릴러"
 
 msgid "Syncing…"
 msgstr "동기화 중…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "소설"
 
 msgid "One-shot"
-msgstr "한 번 쏘면 돼"
+msgstr "단편"
 
 msgid "Manhwa"
 msgstr "만화"
@@ -175,10 +175,10 @@ msgid "not in your lists"
 msgstr "목록에 없습니다"
 
 msgid "Chapters read"
-msgstr "챕터를 읽습니다"
+msgstr "읽은 화"
 
 msgid "Volumes read"
-msgstr "볼륨을 읽습니다"
+msgstr "읽은 권수"
 
 msgid "Score"
 msgstr "점수"
@@ -187,7 +187,7 @@ msgid "No score"
 msgstr "득점 없음"
 
 msgid "Times reread"
-msgstr "타임즈를 다시 읽고"
+msgstr "다시 읽은 횟수"
 
 msgid "Notes"
 msgstr "메모"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "제거"
 
 msgid "Removed"
-msgstr "삭제되었습니다"
+msgstr "제거함"
 
 msgid "Adaptation"
-msgstr "적응"
+msgstr "각색"
 
 msgid "Prequel"
-msgstr "프리큐어"
+msgstr "이전 이야기"
 
 msgid "Sequel"
 msgstr "속편"
 
 msgid "Side story"
-msgstr "사이드 스토리"
+msgstr "외전"
 
 msgid "Spin-off"
 msgstr "스핀오프"
 
 msgid "Alternative"
-msgstr "대안"
+msgstr "다른 버전"
 
 msgid "Main story"
-msgstr "메인 스토리"
+msgstr "본편"
 
 msgid "Same characters"
-msgstr "같은 캐릭터"
+msgstr "같은 등장인물"
 
 msgid "Source"
-msgstr "출처"
+msgstr "원작"
 
 msgid "Related"
 msgstr "관련"
@@ -247,28 +247,28 @@ msgid "Summary"
 msgstr "요약"
 
 msgid "Compilation"
-msgstr "편집"
+msgstr "모음집"
 
 msgid "Contains"
-msgstr "포함"
+msgstr "수록작"
 
 msgid "Finished"
 msgstr "완독"
 
 msgid "Still coming out"
-msgstr "아직도 나오고 있어요"
+msgstr "연재 중"
 
 msgid "Not out yet"
-msgstr "아직 안 나왔어요"
+msgstr "미출간"
 
 msgid "Cancelled"
 msgstr "취소합니다"
 
 msgid "On hiatus"
-msgstr "휴식이 있어요"
+msgstr "휴재 중"
 
 msgid "Length"
-msgstr "길이"
+msgstr "분량"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -279,7 +279,7 @@ msgid_plural "%d chapters"
 msgstr[0] "%d장"
 
 msgid "By"
-msgstr "네, 안녕하세요"
+msgstr "지은이"
 
 msgid "Genres"
 msgstr "장르"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "목록에 추가하기"
 
 msgid "Read ch. %d"
-msgstr "읽기 ch. %d"
+msgstr "%d화 읽기"
 
 msgid "Download"
 msgstr "다운로드"
@@ -306,7 +306,7 @@ msgid "spoiler"
 msgstr "스포일러"
 
 msgid "Readers also like"
-msgstr "독자들도 좋아합니다"
+msgstr "독자들이 함께 좋아하는 작품"
 
 msgid "Find it on AniList"
 msgstr "AniList에서 찾아보세요"
@@ -324,7 +324,7 @@ msgid "read to volume %d"
 msgstr "볼륨 %d로 읽음"
 
 msgid "started"
-msgstr "시작"
+msgstr "시작함"
 
 msgid "not read yet"
 msgstr "아직 읽지 않았습니다"
@@ -373,9 +373,15 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
+"AniList의 응답: %s\n"
+"\n"
+"토큰 전체를 복사하세요. 길이는 천 자 정도입니다."
 
 msgid "Signed in as %s"
 msgstr "%s로 로그인했습니다"
+
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s이(가) 복사되었습니다. KDE Connect를 쓰면 휴대폰이나 컴퓨터에도 전달됩니다."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "AniList에 로그인하는 것은 전화기나 컴퓨터에서 이루어지며, 리더기에 들어오는 것은 해당 토큰뿐입니다."
@@ -384,13 +390,13 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  한번: anilist.co/settings/developer를 열고 새 클라이언트를 만듭니다. 리디렉션 주소로 https://anilist.co/api/v2/oauth/pin.을 입력하십시오. 짧은 ID 번호가 나타납니다."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  휴대전화나 컴퓨터에서 여세요:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3. 승인하고, 긴 토큰을 복사합니다. 여기로 가져오기: KDE Connect가 연결되어 있는 동안 복사하거나 (그리고 붙여넣기), 또는 텍스트 파일로 저장하고 FTP 또는 USB를 통해 문서에 넣으십시오."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr ""
+msgstr "토큰은 이 리더에만 보관되며 1년 동안 유효합니다."
 
 msgid "Account"
 msgstr "계정"
@@ -398,11 +404,32 @@ msgstr "계정"
 msgid "Looking at the public lists of %s"
 msgstr "%s 의 공개 리스트를 보고 있습니다"
 
+msgid "The sign-in address"
+msgstr "로그인 주소"
+
 msgid "Type the client ID"
 msgstr "클라이언트 ID를 입력합니다"
 
 msgid "Client ID"
 msgstr "클라이언트 ID"
+
+msgid "Copy the sign-in address"
+msgstr "로그인 주소 복사"
+
+msgid "The client ID comes first"
+msgstr "클라이언트 ID가 먼저 필요합니다"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "로그인 주소에는 클라이언트 ID가 들어갑니다. AniList 개발자 페이지에서 클라이언트를 만든 다음 ID를 여기에 입력하세요."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Copy that page's address"
+msgstr "그 페이지 주소 복사"
+
+msgid "The address"
+msgstr "주소"
 
 msgid "Paste the token"
 msgstr "토큰을 붙여넣으세요"
@@ -447,7 +474,7 @@ msgid "Romaji"
 msgstr "로마자"
 
 msgid "Native"
-msgstr "네이티브"
+msgstr "원어"
 
 msgid "not signed in"
 msgstr "로그인되지 않았습니다"
@@ -489,13 +516,13 @@ msgid "Settings"
 msgstr "설정"
 
 msgid "Trending now"
-msgstr "지금 트렌드입니다"
+msgstr "지금 인기"
 
 msgid "Most popular"
 msgstr "가장 인기가 많습니다"
 
 msgid "Top rated"
-msgstr "최고 등급"
+msgstr "최고 평점"
 
 msgid "New this year"
 msgstr "올해는 새로운 것이 있습니다"
@@ -535,7 +562,7 @@ msgid "%s on AniList"
 msgstr "AniList에 %s가 있습니다"
 
 msgid "Loaded"
-msgstr "채워졌어요"
+msgstr "불러옴"
 
 msgid "This list is empty."
 msgstr "이 목록은 비어 있습니다."
@@ -550,4 +577,4 @@ msgid "synced %s"
 msgstr "%s 동기화됨"
 
 msgid "only looking"
-msgstr "보고만 있어요"
+msgstr "보기 전용"

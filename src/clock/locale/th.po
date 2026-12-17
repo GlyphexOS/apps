@@ -106,7 +106,7 @@ msgid "Every day"
 msgstr "ทุกวัน"
 
 msgid "Weekdays"
-msgstr "วันจันทร์-ศุกร์ ทุกวัน"
+msgstr "วันธรรมดา"
 
 msgid "Weekends"
 msgstr "สุดสัปดาห์ ช่วงวันหยุดยาว"
@@ -115,7 +115,7 @@ msgid "Clock"
 msgstr "นาฬิกา"
 
 msgid "Alarms"
-msgstr "สัญญาณเตือนภัย"
+msgstr "นาฬิกาปลุก"
 
 msgid "Timer"
 msgstr "ตัวจับเวลา"
@@ -132,8 +132,8 @@ msgstr "นาฬิกายังไม่ถูกตั้งไว้ ย�
 msgid "It is set the next time Wi-Fi connects."
 msgstr "มันจะถูกตั้งค่าในครั้งต่อไปที่เชื่อมต่อ Wi-Fi เข้ากับเครือข่าย"
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "ปลุกครั้งถัดไป %s · ในอีก %s"
 
 msgid "No alarm set"
 msgstr "ไม่มีสัญญาณเตือนภัยตั้งไว้"
@@ -157,7 +157,7 @@ msgid "Today"
 msgstr "วันนี้"
 
 msgid "same time"
-msgstr "ในเวลาเดียวกัน"
+msgstr "เวลาเดียวกัน"
 
 msgid "Add a city"
 msgstr "เพิ่มเมือง"
@@ -169,7 +169,7 @@ msgid "World clock"
 msgstr "นาฬิกาโลก"
 
 msgid "Move up"
-msgstr "ขึ้นไปข้างบน เร็วเข้า"
+msgstr "เลื่อนขึ้น"
 
 msgid "Remove"
 msgstr "นำออก"
@@ -217,19 +217,19 @@ msgid "REPEAT"
 msgstr "อีกครั้งครับ ขอย้ำ"
 
 msgid "Label"
-msgstr "ฉลาก"
+msgstr "ชื่อ"
 
 msgid "Snooze"
-msgstr "นอนไม่หลับ"
+msgstr "เลื่อนปลุก"
 
 msgid "Flash the front light"
-msgstr "ไฟหน้ากระพริบ สว่างขึ้น"
+msgstr "กะพริบไฟหน้าจอ"
 
 msgid "Delete this alarm"
 msgstr "ลบการแจ้งเตือนนี้ ยกเลิกการแจ้งเตือนนี้"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "Delete this alarm?"
 msgstr "ลบการแจ้งเตือนนี้หรือไม่?"
@@ -241,16 +241,16 @@ msgid "%s is done"
 msgstr "%s เสร็จสมบูรณ์แล้ว ทำต่อไป"
 
 msgid "%s timer"
-msgstr "%s นาฬิกา"
+msgstr "ตัวจับเวลา %s"
 
 msgid "Paused"
 msgstr "หยุดชั่วคราว กำลังพัก"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "ดังเวลา %s · แม้ปิดแอปหรือเครื่องหลับอยู่"
 
 msgid "Resume"
-msgstr "กลับไปทำงานต่อเลย"
+msgstr "ทำต่อ"
 
 msgid "Pause"
 msgstr "หยุดชั่วคราว"
@@ -265,7 +265,7 @@ msgid "−1 min"
 msgstr "-1 นาที"
 
 msgid "QUICK"
-msgstr "เร็วเข้า"
+msgstr "ด่วน"
 
 msgid "Name: %s"
 msgstr "ชื่อ: %s"
@@ -292,7 +292,7 @@ msgid "Continue"
 msgstr "ดำเนินการต่อ"
 
 msgid "Lap"
-msgstr "เล่ม"
+msgstr "รอบ"
 
 msgid "Reset"
 msgstr "รีเซ็ต"
@@ -301,7 +301,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "รอบจะปรากฏที่นี่. นาฬิกาจับเวลาจะทำงานต่อไปเมื่อคุณปิดแอปหรือเครื่องอ่านวางอยู่ในสภาพพัก"
 
 msgid "LAP"
-msgstr "แล็ปท็อป"
+msgstr "รอบ"
 
 msgid "LAP TIME"
 msgstr "รอบเวลา"
@@ -322,13 +322,13 @@ msgid "Lectern did not accept this setting"
 msgstr "เลคเตอร์นไม่ได้ยอมรับการตั้งค่านี้ ดังนั้น โปรดใช้ตัวเลือกอื่นแทน"
 
 msgid "time was up"
-msgstr "เวลาหมดลงแล้ว หมดเวลาแล้ว"
+msgstr "หมดเวลา"
 
 msgid "the reader slept"
-msgstr "ผู้อ่านหลับไปแล้ว คนอ่านก็นอนไม่หลับ"
+msgstr "เครื่องเข้าสู่การพัก"
 
 msgid "book closed"
-msgstr "หนังสือปิดแล้วครับ"
+msgstr "ปิดหนังสือแล้ว"
 
 msgid "Sleepy cat"
 msgstr "แมวหลับๆ นอนไม่หลับ"
@@ -343,13 +343,13 @@ msgid "Bookworm"
 msgstr "หนอนหนังสือ"
 
 msgid "Sunny day"
-msgstr ""
+msgstr "วันฟ้าใส"
 
 msgid "Plain clock"
 msgstr "นาฬิกาธรรมดาๆ นั่นแหละ"
 
 msgid "Lectern's reading timer"
-msgstr "นาฬิกาอ่านหนังสือบนโต๊ะเรียน"
+msgstr "ตัวจับเวลาอ่านของ Lectern"
 
 msgid "timer this week"
 msgstr "นาฬิกาเวลาในสัปดาห์นี้"
@@ -361,7 +361,7 @@ msgid "read with a timer"
 msgstr "อ่านด้วยไทม์แมชชีน"
 
 msgid "average sitting"
-msgstr "การนั่งโดยเฉลี่ย"
+msgstr "เฉลี่ยต่อครั้ง"
 
 msgid "read until the end"
 msgstr "อ่านจนจบนะคะ"
@@ -394,7 +394,7 @@ msgid "Off"
 msgstr "ปิด"
 
 msgid "HISTORY"
-msgstr "ประวัติศาสตร์"
+msgstr "ประวัติ"
 
 msgid "Clear"
 msgstr "ล้าง"
@@ -413,7 +413,7 @@ msgid_plural "%s pages"
 msgstr[0] "%s หน้า"
 
 msgid "‹  %d / %d  ›   (swipe)"
-msgstr ""
+msgstr "‹  %d / %d  ›   (ปัด)"
 
 msgid "Clear the timer history?"
 msgstr "ลบประวัติการทำงานของนาฬิกาหรือไม่?"

@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "放松"
+msgstr "舒适"
 
 msgid "Normal"
 msgstr "普通"
 
 msgid "Fast"
-msgstr "快，快，快"
+msgstr "快"
 
 msgid "Score %s"
 msgstr "分数 %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "最佳 %s"
 
 msgid ", walls"
-msgstr ", 墙壁"
+msgstr "，有墙"
 
 msgid ", wraps around"
-msgstr ", 包裹在周围"
+msgstr "，无墙"
 
 msgid "Game over · tap to play again"
 msgstr "游戏结束 ·点击重新开始"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · 墙壁"
 
 msgid " · wraps around"
-msgstr " · 包裹在周围"
+msgstr " · 无墙"
 
 msgid "Walls: on"
-msgstr "墙壁:开启"
+msgstr "墙：开"
 
 msgid "Walls: off (wraps around)"
 msgstr "墙壁:关闭(包裹周围 )"

@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "Chuyên gia"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "Nghĩ tối đa mười hai giây mỗi nước"
 
 msgid "A draw"
 msgstr "Hòa"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Điểm số khu vực: đá sống và những nơi xung quanh chúng. Các ô vuông nhỏ trên bảng chỉ ra ai sẽ nhận được gì; các viên đá có ô vuông màu khác được coi là đã chết."
 
 msgid "The computer passes"
-msgstr "Máy tính đã qua"
+msgstr "Máy bỏ lượt"
 
 msgid "The computer gives up."
 msgstr "Máy tính bỏ cuộc."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Nhấn lại để chơi ở đó"
 
 msgid "Black to play"
-msgstr "Đen đi"
+msgstr "Đến lượt đen"
 
 msgid "White to play"
-msgstr "Trắng đi"
+msgstr "Đến lượt trắng"
 
 msgid "Your turn"
 msgstr "Lượt của bạn"
 
 msgid "took %d"
-msgstr "mất %d"
+msgstr "bắt %d quân"
 
 msgid "komi %s"
-msgstr "đến %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: chơi ở chỗ khác trước"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d viên đá cho Đen"
 
 msgid "Board"
-msgstr "Bảng"
+msgstr "Bàn cờ"
 
 msgid "A quarter of an hour"
-msgstr ""
+msgstr "Mười lăm phút"
 
 msgid "Play against"
-msgstr "Đánh đối thủ"
+msgstr "Đối thủ"
 
 msgid "The computer"
 msgstr "Máy tính"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "Một người bạn, trên máy đọc sách này"
 
 msgid "Strength"
-msgstr "Sức mạnh"
+msgstr "Độ mạnh"
 
 msgid "You are"
-msgstr "Anh là người đó"
+msgstr "Bạn chơi"
 
 msgid "Black (begins)"
-msgstr "Đen (bắt đầu)"
+msgstr "Đen (đi trước)"
 
 msgid "White"
 msgstr "Trắng"
 
 msgid "Handicap"
-msgstr "Khó khăn"
+msgstr "Chấp quân"
 
 msgid "Komi"
 msgstr "Komi"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Trắng được điểm khi chơi ở vị trí thứ hai"
 
 msgid "Pass"
-msgstr "Đi"
+msgstr "Bỏ lượt"
 
 msgid "Pass?"
-msgstr "- Đi?"
+msgstr "Bỏ lượt?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Khi cả hai người đều đi qua một sau lưng nhau, trò chơi kết thúc và được tính."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Không còn gì để kiếm được: pass."
 
 msgid "Count"
-msgstr "Bá tước"
+msgstr "Đếm điểm"
 
 msgid "Even"
-msgstr "Chẵn"
+msgstr "Ngang nhau"
 
 msgid "Black leads by %s"
 msgstr "Đen dẫn trước %s"

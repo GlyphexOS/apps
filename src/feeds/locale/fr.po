@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "Copié"
 
 msgid "Starred"
-msgstr "Avec des étoiles"
+msgstr "Étoilé"
 
 msgid "Star"
 msgstr "Étoile"
 
 msgid "Kept under Starred"
-msgstr "Kend under Starred"
+msgstr "Gardé dans les favoris"
 
 msgid "No longer starred"
-msgstr "Plus en vedette"
+msgstr "Retiré des favoris"
 
 msgid "Full text"
 msgstr "Texte intégral"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "Marquer comme lu"
 
 msgid "Nothing unread."
-msgstr "Rien de non lu."
+msgstr "Rien à lire."
 
 msgid "Nothing here yet."
 msgstr "Rien ici pour le moment."
@@ -152,11 +152,11 @@ msgstr "Appuyez pour l'activer ou l'éteindre"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d alimentation"
+msgstr[0] "%d flux"
 msgstr[1] "%d flux"
 
 msgid "%d on"
-msgstr "%d sur"
+msgstr "%d activés"
 
 msgid "Another feed…"
 msgstr "Un autre flux…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "La recherche d'actualités en arrière-plan est désormais activée."
 
 msgid "Show what the feed sends"
-msgstr "Affiche ce que le flux envoie"
+msgstr "Montrer ce qu'envoie le flux"
 
 msgid "Always load the whole article"
 msgstr "Toujours charger l'article entier"
@@ -243,7 +243,7 @@ msgid "As an OPML file in Documents"
 msgstr "En tant que fichier OPML dans Documents"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Enregistré sous le nom Documents/Feeds"
+msgstr "Enregistré sous Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
 msgstr "Supprimer les images chargées"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Pas encore chargé"
 
 msgid "Last look: %s"
-msgstr "Dernier look: %s"
+msgstr "Dernière vérification : %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

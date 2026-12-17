@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Mecca"
 
 msgid "Madina"
-msgstr ""
+msgstr "Medina"
 
 msgid "Fajr"
-msgstr "Lửa"
+msgstr "Fajr"
 
 msgid "Sunrise"
 msgstr "Mặt trời mọc"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "Asr"
 
 msgid "Maghrib"
-msgstr "Maghreb"
+msgstr "Maghrib"
 
 msgid "Isha"
 msgstr "Tôi đã làm"
 
 msgid "Prayer time"
-msgstr "Thời gian cầu nguyện"
+msgstr "Giờ cầu nguyện"
 
 msgid "Where are you?"
-msgstr "Anh đang ở đâu?"
+msgstr "Bạn đang ở đâu?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "Các thành phố trong múi giờ của bạn; nó sẽ ở lại trên máy đọc này"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Phương pháp"
 
 msgid "Fajr %s°"
-msgstr "Lửa %s°"
+msgstr "Fajr %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Isha %d min sau Maghrib"
 
 msgid "Isha %s°"
-msgstr "Tôi là %s°"
+msgstr "Isha %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Cách thức thực hiện Fajr và Isha"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Shafi, Maliki, Hanbali, và các học thuyết khác"
 
 msgid "Adjust by minutes"
-msgstr "Điều chỉnh từng phút"
+msgstr "Chỉnh theo phút"
 
 msgid "To match your mosque"
 msgstr "Để phù hợp với nhà thờ Hồi giáo của anh"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "Điều chỉnh"
 
 msgid "The month began"
-msgstr "Tháng bắt đầu"
+msgstr "Tháng đã bắt đầu"
 
 msgid "2 days later"
 msgstr "2 ngày sau"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 ngày sau"
 
 msgid "As calculated"
-msgstr "Như đã tính toán"
+msgstr "Theo tính toán"
 
 msgid "1 day earlier"
 msgstr "1 ngày trước"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "Một lần"
 
 msgid "Morning adhkar"
-msgstr "Chào buổi sáng adhkar"
+msgstr "Adhkar buổi sáng"
 
 msgid "Evening adhkar"
-msgstr "Đêm adhkar"
+msgstr "Adhkar buổi tối"
 
 msgid "Duas of the Quran"
 msgstr "Duas của Koran"
@@ -256,7 +256,7 @@ msgid "6 months"
 msgstr "6 tháng"
 
 msgid "a year"
-msgstr ""
+msgstr "một năm"
 
 msgid "Day %d of %d"
 msgstr "Ngày %d trong %d"
@@ -304,7 +304,7 @@ msgid "They are loaded again when you open them"
 msgstr "Chúng sẽ được tải lại khi bạn mở"
 
 msgid "Delete them?"
-msgstr "Xóa chúng đi?"
+msgstr "Xóa chúng?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "Dịch thuật, kiểm tra và ghi chú vẫn còn."
@@ -346,7 +346,7 @@ msgid "VERSE OF THE DAY"
 msgstr "THÁNH VỊNH NGÀY HÔM NAY"
 
 msgid "Surahs"
-msgstr "Surahs"
+msgstr "Các surah"
 
 msgid "Plan"
 msgstr "Kế hoạch"
@@ -355,7 +355,7 @@ msgid "Bookmarks"
 msgstr "Dấu trang"
 
 msgid "Duas"
-msgstr "Hai, ba"
+msgstr "Cầu nguyện (dua)"
 
 msgid "Adhkar"
 msgstr "Adhkar"
@@ -367,7 +367,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "Được tiết lộ trong %s  ·  %d câu"
 
 msgid "prostration"
-msgstr "tự mãn"
+msgstr "phủ phục"
 
 msgid "Explained together with verse %d"
 msgstr "Giải thích cùng với đoạn %d"
@@ -402,11 +402,18 @@ msgstr "Đăng ghi chú"
 msgid "Every translation"
 msgstr "Mỗi bản dịch"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d bản dịch"
+
 msgid "academic, by a non-Muslim"
 msgstr "học thuật, bởi một người không phải Hồi giáo"
 
 msgid "get"
-msgstr "get"
+msgstr "tải"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Đầu tiên"
 
 msgid "Loading %s…"
 msgstr "Đang tải %s…"
@@ -417,17 +424,29 @@ msgstr "%s đã sẵn sàng"
 msgid "Remove %s"
 msgstr "Xoá %s"
 
-msgid "Another language…"
-msgstr "Một ngôn ngữ khác…"
+msgid "On this reader"
+msgstr "Trên cái đọc sách này"
 
-msgid "Get a translation…"
-msgstr "Lấy bản dịch…"
+msgid "Transliteration"
+msgstr "Phiên âm"
 
-msgid "290 translations in 97 languages"
-msgstr "290 bản dịch trong 97 ngôn ngữ"
+msgid "To download: %s"
+msgstr "Để tải xuống: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Tiếng Ả Rập bằng chữ Latinh, để đọc theo"
+
+msgid "Arabic only"
+msgstr "Chỉ tiếng Ả Rập"
+
+msgid "Which translation?"
+msgstr "Bản dịch nào?"
 
 msgid "Translations"
 msgstr "Dịch thuật"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Hiển thị dưới mỗi câu và ở lại trên máy đọc"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Tối đa ba dòng dưới mỗi câu; nhấn một để loại bỏ nó"
@@ -453,15 +472,6 @@ msgstr "Dịch thuật và phiên âm"
 msgid "none"
 msgstr "không có"
 
-msgid "Choose a translation?"
-msgstr "Bạn có muốn chọn một bản dịch không?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Văn bản tiếng Ả Rập nằm trên máy đọc. Các bản dịch trong 97 ngôn ngữ có thể được tải lên qua Wi-Fi và ở lại đây."
-
-msgid "Choose"
-msgstr "Chọn"
-
 msgid "This is the beginning"
 msgstr "Đây là sự khởi đầu"
 
@@ -475,23 +485,23 @@ msgid "Show all"
 msgstr "Hiện tất cả"
 
 msgid "Memorise"
-msgstr "Nhớ"
+msgstr "Học thuộc"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Hãy đọc, sau đó nhấn vào một câu để kiểm tra nó."
 
 msgid "Marked"
-msgstr "Được rồi"
+msgstr "Đã đánh dấu"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Đánh dấu"
 
 msgid "%d verse"
 msgid_plural "%d verses"
 msgstr[0] "%d câu"
 
 msgid "Juz %d"
-msgstr "Đã %d"
+msgstr "Juz %d"
 
 msgid "Page %d"
 msgstr "Trang %d"
@@ -512,7 +522,7 @@ msgid "There are 604 pages."
 msgstr "Có 604 trang."
 
 msgid "No longer memorised"
-msgstr "Không còn được ghi nhớ"
+msgstr "Không còn thuộc lòng"
 
 msgid "I know it by heart"
 msgstr "Tôi nhớ nó từ trong lòng"

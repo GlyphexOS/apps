@@ -21,22 +21,22 @@ msgid "Plan to read"
 msgstr "خطة للقراءة"
 
 msgid "Completed"
-msgstr "أُنجز"
+msgstr "مكتمل"
 
 msgid "Paused"
 msgstr "توقفت"
 
 msgid "Dropped"
-msgstr "أسقطت"
+msgstr "متروك"
 
 msgid "Rereading"
-msgstr "أعيد القراءة"
+msgstr "إعادة قراءة"
 
 msgid "Not signed in"
 msgstr "لم يسجل الدخول"
 
 msgid "no connection"
-msgstr "لا اتصال"
+msgstr "لا يوجد اتصال"
 
 msgid "Not synced: %s"
 msgstr "غير متزامن: %s"
@@ -51,7 +51,7 @@ msgstr[4] "أرسل %d تغييرا"
 msgstr[5] "أرسلت %d تغيير"
 
 msgid "chapter %d"
-msgstr ""
+msgstr "الفصل %d"
 
 msgid "volume %d"
 msgstr "المجلد %d"
@@ -63,13 +63,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "لم يتم العثور على %s في AniList: اختره تحت سلسلةك"
 
 msgid "Action"
-msgstr ""
+msgstr "أكشن"
 
 msgid "Adventure"
 msgstr "المغامرة"
 
 msgid "Comedy"
-msgstr ""
+msgstr "كوميديا"
 
 msgid "Drama"
 msgstr "الدراما"
@@ -78,40 +78,40 @@ msgid "Fantasy"
 msgstr "الخيال"
 
 msgid "Horror"
-msgstr ""
+msgstr "رعب"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "موسيقى"
 
 msgid "Mystery"
-msgstr "الغموض"
+msgstr "غموض"
 
 msgid "Psychological"
-msgstr ""
+msgstr "نفسي"
 
 msgid "Romance"
-msgstr ""
+msgstr "رومانسية"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "خيال علمي"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "من الحياة اليومية"
 
 msgid "Sports"
-msgstr ""
+msgstr "رياضة"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "خوارق"
 
 msgid "Thriller"
-msgstr ""
+msgstr "إثارة"
 
 msgid "Syncing…"
 msgstr "تزامن…"
@@ -126,7 +126,7 @@ msgid "Novel"
 msgstr "رواية"
 
 msgid "One-shot"
-msgstr "طلقة واحدة"
+msgstr "قصة واحدة"
 
 msgid "Manhwa"
 msgstr "مانهوا"
@@ -159,7 +159,7 @@ msgid "OK"
 msgstr "حسنا"
 
 msgid "Saving…"
-msgstr "إنقاذ…"
+msgstr "جارٍ الحفظ…"
 
 msgid "Saved"
 msgstr "تم الحفظ"
@@ -171,7 +171,7 @@ msgid "Save"
 msgstr "حفظ"
 
 msgid "A number, please"
-msgstr ""
+msgstr "أدخل رقمًا من فضلك"
 
 msgid "Status"
 msgstr "الحالة"
@@ -180,19 +180,19 @@ msgid "not in your lists"
 msgstr "ليس في قوائمكم"
 
 msgid "Chapters read"
-msgstr "الفصول"
+msgstr "الفصول المقروءة"
 
 msgid "Volumes read"
-msgstr "المجلدات قراءة"
+msgstr "المجلدات المقروءة"
 
 msgid "Score"
-msgstr "النتيجة"
+msgstr "التقييم"
 
 msgid "No score"
 msgstr "لا رصيد"
 
 msgid "Times reread"
-msgstr "إعادة قراءة صحيفة تايمز"
+msgstr "مرات إعادة القراءة"
 
 msgid "Notes"
 msgstr "الملاحظات"
@@ -216,34 +216,34 @@ msgid "Remove"
 msgstr "إزالة"
 
 msgid "Removed"
-msgstr "أزيلت"
+msgstr "أُزيل"
 
 msgid "Adaptation"
-msgstr "التكيف"
+msgstr "اقتباس"
 
 msgid "Prequel"
-msgstr "الجزء الأول"
+msgstr "الجزء السابق"
 
 msgid "Sequel"
-msgstr "استمرارية"
+msgstr "تتمة"
 
 msgid "Side story"
 msgstr "قصة جانبية"
 
 msgid "Spin-off"
-msgstr "صناعة فرعية - مشروع فرعي"
+msgstr "عمل متفرع"
 
 msgid "Alternative"
-msgstr "البديل"
+msgstr "نسخة بديلة"
 
 msgid "Main story"
 msgstr "القصة الرئيسية"
 
 msgid "Same characters"
-msgstr "نفس الشخصيات"
+msgstr "الشخصيات نفسها"
 
 msgid "Source"
-msgstr "المصدر"
+msgstr "العمل الأصلي"
 
 msgid "Related"
 msgstr "ذات صلة"
@@ -252,7 +252,7 @@ msgid "Summary"
 msgstr "موجز"
 
 msgid "Compilation"
-msgstr "تجميع"
+msgstr "مجموعة مجمّعة"
 
 msgid "Contains"
 msgstr "يحتوي على"
@@ -261,7 +261,7 @@ msgid "Finished"
 msgstr "مكتمل"
 
 msgid "Still coming out"
-msgstr "لا يزال في طريقه للخروج"
+msgstr "ما زال يصدر"
 
 msgid "Not out yet"
 msgstr "لم يصدر بعد"
@@ -270,7 +270,7 @@ msgid "Cancelled"
 msgstr "ألغي"
 
 msgid "On hiatus"
-msgstr "هناك توقف"
+msgstr "متوقف مؤقتًا"
 
 msgid "Length"
 msgstr "الطول"
@@ -294,7 +294,7 @@ msgstr[4] "%d فصلاً"
 msgstr[5] "%d فصل"
 
 msgid "By"
-msgstr "ب"
+msgstr "تأليف"
 
 msgid "Genres"
 msgstr "الأنواع"
@@ -309,7 +309,7 @@ msgid "Add to a list"
 msgstr "أضف إلى القائمة"
 
 msgid "Read ch. %d"
-msgstr "اقرأ الفصل. %d"
+msgstr "قراءة الفصل %d"
 
 msgid "Download"
 msgstr "تنزيل"
@@ -318,10 +318,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "قم بتثبيت مانغا تنزيلات من متجر التطبيقات لتحميل الفصول على قارئ."
 
 msgid "spoiler"
-msgstr "تشويه للواقع"
+msgstr "حرق للأحداث"
 
 msgid "Readers also like"
-msgstr "كما يعجب القراء أيضاً"
+msgstr "يعجب القراء أيضًا"
 
 msgid "Find it on AniList"
 msgstr "ابحث عنها على AniList"
@@ -339,7 +339,7 @@ msgid "read to volume %d"
 msgstr "قراءة إلى المجلد %d"
 
 msgid "started"
-msgstr "بدأت"
+msgstr "بدأ"
 
 msgid "not read yet"
 msgstr "لم أقرأ بعد"
@@ -395,6 +395,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "تم التسجيل باسم %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "تم نسخ %s. ومع KDE Connect ستجده على هاتفك أو حاسوبك أيضًا."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "يحدث التسجيل في AniList على هاتف أو حاسوب؛ لا تظهر على القارئ إلا الرموز التي تعطيها لك."
 
@@ -402,7 +405,7 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1 - مرة واحدة: افتح anilist.co/settings/developer واختر عميل جديد. أي اسم؛ كعنوان إعادة توجيه، اكتب https://anilist.co/api/v2/oauth/pin. يظهر هوية، رقم قصير: أكتبه أدناه."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2 - في الهاتف أو الحاسوب:"
+msgstr "2.  افتح على الهاتف أو الحاسوب:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3- الموافقة على الرموز الطويلة ونسخها. أحضره هنا: نسخه بينما KDE Connect مرتبط (ثم لصقه)، أو حفظه كملف نصي ووضعه في المستندات باستخدام FTP أو USB."
@@ -416,11 +419,32 @@ msgstr "الحساب"
 msgid "Looking at the public lists of %s"
 msgstr "ننظر في القوائم العامة لـ %s"
 
+msgid "The sign-in address"
+msgstr "عنوان تسجيل الدخول"
+
 msgid "Type the client ID"
 msgstr "أدخل رقم هوية العميل"
 
 msgid "Client ID"
 msgstr "هوية العميل"
+
+msgid "Copy the sign-in address"
+msgstr "نسخ عنوان تسجيل الدخول"
+
+msgid "The client ID comes first"
+msgstr "معرّف العميل أولًا"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "يحتوي عنوان تسجيل الدخول على معرّف العميل الخاص بك. أنشئ العميل في صفحة المطورين على AniList ثم اكتب معرّفه هنا."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Copy that page's address"
+msgstr "نسخ عنوان تلك الصفحة"
+
+msgid "The address"
+msgstr "العنوان"
 
 msgid "Paste the token"
 msgstr "ضع الرموز"
@@ -465,7 +489,7 @@ msgid "Romaji"
 msgstr "روماجي"
 
 msgid "Native"
-msgstr "أصل"
+msgstr "اللغة الأصلية"
 
 msgid "not signed in"
 msgstr "لم تدخل"
@@ -507,13 +531,13 @@ msgid "Settings"
 msgstr "الإعدادات"
 
 msgid "Trending now"
-msgstr "اتجاهات الآن"
+msgstr "الرائج الآن"
 
 msgid "Most popular"
 msgstr "أكثرها شعبية"
 
 msgid "Top rated"
-msgstr "أعلى تصنيف"
+msgstr "الأعلى تقييمًا"
 
 msgid "New this year"
 msgstr "جديد هذا العام"
@@ -534,7 +558,7 @@ msgid "By genre…"
 msgstr "حسب النوع…"
 
 msgid "Discover"
-msgstr "اكتشف"
+msgstr "استكشاف"
 
 msgid "Search manga"
 msgstr "البحث عن مانغا"
@@ -558,7 +582,7 @@ msgid "%s on AniList"
 msgstr "%s على AniList"
 
 msgid "Loaded"
-msgstr "محمّلة"
+msgstr "تم التحميل"
 
 msgid "This list is empty."
 msgstr "هذه القائمة فارغة."
@@ -573,4 +597,4 @@ msgid "synced %s"
 msgstr "تمت مزامنة %s"
 
 msgid "only looking"
-msgstr "فقط أنظر"
+msgstr "للعرض فقط"

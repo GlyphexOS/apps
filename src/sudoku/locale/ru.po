@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Лёгкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Средний"
 
 msgid "Hard"
-msgstr "Сложный"
+msgstr "Сложно"
 
 msgid "Expert"
 msgstr "Эксперт"
@@ -29,8 +29,8 @@ msgstr "  ·  лучший %s"
 msgid "Solved!"
 msgstr "Решено!"
 
-msgid "Time %s%s%s"
-msgstr ""
+msgid "Time %s"
+msgstr "Время %s"
 
 msgid " with %s hints"
 msgstr " с %s подсказками"
@@ -43,16 +43,16 @@ msgstr ""
 "Новое лучшее время."
 
 msgid "Look"
-msgstr "Послушай"
+msgstr "Посмотреть"
 
 msgid "New puzzle"
 msgstr "Новая головоломка"
 
 msgid "Notes: on"
-msgstr "Примечания: он"
+msgstr "Заметки: вкл."
 
 msgid "Notes: off"
-msgstr "Примечания: оф"
+msgstr "Заметки: выкл."
 
 msgid "Erase"
 msgstr "Стереть"
@@ -76,10 +76,10 @@ msgid "Mistakes: hidden"
 msgstr "Ошибки: скрытые"
 
 msgid "Tap to change"
-msgstr "Нажмите"
+msgstr "Нажмите, чтобы изменить"
 
 msgid "Check the board"
-msgstr "Проверьте доску"
+msgstr "Проверить поле"
 
 msgid "No mistakes so far"
 msgstr "Пока не было ошибок"

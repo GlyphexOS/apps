@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "Zatím zde nic není."
 
 msgid "New tab"
-msgstr "Nová záložka"
+msgstr "Nová karta"
 
 msgid "Tabs (%s)"
 msgstr "Karty (%s)"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Ukončete zobrazení pro čtení"
 
 msgid "Reader view"
-msgstr "Zobrazení pro čtení"
+msgstr "Režim čtení"
 
 msgid "Full page (styles, pictures)"
 msgstr "Celá stránka (styly, obrázky)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Uloží se do %s."
 
 msgid ""
 "\n"
@@ -265,7 +269,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Záložky (podržením odstraníte)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Zatím žádné záložky. Otevřete menu na stránce a zvolte „Přidat tuto stránku do záložek“”."
+msgstr "Zatím žádné záložky. Otevřete menu na stránce a zvolte „Přidat tuto stránku do záložek“."
 
 msgid "Clear"
 msgstr "Vymazat"
@@ -313,10 +317,10 @@ msgid "Word or phrase"
 msgstr "Slovo nebo fráze"
 
 msgid "Find"
-msgstr "Najít"
+msgstr "Hledat"
 
 msgid "Found “%s”. Use Find again for the next one."
-msgstr "Nalezeno „%s“”. Pro další položku použijte znovu tlačítko Najít."
+msgstr "Nalezeno „%s“. Pro další položku použijte znovu tlačítko Najít."
 
 msgid "“%s” is not on this page"
 msgstr "„%s“ není na této stránce"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Vypnuto"
 
 msgid "The site's"
-msgstr "Na webu"
+msgstr "Podle stránky"
 
 msgid "Always sans-serif"
 msgstr "Vždy sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Písmo"
 
 msgid "Identify as"
-msgstr "Identifikovat jako"
+msgstr "Vydávat se za"
 
 msgid "Clear cookies"
 msgstr "Vymazat soubory cookie"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s uloženo · odhlásí vás z webů"
 
 msgid "Clear cookies?"
-msgstr "Vymazat soubory cookie?"
+msgstr "Vymazat cookies?"
 
 msgid "You will be logged out of every site."
 msgstr "Budete odhlášeni ze všech stránek."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Soubory cookie byly vymazány"
 
 msgid "Clear history"
-msgstr "Vyčistěte historii"
+msgstr "Vymazat historii"
 
 msgid "History cleared"
 msgstr "Historie vymazána"
@@ -538,7 +542,7 @@ msgstr[1] "%s reklamy blokovány"
 msgstr[2] "%s reklam blokováno"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sSoukromé"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -562,7 +566,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Plné desktopové stránky (malý text)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Čestný (GlyphexOS)"
+msgstr "Poctivě (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Říká, co to je; některé stránky posílají jednodušší stránky"

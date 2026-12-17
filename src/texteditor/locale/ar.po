@@ -14,8 +14,8 @@ msgstr "تم الحفظ"
 msgid "New text"
 msgstr "نص جديد"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "الأسطر %d–%d من %d"
 
 msgid " · CRLF"
 msgstr " · وزارة الصحة"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "يدرج سطر تحته"
 
 msgid "Duplicate line"
-msgstr "سطر مكررة"
+msgstr "تكرار السطر"
 
 msgid "Delete line"
 msgstr "يحذف السطر"
@@ -60,7 +60,7 @@ msgid "Continued from the top"
 msgstr "يستمر من القمة"
 
 msgid "“%s” not found"
-msgstr "لم يتم العثور على “%s"
+msgstr "لم يتم العثور على “%s”"
 
 msgid "Find"
 msgstr "بحث"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "هل تريد حفظ التغييرات في %s؟"
 
 msgid "Your changes are lost otherwise."
-msgstr "وإلا فإن تغييراتك ستفقد."
+msgstr "وإلا ستضيع تغييراتك."
 
 msgid "Don't save"
-msgstr "لا تدخروا"
+msgstr "عدم الحفظ"
 
 msgid "Cancel"
 msgstr "إلغاء"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "انتقال"
 
 msgid "Find next"
-msgstr "ابحث عن التالي"
+msgstr "البحث عن التالي"
 
 msgid "Don't wrap long lines"
 msgstr "لا تلتف حول خطوط طويلة"
 
 msgid "Wrap long lines"
-msgstr "لف الخطوط الطويلة حول بعضها البعض"
+msgstr "التفاف الأسطر الطويلة"
 
 msgid "Proportional font"
 msgstr "خط تناسبي"

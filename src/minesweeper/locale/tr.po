@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Beginner"
-msgstr "Acemi"
+msgstr "Başlangıç"
 
 msgid "Intermediate"
-msgstr "Orta düzeyde"
+msgstr "Orta"
 
 msgid "Expert"
 msgstr "Uzman"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Özel"
 
 msgid "Cleared!"
-msgstr "Temiz!"
+msgstr "Temizlendi!"
 
 msgid "Boom!"
-msgstr "Boom!"
+msgstr "Bum!"
 
-msgid "Time %s s%s"
-msgstr "Zaman %s s%s"
+msgid "Time %s s"
+msgstr "Zaman %s s"
 
 msgid " · a new best time"
 msgstr " · yeni en iyi zaman"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  en iyi %s s"
 
 msgid "Flag: on"
-msgstr "Bayrak: açar"
+msgstr "Bayrak: açık"
 
 msgid "Flag: off"
 msgstr "Bayrak: kapalı"
 
 msgid "Level"
-msgstr "Seviye"
+msgstr "Düzey"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s mayın%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s mayın"
 
 msgid " · best %s s"
 msgstr " · en iyi %s s"

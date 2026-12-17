@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Легкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Середній"
 
 msgid "Hard"
-msgstr "Складний"
+msgstr "Складно"
 
 msgid "Custom"
 msgstr "Власне"
@@ -23,17 +23,17 @@ msgstr "Двоє гравців"
 msgid "You (%s) vs computer · %s"
 msgstr "Ви (%s) проти комп'ютера · %s"
 
+msgid "Black"
+msgstr "Чорні"
+
+msgid "White"
+msgstr "Білі"
+
 msgid "Thinking…"
 msgstr "Думає…"
 
 msgid "%s to play"
-msgstr "%s для гри"
-
-msgid "Black"
-msgstr "Чорний"
-
-msgid "White"
-msgstr "Білий"
+msgstr "Ходять: %s"
 
 msgid "Your move"
 msgstr "Твій хід"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "Комп'ютер виграє"
 
 msgid "Look"
-msgstr "Дивіться"
+msgstr "Подивитися"
 
 msgid "New game"
 msgstr "Нова гра"
@@ -72,13 +72,13 @@ msgstr[1] "%s ходи"
 msgstr[2] "%s ходів"
 
 msgid "Thinking time"
-msgstr "Час подумати"
+msgstr "Час на хід"
 
 msgid "%s s at most"
 msgstr "%s с максимум"
 
 msgid "Moves considered"
-msgstr "Розглянуто ходи"
+msgstr "Розглянуті ходи"
 
 msgid "Randomness"
 msgstr "Випадковість"
@@ -105,7 +105,7 @@ msgid "Thinks a few seconds"
 msgstr "Задумується кілька секунд"
 
 msgid "Opponent"
-msgstr "Противник"
+msgstr "Суперник"
 
 msgid "The computer"
 msgstr "Комп'ютер"
@@ -117,7 +117,7 @@ msgid "Who starts"
 msgstr "Хто починає"
 
 msgid "You (black)"
-msgstr "Ти (чорний)"
+msgstr "Ви (чорні)"
 
 msgid "Random"
 msgstr "Випадково"

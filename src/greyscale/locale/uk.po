@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d з %d"
 
 msgid "One moment"
-msgstr "Зачекайте"
+msgstr "Хвилинку"
 
 msgid "Page or file %d of %d"
 msgstr "Сторінка або файл %d з %d"
@@ -36,37 +36,37 @@ msgid "%s grey now (%s)."
 msgstr "%s тепер сірий (%s)."
 
 msgid "file is"
-msgstr "файл is"
+msgstr "файл"
 
 msgid "files are"
-msgstr "файли are"
+msgstr "файли"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s тепер %s: на %s %% менше."
 
 msgid "%s grey already."
 msgstr "%s вже сірий."
 
 msgid "file was"
-msgstr "файл was"
+msgstr "файл"
 
 msgid "files were"
-msgstr "файли були"
+msgstr "файли"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s залишені як є (формат, який не можна записати або пошкоджений)."
 
 msgid "picture was"
-msgstr "фото було"
+msgstr "зображення"
 
 msgid "pictures were"
-msgstr "фотографії були"
+msgstr "зображення"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Зупинено: решта не змінилася."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… і ще %s"
 
 msgid "Nothing was changed."
 msgstr "Нічого не змінилося."
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "У бібліотеці ще немає файлів EPUB, CBZ або CBR. (Книги у форматах PDF і MOBI не можна змінювати)"
 
 msgid "Nothing matches."
-msgstr "Нічого не збігається."
+msgstr "Нічого не підходить."
 
 msgid "High"
-msgstr "Високий"
+msgstr "Висока"
 
 msgid "Largest files"
 msgstr "Найбільші файли"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Зробити його зображення сірими?"
 
 msgid "Grey already"
-msgstr "Уже сірий"
+msgstr "Уже сіре"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s не має кольору. Нічого не робити."

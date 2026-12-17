@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Personalizzato"
 
 msgid "Cleared!"
-msgstr "Libero!"
+msgstr "Campo libero!"
 
 msgid "Boom!"
-msgstr "Boom!"
+msgstr "Bum!"
 
-msgid "Time %s s%s"
-msgstr "Tempo %s s%s"
+msgid "Time %s s"
+msgstr "Tempo %s s"
 
 msgid " · a new best time"
 msgstr " · un nuovo miglior tempo"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  best %s s"
 
 msgid "Flag: on"
-msgstr "Bandiera: attivata"
+msgstr "Bandiera: sì"
 
 msgid "Flag: off"
-msgstr "Bandiera: off"
+msgstr "Bandiera: no"
 
 msgid "Level"
 msgstr "Livello"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s mine%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s mine"
 
 msgid " · best %s s"
 msgstr " · miglior %s s"

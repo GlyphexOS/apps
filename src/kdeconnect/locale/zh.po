@@ -14,8 +14,8 @@ msgstr "想要与此读卡器配对"
 msgid "Waiting: accept the request on the computer"
 msgstr "等待:在计算机上接受请求"
 
-msgid "Paired · connected%s"
-msgstr "配对 · 连接%s"
+msgid "Paired · connected"
+msgstr "配对 · 连接"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "已配对 · 现在无法接通(同一Wi-Fi？ KDE Connect 正在运行吗 ?"
@@ -41,14 +41,14 @@ msgstr "未知错误"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi关闭或未连接:计算机只能在Wi-Fi上找到读卡器。"
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "在 KDE Connect%2$s 中可视为“%1$s ”"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "在 KDE Connect 中显示为“%s”"
 
 msgid "Rename"
 msgstr "重命名"
 
 msgid "Search again"
-msgstr "请再次搜索"
+msgstr "再次搜索"
 
 msgid "Clipboard…"
 msgstr "剪贴板…"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "更多"
 
 msgid "Pair"
-msgstr "对"
+msgstr "配对"
 
 msgid "Files"
 msgstr "文件"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "来自 %s"
 
 msgid "to %s"
-msgstr "给 %s"
+msgstr "到 %s"
 
 msgid "failed: %s"
-msgstr "失败: %s"
+msgstr "失败：%s"
 
 msgid "Pair with %s?"
 msgstr "与 %s 配对？"
@@ -114,16 +114,16 @@ msgid "What you copied last on the reader"
 msgstr "您最后在读卡器上复制的内容"
 
 msgid "Sent"
-msgstr "发送"
+msgstr "已发送"
 
 msgid "Ping"
-msgstr "平，平"
+msgstr "发送提示"
 
 msgid "A notification on the computer"
 msgstr "计算机上的通知"
 
 msgid "Pinged"
-msgstr "被检测到"
+msgstr "已发送提示"
 
 msgid "Unpair"
 msgstr "取消配对"
@@ -132,7 +132,7 @@ msgid "Forget this computer"
 msgstr "忘掉这台电脑"
 
 msgid "Unpair %s?"
-msgstr "取消配对 %s？"
+msgstr "取消与 %s 的配对？"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "在您再次配对之前,它将无法发送任何信息。"
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "已复制"
 
 msgid "Paired"
-msgstr "配对"
+msgstr "已配对"
 
 msgid "Accept the request on the computer"
 msgstr "在计算机上接受请求"

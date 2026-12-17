@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Лёгкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Средний"
 
 msgid "Hard"
-msgstr "Сложный"
+msgstr "Сложно"
 
 msgid "Custom"
 msgstr "Своё"
@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s выигрывает матом"
 
 msgid "White"
-msgstr "Белый"
+msgstr "Белые"
 
 msgid "Black"
-msgstr "Чёрный"
+msgstr "Чёрные"
 
 msgid "Checkmate: you win!"
 msgstr "Мат: вы выиграли!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Мат: выигрывает компьютер"
 
 msgid "Draw: stalemate"
-msgstr "Ничья: тупик"
+msgstr "Ничья: пат"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Ничья: 50 ходов без захвата или пешки"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Думает…"
 
 msgid "%s to move%s"
-msgstr "%s ходить%s"
+msgstr "Ходят: %s%s"
 
 msgid " · check!"
-msgstr " · проверка!"
+msgstr " · шах!"
 
-msgid "Your move%s"
-msgstr "Ваш ход%s"
+msgid "Your move"
+msgstr "Твой ход"
 
 msgid " · you are in check!"
 msgstr " · Вы в шахе!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Ходов еще нет"
 
 msgid "Queen"
-msgstr "Королева"
+msgstr "Ферзь"
 
 msgid "Rook"
-msgstr "Башня"
+msgstr "Ладья"
 
 msgid "Bishop"
-msgstr "Епископ"
+msgstr "Слон"
 
 msgid "Knight"
-msgstr "Рыцарь"
+msgstr "Конь"
 
 msgid "Promote to"
-msgstr "Продвижение по службе"
+msgstr "Превратить в"
 
 msgid "Game over"
 msgstr "Игра закончена"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "движется вперед"
 
 msgid "%s plies"
-msgstr "%s слоев"
+msgstr "%s полуходов"
 
 msgid "Thinking time"
-msgstr "Время подумать"
+msgstr "Время на ход"
 
 msgid "the most it thinks per move"
 msgstr "наибольшее количество, которое он думает за ход"
@@ -138,7 +138,7 @@ msgid "accepts (%s)"
 msgstr "принимает (%s)"
 
 msgid "Piece activity"
-msgstr "Деятельность по кускам"
+msgstr "Активность фигур"
 
 msgid "how much it values active pieces"
 msgstr "насколько она ценит активные фигуры"
@@ -150,13 +150,13 @@ msgid "how much it shelters its king"
 msgstr "как сильно она укрывает своего царя"
 
 msgid "Pawn structure"
-msgstr "Структура пешек"
+msgstr "Пешечная структура"
 
 msgid "passed, isolated pawns"
-msgstr "прошедшие, изолированные пешки"
+msgstr "проходные и изолированные пешки"
 
 msgid "Positional weight"
-msgstr "Позиционный вес"
+msgstr "Вес позиции"
 
 msgid "position against material"
 msgstr "положение против материала"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Сбросить"
 
 msgid "Opening book"
-msgstr "Открывающая книга"
+msgstr "Дебютная книга"
 
 msgid "known first moves, for variety"
 msgstr "известные первые ходы, для разнообразия"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · два игрока"
 
 msgid "Resign"
-msgstr "Отставься"
+msgstr "Сдаться"
 
 msgid "You resigned"
-msgstr "Вы ушли в отставку"
+msgstr "Вы сдались"
 
 msgid "Hide coordinates"
 msgstr "Скрыть координаты"

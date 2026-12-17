@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "Ainda não há nada aqui."
 
 msgid "New tab"
-msgstr "Novo separador"
+msgstr "Nova aba"
 
 msgid "Tabs (%s)"
 msgstr "Abas (%s)"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Deixar a vista de leitor"
 
 msgid "Reader view"
-msgstr "Vista do leitor"
+msgstr "Modo de leitura"
 
 msgid "Full page (styles, pictures)"
 msgstr "Página inteira (estilos, imagens)"
@@ -120,7 +120,7 @@ msgstr ""
 "Verifique se o endereço digitado não contém erros de digitação."
 
 msgid "Stopped"
-msgstr "Parou"
+msgstr "Parado"
 
 msgid "Loading was stopped."
 msgstr "O carregamento foi interrompido."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"É salvo em %s."
 
 msgid ""
 "\n"
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Para trás e para frente"
 
 msgid "Smallest"
-msgstr "Menor"
+msgstr "O menor"
 
 msgid "Small"
 msgstr "Pequeno"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Palavra ou frase"
 
 msgid "Find"
-msgstr "Encontrar"
+msgstr "Procurar"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "“%s” encontrado. Use Localizar novamente para o próximo."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Desligado"
 
 msgid "The site's"
-msgstr "O site"
+msgstr "O do site"
 
 msgid "Always sans-serif"
 msgstr "Sempre sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Fonte"
 
 msgid "Identify as"
-msgstr "Identifique como"
+msgstr "Identificar-se como"
 
 msgid "Clear cookies"
 msgstr "Limpar cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s armazenado · faz o logout dos sites"
 
 msgid "Clear cookies?"
-msgstr "Limpar cookies?"
+msgstr "Limpar os cookies?"
 
 msgid "You will be logged out of every site."
 msgstr "Você será desconectado de todos os sites, incluindo o Google e o Facebook."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookies limpos"
 
 msgid "Clear history"
-msgstr "História clara"
+msgstr "Limpar histórico"
 
 msgid "History cleared"
 msgstr "Histórico limpo"
@@ -537,7 +541,7 @@ msgstr[0] "%s anúncio bloqueado"
 msgstr[1] "%s anúncios bloqueados"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivado"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Páginas completas para desktop (texto pequeno)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Sincero (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Diz o que é; alguns sites enviam páginas mais simples"

@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Μέκκα"
 
 msgid "Madina"
-msgstr ""
+msgstr "Μεδίνα"
 
 msgid "Fajr"
-msgstr "Πυρκαγιά"
+msgstr "Φατζρ"
 
 msgid "Sunrise"
 msgstr "Ανατολή ηλίου"
@@ -24,7 +24,7 @@ msgid "Asr"
 msgstr "Ασρ"
 
 msgid "Maghrib"
-msgstr "Μαγκρέμπ"
+msgstr "Μαγκρίμπ"
 
 msgid "Isha"
 msgstr "Ίσα"
@@ -33,7 +33,7 @@ msgid "Prayer time"
 msgstr "Ώρα προσευχής"
 
 msgid "Where are you?"
-msgstr "Πού είσαι;"
+msgstr "Πού βρίσκεστε;"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "Πόλεις στη ζώνη ώρας σας"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Μέθοδος"
 
 msgid "Fajr %s°"
-msgstr ""
+msgstr "Φατζρ %s°"
 
 msgid "Isha %d min after Maghrib"
-msgstr ""
+msgstr "Ίσα %d λεπτά μετά το Μαγκρίμπ"
 
 msgid "Isha %s°"
-msgstr ""
+msgstr "Ίσα %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Πώς δουλεύονται το Φατζρ και η Ίσα"
@@ -93,13 +93,13 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Σαφί, Μαλίκι, Χανμπάλι"
 
 msgid "Adjust by minutes"
-msgstr "Ρυθμίστε ανά λεπτά"
+msgstr "Προσαρμογή σε λεπτά"
 
 msgid "To match your mosque"
 msgstr "Για να ταιριάζει με το τζαμί σας"
 
 msgid "%+d minutes"
-msgstr ""
+msgstr "%+d λεπτά"
 
 msgid "Today"
 msgstr "Σήμερα"
@@ -123,16 +123,16 @@ msgid "W"
 msgstr "W"
 
 msgid "%d° from north"
-msgstr ""
+msgstr "%d° από τον βορρά"
 
 msgid "%d km to Makkah"
-msgstr ""
+msgstr "%d χλμ. ως τη Μέκκα"
 
 msgid "Face the sun, then turn %d° to the right."
-msgstr ""
+msgstr "Στραφείτε προς τον ήλιο και μετά %d° δεξιά."
 
 msgid "Face the sun, then turn %d° to the left."
-msgstr ""
+msgstr "Στραφείτε προς τον ήλιο και μετά %d° αριστερά."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
 msgstr "Ο ήλιος έχει δύσει: χρησιμοποιήστε μια πυξίδα και στρίψτε από το βορρά προς το βέλος."
@@ -159,16 +159,16 @@ msgid "2 days earlier"
 msgstr "2 ημέρες νωρίτερα"
 
 msgid "%d times"
-msgstr ""
+msgstr "%d φορές"
 
 msgid "Once"
 msgstr "Μία φορά"
 
 msgid "Morning adhkar"
-msgstr "Καλημέρα"
+msgstr "Πρωινά άντκαρ"
 
 msgid "Evening adhkar"
-msgstr "Βραδινό άντκαρ"
+msgstr "Βραδινά άντκαρ"
 
 msgid "Duas of the Quran"
 msgstr "Δούας του Κορανίου"
@@ -180,7 +180,7 @@ msgid "Phrase"
 msgstr "Φράση"
 
 msgid "Tap anywhere to count  ·  %d in all"
-msgstr ""
+msgstr "Πατήστε οπουδήποτε για μέτρηση  ·  %d συνολικά"
 
 msgid "33 + 33 + 34: done"
 msgstr "33 + 33 + 34: έγινε"
@@ -272,7 +272,7 @@ msgid "Today's part is done."
 msgstr "Το σημερινό μέρος τελείωσε."
 
 msgid "Today: from %s to %s"
-msgstr ""
+msgstr "Σήμερα: από %s έως %s"
 
 msgid "Verses count when you turn past them, in order."
 msgstr "Οι στίχοι μετράνε όταν τους προσπερνάτε, με τη σειρά που γράφτηκαν."
@@ -305,7 +305,7 @@ msgid "They are loaded again when you open them"
 msgstr "Φορτώνονται ξανά όταν τα ανοίγετε, οπότε δεν χρειάζεται να τα ανοίγετε ξανά"
 
 msgid "Delete them?"
-msgstr "Να τα διαγράψετε;"
+msgstr "Διαγραφή τους;"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "Οι μεταφράσεις, οι σελιδοδείκτες και οι σημειώσεις παραμένουν."
@@ -327,15 +327,18 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
+"Αραβικό κείμενο: Tanzil Project (tanzil.net), Uthmani, αμετάβλητο. Μεταφράσεις, ερμηνείες και χαντίθ: οι ανοιχτές συλλογές quran-api και hadith-api του fawazahmed0 και tafsir_api του spa5k. Αντκάρ: Seen-Arabic (MIT). Πόλεις: GeoNames (CC BY). Γραμματοσειρά: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Οι ώρες προσευχής και το ημερολόγιο της Εγίρας υπολογίζονται· ακολουθήστε το τζαμί σας όπου διαφέρουν."
 
 msgid "CONTINUE READING"
-msgstr "ΣΥΝΕΧΊΣΤΕ ΝΑ ΔΙΑΒΆΖΕΤΕ"
+msgstr "ΣΥΝΕΧΕΙΑ ΑΝΑΓΝΩΣΗΣ"
 
 msgid "START READING"
 msgstr "ΞΕΚΙΝΉΣΤΕ ΝΑ ΔΙΑΒΆΖΕΤΕ"
 
 msgid "%s in %s"
-msgstr ""
+msgstr "%s σε %s"
 
 msgid "Tap to choose your city and see the prayer times."
 msgstr "Πατήστε για να επιλέξετε την πόλη σας και δείτε τις ώρες προσευχής."
@@ -347,28 +350,28 @@ msgid "Surahs"
 msgstr "Σούρες"
 
 msgid "Plan"
-msgstr "Σχέδιο"
+msgstr "Πρόγραμμα"
 
 msgid "Bookmarks"
 msgstr "Σελιδοδείκτες"
 
 msgid "Duas"
-msgstr "Δύο"
+msgstr "Δεήσεις (ντουά)"
 
 msgid "Adhkar"
-msgstr "Αντχκάρ"
+msgstr "Άντκαρ"
 
 msgid "Hijri calendar"
 msgstr "Ημερολόγιο Χίτζρι"
 
 msgid "Revealed in %s  ·  %d verses"
-msgstr ""
+msgstr "Αποκαλύφθηκε: %s  ·  %d στίχοι"
 
 msgid "prostration"
-msgstr "κατάπτωση"
+msgstr "γονυκλισία"
 
 msgid "Explained together with verse %d"
-msgstr ""
+msgstr "Εξηγείται μαζί με τον στίχο %d"
 
 msgid "This tafsir says nothing about this verse."
 msgstr "Αυτό το εφαρµογή δεν λέει τίποτα για αυτό το στίχο."
@@ -400,11 +403,19 @@ msgstr "Προσθέστε μια σημείωση"
 msgid "Every translation"
 msgstr "Κάθε μετάφραση"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d μετάφραση"
+msgstr[1] "%d μεταφράσεις"
+
 msgid "academic, by a non-Muslim"
 msgstr "ακαδημαϊκό, από μη μουσουλμάνο"
 
 msgid "get"
-msgstr "παίρνω"
+msgstr "λήψη"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Συνδεθείτε πρώτα σε Wi-Fi"
 
 msgid "Loading %s…"
 msgstr "Φόρτωση %s…"
@@ -415,17 +426,29 @@ msgstr "Το %s είναι έτοιμο"
 msgid "Remove %s"
 msgstr "Αφαιρέστε το %s"
 
-msgid "Another language…"
-msgstr "Μια άλλη γλώσσα…"
+msgid "On this reader"
+msgstr "Σε αυτό το πρόγραμμα ανάγνωσης"
 
-msgid "Get a translation…"
-msgstr "Λήψη μετάφρασης…"
+msgid "Transliteration"
+msgstr "Μεταγραφή"
 
-msgid "290 translations in 97 languages"
-msgstr "290 μεταφράσεις σε 97 γλώσσες"
+msgid "To download: %s"
+msgstr "Για λήψη: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Τα αραβικά με λατινικά γράμματα, για να παρακολουθείτε"
+
+msgid "Arabic only"
+msgstr "Μόνο αραβικά"
+
+msgid "Which translation?"
+msgstr "Ποια μετάφραση;"
 
 msgid "Translations"
 msgstr "Μεταφράσεις"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Εμφανίζεται κάτω από κάθε στίχο και μένει στη συσκευή"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Έως τρεις κάτω από κάθε στίχο"
@@ -451,15 +474,6 @@ msgstr "Μεταφράσεις και μεταγραφές"
 msgid "none"
 msgstr "κανένα"
 
-msgid "Choose a translation?"
-msgstr "Επιλέξτε μια μετάφραση;"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Το αραβικό κείμενο βρίσκεται στον αναγνώστη. Μεταφράσεις σε 97 γλώσσες μπορούν να φορτωθούν μέσω και να παραμείνουν εδώ."
-
-msgid "Choose"
-msgstr "Επιλογή"
-
 msgid "This is the beginning"
 msgstr "Αυτή είναι η αρχή"
 
@@ -467,13 +481,13 @@ msgid "The end of the Quran"
 msgstr "Το τέλος του Κορανίου"
 
 msgid "Juz %d  ·  page %d"
-msgstr ""
+msgstr "Τζουζ %d  ·  σελίδα %d"
 
 msgid "Show all"
 msgstr "Εμφάνιση όλων"
 
 msgid "Memorise"
-msgstr "Απομνημονεύστε"
+msgstr "Απομνημόνευση"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Απαγγείλατε και μετά αγγίξτε ένα εδάφιο για να το ελέγξετε."
@@ -482,7 +496,7 @@ msgid "Marked"
 msgstr "Σημειωμένο"
 
 msgid "Mark"
-msgstr "Μάρκο"
+msgstr "Σήμανση"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -490,10 +504,10 @@ msgstr[0] "%dος στίχος"
 msgstr[1] "%d στίχοι"
 
 msgid "Juz %d"
-msgstr ""
+msgstr "Τζουζ %d"
 
 msgid "Page %d"
-msgstr ""
+msgstr "Σελίδα %d"
 
 msgid "Juz"
 msgstr "Ιουστίνος"
@@ -511,7 +525,7 @@ msgid "There are 604 pages."
 msgstr "Υπάρχουν 604 σελίδες."
 
 msgid "No longer memorised"
-msgstr "Δεν απομνημονεύεται πλέον"
+msgstr "Δεν είναι πια αποστηθισμένο"
 
 msgid "I know it by heart"
 msgstr "Το ξέρω απ' έξω"
@@ -532,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "Ραμπί αλ-Θανί"
 
 msgid "Jumada al-Ula"
-msgstr "Μουχάμμαντ αλ-Ουλά"
+msgstr "Τζουμάντα αλ-Ούλα"
 
 msgid "Jumada al-Akhirah"
 msgstr "Τζούντα αλ-Ακίρα"

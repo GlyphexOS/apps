@@ -14,8 +14,8 @@ msgstr "Сохранено"
 msgid "New text"
 msgstr "Новый текст"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Строки %d–%d из %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Сохранить изменения в %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "В противном случае ваши изменения будут утрачены."
+msgstr "Иначе изменения пропадут."
 
 msgid "Don't save"
-msgstr "Не экономить"
+msgstr "Не сохранять"
 
 msgid "Cancel"
 msgstr "Отмена"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Перейти"
 
 msgid "Find next"
-msgstr "Найти следующий"
+msgstr "Найти далее"
 
 msgid "Don't wrap long lines"
 msgstr "Не оборачивайте длинные линии"
 
 msgid "Wrap long lines"
-msgstr "Оберните длинные линии"
+msgstr "Переносить длинные строки"
 
 msgid "Proportional font"
 msgstr "Пропорциональный шрифт"
@@ -129,7 +129,7 @@ msgid "Text size"
 msgstr "Размер текста"
 
 msgid "Small"
-msgstr "Мелкий"
+msgstr "Маленький"
 
 msgid "Medium"
 msgstr "Средний"
@@ -138,7 +138,7 @@ msgid "Normal"
 msgstr "Обычный"
 
 msgid "Large"
-msgstr "Крупный"
+msgstr "Большой"
 
 msgid "Extra large"
 msgstr "Очень большой"

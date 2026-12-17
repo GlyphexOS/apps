@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%2$d개 중 %1$d위"
 
 msgid "One moment"
-msgstr "잠깐만요"
+msgstr "잠시만요"
 
 msgid "Page or file %d of %d"
 msgstr "페이지 또는 파일 %d / %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s은 회색입니다 (%s)."
 
 msgid "file is"
-msgstr "파일 이름"
+msgstr "개 파일"
 
 msgid "files are"
-msgstr "파일은"
+msgstr "개 파일"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s이 %s가 되었다: %s%% 줄었다."
@@ -48,25 +48,25 @@ msgid "%s grey already."
 msgstr "%s는 이미 회색입니다."
 
 msgid "file was"
-msgstr "파일은"
+msgstr "개 파일"
 
 msgid "files were"
-msgstr "파일이었다"
+msgstr "개 파일"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s는 그대로 남겨졌습니다(이 형식은 쓰거나 손상될 수 없습니다)."
 
 msgid "picture was"
-msgstr "그림이었다"
+msgstr "장의 사진"
 
 msgid "pictures were"
-msgstr "사진이었다"
+msgstr "장의 사진"
 
 msgid "Stopped: the rest was not changed."
 msgstr "중지됨: 나머지는 변경되지 않았습니다."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… 외 %s개"
 
 msgid "Nothing was changed."
 msgstr "아무것도 바뀌지 않았다."
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "라이브러리에 아직 EPUB, CBZ 또는 CBR 파일이 없습니다. (PDF와 MOBI 도서는 변경할 수 없습니다"
 
 msgid "Nothing matches."
-msgstr "일치하는 게 없어요."
+msgstr "일치하는 항목이 없습니다."
 
 msgid "High"
-msgstr "높아요"
+msgstr "높음"
 
 msgid "Largest files"
 msgstr "가장 큰 파일"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "회색으로 표시하겠습니까?"
 
 msgid "Grey already"
-msgstr "이미 회색이야"
+msgstr "이미 회색"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s에는 색상이 없습니다. 할 일이 없어요."

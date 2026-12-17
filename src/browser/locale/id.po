@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Tinggalkan tampilan pembaca"
 
 msgid "Reader view"
-msgstr "Tampilan pembaca"
+msgstr "Tampilan baca"
 
 msgid "Full page (styles, pictures)"
 msgstr "Halaman penuh (gaya, gambar)"
@@ -168,7 +168,7 @@ msgid "Little content arrived without scripts. Turn JavaScript on in the browser
 msgstr "Sedikit konten tiba tanpa skrip. Hidupkan JavaScript di pengaturan browser, atau coba tampilan pembaca."
 
 msgid "Archived copy"
-msgstr ""
+msgstr "Salinan arsip"
 
 msgid "Close"
 msgstr "Tutup"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Disimpan ke %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Bersihkan"
 
 msgid "Clear history?"
-msgstr "Sejarahnya jelas?"
+msgstr "Hapus riwayat?"
 
 msgid "Every visited page is forgotten."
 msgstr "Setiap halaman yang dikunjungi dilupakan."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Kebelakang dan ke depan"
 
 msgid "Smallest"
-msgstr "Terkecil"
+msgstr "Paling kecil"
 
 msgid "Small"
 msgstr "Kecil"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Kata atau frasa"
 
 msgid "Find"
-msgstr "Temukan"
+msgstr "Cari"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "Ditemukan “%s”. Gunakan Find lagi untuk yang berikutnya."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Mati"
 
 msgid "The site's"
-msgstr "Situsnya"
+msgstr "Milik situs"
 
 msgid "Always sans-serif"
 msgstr "Selalu sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Fon"
 
 msgid "Identify as"
-msgstr "Identifikasi sebagai"
+msgstr "Kenalkan diri sebagai"
 
 msgid "Clear cookies"
 msgstr "Kosongkan cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s disimpan · log Anda keluar dari situs"
 
 msgid "Clear cookies?"
-msgstr "Hapus cookies?"
+msgstr "Hapus cookie?"
 
 msgid "You will be logged out of every site."
 msgstr "Anda akan terdeteksi keluar dari setiap situs."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookie telah dihapus"
 
 msgid "Clear history"
-msgstr "Hapus sejarah"
+msgstr "Hapus riwayat"
 
 msgid "History cleared"
 msgstr "Sejarah dipulihkan"
@@ -460,7 +464,7 @@ msgid "Search with %s"
 msgstr "Cari dengan %s"
 
 msgid "Go"
-msgstr "Pergi"
+msgstr "Buka"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
 msgstr "Ketik kata-kata untuk dicari dengan %s, atau alamat seperti gutenberg.org."
@@ -536,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "%s iklan terblokir"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivat"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -560,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Halaman desktop penuh (teks kecil)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Jujur (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Mengungkapkan apa itu; beberapa situs mengirim halaman yang lebih sederhana"

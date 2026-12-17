@@ -17,14 +17,34 @@ msgstr "कठिन"
 msgid "All"
 msgstr "सभी"
 
+msgid "Animals"
+msgstr "जानवर"
+
+msgid "Countries"
+msgstr "देश"
+
+msgid "Food"
+msgstr "खाना"
+
+msgid "Books"
+msgstr "किताबें"
+
+msgid "Science"
+msgstr "विज्ञान"
+
+msgid "Everyday"
+msgstr "रोज़मर्रा"
+
 msgid "Your friend's word"
 msgstr "तुम्हारे दोस्त का शब्द"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d जीते · %d हारे · स्ट्राइक रेट %d (सर्वश्रेष्ठ %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s गलत %s बाएं"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "%s गलती और हो सकती है"
+msgstr[1] "%s गलतियाँ और हो सकती हैं"
 
 msgid "Not in the word: %s"
 msgstr "शब्द में नहीं: %s"
@@ -57,7 +77,7 @@ msgid "%s words"
 msgstr "%s शब्द"
 
 msgid "Hangman"
-msgstr "हंकिंगमैन"
+msgstr "हैंगमैन"
 
 msgid "Category"
 msgstr "श्रेणी"
@@ -81,4 +101,4 @@ msgid "At least two letters"
 msgstr "कम से कम दो अक्षर"
 
 msgid "Give up"
-msgstr "छोड़ दो"
+msgstr "हार मानें"

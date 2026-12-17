@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "ขยาย4เท่า"
 
 msgid "Fit"
-msgstr "เหมาะสม"
+msgstr "พอดีจอ"
 
 msgid "Rotate"
-msgstr "หมุนไป"
+msgstr "หมุน"
 
 msgid "Details"
 msgstr "รายละเอียด"
@@ -64,8 +64,9 @@ msgstr "รูปภาพจะถูกลบออกจากแคชเอ
 msgid "Could not delete"
 msgstr "ไม่สามารถลบได้ ลบไม่ได้"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s ภาพ"
 
 msgid "All pictures"
 msgstr "รูปทั้งหมด ทุกรูป"
@@ -75,6 +76,3 @@ msgstr "ภาพถ่าย รูปภาพ ภาพวาด"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "ยังไม่ได้ถ่ายรูป ยังไม่มีเลย ใส่รูปภาพลงในโฟลเดอร์ Pictures (จากคอมพิวเตอร์, FTP หรือการดาวน์โหลดของเบราว์เซอร์) และมันจะปรากฏที่นี่"
-
-msgid "%s picture%s"
-msgstr "%s รูปภาพ%s"

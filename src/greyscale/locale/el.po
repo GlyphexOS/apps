@@ -33,40 +33,40 @@ msgid "%s (grey)"
 msgstr "%s (γκρι)"
 
 msgid "%s grey now (%s)."
-msgstr ""
+msgstr "%s σε γκρι τώρα (%s)."
 
 msgid "file is"
-msgstr "το αρχείο είναι"
+msgstr "αρχείο"
 
 msgid "files are"
-msgstr "τα αρχεία είναι"
+msgstr "αρχεία"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s έγινε %s: %s %% λιγότερο."
 
 msgid "%s grey already."
 msgstr "%s είναι ήδη γκρι."
 
 msgid "file was"
-msgstr "το αρχείο ήταν"
+msgstr "αρχείο"
 
 msgid "files were"
-msgstr "τα αρχεία ήταν"
+msgstr "αρχεία"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "Τα %s αφέθηκαν ως έχουν (μια μορφή που δεν μπορεί να εγγραφεί ή είναι κατεστραμμένη)."
 
 msgid "picture was"
-msgstr "η εικόνα ήταν"
+msgstr "εικόνα"
 
 msgid "pictures were"
-msgstr "οι εικόνες ήταν"
+msgstr "εικόνες"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Σταμάτησε: τα υπόλοιπα δεν άλλαξαν."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… και %s ακόμη"
 
 msgid "Nothing was changed."
 msgstr "Τίποτα δεν άλλαξε."
@@ -90,7 +90,7 @@ msgid "%s selected"
 msgstr "Επιλέχθηκε το %s"
 
 msgid "%s · tap to select"
-msgstr ""
+msgstr "%s · πατήστε για επιλογή"
 
 msgid "The originals are replaced: the colours are gone for good."
 msgstr "Τα πρωτότυπα αντικαθίστανται: τα χρώματα έχουν χαθεί για πάντα."
@@ -124,6 +124,9 @@ msgid ""
 "\n"
 "%s again at page 1."
 msgstr ""
+"%s\n"
+"\n"
+"%s ξανά στη σελίδα 1."
 
 msgid "CBR file becomes a CBZ file and starts"
 msgstr "Το αρχείο μετατρέπεται σε αρχείο και ξεκινά"
@@ -186,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Δεν υπάρχουν αρχεία ή στη βιβλιοθήκη ακόμα. (Τα βιβλία και δεν μπορούν να αλλαχτούν"
 
 msgid "Nothing matches."
-msgstr "Δεν υπάρχει τίποτα που να ταιριάζει."
+msgstr "Δεν ταιριάζει τίποτα."
 
 msgid "High"
-msgstr "Ψηλά"
+msgstr "Υψηλή"
 
 msgid "Largest files"
 msgstr "Τα μεγαλύτερα αρχεία"
@@ -210,7 +213,7 @@ msgid "From Downloads, Pictures and your other folders"
 msgstr "Από τους φακέλους Λήψεις, Εικόνες και άλλους φακέλους σας"
 
 msgid "The pictures inside EPUB, CBZ and CBR files"
-msgstr ""
+msgstr "Οι εικόνες μέσα σε αρχεία EPUB, CBZ και CBR"
 
 msgid "Keep the original pictures"
 msgstr "Διατηρήστε τις αρχικές φωτογραφίες"
@@ -225,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Σμίκρυνση στην οθόνη"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr ""
+msgstr "Μεγαλύτερες από %s × %s: ανοίγουν γρηγορότερα, αλλά με λιγότερη λεπτομέρεια στη μεγέθυνση"
 
 msgid "Stronger contrast"
 msgstr "Ισχυρότερη αντίθεση"
@@ -234,7 +237,7 @@ msgid "The darkest grey becomes black, the lightest white"
 msgstr "Το πιο σκούρο γκρι γίνεται μαύρο, το πιο ανοιχτό λευκό"
 
 msgid "Quality of JPEG pictures"
-msgstr ""
+msgstr "Ποιότητα εικόνων JPEG"
 
 msgid "That file is gone"
 msgstr "Αυτός ο φάκελος έχει χαθεί"
@@ -243,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Κάντε τις εικόνες του γκρι;"
 
 msgid "Grey already"
-msgstr "Γκρι ήδη"
+msgstr "Ήδη σε γκρι"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "Το %s δεν έχει χρώμα. Δεν υπάρχει τίποτα να κάνουμε."

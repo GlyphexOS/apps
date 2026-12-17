@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d קילו-בייט לשנייה"
@@ -18,7 +18,7 @@ msgid "%s min left"
 msgstr "נשאר %s דקות"
 
 msgid "%d h %02d left"
-msgstr ""
+msgstr "נותרו %d:%02d שעות"
 
 msgid "%s days left"
 msgstr "נשאר %s ימים"
@@ -39,7 +39,7 @@ msgid "Failed: %s"
 msgstr "כשלון: %s"
 
 msgid "Paused%s"
-msgstr "%s בשיחה"
+msgstr "מושהה%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
 msgstr "  ·  %d%%  ·  %s מתוך %s"
@@ -53,8 +53,8 @@ msgstr "מחכה להתחיל"
 msgid "Connecting…"
 msgstr "מתחבר…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "מקבלים את רשימת הקבצים מהעמיתים…%s"
+msgid "Getting the file list from peers…"
+msgstr "מקבלים את רשימת הקבצים מהעמיתים…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s עמיתים"
@@ -65,11 +65,11 @@ msgstr "בדקתי את הנתונים על הכרטיס…"
 msgid "%s of %s"
 msgstr "%s מתוך %s"
 
-msgid "%s peers%s"
-msgstr "%s עמיתים%s"
+msgid "%s peers"
+msgstr "%s עמיתים"
 
 msgid " (%s seeds)"
-msgstr " (%s זרעים)"
+msgstr " (%s מפיצים)"
 
 msgid "That did not work"
 msgstr "זה לא עבד"
@@ -84,10 +84,10 @@ msgid "Download added"
 msgstr "הווספה הורדה"
 
 msgid "Try again"
-msgstr "נסו שוב"
+msgstr "לנסות שוב"
 
 msgid "Resume"
-msgstr "חזרי לעבוד"
+msgstr "המשך"
 
 msgid "Pause"
 msgstr "השהיה"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "מחיקה"
 
 msgid "Nothing downloading"
-msgstr "אין הורדה של כלום"
+msgstr "אין הורדות פעילות"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s ברשימה"
@@ -169,7 +169,7 @@ msgid "Download"
 msgstr "הורדה"
 
 msgid "A .torrent file…"
-msgstr "קובץ"
+msgstr "קובץ .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "מתוך ההורדות שלך או בכל מקום אחר על הכרטיס"
@@ -193,10 +193,10 @@ msgid "Saved to"
 msgstr "שומרת לזה"
 
 msgid "From"
-msgstr "מ"
+msgstr "מקור"
 
 msgid "Pieces"
-msgstr "חתיכות"
+msgstr "חלקים"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d מתוך %d (%s כל אחד)"
@@ -220,16 +220,16 @@ msgid "Files"
 msgstr "קבצים"
 
 msgid "Trackers"
-msgstr "מעקב"
+msgstr "גששים"
 
 msgid "The file list comes from the peers first…"
 msgstr "רשימת הקבצים מגיעה מהעמיתים קודם כל…"
 
 msgid "  (seed)"
-msgstr "  (זרע)"
+msgstr "  (מפיץ)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  יש לו %d%%  ·  %s קיבל%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  יש לו %d%%  ·  %s קיבל"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  מחכה לתורה שלו"
@@ -306,9 +306,6 @@ msgstr "חיבורי טורנטים"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "יותר יכול להיות מהיר יותר; ב-Wi-Fi יש מקום ל-12"
 
-msgid "%s peers"
-msgstr "%s עמיתים"
-
 msgid "Speed limit"
 msgstr "הגבלת מהירות"
 
@@ -325,7 +322,7 @@ msgid "Peer exchange"
 msgstr "חילופי עמיתות"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "למד על עוד עמיתים מהחברים המחוברים"
+msgstr "לגלות עמיתים נוספים דרך המחוברים"
 
 msgid "Clear finished downloads"
 msgstr "מסנן הורדות שסתיימו"

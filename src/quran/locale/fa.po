@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "مکه"
 
 msgid "Madina"
-msgstr ""
+msgstr "مدینه"
 
 msgid "Fajr"
-msgstr "آتيش"
+msgstr "صبح"
 
 msgid "Sunrise"
 msgstr "طلوع آفتاب"
@@ -30,10 +30,10 @@ msgid "Isha"
 msgstr "ایشا"
 
 msgid "Prayer time"
-msgstr "وقت دعاست"
+msgstr "وقت نماز"
 
 msgid "Where are you?"
-msgstr "کجايي؟"
+msgstr "کجا هستید؟"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "شهرهای در منطقه زمانی شما؛ آن را بر روی این خواننده باقی می‌ماند"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "روش"
 
 msgid "Fajr %s°"
-msgstr "آتش %s°"
+msgstr "صبح %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "%d دقیقه بعد از مغرب است"
 
 msgid "Isha %s°"
-msgstr "من %s° بودم"
+msgstr "عشا %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "چگونه فجر و سحرگاهان کار می‌کنند"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "شافعی، مالکی، حنبلی"
 
 msgid "Adjust by minutes"
-msgstr "تنظیم به دقایق"
+msgstr "تنظیم به دقیقه"
 
 msgid "To match your mosque"
 msgstr "که با مسجد شما هماهنگ باشد"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "یک روز بعد"
 
 msgid "As calculated"
-msgstr "همانطور که محاسبه شده"
+msgstr "طبق محاسبه"
 
 msgid "1 day earlier"
 msgstr "یک روز قبل"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "یک بار"
 
 msgid "Morning adhkar"
-msgstr "صبح بخیر"
+msgstr "اذکار صبح"
 
 msgid "Evening adhkar"
-msgstr "عصر آدکار"
+msgstr "اذکار شب"
 
 msgid "Duas of the Quran"
 msgstr "دعاهای قرآن"
@@ -187,8 +187,8 @@ msgstr "33 + 33 + 34: انجام شد"
 
 msgid "%d chapter"
 msgid_plural "%d chapters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فصل"
+msgstr[1] "%d فصل"
 
 msgid "Hadith %d–%d"
 msgstr "%d-%d"
@@ -260,7 +260,7 @@ msgid "a year"
 msgstr "یک سال"
 
 msgid "Day %d of %d"
-msgstr ""
+msgstr "روز %d از %d"
 
 msgid "You have finished the Quran. May it be accepted."
 msgstr "و قرآن را تمام کردی. امیدوارم پذیرفته شود."
@@ -305,7 +305,7 @@ msgid "They are loaded again when you open them"
 msgstr "وقتی آنها را باز می‌کنید دوباره بارگذاری می‌شوند"
 
 msgid "Delete them?"
-msgstr "حذف کنم؟"
+msgstr "حذف شوند؟"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "ترجمه‌ها، نشانک‌ها و یادداشت‌ها باقی می‌مانند."
@@ -314,7 +314,7 @@ msgid "Delete"
 msgstr "حذف"
 
 msgid "Deleted"
-msgstr "حذف شد"
+msgstr "پاک شد"
 
 msgid "About"
 msgstr "درباره"
@@ -332,7 +332,7 @@ msgstr ""
 "نمازها و هجرت‌ها به وقت معیّن است، پس هر جا که اختلاف کردند قبله خود را تغییر دهید."
 
 msgid "CONTINUE READING"
-msgstr "به خواندن ادامه دهید"
+msgstr "ادامهٔ خواندن"
 
 msgid "START READING"
 msgstr "شروع کنيد به خواندن"
@@ -347,16 +347,16 @@ msgid "VERSE OF THE DAY"
 msgstr "آیه روز"
 
 msgid "Surahs"
-msgstr "سوره ها"
+msgstr "سوره‌ها"
 
 msgid "Plan"
-msgstr "نقشه"
+msgstr "برنامه"
 
 msgid "Bookmarks"
 msgstr "نشانک‌ها"
 
 msgid "Duas"
-msgstr "دو"
+msgstr "دعاها"
 
 msgid "Adhkar"
 msgstr "اذکار"
@@ -368,7 +368,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "در %s آشکار شد  ·  %d آیه"
 
 msgid "prostration"
-msgstr "خم شدن"
+msgstr "سجده"
 
 msgid "Explained together with verse %d"
 msgstr "همراه با آیه %d توضیح داده شده است"
@@ -403,11 +403,19 @@ msgstr "یادداشت اضافه کنید"
 msgid "Every translation"
 msgstr "هر ترجمه ای"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d ترجمه"
+msgstr[1] "%d ترجمه"
+
 msgid "academic, by a non-Muslim"
 msgstr "علمی، توسط یک غیرمسلمان"
 
 msgid "get"
-msgstr "بگیر"
+msgstr "بارگیری"
+
+msgid "Connect to Wi-Fi first"
+msgstr "ابتدا به وای-فای متصل شوید"
 
 msgid "Loading %s…"
 msgstr "در حال بارگذاری %s…"
@@ -418,17 +426,29 @@ msgstr "%s آماده است"
 msgid "Remove %s"
 msgstr "حذف %s"
 
-msgid "Another language…"
-msgstr "زبان دیگری…"
+msgid "On this reader"
+msgstr "روی این خواننده"
 
-msgid "Get a translation…"
-msgstr "ترجمه را دریافت کنید…"
+msgid "Transliteration"
+msgstr "آوانگاری"
 
-msgid "290 translations in 97 languages"
-msgstr "۲۹۰ ترجمه در ۹۷ زبان"
+msgid "To download: %s"
+msgstr "برای بارگیری: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "متن عربی با حروف لاتین، برای همراهی با خواندن"
+
+msgid "Arabic only"
+msgstr "فقط عربی"
+
+msgid "Which translation?"
+msgstr "کدام ترجمه؟"
 
 msgid "Translations"
 msgstr "ترجمه"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "زیر هر آیه نشان داده می‌شود و در دستگاه می‌ماند"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "تا سه آیه زیر هر آیه؛ یکی را نگه دارید تا حذف شود"
@@ -454,15 +474,6 @@ msgstr "ترجمه و رونویسی"
 msgid "none"
 msgstr "هیچ"
 
-msgid "Choose a translation?"
-msgstr "یک ترجمه انتخاب کنید؟"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "متن عربی روی خواننده قرار دارد. ترجمه‌های ۹۷ زبان را می‌توان از طریق وای‌فای بارگذاری کرد و در اینجا باقی ماند."
-
-msgid "Choose"
-msgstr "انتخاب"
-
 msgid "This is the beginning"
 msgstr "این شروع است"
 
@@ -476,24 +487,24 @@ msgid "Show all"
 msgstr "همه را نشان بده"
 
 msgid "Memorise"
-msgstr "يادت باشه"
+msgstr "حفظ کردن"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "سپس برای چک کردن آن به آیه ای ضربه بزنید."
 
 msgid "Marked"
-msgstr "مشخصه"
+msgstr "نشان‌شده"
 
 msgid "Mark"
-msgstr "مارک"
+msgstr "نشانه‌گذاری"
 
 msgid "%d verse"
 msgid_plural "%d verses"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d آیه"
+msgstr[1] "%d آیه"
 
 msgid "Juz %d"
-msgstr "%d"
+msgstr "جزء %d"
 
 msgid "Page %d"
 msgstr "صفحه %d"
@@ -514,7 +525,7 @@ msgid "There are 604 pages."
 msgstr "این کتاب ۶۰۴ صفحه دارد."
 
 msgid "No longer memorised"
-msgstr "دیگر به خاطر نگه نداشته شود"
+msgstr "دیگر از بر نیست"
 
 msgid "I know it by heart"
 msgstr "من از قلب می دانم"
@@ -535,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "رابی آل ثاني"
 
 msgid "Jumada al-Ula"
-msgstr "خداوند بزرگ"
+msgstr "جمادی‌الاول"
 
 msgid "Jumada al-Akhirah"
 msgstr "روز قیامت"

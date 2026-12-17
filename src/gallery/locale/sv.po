@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "Zooma 4×"
 
 msgid "Fit"
-msgstr "Passform"
+msgstr "Anpassa"
 
 msgid "Rotate"
-msgstr "Vrid"
+msgstr "Rotera"
 
 msgid "Details"
 msgstr "Detaljer"
@@ -64,8 +64,10 @@ msgstr "Bilden raderas från SD-kortet och kan inte återställas."
 msgid "Could not delete"
 msgstr "Kunde inte ta bort"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s bild"
+msgstr[1] "%s bilder"
 
 msgid "All pictures"
 msgstr "Alla bilder"
@@ -75,6 +77,3 @@ msgstr "Galleri"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Inga bilder ännu. Lägg bilderna i mappen Bilder (med en dator, FTP eller webbläsarens nedladdningar) så visas de här."
-
-msgid "%s picture%s"
-msgstr "%s bild%s"

@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Beginner"
-msgstr "초보"
+msgstr "초급"
 
 msgid "Easy"
 msgstr "쉬움"
@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "전문가"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "한 수에 최대 12초 생각합니다"
 
 msgid "A draw"
 msgstr "무승부"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "지역 점수: 살아있는 돌과 그들이 주변의 장소. 보드에 있는 작은 사각형들은 누가 무엇을 가져갈지를 나타내며, 다른 색상의 사각형이 있는 돌은 죽은 것으로 간주된다."
 
 msgid "The computer passes"
-msgstr "컴퓨터가 통과합니다"
+msgstr "컴퓨터가 패스했습니다"
 
 msgid "The computer gives up."
 msgstr "컴퓨터가 포기한다."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "다시 탭하면 그곳에서 재생됩니다"
 
 msgid "Black to play"
-msgstr "검정색이 플레이합니다"
+msgstr "흑 차례"
 
 msgid "White to play"
-msgstr "백이 간다"
+msgstr "백 차례"
 
 msgid "Your turn"
 msgstr "내 차례"
 
 msgid "took %d"
-msgstr "%d 걸렸습니다"
+msgstr "따낸 돌 %d"
 
 msgid "komi %s"
-msgstr "%s 를 찾습니다"
+msgstr "덤 %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "코: 다른 곳에서 먼저 연주해"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "검은색의 %d개의 돌"
 
 msgid "Board"
-msgstr "보드"
+msgstr "판"
 
 msgid "A quarter of an hour"
-msgstr ""
+msgstr "15분"
 
 msgid "Play against"
-msgstr "맞서 플레이하세요"
+msgstr "상대"
 
 msgid "The computer"
 msgstr "컴퓨터"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "친구가 이 리더에요"
 
 msgid "Strength"
-msgstr "강도"
+msgstr "실력"
 
 msgid "You are"
-msgstr "네가 그래"
+msgstr "내 말"
 
 msgid "Black (begins)"
-msgstr "블랙 (시작)"
+msgstr "흑(먼저 시작)"
 
 msgid "White"
-msgstr "흰색"
+msgstr "백"
 
 msgid "Handicap"
-msgstr "핸디캡"
+msgstr "접바둑"
 
 msgid "Komi"
 msgstr "코미"
@@ -135,7 +135,7 @@ msgid "Pass"
 msgstr "패스"
 
 msgid "Pass?"
-msgstr "패스?"
+msgstr "패스할까요?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "둘 다 서로를 넘어가면 게임이 끝나고 계산된다."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "얻을 것이 남아있는 것은 없다: 통과."
 
 msgid "Count"
-msgstr "백작님"
+msgstr "계가"
 
 msgid "Even"
-msgstr "똑같아요"
+msgstr "비김"
 
 msgid "Black leads by %s"
 msgstr "검은색이 %s를 이끌고 있다"

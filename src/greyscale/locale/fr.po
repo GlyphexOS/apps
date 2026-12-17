@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s est maintenant gris (%s)."
 
 msgid "file is"
-msgstr "le fichier est"
+msgstr "fichier"
 
 msgid "files are"
-msgstr "les fichiers sont"
+msgstr "fichiers"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s est devenu %s: %s %% moins."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s est déjà gris."
 
 msgid "file was"
-msgstr "le fichier était"
+msgstr "fichier"
 
 msgid "files were"
-msgstr "les fichiers étaient"
+msgstr "fichiers"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s sont restés tels quels (un format que ce n'est pas possible d'écrire, ou endommagé)."
 
 msgid "picture was"
-msgstr "l'image était"
+msgstr "image"
 
 msgid "pictures were"
-msgstr "les photos étaient"
+msgstr "images"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Arrêté: le reste n'a pas été modifié."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Les copies grises vont dans Images/Niveaux de gris, les originaux restent."
 
 msgid "Convert"
-msgstr "Convert"
+msgstr "Convertir"
 
 msgid "Pictures"
 msgstr "Images"
@@ -192,7 +192,7 @@ msgid "Nothing matches."
 msgstr "Rien ne correspond."
 
 msgid "High"
-msgstr "Haut"
+msgstr "Haute"
 
 msgid "Largest files"
 msgstr "Les plus gros fichiers"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Faire ses images grises?"
 
 msgid "Grey already"
-msgstr "Déjà gris"
+msgstr "Déjà en gris"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s n'a pas de couleur. Rien à faire."

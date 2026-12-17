@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Šachmat: počítač vyhrává"
 
 msgid "Draw: stalemate"
-msgstr "Remíza: patová situace"
+msgstr "Remíza: pat"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Remíza: 50 tahů bez sebrání nebo pěšcového tahu"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Přemýšlí…"
 
 msgid "%s to move%s"
-msgstr "%s k přesunu%s"
+msgstr "Na tahu: %s%s"
 
 msgid " · check!"
-msgstr " · zkontrolujte!"
+msgstr " · šach!"
 
-msgid "Your move%s"
-msgstr "Tvůj tah%s"
+msgid "Your move"
+msgstr "Tvůj tah"
 
 msgid " · you are in check!"
 msgstr " · jste v šachu!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Zatím žádné tahy"
 
 msgid "Queen"
-msgstr "Královna"
+msgstr "Dáma"
 
 msgid "Rook"
 msgstr "Věž"
 
 msgid "Bishop"
-msgstr "Bishop"
+msgstr "Střelec"
 
 msgid "Knight"
-msgstr "Rytíř"
+msgstr "Jezdec"
 
 msgid "Promote to"
-msgstr "Propagujte to"
+msgstr "Proměnit na"
 
 msgid "Game over"
 msgstr "Hra skončila"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "se pohybuje vpřed"
 
 msgid "%s plies"
-msgstr "%s vrstvy"
+msgstr "%s půltahů"
 
 msgid "Thinking time"
-msgstr "Čas na přemýšlení"
+msgstr "Čas na rozmyšlenou"
 
 msgid "the most it thinks per move"
 msgstr "co nejvíce si myslí na tah"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "šance na náhodný tah"
 
 msgid "Draws"
-msgstr "Remíza"
+msgstr "Remízy"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "pod 0 je rád, že čerpá, nad 0 hraje dál"
@@ -138,25 +138,25 @@ msgid "accepts (%s)"
 msgstr "přijímá (%s)"
 
 msgid "Piece activity"
-msgstr "Aktivita"
+msgstr "Aktivita figur"
 
 msgid "how much it values active pieces"
 msgstr "kolik si cení aktivních figur"
 
 msgid "King safety"
-msgstr "Král bezpečnosti"
+msgstr "Bezpečí krále"
 
 msgid "how much it shelters its king"
 msgstr "jak moc chrání svého krále"
 
 msgid "Pawn structure"
-msgstr "Pěšácká struktura"
+msgstr "Pěšcová struktura"
 
 msgid "passed, isolated pawns"
-msgstr "prošlé, izolované pěšce"
+msgstr "volní a izolovaní pěšci"
 
 msgid "Positional weight"
-msgstr "Poziční váha"
+msgstr "Váha pozice"
 
 msgid "position against material"
 msgstr "poloha proti materiálu"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Obnovit výchozí"
 
 msgid "Opening book"
-msgstr "Otevírací kniha"
+msgstr "Kniha zahájení"
 
 msgid "known first moves, for variety"
 msgstr "známé první tahy, pro odrůdu"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Nápověda"
 
 msgid "Flip"
-msgstr "Překlopte"
+msgstr "Otočit"
 
 msgid "More"
 msgstr "Další"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · dva hráči"
 
 msgid "Resign"
-msgstr "Rezignujte"
+msgstr "Vzdát se"
 
 msgid "You resigned"
-msgstr "Rezignoval jste"
+msgstr "Vzdali jste se"
 
 msgid "Hide coordinates"
 msgstr "Skrýt souřadnice"

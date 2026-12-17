@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "στο Κόμπο Κλάρα ΧΔ"
 
 msgid "Sign-in failed: %s"
-msgstr "Αποτυχία σύνδεσης: %s"
+msgstr "Η σύνδεση απέτυχε: %s"
 
 msgid "Cannot reach that server."
 msgstr "Δεν είναι δυνατή η πρόσβαση σε αυτόν το διακομιστή."
@@ -30,7 +30,7 @@ msgid "Empty room"
 msgstr "Άδειο δωμάτιο"
 
 msgid " and %s others"
-msgstr ""
+msgstr " και %s ακόμη"
 
 msgid "Message deleted"
 msgstr "Το μήνυμα διαγράφηκε"
@@ -39,28 +39,28 @@ msgid "Waiting for the key to this message…"
 msgstr "Περιμένοντας το κλειδί για αυτό το μήνυμα…"
 
 msgid "%s is now %s"
-msgstr ""
+msgstr "Το όνομα %s έγινε %s"
 
 msgid "%s changed their picture"
 msgstr "Ο/Η %s άλλαξε τη φωτογραφία του/της"
 
 msgid " joined"
-msgstr " εντάχθηκε"
+msgstr " μπήκε"
 
 msgid " left"
-msgstr " αριστερά"
+msgstr " έφυγε"
 
 msgid " was invited"
 msgstr " προσκλήθηκε"
 
 msgid " was banned"
-msgstr " απαγορεύτηκε"
+msgstr " αποκλείστηκε"
 
 msgid " asked to join"
-msgstr " ζήτησε να συμμετάσχει"
+msgstr " ζητά να συμμετάσχει"
 
 msgid "%s named the room “%s”"
-msgstr ""
+msgstr "%s: όνομα δωματίου «%s»"
 
 msgid "%s changed the topic"
 msgstr "Ο %s άλλαξε το θέμα"
@@ -72,19 +72,19 @@ msgid "%s created the room"
 msgstr "Ο %s δημιούργησε το κανάλι"
 
 msgid "%s changed the room picture"
-msgstr ""
+msgstr "%s: άλλαξε η εικόνα του δωματίου"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
 msgstr "Αποστολή πριν αυτή η συσκευή λάβει το κλειδί: ζητώντας από τις άλλες συσκευές σας και το αντίγραφο ασφαλείας κλειδιού…"
 
 msgid "Unable to decrypt (%s)"
-msgstr ""
+msgstr "Αδύνατη η αποκρυπτογράφηση (%s)"
 
 msgid "You"
 msgstr "Εσείς"
 
 msgid "sent a picture"
-msgstr "έστειλε μια φωτογραφία"
+msgstr "στάλθηκε εικόνα"
 
 msgid "sent %s"
 msgstr "έστειλε το %s"
@@ -105,13 +105,13 @@ msgid "Encrypted message"
 msgstr "Κρυπτογραφημένο μήνυμα"
 
 msgid "%s new messages · %s"
-msgstr ""
+msgstr "%s νέα μηνύματα · %s"
 
 msgid "%s invited you to %s"
-msgstr ""
+msgstr "%s: πρόσκληση στο %s"
 
-msgid "no answer for 150 s"
-msgstr "δεν υπάρχει απάντηση για 150 δευτερόλεπτα"
+msgid "Not sent: %s"
+msgstr "Δεν στάλθηκε: %s"
 
 msgid "The file is gone."
 msgstr "Το αρχείο έχει χαθεί."
@@ -140,6 +140,24 @@ msgstr "δεν είναι δυνατή η εγγραφή του %s"
 msgid "could not decrypt: %s"
 msgstr "δεν ήταν δυνατή η αποκρυπτογράφηση: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Αυτός ο λογαριασμός δεν έχει ακόμη ασφαλές αντίγραφο."
+
+msgid "That is not a valid recovery key."
+msgstr "Αυτό δεν είναι έγκυρο κλειδί ανάκτησης."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Λάθος κλειδί ανάκτησης ή φράση πρόσβασης."
+
+msgid "Unlock with your recovery key first."
+msgstr "Ξεκλειδώστε πρώτα με το κλειδί ανάκτησης."
+
+msgid "No key backup on the server."
+msgstr "Δεν υπάρχει αντίγραφο κλειδιών στον διακομιστή."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Το κλειδί δεν ταιριάζει με το αντίγραφο στον διακομιστή."
+
 msgid "Matrix"
 msgstr "Το Μάτριξ"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Συνδεθείτε στο λογαριασμό σας"
 
 msgid "Homeserver"
-msgstr "Σπίτι"
+msgstr "Διακομιστής"
 
 msgid "Login token"
 msgstr "Διακριτικό σύνδεσης"
@@ -159,13 +177,13 @@ msgid "User name"
 msgstr "Όνομα χρήστη"
 
 msgid "@name:matrix.org or name"
-msgstr "@όνομα:ή όνομα"
+msgstr "@όνομα:matrix.org ή όνομα"
 
 msgid "Password"
 msgstr "Κωδικός"
 
 msgid "Sign in"
-msgstr "Είσοδος"
+msgstr "Σύνδεση"
 
 msgid "Sign in with a password instead"
 msgstr "Συνδεθείτε με έναν κωδικό πρόσβασης"
@@ -174,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Συνδεθείτε με ένα διακριτικό (διακομιστές ενιαίας σύνδεσης)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr ""
+msgstr "Τα μηνύματα κρυπτογραφούνται από άκρο σε άκρο σε αυτή τη συσκευή. Μετά τη σύνδεση μπορείτε να την επαληθεύσετε με το τηλέφωνο ή τον υπολογιστή σας, ή με το κλειδί ανάκτησης, για να διαβάσετε παλιότερα κρυπτογραφημένα μηνύματα."
 
 msgid "Fill in every field first"
 msgstr "Συμπληρώστε πρώτα κάθε πεδίο"
@@ -207,16 +225,16 @@ msgid "Recovery key or security passphrase"
 msgstr "Κλειδί ανάκτησης ή φράση πρόσβασης ασφαλείας"
 
 msgid "EsTc …"
-msgstr ""
+msgstr "EsTc …"
 
 msgid "Unlock"
-msgstr "Ξεκλειδώστε"
+msgstr "Ξεκλείδωμα"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "Το κλειδί ανάκτησης που αποθηκεύσατε όταν ρυθμίσατε το ασφαλές αντίγραφο ασφαλείας (48 γράμματα και ψηφία σε ομάδες των 4) ή η φράση πρόσβασης ασφαλείας σας."
 
 msgid "Not unlocked"
-msgstr "Δεν είναι ξεκλείδωτο"
+msgstr "Δεν ξεκλειδώθηκε"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "Ξεκλειδώθηκε, αλλά δεν ήταν αποθηκευμένο τίποτα εκεί"
@@ -252,7 +270,7 @@ msgid "Waiting for your other device…"
 msgstr "Περιμένοντας την άλλη συσκευή σας…"
 
 msgid "Your device “%s” wants to verify this one."
-msgstr ""
+msgstr "Η συσκευή σας «%s» θέλει να επαληθεύσει αυτήν εδώ."
 
 msgid "Not now"
 msgstr "Όχι τώρα"
@@ -261,7 +279,7 @@ msgid "Declined"
 msgstr "Απορρίφθηκε"
 
 msgid "Verify"
-msgstr "Επαληθεύστε"
+msgstr "Επαλήθευση"
 
 msgid "Connecting to your other device…"
 msgstr "Σύνδεση με την άλλη συσκευή σας…"
@@ -284,14 +302,17 @@ msgstr "Αναμονή για την επιβεβαίωση της άλλης σ
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Επαληθεύτηκε. Αυτή η συσκευή μπορεί τώρα να διαβάσει τα κρυπτογραφημένα μηνύματά σας και είναι αξιόπιστη από τις άλλες συσκευές σας."
 
-msgid "Verification stopped%s"
-msgstr "Η επαλήθευση σταμάτησε%s"
+msgid "Verification stopped: %s"
+msgstr "Η επαλήθευση σταμάτησε: %s"
+
+msgid "Verification stopped."
+msgstr "Η επαλήθευση σταμάτησε."
 
 msgid "Close"
 msgstr "Κλείσιμο"
 
 msgid "Try again"
-msgstr "Δοκιμάστε ξανά"
+msgstr "Νέα προσπάθεια"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "Επαλήθευση αυτής της συσκευής με άλλη συσκευή στην οποία είστε συνδεδεμένοι (τηλέφωνο ή υπολογιστής). Θα συγκρίνετε μερικά Εμμότζι."
@@ -306,7 +327,7 @@ msgid "Verification request"
 msgstr "Αίτημα επαλήθευσης"
 
 msgid "Another of your devices wants to verify this Kobo."
-msgstr ""
+msgstr "Μια άλλη συσκευή σας θέλει να επαληθεύσει αυτό το Kobo."
 
 msgid "Offline: %s"
 msgstr "Εκτός σύνδεσης: %s"
@@ -318,7 +339,7 @@ msgid "This device is not verified yet"
 msgstr "Αυτή η συσκευή δεν έχει επαληθευτεί ακόμα"
 
 msgid "Too many apps are running in the background: Matrix closes"
-msgstr ""
+msgstr "Εκτελούνται πολλές εφαρμογές στο παρασκήνιο: το Matrix κλείνει"
 
 msgid "Chats"
 msgstr "Συνομιλίες"
@@ -345,25 +366,25 @@ msgid "Room address"
 msgstr "Διεύθυνση δωματίου"
 
 msgid "#room:matrix.org"
-msgstr ""
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Γίνε μέλος"
+msgstr "Συμμετοχή"
 
 msgid "Joining…"
-msgstr "Ενώστε…"
+msgstr "Συμμετοχή…"
 
 msgid "From %s"
 msgstr "Από το %s"
 
 msgid "muted"
-msgstr "σίγαση"
+msgstr "σε σίγαση"
 
 msgid "%s invited you."
 msgstr "Ο χρήστης %s σας προσκάλεσε."
 
 msgid "Decline"
-msgstr "Αρνείται"
+msgstr "Απόρριψη"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Δεν υπάρχουν συνομιλίες ακόμα. Πατήστε + για να ξεκινήσετε ένα."
@@ -377,8 +398,10 @@ msgstr "Αυτή η συνομιλία δεν είναι διαθέσιμη"
 msgid "Encrypted · "
 msgstr "Κρυπτογράφηση · "
 
-msgid "%s members"
-msgstr "%s μέλη"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s μέλος"
+msgstr[1] "%s μέλη"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Κάντε σάρωση προς τα δεξιά ή πατήστε εδώ για παλαιότερα μηνύματα"
@@ -387,7 +410,7 @@ msgid "Beginning of the conversation"
 msgstr "Έναρξη της συζήτησης"
 
 msgid "a message"
-msgstr "γράψτε ένα μήνυμα"
+msgstr "ένα μήνυμα"
 
 msgid "Sending…"
 msgstr "Αποστολή…"
@@ -398,8 +421,8 @@ msgstr "Φόρτωση εικόνας…"
 msgid "file"
 msgstr "αρχείο"
 
-msgid "%stap to download"
-msgstr ""
+msgid "Tap to download"
+msgstr "Πατήστε για λήψη"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Δεν στάλθηκε: %s (κρατήστε για να προσπαθήσετε ξανά)"
@@ -450,16 +473,16 @@ msgid "Send"
 msgstr "Στείλε"
 
 msgid "Send again"
-msgstr "Στείλτε ξανά"
+msgstr "Αποστολή ξανά"
 
 msgid "Reply"
 msgstr "Απάντηση"
 
 msgid "React…"
-msgstr "Αντιδράστε…"
+msgstr "Αντίδραση…"
 
 msgid "React"
-msgstr "Αντιδράστε"
+msgstr "Αντίδραση"
 
 msgid "👍  Thumbs up"
 msgstr "👍  Αντίχειρες επάνω"
@@ -510,7 +533,7 @@ msgid "Encrypted (end-to-end)"
 msgstr "Κρυπτογράφηση (από άκρο σε άκρο)"
 
 msgid "Event: %s"
-msgstr "Εκδήλωση: %s"
+msgstr "Συμβάν: %s"
 
 msgid "Write an encrypted message…"
 msgstr "Γράψτε ένα κρυπτογραφημένο μήνυμα…"
@@ -542,11 +565,14 @@ msgstr "Ειδοποιήσεις: εκτός λειτουργίας"
 msgid "Notifications: on"
 msgstr "Ειδοποιήσεις: ενεργ"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Πατήστε για να τους μετατρέψετε σε %s για αυτή τη συνομιλία"
+msgid "Tap to turn them on for this chat"
+msgstr "Πατήστε για ενεργοποίηση σε αυτή τη συνομιλία"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Πατήστε για απενεργοποίηση σε αυτή τη συνομιλία"
+
+msgid "Members (%s)"
+msgstr "Μέλη (%s)"
 
 msgid "Leave this chat"
 msgstr "Αφήστε αυτή τη συνομιλία"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "Σταματάτε να λαμβάνετε τα μηνύματά του."
 
 msgid "Leave"
-msgstr "Φύγε"
+msgstr "Αποχώρηση"
 
 msgid "Chat"
 msgstr "Συνομιλία"
@@ -606,10 +632,13 @@ msgid "Send read receipts"
 msgstr "Αποστολή αποδεικτικών ανάγνωσης"
 
 msgid "Others see when you read their messages"
-msgstr ""
+msgstr "Οι άλλοι βλέπουν πότε διαβάζετε τα μηνύματά τους"
 
 msgid "This device: %s"
 msgstr "Αυτή η συσκευή: %s"
+
+msgid "verified"
+msgstr "επαληθευμένη"
 
 msgid "not verified"
 msgstr "δεν έχει επαληθευτεί"
@@ -636,7 +665,7 @@ msgid "%s room keys on this device"
 msgstr "%s κλειδιά δωματίων σε αυτή τη συσκευή"
 
 msgid "Sessions"
-msgstr "Συνεδριάσεις"
+msgstr "Συνεδρίες"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "Οι συνδεδεμένες συσκευές σας: μετονομασία, αποσύνδεση"
@@ -663,7 +692,7 @@ msgid "Your password (to confirm)"
 msgstr "Ο κωδικός πρόσβασής σας (για επιβεβαίωση)"
 
 msgid "Sign out"
-msgstr "Έξοδος"
+msgstr "Αποσύνδεση"
 
 msgid "Signed out"
 msgstr "Έχω αποσυνδεθεί"
@@ -684,10 +713,10 @@ msgid "About"
 msgstr "Σχετικά"
 
 msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
-msgstr ""
+msgstr "Πελάτης Matrix για το GlyphexOS · κρυπτογράφηση: libolm 3.2.16"
 
 msgid "Matrix for GlyphexOS"
-msgstr ""
+msgstr "Matrix για το GlyphexOS"
 
 msgid ""
 "Server: %s\n"
@@ -710,11 +739,20 @@ msgstr "Η εικόνα προφίλ άλλαξε"
 msgid "Sending %s…"
 msgstr "Αποστολή %s…"
 
-msgid "Not sent: %s"
-msgstr "Δεν στάλθηκε: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Δεν υπάρχει άλλη συσκευή συνδεδεμένη σε αυτόν τον λογαριασμό."
 
-msgid "Wi-Fi connected"
-msgstr "Συνδεδεμένο"
+msgid "The key list did not match"
+msgstr "Ο κατάλογος κλειδιών δεν ταίριαζε"
 
-msgid "woke up"
-msgstr "ξύπνησα"
+msgid "A key did not match"
+msgstr "Ένα κλειδί δεν ταίριαζε"
+
+msgid "The emoji did not match"
+msgstr "Τα emoji δεν ταίριαζαν"
+
+msgid "Only emoji verification is supported"
+msgstr "Υποστηρίζεται μόνο επαλήθευση με emoji"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Το κλειδί της άλλης συσκευής δεν ταίριαζε με ό,τι είχε δηλώσει"

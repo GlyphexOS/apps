@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "Ζουμ 4×"
 
 msgid "Fit"
-msgstr "Καλή"
+msgstr "Προσαρμογή"
 
 msgid "Rotate"
-msgstr "Περιστρέψτε"
+msgstr "Περιστροφή"
 
 msgid "Details"
 msgstr "Λεπτομέρειες"
@@ -64,8 +64,10 @@ msgstr "Η εικόνα διαγράφεται από την κάρτα."
 msgid "Could not delete"
 msgstr "Δεν ήταν δυνατή η διαγραφή"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s εικόνα"
+msgstr[1] "%s εικόνες"
 
 msgid "All pictures"
 msgstr "Όλες οι φωτογραφίες"
@@ -75,6 +77,3 @@ msgstr "Γκαλερί"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Δεν υπάρχουν φωτογραφίες ακόμα. Βάλτε τις εικόνες στο φάκελο Εικόνες (με έναν υπολογιστή, ή τις λήψεις του προγράμματος περιήγησης) και θα εμφανιστούν εδώ."
-
-msgid "%s picture%s"
-msgstr ""

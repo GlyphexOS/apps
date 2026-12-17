@@ -18,7 +18,7 @@ msgid "Typewriter"
 msgstr "Γραπτομηχανή"
 
 msgid "Stamps"
-msgstr "Γραμματόσημα"
+msgstr "Σφραγίδες"
 
 msgid "Plain"
 msgstr "Απλό"
@@ -84,13 +84,13 @@ msgid "The Canal"
 msgstr "Το κανάλι"
 
 msgid "Level %d"
-msgstr ""
+msgstr "Επίπεδο %d"
 
 msgid "Puzzle of the day"
 msgstr "Το παζλ της ημέρας"
 
 msgid "At ease"
-msgstr "Με άνεση"
+msgstr "Με την ησυχία σας"
 
 msgid "free"
 msgstr "δωρεάν"
@@ -100,8 +100,8 @@ msgstr "Βρέθηκαν όλα"
 
 msgid "%d word, and %s more that were not in the crossword."
 msgid_plural "%d words, and %s more that were not in the crossword."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d λέξη, και %s ακόμη που δεν ήταν στο σταυρόλεξο."
+msgstr[1] "%d λέξεις, και %s ακόμη που δεν ήταν στο σταυρόλεξο."
 
 msgid "Back"
 msgstr "Πίσω"
@@ -127,19 +127,19 @@ msgid "Perfect"
 msgstr "Τέλεια"
 
 msgid "%d points"
-msgstr ""
+msgstr "%d πόντοι"
 
 msgid "%d in a row"
-msgstr ""
+msgstr "%d στη σειρά"
 
 msgid "Already there"
-msgstr "Ήδη εκεί"
+msgstr "Βρέθηκε ήδη"
 
 msgid "Already in the jar"
 msgstr "Ήδη στο βάζο"
 
 msgid "Bonus word!"
-msgstr "Μπόνους λέξη!"
+msgstr "Επιπλέον λέξη!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Το βάζο είναι γεμάτο: 10 κέρματα"
@@ -148,16 +148,16 @@ msgid "Not in the list"
 msgstr "Δεν υπάρχει στη λίστα"
 
 msgid "That costs %d coins. Bonus words fill the jar."
-msgstr ""
+msgstr "Κοστίζει %d νομίσματα. Οι επιπλέον λέξεις γεμίζουν το βάζο."
 
 msgid "Mix"
-msgstr "Ανακατέψτε"
+msgstr "Ανακάτεμα"
 
 msgid "Letter"
-msgstr "Επιστολή"
+msgstr "Γράμμα"
 
 msgid "Letter · 10"
-msgstr "Επιστολή · 10"
+msgstr "Γράμμα · 10"
 
 msgid "Word"
 msgstr "Λέξη"
@@ -166,10 +166,10 @@ msgid "Word · 25"
 msgstr "Λέξη · 25"
 
 msgid "Jar %d / 5"
-msgstr ""
+msgstr "Βάζο %d / 5"
 
 msgid "Bonus words"
-msgstr "Λέξεις μπόνους"
+msgstr "Επιπλέον λέξεις"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Καμία ακόμα: λέξεις που είναι πραγματικές αλλά όχι στο σταυρόλεξο."
@@ -181,13 +181,13 @@ msgid "OK"
 msgstr "Εντάξει"
 
 msgid "Word Trail"
-msgstr "Λέξη Μονοπάτι"
+msgstr "Μονοπάτι λέξεων"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Σχεδιάστε μια γραμμή ανάμεσα στα γράμματα για να σχηματίσετε μια λέξη. Μπορείτε επίσης να τα πατήσετε ένα προς ένα."
 
 msgid "Tiles"
-msgstr "Πλακάκια"
+msgstr "Πλακίδια"
 
 msgid "Ring"
 msgstr "Δαχτυλίδι"
@@ -201,7 +201,7 @@ msgstr[0] "Ανοίγει με %d αστέρι"
 msgstr[1] "Ανοίγει με %d αστέρια"
 
 msgid "Looks"
-msgstr "Κοιτάζει"
+msgstr "Εμφανίσεις"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -215,7 +215,7 @@ msgid "Words"
 msgstr "Λέξεις"
 
 msgid "Kind of words"
-msgstr "Τι λέξεις"
+msgstr "Είδος λέξεων"
 
 msgid "Everyday words"
 msgstr "Καθημερινές λέξεις"
@@ -258,7 +258,7 @@ msgstr "Λέξεις μέσα"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d επιστολή"
+msgstr[0] "%d γράμμα"
 msgstr[1] "%d γράμματα"
 
 msgid "%d word"
@@ -268,8 +268,8 @@ msgstr[1] "%d λέξεις"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Έτοιμο. %d ημέρα στη σειρά"
+msgstr[1] "Έτοιμο. %d ημέρες στη σειρά"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

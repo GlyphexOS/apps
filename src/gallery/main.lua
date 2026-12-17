@@ -232,7 +232,7 @@ end
 
 local function grid(album)
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  scr:add(ui.Header{ title = album.name, subtitle = trf("%s picture%s%s", #album.pics, (#album.pics == 1 and "" or "s"), (album.dir and ("  ·  " .. album.dir) or "")) })
+  scr:add(ui.Header{ title = album.name, subtitle = trn("%s picture", "%s pictures", #album.pics) .. (album.dir and ("  ·  " .. album.dir) or "") })
   local cols = 3
   local cell = W // cols
   local pager = scr:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = cell, cols = cols, items = album.pics, footer = true,
@@ -287,7 +287,7 @@ end
 
 rescan()
 root = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-local header = root:add(ui.Header{ title = tr("Gallery"), back = function() gx.exit() end, actions = {
+local header = root:add(ui.Header{ title = tr("Gallery"), back = false, actions = {
   { icon = "refresh", fn = function() thumbs = {}; rescan(); albums_pager:set_items(albums); root:redraw("full") end } } })
 local Empty = ui.class(ui.View)
 function Empty:draw_self()
@@ -307,7 +307,7 @@ albums_pager = root:add(ui.Pager{ x = 0, y = 112, w = W, h = H - 112, item_h = 3
     end
     local f, fs = ui.font(28, true), ui.font(22)
     S.text_ellipsis(x + 24, y + h - 74, a.name, f, w - 48)
-    S.text_ellipsis(x + 24, y + h - 74 + f:height() + 2, trf("%s picture%s", #a.pics, (#a.pics == 1 and "" or "s")), fs, w - 48, ui.DARK)
+    S.text_ellipsis(x + 24, y + h - 74 + f:height() + 2, trn("%s picture", "%s pictures", #a.pics), fs, w - 48, ui.DARK)
   end })
 albums_pager.on_item = function(p, a) grid(a) end
 

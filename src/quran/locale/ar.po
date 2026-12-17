@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "مكة"
 
 msgid "Madina"
-msgstr ""
+msgstr "المدينة"
 
 msgid "Fajr"
-msgstr "النار"
+msgstr "الفجر"
 
 msgid "Sunrise"
 msgstr "شروق الشمس"
@@ -24,7 +24,7 @@ msgid "Asr"
 msgstr "عسقلان"
 
 msgid "Maghrib"
-msgstr "المغرب العربي"
+msgstr "المغرب"
 
 msgid "Isha"
 msgstr "إيشا"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "الطريقة"
 
 msgid "Fajr %s°"
-msgstr "النار %s°"
+msgstr "الفجر %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "الساعة %d دقيقة بعد المغرب"
 
 msgid "Isha %s°"
-msgstr "لقد كان %s°"
+msgstr "العشاء %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "كيف يتم عمل الفجر والعشاء"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "الشافي، المالكي، الحنبلي، الشافعي، المالكي، الحنبلي"
 
 msgid "Adjust by minutes"
-msgstr "عدلها بحسب الدقائق"
+msgstr "تعديل بالدقائق"
 
 msgid "To match your mosque"
 msgstr "لكي يتناسب مع مسجدك"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "التعديل"
 
 msgid "The month began"
-msgstr "وبدأ الشهر"
+msgstr "بدأ الشهر"
 
 msgid "2 days later"
 msgstr "وبعد يومين"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "مرة واحدة"
 
 msgid "Morning adhkar"
-msgstr "صباح الخير"
+msgstr "أذكار الصباح"
 
 msgid "Evening adhkar"
-msgstr "مساء الخير"
+msgstr "أذكار المساء"
 
 msgid "Duas of the Quran"
 msgstr "صلوات القرآن الكريم"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "تسبيح"
 
 msgid "Phrase"
-msgstr "جملة"
+msgstr "عبارة"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "انقر في أي مكان للعد  ·  %d في المجموع"
@@ -294,7 +294,7 @@ msgid "Settings"
 msgstr "الإعدادات"
 
 msgid "Text"
-msgstr "النص"
+msgstr "نص"
 
 msgid "Layout, size, translations, tafsir"
 msgstr "التصميم، والحجم، والترجمات، والتفسير"
@@ -309,7 +309,7 @@ msgid "They are loaded again when you open them"
 msgstr "ويتم تحميلها مرة أخرى عندما تفتحها، وتقوم بتحميلها من جديد عندما تغلقها"
 
 msgid "Delete them?"
-msgstr "هل تحذفهم؟"
+msgstr "حذفها؟"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "وتبقى الترجمات والعلامات والملاحظات."
@@ -318,7 +318,7 @@ msgid "Delete"
 msgstr "حذف"
 
 msgid "Deleted"
-msgstr "تم الحذف"
+msgstr "حُذف"
 
 msgid "About"
 msgstr "حول"
@@ -336,7 +336,7 @@ msgstr ""
 "وتحسب أوقات الصلاة والتقويم الهجري؛ فاتبع مسجدك حيثما يختلفان."
 
 msgid "CONTINUE READING"
-msgstr "واصل القراءة"
+msgstr "متابعة القراءة"
 
 msgid "START READING"
 msgstr "ابدأ بالقراءة"
@@ -351,7 +351,7 @@ msgid "VERSE OF THE DAY"
 msgstr "آية اليوم"
 
 msgid "Surahs"
-msgstr "سورة البقرة"
+msgstr "السور"
 
 msgid "Plan"
 msgstr "الخطة"
@@ -360,10 +360,10 @@ msgid "Bookmarks"
 msgstr "الإشارات المرجعية"
 
 msgid "Duas"
-msgstr "ثانيا"
+msgstr "الأدعية"
 
 msgid "Adhkar"
-msgstr "ضحك"
+msgstr "الأذكار"
 
 msgid "Hijri calendar"
 msgstr "التقويم الهجري"
@@ -372,7 +372,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "تم الكشف عنه في %s  ·  %d آية"
 
 msgid "prostration"
-msgstr "الركوع"
+msgstr "سجدة"
 
 msgid "Explained together with verse %d"
 msgstr "يشرح مع الآية %d"
@@ -407,11 +407,23 @@ msgstr "أضف ملاحظة"
 msgid "Every translation"
 msgstr "كل ترجمة"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "لا ترجمات (%d)"
+msgstr[1] "ترجمة واحدة (%d)"
+msgstr[2] "ترجمتان (%d)"
+msgstr[3] "%d ترجمات"
+msgstr[4] "%d ترجمة"
+msgstr[5] "%d ترجمة"
+
 msgid "academic, by a non-Muslim"
 msgstr "أكاديمي، من قبل شخص غير مسلم"
 
 msgid "get"
-msgstr "get"
+msgstr "تنزيل"
+
+msgid "Connect to Wi-Fi first"
+msgstr "اتصل بشبكة الواي فاي أولا -"
 
 msgid "Loading %s…"
 msgstr "أشحن %s…"
@@ -422,26 +434,38 @@ msgstr "%s جاهز"
 msgid "Remove %s"
 msgstr "أزل %s"
 
-msgid "Another language…"
-msgstr "لغة أخرى…"
+msgid "On this reader"
+msgstr "على هذا القارئ"
 
-msgid "Get a translation…"
-msgstr "احصل على ترجمة…"
+msgid "Transliteration"
+msgstr "النقل الحرفي"
 
-msgid "290 translations in 97 languages"
-msgstr "290 ترجمة في 97 لغة"
+msgid "To download: %s"
+msgstr "للتنزيل: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "العربية بحروف لاتينية، للمتابعة أثناء القراءة"
+
+msgid "Arabic only"
+msgstr "العربية فقط"
+
+msgid "Which translation?"
+msgstr "أي ترجمة؟"
 
 msgid "Translations"
 msgstr "الترجمات"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "تظهر تحت كل آية وتبقى على القارئ"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "ما يصل إلى ثلاثة أسطر تحت كل آية؛ واحتفظ بواحدة لإزالتها"
 
 msgid "Verse by verse with translation"
-msgstr ""
+msgstr "آية بآية مع الترجمة"
 
 msgid "Verse by verse, Arabic only"
-msgstr ""
+msgstr "آية بآية، العربية فقط"
 
 msgid "Flowing, like the mushaf"
 msgstr "متدفقة، مثل المصحف، وتتدفق كالماء، كما يجري في الماء"
@@ -458,15 +482,6 @@ msgstr "الترجمات والتحرير"
 msgid "none"
 msgstr "لا شيء"
 
-msgid "Choose a translation?"
-msgstr "هل تريد اختيار ترجمة؟"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "النص العربي على جهاز القراءة، والنص العربي على الجهاز الآخر. ويمكن تحميل الترجمات إلى 97 لغة عبر شبكة الواي فاي وتبقى هنا."
-
-msgid "Choose"
-msgstr "اختيار"
-
 msgid "This is the beginning"
 msgstr "هذه هي البداية"
 
@@ -480,16 +495,16 @@ msgid "Show all"
 msgstr "أظهر الجميع"
 
 msgid "Memorise"
-msgstr "تذكر"
+msgstr "الحفظ"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "تلاوة، ثم انقر على آية للتحقق منها."
 
 msgid "Marked"
-msgstr "علامة"
+msgstr "محددة"
 
 msgid "Mark"
-msgstr "مارك"
+msgstr "وضع علامة"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -501,7 +516,7 @@ msgstr[4] "%d آية"
 msgstr[5] "%d آية"
 
 msgid "Juz %d"
-msgstr "لقد وصلنا إلى %d"
+msgstr "الجزء %d"
 
 msgid "Page %d"
 msgstr "الصفحة %d"
@@ -522,7 +537,7 @@ msgid "There are 604 pages."
 msgstr "يحتوي على 604 صفحات."
 
 msgid "No longer memorised"
-msgstr "لم يعد يتم تخزينها"
+msgstr "لم يعد محفوظًا"
 
 msgid "I know it by heart"
 msgstr "أنا أعرفها من تلقاء نفسي"
@@ -540,10 +555,10 @@ msgid "Rabi al-Awwal"
 msgstr "ربيع الأول"
 
 msgid "Rabi al-Thani"
-msgstr ""
+msgstr "ربيع الآخر"
 
 msgid "Jumada al-Ula"
-msgstr "حمد العلا"
+msgstr "جمادى الأولى"
 
 msgid "Jumada al-Akhirah"
 msgstr "جمعة الآخرة"

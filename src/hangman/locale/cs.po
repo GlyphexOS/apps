@@ -17,14 +17,35 @@ msgstr "Těžké"
 msgid "All"
 msgstr "Vše"
 
+msgid "Animals"
+msgstr "Zvířata"
+
+msgid "Countries"
+msgstr "Země"
+
+msgid "Food"
+msgstr "Jídlo"
+
+msgid "Books"
+msgstr "Knihy"
+
+msgid "Science"
+msgstr "Věda"
+
+msgid "Everyday"
+msgstr "Všední věci"
+
 msgid "Your friend's word"
 msgstr "Slovo tvého přítele"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d vítězství · %d proher · série %d (nejlepších %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s špatně %s vlevo"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Zbývá %s chyba"
+msgstr[1] "Zbývají %s chyby"
+msgstr[2] "Zbývá %s chyb"
 
 msgid "Not in the word: %s"
 msgstr "Ne ve slově: %s"
@@ -57,7 +78,7 @@ msgid "%s words"
 msgstr "%s slov"
 
 msgid "Hangman"
-msgstr "Šibenice"
+msgstr "Oběšenec"
 
 msgid "Category"
 msgstr "Kategorie"
@@ -81,4 +102,4 @@ msgid "At least two letters"
 msgstr "Alespoň dvě písmena"
 
 msgid "Give up"
-msgstr "Vzdej se"
+msgstr "Vzdát to"

@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "מומחה"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "חושב עד שתים-עשרה שניות למסע"
 
 msgid "A draw"
 msgstr "תיקו"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "ציון שטח: אבנים חיות והמקומות שהן מקיפות. הריבועים הקטנים על הלוח מראים מי מקבל מה; אבני עם ריבוע של הצבע השני נחשבות למוות."
 
 msgid "The computer passes"
-msgstr "המחשב עובר"
+msgstr "המחשב מוותר על תורו"
 
 msgid "The computer gives up."
 msgstr "המחשב נכנע."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "לחץ שוב כדי לנגן שם"
 
 msgid "Black to play"
-msgstr "שחור לשחק"
+msgstr "תור השחור"
 
 msgid "White to play"
-msgstr "הלבן לשחק"
+msgstr "תור הלבן"
 
 msgid "Your turn"
 msgstr "תורך"
 
 msgid "took %d"
-msgstr "לקח %d"
+msgstr "נלכדו %d"
 
 msgid "komi %s"
-msgstr "ראה %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "קו: תנגני במקום אחר קודם"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "רבע שעה"
 
 msgid "Play against"
-msgstr "משחקים נגד"
+msgstr "יריב"
 
 msgid "The computer"
 msgstr "המחשב"
@@ -111,10 +111,10 @@ msgid "A friend, on this reader"
 msgstr "חבר, על הקריאה הזו"
 
 msgid "Strength"
-msgstr "כוח"
+msgstr "רמה"
 
 msgid "You are"
-msgstr "אתה כן"
+msgstr "אתם משחקים ב"
 
 msgid "Black (begins)"
 msgstr "שחור (מתחיל)"
@@ -123,7 +123,7 @@ msgid "White"
 msgstr "לבן"
 
 msgid "Handicap"
-msgstr "הנדבק"
+msgstr "מקדמה"
 
 msgid "Komi"
 msgstr "קומי"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "נקודות הלבן מקבל על משחק שני"
 
 msgid "Pass"
-msgstr "עברתי"
+msgstr "ויתור על תור"
 
 msgid "Pass?"
-msgstr "כרטיס?"
+msgstr "לוותר על התור?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "כאשר שניהם עוברים אחד אחרי השני, המשחק מסתיים ונספר."
@@ -150,7 +150,7 @@ msgid "Nothing left to gain: pass."
 msgstr "לא נותר שום דבר להרוויח: עובר."
 
 msgid "Count"
-msgstr "רוזן"
+msgstr "ספירה"
 
 msgid "Even"
 msgstr "שוויון"

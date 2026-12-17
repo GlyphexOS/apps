@@ -107,7 +107,7 @@ msgid "Every day"
 msgstr "Κάθε μέρα"
 
 msgid "Weekdays"
-msgstr "Τις καθημερινές"
+msgstr "Καθημερινές"
 
 msgid "Weekends"
 msgstr "Τα Σαββατοκύριακα"
@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Ρολόι"
 
 msgid "Alarms"
-msgstr "Συναγερμός"
+msgstr "Ξυπνητήρια"
 
 msgid "Timer"
 msgstr "Χρονόμετρο"
@@ -131,10 +131,10 @@ msgid "The clock is not set yet"
 msgstr "Το ρολόι δεν έχει ρυθμιστεί ακόμα"
 
 msgid "It is set the next time Wi-Fi connects."
-msgstr ""
+msgstr "Ρυθμίζεται στην επόμενη σύνδεση Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Επόμενο ξυπνητήρι %s · σε %s"
 
 msgid "No alarm set"
 msgstr "Δεν έχει οριστεί ξυπνητήρι"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Σήμερα"
 
 msgid "same time"
-msgstr "την ίδια στιγμή"
+msgstr "ίδια ώρα"
 
 msgid "Add a city"
 msgstr "Προσθέστε μια πόλη"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Παγκόσμιο ρολόι"
 
 msgid "Move up"
-msgstr "Κουνήσου"
+msgstr "Προς τα πάνω"
 
 msgid "Remove"
 msgstr "Κατάργηση"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "ΕΠΑΝΑΛΑΜΒΆΝΩ"
 
 msgid "Label"
-msgstr "Ετικέτα"
+msgstr "Όνομα"
 
 msgid "Snooze"
 msgstr "Αναβολή"
 
 msgid "Flash the front light"
-msgstr "Αναβοσβήνει το μπροστινό φως"
+msgstr "Αναβόσβημα φωτισμού"
 
 msgid "Delete this alarm"
 msgstr "Διαγραφή αυτής της αφύπνισης"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "Το %s τελείωσε"
 
 msgid "%s timer"
-msgstr "%s χρονοδιακόπτης"
+msgstr "Χρονόμετρο %s"
 
 msgid "Paused"
 msgstr "Σε παύση"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Χτυπά στις %s · ακόμη κι αν κλείσετε την εφαρμογή ή η συσκευή κοιμάται"
 
 msgid "Resume"
-msgstr "Συνέχισε"
+msgstr "Συνέχιση"
 
 msgid "Pause"
 msgstr "Παύση"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "−1 λεπτό"
 
 msgid "QUICK"
-msgstr "ΓΡΉΓΟΡΑ"
+msgstr "ΓΡΗΓΟΡΑ"
 
 msgid "Name: %s"
 msgstr "Όνομα: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Συνέχεια"
 
 msgid "Lap"
-msgstr "Εφημερίδα"
+msgstr "Γύρος"
 
 msgid "Reset"
 msgstr "Επαναφορά"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Εδώ εμφανίζονται οι γύροι. Το χρονόμετρο συνεχίζει να τρέχει όταν κλείνετε την εφαρμογή ή το πρόγραμμα ανάγνωσης τίθεται σε κατάσταση αναμονής."
 
 msgid "LAP"
-msgstr "Η/Υ"
+msgstr "ΓΥΡΟΣ"
 
 msgid "LAP TIME"
 msgstr "ΧΡΌΝΟΣ ΓΎΡΟΥ"
@@ -323,13 +323,13 @@ msgid "Lectern did not accept this setting"
 msgstr "Το ακαδημαϊκό προσωπικό δεν δέχτηκε αυτή τη ρύθμιση"
 
 msgid "time was up"
-msgstr "ο χρόνος είχε τελειώσει"
+msgstr "ο χρόνος τελείωσε"
 
 msgid "the reader slept"
-msgstr "ο αναγνώστης κοιμήθηκε"
+msgstr "η συσκευή μπήκε σε αναστολή"
 
 msgid "book closed"
-msgstr "βιβλίο κλειστό"
+msgstr "το βιβλίο έκλεισε"
 
 msgid "Sleepy cat"
 msgstr "Νυσταγμένη γάτα"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Απλό ρολόι"
 
 msgid "Lectern's reading timer"
-msgstr "Χρονόμετρο ανάγνωσης του αναγνωστηρίου"
+msgstr "Χρονόμετρο ανάγνωσης του Lectern"
 
 msgid "timer this week"
 msgstr "χρονόμετρο αυτή την εβδομάδα"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "διαβάστε με ένα χρονόμετρο"
 
 msgid "average sitting"
-msgstr "μέσος όρος συνεδρίασης"
+msgstr "μέση συνεδρία"
 
 msgid "read until the end"
 msgstr "διαβάστε μέχρι το τέλος"
@@ -371,7 +371,7 @@ msgid "TIMER SETTINGS"
 msgstr "ΡΥΘΜΊΣΕΙΣ ΧΡΟΝΟΔΙΑΚΌΠΤΗ"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr ""
+msgstr "Οι ρυθμίσεις χρονομέτρου του Lectern εμφανίζονται εδώ μόλις εγκατασταθεί το Lectern (GlyphexOS 0.9 ή νεότερο)."
 
 msgid "Usual length"
 msgstr "Συνηθισμένο μήκος"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "Ανενεργό"
 
 msgid "HISTORY"
-msgstr "ΙΣΤΟΡΊΑ"
+msgstr "ΙΣΤΟΡΙΚΟ"
 
 msgid "Clear"
 msgstr "Εκκαθάριση"
@@ -407,7 +407,7 @@ msgid "A book"
 msgstr "Ένα βιβλίο"
 
 msgid "%d min planned · read %d min%s · %s"
-msgstr ""
+msgstr "στόχος %d λεπτά · ανάγνωση %d λεπτά%s · %s"
 
 msgid "%s page"
 msgid_plural "%s pages"

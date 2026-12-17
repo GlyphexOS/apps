@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "ไม่มีผลงานที่เกี่ยวข้องกับหัวข้อ Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "ไม่มี “Hardcover client id.txt” ในโฟลเดอร์ส่วนตัวของคุณ"
+msgstr "ไม่มี “Hardcover client id.txt” ในโฟลเดอร์ของคุณ"
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "พิมพ์หมายเลขคลาวด์ของแอพ Hardcover ของคุณ."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "แอพ Hardcover ของคุณไม่ยอมรับการล็อกอินด้วยรหัส โปรดตรวจสอบให้แน่ใจว่าคุณมีรหัสผ่านที่ถูกต้อง แก้ไขมันที่ hardcover.app/account/developer-apps และเปิด “การอนุญาตให้ใช้งานอุปกรณ์”"
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "แอพ Hardcover ของคุณขาดสิทธิ์ในการใช้งาน ขออภัยด้วยครับ แก้ไขมันที่ hardcover %s."
+msgstr "แอป Hardcover ของคุณขาดสิทธิ์ แก้ไขที่ hardcover.app/account/developer-apps แล้วทำเครื่องหมายที่: %s"
 
 msgid "no answer"
 msgstr "ไม่มีคำตอบ ไม่มีเสียงตอบรับ"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "พิมพ์หมายเลขลูกค้าของแอพ Hardcover ของคุณก่อน คลิกที่นี่เพื่อดูรายละเอียดเพิ่มเติม"
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "ไม่มี “Hardcover token.txt” ในโฟลเดอร์ส่วนตัวของคุณ"
+msgstr "ไม่มี “Hardcover token.txt” ในโฟลเดอร์ของคุณ"
 
 msgid "Type the token."
 msgstr "พิมพ์โค้ดเข้าไป."
@@ -51,7 +51,7 @@ msgid "not signed in"
 msgstr "ยังไม่ได้ล็อกอิน คุณยังไม่ได้ล็อกอิน"
 
 msgid "the %d requests Hardcover allows this month are used up"
-msgstr ""
+msgstr "ใช้คำขอ %d ครั้งที่ Hardcover อนุญาตในเดือนนี้หมดแล้ว"
 
 msgid "Hardcover signed this reader out: sign in again"
 msgstr "หนังสือพิมพ์ Hardcover ได้เซ็นออกจากผู้อ่านคนนี้แล้ว: โปรดเซ็นเข้าใหม่"
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "ไม่มีผู้ใช้"
 
 msgid "Want to read"
-msgstr "อยากอ่านหนังสือ"
+msgstr "อยากอ่าน"
 
 msgid "Currently reading"
-msgstr "กำลังอ่านอยู่ ตอนนี้"
+msgstr "กำลังอ่าน"
 
 msgid "Read"
 msgstr "อ่าน"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "หยุดชั่วคราว กำลังพัก"
 
 msgid "Did not finish"
-msgstr "ยังไม่จบ ยังทำไม่เสร็จ"
+msgstr "อ่านไม่จบ"
 
 msgid "Ignored"
-msgstr "ไม่สนใจ ไม่ได้สนใจ"
+msgstr "ไม่สนใจ"
 
 msgid "no results"
 msgstr "ไม่มีผลลัพธ์"
@@ -105,7 +105,7 @@ msgid "Search"
 msgstr "ค้นหา"
 
 msgid "Lists"
-msgstr ""
+msgstr "รายการ"
 
 msgid "Goals"
 msgstr "เป้าหมาย"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "พิมพ์โทเค็นที่นี่ หรือบันทึกมันเป็น “Hardcover token.txt” ในโฟลเดอร์ส่วนตัวของเครื่องอ่าน (ผ่าน USB หรือ FTP) และอ่านจากแฟ้ม แฟ้มจะถูกลบออกเมื่อโทเค็นทำงานได้ หากไม่ทำเช่นนั้นแฟ้มก็จะถูกลบออก"
 
 msgid "Type the token"
-msgstr "พิมพ์โค้ดเข้าไป"
+msgstr "พิมพ์โทเค็น"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "อ่าน “Hardcover token"
+msgstr "อ่าน “Hardcover token.txt”"
 
 msgid "Back"
 msgstr "กลับ"
 
 msgid "Hardcover"
-msgstr "ปกแข็ง ปกหนังสือพิมพ์"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "ติดตามสิ่งที่คุณอ่าน จัดอันดับและรีวิวหนังสือ รักษาเป้าหมายการอ่านไว้ ขณะที่คุณอ่านบนโคโบนี้ ความคืบหน้าของคุณจะไปยังแผ่นหนังสือหนาโดยอัตโนมัติ"
@@ -156,7 +156,7 @@ msgid "Connect your own Hardcover app (once)"
 msgstr "เชื่อมต่อแอพ Hardcover ของคุณเอง (ครั้งเดียว)"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s."
-msgstr ""
+msgstr "บนโทรศัพท์หรือคอมพิวเตอร์ ลงชื่อเข้าใช้ Hardcover แล้วเปิด %s"
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
 msgstr "เลือก “Mobile, Desktop or CLI” หรือชื่อใดก็ได้ (เช่น Mobile, Desktop, or CLI) “My Kobo”), ปิดการใช้งาน “Device Authorization Grant” และติ๊ก: %s. เก็บไว้."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "พิมพ์หมายเลขลูกค้า พิมพ์ชื่อของลูกค้า"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "อ่าน “Hardcover client id"
+msgstr "อ่าน “Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "เข้าระบบด้วยรหัส"
@@ -183,10 +183,10 @@ msgid "Change"
 msgstr "เปลี่ยน"
 
 msgid "Use a personal token instead"
-msgstr "ใช้สัญลักษณ์ส่วนตัวแทน ใช้ได้กับทุกคน"
+msgstr "ใช้โทเค็นส่วนตัวแทน"
 
 msgid "Signed in as %s"
-msgstr ""
+msgstr "ลงชื่อเข้าใช้เป็น %s"
 
 msgid "Signed in, but your profile could not be read: %s"
 msgstr "ล็อกอินแล้ว แต่ไม่สามารถอ่านโปรไฟล์ของคุณได้: %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "การล็อกอินถูกปฏิเสธบน Hardcover ปกแข็ง"
 
 msgid "Sign-in failed: %s"
-msgstr "การล็อกอินล้มเหลว: %s"
+msgstr "ลงชื่อเข้าใช้ไม่สำเร็จ: %s"
 
 msgid "Signed in"
 msgstr "เข้าระบบแล้ว ล็อกอิน"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "หมายเลขไคลเอนต์ของแอพ Hardcover ของคุณ"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "จาก hardcover"
+msgstr "จาก hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "บันทึก"
@@ -254,8 +254,8 @@ msgstr "เชื่อมต่อกับ Wi-Fi เพื่อดูหน�
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "ยังไม่มีอะไรอยู่บนชั้นนี่เลย ยังไม่ได้ซื้ออะไรเลย หาหนังสือในค้นหา หรือเริ่มอ่านหนังสือบนโคโบนี้ได้เลย"
 
-msgid "%s pages%s"
-msgstr "%s หน้า%s"
+msgid "%s pages"
+msgstr "%s หน้า"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹ หน้า %d จากทั้งหมด %d ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "การค้นหาล้มเหลว: %s"
 
 msgid "Searching Hardcover…"
-msgstr "กำลังค้นหาหนังสือปกแข็ง…"
+msgstr "กำลังค้นหาใน Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "ค้นหาหนังสือใดๆ ที่อยู่ใน Hardcover จากนั้นตั้งสถานะของมัน จัดอันดับหรือเพิ่มเข้าไปในรายการ"
@@ -282,17 +282,14 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s เล่ม"
 
-msgid "%s pages"
-msgstr "%s หน้า"
-
 msgid "%s readers"
 msgstr "ผู้อ่าน %s"
 
 msgid "Search Hardcover"
-msgstr "หนังสือพิมพ์ Hardcover"
+msgstr "ค้นหาใน Hardcover"
 
 msgid "Everyone"
-msgstr ""
+msgstr "ทุกคน"
 
 msgid "Followers"
 msgstr "คนติดตาม"
@@ -307,7 +304,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "ปกแข็ง: ★ %.2f (คะแนน%s)"
 
 msgid "YOUR SHELF"
-msgstr "ชั้นวางของคุณ"
+msgstr "ชั้นหนังสือของคุณ"
 
 msgid "Remove"
 msgstr "นำออก"
@@ -328,7 +325,7 @@ msgid "Update"
 msgstr "อัปเดต"
 
 msgid "Journal"
-msgstr "วารสาร สมุดบันทึก"
+msgstr "บันทึกการอ่าน"
 
 msgid "Add to list"
 msgstr "เพิ่มเข้าไปในรายการ"
@@ -343,7 +340,7 @@ msgid "Put it on a shelf first"
 msgstr "วางไว้บนชั้นก่อนนะ เอาไปเก็บที่ไหนก็ได้"
 
 msgid "Not changed: %s"
-msgstr "ไม่เปลี่ยนแปลง: %s"
+msgstr "เปลี่ยนไม่ได้: %s"
 
 msgid "Remove from your shelves?"
 msgstr "เอาออกจากชั้นวางของเหรอ?"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "หนังสือเล่มนี้"
 
 msgid "Your thoughts…"
-msgstr "ความคิดของคุณ…"
+msgstr "ความคิดเห็นของคุณ…"
 
 msgid "Who can see it?"
 msgstr "ใครจะเห็นมันได้?"
@@ -388,13 +385,13 @@ msgid "The line you want to remember"
 msgstr "คำที่คุณอยากจะจดจำ บรรทัดที่คุณต้องการจดจำ"
 
 msgid "Quote saved"
-msgstr "บันทึกคำอ้างไว้แล้ว ขอบคุณ"
+msgstr "บันทึกคำคมแล้ว"
 
 msgid "Could not load the journal"
 msgstr "ไม่สามารถโหลดบันทึกประจำวันได้ ยกเลิกการตั้งค่า"
 
 msgid "Reading journal"
-msgstr "อ่านบันทึกประจำวัน อ่านหนังสือ"
+msgstr "บันทึกการอ่าน"
 
 msgid "%s books"
 msgstr "%s หนังสือ"
@@ -409,16 +406,16 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "คุณยังไม่ได้ทำรายการ: สร้างรายการบน hardcover.app."
 
 msgid "Your review"
-msgstr "รีวิวของคุณ ขอบคุณมากครับ"
+msgstr "รีวิวของคุณ"
 
 msgid "What did you think?"
 msgstr "คิดว่าไงล่ะ?"
 
 msgid "Publish"
-msgstr "พิมพ์ออกมา เผยแพร่ออกไป"
+msgstr "เผยแพร่"
 
 msgid "Spoilers?"
-msgstr "เรื่องเล่าร้ายเหรอ?"
+msgstr "มีสปอยล์หรือไม่"
 
 msgid "Does your review reveal the plot?"
 msgstr "บทวิจารณ์ของคุณเปิดเผยเรื่องราวหรือไม่?"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "รายการนี้ว่างเปล่า ไม่มีสินค้าในชุด"
 
 msgid "Refreshing…"
-msgstr "น่าชื่นชม…"
+msgstr "กำลังรีเฟรช…"
 
 msgid "You"
 msgstr "คุณ"
@@ -484,7 +481,7 @@ msgid "Last sync %s"
 msgstr "ปรับสมดุลครั้งสุดท้าย %s"
 
 msgid "Not synced yet"
-msgstr "ยังไม่ได้ปรับปรุง ยังไม่มีข้อมูล"
+msgstr "ยังไม่ได้ซิงค์"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "ยังไม่ได้อะไรเลย ยังไม่มีเลย"
 
 msgid "Sign out%s"
-msgstr "ออกจากระบบ%s ออกจากระบบแล้ว"
+msgstr "ออกจากระบบ%s"
 
 msgid " · %s pages"
 msgstr " · %s หน้า"
 
 msgid "Linked"
-msgstr "เชื่อมโยงกันแล้ว"
+msgstr "เชื่อมโยงแล้ว"
 
 msgid "Search Hardcover…"
-msgstr "ค้นหาหนังสือปกแข็ง…"
+msgstr "ค้นหาใน Hardcover…"
 
 msgid "Search for %s"
 msgstr "ค้นหา %s"
@@ -560,16 +557,16 @@ msgid "Which book is “%s”?"
 msgstr "หนังสือเล่มไหนคือ “%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "ซิงค์แล้ว"
 
 msgid "Requests"
-msgstr "คำร้องขอ คำขอ คำขอร้อง"
+msgstr "คำขอ"
 
 msgid "Free member: 5,000 a month"
-msgstr ""
+msgstr "สมาชิกฟรี: 5,000 ต่อเดือน"
 
 msgid "Supporter: 50,000 a month"
-msgstr "ผู้สนับสนุน: 50,000 บาทต่อเดือน ค่าใช้จ่ายในการดำเนินงาน"
+msgstr "ผู้สนับสนุน: 50,000 ต่อเดือน"
 
 msgid "Who can see the quotes?"
 msgstr "ใครจะเห็นคำอ้างอิงได้?"
@@ -593,7 +590,7 @@ msgid "already syncing"
 msgstr "กำลังทำการ sync อยู่แล้ว"
 
 msgid "waiting for Wi-Fi"
-msgstr "รอ Wi-Fi อยู่ครับ"
+msgstr "กำลังรอ Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "ขอบคุณที่ส่งคำร้องขอไว้ในเดือนนี้"

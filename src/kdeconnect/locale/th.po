@@ -14,8 +14,8 @@ msgstr "ต้องการจับคู่กับเครื่องอ
 msgid "Waiting: accept the request on the computer"
 msgstr "กำลังรอ: ตอบรับคำขอบนคอมพิวเตอร์"
 
-msgid "Paired · connected%s"
-msgstr "เชื่อมต่อคู่ · เชื่อมต่อ%s"
+msgid "Paired · connected"
+msgstr "เชื่อมต่อคู่ · เชื่อมต่อ"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "เชื่อมต่อคู่ · ไม่สามารถติดต่อได้ตอนนี้ (Wi-Fi เดียวกัน? กำลังทำงานอยู่หรือไม่?"
@@ -41,14 +41,14 @@ msgstr "ไม่รู้จักข้อผิดพลาด"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "ระบบ Wi-Fi ถูกปิดหรือยังไม่ได้เชื่อมต่อ: คอมพิวเตอร์สามารถค้นหาเครื่องอ่านบัตรผ่านระบบ Wi-Fi ได้เท่านั้น"
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "สามารถเห็นได้ว่าเป็น “%s” ใน KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "สามารถเห็นได้ว่าเป็น “%s” ใน KDE Connect"
 
 msgid "Rename"
 msgstr "เปลี่ยนชื่อ"
 
 msgid "Search again"
-msgstr "ค้นหาอีกครั้ง ขอบคุณมากครับ"
+msgstr "ค้นหาอีกครั้ง"
 
 msgid "Clipboard…"
 msgstr "คลิปบอร์ด…"
@@ -66,10 +66,10 @@ msgstr ""
 "ติดตั้ง KDE Connect บนคอมพิวเตอร์ของคุณ (ลินูคัส: แพกเกจ kdeconnect; วินโดวส์และแมกซ์: kdeconnect.kde.org; กโนม: ส่วนขยาย GSConnect) และให้มันอยู่ในเครือข่าย Wi-Fi เดียวกับเครื่องอ่านบัตร จากนั้นเครื่องอ่านจะปรากฏในรายการอุปกรณ์เป็น “%s” : คู่กับมันจากที่นั่นหรือจากที่นี่"
 
 msgid "Accept"
-msgstr "ยอมรับ ตกลง"
+msgstr "ยอมรับ"
 
 msgid "Decline"
-msgstr "ปฏิเสธ ขอปฏิเสธ"
+msgstr "ปฏิเสธ"
 
 msgid "Send file"
 msgstr "ส่งแฟ้ม"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "เพิ่มเติม"
 
 msgid "Pair"
-msgstr "คู่ ใช่คู่"
+msgstr "จับคู่"
 
 msgid "Files"
 msgstr "ไฟล์"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "จาก %s"
 
 msgid "to %s"
-msgstr "ไปยัง %s"
+msgstr "ถึง %s"
 
 msgid "failed: %s"
 msgstr "ล้มเหลว: %s"
@@ -102,7 +102,7 @@ msgid "Paired with %s"
 msgstr "ถูกจับคู่กับ %s"
 
 msgid "Send to %s"
-msgstr ""
+msgstr "ส่งไปยัง %s"
 
 msgid "No file manager"
 msgstr "ไม่มีระบบจัดการแฟ้ม ไม่มีโปรแกรมจัดการไฟล์"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "สิ่งที่คุณคัดลอกไปก่อนหน้านี้บนเครื่องอ่าน"
 
 msgid "Sent"
-msgstr "อีเมล์"
+msgstr "ส่งแล้ว"
 
 msgid "Ping"
-msgstr "ปิ้ง ปิง"
+msgstr "ส่งสัญญาณ"
 
 msgid "A notification on the computer"
 msgstr "การแจ้งเตือนบนคอมพิวเตอร์"
 
 msgid "Pinged"
-msgstr "ถูกส่ง"
+msgstr "ส่งสัญญาณแล้ว"
 
 msgid "Unpair"
-msgstr "ถอดคู่"
+msgstr "เลิกจับคู่"
 
 msgid "Forget this computer"
 msgstr "ลืมคอมพิวเตอร์ไปซะ อย่ามายุ่งกับมันเลย"
 
 msgid "Unpair %s?"
-msgstr "ยกเลิกการจับคู่ %s?"
+msgstr "เลิกจับคู่กับ %s หรือไม่"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "มันจะไม่สามารถส่งอะไรได้อีกต่อไปจนกว่าคุณจะจับคู่อีกครั้ง"
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "คัดลอกแล้ว"
 
 msgid "Paired"
-msgstr "คู่กัน เข้าคู่กัน"
+msgstr "จับคู่แล้ว"
 
 msgid "Accept the request on the computer"
 msgstr "ยอมรับคำขอบนคอมพิวเตอร์ ขอบคุณ"

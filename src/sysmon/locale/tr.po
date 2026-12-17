@@ -9,37 +9,37 @@ msgid "USB power"
 msgstr "USB güç"
 
 msgid "on battery"
-msgstr "pil üzerinde"
+msgstr "pille çalışıyor"
 
 msgid "Battery"
 msgstr "Pil"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · sağlık %d%%"
 
 msgid "Power draw"
-msgstr "Güç çarpışıyor"
+msgstr "Güç tüketimi"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "%s kaldı"
 
 msgid "time left: learning"
-msgstr "geri kalan zaman: öğrenmek"
+msgstr "kalan süre: hesaplanıyor"
 
 msgid "%d interrupts/s"
 msgstr "%d kesme/s"
 
 msgid "Memory free"
-msgstr "Bellek boş"
+msgstr "Boş bellek"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%d MB'lık bir dosya · bu uygulama %d KB"
 
 msgid "Storage free"
-msgstr "Depolama ücretsiz"
+msgstr "Boş depolama"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Koştu"
+msgstr "Çalışma süresi"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"

@@ -17,14 +17,34 @@ msgstr "Δύσκολο"
 msgid "All"
 msgstr "Όλα"
 
+msgid "Animals"
+msgstr "Ζώα"
+
+msgid "Countries"
+msgstr "Χώρες"
+
+msgid "Food"
+msgstr "Φαγητό"
+
+msgid "Books"
+msgstr "Βιβλία"
+
+msgid "Science"
+msgstr "Επιστήμη"
+
+msgid "Everyday"
+msgstr "Καθημερινά"
+
 msgid "Your friend's word"
 msgstr "Τον λόγο του φίλου σου"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d νίκες · %d ήττες · σερί %d (καλύτερα %d)"
 
-msgid "%s wrong %s left"
-msgstr ""
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Μένει %s λάθος"
+msgstr[1] "Μένουν %s λάθη"
 
 msgid "Not in the word: %s"
 msgstr "Όχι στη λέξη: %s"
@@ -81,4 +101,4 @@ msgid "At least two letters"
 msgstr "Τουλάχιστον δύο γράμματα"
 
 msgid "Give up"
-msgstr "Παραδώσου"
+msgstr "Παράδοση"

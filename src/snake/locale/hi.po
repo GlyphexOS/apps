@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Relaxed"
-msgstr "आराम से"
+msgstr "आरामदायक"
 
 msgid "Normal"
 msgstr "सामान्य"
 
 msgid "Fast"
-msgstr "तेज"
+msgstr "तेज़"
 
 msgid "Score %s"
 msgstr "स्कोर %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "सर्वश्रेष्ठ %s"
 
 msgid ", walls"
-msgstr ", दीवारें"
+msgstr ", दीवारों के साथ"
 
 msgid ", wraps around"
-msgstr ", चारों ओर लपेटता है"
+msgstr ", बिना दीवारों के"
 
 msgid "Game over · tap to play again"
 msgstr "खेल खत्म · फिर से खेलने के लिए टैप करें"
@@ -42,7 +42,7 @@ msgid " · walls"
 msgstr " · दीवारें"
 
 msgid " · wraps around"
-msgstr " · चारों ओर लपेटता है"
+msgstr " · बिना दीवारों के"
 
 msgid "Walls: on"
 msgstr "दीवारें: चालू"

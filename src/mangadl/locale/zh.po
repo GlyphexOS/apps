@@ -41,19 +41,19 @@ msgid "From chapter – to chapter"
 msgstr "从一章到下一章"
 
 msgid "For example 1-20"
-msgstr "例如1-20"
+msgstr "例如 1-20"
 
 msgid "No such chapters"
 msgstr "没有这样的章节"
 
 msgid "Still coming out"
-msgstr "还在出来"
+msgstr "连载中"
 
 msgid "Finished"
 msgstr "已读完"
 
 msgid "On hiatus"
-msgstr "现在有间断"
+msgstr "休载中"
 
 msgid "Cancelled"
 msgstr "取消"
@@ -102,19 +102,19 @@ msgid "Off"
 msgstr "关"
 
 msgid "Stop following"
-msgstr "别跟着我"
+msgstr "取消关注"
 
 msgid "Followed: you are told about new chapters."
 msgstr "随后:你被告知新的章节。"
 
 msgid "Order"
-msgstr "秩序"
+msgstr "顺序"
 
 msgid "Read"
 msgstr "阅读"
 
 msgid "Download again"
-msgstr "再次下载"
+msgstr "重新下载"
 
 msgid "Delete the file"
 msgstr "删除文件"
@@ -123,7 +123,7 @@ msgid "Already in the queue"
 msgstr "已经排队了"
 
 msgid "Following"
-msgstr "下面"
+msgstr "已关注"
 
 msgid "Follow"
 msgstr "关注"
@@ -161,6 +161,9 @@ msgstr "多种语言"
 msgid "Languages on MangaDex"
 msgstr "语言在MangaDex"
 
+msgid "Add a source first (Browse)."
+msgstr "请先添加来源（浏览）。"
+
 msgid "Searching…"
 msgstr "正在搜索…"
 
@@ -197,6 +200,34 @@ msgstr "存储库的地址"
 msgid "Add"
 msgstr "添加"
 
+msgid "Close"
+msgstr "关闭"
+
+msgid "Copy the address"
+msgstr "复制地址"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Open in Browser"
+msgstr "在浏览器中打开"
+
+msgid "Where to find repositories"
+msgstr "在哪里找到仓库"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"本应用不附带任何来源。社区在此维护扩展仓库列表：\n"
+"\n"
+"%s\n"
+"\n"
+"在那里复制仓库地址，然后添加到这里。GlyphexOS 与这些网站没有关系，也不对其进行审核。"
+
 msgid "Switch this source off"
 msgstr "关闭此源"
 
@@ -216,26 +247,32 @@ msgstr "添加扩展库…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "您在Mihon或其分支中使用的地址"
 
+msgid "A list kept by the community"
+msgstr "由社区维护的列表"
+
 msgid "How sources work"
 msgstr "来源如何工作"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>本应用不附带任何来源。网站来自<b>扩展仓库</b>，也就是 Mihon 及其衍生应用使用的地址：在这里添加一个，然后开启你想要的网站。</p><p>扩展本身是 Android 程序，无法在本阅读器上运行。但大多数扩展对应的是用少数几种相同系统搭建的数百个网站，而本应用能识别这些系统。有些网站无法使用：只允许完整浏览器访问的，以及故意隐藏页面的。</p><p>你可以用 Lua 自己编写来源，放入 <i>.local/share/org.glyphex.mangadl/sources</i> 文件夹。</p><p>GlyphexOS 与任何网站或仓库都没有关系。请只下载允许你下载的内容，并支持作者：购买你喜爱的作品。</p>"
 
 msgid "Hold one to switch it off"
 msgstr "按住一个键可关机"
 
+msgid "None yet: add an extension repository"
+msgstr "还没有：请添加扩展仓库"
+
 msgid "Stopped: %s"
-msgstr "停止: %s"
+msgstr "已停止：%s"
 
 msgid "making the comic"
-msgstr "制作漫画"
+msgstr "正在生成漫画"
 
 msgid "page %d of %d"
-msgstr ""
+msgstr "第 %d 页，共 %d 页"
 
 msgid "waiting"
-msgstr "等待"
+msgstr "等待中"
 
 msgid "Try again"
 msgstr "重试"
@@ -272,7 +309,7 @@ msgid "Empty the queue?"
 msgstr "清空队列？"
 
 msgid "Empty"
-msgstr "空，空了"
+msgstr "空"
 
 msgid "Best on this reader"
 msgstr "这个读者最喜欢的"
@@ -281,7 +318,7 @@ msgid "Fixed layout, for other readers and apps too"
 msgstr "固定布局,对于其他阅读器和应用程序也一样"
 
 msgid "Nothing"
-msgstr "什么都没有"
+msgstr "无"
 
 msgid "Margins"
 msgstr "页边距"
@@ -290,13 +327,13 @@ msgid "Margins and page numbers"
 msgstr "页边空白和页码"
 
 msgid "Split"
-msgstr "分裂"
+msgstr "拆分"
 
 msgid "Two pages, the right one first for manga"
 msgstr "两页，右边第一页是漫画"
 
 msgid "Turn"
-msgstr "转身"
+msgstr "旋转"
 
 msgid "One page, the reader held sideways"
 msgstr "一页,读者侧着"
@@ -328,9 +365,6 @@ msgstr "永远不要放大"
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "小页面保持小；大页面总是缩小"
 
-msgid "Leave"
-msgstr "离开"
-
 msgid "Close wide gaps between rows"
 msgstr "行间间距要大"
 
@@ -356,16 +390,16 @@ msgid "In the page's colour"
 msgstr "用页面的颜色"
 
 msgid "White"
-msgstr "白色"
+msgstr "白方"
 
 msgid "Black"
-msgstr "黑色"
+msgstr "黑方"
 
 msgid "File"
 msgstr "档案"
 
 msgid "Crop"
-msgstr "剪切"
+msgstr "裁剪"
 
 msgid "How boldly to crop"
 msgstr "如何大胆地修剪"
@@ -380,7 +414,7 @@ msgid "Also over dirty scans"
 msgstr "还有超过脏扫描"
 
 msgid "Double pages"
-msgstr "双页"
+msgstr "跨页"
 
 msgid "Reading direction"
 msgstr "阅读方向"
@@ -389,7 +423,7 @@ msgid "Size"
 msgstr "大小"
 
 msgid "Gaps between panels"
-msgstr "板之间的间隙"
+msgstr "分格间距"
 
 msgid "Cut long strips into screens"
 msgstr "将长条切成筛子"
@@ -401,7 +435,7 @@ msgid "Gamma"
 msgstr "伽玛射线"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 保持灰度不变；数值越大越深"
 
 msgid "Deepen black and white"
 msgstr "黑白色调更深"
@@ -410,7 +444,7 @@ msgid "Pale scans get real blacks"
 msgstr "浅色扫描得到真正的黑色"
 
 msgid "Smooth screentones"
-msgstr "平滑的屏幕音调"
+msgstr "平滑网点"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "对于点状区域的波浪图案;稍微软一些"
@@ -419,7 +453,7 @@ msgid "Sharpen"
 msgstr "锐化"
 
 msgid "Borders"
-msgstr "边界"
+msgstr "边框"
 
 msgid "To fill the screen around the page"
 msgstr "填充屏幕周围的页面"
@@ -494,7 +528,7 @@ msgid "Notifications"
 msgstr "通知"
 
 msgid "When downloads are done and when there are new chapters"
-msgstr ""
+msgstr "下载完成时以及有新章节时"
 
 msgid "Look for new chapters"
 msgstr "寻找新的章节"
@@ -505,14 +539,14 @@ msgstr "删除已读完的章节"
 msgid "Only files this app made"
 msgstr "仅此应用程序创建的文件"
 
+msgid "Show adult sources and manga"
+msgstr "显示成人资源和漫画"
+
 msgid "Smaller pictures from MangaDex"
 msgstr "较小的图片来自MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "更快,而且对于这个屏幕来说还够好"
-
-msgid "Show adult sources and manga"
-msgstr "显示成人资源和漫画"
 
 msgid "Settings"
 msgstr "设置"
@@ -535,6 +569,9 @@ msgstr "没有新章节"
 
 msgid "Its source is switched off."
 msgstr "电源关闭."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "本应用不附带任何来源。点按“浏览”添加 Mihon 所用的那种扩展仓库，并选择你想要的网站。"
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "在浏览或搜索下找到漫画,然后下载章节或关注它。 您关注的系列会在这里显示,并且有新章节数量。"
@@ -561,7 +598,7 @@ msgid "Chapter %s"
 msgstr "%s章"
 
 msgid "One-shot"
-msgstr "一次性"
+msgstr "单篇"
 
 msgid "this chapter is encrypted by the site"
 msgstr "本章由网站加密"

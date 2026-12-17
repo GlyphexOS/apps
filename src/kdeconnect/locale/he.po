@@ -14,8 +14,8 @@ msgstr "רוצה להתחבר עם הקוראים האלה"
 msgid "Waiting: accept the request on the computer"
 msgstr "במתנה: לקבל את הבקשה על המחשב"
 
-msgid "Paired · connected%s"
-msgstr "התאחד · מחובר%s"
+msgid "Paired · connected"
+msgstr "התאחד · מחובר"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "· לא ניתן להגיע אליו כעת (אותו Wi-Fi? (האם ניתן להשתמש ב-KDE Connect?"
@@ -41,14 +41,14 @@ msgstr "שגיאה לא ידועה"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "ה-Wi-Fi כבוי או לא מחובר: המחשבים יכולים למצוא את הקרן רק ברשת Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "נראה כ-\"%s\" ב-KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "נראה כ-\"%s\" ב-KDE Connect"
 
 msgid "Rename"
 msgstr "שינוי שם"
 
 msgid "Search again"
-msgstr "חפש שוב"
+msgstr "חיפוש חוזר"
 
 msgid "Clipboard…"
 msgstr "מקלדת…"
@@ -66,7 +66,7 @@ msgstr ""
 "התקן את KDE Connect במחשב שלך (לינוקס: חבילת kdeconnect; חלונות ומוקוס: kdeconnect.kde.org; גנוום: הרחבה GSConnect) ושמור אותו באותו Wi-Fi כמו הקריא. לאחר מכן, הקריאה מופיעה ברשימת המכשירים שלה כ\"%s\": התאימו אותה משם או מכאן."
 
 msgid "Accept"
-msgstr "אני מקבל"
+msgstr "אישור"
 
 msgid "Decline"
 msgstr "דחייה"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "עוד"
 
 msgid "Pair"
-msgstr "זוג"
+msgstr "צימוד"
 
 msgid "Files"
 msgstr "קבצים"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "מ-%s"
 
 msgid "to %s"
-msgstr "ל-%s"
+msgstr "אל %s"
 
 msgid "failed: %s"
-msgstr "כשל: %s"
+msgstr "נכשל: %s"
 
 msgid "Pair with %s?"
 msgstr "לזיין את %s?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "מה העתקתם לאחרונה על הקריאה, מה העתקתם בפעם האחרונה על הקריאה"
 
 msgid "Sent"
-msgstr "שלח"
+msgstr "נשלח"
 
 msgid "Ping"
-msgstr "פינג"
+msgstr "צלצול"
 
 msgid "A notification on the computer"
 msgstr "הודעה על המחשב"
 
 msgid "Pinged"
-msgstr "נגמר הזמן"
+msgstr "הצלצול נשלח"
 
 msgid "Unpair"
-msgstr "התפרק"
+msgstr "ביטול צימוד"
 
 msgid "Forget this computer"
 msgstr "תשכח מהמחשב הזה"
 
 msgid "Unpair %s?"
-msgstr "לפרק את הזוגיות של %s?"
+msgstr "לבטל צימוד עם %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "הוא לא יכול לשלוח יותר כלום עד שתזדווג איתו שוב, אז תחזרי למצב ה-\"התחבר."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "הועתק"
 
 msgid "Paired"
-msgstr "זוג"
+msgstr "מצומד"
 
 msgid "Accept the request on the computer"
 msgstr "לקבל את הבקשה על המחשב"

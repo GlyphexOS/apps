@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "Расслабленный"
+msgstr "Свободно"
 
 msgid "Normal"
 msgstr "Обычный"
@@ -17,14 +17,14 @@ msgstr "Быстро"
 msgid "Score %s"
 msgstr "Оценка %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "Лучший: %s"
 
 msgid ", walls"
-msgstr ", стены"
+msgstr ", со стенами"
 
 msgid ", wraps around"
-msgstr ", оборачивается вокруг"
+msgstr ", без стен"
 
 msgid "Game over · tap to play again"
 msgstr "Игра закончена · нажмите, чтобы сыграть снова"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · стены"
 
 msgid " · wraps around"
-msgstr " · оборачивается"
+msgstr " · без стен"
 
 msgid "Walls: on"
-msgstr "Стены: на"
+msgstr "Стены: вкл."
 
 msgid "Walls: off (wraps around)"
 msgstr "Стены: выключены (окружает)"

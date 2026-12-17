@@ -272,7 +272,7 @@ function Board:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   local lv = level()
   local turn = (#moves % 2) + 1
-  local head = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (you == 1 and "black" or "white"), lv.name))
+  local head = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (you == 1 and tr("Black") or tr("White")), lv.name))
   S.text(BX - 20, 24, head, ui.font(26, true))
   local stat = message or (winner and "") or (busy and tr("Thinking…")) or
     (st.mode == "two" and (trf("%s to play", (turn == 1 and tr("Black") or tr("White")))) or (turn == you and tr("Your move") or ""))

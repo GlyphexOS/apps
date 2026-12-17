@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "Psací stroj"
 
 msgid "Stamps"
-msgstr "Známky"
+msgstr "Razítka"
 
 msgid "Plain"
-msgstr "Jednoduché"
+msgstr "Prosté"
 
 msgid "Disc"
-msgstr "Disk"
+msgstr "Kotouč"
 
 msgid "Night"
 msgstr "Noc"
@@ -108,7 +108,7 @@ msgid "Back"
 msgstr "Zpět"
 
 msgid "Another one"
-msgstr "Ještě jeden"
+msgstr "Ještě jedno"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -123,10 +123,10 @@ msgid "Done"
 msgstr "Hotovo"
 
 msgid "Well done"
-msgstr "Dobrá práce"
+msgstr "Výborně"
 
 msgid "Perfect"
-msgstr "Perfektní"
+msgstr "Skvěle"
 
 msgid "%d points"
 msgstr "%d bodů"
@@ -135,7 +135,7 @@ msgid "%d in a row"
 msgstr "%d v řadě"
 
 msgid "Already there"
-msgstr "Už je tam"
+msgstr "Už je nalezeno"
 
 msgid "Already in the jar"
 msgstr "Již ve sklenici"
@@ -153,13 +153,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "To stojí %d mincí. Bonusová slova naplní sklenici."
 
 msgid "Mix"
-msgstr "Mix"
+msgstr "Zamíchat"
 
 msgid "Letter"
-msgstr "Dopis"
+msgstr "Písmeno"
 
 msgid "Letter · 10"
-msgstr "Dopis · 10"
+msgstr "Písmeno · 10"
 
 msgid "Word"
 msgstr "Slovo"
@@ -189,10 +189,10 @@ msgid "Draw a line through the letters to make a word. You can also tap them one
 msgstr "Nakreslete čáru přes písmena a vytvořte slovo. Můžete je také klepnout jeden po druhém."
 
 msgid "Tiles"
-msgstr "Dlaždice"
+msgstr "Kameny"
 
 msgid "Ring"
-msgstr "Prsten"
+msgstr "Prstenec"
 
 msgid "Backdrop"
 msgstr "Pozadí"
@@ -204,7 +204,7 @@ msgstr[1] "Otevírá se %d hvězdičkami"
 msgstr[2] "Otevře se s %d hvězdičkami"
 
 msgid "Looks"
-msgstr "Podívejte se"
+msgstr "Vzhled"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -213,13 +213,13 @@ msgstr[1] "Máte %d hvězdičky"
 msgstr[2] "Máte %d hvězdiček"
 
 msgid "Letters"
-msgstr "Dopisy"
+msgstr "Písmena"
 
 msgid "Words"
 msgstr "Slova"
 
 msgid "Kind of words"
-msgstr "Taková slova"
+msgstr "Druh slov"
 
 msgid "Everyday words"
 msgstr "Každodenní slova"
@@ -262,9 +262,9 @@ msgstr "Slova v"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d dopis"
+msgstr[0] "%d písmeno"
 msgstr[1] "%d písmena"
-msgstr[2] "%d dopisů"
+msgstr[2] "%d písmen"
 
 msgid "%d word"
 msgid_plural "%d words"
@@ -274,9 +274,9 @@ msgstr[2] "%d slov"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Hotovo. %d den v řadě"
+msgstr[1] "Hotovo. %d dny v řadě"
+msgstr[2] "Hotovo. %d dní v řadě"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

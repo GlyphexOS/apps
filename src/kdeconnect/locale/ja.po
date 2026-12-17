@@ -14,8 +14,8 @@ msgstr "このリーダーとペアリングしたい"
 msgid "Waiting: accept the request on the computer"
 msgstr "待ち：コンピュータで要求を受け入れる"
 
-msgid "Paired · connected%s"
-msgstr "ペア化 · %sに接続"
+msgid "Paired · connected"
+msgstr "ペアリング済み · 接続中"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "ペアリング済み · 現在接続できません（同じWi-Fi？ 』（KDE Connect running?"
@@ -41,14 +41,14 @@ msgstr "未知のエラー"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fiがオフまたは接続されていない: コンピュータはWi-Fi上でのみリーダーを見つけることができる。"
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "KDE Connect %2$s に “%1$s” として表示されます"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "KDE Connectでは「%s」と表示されます"
 
 msgid "Rename"
 msgstr "名前を変更"
 
 msgid "Search again"
-msgstr "もう一度検索してください"
+msgstr "もう一度検索"
 
 msgid "Clipboard…"
 msgstr "クリップボード…"
@@ -66,10 +66,10 @@ msgstr ""
 "コンピュータにKDE Connectをインストール（Linux: kdeconnectパッケージ、WindowsとMacOS: kdeconnect.kde.org、GNOME:GSConnect拡張機能）し、リーダーと同じWi-Fiネットワークに接続しておく。 リーダーはデバイスリストに “%s” として表示されます。"
 
 msgid "Accept"
-msgstr "受け入れます"
+msgstr "承認"
 
 msgid "Decline"
-msgstr "断る"
+msgstr "拒否"
 
 msgid "Send file"
 msgstr "ファイルを送る"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "その他"
 
 msgid "Pair"
-msgstr "ペアだ"
+msgstr "ペアリング"
 
 msgid "Files"
 msgstr "ファイル"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "%sからです"
 
 msgid "to %s"
-msgstr "%s に送信します"
+msgstr "%sへ"
 
 msgid "failed: %s"
 msgstr "失敗: %s"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "読み取り装置に最後にコピーしたもの"
 
 msgid "Sent"
-msgstr "送信者"
+msgstr "送信しました"
 
 msgid "Ping"
-msgstr "ピン"
+msgstr "呼び出す"
 
 msgid "A notification on the computer"
 msgstr "コンピュータに通知が表示されます"
 
 msgid "Pinged"
-msgstr "ピンギング"
+msgstr "呼び出しました"
 
 msgid "Unpair"
-msgstr "ペアを解除しろ"
+msgstr "ペアリング解除"
 
 msgid "Forget this computer"
 msgstr "コンピュータは忘れろ"
 
 msgid "Unpair %s?"
-msgstr "%s のペアを解除しますか？"
+msgstr "%sとのペアリングを解除しますか?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "もう一度ペアリングするまでは何も送信できない。"
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "コピーしました"
 
 msgid "Paired"
-msgstr "ペア"
+msgstr "ペアリング済み"
 
 msgid "Accept the request on the computer"
 msgstr "コンピュータで要求を受け入れます"

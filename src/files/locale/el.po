@@ -27,13 +27,13 @@ msgid "Home"
 msgstr "Αρχική"
 
 msgid "SD card"
-msgstr ""
+msgstr "Κάρτα SD"
 
 msgid "Attach %s"
 msgstr "Επισυνάψτε το %s"
 
 msgid "Attach"
-msgstr "Συνδέστε"
+msgstr "Επισύναψη"
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -47,11 +47,13 @@ msgstr "Αντιγραφή του %s: ανοίξτε ένα φάκελο και 
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s για μετακίνηση: ανοίξτε ένα φάκελο και πατήστε Επικόλληση"
 
-msgid "Delete %s item%s?"
-msgstr ""
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Διαγραφή %s στοιχείου;"
+msgstr[1] "Διαγραφή %s στοιχείων;"
 
 msgid "They are deleted from the SD card. This cannot be undone."
-msgstr ""
+msgstr "Διαγράφονται από την κάρτα SD. Δεν αναιρείται."
 
 msgid "Delete"
 msgstr "Διαγραφή"
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "Αντιγραφή %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Σταματημένο: %s"
+msgstr "Διακόπηκε: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Μετακινήθηκε %s στοιχείο"
+msgstr[1] "Μετακινήθηκαν %s στοιχεία"
 
-msgid "Moved "
-msgstr "Μετακινηθήκαμε "
-
-msgid "Copied "
-msgstr "Αντιγράφηκε "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Αντιγράφηκε %s στοιχείο"
+msgstr[1] "Αντιγράφηκαν %s στοιχεία"
 
 msgid "New folder"
 msgstr "Νέος φάκελος"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Δεν υπάρχει εγκατεστημένη εφαρμογή που να ανοίγει αυτό το είδος αρχείου"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Ανοίγει πάντα αρχεία .%s"
 
 msgid "Reading manager"
 msgstr "Εφαρμογή ανάγνωσης"
@@ -159,22 +162,22 @@ msgid "App"
 msgstr "Παράρτημα"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "Το %s ανοίγει πλέον όλα τα αρχεία .%s"
 
 msgid "Open “%s” with"
-msgstr ""
+msgstr "Άνοιγμα του «%s» με"
 
 msgid "Forget choice"
-msgstr "Ξεχάστε τις επιλογές"
+msgstr "Να ξεχαστεί η επιλογή"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Τα αρχεία .%s ανοίγουν ξανά με την προεπιλεγμένη εφαρμογή"
 
 msgid "No app opens this kind of file."
 msgstr "Καμία εφαρμογή δεν ανοίγει αυτό το είδος αρχείου."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Κρατήστε πατημένη μια εφαρμογή για να ανοίγει πάντα αρχεία .%s"
 
 msgid "Cannot open “%s”"
 msgstr "Αδυναμία ανοίγματος του “%s”"
@@ -185,17 +188,19 @@ msgstr "Άνοιγμα με…"
 msgid "Where: %s"
 msgstr "Πού: %s"
 
-msgid "Size: %s%s"
-msgstr "Μέγεθος: %s%s"
+msgid "Size: %s"
+msgstr "Μέγεθος: %s"
 
-msgid " in %d file%s"
-msgstr ""
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d αρχείο"
+msgstr[1] "%d αρχεία"
 
 msgid "Changed: %s"
 msgstr "Αλλαγή: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Τύπος: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (ανοίγει πάντα με %s)"
@@ -228,10 +233,10 @@ msgid "Delete “%s”?"
 msgstr "Διαγραφή “%s”;"
 
 msgid "The folder and everything in it are deleted from the SD card."
-msgstr ""
+msgstr "Ο φάκελος και όλα όσα περιέχει διαγράφονται από την κάρτα SD."
 
 msgid "The file is deleted from the SD card. This cannot be undone."
-msgstr ""
+msgstr "Το αρχείο διαγράφεται από την κάρτα SD. Δεν αναιρείται."
 
 msgid "Details"
 msgstr "Λεπτομέρειες"

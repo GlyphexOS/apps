@@ -14,8 +14,8 @@ msgstr "Ingin berpasangan dengan pembaca ini"
 msgid "Waiting: accept the request on the computer"
 msgstr "Menanti: menerima permintaan pada komputer"
 
-msgid "Paired · connected%s"
-msgstr "Berpasangan · terhubung%s"
+msgid "Paired · connected"
+msgstr "Berpasangan · terhubung"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Terpasang · tidak dapat dijangkau sekarang (Wi-Fi yang sama? KDE Connect running?"
@@ -41,8 +41,8 @@ msgstr "kesalahan tidak diketahui"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi dimatikan atau tidak terhubung: komputer hanya dapat menemukan pembaca pada Wi-Fi."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Tampak sebagai “%s” di KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Tampak sebagai “%s” di KDE Connect"
 
 msgid "Rename"
 msgstr "Ganti nama"
@@ -69,7 +69,7 @@ msgid "Accept"
 msgstr "Terima"
 
 msgid "Decline"
-msgstr "Ditolak"
+msgstr "Tolak"
 
 msgid "Send file"
 msgstr "Kirim berkas"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Lainnya"
 
 msgid "Pair"
-msgstr "Pair"
+msgstr "Pasangkan"
 
 msgid "Files"
 msgstr "Berkas"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "dari %s"
 
 msgid "to %s"
-msgstr "to %s"
+msgstr "ke %s"
 
 msgid "failed: %s"
 msgstr "gagal: %s"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Apa yang terakhir Anda salin pada pembaca"
 
 msgid "Sent"
-msgstr "Sent"
+msgstr "Terkirim"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Bunyikan"
 
 msgid "A notification on the computer"
 msgstr "Sebuah notifikasi di komputer"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Sinyal dikirim"
 
 msgid "Unpair"
-msgstr "Unpair"
+msgstr "Lepas pasangan"
 
 msgid "Forget this computer"
 msgstr "Lupakan komputer ini"
 
 msgid "Unpair %s?"
-msgstr "Unpair %s?"
+msgstr "Lepas pasangan %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Ponsel tidak bisa lagi mengirimkan apapun sampai Anda menyatukannya kembali."

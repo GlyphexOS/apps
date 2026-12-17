@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "δεν ήταν δυνατή η δημιουργία του στόχου σας στο Σκληρό εξώφυλλο: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Δεν υπάρχει στον αρχικό σας φάκελο."
+msgstr "Δεν υπάρχει «Hardcover client id.txt» στον φάκελό σας."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Πληκτρολογήστε το Αναγνωριστικό πελάτη της εφαρμογής σας με σκληρό εξώφυλλο."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "Αυτό δεν μοιάζει με αναγνωριστικό πελάτη: αντιγράψτε αυτό που εμφανίζεται κάτω από την εφαρμογή σας στη διεύθυνση Λογαριασμός/εφαρμογές-προγραμματιστών."
 
 msgid "no connection"
-msgstr "δεν υπάρχει σύνδεση"
+msgstr "χωρίς σύνδεση"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Το δεν γνωρίζει αυτό το Αναγνωριστικό πελάτη. Ελέγξτε το στην εφαρμογή σας στη διεύθυνση και, στη συνέχεια, πατήστε \"Αλλαγή\" για να το πληκτρολογήσετε ξανά."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Η εφαρμογή σκληρού εξώφυλλου δεν επιτρέπει την είσοδο με κωδικό. Επεξεργαστείτε το στη διεύθυνση και ενεργοποιήστε την επιλογή «Χορήγηση εξουσιοδότησης συσκευής» (Εκχώρηση εξουσιοδότησης συσκευής»)."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Η εφαρμογή σας δεν διαθέτει δικαιώματα. Επεξεργαστείτε το στη διεύθυνση και επιλέξτε: %s."
+msgstr "Από την εφαρμογή σας στο Hardcover λείπουν άδειες. Επεξεργαστείτε την στο hardcover.app/account/developer-apps και επιλέξτε: %s."
 
 msgid "no answer"
 msgstr "καμία απάντηση"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Πληκτρολογήστε πρώτα το Αναγνωριστικό πελάτη της εφαρμογής σας με σκληρό εξώφυλλο"
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Δεν υπάρχει στον αρχικό σας φάκελο."
+msgstr "Δεν υπάρχει «Hardcover token.txt» στον φάκελό σας."
 
 msgid "Type the token."
 msgstr "Πληκτρολογήστε το διακριτικό."
@@ -51,7 +51,7 @@ msgid "not signed in"
 msgstr "δεν έχετε συνδεθεί"
 
 msgid "the %d requests Hardcover allows this month are used up"
-msgstr ""
+msgstr "εξαντλήθηκαν τα %d αιτήματα που επιτρέπει το Hardcover αυτόν τον μήνα"
 
 msgid "Hardcover signed this reader out: sign in again"
 msgstr "Ο αναγνώστης αυτός έχει αποσυνδεθεί: συνδεθείτε ξανά"
@@ -69,7 +69,7 @@ msgid "Want to read"
 msgstr "Θέλω να διαβάσω"
 
 msgid "Currently reading"
-msgstr "Αυτή τη στιγμή διαβάζω"
+msgstr "Διαβάζω τώρα"
 
 msgid "Read"
 msgstr "Διάβασμα"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "Σε παύση"
 
 msgid "Did not finish"
-msgstr "Δεν τελείωσε"
+msgstr "Δεν το τελείωσα"
 
 msgid "Ignored"
 msgstr "Αγνοήθηκε"
@@ -132,22 +132,22 @@ msgid "Personal token"
 msgstr "Προσωπικό διακριτικό"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr ""
+msgstr "Σε τηλέφωνο ή υπολογιστή, συνδεθείτε στο Hardcover και ανοίξτε το %s για να φτιάξετε ένα διακριτικό. Δώστε του αυτές τις άδειες: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr ""
+msgstr "Γράψτε εδώ το διακριτικό ή αποθηκεύστε το ως «Hardcover token.txt» στον προσωπικό φάκελο της συσκευής (με USB ή FTP) και διαβάστε το από το αρχείο. Το αρχείο διαγράφεται μόλις το διακριτικό λειτουργήσει."
 
 msgid "Type the token"
-msgstr "Πληκτρολογήστε το διακριτικό"
+msgstr "Γράψτε το διακριτικό"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Διαβάστε το αρχείο με το σκληρό εξώφυλλο»"
+msgstr "Ανάγνωση του «Hardcover token.txt»"
 
 msgid "Back"
 msgstr "Πίσω"
 
 msgid "Hardcover"
-msgstr "Σκληρό εξώφυλλο"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Παρακολουθήστε τι διαβάζετε, βαθμολογήστε και αξιολογήστε βιβλία, διατηρήστε τους στόχους ανάγνωσης. Καθώς διαβάζετε σε αυτό το η πρόοδό σας μεταβαίνει στο σκληρό εξώφυλλο από μόνη της."
@@ -156,7 +156,7 @@ msgid "Connect your own Hardcover app (once)"
 msgstr "Συνδέστε τη δική σας εφαρμογή σκληρού εξώφυλλου (μία φορά)"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s."
-msgstr ""
+msgstr "Σε τηλέφωνο ή υπολογιστή, συνδεθείτε στο Hardcover και ανοίξτε το %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
 msgstr "Επιλέξτε οποιοδήποτε όνομα (π.χ. Διατηρήστε την επιλογή \"Χορήγηση εξουσιοδότησης συσκευής\" ενεργοποιημένη και επιλέξτε: %s. Αποθήκευση."
@@ -168,13 +168,13 @@ msgid "Type the Client ID"
 msgstr "Πληκτρολογήστε το Αναγνωριστικό πελάτη"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Διαβάστε το “Σκληρό εξώφυλλο πελάτη”"
+msgstr "Ανάγνωση του «Hardcover client id.txt»"
 
 msgid "Sign in with a code"
 msgstr "Συνδεθείτε με έναν κωδικό"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr ""
+msgstr "Η έγκριση γίνεται στο τηλέφωνο ή τον υπολογιστή σας: δεν γράφετε κωδικό στο Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Η εφαρμογή σας με σκληρό εξώφυλλο: %s"
@@ -183,10 +183,10 @@ msgid "Change"
 msgstr "Αλλαγή"
 
 msgid "Use a personal token instead"
-msgstr "Χρησιμοποιήστε ένα προσωπικό διακριτικό"
+msgstr "Χρήση προσωπικού διακριτικού"
 
 msgid "Signed in as %s"
-msgstr ""
+msgstr "Σύνδεση ως %s"
 
 msgid "Signed in, but your profile could not be read: %s"
 msgstr "Συνδεθήκατε, αλλά δεν ήταν δυνατή η ανάγνωση του προφίλ σας: %s"
@@ -198,13 +198,13 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "Η σύνδεση απορρίφθηκε στο Σκληρό εξώφυλλο."
 
 msgid "Sign-in failed: %s"
-msgstr "Αποτυχία σύνδεσης: %s"
+msgstr "Η σύνδεση απέτυχε: %s"
 
 msgid "Signed in"
 msgstr "Έχω συνδεθεί"
 
 msgid "Connect to Wi-Fi first"
-msgstr ""
+msgstr "Συνδεθείτε πρώτα σε Wi-Fi"
 
 msgid "Checking the token…"
 msgstr "Έλεγχος του διακριτικού…"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Αναγνωριστικό πελάτη της εφαρμογής σας με σκληρό εξώφυλλο"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Από λογαριασμός/προγραμματιστής-εφαρμογών"
+msgstr "Από hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Αποθήκευση"
@@ -231,7 +231,7 @@ msgid "Paste or type the whole token"
 msgstr "Επικολλήστε ή πληκτρολογήστε ολόκληρο το διακριτικό"
 
 msgid "Sign in"
-msgstr "Είσοδος"
+msgstr "Σύνδεση"
 
 msgid "Reading"
 msgstr "Ανάγνωση"
@@ -254,8 +254,8 @@ msgstr "Συνδεθείτε σε δίκτυο για να δείτε τα βι�
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Τίποτα σε αυτό το ράφι ακόμα. Βρείτε βιβλία στην Αναζήτηση ή ξεκινήστε να διαβάζετε ένα σε αυτό το Κόμπο."
 
-msgid "%s pages%s"
-msgstr ""
+msgid "%s pages"
+msgstr "%s σελίδες"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Σελίδα %d από %d  ›"
@@ -264,13 +264,13 @@ msgid "Refresh"
 msgstr "Ανανέωση"
 
 msgid "Title, author, series or ISBN"
-msgstr ""
+msgstr "Τίτλος, συγγραφέας, σειρά ή ISBN"
 
 msgid "Search failed: %s"
 msgstr "Η αναζήτηση απέτυχε: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Αναζήτηση για σκληρό εξώφυλλο…"
+msgstr "Γίνεται αναζήτηση στο Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Βρείτε οποιοδήποτε βιβλίο σε σκληρό εξώφυλλο, στη συνέχεια ορίστε την κατάστασή του, βαθμολογήστε το ή προσθέστε το σε μια λίστα."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s βιβλίο"
 msgstr[1] "%s βιβλία"
 
-msgid "%s pages"
-msgstr "%s σελίδες"
-
 msgid "%s readers"
 msgstr "%s αναγνώστες"
 
 msgid "Search Hardcover"
-msgstr "Αναζήτηση Σκληρό εξώφυλλο"
+msgstr "Αναζήτηση στο Hardcover"
 
 msgid "Everyone"
 msgstr "Όλοι"
@@ -305,10 +302,10 @@ msgid "Book"
 msgstr "Βιβλίο"
 
 msgid "Hardcover: ★ %.2f (%s ratings)"
-msgstr ""
+msgstr "Hardcover: ★ %.2f (%s βαθμολογίες)"
 
 msgid "YOUR SHELF"
-msgstr "ΤΟ ΡΆΦΙ ΣΑΣ"
+msgstr "ΤΟ ΡΑΦΙ ΣΑΣ"
 
 msgid "Remove"
 msgstr "Κατάργηση"
@@ -335,16 +332,16 @@ msgid "Add to list"
 msgstr "Προσθήκη στη λίστα"
 
 msgid "Review"
-msgstr "Ανασκόπηση"
+msgstr "Κριτική"
 
 msgid "On this Kobo: %s · synced"
-msgstr ""
+msgstr "Σε αυτό το Kobo: %s · συγχρονισμένο"
 
 msgid "Put it on a shelf first"
 msgstr "Βάλτε το πρώτα σε ένα ράφι"
 
 msgid "Not changed: %s"
-msgstr "Δεν έχει αλλάξει: %s"
+msgstr "Δεν άλλαξε: %s"
 
 msgid "Remove from your shelves?"
 msgstr "Αφαιρέστε από τα ράφια σας;?"
@@ -389,13 +386,13 @@ msgid "The line you want to remember"
 msgstr "Η γραμμή που θέλετε να θυμάστε"
 
 msgid "Quote saved"
-msgstr "Η προσφορά αποθηκεύτηκε"
+msgstr "Το απόσπασμα αποθηκεύτηκε"
 
 msgid "Could not load the journal"
 msgstr "Δεν ήταν δυνατή η φόρτωση του περιοδικού"
 
 msgid "Reading journal"
-msgstr "Διαβάζοντας ημερολόγιο"
+msgstr "Ημερολόγιο ανάγνωσης"
 
 msgid "%s books"
 msgstr "%s βιβλία"
@@ -407,7 +404,7 @@ msgid "Add to a list"
 msgstr "Προσθήκη σε λίστα"
 
 msgid "You have no lists yet: make one on hardcover.app."
-msgstr ""
+msgstr "Δεν έχετε ακόμη λίστες: φτιάξτε μία στο hardcover.app."
 
 msgid "Your review"
 msgstr "Η κριτική σας"
@@ -419,7 +416,7 @@ msgid "Publish"
 msgstr "Δημοσίευση"
 
 msgid "Spoilers?"
-msgstr "Σπόιλερ;"
+msgstr "Έχει σπόιλερ;"
 
 msgid "Does your review reveal the plot?"
 msgstr "Η κριτική σας αποκαλύπτει την πλοκή;?"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "Αυτή η λίστα είναι κενή."
 
 msgid "Refreshing…"
-msgstr "Δροσιστικό…"
+msgstr "Ανανέωση…"
 
 msgid "You"
 msgstr "Εσείς"
@@ -458,10 +455,10 @@ msgid "READING GOALS"
 msgstr "ΑΝΆΓΝΩΣΗ ΣΤΌΧΩΝ"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr ""
+msgstr "Δεν υπάρχει ακόμη στόχος ανάγνωσης. Ορίστε έναν στο hardcover.app (για παράδειγμα: 24 βιβλία φέτος) και παρακολουθήστε τον εδώ."
 
 msgid "%d of %d %s · %s to %s"
-msgstr ""
+msgstr "%d από %d %s · %s έως %s"
 
 msgid "while you read, every 15 minutes"
 msgstr "ενώ διαβάζετε, κάθε 15 λεπτά"
@@ -485,7 +482,7 @@ msgid "Last sync %s"
 msgstr "Τελευταίος συγχρονισμός %s"
 
 msgid "Not synced yet"
-msgstr "Δεν έχει συγχρονιστεί ακόμα"
+msgstr "Χωρίς συγχρονισμό ακόμη"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -526,7 +523,7 @@ msgid "%d of %d requests used this month"
 msgstr "%d από τα %d αιτήματα που χρησιμοποιήθηκαν αυτόν το μήνα"
 
 msgid "NEEDS A MATCH (%s)"
-msgstr ""
+msgstr "ΧΡΕΙΑΖΟΝΤΑΙ ΑΝΤΙΣΤΟΙΧΙΣΗ (%s)"
 
 msgid "Tap to choose the Hardcover book"
 msgstr "Πατήστε για να επιλέξετε το βιβλίο με σκληρό εξώφυλλο"
@@ -544,13 +541,13 @@ msgid " · %s pages"
 msgstr " · %s σελίδες"
 
 msgid "Linked"
-msgstr "Συνδεδεμένο"
+msgstr "Συνδέθηκε"
 
 msgid "Search Hardcover…"
-msgstr "Σκληρό εξώφυλλο…"
+msgstr "Αναζήτηση στο Hardcover…"
 
 msgid "Search for %s"
-msgstr ""
+msgstr "Αναζήτηση: %s"
 
 msgid "It is not on Hardcover"
 msgstr "Δεν είναι σε σκληρό εξώφυλλο"
@@ -562,7 +559,7 @@ msgid "Which book is “%s”?"
 msgstr "Ποιο βιβλίο είναι το “%s”;"
 
 msgid "Synced"
-msgstr "Συγχρονισμός"
+msgstr "Συγχρονίστηκε"
 
 msgid "Requests"
 msgstr "Αιτήματα"
@@ -571,7 +568,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Δωρεάν μέλος: 5"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Υποστηρικτής: 50"
+msgstr "Υποστηρικτής: 50.000 τον μήνα"
 
 msgid "Who can see the quotes?"
 msgstr "Ποιος μπορεί να δει τις προσφορές;"
@@ -583,7 +580,7 @@ msgid "This reader stops syncing. Your data on Hardcover stays."
 msgstr "Αυτό το πρόγραμμα ανάγνωσης σταματά να συγχρονίζεται. Τα δεδομένα σας παραμένουν σε σκληρό εξώφυλλο."
 
 msgid "Sign out"
-msgstr "Έξοδος"
+msgstr "Αποσύνδεση"
 
 msgid "not sent: %s"
 msgstr "δεν στάλθηκε: %s"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "ήδη συγχρονίζεται"
 
 msgid "waiting for Wi-Fi"
-msgstr "περιμένω για σύνδεση"
+msgstr "αναμονή για Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "αποθηκεύστε τα αιτήματα για αργότερα αυτό το μήνα"

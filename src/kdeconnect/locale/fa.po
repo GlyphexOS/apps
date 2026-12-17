@@ -14,8 +14,8 @@ msgstr "می‌خواهد با این خواننده جفت شود"
 msgid "Waiting: accept the request on the computer"
 msgstr "در حال انتظار: پذیرش درخواست روی کامپیوتر"
 
-msgid "Paired · connected%s"
-msgstr "جفت شده · به%s متصل شد"
+msgid "Paired · connected"
+msgstr "جفت شده · متصل"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "جفت شده · در حال حاضر قابل دسترسی نیست (وی-فای یکسان؟ (KDE Connect running؟)"
@@ -41,14 +41,14 @@ msgstr "خطای ناشناخته"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "وای-فای خاموش است یا متصل نیست: کامپیوترها فقط می‌توانند خواننده را در وای-فای پیدا کنند."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "در KDE Connect%2$s به عنوان «%1$s» قابل مشاهده است"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "در KDE Connect با نام «%s» دیده می‌شود"
 
 msgid "Rename"
 msgstr "تغییر نام"
 
 msgid "Search again"
-msgstr "دوباره جستجو کنيد"
+msgstr "جست‌وجوی دوباره"
 
 msgid "Clipboard…"
 msgstr "تخته یادداشت…"
@@ -66,10 +66,10 @@ msgstr ""
 "برنامه KDE Connect را در کامپیوتر خود نصب کنید (لینوکس: بسته kdeconnect؛ ویندوز و مک‌اواس: kdeconnect.kde.org؛ گنوم: افزونه GSConnect) و آن را در همان شبکه وای-فای که خواننده قرار داده شده نگه دارید. سپس خواننده در فهرست دستگاه‌های خود به عنوان “%s” ظاهر می‌شود: از آنجا یا از اینجا آن را جفت‌بندی کنید."
 
 msgid "Accept"
-msgstr "قبول کنيد"
+msgstr "پذیرش"
 
 msgid "Decline"
-msgstr "رد شد"
+msgstr "رد"
 
 msgid "Send file"
 msgstr "فرستادن پرونده"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "بیشتر"
 
 msgid "Pair"
-msgstr "جفت"
+msgstr "جفت کردن"
 
 msgid "Files"
 msgstr "پرونده‌ها"
@@ -90,7 +90,7 @@ msgid "to %s"
 msgstr "به %s"
 
 msgid "failed: %s"
-msgstr "شکست خورد: %s"
+msgstr "ناموفق: %s"
 
 msgid "Pair with %s?"
 msgstr "با %s زوج شویم؟"
@@ -117,22 +117,22 @@ msgid "Sent"
 msgstr "فرستاده شد"
 
 msgid "Ping"
-msgstr "پينگ"
+msgstr "زنگ زدن"
 
 msgid "A notification on the computer"
 msgstr "یک اطلاعیه در کامپیوتر"
 
 msgid "Pinged"
-msgstr "پینگ شده"
+msgstr "زنگ زده شد"
 
 msgid "Unpair"
-msgstr "جدا کردن جفت"
+msgstr "لغو جفت"
 
 msgid "Forget this computer"
 msgstr "این کامپیوتر را فراموش کن"
 
 msgid "Unpair %s?"
-msgstr "زوجیت %s را از هم جدا کنیم؟"
+msgstr "جفت‌شدن با %s لغو شود؟"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "تا زمانی که دوباره جفت‌بندی نشوید، دیگر نمی‌تواند چیزی را ارسال کند."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "کپی شد"
 
 msgid "Paired"
-msgstr "جفت"
+msgstr "جفت شد"
 
 msgid "Accept the request on the computer"
 msgstr "درخواست را در کامپیوتر بپذیرید"

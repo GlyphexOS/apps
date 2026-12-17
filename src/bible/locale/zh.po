@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "其他古书"
 
 msgid "Ancient"
-msgstr "古老"
+msgstr "古代"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "以诺、禧年、雅谢、十二先祖的遗嘱…"
@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "早期基督教著作"
 
 msgid "Early Christian"
-msgstr "早期基督徒"
+msgstr "早期基督教"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "巴拿巴,赫玛的牧人,尼哥底母的福音…"
@@ -51,7 +51,7 @@ msgid "Latter-day Saint"
 msgstr "后期圣徒"
 
 msgid "The Book of Mormon, Doctrine and Covenants, Pearl of Great Price"
-msgstr ""
+msgstr "《摩尔门经》《教义和圣约》《无价珍珠》"
 
 msgid "The Bible"
 msgstr "圣经"
@@ -150,13 +150,20 @@ msgid "Get a Bible"
 msgstr "拿一本圣经"
 
 msgid "Public domain translations from eBible.org"
-msgstr "来自eBible"
+msgstr "来自 eBible.org 的公有领域译本"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "eBible.org 上没有属于公有领域的%s译本：以下为英文译本"
 
 msgid "Language"
 msgstr "语言"
 
 msgid "All languages"
 msgstr "所有语言"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d 个译本"
 
 msgid "Already installed"
 msgstr "已经安装"
@@ -197,10 +204,10 @@ msgid "%s public-domain translations"
 msgstr "%s 公有领域翻译"
 
 msgid "Cross references"
-msgstr "交叉参考"
+msgstr "交叉引用"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "已安装  ·  openbible"
+msgstr "已安装  ·  openbible.info，CC BY（源自 Treasury of Scripture Knowledge）"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "经文之间约有340,000个链接，按投票排序。 2 MB。"
@@ -209,7 +216,7 @@ msgid "Installed"
 msgstr "已安装"
 
 msgid "Cross references (openbible.info)"
-msgstr "交叉引用 (openbible"
+msgstr "交叉引用（openbible.info）"
 
 msgid "%s cross references"
 msgstr "%s 交叉引用"
@@ -278,7 +285,7 @@ msgid "Main books"
 msgstr "主要分类账"
 
 msgid "Own section"
-msgstr "自己的部分"
+msgstr "单独分区"
 
 msgid "Book by book"
 msgstr "一本书一本书"
@@ -296,7 +303,7 @@ msgid "You decide what counts as the Bible"
 msgstr "什么是圣经由你决定"
 
 msgid "  ·  reading"
-msgstr "  ·  阅读"
+msgstr "  ·  阅读中"
 
 msgid "Remove %s"
 msgstr "删除 %s"
@@ -343,20 +350,20 @@ msgstr "点击可阅读;按住可删除"
 msgid "Finished: all %s days"
 msgstr "完成:所有 %s 天"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "第%d天/%d天  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "第%d天/%d天  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  滞后 %s 天"
 
 msgid "  ·  ahead"
-msgstr "  ·  前进"
+msgstr "  ·  超前"
 
 msgid "  ·  on track"
 msgstr "  ·  我们正在按计划进行"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "第 %s 天"
 
 msgid "  (today)"
 msgstr "  (今天)"
@@ -410,13 +417,13 @@ msgid "In Bible order"
 msgstr "按照圣经的顺序"
 
 msgid "Export"
-msgstr "出口"
+msgstr "导出"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "圣经注释(GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "保存在 Documents/Bible notes"
+msgstr "已保存到 Documents/Bible notes.txt"
 
 msgid "Text"
 msgstr "文本"
@@ -425,7 +432,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "大小、间距、字体、布局、斜体、平行"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "外经、以诺记、摩门经…:圣经的一部分,他们自己的一节或隐藏"
+msgstr "次经、以诺书、摩尔门经等：作为圣经的一部分、单独分区或隐藏"
 
 msgid "Cross references to show"
 msgstr "交叉引用显示"
@@ -452,7 +459,7 @@ msgid "Clear the reading history"
 msgstr "清除阅读历史记录"
 
 msgid "Cleared"
-msgstr "清理完毕"
+msgstr "已清除"
 
 msgid "About"
 msgstr "关于"
@@ -497,10 +504,11 @@ msgid "VERSE OF THE DAY"
 msgstr "当天的经文"
 
 msgid "%s  ·  DAY %s OF %s"
-msgstr ""
+msgstr "%s  ·  第 %s 天，共 %s 天"
 
-msgid "%s day%s to catch up"
-msgstr "%s 天%s 要赶上"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "落后 %s 天"
 
 msgid "Books"
 msgstr "书籍"
@@ -509,7 +517,7 @@ msgid "Search"
 msgstr "搜索"
 
 msgid "Plans"
-msgstr "平面图"
+msgstr "计划"
 
 msgid "History"
 msgstr "历史记录"
@@ -557,10 +565,10 @@ msgid "Back"
 msgstr "返回"
 
 msgid "Marked"
-msgstr "标记"
+msgstr "已标记"
 
 msgid "Mark"
-msgstr "马克"
+msgstr "书签"
 
 msgid "Bookmark removed"
 msgstr "已删除书签"
@@ -578,7 +586,7 @@ msgid "Day %d  ·  reading %d of %d"
 msgstr "%d 天  ·  阅读%d/%d"
 
 msgid "%s  ·  chapter %s of %s"
-msgstr ""
+msgstr "%s  ·  第 %s 章，共 %s 章"
 
 msgid "‹ Previous chapter"
 msgstr "上一章"
@@ -602,7 +610,7 @@ msgid "Underline"
 msgstr "下划线"
 
 msgid "Dashed"
-msgstr "被砸碎了"
+msgstr "虚线"
 
 msgid "Highlight: change or remove"
 msgstr "高亮显示:更改或删除"
@@ -698,7 +706,7 @@ msgid "In translations that have them (KJV+)"
 msgstr "在有这些字的译本中(KJV+ )"
 
 msgid "Show which words have Strong's"
-msgstr "显示哪些词有斯特朗的"
+msgstr "标出带 Strong 编号的词"
 
 msgid "A thin line under them"
 msgstr "下面有一条细线"
@@ -707,10 +715,10 @@ msgid "Parallel translation"
 msgstr "并行翻译"
 
 msgid "  ·  on"
-msgstr "  ·  上"
+msgstr "  ·  开"
 
 msgid "  ·  off"
-msgstr "  ·  副局长"
+msgstr "  ·  关"
 
 msgid "None"
 msgstr "无"
@@ -734,10 +742,10 @@ msgid "Not a reference I know"
 msgstr "我不知道有没有参考"
 
 msgid "Parallel: off"
-msgstr "平行：不适用"
+msgstr "对照：关"
 
 msgid "Parallel: on"
-msgstr "平行:开"
+msgstr "对照：开"
 
 msgid "Choose a parallel translation in Text"
 msgstr "在文本中选择并行翻译"
@@ -778,8 +786,9 @@ msgstr "智慧与诗歌"
 msgid "The prophets"
 msgstr "先知们"
 
-msgid "%d verse%s in %s"
-msgstr "%3$s中的第%1$d节%2$s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d 节，%s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  再次点击所有"
@@ -800,13 +809,13 @@ msgid "All the words"
 msgstr "所有的词语"
 
 msgid "The phrase"
-msgstr "短语"
+msgstr "完整短语"
 
 msgid "Any word"
-msgstr "任何字"
+msgstr "任一词语"
 
 msgid "Match"
-msgstr "火柴"
+msgstr "匹配方式"
 
 msgid "Whole words"
 msgstr "整个单词"
@@ -821,7 +830,7 @@ msgid "Other…"
 msgstr "其他…"
 
 msgid "In"
-msgstr "In"
+msgstr "搜索范围"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "试试“彼此相爱 ” 、 “信仰盼望慈善”、“G26 ” ( agapē) 、 “H7225 ”"
@@ -850,8 +859,8 @@ msgstr "打开"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  找到 %s"
 
-msgid "No cross references for this verse%s"
-msgstr "%s 没有对这节经文的交叉引用"
+msgid "No cross references for this verse"
+msgstr "这节经文没有交叉引用"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (有足够的投票;请参阅设置 )。"
@@ -887,7 +896,7 @@ msgid "In the King James Version"
 msgstr "钦定版圣经"
 
 msgid "Origin"
-msgstr "来源"
+msgstr "词源"
 
 msgid "Every verse with %s"
 msgstr "每一节经文都有 %s"

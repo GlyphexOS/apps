@@ -1,0 +1,25 @@
+name: An app does not work
+description: It crashes, shows something wrong or does not do what it should
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes: { label: App and version, placeholder: "Matrix 1.3.0", description: "App Store › Installed" }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: GlyphexOS version, placeholder: "0.13.1", description: "Settings › System" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: What did you tap before it happened? Does it happen every time?
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        `/var/log/latest.log` from the card, over FTP or from GlyphexOS Desktop. Drag the file in here.
+        Look through it first: it can contain the names of your Wi-Fi network and your books.

@@ -525,7 +525,8 @@ local function offer(path)
 end
 
 root = ui.list_screen{ title = tr("Greyscale"), subtitle = tr("This screen shows greys. Without colour, files are smaller and open faster."),
-  no_push = true, item_h = 148, on_back = function() gx.exit() end, items = start_items() }
+  no_push = true, item_h = 148, items = start_items() }
+root.header.back = false          -- the first screen: Back in the top bar closes the app
 ui.set_root(root)
 
 local arg = gx.package.arg

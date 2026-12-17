@@ -9,22 +9,22 @@ msgid "USB power"
 msgstr "Зарядка через USB"
 
 msgid "on battery"
-msgstr "на батареї"
+msgstr "від батареї"
 
 msgid "Battery"
 msgstr "Батарея"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · здоров'я %d%%"
 
 msgid "Power draw"
-msgstr "Недостатня потужність"
+msgstr "Споживання"
 
 msgid "%s mW"
-msgstr ""
+msgstr "%s mW"
 
 msgid "%+d mA · %s"
 msgstr "%+d мА · %s"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "залишилося %s"
 
 msgid "time left: learning"
-msgstr "час"
+msgstr "залишилося: обчислюється"
 
 msgid "%d interrupts/s"
 msgstr "%d переривань/с"
 
 msgid "Memory free"
-msgstr "Вільна пам'ять"
+msgstr "Вільно в пам'яті"
 
 msgid "%d MB"
 msgstr "%d МБ"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%d МБ · ця програма %d Кб"
 
 msgid "Storage free"
-msgstr "Безкоштовне зберігання"
+msgstr "Вільно на картці"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f ГБ"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f ГБ"
 
 msgid "Running for"
-msgstr "Біжимо"
+msgstr "Працює"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"

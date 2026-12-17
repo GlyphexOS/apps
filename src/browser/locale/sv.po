@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "Kopiera sidadressen"
 
 msgid "Address copied"
-msgstr "Adressen kopieras"
+msgstr "Adress kopierad"
 
 msgid "Remove bookmark"
 msgstr "Ta bort bokmärke"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Lämna läsarvyn"
 
 msgid "Reader view"
-msgstr "Läsarvy"
+msgstr "Läsvy"
 
 msgid "Full page (styles, pictures)"
 msgstr "Helsida (format, bilder)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Den sparas i %s."
 
 msgid ""
 "\n"
@@ -265,13 +269,13 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Bokmärken (håll ned för att ta bort)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Inga bokmärken ännu. Öppna menyn på en sida och välj ”Bokmärk den här sidan” eller ”Skapa bokmärke för den här sidan."
+msgstr "Inga bokmärken ännu. Öppna menyn på en sida och välj ”Bokmärk den här sidan” eller Skapa bokmärke för den här sidan."
 
 msgid "Clear"
 msgstr "Rensa"
 
 msgid "Clear history?"
-msgstr "Vill du rensa historiken?"
+msgstr "Rensa historiken?"
 
 msgid "Every visited page is forgotten."
 msgstr "Varje besökt sida glöms bort."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Fram och tillbaka"
 
 msgid "Smallest"
-msgstr "Minsta"
+msgstr "Minst"
 
 msgid "Small"
 msgstr "Liten"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Ord eller fras"
 
 msgid "Find"
-msgstr "Hitta"
+msgstr "Sök"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "Hittade ”%s. Använd Sök igen för nästa, och använd sedan Sök igen för nästa."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Av"
 
 msgid "The site's"
-msgstr "Webbplatsen är"
+msgstr "Sidans egen"
 
 msgid "Always sans-serif"
 msgstr "Alltid sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Typsnitt"
 
 msgid "Identify as"
-msgstr "Identifiera som"
+msgstr "Uppge dig som"
 
 msgid "Clear cookies"
 msgstr "Rensa cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s lagrat · loggar ut dig från webbplatser"
 
 msgid "Clear cookies?"
-msgstr "Hur raderar jag cookies?"
+msgstr "Rensa kakor?"
 
 msgid "You will be logged out of every site."
 msgstr "Du kommer att loggas ut från alla webbplatser."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookies har rensats"
 
 msgid "Clear history"
-msgstr "Rensa historia"
+msgstr "Rensa historik"
 
 msgid "History cleared"
 msgstr "Historiken rensad"
@@ -517,7 +521,7 @@ msgid "Text"
 msgstr "Text"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "End of the page"
 msgstr "Slut på sidan"
@@ -537,7 +541,7 @@ msgstr[0] "%s annons blockerad"
 msgstr[1] "%s annonser blockerade"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivat"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

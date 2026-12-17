@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%2$d में से %1$d"
 
 msgid "One moment"
-msgstr "एक मिनट रुको"
+msgstr "एक क्षण"
 
 msgid "Page or file %d of %d"
 msgstr "पृष्ठ या फ़ाइल %d / %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s अब धूसर है (%s)।"
 
 msgid "file is"
-msgstr "फ़ाइल है"
+msgstr "फ़ाइल"
 
 msgid "files are"
-msgstr "फ़ाइलें हैं"
+msgstr "फ़ाइलें"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s बन गया %s: %s%% कम।"
@@ -48,25 +48,25 @@ msgid "%s grey already."
 msgstr "%s पहले से ही धूसर है।"
 
 msgid "file was"
-msgstr "फ़ाइल थी"
+msgstr "फ़ाइल"
 
 msgid "files were"
-msgstr "फ़ाइलें थीं"
+msgstr "फ़ाइलें"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s को वैसा ही छोड़ दिया गया जैसा है (एक प्रारूप जो लिख नहीं सकता है या क्षतिग्रस्त है)।"
 
 msgid "picture was"
-msgstr "तस्वीर थी"
+msgstr "चित्र"
 
 msgid "pictures were"
-msgstr "तस्वीरें थीं"
+msgstr "चित्र"
 
 msgid "Stopped: the rest was not changed."
 msgstr "रोक दिया गया: बाकी कुछ नहीं बदला था।"
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… और %s"
 
 msgid "Nothing was changed."
 msgstr "कुछ भी नहीं बदला था।"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "अभी तक लाइब्रेरी में कोई ईपीयूबी, सीबीजेड या सीबीआर फ़ाइलें नहीं हैं। (पीडीएफ और एमओबी किताबें बदली नहीं जा सकती हैं"
 
 msgid "Nothing matches."
-msgstr "कुछ भी नहीं मिला।"
+msgstr "कुछ मेल नहीं खाता।"
 
 msgid "High"
 msgstr "उच्च"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "इसकी तस्वीरें धूसर करें?"
 
 msgid "Grey already"
-msgstr "पहले से ही ग्रे"
+msgstr "पहले से ग्रे"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s में कोई रंग नहीं है। कुछ भी नहीं करना है."

@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "Początkujący"
 
 msgid "Intermediate"
-msgstr "Poziom średniozaawansowany"
+msgstr "Średni"
 
 msgid "Expert"
 msgstr "Ekspert"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Własne"
 
 msgid "Cleared!"
-msgstr "- Jasne!"
+msgstr "Rozminowane!"
 
 msgid "Boom!"
 msgstr "Bum!"
 
-msgid "Time %s s%s"
-msgstr "Czas %s s%s"
+msgid "Time %s s"
+msgstr "Czas %s s"
 
 msgid " · a new best time"
 msgstr " · nowy najlepszy czas"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Otworzyłeś kopalnię."
 
 msgid "Look"
-msgstr "Spójrz"
+msgstr "Zobacz"
 
 msgid "New game"
 msgstr "Nowa gra"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  najlepszy %s s"
 
 msgid "Flag: on"
-msgstr "Flaga: włączona"
+msgstr "Flaga: wł."
 
 msgid "Flag: off"
-msgstr "Flaga: wyłączona"
+msgstr "Flaga: wył."
 
 msgid "Level"
 msgstr "Poziom"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s min%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s min"
 
 msgid " · best %s s"
 msgstr " · najlepsze %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "Kolumny, rzędy, kopalnie"
 
 msgid "Play"
-msgstr "Zagraj"
+msgstr "Graj"

@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "无法删除 %s"
 
 msgid "missing: %s"
-msgstr "缺失: %s"
+msgstr "缺少：%s"
 
 msgid "folders nested too deeply"
 msgstr "文件夹嵌套太深"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "附加 %s"
 
 msgid "Attach"
-msgstr "附件"
+msgstr "附加"
 
 msgid "Cancel"
 msgstr "取消"
@@ -47,8 +47,9 @@ msgstr "%s 已复制:打开文件夹并点击粘贴"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "要移动 %s:打开文件夹并点击粘贴"
 
-msgid "Delete %s item%s?"
-msgstr "删除 %s item%s？"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "删除 %s 项？"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "将从SD卡中删除这些文件。 这是无法撤销的."
@@ -72,16 +73,15 @@ msgid "Copying %s: %d%%"
 msgstr "复制 %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "停止: %s"
+msgstr "已停止：%s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "已移动 %s 项"
 
-msgid "Moved "
-msgstr "已移动 "
-
-msgid "Copied "
-msgstr "已复制 "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "已复制 %s 项"
 
 msgid "New folder"
 msgstr "新文件夹"
@@ -150,7 +150,7 @@ msgid "No installed app opens this kind of file"
 msgstr "没有安装的应用程序可以打开这种类型的文件"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "始终打开 .%s 文件"
 
 msgid "Reading manager"
 msgstr "阅读应用"
@@ -159,22 +159,22 @@ msgid "App"
 msgstr "附录"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s 现在会打开所有 .%s 文件"
 
 msgid "Open “%s” with"
 msgstr "用以下程序打开“%s ”"
 
 msgid "Forget choice"
-msgstr "忘掉选择"
+msgstr "忘记选择"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%s 文件恢复用默认应用打开"
 
 msgid "No app opens this kind of file."
 msgstr "没有应用程序可以打开这种类型的文件。"
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "长按某个应用，以后始终用它打开 .%s 文件"
 
 msgid "Cannot open “%s”"
 msgstr "无法打开“%s ”"
@@ -185,17 +185,18 @@ msgstr "打开方式…"
 msgid "Where: %s"
 msgstr "地点: %s"
 
-msgid "Size: %s%s"
-msgstr "尺寸: %s%s"
+msgid "Size: %s"
+msgstr "尺寸: %s"
 
-msgid " in %d file%s"
-msgstr " %d 文件中%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d个档案"
 
 msgid "Changed: %s"
 msgstr "更改: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "类型：.%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (总是用 %s 打开 )"

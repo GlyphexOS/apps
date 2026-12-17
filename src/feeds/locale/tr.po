@@ -85,10 +85,10 @@ msgid "Star"
 msgstr "Yıldız"
 
 msgid "Kept under Starred"
-msgstr "Starred altında tutuldu"
+msgstr "Yıldızlılar'da tutuluyor"
 
 msgid "No longer starred"
-msgstr "Artık başrolde değil"
+msgstr "Artık yıldızlı değil"
 
 msgid "Full text"
 msgstr "Tam metin"
@@ -118,7 +118,7 @@ msgid "Mark as read"
 msgstr "Okunmuş olarak işaretle"
 
 msgid "Nothing unread."
-msgstr "Okunmamış hiçbir şey yok."
+msgstr "Okunmamış yok."
 
 msgid "Nothing here yet."
 msgstr "Burada henüz bir şey yok."
@@ -152,11 +152,11 @@ msgstr "Açmak veya kapatmak için dokun"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d yem"
-msgstr[1] "%d besleme"
+msgstr[0] "%d akış"
+msgstr[1] "%d akış"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d açık"
 
 msgid "Another feed…"
 msgstr "Bir başka feed…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Arka planda haber araması artık başlamıştır."
 
 msgid "Show what the feed sends"
-msgstr "Feedin ne gönderdiğini gösterir"
+msgstr "Akışın gönderdiğini göster"
 
 msgid "Always load the whole article"
 msgstr "Her zaman tüm makaleyi yükle"
@@ -243,10 +243,10 @@ msgid "As an OPML file in Documents"
 msgstr "Docs"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Dosyalar/Feeds"
+msgstr "Documents/Feeds.opml olarak kaydedildi"
 
 msgid "Delete loaded pictures"
-msgstr "Yüklenen resimleri sil"
+msgstr "İndirilen resimleri sil"
 
 msgid "Deleted"
 msgstr "Silindi"
@@ -255,7 +255,7 @@ msgid "Settings"
 msgstr "Ayarlar"
 
 msgid "Feeds"
-msgstr "Feedler"
+msgstr "Akışlar"
 
 msgid "Choose feeds"
 msgstr "Feedleri seç"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Henüz yüklenmedi"
 
 msgid "Last look: %s"
-msgstr "Son görüntü: %s"
+msgstr "Son denetim: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

@@ -9,19 +9,19 @@ msgid "USB power"
 msgstr "USB電源"
 
 msgid "on battery"
-msgstr "バッテリーで"
+msgstr "バッテリー使用中"
 
 msgid "Battery"
 msgstr "バッテリー"
 
-msgid "%d mV · %s%s"
-msgstr "%d mV · %s %s"
+msgid "%d mV · %s"
+msgstr "%d mV · %s "
 
 msgid " · health %d%%"
 msgstr " 生命力 %d%%"
 
 msgid "Power draw"
-msgstr "パワードラフト"
+msgstr "消費電力"
 
 msgid "%s mW"
 msgstr "%s mW"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "残り%s"
 
 msgid "time left: learning"
-msgstr "残り時間は学習に"
+msgstr "残り時間: 測定中"
 
 msgid "%d interrupts/s"
 msgstr "%d インターロック/秒"
 
 msgid "Memory free"
-msgstr "メモリが無くなった"
+msgstr "空きメモリ"
 
 msgid "%d MB"
 msgstr "%dMB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%dMBの本アプリは%dKB"
 
 msgid "Storage free"
-msgstr "ストレージは無料"
+msgstr "空き容量"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "逃げてるよ"
+msgstr "稼働時間"
 
 msgid "Wi-Fi"
 msgstr "ワイヤレスLAN"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "システムモニター"
 
 msgid "Busiest tasks"
-msgstr "最も忙しいタスク"
+msgstr "負荷の高いタスク"
 
 msgid "Hardware"
 msgstr "ハードウェア"

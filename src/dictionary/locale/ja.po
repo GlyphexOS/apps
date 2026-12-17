@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "また、「」は「」の略:"
 
 msgid "Did you mean?"
-msgstr "どういう意味だ？"
+msgstr "もしかして?"
 
 msgid "Starts like it"
-msgstr "こういう感じで始まるんだ"
+msgstr "同じ始まり"
 
 msgid "“%s” is not in %s"
 msgstr "“%s”は %s にありません"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "任意の辞書: オンではありません。"
 
 msgid "your dictionaries"
-msgstr "辞書を持ってきてくれ"
+msgstr "お使いの辞書"
 
 msgid "Added to favourites"
 msgstr "お気に入りに追加しました"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "フラッシュカードの進捗をリセット"
 
 msgid "Card reset"
-msgstr "カードリセット"
+msgstr "カードをリセットしました"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” は “%s” の形式です"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "最近"
 
 msgid "did you mean?"
-msgstr "どういうこと？"
+msgstr "もしかして?"
 
 msgid "No matches"
-msgstr "合わない"
+msgstr "該当なし"
 
 msgid "Look up"
 msgstr "辞書で調べる"
 
 msgid "box %s"
-msgstr "箱 %s"
+msgstr "箱%s"
 
 msgid "Remove from favourites"
 msgstr "ファミリーリストから削除します"
@@ -101,11 +101,11 @@ msgstr "読みながら調べた単語のリストはクリアされます。"
 msgid "Flashcards"
 msgstr "フラッシュカード"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "あなたのフラッシュカードはお気に入りの単語%sです。 定義の上に星を付けて追加します。"
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "単語カードは、お気に入りの単語と読書中に調べた単語です。追加するには、定義の画面で単語に星を付けてください。"
 
-msgid " and the words you looked up while reading"
-msgstr " 読んでいる間に見つけた単語も"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "単語カードは、お気に入りの単語です。追加するには、定義の画面で単語に星を付けてください。"
 
 msgid "OK"
 msgstr "わかった"
@@ -113,23 +113,18 @@ msgstr "わかった"
 msgid "All done"
 msgstr "もういいわ"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "今日復習するカードはありません(全%s枚)。"
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"次のものは %s 日 %s に戻ってくる。"
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "次のカードは%s日後です。"
 
 msgid "Review all anyway"
-msgstr "とにかく全部チェックして"
+msgstr "それでもすべて復習"
 
 msgid "Done for today"
-msgstr "今日は終わりだ"
+msgstr "今日の分は終わり"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d回覚え、%d回練習"
@@ -186,7 +181,7 @@ msgid "  ·  included"
 msgstr "  ·  含まれています"
 
 msgid "Move up"
-msgstr "上がれ"
+msgstr "上へ移動"
 
 msgid "About this dictionary"
 msgstr "この辞書について"
@@ -229,8 +224,9 @@ msgstr ""
 msgid "Rescan"
 msgstr "再スキャン"
 
-msgid "%s dictionar%s found"
-msgstr "%s 辞書%sが見つかりました"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "辞書が%s冊見つかりました"
 
 msgid "Small"
 msgstr "小"
@@ -248,10 +244,10 @@ msgid "Word of the day"
 msgstr "今日の言葉"
 
 msgid "On the first screen"
-msgstr "最初の画面に戻ってください"
+msgstr "最初の画面に"
 
 msgid "Remember searches"
-msgstr "捜索を覚えておけ"
+msgstr "検索履歴を残す"
 
 msgid "Keep a list of the words you look up"
 msgstr "検索した単語のリストを作成しておくこと"
@@ -275,7 +271,7 @@ msgid "Reset"
 msgstr "リセット"
 
 msgid "Flashcards reset"
-msgstr "フラッシュカードをリセット"
+msgstr "単語カードをリセットしました"
 
 msgid "Settings"
 msgstr "設定"
@@ -299,7 +295,7 @@ msgid "%s to review today"
 msgstr "今日は %s をレビューします"
 
 msgid "Nothing to review"
-msgstr "レビューするものはありません"
+msgstr "復習するものはありません"
 
 msgid "Browse A–Z"
 msgstr "ブラウズ A-Z"

@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "מתחיל"
 
 msgid "Intermediate"
-msgstr "אמצעי"
+msgstr "בינוני"
 
 msgid "Expert"
 msgstr "מומחה"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "מותאם אישית"
 
 msgid "Cleared!"
-msgstr "פנוי!"
+msgstr "נוקה!"
 
 msgid "Boom!"
 msgstr "בום!"
 
-msgid "Time %s s%s"
-msgstr "שעה %s ש%s"
+msgid "Time %s s"
+msgstr "שעה %s ש"
 
 msgid " · a new best time"
 msgstr " · זמן חדש"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "פתחת מכרה."
 
 msgid "Look"
-msgstr "תראה"
+msgstr "להביט"
 
 msgid "New game"
 msgstr "משחק חדש"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  הטוב ביותר %s s"
 
 msgid "Flag: on"
-msgstr "דגל: על"
+msgstr "דגל: כן"
 
 msgid "Flag: off"
-msgstr "דגל: כבה"
+msgstr "דגל: לא"
 
 msgid "Level"
 msgstr "רמה"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s מוקשים%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s מוקשים"
 
 msgid " · best %s s"
 msgstr " · %s הטוב ביותר של"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "עמודים, שורות, מוקשים"
 
 msgid "Play"
-msgstr "נגינה"
+msgstr "משחק"

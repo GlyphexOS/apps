@@ -14,8 +14,8 @@ Mihon's extensions are Android programs and cannot run here. But most of them
 say the same thing about hundreds of sites: "this one is made with Madara" or
 "… with MangaThemesia". The engines below speak those; which one a site uses
 is found out from its first page. The list of sites comes from the same
-extension repositories Mihon reads (old and new format). Nothing is preset
-but MangaDex.
+extension repositories Mihon reads (old and new format). The app comes
+without any source and without any repository: the user adds them.
 
 Your own source: a Lua file in this app's folder sources/ that returns a table
 with name, lang and the four functions above (docs/sources.md in the apps
@@ -89,8 +89,10 @@ local STATUS = { { "complet", "finished" }, { "finish", "finished" }, { "ongoing
 function S.status(t) t = (t or ""):lower(); for _, s in ipairs(STATUS) do if t:find(s[1], 1, true) then return s[2] end end end
 
 -- ---------------------------------------------------------------- MangaDex
+-- Not preset: it speaks the site's public API, used when the user switched the
+-- site on in a repository they added (Q.sources in store.lua).
 
-local Dex = { id = "mangadex", name = "MangaDex", lang = "all", url = "https://mangadex.org", builtin = true, about = tr("Many languages, translated by volunteer groups") }
+local Dex = { id = "mangadex", name = "MangaDex", lang = "all", url = "https://mangadex.org", api = true, about = tr("Many languages, translated by volunteer groups") }
 local API = "https://api.mangadex.org"
 Dex.langs = { "en" }
 local function dex(path, cb) http.json(API .. path, { headers = { ["User-Agent"] = "GlyphexOS/" .. (gx.version or "") .. " (manga reader)" }, retry = 2, max = 8 << 20 }, cb) end
@@ -162,6 +164,7 @@ function Dex:pages(c, cb)
   end)
 end
 S.Dex = Dex
+function S.is_dex(url) return (url or ""):match("^https?://[%w%.]*mangadex%.org") ~= nil end
 
 -- ---------------------------------------------------------------- Madara (WordPress)
 
@@ -429,7 +432,7 @@ local function make(t)
 end
 --- ready to use: finds out the engine first when it is not known. cb(src | nil, err)
 function S.ready(src, cb)
-  if src.list ~= nil and (src.builtin or src.engine or src.own) then cb(src) return end
+  if src.list ~= nil and (src.api or src.engine or src.own) then cb(src) return end
   if src.engine then cb(make(src)) return end
   S.detect(src, function(e, err)
     if not e then cb(nil, err) return end

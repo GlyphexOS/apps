@@ -21,7 +21,7 @@ msgid "Zoom 4×"
 msgstr "זום 4X"
 
 msgid "Fit"
-msgstr "מתאימה"
+msgstr "התאמה למסך"
 
 msgid "Rotate"
 msgstr "סיבוב"
@@ -64,8 +64,10 @@ msgstr "התמונה נמחקה מכרטיס ה-SD."
 msgid "Could not delete"
 msgstr "לא ניתן למחוק"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "תמונה %s"
+msgstr[1] "%s תמונות"
 
 msgid "All pictures"
 msgstr "כל התמונות"
@@ -75,6 +77,3 @@ msgstr "גלריה"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "עדיין אין תמונות. שמים תמונות בתיקיית תמונות (עם מחשב, FTP או ההורדות של הדפדפן) והן מופיעות כאן."
-
-msgid "%s picture%s"
-msgstr "%s תמונה%s"

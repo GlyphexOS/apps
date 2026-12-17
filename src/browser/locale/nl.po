@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Het wordt opgeslagen in %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Wissen"
 
 msgid "Clear history?"
-msgstr "Wil je de geschiedenis wissen?"
+msgstr "Geschiedenis wissen?"
 
 msgid "Every visited page is forgotten."
 msgstr "Elke bezochte pagina wordt vergeten."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Heen en weer"
 
 msgid "Smallest"
-msgstr "Kleinste"
+msgstr "Kleinst"
 
 msgid "Small"
 msgstr "Klein"
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Woord of zinsdeel"
 
 msgid "Find"
-msgstr "Vinden"
+msgstr "Zoeken"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "“%s” gevonden. Gebruik Zoeken opnieuw voor de volgende en"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Uit"
 
 msgid "The site's"
-msgstr "De site van"
+msgstr "Die van de site"
 
 msgid "Always sans-serif"
 msgstr "Altijd sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Lettertype"
 
 msgid "Identify as"
-msgstr "Identificeer als"
+msgstr "Voordoen als"
 
 msgid "Clear cookies"
 msgstr "Cookies wissen"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s opgeslagen · meld je af van sites"
 
 msgid "Clear cookies?"
-msgstr "Wilt u cookies wissen?"
+msgstr "Cookies wissen?"
 
 msgid "You will be logged out of every site."
 msgstr "U wordt uitgelogd van alle sites, dus ook van deze site."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookies gewist"
 
 msgid "Clear history"
-msgstr "Duidelijke geschiedenis"
+msgstr "Geschiedenis wissen"
 
 msgid "History cleared"
 msgstr "Geschiedenis gewist"
@@ -537,7 +541,7 @@ msgstr[0] "%s advertentie geblokkeerd"
 msgstr[1] "%s advertenties geblokkeerd"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivé"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

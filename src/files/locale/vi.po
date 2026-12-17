@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "không thể xóa %s"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "thiếu: %s"
 
 msgid "folders nested too deeply"
 msgstr "thư mục lồng quá sâu"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "Gắn %s"
 
 msgid "Attach"
-msgstr "Đóng"
+msgstr "Đính kèm"
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -47,8 +47,9 @@ msgstr "%s đã sao chép: mở thư mục và nhấn vào dán"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s để di chuyển: mở thư mục và nhấn vào dán"
 
-msgid "Delete %s item%s?"
-msgstr "Xoá %s item%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Xóa %s mục?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Chúng sẽ bị xóa khỏi thẻ SD. Việc này không thể hủy bỏ được."
@@ -72,16 +73,15 @@ msgid "Copying %s: %d%%"
 msgstr "Đang sao chép %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Dừng: %s"
+msgstr "Đã dừng: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Đã chuyển %s mục"
 
-msgid "Moved "
-msgstr "Đi "
-
-msgid "Copied "
-msgstr "Đã sao chép "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Đã chép %s mục"
 
 msgid "New folder"
 msgstr "Thư mục mới"
@@ -150,7 +150,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Không có ứng dụng nào được cài đặt để mở loại tập tin này"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Luôn mở tệp .%s"
 
 msgid "Reading manager"
 msgstr "Ứng dụng đọc"
@@ -159,22 +159,22 @@ msgid "App"
 msgstr "Phần mềm"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "Từ giờ %s mở mọi tệp .%s"
 
 msgid "Open “%s” with"
 msgstr "Mở “%s” bằng"
 
 msgid "Forget choice"
-msgstr "Quên đi sự lựa chọn"
+msgstr "Quên lựa chọn"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Tệp .%s lại được mở bằng ứng dụng mặc định"
 
 msgid "No app opens this kind of file."
 msgstr "Không ứng dụng nào mở được loại tập tin này."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Giữ một ứng dụng để luôn mở tệp .%s bằng nó"
 
 msgid "Cannot open “%s”"
 msgstr "Không thể mở “%s”"
@@ -185,17 +185,18 @@ msgstr "Mở bằng…"
 msgid "Where: %s"
 msgstr "Địa điểm: %s"
 
-msgid "Size: %s%s"
-msgstr "Cỡ: %s%s"
+msgid "Size: %s"
+msgstr "Cỡ: %s"
 
-msgid " in %d file%s"
-msgstr " in %d file%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d tập tin"
 
 msgid "Changed: %s"
 msgstr "Đã thay đổi: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Loại: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (luôn luôn mở bằng %s)"

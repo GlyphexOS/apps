@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "エキスパート"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "1手に最大12秒考えます"
 
 msgid "A draw"
 msgstr "引き分け"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "地域スコア：生きた石とその周りの場所。 ボード上の小さな四角は誰が何を取るかを示し、他の色の四角の石は死んだとみなされる。"
 
 msgid "The computer passes"
-msgstr "コンピュータが通過"
+msgstr "コンピューターはパスしました"
 
 msgid "The computer gives up."
 msgstr "コンピュータは諦めてしまい."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "再度タップすると"
 
 msgid "Black to play"
-msgstr "黒が勝ち"
+msgstr "黒の番"
 
 msgid "White to play"
-msgstr "白が勝ち"
+msgstr "白の番"
 
 msgid "Your turn"
 msgstr "あなたの番"
 
 msgid "took %d"
-msgstr "%d 時間かかった"
+msgstr "アゲハマ %d"
 
 msgid "komi %s"
-msgstr "%s に来て下さい"
+msgstr "コミ %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "まずは他の場所でやってみて"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "黒の石は %d"
 
 msgid "Board"
-msgstr "板だよ"
+msgstr "盤"
 
 msgid "A quarter of an hour"
-msgstr ""
+msgstr "15分"
 
 msgid "Play against"
-msgstr "相手に対してプレイする"
+msgstr "対戦相手"
 
 msgid "The computer"
 msgstr "コンピューター"
@@ -117,25 +117,25 @@ msgid "You are"
 msgstr "あなたは"
 
 msgid "Black (begins)"
-msgstr "黒（始め）"
+msgstr "黒(先手)"
 
 msgid "White"
 msgstr "白"
 
 msgid "Handicap"
-msgstr "ハンディキャップ"
+msgstr "置き石"
 
 msgid "Komi"
 msgstr "コミー"
 
 msgid "Points White gets for playing second"
-msgstr ""
+msgstr "後手の白がもらう点数"
 
 msgid "Pass"
-msgstr "合格だ"
+msgstr "パス"
 
 msgid "Pass?"
-msgstr "受験？"
+msgstr "パスしますか?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "両者が次々に通過するとゲームは終了し、カウントされる。"
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "得るものは何も残らない：パス。"
 
 msgid "Count"
-msgstr "伯爵"
+msgstr "地を数える"
 
 msgid "Even"
-msgstr "ちょうどいい"
+msgstr "互角"
 
 msgid "Black leads by %s"
 msgstr "黒が %s でリード"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "ルール"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr ""
+msgstr "交代で交点に石を置きます。つながった石の隣に空いた点がなくなると、その石は取られます。直前と同じ形にすぐ戻すことはできません(コウ)。もう得るものがなければパスします。パスが2回続くと終わりで、盤を多く占めた方が勝ちです。白にはコミが加わります。"
 
 msgid "OK"
 msgstr "わかった"

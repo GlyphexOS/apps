@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Orologio"
 
 msgid "Alarms"
-msgstr "Allarme"
+msgstr "Sveglie"
 
 msgid "Timer"
 msgstr "Timer"
@@ -133,8 +133,8 @@ msgstr "L'orologio non è ancora impostato"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Viene impostato alla successiva connessione Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Prossima sveglia %s · tra %s"
 
 msgid "No alarm set"
 msgstr "Nessuna sveglia impostata"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Oggi"
 
 msgid "same time"
-msgstr "allo stesso tempo"
+msgstr "stessa ora"
 
 msgid "Add a city"
 msgstr "Aggiungi una città"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Orologio mondiale"
 
 msgid "Move up"
-msgstr "Muoviti"
+msgstr "Sposta su"
 
 msgid "Remove"
 msgstr "Rimuovi"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "RIPETERE"
 
 msgid "Label"
-msgstr "Etichetta"
+msgstr "Nome"
 
 msgid "Snooze"
-msgstr "Sospensione"
+msgstr "Posticipa"
 
 msgid "Flash the front light"
-msgstr "Lampeggia la luce anteriore"
+msgstr "Fai lampeggiare la luce frontale"
 
 msgid "Delete this alarm"
 msgstr "Eliminare questo allarme"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s è fatto"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Timer %s"
 
 msgid "Paused"
 msgstr "In pausa"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Suona alle %s · anche se chiudi l'app o il lettore dorme"
 
 msgid "Resume"
-msgstr "Riprendiamo"
+msgstr "Riprendi"
 
 msgid "Pause"
 msgstr "Pausa"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "−1 min"
 
 msgid "QUICK"
-msgstr "VELOCE"
+msgstr "RAPIDO"
 
 msgid "Name: %s"
 msgstr "Nome: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Continua"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Giro"
 
 msgid "Reset"
 msgstr "Ripristina"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "I giri vengono visualizzati qui. Il cronometro continua a funzionare anche quando si chiude l'app o il lettore va in modalità di sospensione."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "GIRO"
 
 msgid "LAP TIME"
 msgstr "TEMPO SUL GIRO"
@@ -323,10 +323,10 @@ msgid "Lectern did not accept this setting"
 msgstr "Il leggio non ha accettato questa impostazione"
 
 msgid "time was up"
-msgstr "il tempo era scaduto"
+msgstr "tempo scaduto"
 
 msgid "the reader slept"
-msgstr "il lettore dormiva"
+msgstr "il lettore era sospeso"
 
 msgid "book closed"
 msgstr "libro chiuso"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "Tazza di tè"
 
 msgid "Bookworm"
-msgstr "Ratto di biblioteca"
+msgstr "Topo di biblioteca"
 
 msgid "Sunny day"
 msgstr "Giornata di sole"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Orologio semplice"
 
 msgid "Lectern's reading timer"
-msgstr "Timer di lettura del leggio"
+msgstr "Timer di lettura di Lectern"
 
 msgid "timer this week"
 msgstr "timer questa settimana"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "leggi con un timer"
 
 msgid "average sitting"
-msgstr "seduta media"
+msgstr "sessione media"
 
 msgid "read until the end"
 msgstr "leggere fino alla fine"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "No"
 
 msgid "HISTORY"
-msgstr "STORIA"
+msgstr "CRONOLOGIA"
 
 msgid "Clear"
 msgstr "Cancella"

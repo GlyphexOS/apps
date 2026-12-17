@@ -59,11 +59,12 @@ msgstr "Đánh dấu: %s"
 msgid "Favourite chapter: %s"
 msgstr "Chương yêu thích: %s"
 
-msgid "%s note%s"
-msgstr "%s ghi chú%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s bản ghi"
 
 msgid "Open book"
-msgstr "Mở sách ra"
+msgstr "Mở sách"
 
 msgid "Edit note"
 msgstr "Sửa ghi chú"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%s điểm nhấn"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s bản ghi"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s bookmarks"
 
-msgid "%s favourite%s"
-msgstr "%s yêu thích%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s mục yêu thích"
 
 msgid "Rename"
 msgstr "Đổi tên"

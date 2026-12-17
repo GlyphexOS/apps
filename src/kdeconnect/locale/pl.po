@@ -14,8 +14,8 @@ msgstr "Chce sparować się z tym czytnikiem"
 msgid "Waiting: accept the request on the computer"
 msgstr "Oczekiwanie: zaakceptuj żądanie na komputerze"
 
-msgid "Paired · connected%s"
-msgstr "Sparowane · połączone%s"
+msgid "Paired · connected"
+msgstr "Sparowane · połączone"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Sparowane · nieosiągalne teraz (to samo Wi-Fi? KDE Connect uruchomione?"
@@ -41,8 +41,8 @@ msgstr "nieznany błąd"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi jest wyłączone lub nie ma połączenia: komputery mogą znaleźć czytnik tylko w sieci."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Widoczny jako „%s” w KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Widoczny jako „%s” w KDE Connect"
 
 msgid "Rename"
 msgstr "Zmień nazwę"
@@ -66,10 +66,10 @@ msgstr ""
 "Zainstaluj KDE Connect na komputerze (Linux: pakiet kdeconnect; Windows i macOS: kdeconnect.kde.org; GNOME: rozszerzenie GSConnect) i utrzymuj go w tej samej sieci Wi-Fi co czytnik. Czytnik pojawi się wtedy na liście urządzeń jako „%s”: sparuj go stamtąd lub tutaj."
 
 msgid "Accept"
-msgstr "Akceptuję"
+msgstr "Akceptuj"
 
 msgid "Decline"
-msgstr "Odrzucam"
+msgstr "Odrzuć"
 
 msgid "Send file"
 msgstr "Wyślij plik"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Więcej"
 
 msgid "Pair"
-msgstr "Para"
+msgstr "Sparuj"
 
 msgid "Files"
 msgstr "Pliki"
@@ -87,10 +87,10 @@ msgid "from %s"
 msgstr "od %s"
 
 msgid "to %s"
-msgstr "to jest %s"
+msgstr "do %s"
 
 msgid "failed: %s"
-msgstr "failed: %s"
+msgstr "błąd: %s"
 
 msgid "Pair with %s?"
 msgstr "Sparować z %s?"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Co ostatnio skopiowałeś na czytnik"
 
 msgid "Sent"
-msgstr "Odp"
+msgstr "Wysłano"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Zadzwoń"
 
 msgid "A notification on the computer"
 msgstr "Powiadomienie na komputerze"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Wysłano sygnał"
 
 msgid "Unpair"
-msgstr "Rozłącz"
+msgstr "Rozłącz parę"
 
 msgid "Forget this computer"
 msgstr "Zapomnij o tym komputerze"
 
 msgid "Unpair %s?"
-msgstr "Rozparowuje %s?"
+msgstr "Rozłączyć %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Nie może już nic wysyłać, dopóki nie sparujesz go ponownie."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Skopiowano"
 
 msgid "Paired"
-msgstr "W parze"
+msgstr "Sparowane"
 
 msgid "Accept the request on the computer"
 msgstr "Zaakceptuj żądanie na komputerze"

@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Beginner"
-msgstr "초보"
+msgstr "초급"
 
 msgid "Intermediate"
-msgstr "중간"
+msgstr "중급"
 
 msgid "Expert"
 msgstr "전문가"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "사용자 지정"
 
 msgid "Cleared!"
-msgstr "클리어!"
+msgstr "성공!"
 
 msgid "Boom!"
-msgstr "붐!"
+msgstr "펑!"
 
-msgid "Time %s s%s"
-msgstr "시간 %s s%s"
+msgid "Time %s s"
+msgstr "시간 %s s"
 
 msgid " · a new best time"
 msgstr " · 새로운 최고 기록"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "광산을 개장했잖아요."
 
 msgid "Look"
-msgstr "보세요"
+msgstr "판 보기"
 
 msgid "New game"
 msgstr "새 게임"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  best %s s"
 
 msgid "Flag: on"
-msgstr "플래그: 켜짐"
+msgstr "깃발: 켬"
 
 msgid "Flag: off"
-msgstr "플래그: 꺼짐"
+msgstr "깃발: 끔"
 
 msgid "Level"
 msgstr "단계"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s 지뢰%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s 지뢰"
 
 msgid " · best %s s"
 msgstr " · 최고의 %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "열, 행, 지뢰"
 
 msgid "Play"
-msgstr "플레이"
+msgstr "시작"

@@ -14,8 +14,8 @@ msgstr "已保存"
 msgid "New text"
 msgstr "新案文"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "第 %d–%d 行，共 %d 行"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "插入一行"
 
 msgid "Duplicate line"
-msgstr "重复行"
+msgstr "复制此行"
 
 msgid "Delete line"
 msgstr "删除行"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "将更改保存到 %s？"
 
 msgid "Your changes are lost otherwise."
-msgstr "否则."
+msgstr "否则你的更改会丢失。"
 
 msgid "Don't save"
-msgstr "不要存钱"
+msgstr "不保存"
 
 msgid "Cancel"
 msgstr "取消"
@@ -114,7 +114,7 @@ msgid "Don't wrap long lines"
 msgstr "不要绕过长线"
 
 msgid "Wrap long lines"
-msgstr "绕长线"
+msgstr "长行自动换行"
 
 msgid "Proportional font"
 msgstr "比例字体"

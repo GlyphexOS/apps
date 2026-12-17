@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Meca"
 
 msgid "Madina"
-msgstr ""
+msgstr "Medina"
 
 msgid "Fajr"
-msgstr "Fogo"
+msgstr "Fajr"
 
 msgid "Sunrise"
 msgstr "Nascer do sol"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "Asr"
 
 msgid "Maghrib"
-msgstr "Maghreb"
+msgstr "Maghrib"
 
 msgid "Isha"
 msgstr "Isha"
 
 msgid "Prayer time"
-msgstr "Hora de oração"
+msgstr "Hora da oração"
 
 msgid "Where are you?"
-msgstr "Onde estás?"
+msgstr "Onde você está?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "Cidades no seu fuso horário; ele permanece neste leitor"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Método"
 
 msgid "Fajr %s°"
-msgstr "Fogo %s°"
+msgstr "Fajr %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Isha %d min após Maghrib"
 
 msgid "Isha %s°"
-msgstr "Era %s°"
+msgstr "Isha %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Como Fajr e Isha são trabalhados"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Shafi, Maliki, Hanbali"
 
 msgid "Adjust by minutes"
-msgstr "Ajuste por minutos"
+msgstr "Ajustar em minutos"
 
 msgid "To match your mosque"
 msgstr "Para combinar com a sua mesquita"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 dia depois"
 
 msgid "As calculated"
-msgstr "Como calculado"
+msgstr "Conforme o cálculo"
 
 msgid "1 day earlier"
 msgstr "1 dia antes"
@@ -165,7 +165,7 @@ msgid "Once"
 msgstr "Uma vez"
 
 msgid "Morning adhkar"
-msgstr "Manhã adhkar"
+msgstr "Adhkar da manhã"
 
 msgid "Evening adhkar"
 msgstr "Adhkar da noite"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "Tasbih"
 
 msgid "Phrase"
-msgstr "Frase"
+msgstr "Expressão"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "Toque em qualquer lugar para contar  ·  %d em todos"
@@ -218,7 +218,7 @@ msgid "Al-Kahf 10, 2:255, or words"
 msgstr "Al-Kahf 10, 2:255, ou palavras"
 
 msgid "Searching…"
-msgstr "Buscando…"
+msgstr "Procurando…"
 
 msgid "Nothing found. Load a translation to search in your language."
 msgstr "Nada encontrado. Carregue uma tradução para pesquisar no seu idioma."
@@ -302,10 +302,10 @@ msgid "Delete loaded tafsirs and hadith"
 msgstr "Excluir tafsirs e hadith carregados"
 
 msgid "They are loaded again when you open them"
-msgstr ""
+msgstr "São carregados de novo quando você os abre"
 
 msgid "Delete them?"
-msgstr "Excluí-los?"
+msgstr "Excluir?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "Traduções, marcadores e notas permanecem."
@@ -332,7 +332,7 @@ msgstr ""
 "Os horários de oração e o calendário Hijri são calculados; siga a sua mesquita onde eles diferem."
 
 msgid "CONTINUE READING"
-msgstr "CONTINUE LENDO"
+msgstr "CONTINUAR LENDO"
 
 msgid "START READING"
 msgstr "COMECE A LER"
@@ -356,7 +356,7 @@ msgid "Bookmarks"
 msgstr "Marcadores"
 
 msgid "Duas"
-msgstr "Dois"
+msgstr "Duás"
 
 msgid "Adhkar"
 msgstr "Adhkar"
@@ -368,7 +368,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "Revelado em %s  ·  %d versículos"
 
 msgid "prostration"
-msgstr "prostration"
+msgstr "prostração"
 
 msgid "Explained together with verse %d"
 msgstr "Explicado em conjunto com o versículo %d"
@@ -403,11 +403,19 @@ msgstr "Adicione uma nota"
 msgid "Every translation"
 msgstr "Toda tradução"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d tradução"
+msgstr[1] "%d traduções"
+
 msgid "academic, by a non-Muslim"
 msgstr "acadêmico, por um não-muçulmano"
 
 msgid "get"
-msgstr "get"
+msgstr "baixar"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Conecte-se ao Wi-Fi primeiro"
 
 msgid "Loading %s…"
 msgstr "Carregando %s…"
@@ -418,17 +426,29 @@ msgstr "%s está pronto"
 msgid "Remove %s"
 msgstr "Remover %s"
 
-msgid "Another language…"
-msgstr "Outra língua…"
+msgid "On this reader"
+msgstr "Neste leitor"
 
-msgid "Get a translation…"
-msgstr "Obter uma tradução…"
+msgid "Transliteration"
+msgstr "Transliteração"
 
-msgid "290 translations in 97 languages"
-msgstr "290 traduções em 97 línguas"
+msgid "To download: %s"
+msgstr "Para baixar: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "O árabe em letras latinas, para acompanhar a leitura"
+
+msgid "Arabic only"
+msgstr "Só árabe"
+
+msgid "Which translation?"
+msgstr "Qual tradução?"
 
 msgid "Translations"
 msgstr "Traduções"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Aparece abaixo de cada versículo e fica no leitor"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Até três sob cada verso; segure um para removê-lo"
@@ -454,15 +474,6 @@ msgstr "Traduções e transliteração"
 msgid "none"
 msgstr "nenhum"
 
-msgid "Choose a translation?"
-msgstr "Quer uma tradução?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "O texto em árabe está no leitor. Traduções em 97 idiomas podem ser carregadas via Wi-Fi e ficar aqui."
-
-msgid "Choose"
-msgstr "Escolher"
-
 msgid "This is the beginning"
 msgstr "Este é o começo"
 
@@ -476,7 +487,7 @@ msgid "Show all"
 msgstr "Mostrar tudo"
 
 msgid "Memorise"
-msgstr "Memorize"
+msgstr "Memorizar"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Recite e, em seguida, toque num versículo para verificá-lo."
@@ -485,7 +496,7 @@ msgid "Marked"
 msgstr "Marcado"
 
 msgid "Mark"
-msgstr "Marcos"
+msgstr "Marcar"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -493,7 +504,7 @@ msgstr[0] "%d versículo"
 msgstr[1] "%d versículos"
 
 msgid "Juz %d"
-msgstr "Já %d"
+msgstr "Juz %d"
 
 msgid "Page %d"
 msgstr "Página %d"
@@ -535,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "Rabi al-Thani"
 
 msgid "Jumada al-Ula"
-msgstr "Allah al-Ula"
+msgstr "Jumada al-Ula"
 
 msgid "Jumada al-Akhirah"
 msgstr "Jumada al-Akhirah"

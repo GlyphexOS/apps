@@ -23,17 +23,17 @@ msgstr "دو بازیکن"
 msgid "You (%s) vs computer · %s"
 msgstr "شما (%s) در مقابل کامپیوتر · %s"
 
-msgid "Thinking…"
-msgstr "در حال فکر کردن…"
-
-msgid "%s to play"
-msgstr "%s برای بازی کردن"
-
 msgid "Black"
 msgstr "سیاه"
 
 msgid "White"
 msgstr "سفید"
+
+msgid "Thinking…"
+msgstr "در حال فکر کردن…"
+
+msgid "%s to play"
+msgstr "نوبت: %s"
 
 msgid "Your move"
 msgstr "نوبت توئه"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "کامپیوتر برنده می‌شود"
 
 msgid "Look"
-msgstr "نگاه کن"
+msgstr "نگاه کردن"
 
 msgid "New game"
 msgstr "بازی جدید"
@@ -67,17 +67,17 @@ msgstr "به جلو نگاه کنید"
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s حرکت"
+msgstr[1] "%s حرکت"
 
 msgid "Thinking time"
-msgstr "وقت فکر کردنه"
+msgstr "زمان فکر کردن"
 
 msgid "%s s at most"
 msgstr "حداکثر %s s"
 
 msgid "Moves considered"
-msgstr "حرکتها در نظر گرفته شده اند"
+msgstr "حرکت‌های بررسی‌شده"
 
 msgid "Randomness"
 msgstr "تصادفی"
@@ -104,7 +104,7 @@ msgid "Thinks a few seconds"
 msgstr "چند ثانیه فکر کرد"
 
 msgid "Opponent"
-msgstr "مخالف"
+msgstr "حریف"
 
 msgid "The computer"
 msgstr "رایانه"
@@ -113,10 +113,10 @@ msgid "A friend on this reader"
 msgstr "یک دوست در این خواننده"
 
 msgid "Who starts"
-msgstr "کي اول مياد"
+msgstr "چه کسی شروع می‌کند"
 
 msgid "You (black)"
-msgstr "تو (سفید پوست)"
+msgstr "شما (سیاه)"
 
 msgid "Random"
 msgstr "تصادفی"

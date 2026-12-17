@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d van %d"
 
 msgid "One moment"
-msgstr "Een momentje"
+msgstr "Een moment"
 
 msgid "Page or file %d of %d"
 msgstr "Pagina of bestand %d van %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s is nu grijs (%s)."
 
 msgid "file is"
-msgstr "het bestand is"
+msgstr "bestand"
 
 msgid "files are"
-msgstr "bestanden zijn"
+msgstr "bestanden"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s werd %s: %s %% minder."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s is al grijs."
 
 msgid "file was"
-msgstr "het bestand was"
+msgstr "bestand"
 
 msgid "files were"
-msgstr "bestanden waren"
+msgstr "bestanden"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s zijn ongewijzigd gelaten (een formaat dat niet kan worden geschreven of beschadigd)."
 
 msgid "picture was"
-msgstr "foto was"
+msgstr "afbeelding"
 
 msgid "pictures were"
-msgstr "foto's waren"
+msgstr "afbeeldingen"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Gestopt: de rest werd niet gewijzigd."
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Er zijn nog geen EPUB-, CBZ- of CBR-bestanden in de bibliotheek. (PDF- en MOBI-boeken kunnen niet worden gewijzigd"
 
 msgid "Nothing matches."
-msgstr "Er komt niets overeen."
+msgstr "Niets gevonden."
 
 msgid "High"
 msgstr "Hoog"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "De foto's grijs maken?"
 
 msgid "Grey already"
-msgstr "Grijs al"
+msgstr "Al grijs"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s heeft geen kleur. Niets te doen."

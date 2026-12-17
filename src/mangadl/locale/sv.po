@@ -49,13 +49,13 @@ msgid "No such chapters"
 msgstr "Inga sådana kapitel"
 
 msgid "Still coming out"
-msgstr "Det kommer fortfarande ut"
+msgstr "Ges fortfarande ut"
 
 msgid "Finished"
 msgstr "Utläst"
 
 msgid "On hiatus"
-msgstr "Det är en paus"
+msgstr "Paus"
 
 msgid "Cancelled"
 msgstr "Inställd"
@@ -164,6 +164,9 @@ msgstr "Flera språk"
 msgid "Languages on MangaDex"
 msgstr "Språk på MangaDex"
 
+msgid "Add a source first (Browse)."
+msgstr "Lägg först till en källa (Bläddra)."
+
 msgid "Searching…"
 msgstr "Söker…"
 
@@ -200,6 +203,34 @@ msgstr "Adress till förrådet"
 msgid "Add"
 msgstr "Lägg till"
 
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Copy the address"
+msgstr "Kopiera adressen"
+
+msgid "Copied"
+msgstr "Kopierat"
+
+msgid "Open in Browser"
+msgstr "Öppna i webbläsaren"
+
+msgid "Where to find repositories"
+msgstr "Var du hittar förråd"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Appen kommer utan källor. Communityn har en lista över tilläggsförråd på:\n"
+"\n"
+"%s\n"
+"\n"
+"Kopiera adressen till ett förråd där och lägg till den här. GlyphexOS har inget med de här sidorna att göra och granskar dem inte."
+
 msgid "Switch this source off"
 msgstr "Stäng av den här källan"
 
@@ -220,20 +251,26 @@ msgstr "Lägg till en tilläggsdatabas…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "Adressen du använder i Mihon eller en av dess grenar"
 
+msgid "A list kept by the community"
+msgstr "En lista som sköts av communityn"
+
 msgid "How sources work"
 msgstr "Hur källorna fungerar"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Appen kommer utan källor. Sidorna kommer från <b>tilläggsförråd</b>, samma adresser som Mihon och dess varianter använder: lägg till ett här och slå på de sidor du vill ha.</p><p>Själva tilläggen är Android-program och fungerar inte på den här läsaren. Men de flesta gäller hundratals sidor som är gjorda med samma få system, och dem förstår appen. Vissa sidor fungerar inte: de som bara släpper in riktiga webbläsare och de som gömmer sina sidor med flit.</p><p>Du kan skriva en egen källa i Lua och lägga den i mappen <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS har inget att göra med någon sida eller något förråd. Ladda bara ner det du får, och stöd upphovsmännen: köp det du älskar.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Håll ned en för att stänga av den"
 
+msgid "None yet: add an extension repository"
+msgstr "Inga ännu: lägg till ett tilläggsförråd"
+
 msgid "Stopped: %s"
-msgstr "Stoppad: %s"
+msgstr "Avbrutet: %s"
 
 msgid "making the comic"
-msgstr "gör serietidningen"
+msgstr "skapar serien"
 
 msgid "page %d of %d"
 msgstr "sida %d av %d"
@@ -277,7 +314,7 @@ msgid "Empty the queue?"
 msgstr "Tömma kön?"
 
 msgid "Empty"
-msgstr "Tomt"
+msgstr "Tom"
 
 msgid "Best on this reader"
 msgstr "Bäst på den här läsaren"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "Marginaler och sidnummer"
 
 msgid "Split"
-msgstr "Split"
+msgstr "Dela"
 
 msgid "Two pages, the right one first for manga"
 msgstr "Två sidor, den högra först för manga och den vänstra för anime"
 
 msgid "Turn"
-msgstr "Vänd"
+msgstr "Vrid"
 
 msgid "One page, the reader held sideways"
 msgstr "En sida, läsaren höll i sidled"
@@ -332,9 +369,6 @@ msgstr "Förstora aldrig"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "Små sidor förblir små, stora krymper alltid"
-
-msgid "Leave"
-msgstr "Gå"
 
 msgid "Close wide gaps between rows"
 msgstr "Stäng breda mellanrum mellan raderna"
@@ -370,7 +404,7 @@ msgid "File"
 msgstr "Fil"
 
 msgid "Crop"
-msgstr "Beskärning"
+msgstr "Beskär"
 
 msgid "How boldly to crop"
 msgstr "Hur djärvt att beskära"
@@ -385,7 +419,7 @@ msgid "Also over dirty scans"
 msgstr "Också över smutsiga skanningar"
 
 msgid "Double pages"
-msgstr "Dubbla sidor"
+msgstr "Dubbelsidor"
 
 msgid "Reading direction"
 msgstr "Läsriktning"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "Storlek"
 
 msgid "Gaps between panels"
-msgstr "Mellanrum mellan panelerna"
+msgstr "Mellanrum mellan rutor"
 
 msgid "Cut long strips into screens"
 msgstr "Skär långa remsor till skärmar"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "Gamma"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1,0 lämnar gråttonerna ensamma; mer är mörkare"
+msgstr "1.0 lämnar gråtonerna orörda; högre är mörkare"
 
 msgid "Deepen black and white"
 msgstr "Fördjupa svart och vitt"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "Bleka skanningar får riktiga svarta"
 
 msgid "Smooth screentones"
-msgstr "Jämna skärmtoner"
+msgstr "Jämna ut raster"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Mot vågiga mönster i prickade områden; lite mjukare"
 
 msgid "Sharpen"
-msgstr "Vässa"
+msgstr "Skärpa"
 
 msgid "Borders"
-msgstr "Gränser"
+msgstr "Kanter"
 
 msgid "To fill the screen around the page"
 msgstr "För att fylla skärmen runt sidan"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "Leta efter nya kapitel"
 
 msgid "Delete chapters you have finished"
-msgstr "Radera kapitel som du har läst färdigt"
+msgstr "Radera utlästa kapitel"
 
 msgid "Only files this app made"
 msgstr "Endast filer som denna app skapat"
+
+msgid "Show adult sources and manga"
+msgstr "Visa vuxenkällor och manga"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Mindre bilder från MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Snabbare och tillräckligt bra för den här skärmen"
-
-msgid "Show adult sources and manga"
-msgstr "Visa vuxenkällor och manga"
 
 msgid "Settings"
 msgstr "Inställningar"
@@ -541,6 +575,9 @@ msgstr "Inga nya kapitel"
 
 msgid "Its source is switched off."
 msgstr "Källan är avstängd."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Appen kommer utan källor. Tryck på Bläddra för att lägga till ett tilläggsförråd av den sort som Mihon använder, och välj de sidor du vill ha."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Hitta en manga under Bläddra eller med sökfunktionen, ladda sedan ner kapitel eller följ den. Här visas de serier du följer, med antalet nya kapitel."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "Kapitel %s"
 
 msgid "One-shot"
-msgstr "Ett skott"
+msgstr "Fristående berättelse"
 
 msgid "this chapter is encrypted by the site"
 msgstr "detta kapitel är krypterat av webbplatsen"

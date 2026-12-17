@@ -23,17 +23,17 @@ msgstr "Twee spelers"
 msgid "You (%s) vs computer · %s"
 msgstr "Jij (%s) vs computer · %s"
 
-msgid "Thinking…"
-msgstr "Denkt na…"
-
-msgid "%s to play"
-msgstr "%s om te spelen"
-
 msgid "Black"
 msgstr "Zwart"
 
 msgid "White"
 msgstr "Wit"
+
+msgid "Thinking…"
+msgstr "Denkt na…"
+
+msgid "%s to play"
+msgstr "%s aan zet"
 
 msgid "Your move"
 msgstr "Jouw beurt"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "De computer wint"
 
 msgid "Look"
-msgstr "Kijk"
+msgstr "Bekijken"
 
 msgid "New game"
 msgstr "Nieuw spel"
@@ -71,13 +71,13 @@ msgstr[0] "%s zet"
 msgstr[1] "%s zetten"
 
 msgid "Thinking time"
-msgstr "Denktijd"
+msgstr "Bedenktijd"
 
 msgid "%s s at most"
 msgstr "%s s op z'n hoogst"
 
 msgid "Moves considered"
-msgstr "Verplaatsingen overwogen"
+msgstr "Overwogen zetten"
 
 msgid "Randomness"
 msgstr "Willekeur"

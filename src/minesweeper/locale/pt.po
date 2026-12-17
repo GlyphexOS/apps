@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Personalizado"
 
 msgid "Cleared!"
-msgstr "Limpo!"
+msgstr "Campo limpo!"
 
 msgid "Boom!"
-msgstr "Boom!"
+msgstr "Bum!"
 
-msgid "Time %s s%s"
-msgstr "Hora %s s%s"
+msgid "Time %s s"
+msgstr "Hora %s s"
 
 msgid " · a new best time"
 msgstr " · um novo melhor tempo"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Você abriu uma mina."
 
 msgid "Look"
-msgstr "Olha"
+msgstr "Ver"
 
 msgid "New game"
 msgstr "Novo jogo"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  melhor %s s"
 
 msgid "Flag: on"
-msgstr "Bandeira: ligado"
+msgstr "Bandeira: sim"
 
 msgid "Flag: off"
-msgstr "Bandeira: desligado"
+msgstr "Bandeira: não"
 
 msgid "Level"
 msgstr "Nível"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s minas%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s minas"
 
 msgid " · best %s s"
 msgstr " · melhor %s s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "Colunas, linhas, minas"
 
 msgid "Play"
-msgstr "Jogue"
+msgstr "Jogar"

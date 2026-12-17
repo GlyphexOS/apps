@@ -14,8 +14,8 @@ msgstr "يريد الازدواج مع هذا القارئ"
 msgid "Waiting: accept the request on the computer"
 msgstr "الانتظار: قبول الطلب على الحاسوب"
 
-msgid "Paired · connected%s"
-msgstr "زوج · متصل بـ%s"
+msgid "Paired · connected"
+msgstr "زوج · متصل بـ"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "· لا يمكن الوصول إليها الآن (نفس شبكة الواي فاي؟ هل يعمل اتصال كدي؟)"
@@ -41,14 +41,14 @@ msgstr "خطأ غير معروف"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "إذا كان الواي فاي مطفأ أو غير متصل: لا تستطيع الحواسيب العثور على القارئ إلا عبر الواي فاي."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "مرئي بوصفه “%s” في اتصال كيدي%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "مرئي بوصفه “%s” في اتصال كيدي"
 
 msgid "Rename"
 msgstr "إعادة تسمية"
 
 msgid "Search again"
-msgstr "ابحث مرة أخرى"
+msgstr "البحث مجددًا"
 
 msgid "Clipboard…"
 msgstr "بريدك الإلكتروني…"
@@ -66,10 +66,10 @@ msgstr ""
 "ضع برنامج KDE Connect على حاسوبك (لينكس: حزمة kdeconnect؛ ويندوز وماك أو إس: kdeconnect.kde.org؛ جنوم: امتداد GSConnect) واتركه في نفس الشبكة اللاسلكية التي يوجد بها قارئ البطاقة. ثم يظهر القارئ في قائمة الأجهزة بوصفه “%s”: قم بزوجه من هناك أو من هنا."
 
 msgid "Accept"
-msgstr "أنا أقبل"
+msgstr "قبول"
 
 msgid "Decline"
-msgstr "انخفاض"
+msgstr "رفض"
 
 msgid "Send file"
 msgstr "إرسال الملف"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "المزيد"
 
 msgid "Pair"
-msgstr "زوج"
+msgstr "إقران"
 
 msgid "Files"
 msgstr "الملفات"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "ماذا قمت بنسخه أخيرا على قارئ الذاكرة"
 
 msgid "Sent"
-msgstr "المرسلة"
+msgstr "أُرسل"
 
 msgid "Ping"
-msgstr "بينغ"
+msgstr "تنبيه الجهاز"
 
 msgid "A notification on the computer"
 msgstr "إشعار على الحاسوب"
 
 msgid "Pinged"
-msgstr "تم تسجيله"
+msgstr "أُرسل التنبيه"
 
 msgid "Unpair"
-msgstr "فك الارتباط"
+msgstr "إلغاء الإقران"
 
 msgid "Forget this computer"
 msgstr "انسى هذا الحاسوب"
 
 msgid "Unpair %s?"
-msgstr "هل تريد إلغاء زوج %s؟"
+msgstr "إلغاء إقران %s؟"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "ولم يعد بإمكانه إرسال أي شيء إلى أن تقوم بإعادة زوجته."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "تم النسخ"
 
 msgid "Paired"
-msgstr "زوج"
+msgstr "مقترن"
 
 msgid "Accept the request on the computer"
 msgstr "قبل الطلب على الحاسوب"

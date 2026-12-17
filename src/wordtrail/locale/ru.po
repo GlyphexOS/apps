@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "Бумага"
 
 msgid "Pebbles"
-msgstr "Галечник"
+msgstr "Галька"
 
 msgid "Ink"
 msgstr "Чернила"
@@ -18,10 +18,10 @@ msgid "Typewriter"
 msgstr "Пишущая машинка"
 
 msgid "Stamps"
-msgstr "Марки"
+msgstr "Штампы"
 
 msgid "Plain"
-msgstr "Простое"
+msgstr "Простой"
 
 msgid "Disc"
 msgstr "Диск"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "Загадка дня"
 
 msgid "At ease"
-msgstr "В спокойствии"
+msgstr "Не спеша"
 
 msgid "free"
 msgstr "бесплатно"
@@ -108,7 +108,7 @@ msgid "Back"
 msgstr "Назад"
 
 msgid "Another one"
-msgstr "Еще один"
+msgstr "Ещё одно"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -123,7 +123,7 @@ msgid "Done"
 msgstr "Готово"
 
 msgid "Well done"
-msgstr "Отлично"
+msgstr "Молодец"
 
 msgid "Perfect"
 msgstr "Отлично"
@@ -135,7 +135,7 @@ msgid "%d in a row"
 msgstr "%d в ряду"
 
 msgid "Already there"
-msgstr "Уже там"
+msgstr "Уже найдено"
 
 msgid "Already in the jar"
 msgstr "Уже в банке"
@@ -153,13 +153,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "Это стоит %d монет. Бонусные слова заполняют банку."
 
 msgid "Mix"
-msgstr "Микс"
+msgstr "Перемешать"
 
 msgid "Letter"
-msgstr "Письмо"
+msgstr "Буква"
 
 msgid "Letter · 10"
-msgstr "10"
+msgstr "Буква · 10"
 
 msgid "Word"
 msgstr "Слово"
@@ -183,13 +183,13 @@ msgid "OK"
 msgstr "Ладно"
 
 msgid "Word Trail"
-msgstr "Слово след"
+msgstr "Словесная тропа"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Проведите линию через буквы, чтобы создать слово. Вы также можете нажать их по одному; нажмите последний дважды, чтобы закончить."
 
 msgid "Tiles"
-msgstr "Плитка"
+msgstr "Фишки"
 
 msgid "Ring"
 msgstr "Кольцо"
@@ -204,7 +204,7 @@ msgstr[1] "Открывается с %d звездами"
 msgstr[2] "Открывается с %d звездами"
 
 msgid "Looks"
-msgstr "Внешне"
+msgstr "Оформление"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -213,7 +213,7 @@ msgstr[1] "У вас есть %d звезды"
 msgstr[2] "У вас есть %d звезд"
 
 msgid "Letters"
-msgstr "Письма"
+msgstr "Буквы"
 
 msgid "Words"
 msgstr "Слова"
@@ -262,7 +262,7 @@ msgstr "Слова в"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d письмо"
+msgstr[0] "%d буква"
 msgstr[1] "%d буквы"
 msgstr[2] "%d букв"
 
@@ -274,9 +274,9 @@ msgstr[2] "%d слов"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Готово. %d день подряд"
+msgstr[1] "Готово. %d дня подряд"
+msgstr[2] "Готово. %d дней подряд"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

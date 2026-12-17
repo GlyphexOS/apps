@@ -17,14 +17,35 @@ msgstr "Trudny"
 msgid "All"
 msgstr "Wszystko"
 
+msgid "Animals"
+msgstr "Zwierzęta"
+
+msgid "Countries"
+msgstr "Kraje"
+
+msgid "Food"
+msgstr "Jedzenie"
+
+msgid "Books"
+msgstr "Książki"
+
+msgid "Science"
+msgstr "Nauka"
+
+msgid "Everyday"
+msgstr "Codzienne"
+
 msgid "Your friend's word"
 msgstr "Słowo twojego przyjaciela"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d wygranych · %d przegranych · seria %d (najlepsza %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s zły %s w lewo"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Został %s błąd"
+msgstr[1] "Zostały %s błędy"
+msgstr[2] "Zostało %s błędów"
 
 msgid "Not in the word: %s"
 msgstr "Nie w słowie: %s"
@@ -57,7 +78,7 @@ msgid "%s words"
 msgstr "%s słów"
 
 msgid "Hangman"
-msgstr "Więzień"
+msgstr "Wisielec"
 
 msgid "Category"
 msgstr "Kategoria"
@@ -75,7 +96,7 @@ msgid "Letters and spaces"
 msgstr "Litery i spacje"
 
 msgid "Play"
-msgstr "Zagraj"
+msgstr "Graj"
 
 msgid "At least two letters"
 msgstr "Co najmniej dwie litery"

@@ -37,7 +37,7 @@ msgid "Looking for news…"
 msgstr "ニュースを探していたら…"
 
 msgid "Nothing new"
-msgstr "何も新しいことはない"
+msgstr "新着なし"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -77,16 +77,16 @@ msgid "Copied"
 msgstr "コピーしました"
 
 msgid "Starred"
-msgstr "スターリング"
+msgstr "星付き"
 
 msgid "Star"
 msgstr "星"
 
 msgid "Kept under Starred"
-msgstr "スターレッドに保管されていた"
+msgstr "スター付きに保存しました"
 
 msgid "No longer starred"
-msgstr "もはや主演ではない"
+msgstr "スターを外しました"
 
 msgid "Full text"
 msgstr "完全なテキスト"
@@ -150,10 +150,10 @@ msgstr "オン/オフはタップで切り替えます"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d回"
+msgstr[0] "フィード%d件"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d件オン"
 
 msgid "Another feed…"
 msgstr "もう一つのフィード…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "バックグラウンドでニュースを探す機能がオンになりました。"
 
 msgid "Show what the feed sends"
-msgstr "フィードが送信するものを表示します"
+msgstr "フィードの内容をそのまま表示"
 
 msgid "Always load the whole article"
 msgstr "記事全体をロードする"
@@ -240,10 +240,10 @@ msgid "As an OPML file in Documents"
 msgstr "文書のOPMLファイルとして"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Documents/Feeds"
+msgstr "Documents/Feeds.opmlとして保存しました"
 
 msgid "Delete loaded pictures"
-msgstr "読み込まれた画像を削除します"
+msgstr "読み込んだ画像を削除"
 
 msgid "Deleted"
 msgstr "削除しました"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "まだロードされていません"
 
 msgid "Last look: %s"
-msgstr "最後の一目: %s"
+msgstr "最終確認: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

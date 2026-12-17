@@ -228,7 +228,7 @@ function ClockView:draw_self()
   local y = self.y + 30
   self.face = { x = 0, y = y, w = W, h = 520 }
   if st.analog then
-    self:draw_face(W // 2, y + 250, 240, t)
+    ui.unmirrored(self.face, self.draw_face, self, W // 2, y + 250, 240, t)   -- a clock face is never mirrored
     local s, ap = hm(t.hour, t.min)
     center(s .. (ap and (" " .. ap) or ""), y + 510, ui.font(32, true), ui.DARK)
     y = y + 560
@@ -248,7 +248,7 @@ function ClockView:draw_self()
   if na then
     local lt = gx.time.localtime(na)
     local s, ap = hm(lt.hour, lt.min)
-    local label = trf("Next alarm %s%s · in %s", s, (ap and (" " .. ap) or ""), words(na - now()))
+    local label = trf("Next alarm %s · in %s", s .. (ap and (" " .. ap) or ""), words(na - now()))
     local f = ui.font(28)
     local iw = 44
     local x = (W - f:width(label) - iw - 12) // 2
@@ -674,7 +674,7 @@ function TimerView:draw_self()
   if left then
     local at = gx.time.localtime(t.ends or (now() + left))
     local s, ap = hm(at.hour, at.min)
-    center(t.paused and tr("Paused") or (trf("Rings at %s%s · even if you close the app or the reader sleeps", s, (ap and (" " .. ap) or ""))),
+    center(t.paused and tr("Paused") or (trf("Rings at %s · even if you close the app or the reader sleeps", s .. (ap and (" " .. ap) or ""))),
            y, ui.font(24), ui.DARK, M, W - 2 * M)
     y = y + 80
     local bw = (W - 2 * M - 2 * 24) // 3

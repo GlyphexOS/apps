@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "आपका लक्ष्य बनाया नहीं जा सका हैडकवर: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "अपने होम फ़ोल्डर में कोई “हार्डकवर क्लाइंट id.txt” नहीं है।"
+msgstr "आपके फ़ोल्डर में “Hardcover client id.txt” नहीं है।"
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "अपने हार्डकवर ऐप का क्लाइंट आईडी टाइप करें।"
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "यह क्लाइंट आईडी की तरह नहीं दिखता है: अपने ऐप के तहत दिखाई देने वाली एक कॉपी को hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "कोई कनेक्शन नहीं"
+msgstr "कनेक्शन नहीं"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "हार्डकवर को यह क्लाइंट आईडी नहीं पता है। इसे अपने ऐप के तहत hardcover.app/account/developer-apps पर जाँचें, फिर इसे फिर से टाइप करने के लिए “Change” टैप करें।"
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "आपका हार्डकवर ऐप कोड के साथ साइन-इन की अनुमति नहीं देता है। इसे hardcover.app/account/developer-apps पर संपादित करें और “डिवाइस प्राधिकरण अनुदान” को चालू करें।"
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "आपके हार्डकवर ऐप में अनुमतियां नहीं हैं। इसे hardcover %s."
+msgstr "आपके Hardcover ऐप में अनुमतियाँ कम हैं। उसे hardcover.app/account/developer-apps पर बदलें और इन पर निशान लगाएँ: %s।"
 
 msgid "no answer"
 msgstr "कोई जवाब नहीं"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "पहले अपने हार्डकवर ऐप का क्लाइंट आईडी टाइप करें।"
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "अपने होम फ़ोल्डर में कोई “हार्डकवर टोकन.txt” नहीं है।"
+msgstr "आपके फ़ोल्डर में “Hardcover token.txt” नहीं है।"
 
 msgid "Type the token."
 msgstr "टोकन टाइप करें।"
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "कोई उपयोक्ता नहीं"
 
 msgid "Want to read"
-msgstr "पढ़ना चाहता हूँ"
+msgstr "पढ़ना चाहते हैं"
 
 msgid "Currently reading"
-msgstr "वर्तमान में पढ़ रहे हैं"
+msgstr "अभी पढ़ रहे हैं"
 
 msgid "Read"
 msgstr "पढ़ें"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "ठहरा हुआ"
 
 msgid "Did not finish"
-msgstr "समाप्त नहीं हुआ"
+msgstr "पूरी नहीं पढ़ी"
 
 msgid "Ignored"
-msgstr "अनदेखा"
+msgstr "अनदेखा किया"
 
 msgid "no results"
 msgstr "कोई परिणाम नहीं"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "टोकन यहाँ टाइप करें, या इसे इस रीडर के होम फ़ोल्डर में “हार्डकवर टोकन.txt” के रूप में सहेजें (यूएसबी या एफटीपी के माध्यम से) और इसे फ़ाइल से पढ़ें। एक बार टोकन काम करने पर फ़ाइल को मिटाया जाता है।"
 
 msgid "Type the token"
-msgstr "टोकन टाइप करें"
+msgstr "टोकन लिखें"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "“हार्डकवर टोकन"
+msgstr "“Hardcover token.txt” पढ़ें"
 
 msgid "Back"
 msgstr "वापस"
 
 msgid "Hardcover"
-msgstr "हार्ड कवर"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "आप क्या पढ़ते हैं, किताबों का मूल्यांकन और समीक्षा करें, पढ़ने के लक्ष्य बनाए रखें। जब आप इस कोबो पर पढ़ रहे होते हैं, तो आपकी प्रगति खुद ही हार्डकवर में जाती है।"
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "क्लाइंट आईडी टाइप करें"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "“हार्डकवर क्लाइंट id"
+msgstr "“Hardcover client id.txt” पढ़ें"
 
 msgid "Sign in with a code"
 msgstr "कोड के साथ लॉग इन करें"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "बदलें"
 
 msgid "Use a personal token instead"
-msgstr "इसके बजाय एक व्यक्तिगत टोकन का उपयोग करें"
+msgstr "इसकी जगह निजी टोकन इस्तेमाल करें"
 
 msgid "Signed in as %s"
 msgstr "%s के रूप में साइन इन किया गया"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "हार्डकवर पर साइन-इन अस्वीकृत किया गया।"
 
 msgid "Sign-in failed: %s"
-msgstr "साइन-इन असफल: %s"
+msgstr "साइन इन नहीं हुआ: %s"
 
 msgid "Signed in"
 msgstr "साइन इन"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "अपने हार्डकवर ऐप की क्लाइंट आईडी"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "हार्डकवर"
+msgstr "hardcover.app/account/developer-apps से"
 
 msgid "Save"
 msgstr "सहेजें"
@@ -254,8 +254,8 @@ msgstr "अपनी किताबें देखने के लिए व�
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "अभी इस शेल्फ पर कुछ नहीं है। खोज में किताबें ढूंढें, या इस कोबो पर एक पढ़ना शुरू करें।"
 
-msgid "%s pages%s"
-msgstr "%s पृष्ठ%s"
+msgid "%s pages"
+msgstr "%s पृष्ठ"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  पृष्ठ %d, कुल %d ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "खोज असफल: %s"
 
 msgid "Searching Hardcover…"
-msgstr "हार्डकवर खोज रहा है…"
+msgstr "Hardcover में खोजा जा रहा है…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "हार्डकवर पर किसी भी पुस्तक को ढूंढें, फिर उसकी स्थिति सेट करें, इसे रेटिंग दें या सूची में जोड़ें।"
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s पुस्तक"
 msgstr[1] "%s पुस्तकें"
 
-msgid "%s pages"
-msgstr "%s पृष्ठ"
-
 msgid "%s readers"
 msgstr "%s पाठक"
 
 msgid "Search Hardcover"
-msgstr "खोज हार्डकवर"
+msgstr "Hardcover में खोजें"
 
 msgid "Everyone"
 msgstr "सबको"
@@ -308,7 +305,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "हार्डकवर: ★ %.2f (%s रेटिंग्स)"
 
 msgid "YOUR SHELF"
-msgstr "आपकी शेल्फ"
+msgstr "आपकी शेल्फ़"
 
 msgid "Remove"
 msgstr "निकालें"
@@ -329,7 +326,7 @@ msgid "Update"
 msgstr "अपडेट करें"
 
 msgid "Journal"
-msgstr "जर्नल"
+msgstr "डायरी"
 
 msgid "Add to list"
 msgstr "सूची में जोड़ें"
@@ -395,7 +392,7 @@ msgid "Could not load the journal"
 msgstr "जर्नल लोड नहीं कर सका"
 
 msgid "Reading journal"
-msgstr "जर्नल पढ़ना"
+msgstr "पठन डायरी"
 
 msgid "%s books"
 msgstr "%s पुस्तकें"
@@ -419,7 +416,7 @@ msgid "Publish"
 msgstr "प्रकाशित करें"
 
 msgid "Spoilers?"
-msgstr "स्पॉइलर्स?"
+msgstr "क्या इसमें स्पॉइलर हैं?"
 
 msgid "Does your review reveal the plot?"
 msgstr "क्या आपकी समीक्षा में कहानी का खुलासा हुआ है?"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "यह सूची खाली है।"
 
 msgid "Refreshing…"
-msgstr "ताजा…"
+msgstr "ताज़ा हो रहा है…"
 
 msgid "You"
 msgstr "आप"
@@ -485,7 +482,7 @@ msgid "Last sync %s"
 msgstr "आखिरी सिंक %s"
 
 msgid "Not synced yet"
-msgstr "अभी तक सिंक नहीं किया गया है"
+msgstr "अभी सिंक नहीं हुआ"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -538,16 +535,16 @@ msgid "Nothing yet."
 msgstr "अभी तक कुछ नहीं."
 
 msgid "Sign out%s"
-msgstr "साइन आउट करें%s"
+msgstr "साइन आउट%s"
 
 msgid " · %s pages"
 msgstr " · %s पृष्ठ"
 
 msgid "Linked"
-msgstr "लिंक्ड"
+msgstr "जोड़ा गया"
 
 msgid "Search Hardcover…"
-msgstr "खोज हार्डकवर…"
+msgstr "Hardcover में खोजें…"
 
 msgid "Search for %s"
 msgstr "%s के लिए खोजें"
@@ -562,7 +559,7 @@ msgid "Which book is “%s”?"
 msgstr "“%s” कौन सी किताब है?"
 
 msgid "Synced"
-msgstr "सिंचेड"
+msgstr "सिंक हुआ"
 
 msgid "Requests"
 msgstr "अनुरोध"
@@ -571,7 +568,7 @@ msgid "Free member: 5,000 a month"
 msgstr "मुफ्त सदस्य: 5,000 प्रति माह"
 
 msgid "Supporter: 50,000 a month"
-msgstr "समर्थक: 50,000 प्रति माह"
+msgstr "समर्थक: महीने में 50,000"
 
 msgid "Who can see the quotes?"
 msgstr "कौन उद्धरण देख सकता है?"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "पहले से ही सिंक कर रहा है"
 
 msgid "waiting for Wi-Fi"
-msgstr "वाई-फाई के लिए प्रतीक्षा कर रहा है"
+msgstr "Wi-Fi की प्रतीक्षा"
 
 msgid "saving requests for later this month"
 msgstr "इस महीने के बाद के लिए अनुरोधों को बचा रहा है"

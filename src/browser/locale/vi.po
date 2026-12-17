@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "Sao chép địa chỉ trang"
 
 msgid "Address copied"
-msgstr "Địa chỉ sao chép"
+msgstr "Đã sao chép địa chỉ"
 
 msgid "Remove bookmark"
 msgstr "Xoá trang nhớ"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Rời chế độ xem"
 
 msgid "Reader view"
-msgstr "Xem từ góc nhìn người đọc"
+msgstr "Chế độ đọc"
 
 msgid "Full page (styles, pictures)"
 msgstr "Toàn trang (kiểu dáng, hình ảnh)"
@@ -120,7 +120,7 @@ msgstr ""
 "Kiểm tra địa chỉ có sai lầm gõ không."
 
 msgid "Stopped"
-msgstr "Dừng lại"
+msgstr "Đã dừng"
 
 msgid "Loading was stopped."
 msgstr "Tải đã bị dừng."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Sẽ được lưu vào %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Xóa sạch"
 
 msgid "Clear history?"
-msgstr "Lịch sử rõ ràng?"
+msgstr "Xóa lịch sử?"
 
 msgid "Every visited page is forgotten."
 msgstr "Mỗi trang được truy cập đều bị quên lãng."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "Đi trước"
 
 msgid "Smallest"
-msgstr "Tiểu nhất"
+msgstr "Nhỏ nhất"
 
 msgid "Small"
 msgstr "Nhỏ"
@@ -298,7 +302,7 @@ msgid "Large"
 msgstr "Lớn"
 
 msgid "Larger"
-msgstr "Nhiều hơn"
+msgstr "Lớn hơn"
 
 msgid "Largest"
 msgstr "Lớn nhất"
@@ -328,13 +332,13 @@ msgid "Off"
 msgstr "Tắt"
 
 msgid "The site's"
-msgstr "Trang web của"
+msgstr "Của trang web"
 
 msgid "Always sans-serif"
 msgstr "Luôn là sans-serif"
 
 msgid "Always serif"
-msgstr ""
+msgstr "Luôn dùng chữ có chân"
 
 msgid "Search engine"
 msgstr "Công cụ tìm kiếm"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Phông chữ"
 
 msgid "Identify as"
-msgstr "Xác định như"
+msgstr "Xưng là"
 
 msgid "Clear cookies"
 msgstr "Xoá cookie"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s stored · đăng xuất bạn khỏi các trang web"
 
 msgid "Clear cookies?"
-msgstr "Xoá cookie?"
+msgstr "Xóa cookie?"
 
 msgid "You will be logged out of every site."
 msgstr "Bạn sẽ bị đăng xuất khỏi mọi trang web."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Cookie đã được xóa"
 
 msgid "Clear history"
-msgstr "Xem lịch sử"
+msgstr "Xóa lịch sử"
 
 msgid "History cleared"
 msgstr "Xoá lịch sử"
@@ -536,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "%s quảng cáo bị chặn"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sRiêng tư"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -560,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Toàn bộ các trang màn hình (text nhỏ)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Trung thực (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Nói nó là gì; một số trang web gửi các trang đơn giản hơn"

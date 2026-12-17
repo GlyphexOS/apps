@@ -27,10 +27,10 @@ msgid "Paused"
 msgstr "Gepauzeerd"
 
 msgid "Dropped"
-msgstr "Gedropt"
+msgstr "Gestopt"
 
 msgid "Rereading"
-msgstr "Ik herlees het"
+msgstr "Herlezen"
 
 msgid "Not signed in"
 msgstr "Niet ingelogd"
@@ -50,7 +50,7 @@ msgid "chapter %d"
 msgstr "hoofdstuk %d"
 
 msgid "volume %d"
-msgstr "volume %d"
+msgstr "deel %d"
 
 msgid "%s is %s"
 msgstr "%s is %s"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s is niet gevonden op AniList: kies het onder Uw serie"
 
 msgid "Action"
-msgstr ""
+msgstr "Actie"
 
 msgid "Adventure"
 msgstr "Avontuur"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Komedie"
 
 msgid "Drama"
 msgstr "Drama"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "Fantasie"
 
 msgid "Horror"
-msgstr ""
+msgstr "Horror"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Muziek"
 
 msgid "Mystery"
 msgstr "Mysterie"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psychologisch"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romantiek"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Sciencefiction"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Dagelijks leven"
 
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Bovennatuurlijk"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Thriller"
 
 msgid "Syncing…"
 msgstr "Synchroniseren…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Roman"
 
 msgid "One-shot"
-msgstr "One-shot"
+msgstr "Kort verhaal"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -155,7 +155,7 @@ msgid "OK"
 msgstr "Oké"
 
 msgid "Saving…"
-msgstr "Bezig met opslaan…"
+msgstr "Opslaan…"
 
 msgid "Saved"
 msgstr "Opgeslagen"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "hotel La Pergola staat niet op je lijsten"
 
 msgid "Chapters read"
-msgstr "Hoofdstukken gelezen"
+msgstr "Gelezen hoofdstukken"
 
 msgid "Volumes read"
-msgstr "Volumen gelezen"
+msgstr "Delen gelezen"
 
 msgid "Score"
 msgstr "Score"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Geen score"
 
 msgid "Times reread"
-msgstr "Times herlezen"
+msgstr "Keer herlezen"
 
 msgid "Notes"
 msgstr "Notities"
@@ -215,31 +215,31 @@ msgid "Removed"
 msgstr "Verwijderd"
 
 msgid "Adaptation"
-msgstr "Aanpassing"
+msgstr "Bewerking"
 
 msgid "Prequel"
-msgstr "Prequel"
+msgstr "Voorloper"
 
 msgid "Sequel"
 msgstr "Vervolg"
 
 msgid "Side story"
-msgstr "Bijgebouw"
+msgstr "Nevenverhaal"
 
 msgid "Spin-off"
 msgstr "Spin-off"
 
 msgid "Alternative"
-msgstr "Alternatief"
+msgstr "Alternatieve versie"
 
 msgid "Main story"
 msgstr "Hoofdverhaal"
 
 msgid "Same characters"
-msgstr "Dezelfde karakters"
+msgstr "Zelfde personages"
 
 msgid "Source"
-msgstr "Bron"
+msgstr "Bronwerk"
 
 msgid "Related"
 msgstr "Gerelateerd"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "Samenvatting"
 
 msgid "Compilation"
-msgstr "Compilatie"
+msgstr "Verzamelband"
 
 msgid "Contains"
 msgstr "Bevat"
@@ -257,16 +257,16 @@ msgid "Finished"
 msgstr "Uit"
 
 msgid "Still coming out"
-msgstr "Nog steeds aan het komen"
+msgstr "Verschijnt nog"
 
 msgid "Not out yet"
-msgstr "Nog niet uit"
+msgstr "Nog niet verschenen"
 
 msgid "Cancelled"
 msgstr "Geannuleerd"
 
 msgid "On hiatus"
-msgstr "Er is een pauze"
+msgstr "Pauze"
 
 msgid "Length"
 msgstr "Lengte"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "Voeg toe aan een lijst"
 
 msgid "Read ch. %d"
-msgstr "Lees ch. %d"
+msgstr "Lees hfst. %d"
 
 msgid "Download"
 msgstr "Downloaden"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "spoiler"
 
 msgid "Readers also like"
-msgstr "Lezers vinden dit ook leuk"
+msgstr "Lezers houden ook van"
 
 msgid "Find it on AniList"
 msgstr "Je kunt het vinden op AniList"
@@ -327,7 +327,7 @@ msgid "read to volume %d"
 msgstr "lees naar volume %d"
 
 msgid "started"
-msgstr "gestart"
+msgstr "begonnen"
 
 msgid "not read yet"
 msgstr "nog niet gelezen"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Aangemeld als %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s is gekopieerd. Met KDE Connect staat het ook op je telefoon of computer."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Inloggen op AniList gebeurt via een telefoon of computer."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. Eenmaal: open anilist.co/settings/developer en maak een nieuwe client aan. Elke naam; als omleidingsadres schrijf https://anilist.co/api/v2/oauth/pin. Het toont een ID, een kort nummer: typ het hieronder in."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Open op de telefoon of computer:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Keur het goed en kopieer het lange token. Breng het hierheen: kopieer het terwijl KDE Connect gekoppeld is (daarna Plakken), of sla het op als tekstbestand en zet het via FTP of USB in Documents."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Het token wordt alleen op deze lezer bewaard en is een jaar geldig."
@@ -404,11 +407,32 @@ msgstr "Account"
 msgid "Looking at the public lists of %s"
 msgstr "Kijken naar de publieke mailinglijsten van %s"
 
+msgid "The sign-in address"
+msgstr "Het inlogadres"
+
 msgid "Type the client ID"
 msgstr "Typ de klant-id"
 
 msgid "Client ID"
 msgstr "Klant-ID"
+
+msgid "Copy the sign-in address"
+msgstr "Inlogadres kopiëren"
+
+msgid "The client ID comes first"
+msgstr "Eerst de client-ID"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Het inlogadres bevat je client-ID. Maak de client aan op de ontwikkelaarspagina van AniList en typ hier de ID."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Copy that page's address"
+msgstr "Adres van die pagina kopiëren"
+
+msgid "The address"
+msgstr "Het adres"
 
 msgid "Paste the token"
 msgstr "Plak het token"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Inheems"
+msgstr "Oorspronkelijke taal"
 
 msgid "not signed in"
 msgstr "u bent niet ingelogd"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Instellingen"
 
 msgid "Trending now"
-msgstr "Nu trending"
+msgstr "Nu populair"
 
 msgid "Most popular"
 msgstr "Meest populair"
 
 msgid "Top rated"
-msgstr "Hoogst gewaardeerd"
+msgstr "Best beoordeeld"
 
 msgid "New this year"
 msgstr "Nieuw dit jaar"
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s gesynchroniseerd"
 
 msgid "only looking"
-msgstr "alleen maar kijken"
+msgstr "alleen kijken"

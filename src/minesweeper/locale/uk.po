@@ -9,7 +9,7 @@ msgid "Beginner"
 msgstr "Новачок"
 
 msgid "Intermediate"
-msgstr "Середній рівень"
+msgstr "Середній"
 
 msgid "Expert"
 msgstr "Експерт"
@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "Власне"
 
 msgid "Cleared!"
-msgstr "Чисто!"
+msgstr "Розміновано!"
 
 msgid "Boom!"
 msgstr "Бум!"
 
-msgid "Time %s s%s"
-msgstr "Час %s с%s"
+msgid "Time %s s"
+msgstr "Час %s с"
 
 msgid " · a new best time"
 msgstr " · новий найкращий час"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "Ти відкрив шахту."
 
 msgid "Look"
-msgstr "Дивіться"
+msgstr "Подивитися"
 
 msgid "New game"
 msgstr "Нова гра"
@@ -45,16 +45,16 @@ msgid "  ·  best %s s"
 msgstr "  ·  найкращий %s с"
 
 msgid "Flag: on"
-msgstr "Прапор: ввімкнено"
+msgstr "Прапор: увімк."
 
 msgid "Flag: off"
-msgstr "Прапор: вимк"
+msgstr "Прапор: вимк."
 
 msgid "Level"
 msgstr "Рівень"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s, %s мін%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s, %s мін"
 
 msgid " · best %s s"
 msgstr " · найкращий %s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "Колонки, рядки, міни"
 
 msgid "Play"
-msgstr "Відтворити"
+msgstr "Грати"

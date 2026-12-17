@@ -107,7 +107,7 @@ msgid "Every day"
 msgstr "כל יום"
 
 msgid "Weekdays"
-msgstr "בימי חול"
+msgstr "ימי חול"
 
 msgid "Weekends"
 msgstr "בסופי שבוע"
@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "שעון"
 
 msgid "Alarms"
-msgstr "אזעקות"
+msgstr "שעונים מעוררים"
 
 msgid "Timer"
 msgstr "טיימר"
@@ -133,8 +133,8 @@ msgstr "השעון עדיין לא נקבע"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "הוא נקבע בפעם הבאה שה-Wi-Fi מתחבר."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "השעון המעורר הבא %s · בעוד %s"
 
 msgid "No alarm set"
 msgstr "אין אזעקה"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "היום"
 
 msgid "same time"
-msgstr "באותו זמן"
+msgstr "אותה שעה"
 
 msgid "Add a city"
 msgstr "הוספת עיר"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "שעון עולם"
 
 msgid "Move up"
-msgstr "קדימה"
+msgstr "העברה למעלה"
 
 msgid "Remove"
 msgstr "הסרה"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "חוזר"
 
 msgid "Label"
-msgstr "תג"
+msgstr "שם"
 
 msgid "Snooze"
-msgstr "תנועה"
+msgstr "נודניק"
 
 msgid "Flash the front light"
-msgstr "האור הקדמאי מנצנץ"
+msgstr "להבהב בתאורה"
 
 msgid "Delete this alarm"
 msgstr "מחק את התרעה הזו"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s נעשה"
 
 msgid "%s timer"
-msgstr "%s שעון"
+msgstr "טיימר %s"
 
 msgid "Paused"
 msgstr "בשיחה"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "יצלצל ב-%s · גם אם תסגרו את האפליקציה או שהקורא ישן"
 
 msgid "Resume"
-msgstr "חזרי לעבוד"
+msgstr "המשך"
 
 msgid "Pause"
 msgstr "השהיה"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "דקה אחת"
 
 msgid "QUICK"
-msgstr "מהר"
+msgstr "מהיר"
 
 msgid "Name: %s"
 msgstr "שם: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "המשך"
 
 msgid "Lap"
-msgstr "כתב יד"
+msgstr "הקפה"
 
 msgid "Reset"
 msgstr "איפוס"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "הגלגול מופיע כאן. שעון הסטופ נשאר פעיל גם כשאתם סוגרים את האפליקציה או שהקורא נמצא בשינה."
 
 msgid "LAP"
-msgstr "מחשב נייד"
+msgstr "הקפה"
 
 msgid "LAP TIME"
 msgstr "זמן סיבוב"
@@ -326,10 +326,10 @@ msgid "time was up"
 msgstr "הזמן נגמר"
 
 msgid "the reader slept"
-msgstr "הקוראים ישנו"
+msgstr "המכשיר עבר לשינה"
 
 msgid "book closed"
-msgstr "ספר סגור"
+msgstr "הספר נסגר"
 
 msgid "Sleepy cat"
 msgstr "חתול ישן"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "שעון פשוט"
 
 msgid "Lectern's reading timer"
-msgstr "שעון הקריאה של המרצה"
+msgstr "טיימר הקריאה של Lectern"
 
 msgid "timer this week"
 msgstr "שעון השבוע"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "קרוא עם שעון"
 
 msgid "average sitting"
-msgstr "ישיבה ממוצעת"
+msgstr "קריאה ממוצעת"
 
 msgid "read until the end"
 msgstr "לקרוא עד הסוף"
@@ -415,7 +415,7 @@ msgstr[0] "עמוד %s"
 msgstr[1] "%s עמודים"
 
 msgid "‹  %d / %d  ›   (swipe)"
-msgstr ""
+msgstr "‹  %d / %d  ›   (החלקה)"
 
 msgid "Clear the timer history?"
 msgstr "ממילא?"

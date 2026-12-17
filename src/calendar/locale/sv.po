@@ -45,7 +45,7 @@ msgid "until %s"
 msgstr "tills %s"
 
 msgid "Repeats"
-msgstr "Upprepar"
+msgstr "Upprepas"
 
 msgid "None"
 msgstr "Ingen"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Titel"
 
 msgid "Starts"
-msgstr "Startar"
+msgstr "Börjar"
 
 msgid "At"
-msgstr "At"
+msgstr "Tid"
 
 msgid "Ends"
 msgstr "Slutar"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Upprepa"
 
 msgid "Repeat until"
-msgstr "Upprepa tills"
+msgstr "Upprepa till"
 
 msgid "for ever"
 msgstr "för evigt"
@@ -162,19 +162,19 @@ msgid "Change"
 msgstr "Ändra"
 
 msgid "Copy to mine"
-msgstr "Kopia till min"
+msgstr "Kopiera till min"
 
 msgid "Copied to your own events"
 msgstr "Kopieras till dina egna händelser"
 
 msgid "Event"
-msgstr "Event"
+msgstr "Händelse"
 
 msgid "read %s"
-msgstr "läs %s"
+msgstr "läst %s"
 
 msgid "finished %s"
-msgstr "%s slutfört"
+msgstr "avslutat %s"
 
 msgid "Nothing planned"
 msgstr "Inget planerat"
@@ -275,7 +275,7 @@ msgid "Loading…"
 msgstr "Laddar…"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "Show how much I read"
 msgstr "Visa hur mycket jag läser"
@@ -284,7 +284,7 @@ msgid "A small bar in the month, and the books finished on a day"
 msgstr "En liten bar i månaden, och böckerna blev klara på en dag"
 
 msgid "Import an .ics file…"
-msgstr "Importera en"
+msgstr "Importera en .ics-fil…"
 
 msgid "Choose a calendar file"
 msgstr "Välj en kalenderfil"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Exportera mina händelser"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Som Dokument/Calendar"
+msgstr "Som Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Sparas som Dokument/Calendar"
+msgstr "Sparad som Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Kalendrar"

@@ -21,7 +21,7 @@ msgid "Zoom 4×"
 msgstr "Powiększenie 4×"
 
 msgid "Fit"
-msgstr "Pasuje"
+msgstr "Dopasuj"
 
 msgid "Rotate"
 msgstr "Obróć"
@@ -64,8 +64,11 @@ msgstr "Zdjęcie zostanie usunięte z karty SD."
 msgid "Could not delete"
 msgstr "Nie można usunąć"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s obraz"
+msgstr[1] "%s obrazy"
+msgstr[2] "%s obrazów"
 
 msgid "All pictures"
 msgstr "Wszystkie zdjęcia"
@@ -75,6 +78,3 @@ msgstr "Galeria"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Brak jeszcze zdjęć. Umieść zdjęcia w folderze Zdjęcia (za pomocą komputera, FTP lub pobierania przeglądarki), a pojawią się one tutaj."
-
-msgid "%s picture%s"
-msgstr "%s obrazek%s"

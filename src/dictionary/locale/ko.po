@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "또한:"
 
 msgid "Did you mean?"
-msgstr "뭐라고 했어요?"
+msgstr "혹시 이건가요?"
 
 msgid "Starts like it"
-msgstr "이렇게 시작하죠"
+msgstr "같은 글자로 시작"
 
 msgid "“%s” is not in %s"
 msgstr "“%s”이(가) %s에 없습니다"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: 아무것도 켜지지 않음."
 
 msgid "your dictionaries"
-msgstr "사전들"
+msgstr "내 사전"
 
 msgid "Added to favourites"
 msgstr "즐겨찾기에 추가되었습니다"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "플래시카드 진행 상황 재설정"
 
 msgid "Card reset"
-msgstr "카드 재설정"
+msgstr "카드를 초기화했습니다"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s”은 “%s”의 형태입니다"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "최근"
 
 msgid "did you mean?"
-msgstr "의미하신 건가요?"
+msgstr "혹시 이건가요?"
 
 msgid "No matches"
-msgstr "화합물이 없어요"
+msgstr "결과 없음"
 
 msgid "Look up"
 msgstr "사전에서 찾기"
 
 msgid "box %s"
-msgstr "상자 %s입니다"
+msgstr "상자 %s"
 
 msgid "Remove from favourites"
 msgstr "즐겨찾기에서 제거하기"
@@ -101,11 +101,11 @@ msgstr "읽는 동안 찾아본 단어의 목록이 지워집니다."
 msgid "Flashcards"
 msgstr "플래시카드"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "플래시카드는 당신이 좋아하는 단어%s입니다. 단어를 추가하려면 해당 단어의 정의에 별표를 찍으십시오."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "단어 카드는 즐겨찾기한 단어와 읽으면서 찾아본 단어입니다. 추가하려면 뜻풀이에서 단어에 별표를 하세요."
 
-msgid " and the words you looked up while reading"
-msgstr " 그리고 읽는 동안 찾아본 단어들"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "단어 카드는 즐겨찾기한 단어입니다. 추가하려면 뜻풀이에서 단어에 별표를 하세요."
 
 msgid "OK"
 msgstr "좋아요"
@@ -113,23 +113,18 @@ msgstr "좋아요"
 msgid "All done"
 msgstr "다 됐어요"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "오늘 복습할 카드가 없습니다(전체 %s장)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"다음 번은 %s일%s에 돌아옵니다."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "다음 카드는 %s일 뒤에 돌아옵니다."
 
 msgid "Review all anyway"
-msgstr "어쨌든 다 검토해 보세요"
+msgstr "그래도 모두 복습"
 
 msgid "Done for today"
-msgstr "오늘은 끝났어요"
+msgstr "오늘은 끝"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d 기억, %d 다시 연습"
@@ -156,7 +151,7 @@ msgid "Show the meaning"
 msgstr "의미를 보여주세요"
 
 msgid "Again"
-msgstr "다시 한번요"
+msgstr "다시"
 
 msgid "I knew it"
 msgstr "알았어요"
@@ -186,7 +181,7 @@ msgid "  ·  included"
 msgstr "  ·  포함"
 
 msgid "Move up"
-msgstr "올라가"
+msgstr "위로 이동"
 
 msgid "About this dictionary"
 msgstr "이 사전에 대해"
@@ -227,10 +222,11 @@ msgstr ""
 "사전을 탭하여 켜거나 끄고, 길게 눌러 위로 이동합니다(결과는 이 순서대로 표시됨). 레크터는 같은 사전을 사용한다."
 
 msgid "Rescan"
-msgstr "리스칸"
+msgstr "다시 검색"
 
-msgid "%s dictionar%s found"
-msgstr "%s 사전%s 찾음"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "사전 %s개를 찾았습니다"
 
 msgid "Small"
 msgstr "작게"
@@ -248,7 +244,7 @@ msgid "Word of the day"
 msgstr "오늘의 말씀"
 
 msgid "On the first screen"
-msgstr "첫번째 화면에서"
+msgstr "첫 화면에"
 
 msgid "Remember searches"
 msgstr "검색 기억하기"
@@ -275,7 +271,7 @@ msgid "Reset"
 msgstr "초기화"
 
 msgid "Flashcards reset"
-msgstr "플래시카드 재설정"
+msgstr "카드를 초기화했습니다"
 
 msgid "Settings"
 msgstr "설정"
@@ -299,7 +295,7 @@ msgid "%s to review today"
 msgstr "오늘 검토할 %s입니다"
 
 msgid "Nothing to review"
-msgstr "리뷰할 것이 없습니다"
+msgstr "복습할 것이 없습니다"
 
 msgid "Browse A–Z"
 msgstr "A–Z를 찾아보세요"

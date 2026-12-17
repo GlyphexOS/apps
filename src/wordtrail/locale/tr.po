@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "Kağıt"
 
 msgid "Pebbles"
-msgstr "Çakıl"
+msgstr "Çakıl taşları"
 
 msgid "Ink"
 msgstr "Mürekkep"
@@ -18,7 +18,7 @@ msgid "Typewriter"
 msgstr "Datça"
 
 msgid "Stamps"
-msgstr "Pullar"
+msgstr "Damgalar"
 
 msgid "Plain"
 msgstr "Sade"
@@ -90,7 +90,7 @@ msgid "Puzzle of the day"
 msgstr "Günün puzzle'ı"
 
 msgid "At ease"
-msgstr "Rahatlayın"
+msgstr "Acele etmeden"
 
 msgid "free"
 msgstr "ücretsiz"
@@ -124,7 +124,7 @@ msgid "Well done"
 msgstr "Aferin"
 
 msgid "Perfect"
-msgstr "Harika"
+msgstr "Mükemmel"
 
 msgid "%d points"
 msgstr "%d puan"
@@ -133,13 +133,13 @@ msgid "%d in a row"
 msgstr "Bir satırda %d"
 
 msgid "Already there"
-msgstr "Orada zaten"
+msgstr "Zaten bulundu"
 
 msgid "Already in the jar"
 msgstr "Çoktan kavanozda"
 
 msgid "Bonus word!"
-msgstr "Bonus kelime!"
+msgstr "Ek sözcük!"
 
 msgid "The jar is full: 10 coins"
 msgstr "Kavanoz dolu: 10 para"
@@ -151,13 +151,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "Bu %d madene mal oluyor. Bonus kelimeler kavanozu doldurur."
 
 msgid "Mix"
-msgstr "Karış"
+msgstr "Karıştır"
 
 msgid "Letter"
-msgstr "Mektup"
+msgstr "Harf"
 
 msgid "Letter · 10"
-msgstr "10"
+msgstr "Harf · 10"
 
 msgid "Word"
 msgstr "Kelime"
@@ -169,7 +169,7 @@ msgid "Jar %d / 5"
 msgstr "%d / 5"
 
 msgid "Bonus words"
-msgstr "Bonus kelimeler"
+msgstr "Ek sözcükler"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Henüz yok: gerçek olan ama sözlükte olmayan kelimeler."
@@ -181,16 +181,16 @@ msgid "OK"
 msgstr "Tamam"
 
 msgid "Word Trail"
-msgstr "Sözcük izleri"
+msgstr "Sözcük İzi"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
-msgstr ""
+msgstr "Sözcük oluşturmak için harflerin üzerinden bir çizgi çekin. Tek tek de dokunabilirsiniz; bitirmek için sonuncuya iki kez dokunun."
 
 msgid "Tiles"
-msgstr "Fayanslar"
+msgstr "Taşlar"
 
 msgid "Ring"
-msgstr "Yüzük"
+msgstr "Halka"
 
 msgid "Backdrop"
 msgstr "Arka plan"
@@ -201,7 +201,7 @@ msgstr[0] "%d yıldızla açılır"
 msgstr[1] "%d yıldızla açılır"
 
 msgid "Looks"
-msgstr "Bak"
+msgstr "Görünümler"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -209,13 +209,13 @@ msgstr[0] "%d yıldızınız var"
 msgstr[1] "%d yıldızınız var"
 
 msgid "Letters"
-msgstr "Mektuplar"
+msgstr "Harfler"
 
 msgid "Words"
 msgstr "Sözler"
 
 msgid "Kind of words"
-msgstr "Bir çeşit kelimeler"
+msgstr "Sözcük türü"
 
 msgid "Everyday words"
 msgstr "Günlük kelimeler"
@@ -258,7 +258,7 @@ msgstr "Sözler içeri"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d mektup"
+msgstr[0] "%d harf"
 msgstr[1] "%d harf"
 
 msgid "%d word"
@@ -268,8 +268,8 @@ msgstr[1] "%d kelime"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Tamam. Üst üste %d gün"
+msgstr[1] "Tamam. Üst üste %d gün"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

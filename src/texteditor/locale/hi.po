@@ -14,8 +14,8 @@ msgstr "सहेजा गया"
 msgid "New text"
 msgstr "नया पाठ"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "पंक्ति %d–%d, कुल %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "नीचे एक पंक्ति प्रविष्ट करें"
 
 msgid "Duplicate line"
-msgstr "दोहराई गई पंक्ति"
+msgstr "पंक्ति दोहराएँ"
 
 msgid "Delete line"
 msgstr "पंक्ति मिटाएँ"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "परिवर्तनों को %s में सहेजें?"
 
 msgid "Your changes are lost otherwise."
-msgstr "अन्यथा आपके परिवर्तन खो जाएंगे।"
+msgstr "नहीं तो आपके बदलाव खो जाएँगे।"
 
 msgid "Don't save"
-msgstr "बचाओ नहीं"
+msgstr "न सहेजें"
 
 msgid "Cancel"
 msgstr "रद्द करें"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "जाएँ"
 
 msgid "Find next"
-msgstr "अगला ढूंढें"
+msgstr "अगला खोजें"
 
 msgid "Don't wrap long lines"
 msgstr "लंबी पंक्तियों को न लपेटें"
 
 msgid "Wrap long lines"
-msgstr "लंबी पंक्तियों को लपेटें"
+msgstr "लंबी पंक्तियाँ मोड़ें"
 
 msgid "Proportional font"
 msgstr "अनुपातिक फ़ॉन्ट"

@@ -9,13 +9,13 @@ msgid "Beginner"
 msgstr "Новачок"
 
 msgid "Easy"
-msgstr "Легкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Середній"
 
 msgid "Hard"
-msgstr "Складний"
+msgstr "Складно"
 
 msgid "Expert"
 msgstr "Експерт"
@@ -42,13 +42,13 @@ msgid "By %d points."
 msgstr "На %d балів."
 
 msgid "By %s points."
-msgstr ""
+msgstr "На %s очок."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
 msgstr "Оцінка території: живі камені і місця, які вони оточують. Маленькі квадрати на дошці показують, хто що отримує; камені з квадратом іншого кольору вважаються мертвими."
 
 msgid "The computer passes"
-msgstr "Комп'ютер проходить"
+msgstr "Комп'ютер пасує"
 
 msgid "The computer gives up."
 msgstr "Комп'ютер здає."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Натисніть ще раз"
 
 msgid "Black to play"
-msgstr "Грати чорним"
+msgstr "Хід чорних"
 
 msgid "White to play"
-msgstr "Білі йдуть"
+msgstr "Хід білих"
 
 msgid "Your turn"
 msgstr "Ваш хід"
 
 msgid "took %d"
-msgstr "заняло %d"
+msgstr "узято %d"
 
 msgid "komi %s"
-msgstr "прийшов %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ко: спочатку грайте деінде"
@@ -102,7 +102,7 @@ msgid "A quarter of an hour"
 msgstr "За чверть години"
 
 msgid "Play against"
-msgstr "Грати проти"
+msgstr "Суперник"
 
 msgid "The computer"
 msgstr "Комп'ютер"
@@ -114,16 +114,16 @@ msgid "Strength"
 msgstr "Сила"
 
 msgid "You are"
-msgstr "Ти ж є"
+msgstr "Ви граєте"
 
 msgid "Black (begins)"
-msgstr "Чорний (починається)"
+msgstr "Чорні (починають)"
 
 msgid "White"
-msgstr "Білий"
+msgstr "Білі"
 
 msgid "Handicap"
-msgstr "Гандбольний гандикап"
+msgstr "Фора"
 
 msgid "Komi"
 msgstr "Комі"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Очки, які отримують білі за гру в другому таймі"
 
 msgid "Pass"
-msgstr "Пройшов"
+msgstr "Пас"
 
 msgid "Pass?"
-msgstr "Пропуск?"
+msgstr "Пасувати?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Коли обидва проходять один за одним, гра закінчується і рахується."
@@ -150,16 +150,16 @@ msgid "Nothing left to gain: pass."
 msgstr "Не залишилося нічого."
 
 msgid "Count"
-msgstr "Граф"
+msgstr "Підрахунок"
 
 msgid "Even"
-msgstr "Парні"
+msgstr "Порівну"
 
 msgid "Black leads by %s"
-msgstr ""
+msgstr "Чорні попереду на %s"
 
 msgid "White leads by %s"
-msgstr ""
+msgstr "Білі попереду на %s"
 
 msgid "Rules"
 msgstr "Правила"

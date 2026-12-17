@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Makkah"
 
 msgid "Madina"
-msgstr ""
+msgstr "Madinah"
 
 msgid "Fajr"
-msgstr "Api"
+msgstr "Subuh"
 
 msgid "Sunrise"
 msgstr "Matahari terbit"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "Asr"
 
 msgid "Maghrib"
-msgstr "Maghrib"
+msgstr "Magrib"
 
 msgid "Isha"
 msgstr "Isha"
 
 msgid "Prayer time"
-msgstr "Waktu berdoa"
+msgstr "Waktu salat"
 
 msgid "Where are you?"
-msgstr "Dimana kau?"
+msgstr "Di mana Anda?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "Kota-kota di zona waktu Anda; tetap ada pada pembaca ini"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Metode"
 
 msgid "Fajr %s°"
-msgstr "Api %s°"
+msgstr "Subuh %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Isha %d min setelah Maghrib"
 
 msgid "Isha %s°"
-msgstr "Aku %s°"
+msgstr "Isya %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Bagaimana Fajr dan Isha dikerjakan"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Shafi, Maliki, Hanbali, Syafie, Maliki, Hanbali"
 
 msgid "Adjust by minutes"
-msgstr "Setel per menit"
+msgstr "Sesuaikan dalam menit"
 
 msgid "To match your mosque"
 msgstr "Untuk cocok dengan masjidmu"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "Setel"
 
 msgid "The month began"
-msgstr "Bulan itu dimulai"
+msgstr "Bulan dimulai"
 
 msgid "2 days later"
 msgstr "2 hari kemudian"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 hari kemudian"
 
 msgid "As calculated"
-msgstr "Seperti yang dihitung"
+msgstr "Sesuai perhitungan"
 
 msgid "1 day earlier"
 msgstr "1 hari sebelumnya"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "Sekali"
 
 msgid "Morning adhkar"
-msgstr "Pagi adhkar"
+msgstr "Zikir pagi"
 
 msgid "Evening adhkar"
-msgstr "Malam adhkar"
+msgstr "Zikir petang"
 
 msgid "Duas of the Quran"
 msgstr "Duas dari Al-Quran"
@@ -304,7 +304,7 @@ msgid "They are loaded again when you open them"
 msgstr "File-file ini akan dimuat kembali ketika Anda membukanya"
 
 msgid "Delete them?"
-msgstr "Hapus?"
+msgstr "Hapus semuanya?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "Terjemahan, bookmark dan catatan tetap ada."
@@ -331,7 +331,7 @@ msgstr ""
 "Waktu shalat dan kalender Hijri adalah perhitungan; ikutilah kiblatmu di manapun mereka berbeda."
 
 msgid "CONTINUE READING"
-msgstr "BACA TERUS"
+msgstr "LANJUTKAN MEMBACA"
 
 msgid "START READING"
 msgstr "MULAILAH MEMBACA"
@@ -355,10 +355,10 @@ msgid "Bookmarks"
 msgstr "Markah"
 
 msgid "Duas"
-msgstr "Dua"
+msgstr "Doa"
 
 msgid "Adhkar"
-msgstr "Adhkar"
+msgstr "Zikir"
 
 msgid "Hijri calendar"
 msgstr "Kalender Hijri"
@@ -367,7 +367,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "Diungkapkan di %s  ·  %d ayat"
 
 msgid "prostration"
-msgstr "prostration"
+msgstr "sujud"
 
 msgid "Explained together with verse %d"
 msgstr "Dijelaskan bersama dengan ayat %d"
@@ -402,11 +402,18 @@ msgstr "Tambahkan catatan"
 msgid "Every translation"
 msgstr "Setiap terjemahan"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d terjemahan"
+
 msgid "academic, by a non-Muslim"
 msgstr "akademik, oleh seorang non-Muslim"
 
 msgid "get"
-msgstr "get"
+msgstr "unduh"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Pertama-tama"
 
 msgid "Loading %s…"
 msgstr "Memuat %s…"
@@ -417,17 +424,29 @@ msgstr "%s siap"
 msgid "Remove %s"
 msgstr "Buang %s"
 
-msgid "Another language…"
-msgstr "Bahasa lain… … bahasa yang berbeda…"
+msgid "On this reader"
+msgstr "Pada pembaca ini"
 
-msgid "Get a translation…"
-msgstr "Dapatkan terjemahan…"
+msgid "Transliteration"
+msgstr "Transliterasi"
 
-msgid "290 translations in 97 languages"
-msgstr "290 terjemahan dalam 97 bahasa"
+msgid "To download: %s"
+msgstr "Untuk diunduh: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Bahasa Arab dalam huruf Latin, untuk mengikuti bacaan"
+
+msgid "Arabic only"
+msgstr "Arab saja"
+
+msgid "Which translation?"
+msgstr "Terjemahan yang mana?"
 
 msgid "Translations"
 msgstr "Terjemahan"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Tampil di bawah tiap ayat dan tetap ada di pembaca"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Hingga tiga di bawah setiap ayat; tekan satu untuk menghilangkannya"
@@ -436,7 +455,7 @@ msgid "Verse by verse with translation"
 msgstr "Ayat demi ayat dengan terjemahan"
 
 msgid "Verse by verse, Arabic only"
-msgstr ""
+msgstr "Ayat demi ayat, Arab saja"
 
 msgid "Flowing, like the mushaf"
 msgstr "Mengalir, seperti mushaf"
@@ -453,15 +472,6 @@ msgstr "Penerjemahan dan transliterasi"
 msgid "none"
 msgstr "tidak ada"
 
-msgid "Choose a translation?"
-msgstr "Pilih terjemahan?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Teks bahasa Arab ada di pembaca. Terjemahan dalam 97 bahasa dapat dimuat melalui Wi-Fi dan tetap ada di sini."
-
-msgid "Choose"
-msgstr "Pilih"
-
 msgid "This is the beginning"
 msgstr "Ini adalah permulaan"
 
@@ -475,7 +485,7 @@ msgid "Show all"
 msgstr "Tampilkan semuanya"
 
 msgid "Memorise"
-msgstr "Ingat"
+msgstr "Hafalkan"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Baca, kemudian ketuk ayat untuk memeriksanya."
@@ -484,14 +494,14 @@ msgid "Marked"
 msgstr "Ditandai"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Tandai"
 
 msgid "%d verse"
 msgid_plural "%d verses"
 msgstr[0] "%d ayat"
 
 msgid "Juz %d"
-msgstr "Sudah %d"
+msgstr "Juz %d"
 
 msgid "Page %d"
 msgstr "Halaman %d"
@@ -506,13 +516,13 @@ msgid "Page of the mushaf (1–604)"
 msgstr "Halaman mushaf (1–604)"
 
 msgid "Go"
-msgstr "Pergi"
+msgstr "Buka"
 
 msgid "There are 604 pages."
 msgstr "Ada 604 halaman."
 
 msgid "No longer memorised"
-msgstr "Tidak lagi diingat"
+msgstr "Tidak lagi dihafal"
 
 msgid "I know it by heart"
 msgstr "Aku tahu itu dari hati"
@@ -533,7 +543,7 @@ msgid "Rabi al-Thani"
 msgstr "Rabi al-Thani"
 
 msgid "Jumada al-Ula"
-msgstr "Allah al-Ula"
+msgstr "Jumadil Awal"
 
 msgid "Jumada al-Akhirah"
 msgstr "Jumada al-Akhirah"

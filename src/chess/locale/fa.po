@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "شطرنج مات: کامپیوتر برنده می‌شود"
 
 msgid "Draw: stalemate"
-msgstr "مساوی: بن‌بست"
+msgstr "تساوی: پات"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "مساوی: ۵۰ حرکت بدون گرفتن یا حرکت پیاده"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "در حال فکر کردن…"
 
 msgid "%s to move%s"
-msgstr "%s برای حرکت%s"
+msgstr "نوبت: %s%s"
 
 msgid " · check!"
-msgstr " · چک!"
+msgstr " · کیش!"
 
-msgid "Your move%s"
-msgstr "حرکت شما%s"
+msgid "Your move"
+msgstr "نوبت توئه"
 
 msgid " · you are in check!"
 msgstr " · شما در چک هستید!"
@@ -69,25 +69,25 @@ msgid "No moves yet"
 msgstr "هنوز حرکتی نشده"
 
 msgid "Queen"
-msgstr "ملکه"
+msgstr "وزیر"
 
 msgid "Rook"
-msgstr "برج"
+msgstr "رخ"
 
 msgid "Bishop"
-msgstr "اسقف"
+msgstr "فیل"
 
 msgid "Knight"
-msgstr "شوالیه"
+msgstr "اسب"
 
 msgid "Promote to"
-msgstr "ترفیع بده بهش"
+msgstr "ارتقا به"
 
 msgid "Game over"
 msgstr "بازی تموم شد"
 
 msgid "%s: %d won, %d lost, %d drawn."
-msgstr ""
+msgstr "%s: %d برد، %d باخت، %d مساوی."
 
 msgid "Look at the board"
 msgstr "به تخته نگاه کنيد"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "به نظر می رسد"
 
 msgid "%s plies"
-msgstr "%s لایه"
+msgstr "%s نیم‌حرکت"
 
 msgid "Thinking time"
-msgstr "وقت فکر کردنه"
+msgstr "زمان فکر کردن"
 
 msgid "the most it thinks per move"
 msgstr "حداکثر آنچه که در هر حرکت فکر می‌کند"
@@ -126,37 +126,37 @@ msgid "chance of a random move"
 msgstr "شانس یک حرکت تصادفی"
 
 msgid "Draws"
-msgstr "مساوی"
+msgstr "تساوی‌ها"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "زیر صفر از برد خوشحال است، بالای صفر بازی را ادامه می‌دهد"
 
 msgid "avoids (%s)"
-msgstr "از (%s) اجتناب می‌کند"
+msgstr "پرهیز می‌کند (%s)"
 
 msgid "accepts (%s)"
-msgstr "قبول می‌شود (%s)"
+msgstr "می‌پذیرد (%s)"
 
 msgid "Piece activity"
-msgstr "فعالیت قطعه"
+msgstr "تحرک مهره‌ها"
 
 msgid "how much it values active pieces"
 msgstr "چقدر به قطعات فعال ارزش می‌گذارد"
 
 msgid "King safety"
-msgstr "امنيت پادشاه"
+msgstr "امنیت شاه"
 
 msgid "how much it shelters its king"
 msgstr "چقدر از پادشاهش محافظت می کند"
 
 msgid "Pawn structure"
-msgstr "ساختار پیاده"
+msgstr "ساختار پیاده‌ها"
 
 msgid "passed, isolated pawns"
-msgstr "پیاده های جداگانه"
+msgstr "پیاده‌های رونده و تک"
 
 msgid "Positional weight"
-msgstr "وزن موقعیتی"
+msgstr "وزن موقعیت"
 
 msgid "position against material"
 msgstr "موقعیت در مقابل ماده"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "بازنشانی"
 
 msgid "Opening book"
-msgstr "کتاب باز کردن"
+msgstr "کتاب گشایش"
 
 msgid "known first moves, for variety"
 msgstr "برای تنوع"
@@ -186,7 +186,7 @@ msgid "Random"
 msgstr "تصادفی"
 
 msgid "%d won · %d lost · %d drawn at this level"
-msgstr ""
+msgstr "%d برد · %d باخت · %d مساوی در این سطح"
 
 msgid "No games at this level yet"
 msgstr "هنوز در این سطح بازی وجود ندارد"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "راهنمایی"
 
 msgid "Flip"
-msgstr "برگرد"
+msgstr "چرخاندن"
 
 msgid "More"
 msgstr "بیشتر"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · دو بازیکن"
 
 msgid "Resign"
-msgstr "استعفا"
+msgstr "تسلیم"
 
 msgid "You resigned"
-msgstr "تو استعفا دادی"
+msgstr "تسلیم شدید"
 
 msgid "Hide coordinates"
 msgstr "مخفی کردن مختصات"

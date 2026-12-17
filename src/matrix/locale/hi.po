@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "कोबो क्लारा एचडी पर ग्लिफ़ेक्सओएस"
 
 msgid "Sign-in failed: %s"
-msgstr "साइन-इन असफल: %s"
+msgstr "साइन इन नहीं हुआ: %s"
 
 msgid "Cannot reach that server."
 msgstr "उस सर्वर तक पहुंच नहीं सका।"
@@ -27,7 +27,7 @@ msgid "Invitation"
 msgstr "निमंत्रण"
 
 msgid "Empty room"
-msgstr "खाली कमरा है"
+msgstr "खाली कमरा"
 
 msgid " and %s others"
 msgstr " और %s अन्य"
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s ने अपनी तस्वीर बदली है"
 
 msgid " joined"
-msgstr " शामिल हो गया"
+msgstr " शामिल हुए"
 
 msgid " left"
-msgstr " बाएं"
+msgstr " चले गए"
 
 msgid " was invited"
-msgstr " मुझे आमंत्रित किया गया था"
+msgstr " को न्योता मिला"
 
 msgid " was banned"
-msgstr " पर प्रतिबंध लगा दिया गया था"
+msgstr " पर रोक लगी"
 
 msgid " asked to join"
-msgstr " शामिल होने के लिए कहा गया"
+msgstr " शामिल होना चाहते हैं"
 
 msgid "%s named the room “%s”"
 msgstr "%s ने कमरे का नाम “%s” रखा है"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "आप"
 
 msgid "sent a picture"
-msgstr "एक तस्वीर भेजी"
+msgstr "चित्र भेजा"
 
 msgid "sent %s"
 msgstr "%s भेजा गया"
@@ -110,8 +110,8 @@ msgstr "%s नए संदेश · %s"
 msgid "%s invited you to %s"
 msgstr "%s ने आपको %s में आमंत्रित किया है"
 
-msgid "no answer for 150 s"
-msgstr "150 सेकंड के लिए कोई जवाब नहीं"
+msgid "Not sent: %s"
+msgstr "भेजा नहीं गया: %s"
 
 msgid "The file is gone."
 msgstr "फ़ाइल गायब हो गई है।"
@@ -140,6 +140,24 @@ msgstr "%s लिख नहीं सकता"
 msgid "could not decrypt: %s"
 msgstr "डिक्रिप्ट नहीं कर सका: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "इस खाते का अभी कोई सुरक्षित बैकअप नहीं है।"
+
+msgid "That is not a valid recovery key."
+msgstr "यह मान्य रिकवरी कुंजी नहीं है।"
+
+msgid "Wrong recovery key or passphrase."
+msgstr "रिकवरी कुंजी या पासफ़्रेज़ गलत है।"
+
+msgid "Unlock with your recovery key first."
+msgstr "पहले अपनी रिकवरी कुंजी से अनलॉक करें।"
+
+msgid "No key backup on the server."
+msgstr "सर्वर पर कुंजियों का बैकअप नहीं है।"
+
+msgid "The backup key does not match the backup on the server."
+msgstr "बैकअप कुंजी सर्वर के बैकअप से मेल नहीं खाती।"
+
 msgid "Matrix"
 msgstr "मैट्रिक्स"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "अपने खाते में लॉग इन करें"
 
 msgid "Homeserver"
-msgstr "होमसर्वर"
+msgstr "सर्वर"
 
 msgid "Login token"
 msgstr "लॉगिन टोकन"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "उपयोगकर्ता नाम"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org या नाम"
 
 msgid "Password"
 msgstr "पासवर्ड"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc … EsTc…"
 
 msgid "Unlock"
-msgstr "ताला खोलो"
+msgstr "अनलॉक करें"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "रिकवरी कुंजी जिसे आपने सुरक्षित बैकअप सेटअप करने के दौरान सहेजा था (48 अक्षर और अंकों को4के समूह में), या आपका सुरक्षा पासफ्रेज।"
 
 msgid "Not unlocked"
-msgstr "ताला नहीं लगा है"
+msgstr "अनलॉक नहीं हुआ"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "ताला खोल दिया गया, लेकिन वहां कुछ भी भंडारित नहीं था"
@@ -258,7 +276,7 @@ msgid "Not now"
 msgstr "अभी नहीं"
 
 msgid "Declined"
-msgstr "अस्वीकृत"
+msgstr "अस्वीकार किया"
 
 msgid "Verify"
 msgstr "सत्यापित करें"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "संख्याएँ: %s"
 
 msgid "They don't match"
-msgstr "ये मेल नहीं खाते हैं"
+msgstr "मेल नहीं खाते"
 
 msgid "They match"
-msgstr "वे मेल खाते हैं"
+msgstr "मेल खाते हैं"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "अपने अन्य उपकरण की पुष्टि के लिए इंतज़ार कर रहा है…"
@@ -284,8 +302,11 @@ msgstr "अपने अन्य उपकरण की पुष्टि क�
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "सत्यापित। यह उपकरण अब आपके एनक्रिप्टेड संदेशों को पढ़ सकता है और आपके अन्य उपकरणों द्वारा भरोसा किया जाता है।"
 
-msgid "Verification stopped%s"
-msgstr "सत्यापन रोक दिया गया%s"
+msgid "Verification stopped: %s"
+msgstr "सत्यापन रुक गया: %s"
+
+msgid "Verification stopped."
+msgstr "सत्यापन रुक गया।"
 
 msgid "Close"
 msgstr "बंद करें"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "चैट्स"
 
 msgid "New chat with…"
-msgstr "साथ नई चैट…"
+msgstr "नई चैट…"
 
 msgid "Start a chat with"
 msgstr "के साथ एक चैट शुरू करें"
@@ -345,25 +366,25 @@ msgid "Room address"
 msgstr "कमरे का पता"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "शामिल हो जाओ"
+msgstr "शामिल हों"
 
 msgid "Joining…"
-msgstr "शामिल हो रहा है…"
+msgstr "शामिल हो रहे हैं…"
 
 msgid "From %s"
 msgstr "%s से"
 
 msgid "muted"
-msgstr "म्यूट"
+msgstr "आवाज़ बंद"
 
 msgid "%s invited you."
 msgstr "%s ने आपको आमंत्रित किया है।"
 
 msgid "Decline"
-msgstr "अस्वीकार"
+msgstr "अस्वीकार करें"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "अभी तक कोई चैट नहीं है। एक शुरू करने के लिए + पर टैप करें।"
@@ -377,8 +398,10 @@ msgstr "वह चैट उपलब्ध नहीं है"
 msgid "Encrypted · "
 msgstr "· "
 
-msgid "%s members"
-msgstr "%s सदस्य"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s सदस्य"
+msgstr[1] "%s सदस्य"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "पुराने संदेशों के लिए दाएं स्विच करें या यहां टैप करें"
@@ -396,10 +419,10 @@ msgid "Loading the picture…"
 msgstr "तस्वीर लोड हो रही है…"
 
 msgid "file"
-msgstr "file"
+msgstr "फ़ाइल"
 
-msgid "%stap to download"
-msgstr "डाउनलोड करने के लिए %stap"
+msgid "Tap to download"
+msgstr "डाउनलोड करने के लिए टैप करें"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "भेजा नहीं गया: %s (दोबारा कोशिश करने के लिए पकड़े रखें)"
@@ -456,10 +479,10 @@ msgid "Reply"
 msgstr "जवाब"
 
 msgid "React…"
-msgstr "प्रतिक्रिया करें…"
+msgstr "प्रतिक्रिया दें…"
 
 msgid "React"
-msgstr "रिएक्ट"
+msgstr "प्रतिक्रिया दें"
 
 msgid "👍  Thumbs up"
 msgstr "👍  अंगूठे ऊपर"
@@ -542,11 +565,14 @@ msgstr "अधिसूचनाएं: बंद"
 msgid "Notifications: on"
 msgstr "अधिसूचनाएं: चालू"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "इस चैट के लिए उन्हें %s में बदलने के लिए टैप करें"
+msgid "Tap to turn them on for this chat"
+msgstr "इस चैट के लिए चालू करने को टैप करें"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "इस चैट के लिए बंद करने को टैप करें"
+
+msgid "Members (%s)"
+msgstr "सदस्य (%s)"
 
 msgid "Leave this chat"
 msgstr "इस चैट को छोड़ दें"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "आप उसके संदेश प्राप्त करना बंद कर देते हैं।"
 
 msgid "Leave"
-msgstr "चले जाओ"
+msgstr "छोड़ें"
 
 msgid "Chat"
 msgstr "चैट"
@@ -611,6 +637,9 @@ msgstr "जब आप उनके संदेश पढ़ते हैं त
 msgid "This device: %s"
 msgstr "यह उपकरण: %s"
 
+msgid "verified"
+msgstr "सत्यापित"
+
 msgid "not verified"
 msgstr "सत्यापित नहीं"
 
@@ -654,7 +683,7 @@ msgid "Session name"
 msgstr "सत्र नाम"
 
 msgid "Renamed"
-msgstr "नाम बदल दिया गया"
+msgstr "नाम बदला गया"
 
 msgid "Sign out this session"
 msgstr "इस सत्र से लॉग आउट करें"
@@ -710,11 +739,20 @@ msgstr "प्रोफ़ाइल तस्वीर बदली है"
 msgid "Sending %s…"
 msgstr "%s भेजा जा रहा है…"
 
-msgid "Not sent: %s"
-msgstr "भेजा नहीं गया: %s"
+msgid "You have no other device signed in to this account."
+msgstr "इस खाते में कोई और डिवाइस साइन इन नहीं है।"
 
-msgid "Wi-Fi connected"
-msgstr "वाई-फाई कनेक्टेड"
+msgid "The key list did not match"
+msgstr "कुंजियों की सूची मेल नहीं खाई"
 
-msgid "woke up"
-msgstr "जाग गया"
+msgid "A key did not match"
+msgstr "एक कुंजी मेल नहीं खाई"
+
+msgid "The emoji did not match"
+msgstr "इमोजी मेल नहीं खाए"
+
+msgid "Only emoji verification is supported"
+msgstr "केवल इमोजी से सत्यापन उपलब्ध है"
+
+msgid "The other device's key did not match its commitment"
+msgstr "दूसरे डिवाइस की कुंजी उसके वादे से मेल नहीं खाई"

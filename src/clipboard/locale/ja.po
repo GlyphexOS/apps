@@ -15,16 +15,16 @@ msgid "Copied: paste it with the Paste button"
 msgstr "コピーしたファイルを貼り付けボタンで貼り付けます"
 
 msgid "Unpin"
-msgstr "ピンを外して"
+msgstr "固定を解除"
 
 msgid "Pin"
-msgstr "ピン番号"
+msgstr "固定"
 
 msgid "Pinned: it stays in the history"
 msgstr "ピンされた: 履歴に残る"
 
 msgid "Unpinned"
-msgstr "ピンを外した"
+msgstr "固定を解除しました"
 
 msgid "Edit"
 msgstr "編集"
@@ -69,7 +69,7 @@ msgid "%s entries"
 msgstr "%s エントリ"
 
 msgid "Entries to keep"
-msgstr "保管するエントリ"
+msgstr "保存する件数"
 
 msgid "(only spaces)"
 msgstr "(スペースのみ)"

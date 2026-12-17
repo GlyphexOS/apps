@@ -21,13 +21,13 @@ msgid "Plan to read"
 msgstr "Planera att läsa"
 
 msgid "Completed"
-msgstr "Slutfört"
+msgstr "Slutförd"
 
 msgid "Paused"
 msgstr "Pausad"
 
 msgid "Dropped"
-msgstr "Fallet"
+msgstr "Avbruten"
 
 msgid "Rereading"
 msgstr "Läser om"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s hittades inte på AniList: välj den under Din serie"
 
 msgid "Action"
-msgstr ""
+msgstr "Action"
 
 msgid "Adventure"
 msgstr "Äventyr"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Komedi"
 
 msgid "Drama"
 msgstr "Drama"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "Fantasy"
 
 msgid "Horror"
-msgstr ""
+msgstr "Skräck"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 msgid "Mystery"
 msgstr "Mysterium"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psykologiskt"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romantik"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Science fiction"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Vardagsliv"
 
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Övernaturligt"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Thriller"
 
 msgid "Syncing…"
 msgstr "Synkroniserar…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Roman"
 
 msgid "One-shot"
-msgstr "Ett skott"
+msgstr "Fristående berättelse"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -155,7 +155,7 @@ msgid "OK"
 msgstr "Okej"
 
 msgid "Saving…"
-msgstr "Saving…"
+msgstr "Sparar…"
 
 msgid "Saved"
 msgstr "Sparat"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "inte i dina listor"
 
 msgid "Chapters read"
-msgstr "Kapitel läses"
+msgstr "Lästa kapitel"
 
 msgid "Volumes read"
-msgstr "Volymerna läses"
+msgstr "Lästa volymer"
 
 msgid "Score"
 msgstr "Poäng"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Inget poäng"
 
 msgid "Times reread"
-msgstr "Times läst om"
+msgstr "Gånger omläst"
 
 msgid "Notes"
 msgstr "Anteckningar"
@@ -215,31 +215,31 @@ msgid "Removed"
 msgstr "Borttagen"
 
 msgid "Adaptation"
-msgstr "Anpassning"
+msgstr "Bearbetning"
 
 msgid "Prequel"
-msgstr "Förspel"
+msgstr "Föregångare"
 
 msgid "Sequel"
 msgstr "Uppföljare"
 
 msgid "Side story"
-msgstr "Sidohistoria"
+msgstr "Sidoberättelse"
 
 msgid "Spin-off"
-msgstr "Spin-off"
+msgstr "Spinoff"
 
 msgid "Alternative"
-msgstr "Alternativ"
+msgstr "Alternativ version"
 
 msgid "Main story"
-msgstr "Huvudartikel"
+msgstr "Huvudberättelse"
 
 msgid "Same characters"
-msgstr "Samma karaktärer"
+msgstr "Samma figurer"
 
 msgid "Source"
-msgstr "Källa"
+msgstr "Förlaga"
 
 msgid "Related"
 msgstr "Relaterat"
@@ -248,7 +248,7 @@ msgid "Summary"
 msgstr "Sammanfattning"
 
 msgid "Compilation"
-msgstr "Sammanställning"
+msgstr "Samling"
 
 msgid "Contains"
 msgstr "Innehåller"
@@ -257,16 +257,16 @@ msgid "Finished"
 msgstr "Utläst"
 
 msgid "Still coming out"
-msgstr "Det kommer fortfarande ut"
+msgstr "Ges fortfarande ut"
 
 msgid "Not out yet"
-msgstr "Inte ute ännu"
+msgstr "Inte utgiven än"
 
 msgid "Cancelled"
 msgstr "Inställd"
 
 msgid "On hiatus"
-msgstr "Det är en paus"
+msgstr "Paus"
 
 msgid "Length"
 msgstr "Längd"
@@ -282,7 +282,7 @@ msgstr[0] "%d kap"
 msgstr[1] "%d kapitel"
 
 msgid "By"
-msgstr "Bye"
+msgstr "Av"
 
 msgid "Genres"
 msgstr "Genrer"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "spoiler"
 
 msgid "Readers also like"
-msgstr "Läsarna gillar också"
+msgstr "Läsare gillar också"
 
 msgid "Find it on AniList"
 msgstr "Hitta den på AniList"
@@ -327,7 +327,7 @@ msgid "read to volume %d"
 msgstr "läs till volym %d"
 
 msgid "started"
-msgstr "startat"
+msgstr "påbörjad"
 
 msgid "not read yet"
 msgstr "inte läst ännu"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "Inloggad som %s"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s är kopierad. Med KDE Connect finns den också i din telefon eller dator."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Inloggning på AniList sker på en telefon eller dator."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  En gång: öppna anilist.co/settings/developer och skapa en ny klient. Valfritt namn; som omdirigeringsadress skriv https://anilist.co/api/v2/oauth/pin. Det visar ett ID, ett kort nummer: skriv det nedan."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Öppna på telefonen eller datorn:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Godkänn och kopiera den långa nyckeln. Få hit den så här: kopiera den medan KDE Connect är anslutet (sedan Klistra in), eller spara den som en textfil i mappen Documents via FTP eller USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Tokenen lagras endast på denna läsare och är giltig i ett år."
@@ -404,11 +407,32 @@ msgstr "Konto"
 msgid "Looking at the public lists of %s"
 msgstr "Tittar på de publika listorna för %s"
 
+msgid "The sign-in address"
+msgstr "Inloggningsadressen"
+
 msgid "Type the client ID"
 msgstr "Ange klient-ID"
 
 msgid "Client ID"
 msgstr "Kund-ID"
+
+msgid "Copy the sign-in address"
+msgstr "Kopiera inloggningsadressen"
+
+msgid "The client ID comes first"
+msgstr "Klient-ID:t först"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Inloggningsadressen innehåller ditt klient-ID. Skapa klienten på AniLists utvecklarsida och skriv sedan in dess ID här."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Copy that page's address"
+msgstr "Kopiera sidans adress"
+
+msgid "The address"
+msgstr "Adressen"
 
 msgid "Paste the token"
 msgstr "Klistra in token"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Infödd"
+msgstr "Originalspråk"
 
 msgid "not signed in"
 msgstr "inte inloggad"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Inställningar"
 
 msgid "Trending now"
-msgstr "Trendar nu"
+msgstr "Populärt just nu"
 
 msgid "Most popular"
 msgstr "Mest populära"
 
 msgid "Top rated"
-msgstr "Topprankad"
+msgstr "Högst betyg"
 
 msgid "New this year"
 msgstr "Nytt i år"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "%s på AniList"
 
 msgid "Loaded"
-msgstr "Laddad"
+msgstr "Inläst"
 
 msgid "This list is empty."
 msgstr "Listan är tom."
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "synkroniserade %s"
 
 msgid "only looking"
-msgstr "bara tittar"
+msgstr "bara titta"

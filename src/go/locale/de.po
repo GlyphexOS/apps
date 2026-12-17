@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "Area Scoring: Lebende Steine und die Orte, die sie umgeben. Die kleinen Felder auf dem Brett zeigen, wer was bekommt; Steine mit dem Feld der anderen Farbe gelten als tot."
 
 msgid "The computer passes"
-msgstr "Der Computer geht vorbei"
+msgstr "Der Computer passt"
 
 msgid "The computer gives up."
 msgstr "Der Computer gibt auf."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Tippen Sie erneut"
 
 msgid "Black to play"
-msgstr "Schwarz zu spielen"
+msgstr "Schwarz am Zug"
 
 msgid "White to play"
-msgstr "Weiß zu spielen"
+msgstr "Weiß am Zug"
 
 msgid "Your turn"
 msgstr "Du bist dran"
 
 msgid "took %d"
-msgstr "Es dauerte %d"
+msgstr "%d gefangen"
 
 msgid "komi %s"
-msgstr "Komm zu %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: Spiele zuerst woanders"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d Steine für Schwarz"
 
 msgid "Board"
-msgstr "Vorstand"
+msgstr "Brett"
 
 msgid "A quarter of an hour"
 msgstr "Eine Viertelstunde"
 
 msgid "Play against"
-msgstr "Gegenspieler"
+msgstr "Gegner"
 
 msgid "The computer"
 msgstr "Der Computer"
@@ -111,10 +111,10 @@ msgid "A friend, on this reader"
 msgstr "Ein Freund, auf diesem Lesegerät"
 
 msgid "Strength"
-msgstr "Kraft"
+msgstr "Stärke"
 
 msgid "You are"
-msgstr "Das bist du"
+msgstr "Du spielst"
 
 msgid "Black (begins)"
 msgstr "Schwarz (beginnt)"
@@ -123,7 +123,7 @@ msgid "White"
 msgstr "Weiß"
 
 msgid "Handicap"
-msgstr "Handicap"
+msgstr "Vorgabe"
 
 msgid "Komi"
 msgstr "Komi"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "Punkte Weiß erhält für das Spiel als Zweiter"
 
 msgid "Pass"
-msgstr "Pass"
+msgstr "Passen"
 
 msgid "Pass?"
-msgstr "Pass?"
+msgstr "Passen?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Wenn beide nacheinander vorbeikommen, endet das Spiel und wird gezählt."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Es gibt nichts mehr zu gewinnen: Pass."
 
 msgid "Count"
-msgstr "Graf"
+msgstr "Zählen"
 
 msgid "Even"
-msgstr "Gleich"
+msgstr "Ausgeglichen"
 
 msgid "Black leads by %s"
 msgstr "Schwarz führt um %s"

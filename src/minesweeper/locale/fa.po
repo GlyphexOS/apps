@@ -18,13 +18,13 @@ msgid "Custom"
 msgstr "سفارشی"
 
 msgid "Cleared!"
-msgstr "امنه!"
+msgstr "پاک‌سازی شد!"
 
 msgid "Boom!"
 msgstr "بوم!"
 
-msgid "Time %s s%s"
-msgstr "زمان %s s%s"
+msgid "Time %s s"
+msgstr "زمان %s s"
 
 msgid " · a new best time"
 msgstr " · بهترین زمان جدید"
@@ -33,7 +33,7 @@ msgid "You opened a mine."
 msgstr "تو معدن باز کردی."
 
 msgid "Look"
-msgstr "نگاه کن"
+msgstr "نگاه کردن"
 
 msgid "New game"
 msgstr "بازی جدید"
@@ -53,8 +53,8 @@ msgstr "پرچم: خاموش"
 msgid "Level"
 msgstr "سطح"
 
-msgid "%s x %s, %s mines%s"
-msgstr "%s x %s، %s مین%s"
+msgid "%s x %s, %s mines"
+msgstr "%s x %s، %s مین"
 
 msgid " · best %s s"
 msgstr " · بهترین %s"
@@ -66,4 +66,4 @@ msgid "Columns, rows, mines"
 msgstr "ستون‌ها، ردیف‌ها، منی‌ها"
 
 msgid "Play"
-msgstr "بازي کن"
+msgstr "بازی"

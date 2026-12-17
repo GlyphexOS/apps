@@ -90,7 +90,7 @@ msgid "Noto Sans"
 msgstr "ノート・サンス"
 
 msgid "less than a minute"
-msgstr ""
+msgstr "1分未満"
 
 msgid "%s day"
 msgid_plural "%s days"
@@ -100,7 +100,7 @@ msgid "%s min"
 msgstr "%s分"
 
 msgid "Once"
-msgstr "一度"
+msgstr "1回だけ"
 
 msgid "Every day"
 msgstr "毎日"
@@ -115,7 +115,7 @@ msgid "Clock"
 msgstr "時計"
 
 msgid "Alarms"
-msgstr "警報"
+msgstr "アラーム"
 
 msgid "Timer"
 msgstr "タイマー"
@@ -132,8 +132,8 @@ msgstr "まだ時計は設定されていません"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "次回Wi-Fiに接続すると設定されます。"
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "次のアラーム %s · あと%s"
 
 msgid "No alarm set"
 msgstr "アラームは設定されていません"
@@ -157,19 +157,19 @@ msgid "Today"
 msgstr "今日"
 
 msgid "same time"
-msgstr "同時に"
+msgstr "同じ時刻"
 
 msgid "Add a city"
 msgstr "都市を追加します"
 
 msgid "Up to five cities: hold one to remove it"
-msgstr ""
+msgstr "都市は5つまで: 長押しで削除"
 
 msgid "World clock"
 msgstr "世界時計"
 
 msgid "Move up"
-msgstr "上がれ"
+msgstr "上へ移動"
 
 msgid "Remove"
 msgstr "取り除く"
@@ -217,13 +217,13 @@ msgid "REPEAT"
 msgstr "繰り返す"
 
 msgid "Label"
-msgstr "ラベル"
+msgstr "名前"
 
 msgid "Snooze"
-msgstr "睡眠"
+msgstr "スヌーズ"
 
 msgid "Flash the front light"
-msgstr "フロントライトを点灯させる"
+msgstr "フロントライトを点滅"
 
 msgid "Delete this alarm"
 msgstr "このアラームを削除します"
@@ -241,16 +241,16 @@ msgid "%s is done"
 msgstr "%s が完了しました"
 
 msgid "%s timer"
-msgstr "%s タイマー"
+msgstr "タイマー %s"
 
 msgid "Paused"
 msgstr "一時停止中"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "%sに鳴ります · アプリを閉じても、リーダーがスリープ中でも"
 
 msgid "Resume"
-msgstr "続けてくれ"
+msgstr "再開"
 
 msgid "Pause"
 msgstr "一時停止"
@@ -265,7 +265,7 @@ msgid "−1 min"
 msgstr "−1分"
 
 msgid "QUICK"
-msgstr "急げ"
+msgstr "すぐに設定"
 
 msgid "Name: %s"
 msgstr "名前: %s"
@@ -292,7 +292,7 @@ msgid "Continue"
 msgstr "続ける"
 
 msgid "Lap"
-msgstr "『ラプソディ』"
+msgstr "ラップ"
 
 msgid "Reset"
 msgstr "リセット"
@@ -301,7 +301,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "ラップが表示されます。 アプリを閉じたり、リーダーがスリープ状態になったときもストップウォッチは動作し続けます。"
 
 msgid "LAP"
-msgstr "ラップトップPC"
+msgstr "ラップ"
 
 msgid "LAP TIME"
 msgstr "ラップタイム"
@@ -322,13 +322,13 @@ msgid "Lectern did not accept this setting"
 msgstr "レクターンはこの設定を受け入れませんでした"
 
 msgid "time was up"
-msgstr "時間切れだった"
+msgstr "時間になりました"
 
 msgid "the reader slept"
-msgstr "読者は眠っていた"
+msgstr "スリープしました"
 
 msgid "book closed"
-msgstr "書籍は閉鎖"
+msgstr "本を閉じました"
 
 msgid "Sleepy cat"
 msgstr "眠い猫"
@@ -340,7 +340,7 @@ msgid "Cup of tea"
 msgstr "お茶を"
 
 msgid "Bookworm"
-msgstr "ブックウォーム"
+msgstr "本の虫"
 
 msgid "Sunny day"
 msgstr "晴れの日"
@@ -349,7 +349,7 @@ msgid "Plain clock"
 msgstr "普通の時計だ"
 
 msgid "Lectern's reading timer"
-msgstr "講義台の読書タイマー"
+msgstr "Lecternの読書タイマー"
 
 msgid "timer this week"
 msgstr "今週のタイマーだ"
@@ -361,7 +361,7 @@ msgid "read with a timer"
 msgstr "タイマーで読む"
 
 msgid "average sitting"
-msgstr "平均的な座り方"
+msgstr "1回の平均"
 
 msgid "read until the end"
 msgstr "読んでください"
@@ -394,7 +394,7 @@ msgid "Off"
 msgstr "オフ"
 
 msgid "HISTORY"
-msgstr "歴史"
+msgstr "履歴"
 
 msgid "Clear"
 msgstr "消去"

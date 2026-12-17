@@ -23,17 +23,17 @@ msgstr "Hai người chơi"
 msgid "You (%s) vs computer · %s"
 msgstr "Bạn (%s) vs máy tính · %s"
 
-msgid "Thinking…"
-msgstr "Đang nghĩ…"
-
-msgid "%s to play"
-msgstr "%s để chơi"
-
 msgid "Black"
 msgstr "Đen"
 
 msgid "White"
 msgstr "Trắng"
+
+msgid "Thinking…"
+msgstr "Đang nghĩ…"
+
+msgid "%s to play"
+msgstr "Đến lượt: %s"
 
 msgid "Your move"
 msgstr "Lần tới của anh"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "Máy tính thắng"
 
 msgid "Look"
-msgstr "Nhìn này"
+msgstr "Xem"
 
 msgid "New game"
 msgstr "Ván mới"
@@ -70,13 +70,13 @@ msgid_plural "%s moves"
 msgstr[0] "%s nước"
 
 msgid "Thinking time"
-msgstr "Thời gian suy nghĩ"
+msgstr "Thời gian nghĩ"
 
 msgid "%s s at most"
 msgstr "%s tối đa"
 
 msgid "Moves considered"
-msgstr "Lập kế hoạch"
+msgstr "Số nước được xét"
 
 msgid "Randomness"
 msgstr "Ngẫu nhiên"
@@ -103,7 +103,7 @@ msgid "Thinks a few seconds"
 msgstr "Nghĩ vài giây"
 
 msgid "Opponent"
-msgstr "Kẻ thù"
+msgstr "Đối thủ"
 
 msgid "The computer"
 msgstr "Máy tính"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "Một người bạn trên máy đọc này"
 
 msgid "Who starts"
-msgstr "Ai bắt đầu"
+msgstr "Ai đi trước"
 
 msgid "You (black)"
-msgstr "Anh (da đen)"
+msgstr "Bạn (đen)"
 
 msgid "Random"
 msgstr "Ngẫu nhiên"

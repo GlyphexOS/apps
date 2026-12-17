@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "מכה"
 
 msgid "Madina"
-msgstr ""
+msgstr "מדינה"
 
 msgid "Fajr"
-msgstr "אש"
+msgstr "פג'ר"
 
 msgid "Sunrise"
 msgstr "זריחה"
@@ -24,7 +24,7 @@ msgid "Asr"
 msgstr "אסתר"
 
 msgid "Maghrib"
-msgstr "מזרח התיכון"
+msgstr "מגריב"
 
 msgid "Isha"
 msgstr "אני"
@@ -33,7 +33,7 @@ msgid "Prayer time"
 msgstr "זמן תפילה"
 
 msgid "Where are you?"
-msgstr "איפה אתה?"
+msgstr "היכן אתם?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "ערים באזור הזמן שלך; הוא נשאר על הקורא הזה"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "שיטה"
 
 msgid "Fajr %s°"
-msgstr "אש %s°"
+msgstr "פג'ר %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "היא %d דקות אחרי מג'רב"
 
 msgid "Isha %s°"
-msgstr "זה היה %s°"
+msgstr "עשאא %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "איך עובדים על פג'ר ואישה, איך עובדים על הזמן של ערב חג"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "שאפי, מאלקי, חאנבלי, חמישי, מלכי, חאנבלי"
 
 msgid "Adjust by minutes"
-msgstr "התאימו לפי דקות"
+msgstr "התאמה בדקות"
 
 msgid "To match your mosque"
 msgstr "כדי שיתאימו למסגד שלך"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "התאימו"
 
 msgid "The month began"
-msgstr "החודש החל"
+msgstr "החודש התחיל"
 
 msgid "2 days later"
 msgstr "יומיים לאחר מכן"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "יום לאחר מכן"
 
 msgid "As calculated"
-msgstr "כפי שחשבנו"
+msgstr "לפי החישוב"
 
 msgid "1 day earlier"
 msgstr "יום מוקדם יותר"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "פעם אחת"
 
 msgid "Morning adhkar"
-msgstr "בוקר טוב אדקר"
+msgstr "אד'כאר של בוקר"
 
 msgid "Evening adhkar"
-msgstr "ערב טוב"
+msgstr "אד'כאר של ערב"
 
 msgid "Duas of the Quran"
 msgstr "דואס מהקוראן"
@@ -305,7 +305,7 @@ msgid "They are loaded again when you open them"
 msgstr "הם נטענים מחדש כאשר אתה פותחת אותם, ואז אתה יכול להמשיך לעבוד עליהם"
 
 msgid "Delete them?"
-msgstr "מחק אותם?"
+msgstr "למחוק אותם?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "תרגומים, סימני ציון והערות נשארים."
@@ -332,7 +332,7 @@ msgstr ""
 "שעות תפילה ולוח השנה ההיגרי נחשבים; עקוב אחר המסגד שלך כשהם שונים."
 
 msgid "CONTINUE READING"
-msgstr "המשך לקרוא"
+msgstr "המשך קריאה"
 
 msgid "START READING"
 msgstr "התחילו לקרוא"
@@ -356,10 +356,10 @@ msgid "Bookmarks"
 msgstr "סימניות"
 
 msgid "Duas"
-msgstr "שתיים"
+msgstr "תפילות (דועאא)"
 
 msgid "Adhkar"
-msgstr "אדכר"
+msgstr "אד'כאר"
 
 msgid "Hijri calendar"
 msgstr "לוח השנה ההיגרי"
@@ -368,7 +368,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "נחשף ב-%s  ·  %d פסוקים"
 
 msgid "prostration"
-msgstr "כפירה"
+msgstr "השתחוות"
 
 msgid "Explained together with verse %d"
 msgstr "מסביר יחד עם פסוק %d"
@@ -403,11 +403,19 @@ msgstr "הוספת הערה"
 msgid "Every translation"
 msgstr "כל תרגום"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "תרגום %d"
+msgstr[1] "%d תרגומים"
+
 msgid "academic, by a non-Muslim"
 msgstr "אקדמאי, על ידי לא מוסלמי"
 
 msgid "get"
-msgstr "קבל"
+msgstr "הורדה"
+
+msgid "Connect to Wi-Fi first"
+msgstr "תחילה"
 
 msgid "Loading %s…"
 msgstr "אני טוען %s…"
@@ -418,17 +426,29 @@ msgstr "%s מוכן"
 msgid "Remove %s"
 msgstr "הסר %s"
 
-msgid "Another language…"
-msgstr "שפה אחרת…"
+msgid "On this reader"
+msgstr "על הקריאה הזו"
 
-msgid "Get a translation…"
-msgstr "קבל תרגום…"
+msgid "Transliteration"
+msgstr "תעתיק"
 
-msgid "290 translations in 97 languages"
-msgstr "290 תרגומים ב-97 שפות"
+msgid "To download: %s"
+msgstr "להורדה: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "הערבית באותיות לטיניות, כדי לעקוב אחר הקריאה"
+
+msgid "Arabic only"
+msgstr "ערבית בלבד"
+
+msgid "Which translation?"
+msgstr "איזה תרגום?"
 
 msgid "Translations"
 msgstr "תרגומים"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "מוצג מתחת לכל פסוק ונשאר בקורא"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "עד שלוש מתחת לכל פסוקים; החזיקו אחד כדי להסיר אותו"
@@ -454,15 +474,6 @@ msgstr "תרגומים ותעתוקים"
 msgid "none"
 msgstr "אף אחד"
 
-msgid "Choose a translation?"
-msgstr "בחר תרגום?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "הטקסט הערבי נמצא על הקריאה, והטקסט האנגלי נמצא על הקלדת ה-SCREEN. תרגומים ב-97 שפות ניתן להעלות דרך Wi-Fi ולהישאר כאן."
-
-msgid "Choose"
-msgstr "בחירה"
-
 msgid "This is the beginning"
 msgstr "זוהי ההתחלה"
 
@@ -476,16 +487,16 @@ msgid "Show all"
 msgstr "להראות את כולם"
 
 msgid "Memorise"
-msgstr "זיכרו"
+msgstr "שינון"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "קרא, ואז הקש על פסוקים כדי לבדוק אותם."
 
 msgid "Marked"
-msgstr "מושלם"
+msgstr "מסומן"
 
 msgid "Mark"
-msgstr "מארק"
+msgstr "סימון"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -493,7 +504,7 @@ msgstr[0] "פסוק אחד"
 msgstr[1] "%d שורות"
 
 msgid "Juz %d"
-msgstr "כבר %d"
+msgstr "ג'וז %d"
 
 msgid "Page %d"
 msgstr "עמוד %d"
@@ -514,7 +525,7 @@ msgid "There are 604 pages."
 msgstr "יש בו 604 עמודים."
 
 msgid "No longer memorised"
-msgstr "לא נשמר יותר"
+msgstr "כבר לא בעל פה"
 
 msgid "I know it by heart"
 msgstr "אני יודע את זה בשפת אם"
@@ -535,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "רבי אל-תאני"
 
 msgid "Jumada al-Ula"
-msgstr "ג'ומדה אל-אולה"
+msgstr "ג'ומאדא אל-אולא"
 
 msgid "Jumada al-Akhirah"
 msgstr "ג'ומדה אל-אחיר"

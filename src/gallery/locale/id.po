@@ -21,7 +21,7 @@ msgid "Zoom 4×"
 msgstr "Zoom 4x"
 
 msgid "Fit"
-msgstr "Fit"
+msgstr "Paskan"
 
 msgid "Rotate"
 msgstr "Putar"
@@ -64,8 +64,9 @@ msgstr "Gambar akan dihapus dari kartu SD."
 msgid "Could not delete"
 msgstr "Tidak dapat dihapus"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "%s gambar"
 
 msgid "All pictures"
 msgstr "Semua gambar"
@@ -75,6 +76,3 @@ msgstr "Galeri"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "Belum ada gambar. Letakkan gambar-gambar ke folder Gambar (dengan komputer, FTP, atau unduhan Browser) dan mereka akan muncul di sini."
-
-msgid "%s picture%s"
-msgstr "%s gambar%s"

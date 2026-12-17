@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%s silinemedi"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "eksik: %s"
 
 msgid "folders nested too deeply"
 msgstr "dizinler çok derin bir şekilde yerleştirilmiştir"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "%s'yi ekle"
 
 msgid "Attach"
-msgstr "Bağla"
+msgstr "Ekle"
 
 msgid "Cancel"
 msgstr "İptal"
@@ -47,8 +47,10 @@ msgstr "%s kopyalandı: bir klasör açın ve Yapıştır'a dokunun"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s'yi taşımak için: bir klasörü açın ve Yapıştır'a dokunun"
 
-msgid "Delete %s item%s?"
-msgstr "%s öğe%s'yi silmek ister misiniz?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s öğe silinsin mi?"
+msgstr[1] "%s öğe silinsin mi?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "SD kartından silinirler. Bu geri alınamaz."
@@ -74,14 +76,15 @@ msgstr "%s kopyalanıyor: %d%%"
 msgid "Stopped: %s"
 msgstr "Durduruldu: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s öğe taşındı"
+msgstr[1] "%s öğe taşındı"
 
-msgid "Moved "
-msgstr "Taşınıyor "
-
-msgid "Copied "
-msgstr "Kopyalandı "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s öğe kopyalandı"
+msgstr[1] "%s öğe kopyalandı"
 
 msgid "New folder"
 msgstr "Yeni klasör"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Bu tür bir dosyayı açacak herhangi bir uygulama yüklenmedi"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr ".%s dosyalarını her zaman açar"
 
 msgid "Reading manager"
 msgstr "Okuma uygulaması"
@@ -159,22 +162,22 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s artık tüm .%s dosyalarını açıyor"
 
 msgid "Open “%s” with"
 msgstr "“%s”yi şuyla aç"
 
 msgid "Forget choice"
-msgstr "Seçimi unutun"
+msgstr "Seçimi unut"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%s dosyaları yine varsayılan uygulamayla açılır"
 
 msgid "No app opens this kind of file."
 msgstr "Hiçbir uygulama bu tür bir dosyayı açmaz."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr ".%s dosyalarını her zaman onunla açmak için bir uygulamaya basılı tutun"
 
 msgid "Cannot open “%s”"
 msgstr "“%s” açılamadı"
@@ -185,17 +188,19 @@ msgstr "Şununla aç…"
 msgid "Where: %s"
 msgstr "Nerede: %s"
 
-msgid "Size: %s%s"
-msgstr "Boyut: %s%s"
+msgid "Size: %s"
+msgstr "Boyut: %s"
 
-msgid " in %d file%s"
-msgstr ""
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d dosya"
+msgstr[1] "%d dosya"
 
 msgid "Changed: %s"
 msgstr "Değişti: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Tür: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (her zaman %s ile açılır)"

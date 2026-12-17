@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "紙"
 
 msgid "Pebbles"
-msgstr "ペブルズ"
+msgstr "小石"
 
 msgid "Ink"
 msgstr "インク"
@@ -18,16 +18,16 @@ msgid "Typewriter"
 msgstr "タイプライター"
 
 msgid "Stamps"
-msgstr "切手"
+msgstr "スタンプ"
 
 msgid "Plain"
-msgstr "シンプルで"
+msgstr "シンプル"
 
 msgid "Disc"
-msgstr "ディスク"
+msgstr "円盤"
 
 msgid "Night"
-msgstr "夜だよ"
+msgstr "夜"
 
 msgid "Flower"
 msgstr "花"
@@ -90,10 +90,10 @@ msgid "Puzzle of the day"
 msgstr "今日のパズル"
 
 msgid "At ease"
-msgstr "落ち着いて"
+msgstr "のんびり"
 
 msgid "free"
-msgstr "無料だ"
+msgstr "無料"
 
 msgid "All found"
 msgstr "すべて見つかった"
@@ -119,10 +119,10 @@ msgid "Done"
 msgstr "完了"
 
 msgid "Well done"
-msgstr "よくやった"
+msgstr "よくできました"
 
 msgid "Perfect"
-msgstr "完璧だよ"
+msgstr "パーフェクト"
 
 msgid "%d points"
 msgstr "%dポイント"
@@ -131,13 +131,13 @@ msgid "%d in a row"
 msgstr "行の %d"
 
 msgid "Already there"
-msgstr "もうそこにいるわ"
+msgstr "もう見つけています"
 
 msgid "Already in the jar"
 msgstr "もう瓶に入ってるよ"
 
 msgid "Bonus word!"
-msgstr "ボーナスワード！"
+msgstr "ボーナス単語!"
 
 msgid "The jar is full: 10 coins"
 msgstr "瓶が満杯で、10コイン"
@@ -149,13 +149,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "それは %d コインかかります。 ボーナスワードが瓶に入る。"
 
 msgid "Mix"
-msgstr "混合"
+msgstr "混ぜる"
 
 msgid "Letter"
-msgstr "手紙"
+msgstr "1文字"
 
 msgid "Letter · 10"
-msgstr "10"
+msgstr "1文字 · 10"
 
 msgid "Word"
 msgstr "単語"
@@ -164,16 +164,16 @@ msgid "Word · 25"
 msgstr "ワード · 25"
 
 msgid "Jar %d / 5"
-msgstr ""
+msgstr "びん %d / 5"
 
 msgid "Bonus words"
-msgstr "ボーナスワード"
+msgstr "ボーナス単語"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "まだありません：クロスワードにない実在の単語。"
 
 msgid "%d of %d found here. Five of them fill the jar: 10 coins."
-msgstr ""
+msgstr "ここで%d / %d見つけました。5つでびんがいっぱいになり、コイン10枚です。"
 
 msgid "OK"
 msgstr "わかった"
@@ -182,13 +182,13 @@ msgid "Word Trail"
 msgstr "ワードトレイル"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
-msgstr ""
+msgstr "文字を線でつないで単語を作ります。1文字ずつタップすることもできます。最後の文字を2回タップすると決定です。"
 
 msgid "Tiles"
 msgstr "タイル"
 
 msgid "Ring"
-msgstr "リングだ"
+msgstr "輪"
 
 msgid "Backdrop"
 msgstr "背景"
@@ -198,20 +198,20 @@ msgid_plural "Opens with %d stars"
 msgstr[0] "%dつ星でオープン"
 
 msgid "Looks"
-msgstr "見てみろ"
+msgstr "見た目"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
 msgstr[0] "%dつ星だよ"
 
 msgid "Letters"
-msgstr "手紙"
+msgstr "文字"
 
 msgid "Words"
 msgstr "言葉"
 
 msgid "Kind of words"
-msgstr "言葉の種類だ"
+msgstr "単語の種類"
 
 msgid "Everyday words"
 msgstr "日常会話の言葉"
@@ -262,7 +262,7 @@ msgstr[0] "%d語"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
+msgstr[0] "完了。%d日連続"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

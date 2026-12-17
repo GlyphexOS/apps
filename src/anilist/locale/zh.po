@@ -27,10 +27,10 @@ msgid "Paused"
 msgstr "暂停"
 
 msgid "Dropped"
-msgstr "掉下来了"
+msgstr "已弃"
 
 msgid "Rereading"
-msgstr "重读"
+msgstr "重读中"
 
 msgid "Not signed in"
 msgstr "未登录"
@@ -49,7 +49,7 @@ msgid "chapter %d"
 msgstr "第 %d 章"
 
 msgid "volume %d"
-msgstr "卷 %d"
+msgstr "第 %d 卷"
 
 msgid "%s is %s"
 msgstr "%s 是 %s"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "AniList上没有找到 %s:请在你的系列下选择它"
 
 msgid "Action"
-msgstr ""
+msgstr "动作"
 
 msgid "Adventure"
 msgstr "冒险"
 
 msgid "Comedy"
-msgstr ""
+msgstr "喜剧"
 
 msgid "Drama"
 msgstr "戏剧"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "幻想"
 
 msgid "Horror"
-msgstr ""
+msgstr "恐怖"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "魔法少女"
 
 msgid "Mecha"
-msgstr ""
+msgstr "机甲"
 
 msgid "Music"
-msgstr ""
+msgstr "音乐"
 
 msgid "Mystery"
-msgstr "神秘"
+msgstr "悬疑"
 
 msgid "Psychological"
-msgstr ""
+msgstr "心理"
 
 msgid "Romance"
-msgstr ""
+msgstr "恋爱"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "科幻"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "日常"
 
 msgid "Sports"
-msgstr ""
+msgstr "运动"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "超自然"
 
 msgid "Thriller"
-msgstr ""
+msgstr "惊悚"
 
 msgid "Syncing…"
 msgstr "同步…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "小说"
 
 msgid "One-shot"
-msgstr "一次性"
+msgstr "单篇"
 
 msgid "Manhwa"
 msgstr "漫画"
@@ -154,7 +154,7 @@ msgid "OK"
 msgstr "好了"
 
 msgid "Saving…"
-msgstr "保存…"
+msgstr "正在保存…"
 
 msgid "Saved"
 msgstr "已保存"
@@ -175,19 +175,19 @@ msgid "not in your lists"
 msgstr "没有在您的列表中"
 
 msgid "Chapters read"
-msgstr "章节读"
+msgstr "已读章节"
 
 msgid "Volumes read"
-msgstr "卷数阅读"
+msgstr "已读卷数"
 
 msgid "Score"
-msgstr "得分"
+msgstr "评分"
 
 msgid "No score"
 msgstr "没有得分"
 
 msgid "Times reread"
-msgstr "重读《时代周刊》"
+msgstr "重读次数"
 
 msgid "Notes"
 msgstr "笔记"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "移除"
 
 msgid "Removed"
-msgstr "删除"
+msgstr "已移除"
 
 msgid "Adaptation"
-msgstr "适应"
+msgstr "改编"
 
 msgid "Prequel"
 msgstr "前传"
 
 msgid "Sequel"
-msgstr "续集"
+msgstr "续作"
 
 msgid "Side story"
-msgstr "旁白"
+msgstr "番外"
 
 msgid "Spin-off"
-msgstr "分支剧集"
+msgstr "衍生作品"
 
 msgid "Alternative"
-msgstr "备选案文"
+msgstr "其他版本"
 
 msgid "Main story"
-msgstr "主题故事"
+msgstr "正篇"
 
 msgid "Same characters"
-msgstr "相同的字符"
+msgstr "相同角色"
 
 msgid "Source"
-msgstr "资料来源"
+msgstr "原作"
 
 msgid "Related"
 msgstr "相关"
@@ -247,28 +247,28 @@ msgid "Summary"
 msgstr "摘要"
 
 msgid "Compilation"
-msgstr "汇编"
+msgstr "合集"
 
 msgid "Contains"
-msgstr "含有"
+msgstr "包含"
 
 msgid "Finished"
 msgstr "已读完"
 
 msgid "Still coming out"
-msgstr "还在出来"
+msgstr "连载中"
 
 msgid "Not out yet"
-msgstr "还没出来"
+msgstr "尚未发行"
 
 msgid "Cancelled"
 msgstr "取消"
 
 msgid "On hiatus"
-msgstr "现在有间断"
+msgstr "休载中"
 
 msgid "Length"
-msgstr "长度"
+msgstr "篇幅"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -279,7 +279,7 @@ msgid_plural "%d chapters"
 msgstr[0] "%d章"
 
 msgid "By"
-msgstr "由"
+msgstr "作者"
 
 msgid "Genres"
 msgstr "类型"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "添加到列表中"
 
 msgid "Read ch. %d"
-msgstr "阅读ch。 %d"
+msgstr "阅读第 %d 话"
 
 msgid "Download"
 msgstr "下载"
@@ -303,7 +303,7 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "从App Store安装Manga Downloads,将各章加载到阅读器上。"
 
 msgid "spoiler"
-msgstr "爆料"
+msgstr "剧透"
 
 msgid "Readers also like"
 msgstr "读者也喜欢"
@@ -324,7 +324,7 @@ msgid "read to volume %d"
 msgstr "读取到卷 %d"
 
 msgid "started"
-msgstr "开始"
+msgstr "已开始"
 
 msgid "not read yet"
 msgstr "还没有读过"
@@ -380,6 +380,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "已以 %s 登录"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "已复制%s。通过 KDE Connect，它也会出现在你的手机或电脑上。"
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "登录AniList可以在手机或电脑上进行;只有它给你的令牌才会进入读卡器。"
 
@@ -387,7 +390,7 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. 一次:打开anilist.co/settings/developer并创建一个新的客户端。 任何名称;作为重定向地址写入https : / /anilist.co/api/v2/oauth/pin。 它显示一个ID,一个短的数字:在下面键入它。"
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  在手机或电脑上打开："
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3. 批准并复制长令牌。 将它带到这里:在KDE Connect链接时复制(然后粘贴)或作为文本文件保存并通过FTP或USB放入文档。"
@@ -401,11 +404,32 @@ msgstr "帐户"
 msgid "Looking at the public lists of %s"
 msgstr "查看 %s 的公共列表"
 
+msgid "The sign-in address"
+msgstr "登录地址"
+
 msgid "Type the client ID"
 msgstr "输入客户端ID"
 
 msgid "Client ID"
 msgstr "客户ID"
+
+msgid "Copy the sign-in address"
+msgstr "复制登录地址"
+
+msgid "The client ID comes first"
+msgstr "先填写客户端 ID"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "登录地址包含你的客户端 ID。请在 AniList 的开发者页面创建客户端，然后在这里输入它的 ID。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Copy that page's address"
+msgstr "复制该页面的地址"
+
+msgid "The address"
+msgstr "地址"
 
 msgid "Paste the token"
 msgstr "粘贴令牌"
@@ -450,7 +474,7 @@ msgid "Romaji"
 msgstr "罗马字"
 
 msgid "Native"
-msgstr "原生"
+msgstr "原文"
 
 msgid "not signed in"
 msgstr "未登录"
@@ -492,7 +516,7 @@ msgid "Settings"
 msgstr "设置"
 
 msgid "Trending now"
-msgstr "现在流行"
+msgstr "当前热门"
 
 msgid "Most popular"
 msgstr "最受欢迎"
@@ -538,7 +562,7 @@ msgid "%s on AniList"
 msgstr "%s 在AniList上"
 
 msgid "Loaded"
-msgstr "装上了"
+msgstr "已载入"
 
 msgid "This list is empty."
 msgstr "您的购物车内没有商品。"
@@ -553,4 +577,4 @@ msgid "synced %s"
 msgstr "同步 %s"
 
 msgid "only looking"
-msgstr "只是看着"
+msgstr "仅查看"

@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "Gekopieerd"
 
 msgid "Starred"
-msgstr "Met sterren"
+msgstr "Met ster"
 
 msgid "Star"
 msgstr "Ster"
 
 msgid "Kept under Starred"
-msgstr "Behouden onder Starred"
+msgstr "Bewaard bij Met ster"
 
 msgid "No longer starred"
-msgstr "Niet langer in de hoofdrol"
+msgstr "Geen ster meer"
 
 msgid "Full text"
 msgstr "Volledige tekst"
@@ -152,11 +152,11 @@ msgstr "Tik om de knop aan of uit te zetten"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d voeding"
+msgstr[0] "%d feed"
 msgstr[1] "%d feeds"
 
 msgid "%d on"
-msgstr "%d op"
+msgstr "%d aan"
 
 msgid "Another feed…"
 msgstr "Nog een feed…"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Op de achtergrond op zoek naar nieuws is nu aan."
 
 msgid "Show what the feed sends"
-msgstr "Toont wat de feed verzendt"
+msgstr "Tonen wat de feed stuurt"
 
 msgid "Always load the whole article"
 msgstr "Laad altijd het hele artikel"
@@ -243,10 +243,10 @@ msgid "As an OPML file in Documents"
 msgstr "Als een OPML-bestand in Documenten"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Opgeslagen als Documenten/Feeds"
+msgstr "Opgeslagen als Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Verwijder geladen foto's"
+msgstr "Geladen afbeeldingen verwijderen"
 
 msgid "Deleted"
 msgstr "Verwijderd"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Nog niet geladen"
 
 msgid "Last look: %s"
-msgstr "Laatste look: %s"
+msgstr "Laatst gekeken: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

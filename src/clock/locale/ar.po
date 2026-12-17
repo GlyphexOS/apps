@@ -120,7 +120,7 @@ msgid "Clock"
 msgstr "الساعة"
 
 msgid "Alarms"
-msgstr "أجهزة إنذار"
+msgstr "المنبّهات"
 
 msgid "Timer"
 msgstr "مؤقت"
@@ -137,8 +137,8 @@ msgstr "لم يتم بعد ضبط الساعة، لذا فإنه لا يمكن �
 msgid "It is set the next time Wi-Fi connects."
 msgstr "ويتم تحديده في المرة التالية التي يتم فيها اتصال الشبكة اللاسلكية."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "المنبّه التالي %s · بعد %s"
 
 msgid "No alarm set"
 msgstr "لا تنبيه"
@@ -162,7 +162,7 @@ msgid "Today"
 msgstr "اليوم"
 
 msgid "same time"
-msgstr "في نفس الوقت"
+msgstr "الوقت نفسه"
 
 msgid "Add a city"
 msgstr "أضف مدينة"
@@ -174,7 +174,7 @@ msgid "World clock"
 msgstr "ساعة عالمية"
 
 msgid "Move up"
-msgstr "تحرك للأعلى"
+msgstr "نقل للأعلى"
 
 msgid "Remove"
 msgstr "إزالة"
@@ -222,13 +222,13 @@ msgid "REPEAT"
 msgstr "أكرر"
 
 msgid "Label"
-msgstr "علامة"
+msgstr "الاسم"
 
 msgid "Snooze"
-msgstr "أخرج من النوم"
+msgstr "غفوة"
 
 msgid "Flash the front light"
-msgstr "ولوحة أمامية متوهجة"
+msgstr "وميض الإضاءة"
 
 msgid "Delete this alarm"
 msgstr "حذف هذا التنبيه"
@@ -246,16 +246,16 @@ msgid "%s is done"
 msgstr "%s تم"
 
 msgid "%s timer"
-msgstr "%s توقيت"
+msgstr "مؤقت %s"
 
 msgid "Paused"
 msgstr "توقفت"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "يرنّ عند %s · حتى لو أغلقت التطبيق أو كان القارئ نائمًا"
 
 msgid "Resume"
-msgstr "سيرتك الذاتية"
+msgstr "استئناف"
 
 msgid "Pause"
 msgstr "إيقاف مؤقت"
@@ -270,7 +270,7 @@ msgid "−1 min"
 msgstr "-1 دقيقة"
 
 msgid "QUICK"
-msgstr "بسرعة"
+msgstr "سريع"
 
 msgid "Name: %s"
 msgstr "الاسم: %s"
@@ -297,7 +297,7 @@ msgid "Continue"
 msgstr "متابعة"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "دورة"
 
 msgid "Reset"
 msgstr "إعادة ضبط"
@@ -306,7 +306,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "تظهر هنا أرقام الجولات. يستمر تشغيل ساعة التوقيت عندما تغلق التطبيق أو عندما يدخل القارئ في حالة نوم."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "دورة"
 
 msgid "LAP TIME"
 msgstr "وقت الجولة"
@@ -330,10 +330,10 @@ msgid "time was up"
 msgstr "انتهى الوقت"
 
 msgid "the reader slept"
-msgstr "كان القارئ نائما"
+msgstr "دخل القارئ في السكون"
 
 msgid "book closed"
-msgstr "كتاب مغلق"
+msgstr "أُغلق الكتاب"
 
 msgid "Sleepy cat"
 msgstr "قطة نائمة"
@@ -345,7 +345,7 @@ msgid "Cup of tea"
 msgstr "كوب من الشاي"
 
 msgid "Bookworm"
-msgstr "دود الكتاب"
+msgstr "دودة كتب"
 
 msgid "Sunny day"
 msgstr "يوم مشمس"
@@ -354,7 +354,7 @@ msgid "Plain clock"
 msgstr "ساعة بسيطة"
 
 msgid "Lectern's reading timer"
-msgstr "توقيت القراءة على المنصة"
+msgstr "مؤقت القراءة في Lectern"
 
 msgid "timer this week"
 msgstr "ساعة هذا الأسبوع"
@@ -366,7 +366,7 @@ msgid "read with a timer"
 msgstr "اقرأ مع توقيت"
 
 msgid "average sitting"
-msgstr "متوسط الجلوس"
+msgstr "متوسط الجلسة"
 
 msgid "read until the end"
 msgstr "اقرأوا حتى النهاية"
@@ -399,7 +399,7 @@ msgid "Off"
 msgstr "متوقف"
 
 msgid "HISTORY"
-msgstr "التاريخ"
+msgstr "السجل"
 
 msgid "Clear"
 msgstr "مسح"

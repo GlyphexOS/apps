@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HD上的GlyphexOS"
 
 msgid "Sign-in failed: %s"
-msgstr "登录失败: %s"
+msgstr "登录失败：%s"
 
 msgid "Cannot reach that server."
 msgstr "无法连接到该服务器。"
@@ -24,7 +24,7 @@ msgid "The server signed this device out."
 msgstr "服务器已将此设备签出。"
 
 msgid "Invitation"
-msgstr "邀请函"
+msgstr "邀请"
 
 msgid "Empty room"
 msgstr "空房间"
@@ -45,16 +45,16 @@ msgid "%s changed their picture"
 msgstr "%s 更改了他们的照片"
 
 msgid " joined"
-msgstr " 加入"
+msgstr " 加入了房间"
 
 msgid " left"
-msgstr " 左"
+msgstr " 离开了房间"
 
 msgid " was invited"
-msgstr " 被邀请"
+msgstr " 受到邀请"
 
 msgid " was banned"
-msgstr " 被禁止"
+msgstr " 被禁止进入"
 
 msgid " asked to join"
 msgstr " 请求加入"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "你"
 
 msgid "sent a picture"
-msgstr "发了一张图片"
+msgstr "发送了一张图片"
 
 msgid "sent %s"
 msgstr "发送了 %s"
@@ -110,8 +110,8 @@ msgstr "%s 新邮件 · %s"
 msgid "%s invited you to %s"
 msgstr "%s 邀请您加入 %s"
 
-msgid "no answer for 150 s"
-msgstr "没有回答150秒"
+msgid "Not sent: %s"
+msgstr "未发送: %s"
 
 msgid "The file is gone."
 msgstr "文件不见了."
@@ -140,6 +140,24 @@ msgstr "无法写入 %s"
 msgid "could not decrypt: %s"
 msgstr "无法解密: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "此账户还没有安全备份。"
+
+msgid "That is not a valid recovery key."
+msgstr "这不是有效的恢复密钥。"
+
+msgid "Wrong recovery key or passphrase."
+msgstr "恢复密钥或密码短语错误。"
+
+msgid "Unlock with your recovery key first."
+msgstr "请先用恢复密钥解锁。"
+
+msgid "No key backup on the server."
+msgstr "服务器上没有密钥备份。"
+
+msgid "The backup key does not match the backup on the server."
+msgstr "备份密钥与服务器上的备份不符。"
+
 msgid "Matrix"
 msgstr "黑客帝国"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "登录您的帐户"
 
 msgid "Homeserver"
-msgstr "主机"
+msgstr "服务器"
 
 msgid "Login token"
 msgstr "登录令牌"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "用户名"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@name:matrix.org 或名称"
 
 msgid "Password"
 msgstr "密码"
@@ -258,7 +276,7 @@ msgid "Not now"
 msgstr "以后再说"
 
 msgid "Declined"
-msgstr "拒绝"
+msgstr "已拒绝"
 
 msgid "Verify"
 msgstr "验证"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "数字: %s"
 
 msgid "They don't match"
-msgstr "他们不匹配"
+msgstr "不一致"
 
 msgid "They match"
-msgstr "他们相符"
+msgstr "一致"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "正在等待您的其他设备确认…"
@@ -284,8 +302,11 @@ msgstr "正在等待您的其他设备确认…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "已核实。 此设备现在可以读取您的加密消息,并且被其他设备信任。"
 
-msgid "Verification stopped%s"
-msgstr "验证停止了 %s"
+msgid "Verification stopped: %s"
+msgstr "验证已停止：%s"
+
+msgid "Verification stopped."
+msgstr "验证已停止。"
 
 msgid "Close"
 msgstr "关闭"
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "聊天"
 
 msgid "New chat with…"
-msgstr "新聊天与…"
+msgstr "新建聊天…"
 
 msgid "Start a chat with"
 msgstr "开始聊天"
@@ -345,19 +366,19 @@ msgid "Room address"
 msgstr "房间地址"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "加入我们"
+msgstr "加入"
 
 msgid "Joining…"
-msgstr "加入…"
+msgstr "正在加入…"
 
 msgid "From %s"
 msgstr "来自 %s"
 
 msgid "muted"
-msgstr "静音"
+msgstr "已静音"
 
 msgid "%s invited you."
 msgstr "%s 邀请了你。"
@@ -377,8 +398,9 @@ msgstr "该聊天不可用"
 msgid "Encrypted · "
 msgstr "加密 · "
 
-msgid "%s members"
-msgstr "%s 成员"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s 位成员"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "向右滑动或点击此处查看较旧的消息"
@@ -387,7 +409,7 @@ msgid "Beginning of the conversation"
 msgstr "谈话的开始"
 
 msgid "a message"
-msgstr "发送消息"
+msgstr "一条消息"
 
 msgid "Sending…"
 msgstr "正在发送…"
@@ -398,8 +420,8 @@ msgstr "加载图片…"
 msgid "file"
 msgstr "文件"
 
-msgid "%stap to download"
-msgstr "%stap 下载"
+msgid "Tap to download"
+msgstr "点按下载"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "未发送: %s (按住重试 )"
@@ -450,16 +472,16 @@ msgid "Send"
 msgstr "发送"
 
 msgid "Send again"
-msgstr "再发送一次"
+msgstr "重新发送"
 
 msgid "Reply"
 msgstr "答复"
 
 msgid "React…"
-msgstr "反应…"
+msgstr "回应…"
 
 msgid "React"
-msgstr "反应"
+msgstr "回应"
 
 msgid "👍  Thumbs up"
 msgstr "👍  拇指向上"
@@ -510,7 +532,7 @@ msgid "Encrypted (end-to-end)"
 msgstr "加密(端到端) 加密"
 
 msgid "Event: %s"
-msgstr "事件: %s"
+msgstr "事件：%s"
 
 msgid "Write an encrypted message…"
 msgstr "写一条加密消息…"
@@ -542,11 +564,14 @@ msgstr "通知:关闭"
 msgid "Notifications: on"
 msgstr "通知:开启"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "点击将他们变成此聊天的 %s"
+msgid "Tap to turn them on for this chat"
+msgstr "点按为此聊天开启"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "点按为此聊天关闭"
+
+msgid "Members (%s)"
+msgstr "成员（%s）"
 
 msgid "Leave this chat"
 msgstr "离开这个聊天室"
@@ -611,6 +636,9 @@ msgstr "当你阅读他们的消息时,其他人会看到"
 msgid "This device: %s"
 msgstr "该设备: %s"
 
+msgid "verified"
+msgstr "已验证"
+
 msgid "not verified"
 msgstr "未经核实"
 
@@ -636,7 +664,7 @@ msgid "%s room keys on this device"
 msgstr "此设备上有 %s 个房间密钥"
 
 msgid "Sessions"
-msgstr "会议"
+msgstr "次数"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "您登录的设备:重命名、注销"
@@ -654,7 +682,7 @@ msgid "Session name"
 msgstr "会话名称"
 
 msgid "Renamed"
-msgstr "重命名"
+msgstr "已重命名"
 
 msgid "Sign out this session"
 msgstr "退出此会话"
@@ -710,11 +738,20 @@ msgstr "个人资料图片更改"
 msgid "Sending %s…"
 msgstr "正在发送 %s…"
 
-msgid "Not sent: %s"
-msgstr "未发送: %s"
+msgid "You have no other device signed in to this account."
+msgstr "没有其他设备登录此账户。"
 
-msgid "Wi-Fi connected"
-msgstr "已连接Wi-Fi"
+msgid "The key list did not match"
+msgstr "密钥列表不一致"
 
-msgid "woke up"
-msgstr "醒来"
+msgid "A key did not match"
+msgstr "有一个密钥不一致"
+
+msgid "The emoji did not match"
+msgstr "表情符号不一致"
+
+msgid "Only emoji verification is supported"
+msgstr "仅支持表情符号验证"
+
+msgid "The other device's key did not match its commitment"
+msgstr "另一台设备的密钥与其先前声明的不一致"

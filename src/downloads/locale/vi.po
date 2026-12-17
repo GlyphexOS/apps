@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -53,8 +53,8 @@ msgstr "Đang chờ bắt đầu"
 msgid "Connecting…"
 msgstr "Đang kết nối…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "Đang lấy danh sách tập tin từ đồng nghiệp…%s"
+msgid "Getting the file list from peers…"
+msgstr "Đang lấy danh sách tập tin từ đồng nghiệp…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s đồng nghiệp"
@@ -65,11 +65,11 @@ msgstr "Đang kiểm tra dữ liệu trên thẻ…"
 msgid "%s of %s"
 msgstr "%s trong %s"
 
-msgid "%s peers%s"
-msgstr "%s đồng nghiệp%s"
+msgid "%s peers"
+msgstr "%s peer"
 
 msgid " (%s seeds)"
-msgstr " (%s seeds)"
+msgstr " (%s seed)"
 
 msgid "That did not work"
 msgstr "Nhưng không được"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "Thử lại"
 
 msgid "Resume"
-msgstr "Tiếp tục đi"
+msgstr "Tiếp tục"
 
 msgid "Pause"
 msgstr "Tạm dừng"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "Xóa"
 
 msgid "Nothing downloading"
-msgstr "Không tải về gì cả"
+msgstr "Không có gì đang tải"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s trong danh sách"
@@ -150,6 +150,11 @@ msgid ""
 "\n"
 "Torrents here only download: nothing is uploaded or shared back."
 msgstr ""
+"Chạm + để tải tệp từ liên kết, liên kết magnet hoặc tệp .torrent.\n"
+"\n"
+"Việc tải vẫn tiếp tục khi bạn rời ứng dụng; bạn sẽ nhận thông báo khi xong. Sách vào thẳng thư viện.\n"
+"\n"
+"Ở đây torrent chỉ tải xuống: không có gì được tải lên hay chia sẻ lại."
 
 msgid "The copied link"
 msgstr "Liên kết sao chép"
@@ -164,7 +169,7 @@ msgid "Download"
 msgstr "Tải xuống"
 
 msgid "A .torrent file…"
-msgstr "Một tập tin"
+msgstr "Tệp .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "Tải về từ thư mục của bạn hoặc bất cứ nơi nào trên thẻ"
@@ -188,16 +193,16 @@ msgid "Saved to"
 msgstr "Để rồi"
 
 msgid "From"
-msgstr "Từ"
+msgstr "Nguồn"
 
 msgid "Pieces"
-msgstr "Miếng"
+msgstr "Số phần"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d of %d  (%s mỗi)"
 
 msgid "Peers"
-msgstr "Đồng nghiệp"
+msgstr "Peer"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
 msgstr "%d kết nối  ·  %d đã biết  ·  DHT %d nodes"
@@ -215,7 +220,7 @@ msgid "Files"
 msgstr "Tệp"
 
 msgid "Trackers"
-msgstr "Điều khiển"
+msgstr "Tracker"
 
 msgid "The file list comes from the peers first…"
 msgstr "Danh sách tập tin đến từ các đồng nghiệp trước tiên…"
@@ -223,8 +228,8 @@ msgstr "Danh sách tập tin đến từ các đồng nghiệp trước tiên…
 msgid "  (seed)"
 msgstr "  (seed)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  has %d%%  ·  %s nhận được%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  has %d%%  ·  %s nhận được"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  chờ đến lượt nó"
@@ -301,9 +306,6 @@ msgstr "Kết nối torrent"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "Nhiều hơn có thể nhanh hơn; Wi-Fi có chỗ cho khoảng 12"
 
-msgid "%s peers"
-msgstr "%s đồng nghiệp"
-
 msgid "Speed limit"
 msgstr "Giới hạn tốc độ"
 
@@ -320,7 +322,7 @@ msgid "Peer exchange"
 msgstr "Trao đổi đồng nghiệp"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "Hãy tìm hiểu thêm về các đồng nghiệp từ những người đã kết nối"
+msgstr "Biết thêm các máy ngang hàng từ những máy đã kết nối"
 
 msgid "Clear finished downloads"
 msgstr "Xoá các tải về đã hoàn thành"

@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Quitter la vue de lecteur"
 
 msgid "Reader view"
-msgstr "Vue du lecteur"
+msgstr "Mode lecture"
 
 msgid "Full page (styles, pictures)"
 msgstr "Page complète (styles, images)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Il est enregistré dans %s."
 
 msgid ""
 "\n"
@@ -247,7 +251,7 @@ msgid "Choose"
 msgstr "Choisir"
 
 msgid "Start page"
-msgstr "Page de démarrage"
+msgstr "Page d'accueil"
 
 msgid "Tabs (hold one to close it)"
 msgstr "Onglets (maintenez-en un pour le fermer)"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Effacer"
 
 msgid "Clear history?"
-msgstr "Effacer l'histoire?"
+msgstr "Effacer l'historique ?"
 
 msgid "Every visited page is forgotten."
 msgstr "Chaque page visitée est oubliée."
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "Mot ou phrase"
 
 msgid "Find"
-msgstr "Trouver"
+msgstr "Chercher"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "« %s » trouvé. Utilisez à nouveau la fonction Rechercher pour le prochain."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Désactivé"
 
 msgid "The site's"
-msgstr "Le site"
+msgstr "Celle du site"
 
 msgid "Always sans-serif"
 msgstr "Toujours sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Police"
 
 msgid "Identify as"
-msgstr "Identifier comme"
+msgstr "S'identifier comme"
 
 msgid "Clear cookies"
 msgstr "Effacer les cookies"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s stocké · vous déconnecte des sites"
 
 msgid "Clear cookies?"
-msgstr "Effacer les cookies?"
+msgstr "Effacer les cookies ?"
 
 msgid "You will be logged out of every site."
 msgstr "Vous serez déconnecté de tous les sites, y compris celui de l'entreprise."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Les cookies ont été effacés"
 
 msgid "Clear history"
-msgstr "Histoire claire"
+msgstr "Effacer l'historique"
 
 msgid "History cleared"
 msgstr "Historique effacé"
@@ -537,7 +541,7 @@ msgstr[0] "%s pub bloquée"
 msgstr[1] "%s annonces bloquées"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sPrivé"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Pages de bureau complètes (petit texte)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Honnête (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Dites ce que c'est; certains sites envoient des pages plus simples"

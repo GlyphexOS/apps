@@ -107,7 +107,7 @@ msgid "Every day"
 msgstr "هر روز"
 
 msgid "Weekdays"
-msgstr "روزهای هفته"
+msgstr "روزهای کاری"
 
 msgid "Weekends"
 msgstr "آخر هفته ها"
@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "ساعت"
 
 msgid "Alarms"
-msgstr "زنگ هشدار"
+msgstr "زنگ‌ها"
 
 msgid "Timer"
 msgstr "زمان‌سنج"
@@ -133,8 +133,8 @@ msgstr "ساعت هنوز تنظیم نشده است"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "این گزینه برای اتصال بعدی وای‌فای تنظیم می‌شود."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "زنگ بعدی %s · تا %s دیگر"
 
 msgid "No alarm set"
 msgstr "زنگ هشدار تنظیم نشده است"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "امروز"
 
 msgid "same time"
-msgstr "همزمان"
+msgstr "همان ساعت"
 
 msgid "Add a city"
 msgstr "شهر را اضافه کنید"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "ساعت جهانی"
 
 msgid "Move up"
-msgstr "بالا برو"
+msgstr "بردن به بالا"
 
 msgid "Remove"
 msgstr "برداشتن"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "تکرار ميکنم"
 
 msgid "Label"
-msgstr "برچسب"
+msgstr "نام"
 
 msgid "Snooze"
-msgstr "استراحت کن"
+msgstr "چرت"
 
 msgid "Flash the front light"
-msgstr "چراغ جلوی خودرو به صورت فلاش می زند"
+msgstr "چشمک زدن نور صفحه"
 
 msgid "Delete this alarm"
 msgstr "این هشدار حذف شده است"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s انجام شد"
 
 msgid "%s timer"
-msgstr "%s زمان‌سنج"
+msgstr "زمان‌سنج %s"
 
 msgid "Paused"
 msgstr "متوقف شده"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "ساعت %s زنگ می‌زند · حتی اگر برنامه را ببندید یا دستگاه خواب باشد"
 
 msgid "Resume"
-msgstr "ادامه بده"
+msgstr "ادامه"
 
 msgid "Pause"
 msgstr "مکث"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "-۱ دقیقه"
 
 msgid "QUICK"
-msgstr "سريع"
+msgstr "سریع"
 
 msgid "Name: %s"
 msgstr "نام: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "ادامه"
 
 msgid "Lap"
-msgstr ""
+msgstr "دور"
 
 msgid "Reset"
 msgstr "بازنشانی"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "دورها در اینجا ظاهر می‌شوند. ساعت زمانی وقتی که شما برنامه را ببندید یا خواننده به خواب برود، همچنان کار می‌کند."
 
 msgid "LAP"
-msgstr "لپ تاپ"
+msgstr "دور"
 
 msgid "LAP TIME"
 msgstr "زمان دور"
@@ -323,10 +323,10 @@ msgid "Lectern did not accept this setting"
 msgstr "لکترن این تنظیم را قبول نکرد"
 
 msgid "time was up"
-msgstr "وقت تمام شده بود"
+msgstr "زمان تمام شد"
 
 msgid "the reader slept"
-msgstr "خواننده خواب بود"
+msgstr "دستگاه به خواب رفت"
 
 msgid "book closed"
 msgstr "کتاب بسته شد"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "یک فنجان چای"
 
 msgid "Bookworm"
-msgstr "حشره کتاب"
+msgstr "کرم کتاب"
 
 msgid "Sunny day"
 msgstr "روز آفتابی"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "ساعت ساده"
 
 msgid "Lectern's reading timer"
-msgstr "ساعت خواندنی خواننده"
+msgstr "زمان‌سنج مطالعهٔ Lectern"
 
 msgid "timer this week"
 msgstr "ساعت این هفته"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "با یک ساعت خواندن"
 
 msgid "average sitting"
-msgstr "نشستن متوسط"
+msgstr "میانگین هر نوبت"
 
 msgid "read until the end"
 msgstr "تا آخر بخوانید"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "خاموش"
 
 msgid "HISTORY"
-msgstr "تاریخ"
+msgstr "تاریخچه"
 
 msgid "Clear"
 msgstr "پاک کردن"
@@ -407,7 +407,7 @@ msgid "A book"
 msgstr "یک کتاب"
 
 msgid "%d min planned · read %d min%s · %s"
-msgstr ""
+msgstr "%d دقیقه برنامه · %d دقیقه خوانده شد%s · %s"
 
 msgid "%s page"
 msgid_plural "%s pages"

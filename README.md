@@ -7,7 +7,8 @@ Everything else is here, and you install what you want from the App Store.
 
 **Made with AI.** Like the system, most of this was written with Claude by
 Anthropic, and largely for personal use: these are the apps I wanted on my own
-reader. If you have a problem with AI, simply don't use them.
+reader. If you have a problem with AI, simply don't use them. The details are in
+[AI.md](AI.md).
 
 ## What there is
 
@@ -30,8 +31,8 @@ depends on their licences and on where you live.
 | `data/` | texts that apps load when you ask for them (public domain scriptures) |
 | `third_party/` | QuickJS (for the Browser) and libolm (for Matrix) |
 | `tools/` | scripts that make lists and data files |
-| `docs/` | how the Browser and the manga sources work |
-| `index.ini`, `apps/`, `icons/` | what readers download. Generated, don't edit |
+| `docs/` | making and publishing apps; how the Browser and the manga sources work |
+| `index.ini`, `apps/`, `icons/`, `changelogs/` | what readers download. Generated, don't edit |
 
 ## Building
 
@@ -40,23 +41,23 @@ once) and `arm-none-eabi-gcc`.
 
 ```bash
 make            # the native parts and all packages, in build/packages
-make repo       # the catalogue: index.ini, apps/, icons/
+make repo       # the catalogue: index.ini, apps/, icons/, changelogs/
+python3 tools/check_apps.py    # what the check of a pull request looks at
 ```
 
 To try an app without a reader, use the simulator of GlyphexOS
 ([docs/sdk/simulator.md](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/simulator.md)).
 
-## A new version of an app
+## Taking part
 
-1. Change it, raise `version` in its `manifest.ini` and say what changed in
-   `changes =`. If it needs a newer GlyphexOS, raise `api` and `min_system`.
-2. `make repo`, commit, push. Readers see it when they next look for updates.
+| | |
+|---|---|
+| **[Making an app](docs/making-an-app.md)** | from `tools/new_app.py` to your app running on a reader |
+| **[Contributing](CONTRIBUTING.md)** | pull requests for new apps, changes and translations |
+| **[Your own repository](docs/your-own-repository.md)** | publish apps without asking anyone; people add it in the App Store |
+| **[Policies](POLICIES.md)** | what belongs in here and what does not |
+| **[AI](AI.md)** | what was made with it, and the rules if you use it |
 
-## Adding your own
-
-Open a pull request with the source in `src/`, or host a catalogue yourself:
-anyone can add its address in the App Store under Sources
-([how](https://github.com/GlyphexOS/GlyphexOS/blob/main/docs/sdk/app-repositories.md)).
-Corrections of translations are very welcome, most of them were made by a machine.
+What changed in an app is in its `CHANGELOG.md`, and on its page in the App Store.
 
 The apps are under the GNU GPL v3; `third_party/` has its own licences.

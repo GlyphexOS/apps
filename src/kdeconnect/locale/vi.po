@@ -14,8 +14,8 @@ msgstr "Muốn kết nối với trình đọc này"
 msgid "Waiting: accept the request on the computer"
 msgstr "Đang chờ: chấp nhận yêu cầu trên máy tính"
 
-msgid "Paired · connected%s"
-msgstr "Cặp · kết nối%s"
+msgid "Paired · connected"
+msgstr "Cặp · kết nối"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Cặp · không thể kết nối được (cùng Wi-Fi? KDE Connect đang chạy?"
@@ -41,8 +41,8 @@ msgstr "lỗi không rõ"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi bị tắt hoặc không được kết nối: máy tính chỉ có thể tìm thấy thiết bị đọc thẻ trên."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Có thể thấy là “%s” trong KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Có thể thấy là “%s” trong KDE Connect"
 
 msgid "Rename"
 msgstr "Đổi tên"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Thêm nữa"
 
 msgid "Pair"
-msgstr "Cặp"
+msgstr "Ghép đôi"
 
 msgid "Files"
 msgstr "Tệp"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "từ %s"
 
 msgid "to %s"
-msgstr "gửi đến %s"
+msgstr "đến %s"
 
 msgid "failed: %s"
 msgstr "thất bại: %s"
@@ -117,22 +117,22 @@ msgid "Sent"
 msgstr "Đã gửi"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Đổ chuông"
 
 msgid "A notification on the computer"
 msgstr "Một thông báo trên máy tính"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Đã gửi tín hiệu"
 
 msgid "Unpair"
-msgstr "Không cặp"
+msgstr "Hủy ghép đôi"
 
 msgid "Forget this computer"
 msgstr "Quên cái máy tính này đi"
 
 msgid "Unpair %s?"
-msgstr "Tắt %s?"
+msgstr "Hủy ghép đôi với %s?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Nó không thể gửi gì nữa cho đến khi bạn kết nối lại."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Đã sao chép"
 
 msgid "Paired"
-msgstr "Cặp đôi"
+msgstr "Đã ghép đôi"
 
 msgid "Accept the request on the computer"
 msgstr "Chấp nhận yêu cầu trên máy tính"

@@ -79,16 +79,16 @@ msgid "Copied"
 msgstr "Kopierat"
 
 msgid "Starred"
-msgstr "Stjärnmärkt"
+msgstr "Med stjärna"
 
 msgid "Star"
 msgstr "Stjärna"
 
 msgid "Kept under Starred"
-msgstr "Kept under Starred"
+msgstr "Sparad under Stjärnmärkta"
 
 msgid "No longer starred"
-msgstr "Inte längre medverkande"
+msgstr "Inte längre stjärnmärkt"
 
 msgid "Full text"
 msgstr "Fulltext"
@@ -152,8 +152,8 @@ msgstr "Tryck för att slå på eller av"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d matning"
-msgstr[1] "%d matningar"
+msgstr[0] "%d flöde"
+msgstr[1] "%d flöden"
 
 msgid "%d on"
 msgstr "%d på"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Letar efter nyheter i bakgrunden är nu på."
 
 msgid "Show what the feed sends"
-msgstr "Visar vad flödet skickar"
+msgstr "Visa vad flödet skickar"
 
 msgid "Always load the whole article"
 msgstr "Läs alltid hela artikeln"
@@ -243,19 +243,19 @@ msgid "As an OPML file in Documents"
 msgstr "Som en OPML-fil i Dokument"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Sparas som Dokument/Feeds"
+msgstr "Sparad som Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "Radera inlästa bilder"
+msgstr "Radera hämtade bilder"
 
 msgid "Deleted"
-msgstr "Raderat"
+msgstr "Raderad"
 
 msgid "Settings"
 msgstr "Inställningar"
 
 msgid "Feeds"
-msgstr "Feeds"
+msgstr "Flöden"
 
 msgid "Choose feeds"
 msgstr "Välj flöden"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Inte laddad än"
 
 msgid "Last look: %s"
-msgstr "Sista looken: %s"
+msgstr "Senast kontrollerat: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

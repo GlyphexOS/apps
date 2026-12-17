@@ -23,17 +23,17 @@ msgstr "Två spelare"
 msgid "You (%s) vs computer · %s"
 msgstr "Du (%s) mot datorn · %s"
 
-msgid "Thinking…"
-msgstr "Tänker…"
-
-msgid "%s to play"
-msgstr "%s att spela"
-
 msgid "Black"
 msgstr "Svart"
 
 msgid "White"
 msgstr "Vit"
+
+msgid "Thinking…"
+msgstr "Tänker…"
+
+msgid "%s to play"
+msgstr "Vid draget: %s"
 
 msgid "Your move"
 msgstr "Det är ditt drag"
@@ -71,7 +71,7 @@ msgstr[0] "%s drag"
 msgstr[1] "%s drag"
 
 msgid "Thinking time"
-msgstr "Tid att tänka"
+msgstr "Betänketid"
 
 msgid "%s s at most"
 msgstr "%s s som mest"

@@ -12,7 +12,7 @@ msgid "Technology"
 msgstr "التكنولوجيا"
 
 msgid "Science"
-msgstr "العلوم"
+msgstr "علوم"
 
 msgid "Books and culture"
 msgstr "الكتب والثقافة"
@@ -42,7 +42,7 @@ msgid "Looking for news…"
 msgstr "أبحث عن أخبار…"
 
 msgid "Nothing new"
-msgstr "ليس هناك شيء جديد"
+msgstr "لا جديد"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -87,16 +87,16 @@ msgid "Copied"
 msgstr "تم النسخ"
 
 msgid "Starred"
-msgstr "نجومية"
+msgstr "بنجمة"
 
 msgid "Star"
 msgstr "نجم"
 
 msgid "Kept under Starred"
-msgstr "احتفظ بها تحت تصنيف معروضة"
+msgstr "محفوظ في المميزة بنجمة"
 
 msgid "No longer starred"
-msgstr "لم يعد نجماً"
+msgstr "لم يعد مميزًا بنجمة"
 
 msgid "Full text"
 msgstr "النص الكامل"
@@ -105,7 +105,7 @@ msgid "Browser"
 msgstr "متصفح الإنترنت"
 
 msgid "Text"
-msgstr "النص"
+msgstr "نص"
 
 msgid "Text size"
 msgstr "حجم النص"
@@ -160,15 +160,15 @@ msgstr "لمس لتشغيل أو إطفاء"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "لا توجد مصادر"
-msgstr[1] "%d تغذية"
-msgstr[2] "%d تغذية"
-msgstr[3] "%d تغذيات"
-msgstr[4] "%d تغذية"
-msgstr[5] "%d تغذية"
+msgstr[0] "لا موجزات (%d)"
+msgstr[1] "موجز واحد (%d)"
+msgstr[2] "موجزان (%d)"
+msgstr[3] "%d موجزات"
+msgstr[4] "%d موجزًا"
+msgstr[5] "%d موجز"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "%d مفعّلة"
 
 msgid "Another feed…"
 msgstr "تغذية أخرى…"
@@ -198,7 +198,7 @@ msgid "Looking for news in the background is now on."
 msgstr "يبدأ الآن البحث عن الأخبار في الخلفية."
 
 msgid "Show what the feed sends"
-msgstr "يظهر ما يرسله التغذية"
+msgstr "إظهار ما يرسله الموجز"
 
 msgid "Always load the whole article"
 msgstr "تحميل المقالة بكاملها دائما"
@@ -255,19 +255,19 @@ msgid "As an OPML file in Documents"
 msgstr "كملف OPML في الوثائق"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "تم حفظها بوصفها Documents/Feeds"
+msgstr "حُفظ باسم Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
-msgstr "حذف الصور المحملة"
+msgstr "حذف الصور المحمّلة"
 
 msgid "Deleted"
-msgstr "تم الحذف"
+msgstr "حُذف"
 
 msgid "Settings"
 msgstr "الإعدادات"
 
 msgid "Feeds"
-msgstr "التغذية"
+msgstr "الخلاصات"
 
 msgid "Choose feeds"
 msgstr "اختار الملفات"
@@ -285,7 +285,7 @@ msgid "Not loaded yet"
 msgstr "لم يتم تحميلها بعد"
 
 msgid "Last look: %s"
-msgstr "نظرة أخيرة: %s"
+msgstr "آخر فحص: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

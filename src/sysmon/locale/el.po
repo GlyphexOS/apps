@@ -6,61 +6,61 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "USB power"
-msgstr ""
+msgstr "Τροφοδοσία USB"
 
 msgid "on battery"
-msgstr "στην μπαταρία"
+msgstr "με μπαταρία"
 
 msgid "Battery"
 msgstr "Μπαταρία"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
-msgstr ""
+msgstr " · υγεία %d%%"
 
 msgid "Power draw"
-msgstr "Δοχείο ισχύος"
+msgstr "Κατανάλωση"
 
 msgid "%s mW"
-msgstr ""
+msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "απομένουν %s"
 
 msgid "time left: learning"
-msgstr "χρόνος που απομένει: μάθηση"
+msgstr "χρόνος που μένει: υπολογίζεται"
 
 msgid "%d interrupts/s"
-msgstr ""
+msgstr "%d διακοπές/δ"
 
 msgid "Memory free"
 msgstr "Ελεύθερη μνήμη"
 
 msgid "%d MB"
-msgstr ""
+msgstr "%d MB"
 
 msgid "of %d MB · this app %d KB"
-msgstr ""
+msgstr "of %d MB · this app %d KB"
 
 msgid "Storage free"
-msgstr "Αποθήκευση δωρεάν"
+msgstr "Ελεύθερος χώρος"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Τρέχοντας"
+msgstr "Σε λειτουργία για"
 
 msgid "Wi-Fi"
-msgstr ""
+msgstr "Wi-Fi"
 
 msgid "FTP on"
 msgstr "Ενεργοποιημένο"
@@ -69,13 +69,13 @@ msgid "Front light"
 msgstr "Φωτισμός"
 
 msgid "colour %s%% warm"
-msgstr ""
+msgstr "χρώμα %s%% θερμό"
 
 msgid "System Monitor"
 msgstr "Παρακολούθηση Συστήματος"
 
 msgid "Busiest tasks"
-msgstr "Οι πιο απασχολημένες εργασίες"
+msgstr "Πιο ενεργές διεργασίες"
 
 msgid "Hardware"
 msgstr "Υλικό"

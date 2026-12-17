@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Okuyucu görünümünden çıkın"
 
 msgid "Reader view"
-msgstr "Okuyucu görünümü"
+msgstr "Okuma görünümü"
 
 msgid "Full page (styles, pictures)"
 msgstr "Tam sayfa (stil, resimler)"
@@ -120,7 +120,7 @@ msgstr ""
 "Adresi hatalı yazılmış olup olmadığını kontrol edin."
 
 msgid "Stopped"
-msgstr "Durdu"
+msgstr "Durduruldu"
 
 msgid "Loading was stopped."
 msgstr "Yükleme durduruldu."
@@ -150,7 +150,7 @@ msgid "The site is checking for a full browser"
 msgstr "Site tam bir tarayıcı için kontrol ediliyor"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr ""
+msgstr "Bu site açılmadan önce tarayıcıyı denetliyor. Denetim burada çalışır ve genellikle birkaç saniye sürer; sürekli geri geliyorsa site bu tarayıcıyı kabul etmiyordur."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
 msgstr "Bu site, tarayıcı ayarlarında kapalı olan JavaScript ile tarayıcıyı kontrol eder."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Şuraya kaydedilir: %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Temizle"
 
 msgid "Clear history?"
-msgstr "Tarihi anladın mı?"
+msgstr "Geçmiş temizlensin mi?"
 
 msgid "Every visited page is forgotten."
 msgstr "Ziyaret edilen her sayfa unutulur."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Kapalı"
 
 msgid "The site's"
-msgstr "Sitenin"
+msgstr "Sitenin kendi yazısı"
 
 msgid "Always sans-serif"
 msgstr "Her zaman sans-serif"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Yazı tipi"
 
 msgid "Identify as"
-msgstr "Aynı şekilde tanımla"
+msgstr "Kendini şöyle tanıt"
 
 msgid "Clear cookies"
 msgstr "Kurabiyeleri temizle"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s depolandı · sitelerden çıkış yapmanıza izin verir"
 
 msgid "Clear cookies?"
-msgstr "Çerezleri silmek mi istiyorsunuz?"
+msgstr "Çerezler temizlensin mi?"
 
 msgid "You will be logged out of every site."
 msgstr "Her siteden çıkış yapmış olacaksınız."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "Kurabiyeler silinmiş"
 
 msgid "Clear history"
-msgstr "Tarihi temizle"
+msgstr "Geçmişi temizle"
 
 msgid "History cleared"
 msgstr "Tarih temizlendi"
@@ -537,7 +541,7 @@ msgstr[0] "%s reklam engellendi"
 msgstr[1] "%s reklam engellendi"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sGizli"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Tam masaüstü sayfaları (küçük metin)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Dürüst (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Ne olduğunu söyler; bazı siteler daha basit sayfalar gönderir"

@@ -31,7 +31,10 @@ local sync_id, sync_timer
 local sync_once
 local member_reqs = {}
 
-local function changed(kind, room) if K.on_change then K.on_change(kind, room) end end
+local function changed(kind, room)
+  if kind == "timeline" then K.rooms_changed = true end
+  if K.on_change then K.on_change(kind, room) end
+end
 local function txn() return tostring(math.floor(gx.time.now())) .. mx.b64(mx.random(6), false, true) end
 local function enc(s) return api.urlencode(s) end
 local function settings() store.session.settings = store.session.settings or {}; return store.session.settings end
@@ -108,9 +111,11 @@ function K.forget(why)
   if sync_id then api.cancel(sync_id) end
   sync_id = nil
   store.wipe()
-  K.rooms, K.account_data = {}, {}
-  K.ready = false
+  K.rooms, K.account_data, K.profile, K.profiles = {}, {}, {}, nil
+  K.ready, K.me, K.device, K.sync_error = false, nil, nil, nil
+  if sync_timer then ui.cancel(sync_timer); sync_timer = nil end
   api.token = nil
+  crypto.reset()
   K.logout_reason = why
   changed("logout")
 end
@@ -287,32 +292,63 @@ local function decrypt_item(r, it)
 end
 
 -- edits and reactions fold into the message they belong to
+local function find_item(r, id)
+  for i = #r.timeline, 1, -1 do if r.timeline[i].id == id then return r.timeline[i] end end
+end
+-- older messages arrive newest first: an edit or a reaction comes before the message it
+-- belongs to, and waits here for it
+local function wait_for(r, id, it)
+  r.folds = r.folds or {}
+  r.folds[id] = r.folds[id] or {}
+  table.insert(r.folds[id], it)
+end
 local function fold(r, it)
   if it.kind == "reaction" and it.reaction_to then
-    for i = #r.timeline, 1, -1 do
-      local m = r.timeline[i]
-      if m.id == it.reaction_to then
-        m.reactions = m.reactions or {}
-        m.reactions[it.key or "?"] = (m.reactions[it.key or "?"] or 0) + 1
-        return true
-      end
-    end
+    local m = find_item(r, it.reaction_to)
+    if not m then wait_for(r, it.reaction_to, it) return true end
+    m.reaction_ids = m.reaction_ids or {}
+    if it.id and m.reaction_ids[it.id] then return true end              -- counted already (our own, coming back)
+    if it.id then m.reaction_ids[it.id] = it.key or "?" end
+    m.reactions = m.reactions or {}
+    m.reactions[it.key or "?"] = (m.reactions[it.key or "?"] or 0) + 1
     return true
   end
   if it.edit_of then
-    for i = #r.timeline, 1, -1 do
-      local m = r.timeline[i]
-      if m.id == it.edit_of then
-        m.body = it.body; m.content = it.content; m.edited = true; m.kind = it.kind
-        return true
-      end
-    end
+    local m = find_item(r, it.edit_of)
+    if not m then wait_for(r, it.edit_of, it) return true end
+    if it.sender ~= m.sender or (m.edit_ts or 0) > (it.ts or 0) then return true end   -- only its author; the newest wins
+    m.body = it.body; m.content = it.content; m.edited = true; m.edit_ts = it.ts
+    if m.kind ~= "redacted" then m.kind = it.kind end
+    return true
   end
   return false
 end
 
+-- somebody deleted a message or took back a reaction
+local function redact(r, id)
+  for _, m in ipairs(r.timeline) do
+    if m.id == id then
+      m.kind, m.body, m.content, m.reactions, m.raw = "redacted", tr("Message deleted"), {}, nil, nil
+      return true
+    end
+    local key = m.reaction_ids and m.reaction_ids[id]
+    if key then
+      m.reaction_ids[id] = nil
+      local n = (m.reactions and m.reactions[key] or 1) - 1
+      if m.reactions then m.reactions[key] = n > 0 and n or nil; if not next(m.reactions) then m.reactions = nil end end
+      return true
+    end
+  end
+end
+
 local function add_event(r, ev, prepend)
-  if ev.state_key ~= nil then apply_state(r, ev) end
+  -- history says what was: it must not bring back old names, pictures or members
+  if ev.state_key ~= nil and not prepend then apply_state(r, ev) end
+  if ev.type == "m.room.redaction" then
+    local id = ev.redacts or (ev.content and ev.content.redacts)
+    if id and not prepend and redact(r, id) then changed("timeline", r.id) end
+    return nil
+  end
   local it = to_item(r, ev)
   if not it then return nil end
   if it.encrypted and it.kind == "encrypted" then decrypt_item(r, it) end
@@ -320,12 +356,19 @@ local function add_event(r, ev, prepend)
   -- our own message coming back from the server replaces its local echo
   if ev.unsigned and ev.unsigned.transaction_id then
     for _, x in ipairs(r.timeline) do
-      if x.txn == ev.unsigned.transaction_id then for k, v in pairs(it) do x[k] = v end x.pending = nil x.txn = nil return x end
+      if x.txn and x.txn == ev.unsigned.transaction_id then for k, v in pairs(it) do x[k] = v end x.pending = nil x.txn = nil return x end
     end
   end
   if fold(r, it) then return nil end
   if prepend then table.insert(r.timeline, 1, it) else r.timeline[#r.timeline + 1] = it end
-  if #r.timeline > MAX_TIMELINE then table.remove(r.timeline, 1) end
+  -- what waited for this message
+  local folds = it.id and r.folds and r.folds[it.id]
+  if folds then r.folds[it.id] = nil; for _, f in ipairs(folds) do fold(r, f) end end
+  -- a long chat: let the oldest go, but never what the user just scrolled back to
+  if not prepend and #r.timeline > MAX_TIMELINE and K.visible_room ~= r.id then
+    while #r.timeline > MAX_TIMELINE do table.remove(r.timeline, 1) end
+    r.trimmed = true
+  end
   if not prepend and it.ts > (r.last_ts or 0) then r.last_ts = it.ts end
   return it
 end
@@ -438,18 +481,20 @@ local function save_cache()
       local it = r.timeline[i]
       if not it.pending then
         tl[#tl + 1] = { id = it.id, sender = it.sender, ts = it.ts, type = it.type, kind = it.kind, body = it.body,
-                        content = it.content, edited = it.edited, reply_to = it.reply_to, reactions = it.reactions, raw = it.kind == "encrypted" and it.raw or nil,
+                        content = it.content, edited = it.edited, edit_ts = it.edit_ts, reply_to = it.reply_to, reactions = it.reactions, reaction_ids = it.reaction_ids, raw = it.kind == "encrypted" and it.raw or nil,
                         encrypted = it.encrypted, verified = it.verified }
       end
     end
     local members = {}
     for uid, m in pairs(r.members) do if m.membership == "join" or uid == K.me then members[uid] = m end end
+    -- the cache holds the newest 30: older ones are asked for again from the token of the last sync with a gap
     c[id] = { id = id, name = r.name, explicit_name = r.explicit_name, alias = r.alias, topic = r.topic, avatar = r.avatar,
               encrypted = r.encrypted, membership = r.membership, dm = r.dm, unread = r.unread, highlight = r.highlight,
               last_ts = r.last_ts, heroes = r.heroes, joined = r.joined, invited = r.invited, timeline = tl, members = members,
-              muted = r.muted, prev_batch = r.prev_batch, inviter = r.inviter }
+              muted = r.muted, prev_batch = r.prev_batch, trimmed = r.trimmed or #r.timeline > 31 or nil, inviter = r.inviter }
   end
   store.rooms = c
+  K.rooms_changed = nil
   store.save("rooms")
 end
 
@@ -492,9 +537,11 @@ function sync_once()
       -- it silently stopped receiving (and in the background nobody noticed).
       local okp, perr = pcall(process, data, initial)
       if not okp then gx.log("matrix: could not handle a sync answer: " .. tostring(perr)) end
+      if not api.token then return end                       -- signed out by what was in it
       store.session.next_batch = data.next_batch
       store.save("session")
-      save_cache()
+      -- most answers of a long poll say nothing about rooms: do not write them all again
+      if initial or (data.rooms and next(data.rooms)) then save_cache() end
       store.flush()
       if not K.ready then K.ready = true; changed("ready") end
       changed("sync")
@@ -523,7 +570,7 @@ local function start_watchdog()
   watchdog = ui.every(60000, function()
     if not api.token then return end
     if sync_timer then return end                              -- waiting to try again
-    if not sync_started or gx.uptime() - sync_started > 150000 then K.reconnect(tr("no answer for 150 s")) end
+    if not sync_started or gx.uptime() - sync_started > 150000 then K.reconnect("no answer for 150 s") end
   end)
 end
 
@@ -549,12 +596,19 @@ end
 local key_timer
 function K.start()
   start_watchdog()
+  if crypto.is_verified() or (store.crypto or {}).secrets_from then ui.after(8000, crypto.retry_secrets) end
   -- keys that still lack: ask again every hour (another device may be online now)
   if not key_timer then key_timer = ui.every(3600000, function() if api.token then retry_cached() end end) end
   retry_cached()
   crypto.upload_keys(nil)      -- device + fallback keys; one-time keys follow the count /sync reports
   api.call("GET", "/_matrix/client/v3/profile/" .. enc(K.me), nil, function(ok, p) if ok then K.profile = p; changed("profile") end end)
-  crypto.query({ K.me })
+  crypto.query({ K.me }, function()
+    -- we hold the account's signing key but this device was never signed (the upload failed, or
+    -- the key came while the app was closed): do it now
+    if not crypto.is_verified() and crypto.secret("m.cross_signing.self_signing") then
+      crypto.cross_sign_self(function(ok, err) if not ok then gx.log("matrix: could not sign this device: " .. tostring(err)) end end)
+    end
+  end)
   sync_once()
 end
 
@@ -651,10 +705,12 @@ function K.edit(room, item, text)
 end
 
 function K.react(room, item, key)
-  item.reactions = item.reactions or {}
-  item.reactions[key] = (item.reactions[key] or 0) + 1
-  changed("timeline", room)
-  send_event(room, "m.reaction", { ["m.relates_to"] = { rel_type = "m.annotation", event_id = item.id, key = key } }, nil)
+  local r = K.rooms[room]
+  send_event(room, "m.reaction", { ["m.relates_to"] = { rel_type = "m.annotation", event_id = item.id, key = key } }, nil, function(ok, id)
+    if not ok then ui.toast(trf("Not sent: %s", tostring(id)), 3000) return end
+    fold(r, { kind = "reaction", reaction_to = item.id, key = key, id = id })       -- /sync may have been faster: counted once
+    changed("timeline", room)
+  end)
 end
 
 function K.redact(room, item, cb)
@@ -707,8 +763,23 @@ end
 
 function K.load_older(room, cb)
   local r = K.rooms[room]
-  if not r or not r.prev_batch or r.loading_older then if cb then cb(false) end return end
+  if not r or not (r.prev_batch or r.trimmed) or r.loading_older then if cb then cb(false) end return end
   r.loading_older = true
+  if r.trimmed then
+    -- only the newest messages were kept: ask the server for the place just before the
+    -- oldest one here (until 1.2 everything in between was missing after a restart)
+    local oldest
+    for _, it in ipairs(r.timeline) do if it.id then oldest = it.id break end end
+    if not oldest then r.trimmed = nil; r.loading_older = false; K.load_older(room, cb) return end
+    api.call("GET", "/_matrix/client/v3/rooms/" .. enc(room) .. "/context/" .. enc(oldest), nil, function(ok, data)
+      r.loading_older = false
+      if not ok or not data.start then if cb then cb(false, data) end return end
+      for _, ev in ipairs(data.events_before or {}) do add_event(r, ev, true) end
+      r.trimmed, r.prev_batch = nil, data.start
+      K.load_older(room, cb)
+    end, { query = { limit = "0" } })
+    return
+  end
   api.call("GET", "/_matrix/client/v3/rooms/" .. enc(room) .. "/messages", nil, function(ok, data)
     r.loading_older = false
     if ok then
@@ -726,6 +797,7 @@ end
 function K.mark_read(room)
   local r = K.rooms[room]
   if not r then return end
+  r.notified = nil
   local last
   for i = #r.timeline, 1, -1 do if r.timeline[i].id and not r.timeline[i].pending then last = r.timeline[i].id break end end
   r.unread, r.highlight = 0, 0
@@ -826,8 +898,16 @@ local function hash(s)
   return string.format("%08x%08x", h1, h2)
 end
 
-local media_mem = {}
+-- pictures in memory: the newest 80 (a busy account has hundreds of avatars)
+local media_mem, media_order = {}, {}
 local media_wait = {}
+local function remember(key, img)
+  if media_mem[key] == nil then
+    media_order[#media_order + 1] = key
+    if #media_order > 80 then media_mem[table.remove(media_order, 1)] = nil end
+  end
+  media_mem[key] = img or false
+end
 
 local function decrypt_file(file, data)
   if not file or not file.key then return data end
@@ -846,7 +926,7 @@ function K.thumbnail(src, size, cb)
   local file = CACHE .. "/" .. hash(key) .. ".png"
   if gx.fs.stat(file) then
     local img = gx.image.load(file)
-    media_mem[key] = img or false
+    remember(key, img)
     cb(img)
     return
   end
@@ -854,7 +934,7 @@ function K.thumbnail(src, size, cb)
   media_wait[key] = { cb }
   local encrypted = type(src) == "table" and src.key
   local function done(img)
-    media_mem[key] = img or false
+    remember(key, img)
     if img then gx.fs.mkdir(CACHE); img:save(file) end
     local list = media_wait[key]
     media_wait[key] = nil
@@ -883,7 +963,7 @@ function K.thumb_now(src, size)
   local file = CACHE .. "/" .. hash(key) .. ".png"
   if gx.fs.stat(file) then
     local img = gx.image.load(file)
-    media_mem[key] = img or false
+    remember(key, img)
     return img
   end
 end
@@ -913,6 +993,11 @@ function K.download(content, cb)
   end, { raw = true, timeout = 300000 })
 end
 
-function K.flush() save_cache(); store.flush() end
+--- Write what is not written yet. Called when the app is left or stopped: nearly
+--- everything is on the card already, so this is quick.
+function K.flush()
+  if K.rooms_changed then save_cache() end
+  store.flush()
+end
 
 return K

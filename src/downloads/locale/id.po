@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -53,8 +53,8 @@ msgstr "Tunggu untuk mulai"
 msgid "Connecting…"
 msgstr "Menghubungkan…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "Mendapatkan daftar berkas dari rekan…%s"
+msgid "Getting the file list from peers…"
+msgstr "Mendapatkan daftar berkas dari rekan…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s peers"
@@ -65,11 +65,11 @@ msgstr "Memastikan data pada kartu…"
 msgid "%s of %s"
 msgstr "%s dari %s"
 
-msgid "%s peers%s"
-msgstr "%s peers%s"
+msgid "%s peers"
+msgstr "%s peer"
 
 msgid " (%s seeds)"
-msgstr " (%s seeds)"
+msgstr " (%s seed)"
 
 msgid "That did not work"
 msgstr "Itu tidak berhasil"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "Coba lagi"
 
 msgid "Resume"
-msgstr "Teruskan"
+msgstr "Lanjutkan"
 
 msgid "Pause"
 msgstr "Jeda"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "Hapus"
 
 msgid "Nothing downloading"
-msgstr "Tidak ada yang diunduh"
+msgstr "Tidak ada unduhan"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s dalam daftar"
@@ -150,6 +150,11 @@ msgid ""
 "\n"
 "Torrents here only download: nothing is uploaded or shared back."
 msgstr ""
+"Ketuk + untuk mengunduh file dari tautan, tautan magnet, atau file .torrent.\n"
+"\n"
+"Unduhan berlanjut saat Anda meninggalkan aplikasi; Anda mendapat pemberitahuan saat selesai. Buku langsung masuk ke perpustakaan.\n"
+"\n"
+"Torrent di sini hanya mengunduh: tidak ada yang diunggah atau dibagikan."
 
 msgid "The copied link"
 msgstr "Link yang disalin"
@@ -164,7 +169,7 @@ msgid "Download"
 msgstr "Unduh"
 
 msgid "A .torrent file…"
-msgstr "Berkas"
+msgstr "File .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "Dari Unduh Anda atau di mana pun pada kartu"
@@ -188,16 +193,16 @@ msgid "Saved to"
 msgstr "Simpan untuk"
 
 msgid "From"
-msgstr "Dari"
+msgstr "Asal"
 
 msgid "Pieces"
-msgstr "Berkas"
+msgstr "Bagian"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d dari %d  (%s masing-masing)"
 
 msgid "Peers"
-msgstr "Setara"
+msgstr "Peer"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
 msgstr "%d terhubung  ·  %d diketahui  ·  DHT %d nodes"
@@ -215,16 +220,16 @@ msgid "Files"
 msgstr "Berkas"
 
 msgid "Trackers"
-msgstr "Pelacak"
+msgstr "Tracker"
 
 msgid "The file list comes from the peers first…"
 msgstr "Daftar berkas berasal dari peer pertama…"
 
 msgid "  (seed)"
-msgstr "  (benih)"
+msgstr "  (seed)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  has %d%%  ·  %s menerima%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  has %d%%  ·  %s menerima"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  menunggu gilirannya"
@@ -301,9 +306,6 @@ msgstr "Koneksi torrent"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "Lebih banyak bisa lebih cepat; Wi-Fi memiliki ruang untuk sekitar 12"
 
-msgid "%s peers"
-msgstr "%s peers"
-
 msgid "Speed limit"
 msgstr "Batas kecepatan"
 
@@ -320,7 +322,7 @@ msgid "Peer exchange"
 msgstr "Peer exchange"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "Mengetahui lebih banyak tentang rekan-rekan dari yang terhubung"
+msgstr "Temukan peer lain dari yang tersambung"
 
 msgid "Clear finished downloads"
 msgstr "Hapus unduhan yang selesai"

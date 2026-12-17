@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS на Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "Помилка входу: %s"
+msgstr "Не вдалося увійти: %s"
 
 msgid "Cannot reach that server."
 msgstr "Неможливо зв'язатися з цим сервером."
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s змінив"
 
 msgid " joined"
-msgstr " приєднався"
+msgstr ": новий учасник"
 
 msgid " left"
-msgstr " ліворуч"
+msgstr ": більше не в кімнаті"
 
 msgid " was invited"
-msgstr " був запрошений"
+msgstr ": запрошення надіслано"
 
 msgid " was banned"
-msgstr " був заборонений"
+msgstr ": вхід заборонено"
 
 msgid " asked to join"
-msgstr " просив приєднатися"
+msgstr " просить впустити"
 
 msgid "%s named the room “%s”"
 msgstr "%s назвав кімнату «%s»"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "Ви"
 
 msgid "sent a picture"
-msgstr "надіслав фото"
+msgstr "надіслано зображення"
 
 msgid "sent %s"
 msgstr "надіслано %s"
@@ -110,8 +110,8 @@ msgstr "%s нових повідомлень · %s"
 msgid "%s invited you to %s"
 msgstr "%s запросив вас до %s"
 
-msgid "no answer for 150 s"
-msgstr "немає відповіді протягом 150 с"
+msgid "Not sent: %s"
+msgstr "Не надіслано: %s"
 
 msgid "The file is gone."
 msgstr "Файл зник."
@@ -140,6 +140,24 @@ msgstr "неможливо записати %s"
 msgid "could not decrypt: %s"
 msgstr "не вдалося розшифрувати: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "Цей обліковий запис ще не має захищеної резервної копії."
+
+msgid "That is not a valid recovery key."
+msgstr "Це недійсний ключ відновлення."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "Хибний ключ відновлення або кодова фраза."
+
+msgid "Unlock with your recovery key first."
+msgstr "Спершу розблокуйте ключем відновлення."
+
+msgid "No key backup on the server."
+msgstr "На сервері немає резервної копії ключів."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "Ключ не підходить до резервної копії на сервері."
+
 msgid "Matrix"
 msgstr "Матриця"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "Увійдіть у свій обліковий запис"
 
 msgid "Homeserver"
-msgstr "Домашній сервер"
+msgstr "Сервер"
 
 msgid "Login token"
 msgstr "Токен для входу"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "Ім'я користувача"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "@ім'я:matrix.org або ім'я"
 
 msgid "Password"
 msgstr "Пароль"
@@ -210,7 +228,7 @@ msgid "EsTc …"
 msgstr "EsTc…"
 
 msgid "Unlock"
-msgstr "Відблокувати"
+msgstr "Розблокувати"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "Ключ відновлення, який ви зберегли при налаштуванні безпечного резервного копіювання (48 літер і цифр у групах по 4), або пароль безпеки."
@@ -258,7 +276,7 @@ msgid "Not now"
 msgstr "Не зараз"
 
 msgid "Declined"
-msgstr "Відмовлено"
+msgstr "Відхилено"
 
 msgid "Verify"
 msgstr "Перевірити"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "Числа: %s"
 
 msgid "They don't match"
-msgstr "Вони не збігаються"
+msgstr "Не збігаються"
 
 msgid "They match"
-msgstr "Вони збігаються"
+msgstr "Збігаються"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "Очікування на підтвердження з іншого пристрою…"
@@ -284,8 +302,11 @@ msgstr "Очікування на підтвердження з іншого п�
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "Перевірено. Цей пристрій тепер може читати ваші зашифровані повідомлення і має довіру інших ваших пристроїв."
 
-msgid "Verification stopped%s"
-msgstr "Перевірка зупинена%s"
+msgid "Verification stopped: %s"
+msgstr "Перевірку зупинено: %s"
+
+msgid "Verification stopped."
+msgstr "Перевірку зупинено."
 
 msgid "Close"
 msgstr "Закрити"
@@ -324,13 +345,13 @@ msgid "Chats"
 msgstr "Чати"
 
 msgid "New chat with…"
-msgstr "Новий чат з…"
+msgstr "Новий чат із…"
 
 msgid "Start a chat with"
 msgstr "Почати розмову з"
 
 msgid "A Matrix ID looks like @name:server"
-msgstr ""
+msgstr "ID у Matrix має вигляд @name:server"
 
 msgid "Creating the chat…"
 msgstr "Створення чату…"
@@ -345,10 +366,10 @@ msgid "Room address"
 msgstr "Адреса кімнати"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "Приєднайтесь"
+msgstr "Приєднатися"
 
 msgid "Joining…"
 msgstr "Приєднання…"
@@ -357,13 +378,13 @@ msgid "From %s"
 msgstr "Від %s"
 
 msgid "muted"
-msgstr "вимкнено"
+msgstr "без звуку"
 
 msgid "%s invited you."
 msgstr "Вас запросив %s."
 
 msgid "Decline"
-msgstr "Відмовляють"
+msgstr "Відхилити"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "Ще немає чатів. Натисніть +."
@@ -377,8 +398,11 @@ msgstr "Цей чат недоступний"
 msgid "Encrypted · "
 msgstr "Зашифровано · "
 
-msgid "%s members"
-msgstr "%s членів"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s учасник"
+msgstr[1] "%s учасники"
+msgstr[2] "%s учасників"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "Перетягніть вправо або натисніть тут для старих повідомлень"
@@ -396,10 +420,10 @@ msgid "Loading the picture…"
 msgstr "Завантаження зображення…"
 
 msgid "file"
-msgstr "file"
+msgstr "файл"
 
-msgid "%stap to download"
-msgstr "%stap для завантаження"
+msgid "Tap to download"
+msgstr "Торкніться, щоб завантажити"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "Не надіслано: %s (притримуйте)"
@@ -450,13 +474,13 @@ msgid "Send"
 msgstr "Відіслати"
 
 msgid "Send again"
-msgstr "Надіслати ще раз"
+msgstr "Надіслати знову"
 
 msgid "Reply"
 msgstr "Відповідь"
 
 msgid "React…"
-msgstr "Реагувати…"
+msgstr "Реакція…"
 
 msgid "React"
 msgstr "Реакція"
@@ -542,11 +566,14 @@ msgstr "Повідомлення: вимкнено"
 msgid "Notifications: on"
 msgstr "Повідомлення: вкл"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "Натисніть, щоб перетворити їх на %s для цього чату"
+msgid "Tap to turn them on for this chat"
+msgstr "Торкніться, щоб увімкнути їх для цього чату"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "Торкніться, щоб вимкнути їх для цього чату"
+
+msgid "Members (%s)"
+msgstr "Учасники (%s)"
 
 msgid "Leave this chat"
 msgstr "Покиньте цей чат"
@@ -558,7 +585,7 @@ msgid "You stop receiving its messages."
 msgstr "Ви перестаєте отримувати його повідомлення."
 
 msgid "Leave"
-msgstr "Йди"
+msgstr "Залишити"
 
 msgid "Chat"
 msgstr "Чат"
@@ -610,6 +637,9 @@ msgstr "Інші бачать, коли ви читаєте їхні повід�
 
 msgid "This device: %s"
 msgstr "Це пристрій: %s"
+
+msgid "verified"
+msgstr "перевірено"
 
 msgid "not verified"
 msgstr "не перевірено"
@@ -710,11 +740,20 @@ msgstr "Змінилося зображення профілю"
 msgid "Sending %s…"
 msgstr "Надіслання %s…"
 
-msgid "Not sent: %s"
-msgstr "Не надіслано: %s"
+msgid "You have no other device signed in to this account."
+msgstr "Інших пристроїв із цим обліковим записом немає."
 
-msgid "Wi-Fi connected"
-msgstr "Wi-Fi з'єднано"
+msgid "The key list did not match"
+msgstr "Список ключів не збігся"
 
-msgid "woke up"
-msgstr "прокинувся"
+msgid "A key did not match"
+msgstr "Ключ не збігся"
+
+msgid "The emoji did not match"
+msgstr "Емодзі не збіглися"
+
+msgid "Only emoji verification is supported"
+msgstr "Підтримується лише перевірка за емодзі"
+
+msgid "The other device's key did not match its commitment"
+msgstr "Ключ іншого пристрою не збігся із заявленим"

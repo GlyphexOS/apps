@@ -14,8 +14,8 @@ msgstr "Bu okuyucuyla eşleşmek istiyor"
 msgid "Waiting: accept the request on the computer"
 msgstr "Bekleniyor: bilgisayarda talebi kabul et"
 
-msgid "Paired · connected%s"
-msgstr "Çiftleştirildi · bağlandı%s"
+msgid "Paired · connected"
+msgstr "Çiftleştirildi · bağlandı"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Çiftleştirildi · şimdi ulaşılmaz (aynı Wi-Fi? KDE Connect çalıştırılır mı?"
@@ -41,14 +41,14 @@ msgstr "bilinmeyen hata"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi kapalı veya bağlanmamış: bilgisayarlar okuyucuyu yalnızca Wi-Fi üzerinden bulabiliyor."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "KDE Connect%2$s'de “%1$s” olarak görüntülenir"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "KDE Connect'te “%s” olarak görünüyor"
 
 msgid "Rename"
 msgstr "Yeniden adlandır"
 
 msgid "Search again"
-msgstr "Tekrar arayın"
+msgstr "Yeniden ara"
 
 msgid "Clipboard…"
 msgstr "Klipboard…"
@@ -66,10 +66,10 @@ msgstr ""
 "Bilgisayarınıza KDE Connect'i (Linux: kdeconnect paketi; Windows ve macOS: kdeconnect.kde.org; GNOME: GSConnect uzantısı) kurup okuyucuyla aynı Wi-Fi'de tutun. Okuyucu, cihaz listesinde “%s” olarak görüntülenir: oradan veya buradan eşleşin."
 
 msgid "Accept"
-msgstr "Kabul ettim"
+msgstr "Kabul et"
 
 msgid "Decline"
-msgstr "Reddedildi"
+msgstr "Reddet"
 
 msgid "Send file"
 msgstr "Dosya gönder"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Daha fazla"
 
 msgid "Pair"
-msgstr "Bir çift"
+msgstr "Eşleştir"
 
 msgid "Files"
 msgstr "Dosyalar"
@@ -87,7 +87,7 @@ msgid "from %s"
 msgstr "%s'den"
 
 msgid "to %s"
-msgstr "%s'e gönderildi"
+msgstr "hedef: %s"
 
 msgid "failed: %s"
 msgstr "başarısız: %s"
@@ -114,25 +114,25 @@ msgid "What you copied last on the reader"
 msgstr "Okuyucuda en son neyi kopyaladığınızı gösterir"
 
 msgid "Sent"
-msgstr "Gönder"
+msgstr "Gönderildi"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Sinyal gönder"
 
 msgid "A notification on the computer"
 msgstr "Bilgisayarda bir bildirim"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Sinyal gönderildi"
 
 msgid "Unpair"
-msgstr "Çiftleşmeyi sona erdir"
+msgstr "Eşleştirmeyi kaldır"
 
 msgid "Forget this computer"
 msgstr "Bu bilgisayarı unut"
 
 msgid "Unpair %s?"
-msgstr "%s'yi çiftleştir?"
+msgstr "%s ile eşleştirme kaldırılsın mı?"
 
 msgid "It can no longer send anything until you pair again."
 msgstr "Tekrar eşleştirene kadar artık hiçbir şey gönderemez."
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Kopyalandı"
 
 msgid "Paired"
-msgstr "Çiftleşmiş"
+msgstr "Eşleşti"
 
 msgid "Accept the request on the computer"
 msgstr "Bilgisayarda talebi kabul edin"

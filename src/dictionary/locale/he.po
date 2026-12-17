@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "כמו כן:"
 
 msgid "Did you mean?"
-msgstr "התכוונת?"
+msgstr "האם התכוונת?"
 
 msgid "Starts like it"
-msgstr "זה מתחיל ככה"
+msgstr "מתחיל אותו דבר"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” אינו נמצא ב-%s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "כל מילון: אף אחד לא פעיל."
 
 msgid "your dictionaries"
-msgstr "מילונים"
+msgstr "המילונים שלך"
 
 msgid "Added to favourites"
 msgstr "הוסף לבחירות"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "איפוס התקדמות כרטיס הפלאש"
 
 msgid "Card reset"
-msgstr "הכרטיס נעשה לאפס"
+msgstr "הכרטיסייה אופסה"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” הוא צורה של “%s”"
@@ -51,16 +51,16 @@ msgid "recent"
 msgstr "לאחרונה"
 
 msgid "did you mean?"
-msgstr "התכוונת?"
+msgstr "האם התכוונת?"
 
 msgid "No matches"
-msgstr "אין גפרורים"
+msgstr "אין תוצאות"
 
 msgid "Look up"
 msgstr "חיפוש במילון"
 
 msgid "box %s"
-msgstr "קופסה %s"
+msgstr "תיבה %s"
 
 msgid "Remove from favourites"
 msgstr "הסר מתוך האהובים"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "ב %s"
 
 msgid "Recent searches"
-msgstr "מחקרים שנערכו לאחרונה"
+msgstr "חיפושים אחרונים"
 
 msgid "Favourites"
 msgstr "מועדפים"
@@ -101,11 +101,11 @@ msgstr "רשימת המילים שהתבוננת בהן בזמן הקריאה נ
 msgid "Flashcards"
 msgstr "קלפי פלאש"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "הקלפים שלך הם המילים האהובות עליך%s. כדי להוסיף מילה, הקש על כוכב על ההגדרה שלה."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "הכרטיסיות שלך הן המילים המועדפות והמילים שחיפשת בזמן הקריאה. סמנו כוכב ליד מילה בהגדרה שלה כדי להוסיף אותה."
 
-msgid " and the words you looked up while reading"
-msgstr " והמילים שחיפשת בזמן הקריאה"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "הכרטיסיות שלך הן המילים המועדפות. סמנו כוכב ליד מילה בהגדרה שלה כדי להוסיף אותה."
 
 msgid "OK"
 msgstr "בסדר"
@@ -113,23 +113,19 @@ msgstr "בסדר"
 msgid "All done"
 msgstr "הכל נגמר"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "אין כרטיסייה לחזרה היום (%s בחפיסה)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"הבאים בתור חוזרים ב%s יום%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "הבאות יחזרו בעוד יום %s."
+msgstr[1] "הבאות יחזרו בעוד %s ימים."
 
 msgid "Review all anyway"
-msgstr "תבדוק את הכל בכל מקרה"
+msgstr "לחזור על הכול בכל זאת"
 
 msgid "Done for today"
-msgstr "סיימנו היום"
+msgstr "סיימת להיום"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d זכור, %d להתאמן שוב"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  כולל"
 
 msgid "Move up"
-msgstr "קדימה"
+msgstr "העברה למעלה"
 
 msgid "About this dictionary"
 msgstr "על מילון זה"
@@ -227,10 +223,12 @@ msgstr ""
 "לוחצים על מילון כדי להפעיל או לכבות אותו; מחזיקים את העכבר עליו כדי להזיז אותו למעלה (התוצאות מופיעות בסדר זה). לטרן משתמשת באותם מילונים."
 
 msgid "Rescan"
-msgstr "רסקן"
+msgstr "סריקה מחדש"
 
-msgid "%s dictionar%s found"
-msgstr "%s מילון%s נמצא"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "נמצא מילון %s"
+msgstr[1] "נמצאו %s מילונים"
 
 msgid "Small"
 msgstr "קטן"
@@ -248,10 +246,10 @@ msgid "Word of the day"
 msgstr "מילה של היום"
 
 msgid "On the first screen"
-msgstr "על המסך הראשון"
+msgstr "במסך הראשון"
 
 msgid "Remember searches"
-msgstr "זכור חיפושים"
+msgstr "לזכור חיפושים"
 
 msgid "Keep a list of the words you look up"
 msgstr "שמור רשימה של המילים שאתה מחפש, ותשמור עליה לעצמך"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "איפוס"
 
 msgid "Flashcards reset"
-msgstr "קלפי הפלאש נשלחו מחדש"
+msgstr "הכרטיסיות אופסו"
 
 msgid "Settings"
 msgstr "הגדרות"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s לסקירה היום"
 
 msgid "Nothing to review"
-msgstr "אין מה לבחון"
+msgstr "אין על מה לחזור"
 
 msgid "Browse A–Z"
 msgstr "חיפוש A–Z"

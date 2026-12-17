@@ -57,7 +57,7 @@ msgid "Finished"
 msgstr "Dočteno"
 
 msgid "On hiatus"
-msgstr "Je tu přestávka"
+msgstr "Pozastaveno"
 
 msgid "Cancelled"
 msgstr "Zrušeno"
@@ -108,19 +108,19 @@ msgid "Off"
 msgstr "Vypnuto"
 
 msgid "Stop following"
-msgstr "Přestaňte mě následovat"
+msgstr "Přestat sledovat"
 
 msgid "Followed: you are told about new chapters."
 msgstr "Následuje: jste informováni o nových kapitolách."
 
 msgid "Order"
-msgstr "Pořádek"
+msgstr "Pořadí"
 
 msgid "Read"
 msgstr "Číst"
 
 msgid "Download again"
-msgstr "Stáhněte si znovu"
+msgstr "Stáhnout znovu"
 
 msgid "Delete the file"
 msgstr "Odstraňte soubor"
@@ -129,7 +129,7 @@ msgid "Already in the queue"
 msgstr "Už ve frontě"
 
 msgid "Following"
-msgstr "Následující"
+msgstr "Sledované"
 
 msgid "Follow"
 msgstr "Sledovat"
@@ -162,13 +162,16 @@ msgid "It is found out again the next time."
 msgstr "Zjistí se to znovu příště, když se vrátí domů."
 
 msgid "Several languages"
-msgstr "Několik jazyků"
+msgstr "Více jazyků"
 
 msgid "Languages on MangaDex"
 msgstr "Jazyky na MangaDex"
 
+msgid "Add a source first (Browse)."
+msgstr "Nejdřív přidejte zdroj (Procházet)."
+
 msgid "Searching…"
-msgstr "Hledání…"
+msgstr "Hledá se…"
 
 msgid "Search all sources"
 msgstr "Prohledat všechny zdroje"
@@ -203,6 +206,34 @@ msgstr "Adresa repozitáře"
 msgid "Add"
 msgstr "Přidat"
 
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Copy the address"
+msgstr "Zkopírujte adresu"
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Open in Browser"
+msgstr "Otevřít v prohlížeči"
+
+msgid "Where to find repositories"
+msgstr "Kde najít repozitáře"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Tato aplikace je bez zdrojů. Komunita vede seznam repozitářů rozšíření na adrese:\n"
+"\n"
+"%s\n"
+"\n"
+"Zkopírujte tam adresu repozitáře a přidejte ji sem. GlyphexOS s těmito stránkami nemá nic společného a nekontroluje je."
+
 msgid "Switch this source off"
 msgstr "Vypněte tento zdroj"
 
@@ -224,26 +255,32 @@ msgstr "Přidat repozitář rozšíření…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "Adresa, kterou používáte v Mihon nebo v jedné z jeho vedlejších sítí"
 
+msgid "A list kept by the community"
+msgstr "Seznam vedený komunitou"
+
 msgid "How sources work"
 msgstr "Jak fungují zdroje"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Tato aplikace je bez zdrojů. Stránky přicházejí z <b>repozitářů rozšíření</b>, stejných adres, jaké používá Mihon a jeho odnože: přidejte sem jeden a zapněte stránky, které chcete.</p><p>Samotná rozšíření jsou programy pro Android a na této čtečce neběží. Většina ale pokrývá stovky stránek postavených na několika stejných systémech a těm tato aplikace rozumí. Některé stránky nepůjdou: ty, které pustí jen plnohodnotné prohlížeče, a ty, které své stránky záměrně skrývají.</p><p>Zdroj můžete napsat i sami v jazyce Lua a dát ho do složky <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS nemá nic společného s žádnou stránkou ani repozitářem. Stahujte jen to, co smíte, a podpořte autory: kupte si, co máte rádi.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Podržením jedné z nich ji vypnete"
+
+msgid "None yet: add an extension repository"
+msgstr "Zatím žádné: přidejte repozitář rozšíření"
 
 msgid "Stopped: %s"
 msgstr "Zastaveno: %s"
 
 msgid "making the comic"
-msgstr "dělání komiksu"
+msgstr "vytváří se komiks"
 
 msgid "page %d of %d"
 msgstr "strana %d z %d"
 
 msgid "waiting"
-msgstr "čekání"
+msgstr "čeká"
 
 msgid "Try again"
 msgstr "Zkusit znovu"
@@ -267,7 +304,7 @@ msgid "Nothing is being downloaded."
 msgstr "Nic se nestahuje."
 
 msgid "Go on"
-msgstr "Jdi"
+msgstr "Pokračovat"
 
 msgid "Pause"
 msgstr "Pozastavit"
@@ -282,7 +319,7 @@ msgid "Empty the queue?"
 msgstr "Vyprázdnit frontu?"
 
 msgid "Empty"
-msgstr "Prázdný"
+msgstr "Prázdné"
 
 msgid "Best on this reader"
 msgstr "Nejlepší na této čtečce"
@@ -306,7 +343,7 @@ msgid "Two pages, the right one first for manga"
 msgstr "Dvě stránky, ta pravá první pro mangy, druhá pro komiksy"
 
 msgid "Turn"
-msgstr "Otočte se"
+msgstr "Otočit"
 
 msgid "One page, the reader held sideways"
 msgstr "Jedna stránka, čtenář držel stranou"
@@ -337,9 +374,6 @@ msgstr "Nikdy nezvětšujte"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "Malé stránky zůstávají malé, velké se vždy zmenšují"
-
-msgid "Leave"
-msgstr "Odejděte"
 
 msgid "Close wide gaps between rows"
 msgstr "Uzavřete široké mezery mezi řadami"
@@ -390,7 +424,7 @@ msgid "Also over dirty scans"
 msgstr "Také přes špinavé skenování"
 
 msgid "Double pages"
-msgstr "Dvojstránky"
+msgstr "Dvoustrany"
 
 msgid "Reading direction"
 msgstr "Směr čtení"
@@ -399,7 +433,7 @@ msgid "Size"
 msgstr "Velikost"
 
 msgid "Gaps between panels"
-msgstr "Mezery mezi panely"
+msgstr "Mezery mezi okénky"
 
 msgid "Cut long strips into screens"
 msgstr "Dlouhé proužky nakrájíme na síta"
@@ -411,7 +445,7 @@ msgid "Gamma"
 msgstr "Gamma"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 ponechá odstíny šedé; více je tmavší"
 
 msgid "Deepen black and white"
 msgstr "Prohloubení černé a bílé"
@@ -420,7 +454,7 @@ msgid "Pale scans get real blacks"
 msgstr "Bledé skeny dostanou skutečnou černou"
 
 msgid "Smooth screentones"
-msgstr "Hladké screentones"
+msgstr "Vyhladit rastry"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Proti zvlněným vzorům v tečkovaných oblastech; trochu měkčí"
@@ -429,7 +463,7 @@ msgid "Sharpen"
 msgstr "Zaostřit"
 
 msgid "Borders"
-msgstr "Hranice"
+msgstr "Okraje"
 
 msgid "To fill the screen around the page"
 msgstr "Chcete-li vyplnit obrazovku kolem stránky"
@@ -510,19 +544,19 @@ msgid "Look for new chapters"
 msgstr "Hledejte nové kapitoly"
 
 msgid "Delete chapters you have finished"
-msgstr "Odstraňte kapitoly"
+msgstr "Mazat dočtené kapitoly"
 
 msgid "Only files this app made"
 msgstr "Pouze soubory vytvořené touto aplikací"
+
+msgid "Show adult sources and manga"
+msgstr "Zobrazit zdroje pro dospělé a manga"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Menší obrázky z MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Rychlejší a dostatečně dobré pro tuto obrazovku"
-
-msgid "Show adult sources and manga"
-msgstr "Zobrazit zdroje pro dospělé a manga"
 
 msgid "Settings"
 msgstr "Nastavení"
@@ -547,6 +581,9 @@ msgstr "Žádné nové kapitoly"
 
 msgid "Its source is switched off."
 msgstr "Jeho zdroj je vypnutý."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Tato aplikace je bez zdrojů. Klepněte na Procházet, přidejte repozitář rozšíření, jaké používá Mihon, a vyberte stránky, které chcete."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Manga se najde v sekci Procházet nebo pomocí vyhledávání, poté si stáhněte kapitoly nebo ji sledujte. Zde se zobrazí série, které sledujete, spolu s počtem nových kapitol."
@@ -573,7 +610,7 @@ msgid "Chapter %s"
 msgstr "Kapitola %s"
 
 msgid "One-shot"
-msgstr "Jeden výstřel"
+msgstr "Jednorázový příběh"
 
 msgid "this chapter is encrypted by the site"
 msgstr "tato kapitola je šifrována webem"

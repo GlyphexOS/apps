@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 msgid "One moment"
-msgstr "等一下"
+msgstr "请稍候"
 
 msgid "Page or file %d of %d"
 msgstr "页面或文件%d,共%d个"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s 现在是灰色的 ( %s )。"
 
 msgid "file is"
-msgstr "文件是"
+msgstr "个文件"
 
 msgid "files are"
-msgstr "文件是"
+msgstr "个文件"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s 变成了 %s: 减少 %s %%。"
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s 已经灰色。"
 
 msgid "file was"
-msgstr "文件是"
+msgstr "个文件"
 
 msgid "files were"
-msgstr "文件被"
+msgstr "个文件"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s 保持原样(无法写入的格式或损坏 )。"
 
 msgid "picture was"
-msgstr "图片是"
+msgstr "张图片"
 
 msgid "pictures were"
-msgstr "图片是"
+msgstr "张图片"
 
 msgid "Stopped: the rest was not changed."
 msgstr "停止:其余部分没有改变。"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "图书馆中尚无EPUB、CBZ或CBR文件。 (PDF和MOBI图书不能更改"
 
 msgid "Nothing matches."
-msgstr "没有匹配的结果。"
+msgstr "没有匹配项。"
 
 msgid "High"
 msgstr "高"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "让它的图片变成灰色？"
 
 msgid "Grey already"
-msgstr "已经是灰色了"
+msgstr "已是灰度"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s 没有颜色。 没事可做."

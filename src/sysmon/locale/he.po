@@ -14,14 +14,14 @@ msgstr "על סוללה"
 msgid "Battery"
 msgstr "סוללה"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · בריאות %d%%"
 
 msgid "Power draw"
-msgstr "זרימה של כוח"
+msgstr "צריכת חשמל"
 
 msgid "%s mW"
 msgstr "%s מיליוואט"
@@ -33,13 +33,13 @@ msgid "%s left"
 msgstr "נותרו %s"
 
 msgid "time left: learning"
-msgstr "זמן שנשאר: למידה"
+msgstr "זמן שנותר: בחישוב"
 
 msgid "%d interrupts/s"
 msgstr "%d הפרעות/שנייה"
 
 msgid "Memory free"
-msgstr "זיכרון חופשי"
+msgstr "זיכרון פנוי"
 
 msgid "%d MB"
 msgstr "%d מגה-בייט"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "גודל של %d MB · התוכנה הזו %d KB"
 
 msgid "Storage free"
-msgstr "אחסון חינם"
+msgstr "שטח פנוי"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "רודף אחרי"
+msgstr "פועל כבר"
 
 msgid "Wi-Fi"
 msgstr "חיבור אלחוטי לאינטרנט"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "מערכת הניטור"
 
 msgid "Busiest tasks"
-msgstr "המשימות העמוסות ביותר"
+msgstr "המשימות הפעילות ביותר"
 
 msgid "Hardware"
 msgstr "חומרה"

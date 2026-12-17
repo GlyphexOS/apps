@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "चेकमेट: कंप्यूटर जीतता है"
 
 msgid "Draw: stalemate"
-msgstr "ड्रॉ: स्थगित"
+msgstr "बराबरी: पात"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "ड्रॉ: बिना किसी कैच या पैंथर चाल के 50 चाल"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "सोच रहा है…"
 
 msgid "%s to move%s"
-msgstr "%s को%s पर चलना है"
+msgstr "बारी: %s%s"
 
 msgid " · check!"
-msgstr " · जाँच!"
+msgstr " · शह!"
 
-msgid "Your move%s"
-msgstr "आपकी चाल%s"
+msgid "Your move"
+msgstr "आपकी चाल"
 
 msgid " · you are in check!"
 msgstr " · आप चेक में हैं!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "अभी तक कोई चाल नहीं चली है"
 
 msgid "Queen"
-msgstr "रानी"
+msgstr "वज़ीर"
 
 msgid "Rook"
-msgstr "रॉक"
+msgstr "हाथी"
 
 msgid "Bishop"
-msgstr "बिशप"
+msgstr "ऊँट"
 
 msgid "Knight"
-msgstr "नाईट"
+msgstr "घोड़ा"
 
 msgid "Promote to"
-msgstr "पर प्रमोट करें"
+msgstr "पदोन्नति"
 
 msgid "Game over"
 msgstr "खेल खत्म"
@@ -102,7 +102,7 @@ msgid "moves ahead it may look"
 msgstr "आगे बढ़ता है यह लग सकता है"
 
 msgid "%s plies"
-msgstr "%s परतें"
+msgstr "%s आधी चालें"
 
 msgid "Thinking time"
 msgstr "सोचने का समय"
@@ -126,37 +126,37 @@ msgid "chance of a random move"
 msgstr "यादृच्छिक चाल की संभावना"
 
 msgid "Draws"
-msgstr "ड्रॉ"
+msgstr "बराबरी"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "0से नीचे यह ड्रॉ करने के लिए खुश है,0से ऊपर यह खेलता है"
 
 msgid "avoids (%s)"
-msgstr "(%s) से बचता है"
+msgstr "बचता है (%s)"
 
 msgid "accepts (%s)"
 msgstr "स्वीकार करता है (%s)"
 
 msgid "Piece activity"
-msgstr "टुकड़ा गतिविधि"
+msgstr "मोहरों की सक्रियता"
 
 msgid "how much it values active pieces"
 msgstr "कितना यह सक्रिय टुकड़े की कीमत है"
 
 msgid "King safety"
-msgstr "किंग सेफ्टी"
+msgstr "राजा की सुरक्षा"
 
 msgid "how much it shelters its king"
 msgstr "कितना वह अपने राजा को छिपाता है"
 
 msgid "Pawn structure"
-msgstr "पैवन संरचना"
+msgstr "प्यादों की संरचना"
 
 msgid "passed, isolated pawns"
-msgstr "पास, अलग-अलग पैड"
+msgstr "मुक्त और अकेले प्यादे"
 
 msgid "Positional weight"
-msgstr "स्थितिगत वजन"
+msgstr "स्थिति का महत्व"
 
 msgid "position against material"
 msgstr "सामग्री के खिलाफ स्थिति"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "रीसेट करें"
 
 msgid "Opening book"
-msgstr "पुस्तक खोलना"
+msgstr "ओपनिंग बुक"
 
 msgid "known first moves, for variety"
 msgstr "ज्ञात पहली चाल, विविधता के लिए"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "संकेत"
 
 msgid "Flip"
-msgstr "पलट"
+msgstr "पलटें"
 
 msgid "More"
 msgstr "और"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · दो खिलाड़ी"
 
 msgid "Resign"
-msgstr "इस्तीफा दे दो"
+msgstr "हार मानें"
 
 msgid "You resigned"
-msgstr "आपने इस्तीफा दे दिया"
+msgstr "आपने हार मान ली"
 
 msgid "Hide coordinates"
 msgstr "निर्देशांक छुपाएँ"

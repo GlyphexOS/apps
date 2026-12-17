@@ -30,8 +30,8 @@ msgstr "در کتابخانه"
 
 msgid "%d chapter"
 msgid_plural "%d chapters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فصل"
+msgstr[1] "%d فصل"
 
 msgid "Choose chapters"
 msgstr "فصل‌ها را انتخاب کنيد"
@@ -43,19 +43,19 @@ msgid "From chapter – to chapter"
 msgstr "از فصل به فصل"
 
 msgid "For example 1-20"
-msgstr "برای مثال ۱-۲۰"
+msgstr "برای نمونه 1-20"
 
 msgid "No such chapters"
 msgstr "چنین فصلی وجود ندارد"
 
 msgid "Still coming out"
-msgstr "هنوز دارم میام بیرون"
+msgstr "هنوز منتشر می‌شود"
 
 msgid "Finished"
 msgstr "تمام‌شده"
 
 msgid "On hiatus"
-msgstr "يه وقفه اي هست"
+msgstr "در وقفه"
 
 msgid "Cancelled"
 msgstr "لغو شد"
@@ -74,8 +74,8 @@ msgstr "بعدی (%s)"
 
 msgid "The next %d"
 msgid_plural "The next %d"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فصل بعدی"
+msgstr[1] "%d فصل بعدی"
 
 msgid "Everything not here yet (%d)"
 msgstr "هیچ چیز هنوز اینجا نیست (%d)"
@@ -105,19 +105,19 @@ msgid "Off"
 msgstr "خاموش"
 
 msgid "Stop following"
-msgstr "دنبال کردن رو متوقف کن"
+msgstr "دنبال نکردن"
 
 msgid "Followed: you are told about new chapters."
 msgstr "دنبال شده: به شما در مورد فصل‌های جدید گفته می‌شود."
 
 msgid "Order"
-msgstr "نظم"
+msgstr "ترتیب"
 
 msgid "Read"
 msgstr "خواندن"
 
 msgid "Download again"
-msgstr "دوباره دانلود کنيد"
+msgstr "بارگیری دوباره"
 
 msgid "Delete the file"
 msgstr "حذف پرونده"
@@ -126,7 +126,7 @@ msgid "Already in the queue"
 msgstr "از قبل تو صف هستم"
 
 msgid "Following"
-msgstr "دنبال کردن"
+msgstr "دنبال‌شده"
 
 msgid "Follow"
 msgstr "دنبال کردن"
@@ -159,10 +159,13 @@ msgid "It is found out again the next time."
 msgstr "بار دیگر این موضوع کشف می‌شود."
 
 msgid "Several languages"
-msgstr "به چند زبان"
+msgstr "چند زبان"
 
 msgid "Languages on MangaDex"
 msgstr "زبان‌ها در MangaDex"
+
+msgid "Add a source first (Browse)."
+msgstr "اول یک منبع اضافه کنید (مرور)."
 
 msgid "Searching…"
 msgstr "در حال جستجو…"
@@ -200,6 +203,34 @@ msgstr "آدرس مخزن"
 msgid "Add"
 msgstr "افزودن"
 
+msgid "Close"
+msgstr "بستن"
+
+msgid "Copy the address"
+msgstr "آدرس رو رونوشت کن"
+
+msgid "Copied"
+msgstr "کپی شد"
+
+msgid "Open in Browser"
+msgstr "باز کردن در مرورگر"
+
+msgid "Where to find repositories"
+msgstr "مخزن‌ها را کجا پیدا کنم"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"این برنامه بدون منبع است. جامعهٔ کاربران فهرستی از مخزن‌های افزونه در اینجا دارد:\n"
+"\n"
+"%s\n"
+"\n"
+"نشانی یک مخزن را از آنجا کپی کنید و اینجا بیفزایید. GlyphexOS هیچ ارتباطی با این سایت‌ها ندارد و آن‌ها را بررسی نمی‌کند."
+
 msgid "Switch this source off"
 msgstr "این منبع را خاموش کنید"
 
@@ -208,8 +239,8 @@ msgstr "منابع %s…"
 
 msgid "%d source"
 msgid_plural "%d sources"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d منبع"
+msgstr[1] "%d منبع"
 
 msgid "Remove this repository"
 msgstr "حذف این مخزن"
@@ -220,29 +251,35 @@ msgstr "اضافه کردن یک مخزن افزونه…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "آدرسی که در میهون یا یکی از شاخه‌های آن استفاده می‌کنید"
 
+msgid "A list kept by the community"
+msgstr "فهرستی که جامعهٔ کاربران نگه می‌دارد"
+
 msgid "How sources work"
 msgstr "چگونه منابع کار می‌کنند"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>این برنامه بدون منبع است. سایت‌ها از <b>مخزن‌های افزونه</b> می‌آیند، همان نشانی‌هایی که Mihon و شاخه‌هایش به کار می‌برند: یکی را اینجا بیفزایید و سایت‌های دلخواه را روشن کنید.</p><p>خود افزونه‌ها برنامهٔ اندروید هستند و روی این دستگاه اجرا نمی‌شوند. اما بیشترشان صدها سایت را پوشش می‌دهند که با همان چند سامانه ساخته شده‌اند و این برنامه آن‌ها را می‌فهمد. بعضی سایت‌ها کار نمی‌کنند: آن‌هایی که فقط مرورگر کامل را راه می‌دهند و آن‌هایی که عمداً صفحه‌هایشان را پنهان می‌کنند.</p><p>می‌توانید خودتان منبعی به زبان Lua بنویسید و در پوشهٔ <i>.local/share/org.glyphex.mangadl/sources</i> بگذارید.</p><p>GlyphexOS با هیچ سایت یا مخزنی ارتباط ندارد. فقط چیزی را بارگیری کنید که اجازه دارید و از پدیدآورندگان حمایت کنید: آنچه را دوست دارید بخرید.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "برای خاموش کردن آن، یکی از آنها را نگه دارید"
 
+msgid "None yet: add an extension repository"
+msgstr "هنوز هیچ: یک مخزن افزونه اضافه کنید"
+
 msgid "Stopped: %s"
-msgstr "متوقف شده: %s"
+msgstr "متوقف شد: %s"
 
 msgid "making the comic"
 msgstr "ساخت کمیک"
 
 msgid "page %d of %d"
-msgstr ""
+msgstr "صفحهٔ %d از %d"
 
 msgid "waiting"
-msgstr "صبر کن"
+msgstr "در انتظار"
 
 msgid "Try again"
-msgstr "دوباره امتحان کنید"
+msgstr "تلاش دوباره"
 
 msgid "Do this one next"
 msgstr "بعدش اینو انجام بده"
@@ -255,14 +292,14 @@ msgstr "دانلودها"
 
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d پرونده"
+msgstr[1] "%d پرونده"
 
 msgid "Nothing is being downloaded."
 msgstr "هیچ چیز در حال دانلود نیست."
 
 msgid "Go on"
-msgstr "ادامه بده"
+msgstr "ادامه"
 
 msgid "Pause"
 msgstr "مکث"
@@ -277,7 +314,7 @@ msgid "Empty the queue?"
 msgstr "صف خالی شود؟"
 
 msgid "Empty"
-msgstr "خالي"
+msgstr "خالی"
 
 msgid "Best on this reader"
 msgstr "بهترین خواننده برای این دستگاه"
@@ -286,7 +323,7 @@ msgid "Fixed layout, for other readers and apps too"
 msgstr "طرح بندی ثابت، برای دیگر خوانندگان و برنامه ها نیز"
 
 msgid "Nothing"
-msgstr "هيچي"
+msgstr "هیچ‌چیز"
 
 msgid "Margins"
 msgstr "حاشیه‌ها"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "حاشیه ها و شماره های صفحه"
 
 msgid "Split"
-msgstr "جدا"
+msgstr "دو نیم کردن"
 
 msgid "Two pages, the right one first for manga"
 msgstr "دو صفحه، اول سمت راست برای مانگا"
 
 msgid "Turn"
-msgstr "بچرخ"
+msgstr "چرخاندن"
 
 msgid "One page, the reader held sideways"
 msgstr "یک صفحه، خواننده به طرف چپ نگاه می‌کرد"
@@ -331,10 +368,7 @@ msgid "Never enlarge"
 msgstr "هرگز بزرگ نکنید"
 
 msgid "Small pages stay small; large ones are always shrunk"
-msgstr ""
-
-msgid "Leave"
-msgstr "برو"
+msgstr "صفحه‌های کوچک کوچک می‌مانند؛ صفحه‌های بزرگ همیشه کوچک می‌شوند"
 
 msgid "Close wide gaps between rows"
 msgstr "فاصله‌های وسیع بین ردیف‌ها را ببندید"
@@ -385,7 +419,7 @@ msgid "Also over dirty scans"
 msgstr "همچنین در اسکن‌های کثیف"
 
 msgid "Double pages"
-msgstr "صفحه‌های دوگانه"
+msgstr "صفحه‌های دوتایی"
 
 msgid "Reading direction"
 msgstr "جهت خواندن"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "اندازه"
 
 msgid "Gaps between panels"
-msgstr "شکاف بین پنل ها"
+msgstr "فاصلهٔ میان قاب‌ها"
 
 msgid "Cut long strips into screens"
 msgstr "نوارهای بلند را به صورت پرده ببرید"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "گاما"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "۱٫۰ فقط رنگ خاکستری را باقی می‌گذارد؛ بیشتر از آن تیره‌تر است"
+msgstr "1.0 خاکستری‌ها را تغییر نمی‌دهد؛ بیشتر یعنی تیره‌تر"
 
 msgid "Deepen black and white"
 msgstr "سیاه و سفید را عمیق تر کنید"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "اسکن‌های کم‌رنگ سیاهی واقعی به دست می‌آورند"
 
 msgid "Smooth screentones"
-msgstr "رنگ‌های صفحه‌نمایش صاف"
+msgstr "نرم کردن ترام‌ها"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "در مقابل الگوهای موج دار در مناطق نقطه ای؛ کمی نرم تر"
 
 msgid "Sharpen"
-msgstr "تیزتر"
+msgstr "وضوح بیشتر"
 
 msgid "Borders"
-msgstr "مرزها"
+msgstr "حاشیه‌ها"
 
 msgid "To fill the screen around the page"
 msgstr "برای پر کردن صفحه در اطراف صفحه"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "به دنبال فصل‌های جدید بگردید"
 
 msgid "Delete chapters you have finished"
-msgstr "فصل‌هایی را که تمام کرده‌اید حذف کنید"
+msgstr "پاک کردن فصل‌های تمام‌شده"
 
 msgid "Only files this app made"
 msgstr "تنها فایل‌هایی که این برنامه ایجاد کرده است"
+
+msgid "Show adult sources and manga"
+msgstr "نمایش منابع بزرگسالان و مانگا"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "تصاویر کوچکتر از MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "سریعتر و به اندازه کافی خوب برای این صفحه"
-
-msgid "Show adult sources and manga"
-msgstr "نمایش منابع بزرگسالان و مانگا"
 
 msgid "Settings"
 msgstr "تنظیمات"
@@ -533,14 +567,17 @@ msgstr "به دنبال فصل‌های جدید…"
 
 msgid "%d new chapter"
 msgid_plural "%d new chapters"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d فصل تازه"
+msgstr[1] "%d فصل تازه"
 
 msgid "No new chapters"
 msgstr "فصل جدیدی نیست"
 
 msgid "Its source is switched off."
 msgstr "منبع آن خاموش است."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "این برنامه بدون منبع است. روی «مرور» بزنید تا مخزن افزونه‌ای از نوع Mihon اضافه کنید و سایت‌های دلخواه را برگزینید."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "یک مانگا را در بخش مرور یا با جستجو پیدا کنید، سپس فصل‌ها را دانلود کنید یا دنبالش کنید. سریال‌هایی که دنبال می‌کنید در اینجا با تعداد فصل‌های جدید نمایش داده می‌شوند."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "فصل %s"
 
 msgid "One-shot"
-msgstr "یک شلیک"
+msgstr "داستان تک‌قسمتی"
 
 msgid "this chapter is encrypted by the site"
 msgstr "این فصل توسط سایت رمزگذاری شده است"
@@ -589,8 +626,8 @@ msgstr "مانگا دانلود شده"
 
 msgid "%d file is in the library"
 msgid_plural "%d files are in the library"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d پرونده در کتابخانه است"
+msgstr[1] "%d پرونده در کتابخانه است"
 
 msgid "page %d: %s"
 msgstr "صفحه %d: %s"

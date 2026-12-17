@@ -14,8 +14,8 @@ msgstr "נשמר"
 msgid "New text"
 msgstr "טקסט חדש"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "שורות %d–%d מתוך %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "הוספת שורה מתחת"
 
 msgid "Duplicate line"
-msgstr "שורה כפולה"
+msgstr "שכפול שורה"
 
 msgid "Delete line"
 msgstr "מחיקת שורה"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "“%s” לא נמצא"
 
 msgid "Find"
-msgstr "מציאה"
+msgstr "חיפוש"
 
 msgid "Save as"
 msgstr "שמור כ"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "האם לשמור את השינויים ל-%s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "השינויים שלך אבדו אחרת."
+msgstr "אחרת השינויים יאבדו."
 
 msgid "Don't save"
-msgstr "אל תחסכו"
+msgstr "לא לשמור"
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "מעבר"
 
 msgid "Find next"
-msgstr "חפש הבא"
+msgstr "חיפוש הבא"
 
 msgid "Don't wrap long lines"
 msgstr "אל תעטפו קווים ארוכים"
 
 msgid "Wrap long lines"
-msgstr "לולאת שורות ארוכות"
+msgstr "גלישת שורות ארוכות"
 
 msgid "Proportional font"
 msgstr "פונט יחסית"

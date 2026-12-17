@@ -5,6 +5,12 @@ msgstr ""
 "Language: ru\n"
 "Plural-Forms: nplurals=3; plural=0;\n"
 
+msgid "SCORE"
+msgstr "СЧЁТ"
+
+msgid "BEST"
+msgstr "РЕКОРД"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · перетащите, чтобы переместиться"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "Новая игра"
 
 msgid "Keep going"
-msgstr "Продолжай"
+msgstr "Продолжить"
 
 msgid "No more moves"
 msgstr "Больше ходов нет"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "Оценка %s"
 
 msgid " · a new best"
 msgstr " · новый рекорд"

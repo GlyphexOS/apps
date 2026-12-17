@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d из %d"
 
 msgid "One moment"
-msgstr "Подождите"
+msgstr "Минутку"
 
 msgid "Page or file %d of %d"
 msgstr "Страница или файл %d из %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s теперь серый (%s)."
 
 msgid "file is"
-msgstr "файл есть"
+msgstr "файл"
 
 msgid "files are"
-msgstr "файлы являются"
+msgstr "файлы"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s стал %s: %s%% меньше."
@@ -48,25 +48,25 @@ msgid "%s grey already."
 msgstr "%s уже серый."
 
 msgid "file was"
-msgstr "файл был"
+msgstr "файл"
 
 msgid "files were"
-msgstr "файлы были"
+msgstr "файлы"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s оставлены в том виде, как они есть (формат не может быть записан или поврежден)."
 
 msgid "picture was"
-msgstr "фото было"
+msgstr "изображение"
 
 msgid "pictures were"
-msgstr "фотографии были"
+msgstr "изображения"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Остановлено: остальное не изменено."
 
 msgid "… and %s more"
-msgstr ""
+msgstr "… и ещё %s"
 
 msgid "Nothing was changed."
 msgstr "Ничего не изменилось."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Серые копии переносятся в папку Pictures/Greyscale, оригиналы остаются."
 
 msgid "Convert"
-msgstr "Перевести"
+msgstr "Преобразовать"
 
 msgid "Pictures"
 msgstr "Изображения"
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "В библиотеке пока нет файлов EPUB, CBZ или CBR. (Книги в форматах PDF и MOBI нельзя изменять"
 
 msgid "Nothing matches."
-msgstr "Ничего не соответствует."
+msgstr "Ничего не подходит."
 
 msgid "High"
-msgstr "Высокий"
+msgstr "Высокое"
 
 msgid "Largest files"
 msgstr "Самые крупные файлы"
@@ -204,7 +204,7 @@ msgid "No visible difference on this screen"
 msgstr "На этом экране нет видимой разницы"
 
 msgid "Small"
-msgstr "Мелкий"
+msgstr "Маленький"
 
 msgid "Smallest files; fine patterns lose a little"
 msgstr "Самые мелкие файлы; тонкие узоры немного теряют"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "Сделать его картины серыми?"
 
 msgid "Grey already"
-msgstr "Серый уже"
+msgstr "Уже серое"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s не имеет в себе цвета. Ничего не делать."

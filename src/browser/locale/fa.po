@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "هنوز چیزی اینجا نیست."
 
 msgid "New tab"
-msgstr "مرورگر جدید"
+msgstr "زبانهٔ تازه"
 
 msgid "Tabs (%s)"
 msgstr "تب‌ها (%s)"
@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "رونوشت نشانی صفحه"
 
 msgid "Address copied"
-msgstr "آدرس رونوشت شد"
+msgstr "نشانی کپی شد"
 
 msgid "Remove bookmark"
 msgstr "حذف چوب الف"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "از نمای خواننده خارج شوید"
 
 msgid "Reader view"
-msgstr "دید خواننده"
+msgstr "نمای مطالعه"
 
 msgid "Full page (styles, pictures)"
 msgstr "تمام صفحه (استایل‌ها، تصاویر)"
@@ -129,7 +129,7 @@ msgid "This page could not be loaded"
 msgstr "این صفحه را نمی‌توان بارگذاری کرد"
 
 msgid "Try again"
-msgstr "دوباره امتحان کنید"
+msgstr "تلاش دوباره"
 
 msgid "Continue anyway (not secure)"
 msgstr "به هر حال ادامه دهید (نه امن)"
@@ -168,7 +168,7 @@ msgid "Little content arrived without scripts. Turn JavaScript on in the browser
 msgstr "محتوای کمی بدون اسکریپت رسید. در تنظیمات مرورگر جاوااسکریپت را فعال کنید، یا نمایش خواننده را امتحان کنید."
 
 msgid "Archived copy"
-msgstr ""
+msgstr "نسخهٔ بایگانی‌شده"
 
 msgid "Close"
 msgstr "بستن"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"در %s ذخیره می‌شود."
 
 msgid ""
 "\n"
@@ -247,7 +251,7 @@ msgid "Choose"
 msgstr "انتخاب"
 
 msgid "Start page"
-msgstr "صفحه آغاز"
+msgstr "صفحهٔ آغازین"
 
 msgid "Tabs (hold one to close it)"
 msgstr "تب‌ها (برای بستن یکی از آن‌ها را نگه دارید)"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "پاک کردن"
 
 msgid "Clear history?"
-msgstr "تاریخچه رو فهميدي؟"
+msgstr "تاریخچه پاک شود؟"
 
 msgid "Every visited page is forgotten."
 msgstr "هر صفحه ای که بازدید شده فراموش می شود."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "جلو و عقب"
 
 msgid "Smallest"
-msgstr "کوچکترین"
+msgstr "کوچک‌ترین"
 
 msgid "Small"
 msgstr "کوچک"
@@ -298,7 +302,7 @@ msgid "Large"
 msgstr "بزرگ"
 
 msgid "Larger"
-msgstr "بزرگتر"
+msgstr "بزرگ‌تر"
 
 msgid "Largest"
 msgstr "بزرگ‌ترین"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "خاموش"
 
 msgid "The site's"
-msgstr "سایت"
+msgstr "قلم سایت"
 
 msgid "Always sans-serif"
 msgstr "همیشه سانسریف"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "قلم"
 
 msgid "Identify as"
-msgstr "به عنوان"
+msgstr "معرفی به عنوان"
 
 msgid "Clear cookies"
 msgstr "پاک کردن کوکی ها"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s ذخیره شد · شما را از سایت خارج می‌کند"
 
 msgid "Clear cookies?"
-msgstr "پاک کردن کوکی ها؟"
+msgstr "کوکی‌ها پاک شوند؟"
 
 msgid "You will be logged out of every site."
 msgstr "شما از هر سایتی خارج خواهید شد."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "کوکی ها پاک شدند"
 
 msgid "Clear history"
-msgstr "تاریخچه پاک شده"
+msgstr "پاک کردن تاریخچه"
 
 msgid "History cleared"
 msgstr "تاریخچه پاک شده"
@@ -526,18 +530,18 @@ msgid "Page %d of %d"
 msgstr "صفحهٔ %d از %d"
 
 msgid "Pictures %d/%d"
-msgstr ""
+msgstr "تصویرها %d/%d"
 
 msgid "Loading…"
 msgstr "در حال بارگیری…"
 
 msgid "%s ad blocked"
 msgid_plural "%s ads blocked"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s تبلیغ مسدود شد"
+msgstr[1] "%s تبلیغ مسدود شد"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sخصوصی"
 
 msgid "DuckDuckGo Lite"
 msgstr "DackDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "صفحه های تمام دسکتاپ (متن کوچک)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "هونت (GlyphexOS)"
+msgstr "صادقانه (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "می‌گوید که چه چیزی است؛ برخی سایت‌ها صفحات ساده‌تری را ارسال می‌کنند"

@@ -14,8 +14,8 @@ msgstr "Αποθηκεύτηκε"
 msgid "New text"
 msgstr "Νέο κείμενο"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Γραμμές %d–%d από %d"
 
 msgid " · CRLF"
 msgstr " · Κ"
@@ -30,7 +30,7 @@ msgid "End of the file"
 msgstr "Τέλος του αρχείου"
 
 msgid "Line %s"
-msgstr ""
+msgstr "Γραμμή %s"
 
 msgid "Edit from here"
 msgstr "Επεξεργαστείτε το από εδώ"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Εισάγετε μια γραμμή παρακάτω"
 
 msgid "Duplicate line"
-msgstr "Διπλότυπη γραμμή"
+msgstr "Διπλασιασμός γραμμής"
 
 msgid "Delete line"
 msgstr "Διαγραφή γραμμής"
@@ -60,7 +60,7 @@ msgid "Continued from the top"
 msgstr "Συνεχίζουμε από την κορυφή"
 
 msgid "“%s” not found"
-msgstr ""
+msgstr "Το «%s» δεν βρέθηκε"
 
 msgid "Find"
 msgstr "Εύρεση"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Αποθήκευση αλλαγών στο %s;"
 
 msgid "Your changes are lost otherwise."
-msgstr "Διαφορετικά."
+msgstr "Αλλιώς οι αλλαγές σας χάνονται."
 
 msgid "Don't save"
-msgstr "Μην αποταμιεύετε"
+msgstr "Χωρίς αποθήκευση"
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -102,19 +102,19 @@ msgid "Go to line…"
 msgstr "Μετάβαση στη γραμμή…"
 
 msgid "Go to line (1–%s)"
-msgstr ""
+msgstr "Μετάβαση σε γραμμή (1–%s)"
 
 msgid "Go"
 msgstr "Μετάβαση"
 
 msgid "Find next"
-msgstr "Βρείτε το επόμενο"
+msgstr "Εύρεση επόμενου"
 
 msgid "Don't wrap long lines"
 msgstr "Μην τυλίγετε μεγάλες γραμμές"
 
 msgid "Wrap long lines"
-msgstr "Τυλίξτε τις μακριές γραμμές"
+msgstr "Αναδίπλωση μεγάλων γραμμών"
 
 msgid "Proportional font"
 msgstr "Αναλογική γραμματοσειρά"
@@ -153,10 +153,10 @@ msgid "Use Unix line endings (LF)"
 msgstr "Χρησιμοποιήστε καταλήξεις γραμμών (Κατάληξη γραμμής)"
 
 msgid "Use Windows line endings (CRLF)"
-msgstr ""
+msgstr "Τέλη γραμμής των Windows (CRLF)"
 
 msgid "Format JSON"
-msgstr ""
+msgstr "Μορφοποίηση JSON"
 
 msgid "Reload from the card"
 msgstr "Επαναφόρτωση από την κάρτα"

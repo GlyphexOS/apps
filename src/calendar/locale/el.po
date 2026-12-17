@@ -12,7 +12,7 @@ msgid "All day"
 msgstr "Όλη μέρα"
 
 msgid "the server answered %d"
-msgstr ""
+msgstr "ο διακομιστής απάντησε %d"
 
 msgid "not a calendar"
 msgstr "δεν είναι ημερολόγιο"
@@ -51,7 +51,7 @@ msgid "None"
 msgstr "Κανένα"
 
 msgid "When it starts"
-msgstr "Όταν ξεκινήσει"
+msgstr "Όταν ξεκινά"
 
 msgid "5 minutes before"
 msgstr "5 λεπτά πριν"
@@ -75,7 +75,7 @@ msgid "2 days before"
 msgstr "2 ημέρες πριν"
 
 msgid "%d minutes before"
-msgstr ""
+msgstr "%d λεπτά πριν"
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Τίτλος"
 
 msgid "Starts"
-msgstr "Έναρξη"
+msgstr "Αρχή"
 
 msgid "At"
-msgstr "Ατ"
+msgstr "Ώρα"
 
 msgid "Ends"
 msgstr "Τέλος"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Επαναλαμβάνω"
 
 msgid "Repeat until"
-msgstr "Επαναλάβετε μέχρι"
+msgstr "Επανάληψη έως"
 
 msgid "for ever"
 msgstr "για πάντα"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "Σημείωση"
 
 msgid "New event"
-msgstr "Νέο γεγονός"
+msgstr "Νέο συμβάν"
 
 msgid "Change the event"
 msgstr "Αλλάξτε το γεγονός"
@@ -162,19 +162,19 @@ msgid "Change"
 msgstr "Αλλαγή"
 
 msgid "Copy to mine"
-msgstr "Αντιγραφή στα δικά μου"
+msgstr "Αντιγραφή στο δικό μου"
 
 msgid "Copied to your own events"
 msgstr "Αντιγράφεται στις δικές σας εκδηλώσεις"
 
 msgid "Event"
-msgstr "Εκδήλωση"
+msgstr "Συμβάν"
 
 msgid "read %s"
-msgstr "ανάγνωση %s"
+msgstr "διαβάστηκε: %s"
 
 msgid "finished %s"
-msgstr "το %s ολοκληρώθηκε"
+msgstr "ολοκληρώθηκε: %s"
 
 msgid "Nothing planned"
 msgstr "Τίποτα προγραμματισμένο"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "Ινδουιστικές αργίες"
 
 msgid "Holidays"
-msgstr "Διακοπές"
+msgstr "Αργίες"
 
 msgid "Not loaded: %s"
 msgstr "Χωρίς φορτίο: %s"
@@ -257,7 +257,7 @@ msgid "Add a calendar by its address…"
 msgstr "Προσθέστε ένα ημερολόγιο με βάση τη διεύθυνσή του…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr ""
+msgstr "Google, Nextcloud, iCloud, κάθε διεύθυνση .ics. Μόνο εμφανίζεται εδώ, δεν αλλάζει."
 
 msgid "Add holidays…"
 msgstr "Προσθέστε αργίες…"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "Τέλος"
 
 msgid "Show how much I read"
-msgstr "Δείξε μου πόσο διάβασα"
+msgstr "Εμφάνιση του πόσο διαβάζω"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Ένα μικρό μπαρ στο μήνα, και τα βιβλία τελείωσαν σε μια μέρα"
 
 msgid "Import an .ics file…"
-msgstr ""
+msgstr "Εισαγωγή αρχείου .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Επιλέξτε ένα αρχείο ημερολογίου"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Εξαγωγή των εκδηλώσεών μου"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Ως Έγγραφα/Ημερολόγιο"
+msgstr "Ως Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr ""
+msgstr "Αποθηκεύτηκε ως Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Ημερολόγια"

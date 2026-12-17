@@ -17,14 +17,33 @@ msgstr "Khó"
 msgid "All"
 msgstr "Tất cả"
 
+msgid "Animals"
+msgstr "Động vật"
+
+msgid "Countries"
+msgstr "Quốc gia"
+
+msgid "Food"
+msgstr "Đồ ăn"
+
+msgid "Books"
+msgstr "Sách"
+
+msgid "Science"
+msgstr "Khoa học"
+
+msgid "Everyday"
+msgstr "Thường ngày"
+
 msgid "Your friend's word"
 msgstr "Lời của bạn anh"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d thắng · %d thua · chuỗi %d (tốt nhất %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s sai %s còn lại"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Còn được sai %s lần"
 
 msgid "Not in the word: %s"
 msgstr "Không phải trong từ: %s"
@@ -57,7 +76,7 @@ msgid "%s words"
 msgstr "%s từ"
 
 msgid "Hangman"
-msgstr "Đám treo cổ"
+msgstr "Treo cổ"
 
 msgid "Category"
 msgstr "Danh mục"
@@ -81,4 +100,4 @@ msgid "At least two letters"
 msgstr "Ít nhất hai chữ cái"
 
 msgid "Give up"
-msgstr "Đầu hàng"
+msgstr "Bỏ cuộc"

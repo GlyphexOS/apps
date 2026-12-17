@@ -14,8 +14,8 @@ msgstr "บันทึกแล้ว"
 msgid "New text"
 msgstr "ข้อความใหม่"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "บรรทัด %d–%d จาก %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -24,7 +24,7 @@ msgid " · binary file (view only)"
 msgstr " · แฟ้มไบนารี (ดูได้เท่านั้น)"
 
 msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
-msgstr ""
+msgstr "แตะบรรทัดเพื่อแก้ไข  ·  ปัดหรือแตะด้านข้างเพื่อพลิกหน้า"
 
 msgid "End of the file"
 msgstr "สุดของแฟ้ม หมดไฟล์แล้ว"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "บันทึกการเปลี่ยนแปลงไปยัง %s หรือไม่?"
 
 msgid "Your changes are lost otherwise."
-msgstr "การเปลี่ยนแปลงของคุณจะสูญหายไป มิฉะนั้น"
+msgstr "มิฉะนั้นการเปลี่ยนแปลงจะหายไป"
 
 msgid "Don't save"
-msgstr "อย่าออมนะ อย่าออม"
+msgstr "ไม่บันทึก"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "ไป"
 
 msgid "Find next"
-msgstr "ค้นหาต่อไป หาต่อไป"
+msgstr "ค้นหาถัดไป"
 
 msgid "Don't wrap long lines"
 msgstr "อย่าล้อมแถวที่ยาวๆ นะคะ อย่าล้อมแถวที่ยาวๆ"
 
 msgid "Wrap long lines"
-msgstr "คลุมสายยาวๆ เข้าไป ปิดสายยาวๆ ออกไป"
+msgstr "ตัดบรรทัดยาว"
 
 msgid "Proportional font"
 msgstr "แบบอักษรสัดส่วน ตัวอักษรขนาดใหญ่"

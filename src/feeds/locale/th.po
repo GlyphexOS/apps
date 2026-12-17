@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "World news"
-msgstr ""
+msgstr "ข่าวโลก"
 
 msgid "Technology"
 msgstr "เทคโนโลยี"
@@ -37,7 +37,7 @@ msgid "Looking for news…"
 msgstr "กำลังมองหาข่าว…"
 
 msgid "Nothing new"
-msgstr "ไม่มีอะไรใหม่เลย ไม่มีอะไรใหม่"
+msgstr "ไม่มีอะไรใหม่"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -77,16 +77,16 @@ msgid "Copied"
 msgstr "คัดลอกแล้ว"
 
 msgid "Starred"
-msgstr "ดาวเด่น"
+msgstr "ติดดาวแล้ว"
 
 msgid "Star"
-msgstr ""
+msgstr "ติดดาว"
 
 msgid "Kept under Starred"
-msgstr "เก็บไว้ในหมวดหมู่ Starred"
+msgstr "เก็บไว้ในรายการติดดาว"
 
 msgid "No longer starred"
-msgstr "ไม่มีนักแสดงอีกต่อไป ไม่ได้มีบทบาทในภาพยนตร์"
+msgstr "เอาดาวออกแล้ว"
 
 msgid "Full text"
 msgstr "ข้อความเต็ม"
@@ -116,7 +116,7 @@ msgid "Mark as read"
 msgstr "ทำเครื่องหมายว่าอ่านแล้ว"
 
 msgid "Nothing unread."
-msgstr "ไม่มีอะไรที่ยังไม่ได้อ่าน."
+msgstr "ไม่มีรายการที่ยังไม่อ่าน"
 
 msgid "Nothing here yet."
 msgstr "ยังไม่มีอะไรที่นี่เลย ยังไม่ได้ทำอะไรเลย"
@@ -150,10 +150,10 @@ msgstr "กดเพื่อเปิดหรือปิด"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d ฟิด"
+msgstr[0] "%d ฟีด"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "เปิด %d"
 
 msgid "Another feed…"
 msgstr "อีกฟีดหนึ่ง…"
@@ -183,7 +183,7 @@ msgid "Looking for news in the background is now on."
 msgstr "ตอนนี้การค้นหาข่าวในเบื้องหลังจะเปิดขึ้นแล้ว"
 
 msgid "Show what the feed sends"
-msgstr "แสดงสิ่งที่แหล่งป้อนส่งมา แสดงข้อมูลที่แหล่งป้อนส่งมา"
+msgstr "แสดงสิ่งที่ฟีดส่งมา"
 
 msgid "Always load the whole article"
 msgstr "โหลดบทความเต็มเสมอ โหลดได้ทุกที่"
@@ -240,10 +240,10 @@ msgid "As an OPML file in Documents"
 msgstr "ในรูปแบบแฟ้ม OPML ในเอกสาร"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "บันทึกไว้ในรูปแบบ Documents/Feeds"
+msgstr "บันทึกเป็น Documents/Feeds.opml แล้ว"
 
 msgid "Delete loaded pictures"
-msgstr "ลบรูปภาพที่โหลดไว้ ลบรูปภาพที่โหลดแล้ว"
+msgstr "ลบภาพที่โหลดไว้"
 
 msgid "Deleted"
 msgstr "ลบแล้ว"
@@ -252,7 +252,7 @@ msgid "Settings"
 msgstr "การตั้งค่า"
 
 msgid "Feeds"
-msgstr ""
+msgstr "ฟีด"
 
 msgid "Choose feeds"
 msgstr "เลือกแหล่งป้อน"
@@ -270,7 +270,7 @@ msgid "Not loaded yet"
 msgstr "ยังไม่โหลด ยังไม่มีข้อมูล"
 
 msgid "Last look: %s"
-msgstr "ภาพสุดท้าย: %s"
+msgstr "ตรวจล่าสุด: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

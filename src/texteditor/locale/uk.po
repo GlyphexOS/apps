@@ -14,8 +14,8 @@ msgstr "Збережено"
 msgid "New text"
 msgstr "Новий текст"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Рядки %d–%d з %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -42,7 +42,7 @@ msgid "Insert a line below"
 msgstr "Вставити рядок нижче"
 
 msgid "Duplicate line"
-msgstr "Дублікат рядка"
+msgstr "Дублювати рядок"
 
 msgid "Delete line"
 msgstr "Вилучити рядок"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Зберегти зміни до %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "В іншому випадку ваші зміни будуть втрачені."
+msgstr "Інакше зміни буде втрачено."
 
 msgid "Don't save"
-msgstr "Не збирай"
+msgstr "Не зберігати"
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Перейти"
 
 msgid "Find next"
-msgstr "Знайти наступний"
+msgstr "Знайти далі"
 
 msgid "Don't wrap long lines"
 msgstr "Не обмотуйте довгі рядки"
 
 msgid "Wrap long lines"
-msgstr "Обгортати довгі лінії"
+msgstr "Переносити довгі рядки"
 
 msgid "Proportional font"
 msgstr "Пропорційний шрифт"

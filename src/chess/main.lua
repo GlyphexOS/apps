@@ -118,6 +118,7 @@ local function result_text(s)
 end
 
 local Board = ui.class(ui.View)
+Board.no_mirror = true   -- a board is never turned around (right-to-left languages)
 
 function Board:draw_square(i)
   local x, y = sq_xy(i)
@@ -148,11 +149,11 @@ function Board:draw_self()
   -- header: who plays, whose turn
   local s = C.status()
   local lv = level()
-  local top = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (st.human == "w" and "white" or "black"), lv.name))
+  local top = st.mode == "two" and tr("Two players") or (trf("You (%s) vs computer · %s", (st.human == "w" and tr("White") or tr("Black")), lv.name))
   S.text(BX, 18, top, ui.font(26, true))
   local status = message or result_text(s) or (thinking and tr("Thinking…")) or
     (st.mode == "two" and (trf("%s to move%s", (s.turn == "w" and tr("White") or tr("Black")), (s.check and tr(" · check!") or "")))) or
-    (s.turn == st.human and (trf("Your move%s", (s.check and tr(" · you are in check!") or ""))) or "")
+    (s.turn == st.human and (tr("Your move") .. (s.check and tr(" · you are in check!") or "")) or "")
   local fs = ui.font(26)
   S.text(W - BX - fs:width(status), 18, status, fs, (s.check or result_text(s)) and ui.BLACK or ui.DARK)
   S.fill(BX, 64, BOARD, 2, ui.LIGHT)

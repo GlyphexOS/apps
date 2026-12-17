@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "не вдалося вилучити %s"
 
 msgid "missing: %s"
-msgstr "відсутній: %s"
+msgstr "немає: %s"
 
 msgid "folders nested too deeply"
 msgstr "папки вкладені занадто глибоко"
@@ -47,8 +47,11 @@ msgstr "%s скопійовано: відкрийте теку і натисні
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s для пересування: відкрийте теку і натисніть Вставити"
 
-msgid "Delete %s item%s?"
-msgstr "Вилучити %s елемент%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Видалити %s об'єкт?"
+msgstr[1] "Видалити %s об'єкти?"
+msgstr[2] "Видалити %s об'єктів?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Вони вилучаються з SD-карти. Це не можна скасувати."
@@ -74,14 +77,17 @@ msgstr "Копіювання %s: %d%%"
 msgid "Stopped: %s"
 msgstr "Зупинено: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Переміщено %s об'єкт"
+msgstr[1] "Переміщено %s об'єкти"
+msgstr[2] "Переміщено %s об'єктів"
 
-msgid "Moved "
-msgstr "Перенесено "
-
-msgid "Copied "
-msgstr "Скопійовано "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Скопійовано %s об'єкт"
+msgstr[1] "Скопійовано %s об'єкти"
+msgstr[2] "Скопійовано %s об'єктів"
 
 msgid "New folder"
 msgstr "Нова тека"
@@ -150,7 +156,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Не встановлено жодної програми, яка відкриває файли цього типу"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Завжди відкриває файли .%s"
 
 msgid "Reading manager"
 msgstr "Застосунок для читання"
@@ -159,22 +165,22 @@ msgid "App"
 msgstr "Додаток"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s тепер відкриває всі файли .%s"
 
 msgid "Open “%s” with"
 msgstr "Відкрити «%s» за допомогою"
 
 msgid "Forget choice"
-msgstr "Забудьте про вибір"
+msgstr "Забути вибір"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Файли .%s знову відкриває типовий застосунок"
 
 msgid "No app opens this kind of file."
 msgstr "Жодна програма не відкриває цей тип файлу."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Утримуйте застосунок, щоб завжди відкривати ним файли .%s"
 
 msgid "Cannot open “%s”"
 msgstr "Неможливо відкрити «%s»"
@@ -185,17 +191,20 @@ msgstr "Відкрити в…"
 msgid "Where: %s"
 msgstr "Де: %s"
 
-msgid "Size: %s%s"
-msgstr "Розмір: %s%s"
+msgid "Size: %s"
+msgstr "Розмір: %s"
 
-msgid " in %d file%s"
-msgstr " у %d файлі%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d файл"
+msgstr[1] "%d файли"
+msgstr[2] "%d файлів"
 
 msgid "Changed: %s"
 msgstr "Змінено: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Тип: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (завжди відкривається з %s)"

@@ -1,7 +1,7 @@
 --[[
 Manga Downloads - manga and webtoons into the library, made for this screen.
 
-  Sources    MangaDex, and the sites of the extension repositories you add
+  Sources    none are preset: the sites of the extension repositories you add
              (the addresses Mihon and its forks use); or your own in Lua
   Downloads  one chapter, the next ten, a range or all of them, in a queue that
              goes on in the background; followed series are looked after
@@ -257,6 +257,7 @@ end
 
 --- one search over all sources that are on
 local function search_all(q)
+  if #Q.sources() == 0 then ui.toast(tr("Add a source first (Browse)."), 2500) return end
   local function go(text)
     local scr
     local rows = {}
@@ -344,6 +345,14 @@ local function add_repo(after)
   end }
 end
 
+-- No site and no repository is preset. This only says where people keep lists of them.
+local REPO_LIST = "https://wotaku.wiki/ext/mihon"
+local function find_repos()
+  local b = { { label = tr("Close") }, { label = tr("Copy the address"), on_tap = function() gx.clipboard.set(REPO_LIST); ui.toast(tr("Copied")) end } }
+  if gx.packages.get("org.glyphex.browser") then b[#b + 1] = { label = tr("Open in Browser"), on_tap = function() ui.launch("org.glyphex.browser", REPO_LIST) end } end
+  ui.dialog{ title = tr("Where to find repositories"), text = trf("This app comes without sources. The community keeps a list of extension repositories at:\n\n%s\n\nCopy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them.", REPO_LIST), buttons = b }
+end
+
 local function sources_screen()
   local scr
   local items
@@ -351,17 +360,20 @@ local function sources_screen()
   items = function()
     local out = {}
     for _, s in ipairs(Q.sources()) do
-      out[#out + 1] = { title = s.name, sub = (LANG[s.lang] or s.lang) .. (s.url and ("  ·  " .. s.url:match("//(.+)")) or ""), icon = "book", bold = true, fn = function() open_source(s) end, long = not s.builtin and not s.own and function(_, r)
-        ui.menu{ title = s.name, anchor = r, items = { { label = tr("Switch this source off"), fn = function() Q.toggle_source(s); upd() end } } } end or nil }
+      out[#out + 1] = { title = s.name, sub = (LANG[s.lang] or s.lang) .. (s.url and ("  ·  " .. s.url:match("//(.+)")) or ""), icon = "book", bold = true, fn = function() open_source(s) end, long = not s.own and function(_, r)
+        ui.menu{ title = s.name, anchor = r, items = { { label = tr("Switch this source off"), fn = function()
+          if s == Src.Dex then for k = #st.sources, 1, -1 do if Src.is_dex(st.sources[k].url) then table.remove(st.sources, k) end end Q.save() else Q.toggle_source(s) end
+          upd() end } } } end or nil }
     end
     for _, r in ipairs(st.repos) do out[#out + 1] = { title = trf("Sources of %s…", r.name), sub = trn("%d source", "%d sources", r.count or 0), icon = "plus", fn = function() repo_sources(r) end, long = function(_, a)
       ui.menu{ title = r.name, anchor = a, items = { { label = tr("Remove this repository"), danger = true, fn = function() for i, x in ipairs(st.repos) do if x == r then table.remove(st.repos, i) end end Q.save(); upd() end } } } end } end
     out[#out + 1] = { title = tr("Add an extension repository…"), sub = tr("The address you use in Mihon or one of its forks"), icon = "globe", fn = function() add_repo(upd) end }
+    out[#out + 1] = { title = tr("Where to find repositories"), sub = tr("A list kept by the community"), icon = "search", fn = find_repos }
     out[#out + 1] = { title = tr("How sources work"), icon = "info", fn = function()
-      flow.screen{ title = tr("How sources work"), blocks = flow.html(tr("<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"), { size = 29 }) } end }
+      flow.screen{ title = tr("How sources work"), blocks = flow.html(tr("<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"), { size = 29 }) } end }
     return out
   end
-  scr = ui.list_screen{ title = tr("Sources"), subtitle = tr("Hold one to switch it off"), items = items(), item_h = 104, actions = { { icon = "search", fn = function() search_all() end } } }
+  scr = ui.list_screen{ title = tr("Sources"), subtitle = #Q.sources() > 0 and tr("Hold one to switch it off") or tr("None yet: add an extension repository"), items = items(), item_h = 104, actions = { { icon = "search", fn = function() search_all() end } } }
 end
 
 -- ---------------------------------------------------------------- the queue
@@ -405,7 +417,7 @@ local function comic_settings()
     crop = { { id = "none", label = tr("Nothing") }, { id = "margins", label = tr("Margins") }, { id = "numbers", label = tr("Margins and page numbers") } },
     spread = { { id = "split", label = tr("Split"), sub = tr("Two pages, the right one first for manga") }, { id = "rotate", label = tr("Turn"), sub = tr("One page, the reader held sideways") }, { id = "both", label = tr("Turn, then split"), sub = tr("The whole picture first, then its halves") }, { id = "keep", label = tr("Leave as they are") } },
     fit = { { id = "upscale", label = tr("Enlarge to the screen"), sub = tr("Keeps the proportions") }, { id = "stretch", label = tr("Fill the screen"), sub = tr("Stretches a little, at most 6 %") }, { id = "keep", label = tr("Never enlarge"), sub = tr("Small pages stay small; large ones are always shrunk") } },
-    panel_gaps = { { id = "leave", label = tr("Leave") }, { id = "rows", label = tr("Close wide gaps between rows") }, { id = "both", label = tr("Close them both ways") } },
+    panel_gaps = { { id = "leave", label = tr("Leave as they are") }, { id = "rows", label = tr("Close wide gaps between rows") }, { id = "both", label = tr("Close them both ways") } },
     direction = { { id = "auto", label = tr("As the source says"), sub = tr("Right to left for Japanese manga, and when it is not known") }, { id = "rtl", label = tr("Right to left") }, { id = "ltr", label = tr("Left to right") } },
     borders = { { id = "none", label = tr("None") }, { id = "auto", label = tr("In the page's colour") }, { id = "white", label = tr("White") }, { id = "black", label = tr("Black") } },
   }
@@ -455,7 +467,7 @@ local function settings()
   local CHECK = { { id = 0, label = tr("Never") }, { id = 6, label = tr("Every 6 hours") }, { id = 12, label = tr("Every 12 hours") }, { id = 24, label = tr("Once a day") }, { id = 168, label = tr("Once a week") } }
   local function flag(title, sub, key) return { title = title, sub = sub, check = opt[key], fn = function() opt[key] = not opt[key]; Q.save(); upd() end } end
   items = function()
-    return {
+    local out = {
       { title = tr("How comics are made"), sub = tr("Cropping, double pages, size, gray tones, file format"), icon = "image", fn = comic_settings },
       { title = tr("Sources"), sub = tr("Sites and extension repositories"), icon = "globe", fn = sources_screen },
       { title = tr("A file is"), right = label_of(TOG, opt.together), fn = choose(tr("A file is"), "together", TOG, upd) },
@@ -464,9 +476,10 @@ local function settings()
       flag(tr("Notifications"), tr("When downloads are done and when there are new chapters"), "notify"),
       { title = tr("Look for new chapters"), right = label_of(CHECK, opt.check_hours), fn = choose(tr("Look for new chapters"), "check_hours", CHECK, upd) },
       flag(tr("Delete chapters you have finished"), tr("Only files this app made"), "delete_read"),
-      flag(tr("Smaller pictures from MangaDex"), tr("Faster, and good enough for this screen"), "data_saver"),
       flag(tr("Show adult sources and manga"), nil, "adult"),
     }
+    if Q.sources().dex then table.insert(out, #out, flag(tr("Smaller pictures from MangaDex"), tr("Faster, and good enough for this screen"), "data_saver")) end
+    return out
   end
   scr = ui.list_screen{ title = tr("Settings"), items = items(), item_h = 104 }
 end
@@ -485,7 +498,9 @@ pager.on_item = function(_, f) local s = Q.source(f.src); if s then open_manga(s
 local Empty = ui.class(ui.View)
 function Empty:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-  S.text_wrap(80, self.y + 110, tr("Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."), ui.font(30), W - 160, 8, 6, ui.DARK)
+  local t = #Q.sources() == 0 and tr("This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want.") or
+            tr("Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters.")
+  S.text_wrap(80, self.y + 110, t, ui.font(30), W - 160, 8, 6, ui.DARK)
 end
 local empty = home:add(Empty{ x = 0, y = 112, w = W, h = H - 112 - BOT })
 local bw = (W - 2 * M - 16) // 2

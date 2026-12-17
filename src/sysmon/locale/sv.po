@@ -14,32 +14,32 @@ msgstr "på batteri"
 msgid "Battery"
 msgstr "Batteri"
 
-msgid "%d mV · %s%s"
-msgstr "%d mV · %s %s"
+msgid "%d mV · %s"
+msgstr "%d mV · %s "
 
 msgid " · health %d%%"
 msgstr " · hälsa %d%%"
 
 msgid "Power draw"
-msgstr "Kraftförlust"
+msgstr "Strömförbrukning"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "%s kvar"
 
 msgid "time left: learning"
-msgstr "tid kvar: lärande"
+msgstr "tid kvar: beräknas"
 
 msgid "%d interrupts/s"
 msgstr "%d avbrott/s"
 
 msgid "Memory free"
-msgstr "Minne fri"
+msgstr "Ledigt minne"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "storlek på %d MB · denna app är %d KB"
 
 msgid "Storage free"
-msgstr "Gratis lagring"
+msgstr "Ledigt utrymme"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Jag springer efter"
+msgstr "Igång i"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Systemövervakare"
 
 msgid "Busiest tasks"
-msgstr "De mest upptagna uppgifterna"
+msgstr "Mest aktiva processer"
 
 msgid "Hardware"
 msgstr "Hårdvara"

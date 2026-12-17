@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%s kon niet worden verwijderd"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "ontbreekt: %s"
 
 msgid "folders nested too deeply"
 msgstr "mappen te diep genest"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "Voeg %s toe"
 
 msgid "Attach"
-msgstr "Hecht"
+msgstr "Bijvoegen"
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -47,8 +47,10 @@ msgstr "%s gekopieerd: open een map en tik op Plakken"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s te verplaatsen: open een map en tik op Plakken"
 
-msgid "Delete %s item%s?"
-msgstr "Verwijderen %s item%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "%s item verwijderen?"
+msgstr[1] "%s items verwijderen?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Ze worden van de SD-kaart verwijderd en niet meer opnieuw opgeslagen. Dit kan niet ongedaan worden gemaakt."
@@ -74,14 +76,15 @@ msgstr "%s aan het kopiëren: %d%%"
 msgid "Stopped: %s"
 msgstr "Gestopt: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s item verplaatst"
+msgstr[1] "%s items verplaatst"
 
-msgid "Moved "
-msgstr "Deze website is verhuisd "
-
-msgid "Copied "
-msgstr "Gekopieerd "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s item gekopieerd"
+msgstr[1] "%s items gekopieerd"
 
 msgid "New folder"
 msgstr "Nieuwe map"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Geen geïnstalleerde app opent dit soort bestanden"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Opent .%s-bestanden altijd"
 
 msgid "Reading manager"
 msgstr "Lees-app"
@@ -159,22 +162,22 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s opent nu alle .%s-bestanden"
 
 msgid "Open “%s” with"
 msgstr "Open “%s” met"
 
 msgid "Forget choice"
-msgstr "Vergeet de keuze"
+msgstr "Keuze vergeten"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr ".%s-bestanden openen weer met de standaardapp"
 
 msgid "No app opens this kind of file."
 msgstr "Geen enkele app opent dit soort bestanden."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Houd een app ingedrukt om er .%s-bestanden altijd mee te openen"
 
 msgid "Cannot open “%s”"
 msgstr "Kan “%s” niet openen"
@@ -185,17 +188,19 @@ msgstr "Openen met…"
 msgid "Where: %s"
 msgstr "Waar: %s"
 
-msgid "Size: %s%s"
-msgstr "Maat: %s%s"
+msgid "Size: %s"
+msgstr "Maat: %s"
 
-msgid " in %d file%s"
-msgstr " in %d bestand%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d bestand"
+msgstr[1] "%d mappen"
 
 msgid "Changed: %s"
 msgstr "Gewijzigd: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Type: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (wordt altijd geopend met %s)"

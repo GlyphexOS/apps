@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d dari %d"
 
 msgid "One moment"
-msgstr "Tunggu sebentar"
+msgstr "Sebentar"
 
 msgid "Page or file %d of %d"
 msgstr "Halaman atau berkas %d dari %d"
@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s abu-abu sekarang (%s)."
 
 msgid "file is"
-msgstr "berkas ini adalah"
+msgstr "file"
 
 msgid "files are"
-msgstr "berkas-berkas adalah"
+msgstr "file"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s menjadi %s: %s%% kurang."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s sudah kelabu."
 
 msgid "file was"
-msgstr "berkas was"
+msgstr "file"
 
 msgid "files were"
-msgstr "berkas-berkas itu"
+msgstr "file"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s dibiarkan seperti sekarang (format yang tidak dapat ditulis, atau rusak)."
 
 msgid "picture was"
-msgstr "gambar adalah"
+msgstr "gambar"
 
 msgid "pictures were"
-msgstr "gambar-gambarnya"
+msgstr "gambar"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Dihentikan: sisanya tidak berubah."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Salinan abu-abu akan pergi ke Pictures/Grayscale; aslinya tetap ada."
 
 msgid "Convert"
-msgstr "Konversi"
+msgstr "Ubah"
 
 msgid "Pictures"
 msgstr "Gambar"

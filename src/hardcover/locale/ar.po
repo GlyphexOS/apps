@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "لم يكن من الممكن إنشاء هدفك على غلاف صلب: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "لا يوجد ملف \"Hardcover client id.txt\" في مجلد منزلك."
+msgstr "لا يوجد ملف \"Hardcover client id.txt\" في مجلدك."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "أدخل رقم العميل الخاص بتطبيقك الذي يحمل غلافاً صلباً."
@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "لا يبدو هذا على أنه هوية عميل: انسخ الهوية الواردة تحت تطبيقك في hardcover.app/account/developer-apps."
 
 msgid "no connection"
-msgstr "لا اتصال"
+msgstr "لا يوجد اتصال"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "لا يعرف Hardcover هذا الرقم التعريفي للعميل. راجعه تحت تطبيقك في hardcover.app/account/developer-apps، ثم انقر على \"تغيير\" لكتابته مرة أخرى."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "لا يسمح تطبيقك Hardcover بالدخول باستخدام رمز. قم بتحريرها في hardcover.app/account/developer-apps وشغل “منح إذن الجهاز”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "تطبيقك Hardcover يفتقر إلى الإذن. قم بتحريرها في hardcover %s."
+msgstr "تنقص تطبيقك في Hardcover بعض الأذونات. عدّله في hardcover.app/account/developer-apps وحدد: %s."
 
 msgid "no answer"
 msgstr "لا إجابة"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "أدخل أولاً هوية العميل لتطبيقك الذي يحمل غلافاً صلباً."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "لا يوجد \"Hardcover token.txt\" في مجلد منزلك."
+msgstr "لا يوجد ملف \"Hardcover token.txt\" في مجلدك."
 
 msgid "Type the token."
 msgstr "أدخل الرموز."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "لا مستخدم"
 
 msgid "Want to read"
-msgstr "أريد أن أقرأ"
+msgstr "أريد قراءته"
 
 msgid "Currently reading"
-msgstr "أقرأ حاليا"
+msgstr "أقرؤه الآن"
 
 msgid "Read"
 msgstr "اقرأ"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "توقفت"
 
 msgid "Did not finish"
-msgstr "لم أنتهي منها"
+msgstr "لم أكمله"
 
 msgid "Ignored"
-msgstr "تم تجاهله"
+msgstr "متجاهَل"
 
 msgid "no results"
 msgstr "لا توجد نتائج"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "اكتب الرموز هنا، أو حفظها بوصفها “Hardcover token.txt” في مجلد المنزل لهذا القارئ (عبر USB أو FTP) وقرأها من الملف. ويتم حذف الملف بمجرد أن تعمل الرموز."
 
 msgid "Type the token"
-msgstr "أدخل الرموز"
+msgstr "كتابة الرمز"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "اقرأ “Hardcover token"
+msgstr "قراءة \"Hardcover token.txt\""
 
 msgid "Back"
 msgstr "رجوع"
 
 msgid "Hardcover"
-msgstr "غلاف صلب"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "تتبع ما تقرأه، وتصنيف واستعراض الكتب، ومواصلة أهداف القراءة. وبينما تقرأ على هذا الجهاز، يذهب تقدمك إلى النسخة ذات الغلاف الصلب من تلقاء نفسه."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "أدخل رقم العميل"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "اقرأ “الملف id"
+msgstr "قراءة \"Hardcover client id.txt\""
 
 msgid "Sign in with a code"
 msgstr "تسجيل الدخول باستخدام رمز"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "تغيير"
 
 msgid "Use a personal token instead"
-msgstr "استخدم بدلا من ذلك رمزا شخصيا"
+msgstr "استخدام رمز شخصي بدلًا من ذلك"
 
 msgid "Signed in as %s"
 msgstr "تم التسجيل باسم %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "تم رفض التسجيل على الغلاف الصلب."
 
 msgid "Sign-in failed: %s"
-msgstr "فشل التسجيل: %s"
+msgstr "فشل تسجيل الدخول: %s"
 
 msgid "Signed in"
 msgstr "دخلت"
@@ -207,7 +207,7 @@ msgid "Connect to Wi-Fi first"
 msgstr "اتصل بشبكة الواي فاي أولا -"
 
 msgid "Checking the token…"
-msgstr ""
+msgstr "جارٍ فحص الرمز…"
 
 msgid "Client ID saved: now sign in with a code"
 msgstr "تم حفظ هوية العميل: الآن تسجيل الدخول باستخدام رمز"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "هوية العميل لتطبيقك المجلد الصلب"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "من hardcover"
+msgstr "من hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "حفظ"
@@ -254,8 +254,8 @@ msgstr "اتصال بشبكة الواي فاي لرؤية كتبك."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "لا شيء على هذا الرف بعد. ابحث عن كتب في البحث، أو ابدأ بقراءة واحدة على هذا الجهاز كوبو."
 
-msgid "%s pages%s"
-msgstr "%s صفحات%s"
+msgid "%s pages"
+msgstr "%s صفحات"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  الصفحة %d من %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "فشل البحث: %s"
 
 msgid "Searching Hardcover…"
-msgstr "البحث عن أغلفة صلبة…"
+msgstr "جارٍ البحث في Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "ابحث عن أي كتاب على غلاف صلب، ثم حدد حالته أو رتبه أو أضف إلى قائمة."
@@ -287,14 +287,11 @@ msgstr[3] "%s كتب"
 msgstr[4] "%s كتابًا"
 msgstr[5] "%s كتاب"
 
-msgid "%s pages"
-msgstr "%s صفحات"
-
 msgid "%s readers"
 msgstr "%s قارئون"
 
 msgid "Search Hardcover"
-msgstr "البحث في المجلد الصلب"
+msgstr "البحث في Hardcover"
 
 msgid "Everyone"
 msgstr "الجميع"
@@ -312,7 +309,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "غلاف صلب: ★ %.2f (%s تقييمات)"
 
 msgid "YOUR SHELF"
-msgstr "رفوفك"
+msgstr "رفّك"
 
 msgid "Remove"
 msgstr "إزالة"
@@ -333,13 +330,13 @@ msgid "Update"
 msgstr "تحديث"
 
 msgid "Journal"
-msgstr "يومية"
+msgstr "اليوميات"
 
 msgid "Add to list"
 msgstr "أضف إلى القائمة"
 
 msgid "Review"
-msgstr "استعراض"
+msgstr "المراجعة"
 
 msgid "On this Kobo: %s · synced"
 msgstr "في هذا كوبو: %s · تم تزامنها"
@@ -375,7 +372,7 @@ msgid "this book"
 msgstr "هذا الكتاب"
 
 msgid "Your thoughts…"
-msgstr "أفكارك…"
+msgstr "انطباعاتك…"
 
 msgid "Who can see it?"
 msgstr "من يستطيع رؤيتها؟"
@@ -393,13 +390,13 @@ msgid "The line you want to remember"
 msgstr "السطر الذي تريد تذكره، هذا هو السطر الذي تريد أن تتذكره"
 
 msgid "Quote saved"
-msgstr "تم حفظ الاقتباس"
+msgstr "حُفظ الاقتباس"
 
 msgid "Could not load the journal"
 msgstr "لم يكن من الممكن تحميل اليومية"
 
 msgid "Reading journal"
-msgstr "يومية القراءة"
+msgstr "يوميات القراءة"
 
 msgid "%s books"
 msgstr "%s كتب"
@@ -420,10 +417,10 @@ msgid "What did you think?"
 msgstr "ماذا تعتقدين؟"
 
 msgid "Publish"
-msgstr "النشر"
+msgstr "نشر"
 
 msgid "Spoilers?"
-msgstr "أشياء غير متوقعة؟"
+msgstr "هل فيها حرق للأحداث؟"
 
 msgid "Does your review reveal the plot?"
 msgstr "هل يكشف استعراضك عن المخطط؟"
@@ -450,7 +447,7 @@ msgid "This list is empty."
 msgstr "هذه القائمة فارغة."
 
 msgid "Refreshing…"
-msgstr "رائعة…"
+msgstr "جارٍ التحديث…"
 
 msgid "You"
 msgstr "أنت"
@@ -489,7 +486,7 @@ msgid "Last sync %s"
 msgstr "آخر تزامن %s"
 
 msgid "Not synced yet"
-msgstr "لم يتم التزامن بعد"
+msgstr "لم تتم المزامنة بعد"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -546,16 +543,16 @@ msgid "Nothing yet."
 msgstr "لا شيء بعد."
 
 msgid "Sign out%s"
-msgstr "أخرج %s"
+msgstr "تسجيل الخروج%s"
 
 msgid " · %s pages"
 msgstr " · %s صفحات"
 
 msgid "Linked"
-msgstr "مترابطة"
+msgstr "تم الربط"
 
 msgid "Search Hardcover…"
-msgstr "البحث في المجلد الصلب…"
+msgstr "البحث في Hardcover…"
 
 msgid "Search for %s"
 msgstr "البحث عن %s"
@@ -570,7 +567,7 @@ msgid "Which book is “%s”?"
 msgstr "أي كتاب هو \"%s\"؟"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "تمت المزامنة"
 
 msgid "Requests"
 msgstr "الطلبات"
@@ -579,7 +576,7 @@ msgid "Free member: 5,000 a month"
 msgstr "العضو المجاني: 000 5 في الشهر"
 
 msgid "Supporter: 50,000 a month"
-msgstr "مؤيد: 000 50 شهريا"
+msgstr "عضو داعم: 50,000 شهريًا"
 
 msgid "Who can see the quotes?"
 msgstr "من يستطيع رؤية الاقتباسات؟"
@@ -603,7 +600,7 @@ msgid "already syncing"
 msgstr "يتم التزامن بالفعل"
 
 msgid "waiting for Wi-Fi"
-msgstr "في انتظار اتصال لاسلكي"
+msgstr "في انتظار Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "تحفظ الطلبات في وقت لاحق من هذا الشهر"

@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "Скопіюйте адресу сторінки"
 
 msgid "Address copied"
-msgstr "Адреса скопійована"
+msgstr "Адресу скопійовано"
 
 msgid "Remove bookmark"
 msgstr "Вилучити закладку"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "Закрити перегляд читання"
 
 msgid "Reader view"
-msgstr "Вид для читання"
+msgstr "Режим читання"
 
 msgid "Full page (styles, pictures)"
 msgstr "Повна сторінка (стилі, зображення)"
@@ -120,7 +120,7 @@ msgstr ""
 "Перевірте адресу на набір помилок."
 
 msgid "Stopped"
-msgstr "Зупинився"
+msgstr "Зупинено"
 
 msgid "Loading was stopped."
 msgstr "Завантаження було зупинено."
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"Файл зберігається в %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "Очистити"
 
 msgid "Clear history?"
-msgstr "Чиста історія?"
+msgstr "Очистити історію?"
 
 msgid "Every visited page is forgotten."
 msgstr "Кожна відвідувана сторінка забуває."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "Вимк."
 
 msgid "The site's"
-msgstr "Сайт"
+msgstr "Як на сайті"
 
 msgid "Always sans-serif"
 msgstr "Завжди без засічок"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "Шрифт"
 
 msgid "Identify as"
-msgstr "Ідентифікувати як"
+msgstr "Називатися як"
 
 msgid "Clear cookies"
 msgstr "Очистити куки"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s зберігається · виходить з сайтів"
 
 msgid "Clear cookies?"
-msgstr "Очистити куки?"
+msgstr "Видалити файли cookie?"
 
 msgid "You will be logged out of every site."
 msgstr "Ви будете виключені з усіх сайтів."
@@ -538,7 +542,7 @@ msgstr[1] "%s реклами заблоковані"
 msgstr[2] "%s реклами заблоковано"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sПриватно"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -562,7 +566,7 @@ msgid "Full desktop pages (small text)"
 msgstr "Сторінки на всю робочу поверхню (малий текст)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS)"
+msgstr "Чесно (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Вказує, що це таке; деякі сайти надсилають простіші сторінки"

@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "ฮาซิดุต"
 
 msgid "Commentary"
-msgstr ""
+msgstr "อรรถาธิบาย"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "ฮาลาคา"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "ความคิดยิว"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "คับบาลาห์"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "บทสวด"
 
 msgid "Midrash"
-msgstr ""
+msgstr "มิดราช"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "มิชนาห์"
 
 msgid "Musar"
-msgstr ""
+msgstr "มูซาร์"
 
 msgid "Other"
 msgstr "อื่นๆ"
 
 msgid "Reference"
-msgstr ""
+msgstr "หนังสืออ้างอิง"
 
 msgid "Responsa"
-msgstr ""
+msgstr "เรสปอนซา"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "พระวิหารหลังที่สอง"
 
 msgid "Talmud"
-msgstr ""
+msgstr "ทัลมุด"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "ทานัค"
 
 msgid "Targum"
-msgstr ""
+msgstr "ทาร์กุม"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "โทเซฟตา"
 
 msgid "saved"
 msgstr "เก็บไว้แล้วครับ"
@@ -101,7 +101,7 @@ msgstr "ยังไม่ได้อ่านอะไรเลย ยัง�
 
 msgid "%d part"
 msgid_plural "%d parts"
-msgstr[0] ""
+msgstr[0] "%d ส่วน"
 
 msgid "Delete the texts kept on the reader"
 msgstr "ลบข้อความที่เก็บไว้ในเครื่องอ่านออกไป"
@@ -152,7 +152,7 @@ msgid "Settings"
 msgstr "การตั้งค่า"
 
 msgid "CONTINUE READING"
-msgstr "อ่านต่อไป"
+msgstr "อ่านต่อ"
 
 msgid "TODAY'S LEARNING"
 msgstr "เรียนรู้ในวันนี้"
@@ -173,7 +173,7 @@ msgid "Bookmarks"
 msgstr "ที่คั่นหนังสือ"
 
 msgid "From Sefaria.org"
-msgstr "จาก Sefaria"
+msgstr "จาก Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "กำลังมองหาคำวิจารณ์…"
@@ -182,7 +182,7 @@ msgid "Nothing is linked to this passage."
 msgstr "ไม่มีอะไรที่เกี่ยวข้องกับบทนี้เลย ไม่มีอะไรที่เกี่ยวข้องกับบทนี้"
 
 msgid "%d places"
-msgstr "%d สถานที่"
+msgstr "%d แห่ง"
 
 msgid "Commentaries and connections"
 msgstr "คำวิจารณ์และความเชื่อมโยง ข้อคิดเห็น และความเชื่อมโยง"
@@ -191,7 +191,7 @@ msgid "Looking up %s…"
 msgstr "กำลังค้นหา %s…"
 
 msgid "No entry for %s"
-msgstr ""
+msgstr "ไม่มีรายการสำหรับ %s"
 
 msgid "Dictionaries of Sefaria"
 msgstr "พจนานุกรมของเซฟาเรีย"
@@ -227,7 +227,7 @@ msgid "Original and translation"
 msgstr "ต้นฉบับและแปล ภาษาไทย-อังกฤษ"
 
 msgid "Original only"
-msgstr "แค่ตัวแทนจำหน่ายจริงเท่านั้น"
+msgstr "เฉพาะต้นฉบับ"
 
 msgid "Translation only"
 msgstr "แค่แปลเท่านั้น ขอบคุณมากครับ"
@@ -236,10 +236,10 @@ msgid "Vowels and cantillation marks"
 msgstr "ตัวสะกดและสัญลักษณ์การแปรงเสียง สัญลักษณ์การแปรงเสียง"
 
 msgid "Vowels"
-msgstr "ตัวสะกด สัญลักษณ์สระ"
+msgstr "เครื่องหมายสระ"
 
 msgid "Letters only"
-msgstr "จดหมายเท่านั้นค่ะ ขอบคุณค่ะ"
+msgstr "เฉพาะตัวอักษร"
 
 msgid "Show"
 msgstr "แสดง"
@@ -248,10 +248,10 @@ msgid "Text size"
 msgstr "ขนาดตัวอักษร"
 
 msgid "Hebrew points"
-msgstr "ฮีบรู จุด"
+msgstr "เครื่องหมายสระฮีบรู"
 
 msgid "Translation language"
-msgstr ""
+msgstr "ภาษาของฉบับแปล"
 
 msgid "English is used where a text has no translation in it"
 msgstr "ภาษาอังกฤษใช้ในกรณีที่ไม่มีข้อความแปลไว้ในนั้น ส่วนภาษาไทยใช้ในกรณีที่ไม่มีข้อความแปลไว้ในนั้น"
@@ -272,10 +272,10 @@ msgid "Contents"
 msgstr "สารบัญ"
 
 msgid "Marked"
-msgstr "ดีมาก ถูกต้อง"
+msgstr "ทำเครื่องหมายแล้ว"
 
 msgid "Mark"
-msgstr "มาร์ค"
+msgstr "คั่นหน้า"
 
 msgid "Bookmark removed"
 msgstr "ที่คั่นหน้าถูกลบออกแล้ว คั่นหน้าถูกลบออกแล้ว"
@@ -299,10 +299,10 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "ทุกส่วนจะถูกโหลดเพียงครั้งเดียว ดังนั้นหนังสือทั้งเล่มจึงสามารถอ่านได้โดยไม่ต้องใช้ Wi-Fi"
 
 msgid "It is already saved; this loads what is missing."
-msgstr "มันถูกบันทึกไว้แล้ว นี่จะโหลดสิ่งที่ขาดหายไป มันถูกบันทึกไว้แล้ว"
+msgstr "บันทึกไว้แล้ว จะโหลดเฉพาะส่วนที่ขาด"
 
 msgid "%s is saved"
-msgstr ""
+msgstr "บันทึก %s แล้ว"
 
 msgid "%s: %d of %d"
 msgstr "%s: %d จาก %d"

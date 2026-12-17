@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "до %s"
 
 msgid "Repeats"
-msgstr "Повторения"
+msgstr "Повторяется"
 
 msgid "None"
 msgstr "Нет"
 
 msgid "When it starts"
-msgstr "Когда он начинается"
+msgstr "В момент начала"
 
 msgid "5 minutes before"
 msgstr "5 минут до"
@@ -93,10 +93,10 @@ msgid "Title"
 msgstr "Название"
 
 msgid "Starts"
-msgstr "Старт"
+msgstr "Начало"
 
 msgid "At"
-msgstr "Ат"
+msgstr "Время"
 
 msgid "Ends"
 msgstr "Конец"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Повторите"
 
 msgid "Repeat until"
-msgstr "Повторяйте до"
+msgstr "Повторять до"
 
 msgid "for ever"
 msgstr "навсегда"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Изменить"
 
 msgid "Copy to mine"
-msgstr "Копия на мою"
+msgstr "Копировать в мой"
 
 msgid "Copied to your own events"
 msgstr "Копирование в ваши собственные события"
@@ -171,10 +171,10 @@ msgid "Event"
 msgstr "Событие"
 
 msgid "read %s"
-msgstr "читать %s"
+msgstr "прочитано: %s"
 
 msgid "finished %s"
-msgstr "%s завершено"
+msgstr "дочитано: %s"
 
 msgid "Nothing planned"
 msgstr "Ничего не запланировано"
@@ -279,13 +279,13 @@ msgid "Done"
 msgstr "Готово"
 
 msgid "Show how much I read"
-msgstr "Покажите"
+msgstr "Показывать, сколько я читаю"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Небольшой бар в месяц, и книги закончились за день"
 
 msgid "Import an .ics file…"
-msgstr "Импорт"
+msgstr "Импорт файла .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Выберите файл календаря"
@@ -294,10 +294,10 @@ msgid "Export my events"
 msgstr "Экспорт моих событий"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Как Documents/Calendar"
+msgstr "Как Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Сохранено как Documents/Calendar"
+msgstr "Сохранено как Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Календари"

@@ -81,16 +81,16 @@ msgid "Copied"
 msgstr "Скопировано"
 
 msgid "Starred"
-msgstr "С участием"
+msgstr "Со звездой"
 
 msgid "Star"
 msgstr "Звезда"
 
 msgid "Kept under Starred"
-msgstr "Сохранено под Звездочками"
+msgstr "Сохранено в «Отмеченных»"
 
 msgid "No longer starred"
-msgstr "Больше не снимается"
+msgstr "Отметка снята"
 
 msgid "Full text"
 msgstr "Полный текст"
@@ -120,7 +120,7 @@ msgid "Mark as read"
 msgstr "Отметить как прочитанное"
 
 msgid "Nothing unread."
-msgstr "Ничего непрочитанного."
+msgstr "Непрочитанного нет."
 
 msgid "Nothing here yet."
 msgstr "Здесь еще ничего нет."
@@ -154,12 +154,12 @@ msgstr "Нажмите, чтобы включить или выключить"
 
 msgid "%d feed"
 msgid_plural "%d feeds"
-msgstr[0] "%d корм"
-msgstr[1] "%d корма"
-msgstr[2] "%d кормов"
+msgstr[0] "%d лента"
+msgstr[1] "%d ленты"
+msgstr[2] "%d лент"
 
 msgid "%d on"
-msgstr "%d on"
+msgstr "включено: %d"
 
 msgid "Another feed…"
 msgstr "Еще одна передача…"
@@ -189,7 +189,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Поиск новостей в фоновом режиме теперь включено."
 
 msgid "Show what the feed sends"
-msgstr "Показывает"
+msgstr "Показывать то, что присылает лента"
 
 msgid "Always load the whole article"
 msgstr "Всегда загружайте всю статью"
@@ -246,7 +246,7 @@ msgid "As an OPML file in Documents"
 msgstr "В качестве файла OPML в документах"
 
 msgid "Saved as Documents/Feeds.opml"
-msgstr "Сохранено как Documents/Feeds"
+msgstr "Сохранено как Documents/Feeds.opml"
 
 msgid "Delete loaded pictures"
 msgstr "Удалить загруженные картинки"
@@ -258,7 +258,7 @@ msgid "Settings"
 msgstr "Настройки"
 
 msgid "Feeds"
-msgstr "Каналы"
+msgstr "Ленты"
 
 msgid "Choose feeds"
 msgstr "Выберите каналы"
@@ -276,7 +276,7 @@ msgid "Not loaded yet"
 msgstr "Еще не загружено"
 
 msgid "Last look: %s"
-msgstr "Последний взгляд: %s"
+msgstr "Последняя проверка: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

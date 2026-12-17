@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "نسخ عنوان الصفحة"
 
 msgid "Address copied"
-msgstr "تم نسخ العنوان"
+msgstr "نُسخ العنوان"
 
 msgid "Remove bookmark"
 msgstr "أزل علامة التبويب"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "ترك عرض القارئ"
 
 msgid "Reader view"
-msgstr "وجهة نظر القارئ"
+msgstr "وضع القراءة"
 
 msgid "Full page (styles, pictures)"
 msgstr "صفحة كاملة (أساليب، صور)"
@@ -120,7 +120,7 @@ msgstr ""
 "تحقق من العنوان للتأكد من عدم وجود أخطاء طباعة."
 
 msgid "Stopped"
-msgstr "توقفت"
+msgstr "متوقف"
 
 msgid "Loading was stopped."
 msgstr "توقف التحميل."
@@ -129,13 +129,13 @@ msgid "This page could not be loaded"
 msgstr "لم يكن من الممكن تحميل هذه الصفحة"
 
 msgid "Try again"
-msgstr "حاول مجددًا"
+msgstr "إعادة المحاولة"
 
 msgid "Continue anyway (not secure)"
 msgstr "استمر على أي حال (غير آمن)"
 
 msgid "Open an archived copy (Wayback Machine)"
-msgstr ""
+msgstr "فتح نسخة مؤرشفة (Wayback Machine)"
 
 msgid "How to connect"
 msgstr "كيفية الاتصال"
@@ -168,7 +168,7 @@ msgid "Little content arrived without scripts. Turn JavaScript on in the browser
 msgstr "لم يصل سوى القليل من المحتوى دون النصوص. شغل جافا سكريبت في إعدادات المتصفح، أو جرب عرض القارئ."
 
 msgid "Archived copy"
-msgstr ""
+msgstr "نسخة مؤرشفة"
 
 msgid "Close"
 msgstr "إغلاق"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"يُحفظ في %s."
 
 msgid ""
 "\n"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "مسح"
 
 msgid "Clear history?"
-msgstr "التاريخ واضح؟"
+msgstr "مسح السجل؟"
 
 msgid "Every visited page is forgotten."
 msgstr "كل صفحة تمت زيارتها تنسى."
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "ذهابا وإيابا"
 
 msgid "Smallest"
-msgstr "أصغرها حجما"
+msgstr "الأصغر"
 
 msgid "Small"
 msgstr "صغير"
@@ -298,7 +302,7 @@ msgid "Large"
 msgstr "كبير"
 
 msgid "Larger"
-msgstr "أكبر حجما"
+msgstr "أكبر"
 
 msgid "Largest"
 msgstr "أكبر"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "متوقف"
 
 msgid "The site's"
-msgstr "الموقع"
+msgstr "خط الموقع"
 
 msgid "Always sans-serif"
 msgstr "دائما"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "الخط"
 
 msgid "Identify as"
-msgstr "حدد بوصفه"
+msgstr "التعريف بصفة"
 
 msgid "Clear cookies"
 msgstr "مسح ملفات تعريف الارتباط"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "تخزين %s · يخرجك من المواقع"
 
 msgid "Clear cookies?"
-msgstr "هل تريد إزالة ملفات تعريف الارتباط؟"
+msgstr "مسح ملفات تعريف الارتباط؟"
 
 msgid "You will be logged out of every site."
 msgstr "سيتم تسجيل الخروج من كل موقع."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "تم إزالة ملفات تعريف الارتباط"
 
 msgid "Clear history"
-msgstr "تاريخ واضح"
+msgstr "مسح السجل"
 
 msgid "History cleared"
 msgstr "التاريخ قد تم تطهيره"
@@ -514,7 +518,7 @@ msgid "Password"
 msgstr "كلمة المرور"
 
 msgid "Text"
-msgstr "النص"
+msgstr "نص"
 
 msgid "Done"
 msgstr "تم"
@@ -541,7 +545,7 @@ msgstr[4] "تم حجب %s إعلانا"
 msgstr[5] "تم حجب %s إعلان"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sخاص"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -565,7 +569,7 @@ msgid "Full desktop pages (small text)"
 msgstr "صفحات كاملة على سطح المكتب (نص صغير)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "أمين (GlyphexOS)"
+msgstr "صادق (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "يخبرنا بما هو؛ بعض المواقع ترسل صفحات أبسط"

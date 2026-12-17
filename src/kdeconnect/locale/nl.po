@@ -14,8 +14,8 @@ msgstr "Wil koppelen met deze lezer"
 msgid "Waiting: accept the request on the computer"
 msgstr "Wachten: accepteer het verzoek op de computer"
 
-msgid "Paired · connected%s"
-msgstr "Gekoppeld · verbonden met%s"
+msgid "Paired · connected"
+msgstr "Gekoppeld · verbonden met"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
 msgstr "Gekoppeld · nu niet bereikbaar (zelfde wifi? KDE Connect actief?"
@@ -41,14 +41,14 @@ msgstr "onbekende fout"
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
 msgstr "Wi-Fi is uitgeschakeld of niet verbonden: computers kunnen de lezer alleen vinden via Wi-Fi, en niet via een mobiele telefoon."
 
-msgid "Visible as “%s” in KDE Connect%s"
-msgstr "Zichtbaar als “%s” in KDE Connect%s"
+msgid "Visible as “%s” in KDE Connect"
+msgstr "Zichtbaar als “%s” in KDE Connect"
 
 msgid "Rename"
 msgstr "Naam wijzigen"
 
 msgid "Search again"
-msgstr "Zoek opnieuw"
+msgstr "Opnieuw zoeken"
 
 msgid "Clipboard…"
 msgstr "Klembord…"
@@ -66,10 +66,10 @@ msgstr ""
 "Installeer KDE Connect op uw computer (Linux: het kdeconnect-pakket; Windows en macOS: kdeconnect.kde.org; GNOME: de GSConnect-extensie) en houd deze op hetzelfde wifi-netwerk als de lezer. De reader verschijnt dan in de lijst met apparaten als “%s”: koppel hem vanaf daar of vanaf hier."
 
 msgid "Accept"
-msgstr "Ik ga akkoord"
+msgstr "Accepteren"
 
 msgid "Decline"
-msgstr "Afwijzing"
+msgstr "Weigeren"
 
 msgid "Send file"
 msgstr "Bestand verzenden"
@@ -78,7 +78,7 @@ msgid "More"
 msgstr "Meer"
 
 msgid "Pair"
-msgstr "Paar"
+msgstr "Koppelen"
 
 msgid "Files"
 msgstr "Bestanden"
@@ -90,7 +90,7 @@ msgid "to %s"
 msgstr "naar %s"
 
 msgid "failed: %s"
-msgstr "failed: %s"
+msgstr "mislukt: %s"
 
 msgid "Pair with %s?"
 msgstr "Koppelen met %s?"
@@ -114,16 +114,16 @@ msgid "What you copied last on the reader"
 msgstr "Wat je als laatste op de reader hebt gekopieerd"
 
 msgid "Sent"
-msgstr "Gezond"
+msgstr "Verzonden"
 
 msgid "Ping"
-msgstr "Ping"
+msgstr "Laten piepen"
 
 msgid "A notification on the computer"
 msgstr "Een melding op de computer"
 
 msgid "Pinged"
-msgstr "Pinged"
+msgstr "Seintje verstuurd"
 
 msgid "Unpair"
 msgstr "Ontkoppelen"
@@ -153,7 +153,7 @@ msgid "Copied"
 msgstr "Gekopieerd"
 
 msgid "Paired"
-msgstr "Gepaard"
+msgstr "Gekoppeld"
 
 msgid "Accept the request on the computer"
 msgstr "Accepteer het verzoek op de computer"

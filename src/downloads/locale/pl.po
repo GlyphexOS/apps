@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -18,7 +18,7 @@ msgid "%s min left"
 msgstr "Pozostały %s min"
 
 msgid "%d h %02d left"
-msgstr ""
+msgstr "zostało %d godz. %02d min"
 
 msgid "%s days left"
 msgstr "Pozostało %s dni"
@@ -53,8 +53,8 @@ msgstr "Czekamy na start"
 msgid "Connecting…"
 msgstr "Łączenie…"
 
-msgid "Getting the file list from peers…%s"
-msgstr "Pobieranie listy plików z równorzędnych komputerów…%s"
+msgid "Getting the file list from peers…"
+msgstr "Pobieranie listy plików z równorzędnych komputerów…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s peers"
@@ -65,11 +65,11 @@ msgstr "Sprawdzanie danych na karcie…"
 msgid "%s of %s"
 msgstr "%s z %s"
 
-msgid "%s peers%s"
-msgstr "%s peers%s"
+msgid "%s peers"
+msgstr "%s peerów"
 
 msgid " (%s seeds)"
-msgstr " (%s nasion)"
+msgstr " (%s seedów)"
 
 msgid "That did not work"
 msgstr "To nie zadziałało"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "Spróbuj ponownie"
 
 msgid "Resume"
-msgstr "Wracajmy do pracy"
+msgstr "Wznów"
 
 msgid "Pause"
 msgstr "Pauza"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "Usuń"
 
 msgid "Nothing downloading"
-msgstr "Nic nie trzeba pobierać"
+msgstr "Nic się nie pobiera"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  %s na liście"
@@ -150,6 +150,11 @@ msgid ""
 "\n"
 "Torrents here only download: nothing is uploaded or shared back."
 msgstr ""
+"Stuknij +, aby pobrać plik z linku, linku magnet lub pliku .torrent.\n"
+"\n"
+"Pobieranie trwa po wyjściu z aplikacji; gdy się skończy, dostaniesz powiadomienie. Książki trafiają prosto do biblioteki.\n"
+"\n"
+"Torrenty są tu tylko pobierane: nic nie jest wysyłane ani udostępniane."
 
 msgid "The copied link"
 msgstr "Skopiowany link"
@@ -164,7 +169,7 @@ msgid "Download"
 msgstr "Pobierz"
 
 msgid "A .torrent file…"
-msgstr "Plik"
+msgstr "Plik .torrent…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "Z folderu Pobrane lub z dowolnego miejsca na karcie"
@@ -188,16 +193,16 @@ msgid "Saved to"
 msgstr "Zapisałem to"
 
 msgid "From"
-msgstr "Od"
+msgstr "Źródło"
 
 msgid "Pieces"
-msgstr "Kawałki"
+msgstr "Części"
 
 msgid "%d of %d  (%s each)"
 msgstr "%d z %d (%s każdego)"
 
 msgid "Peers"
-msgstr "Rówieśnicy"
+msgstr "Peery"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
 msgstr "%d połączeń  ·  %d znane  ·  DHT %d węzłów"
@@ -221,10 +226,10 @@ msgid "The file list comes from the peers first…"
 msgstr "Lista plików pochodzi najpierw od równorzędnych użytkowników…"
 
 msgid "  (seed)"
-msgstr "  (nasion)"
+msgstr "  (seed)"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  has %d%%  ·  %s otrzymał%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  has %d%%  ·  %s otrzymał"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  czeka na swoją kolej"
@@ -301,9 +306,6 @@ msgstr "Połączenia torrentowe"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "Więcej może być szybciej; Wi-Fi ma miejsce dla około 12"
 
-msgid "%s peers"
-msgstr "%s peers"
-
 msgid "Speed limit"
 msgstr "Ograniczenie prędkości"
 
@@ -320,7 +322,7 @@ msgid "Peer exchange"
 msgstr "Wymiana między rówieśnikami"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "Dowiedz się więcej o rówieśnikach od tych, którzy są z nimi połączeni"
+msgstr "Poznawaj kolejne peery od połączonych"
 
 msgid "Clear finished downloads"
 msgstr "Wyczyść zakończone pobrania"

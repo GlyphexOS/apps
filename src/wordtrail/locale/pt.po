@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "Máquina de escrever"
 
 msgid "Stamps"
-msgstr "Selos"
+msgstr "Carimbos"
 
 msgid "Plain"
 msgstr "Simples"
 
 msgid "Disc"
-msgstr "Disc"
+msgstr "Disco"
 
 msgid "Night"
 msgstr "Noite"
@@ -90,10 +90,10 @@ msgid "Puzzle of the day"
 msgstr "Quebra-cabeça do dia"
 
 msgid "At ease"
-msgstr "À vontade"
+msgstr "Sem pressa"
 
 msgid "free"
-msgstr "livre"
+msgstr "grátis"
 
 msgid "All found"
 msgstr "Encontrado"
@@ -107,7 +107,7 @@ msgid "Back"
 msgstr "Voltar"
 
 msgid "Another one"
-msgstr "Mais um"
+msgstr "Mais uma"
 
 msgid "%d day in a row"
 msgid_plural "%d days in a row"
@@ -121,7 +121,7 @@ msgid "Done"
 msgstr "Concluído"
 
 msgid "Well done"
-msgstr "Muito bem feito"
+msgstr "Muito bem"
 
 msgid "Perfect"
 msgstr "Perfeito"
@@ -133,13 +133,13 @@ msgid "%d in a row"
 msgstr "%d em uma linha"
 
 msgid "Already there"
-msgstr "Já lá está"
+msgstr "Já encontrada"
 
 msgid "Already in the jar"
 msgstr "Já no frasco"
 
 msgid "Bonus word!"
-msgstr "Palavra de bônus!"
+msgstr "Palavra bônus!"
 
 msgid "The jar is full: 10 coins"
 msgstr "O frasco está cheio: 10 moedas"
@@ -151,13 +151,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "Isso custa %d moedas. Palavras de bônus enchem o frasco."
 
 msgid "Mix"
-msgstr "Mix"
+msgstr "Misturar"
 
 msgid "Letter"
-msgstr "Carta"
+msgstr "Letra"
 
 msgid "Letter · 10"
-msgstr "Carta · 10"
+msgstr "Letra · 10"
 
 msgid "Word"
 msgstr "Palavra"
@@ -169,7 +169,7 @@ msgid "Jar %d / 5"
 msgstr "Frasco %d / 5"
 
 msgid "Bonus words"
-msgstr "Palavras de bônus"
+msgstr "Palavras bônus"
 
 msgid "None yet: words that are real but not in the crossword."
 msgstr "Ainda nenhuma: palavras que são reais, mas não estão na palavra cruzada."
@@ -181,13 +181,13 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Word Trail"
-msgstr "Word Trail"
+msgstr "Trilha de palavras"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "Desenhe uma linha através das letras para formar uma palavra. Você também pode tocá-los um por um; toque no último duas vezes para terminar."
 
 msgid "Tiles"
-msgstr "Azulejos"
+msgstr "Peças"
 
 msgid "Ring"
 msgstr "Anel"
@@ -201,7 +201,7 @@ msgstr[0] "Abre com %d estrela"
 msgstr[1] "Abre com %d estrelas"
 
 msgid "Looks"
-msgstr "Olha"
+msgstr "Aparências"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -209,7 +209,7 @@ msgstr[0] "Você tem %d estrela"
 msgstr[1] "Você tem %d estrelas"
 
 msgid "Letters"
-msgstr "Cartas"
+msgstr "Letras"
 
 msgid "Words"
 msgstr "Palavras"
@@ -258,7 +258,7 @@ msgstr "Palavras em"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d carta"
+msgstr[0] "%d letra"
 msgstr[1] "%d letras"
 
 msgid "%d word"
@@ -268,8 +268,8 @@ msgstr[1] "%d palavras"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Feito. %d dia seguido"
+msgstr[1] "Feito. %d dias seguidos"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

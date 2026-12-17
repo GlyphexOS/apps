@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Klocka"
 
 msgid "Alarms"
-msgstr "Larm"
+msgstr "Alarm"
 
 msgid "Timer"
 msgstr "Timer"
@@ -133,8 +133,8 @@ msgstr "Klockan är inte inställd än"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Den ställs in nästa gång Wi-Fi-anslutningen upprättas och används tills dess."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Nästa alarm %s · om %s"
 
 msgid "No alarm set"
 msgstr "Inget larm"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Idag"
 
 msgid "same time"
-msgstr "samtidigt"
+msgstr "samma tid"
 
 msgid "Add a city"
 msgstr "Lägg till en stad"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Världsklocka"
 
 msgid "Move up"
-msgstr "Gå uppåt"
+msgstr "Flytta upp"
 
 msgid "Remove"
 msgstr "Ta bort"
@@ -218,19 +218,19 @@ msgid "REPEAT"
 msgstr "UPPREPA"
 
 msgid "Label"
-msgstr "Etikett"
+msgstr "Namn"
 
 msgid "Snooze"
-msgstr "Snooze"
+msgstr "Snooza"
 
 msgid "Flash the front light"
-msgstr "Blinkar framljus"
+msgstr "Blinka med belysningen"
 
 msgid "Delete this alarm"
 msgstr "Radera detta alarm"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "Delete this alarm?"
 msgstr "Ta bort alarmet?"
@@ -242,13 +242,13 @@ msgid "%s is done"
 msgstr "%s är klar"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Timer %s"
 
 msgid "Paused"
 msgstr "Pausad"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Ringer %s · även om du stänger appen eller läsaren sover"
 
 msgid "Resume"
 msgstr "Fortsätt"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Fortsätt"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Varv"
 
 msgid "Reset"
 msgstr "Återställ"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Varv visas här. Stoppuret fortsätter att köra när du stänger appen eller läsaren går i viloläge."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "VARV"
 
 msgid "LAP TIME"
 msgstr "VARVTID"
@@ -326,7 +326,7 @@ msgid "time was up"
 msgstr "tiden var ute"
 
 msgid "the reader slept"
-msgstr "läsaren sov"
+msgstr "läsaren gick i vila"
 
 msgid "book closed"
 msgstr "bok stängd"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "En kopp te"
 
 msgid "Bookworm"
-msgstr "Bokmasken"
+msgstr "Bokmal"
 
 msgid "Sunny day"
 msgstr "Solig dag"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Enkel klocka"
 
 msgid "Lectern's reading timer"
-msgstr "Talarstolens läsning timer"
+msgstr "Lecterns lästimer"
 
 msgid "timer this week"
 msgstr "timer den här veckan"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "läs med en timer"
 
 msgid "average sitting"
-msgstr "genomsnittlig sittande"
+msgstr "genomsnittligt pass"
 
 msgid "read until the end"
 msgstr "läs till slutet"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "Av"
 
 msgid "HISTORY"
-msgstr "HISTORIA"
+msgstr "HISTORIK"
 
 msgid "Clear"
 msgstr "Rensa"

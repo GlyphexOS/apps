@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "Toccare di nuovo per riprodurre da lì"
 
 msgid "Black to play"
-msgstr "Nero per giocare"
+msgstr "Muove il nero"
 
 msgid "White to play"
-msgstr "Giocare il Bianco"
+msgstr "Muove il bianco"
 
 msgid "Your turn"
 msgstr "Tocca a te"
 
 msgid "took %d"
-msgstr "ci sono voluti %d"
+msgstr "%d catturate"
 
 msgid "komi %s"
-msgstr "come %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: suono da qualche altra parte prima"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d pietre per il Nero"
 
 msgid "Board"
-msgstr "Consiglio"
+msgstr "Tavoliere"
 
 msgid "A quarter of an hour"
 msgstr "Un quarto d'ora"
 
 msgid "Play against"
-msgstr "Gioca contro"
+msgstr "Avversario"
 
 msgid "The computer"
 msgstr "Il computer"
@@ -114,7 +114,7 @@ msgid "Strength"
 msgstr "Forza"
 
 msgid "You are"
-msgstr "Lo sei"
+msgstr "Giochi con"
 
 msgid "Black (begins)"
 msgstr "Nero (inizia)"
@@ -135,7 +135,7 @@ msgid "Pass"
 msgstr "Passa"
 
 msgid "Pass?"
-msgstr "Passa?"
+msgstr "Passare?"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "Quando entrambi passano uno dopo l'altro, la partita finisce e viene contato."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "Non c'è più nulla da guadagnare: passa."
 
 msgid "Count"
-msgstr "Conte"
+msgstr "Conta"
 
 msgid "Even"
-msgstr "Pari"
+msgstr "In parità"
 
 msgid "Black leads by %s"
 msgstr "Il nero è in vantaggio di %s"

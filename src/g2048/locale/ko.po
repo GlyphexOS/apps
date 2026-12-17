@@ -5,6 +5,12 @@ msgstr ""
 "Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "SCORE"
+msgstr "점수"
+
+msgid "BEST"
+msgstr "최고 점수"
+
 msgid "%s x %s · swipe to move"
 msgstr "%s x %s · 이동하려면 쓸어넘기세요"
 
@@ -15,13 +21,13 @@ msgid "New game"
 msgstr "새 게임"
 
 msgid "Keep going"
-msgstr "계속 가"
+msgstr "계속하기"
 
 msgid "No more moves"
 msgstr "더 이상 이동하지 마세요"
 
-msgid "Score %s%s"
-msgstr ""
+msgid "Score %s"
+msgstr "점수 %s"
 
 msgid " · a new best"
 msgstr " · 새로운 최고 기록"
@@ -45,7 +51,7 @@ msgid "Only the last move can be undone"
 msgstr "마지막 이동만 실행 취소할 수 있습니다"
 
 msgid "Board size"
-msgstr "보드 크기"
+msgstr "판 크기"
 
 msgid "The classic game"
 msgstr "고전적인 게임"

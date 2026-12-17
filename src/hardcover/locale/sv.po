@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "det gick inte att skapa ditt mål på Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Ingen ”Hardcover client id.txt” i din hemmapp."
+msgstr "Ingen ”Hardcover client id.txt” i din mapp."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Ange klient-ID för din app."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Din Hardcover-app tillåter inte inloggning med en kod, så du måste logga in med en kod. Redigera den på hardcover.app/account/developer-apps och aktivera ”Bevilja enhetsauktorisering” (Device Authorization Grant)."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Din app saknar behörigheter. Redigera den på hardcover %s."
+msgstr "Din Hardcover-app saknar behörigheter. Redigera den på hardcover.app/account/developer-apps och kryssa i: %s."
 
 msgid "no answer"
 msgstr "inget svar"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Ange först klient-ID för din app."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Ingen ”Hardcover token.txt” i din hemmapp."
+msgstr "Ingen ”Hardcover token.txt” i din mapp."
 
 msgid "Type the token."
 msgstr "Skriv in token."
@@ -69,7 +69,7 @@ msgid "Want to read"
 msgstr "Vill läsa"
 
 msgid "Currently reading"
-msgstr "Läser för närvarande"
+msgstr "Läser nu"
 
 msgid "Read"
 msgstr "Läs"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "Pausad"
 
 msgid "Did not finish"
-msgstr "Inte färdig"
+msgstr "Läste inte klart"
 
 msgid "Ignored"
-msgstr "Ignoreras"
+msgstr "Ignorerad"
 
 msgid "no results"
 msgstr "inga resultat"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Skriv in token här, eller spara den som ”Hardcover token.txt” i läsarens hemkatalog (via USB eller FTP) och läs den från filen. Filen raderas när token fungerar."
 
 msgid "Type the token"
-msgstr "Skriv in token"
+msgstr "Skriv token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Läs ”Hardcover token"
+msgstr "Läs ”Hardcover token.txt”"
 
 msgid "Back"
 msgstr "Tillbaka"
 
 msgid "Hardcover"
-msgstr "Inbunden"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Håll koll på vad du läser, betygsätt och recensera böcker, håll dig till dina läsmål. Medan du läser på denna Kobo, går dina framsteg till Hardcover av sig själv."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Ange kund-ID"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Läs ”Hardcover client id"
+msgstr "Läs ”Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "Logga in med en kod"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Ändra"
 
 msgid "Use a personal token instead"
-msgstr "Använd en personlig token istället"
+msgstr "Använd en personlig token i stället"
 
 msgid "Signed in as %s"
 msgstr "Inloggad som %s"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Klient-ID för din app med hård omslag"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Från hardcover"
+msgstr "Från hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Spara"
@@ -254,8 +254,8 @@ msgstr "Anslut till Wi-Fi för att se dina böcker."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Inget på den här hyllan än. Hitta böcker i Sök, eller börja läsa en på den här Kobo-enheten."
 
-msgid "%s pages%s"
-msgstr "%s sidor%s"
+msgid "%s pages"
+msgstr "%s sidor"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Sida %d av %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Sökningen misslyckades: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Söker efter Inbunden…"
+msgstr "Söker på Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Hitta en bok på Hardcover, ange sedan dess status, betygsätt den eller lägg till den i en lista."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s bok"
 msgstr[1] "%s böcker"
 
-msgid "%s pages"
-msgstr "%s sidor"
-
 msgid "%s readers"
 msgstr "%s läsare"
 
 msgid "Search Hardcover"
-msgstr "Sök Inbunden"
+msgstr "Sök på Hardcover"
 
 msgid "Everyone"
 msgstr "Alla"
@@ -344,7 +341,7 @@ msgid "Put it on a shelf first"
 msgstr "Sätt den på en hylla först, lägg den i en låda"
 
 msgid "Not changed: %s"
-msgstr "Inte förändrat: %s"
+msgstr "Inte ändrat: %s"
 
 msgid "Remove from your shelves?"
 msgstr "Ta bort från dina hyllor?"
@@ -389,7 +386,7 @@ msgid "The line you want to remember"
 msgstr "Raden du vill komma ihåg"
 
 msgid "Quote saved"
-msgstr "Offert sparad"
+msgstr "Citatet sparat"
 
 msgid "Could not load the journal"
 msgstr "Det gick inte att läsa in journalen"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "Listan är tom."
 
 msgid "Refreshing…"
-msgstr "Uppfriskande…"
+msgstr "Uppdaterar…"
 
 msgid "You"
 msgstr "Du"
@@ -538,7 +535,7 @@ msgid "Nothing yet."
 msgstr "Ingenting ännu."
 
 msgid "Sign out%s"
-msgstr "Logga ut %s"
+msgstr "Logga ut%s"
 
 msgid " · %s pages"
 msgstr " · %s sidor"
@@ -547,7 +544,7 @@ msgid "Linked"
 msgstr "Länkad"
 
 msgid "Search Hardcover…"
-msgstr "Sök Inbunden…"
+msgstr "Sök på Hardcover…"
 
 msgid "Search for %s"
 msgstr "Sök efter %s"
@@ -562,7 +559,7 @@ msgid "Which book is “%s”?"
 msgstr "Vilken bok är ”%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Synkat"
 
 msgid "Requests"
 msgstr "Förfrågningar"
@@ -571,7 +568,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Gratis medlem: 5 000 per månad"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Supporter: 50 000 per månad"
+msgstr "Stödmedlem: 50 000 i månaden"
 
 msgid "Who can see the quotes?"
 msgstr "Vem kan se citaten?"

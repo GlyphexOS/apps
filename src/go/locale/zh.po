@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Beginner"
-msgstr "新手"
+msgstr "初级"
 
 msgid "Easy"
 msgstr "简单"
@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "专家"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "每步最多思考十二秒"
 
 msgid "A draw"
 msgstr "平局"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "区域评分:活石及其周围的位置。 棋盘上的小方格显示谁得到什么;有不同颜色的方格的石头被视为死了。"
 
 msgid "The computer passes"
-msgstr "电脑通过了"
+msgstr "电脑停一手"
 
 msgid "The computer gives up."
 msgstr "电脑放弃了."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "再点击一次即可在那里播放"
 
 msgid "Black to play"
-msgstr "黑色的牌"
+msgstr "轮到黑方"
 
 msgid "White to play"
-msgstr "白方出局"
+msgstr "轮到白方"
 
 msgid "Your turn"
 msgstr "轮到你了"
 
 msgid "took %d"
-msgstr "花了 %d"
+msgstr "提子 %d"
 
 msgid "komi %s"
-msgstr "来自 %s"
+msgstr "贴目 %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "Ko: 先去别的地方玩吧"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "黑色的 %d 石头"
 
 msgid "Board"
-msgstr "板子"
+msgstr "棋盘"
 
 msgid "A quarter of an hour"
-msgstr ""
+msgstr "一刻钟"
 
 msgid "Play against"
-msgstr "对手打牌"
+msgstr "对手"
 
 msgid "The computer"
 msgstr "电脑"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "一个朋友，在这个读者"
 
 msgid "Strength"
-msgstr "力量"
+msgstr "棋力"
 
 msgid "You are"
-msgstr "你是"
+msgstr "你执"
 
 msgid "Black (begins)"
-msgstr "黑(开始)"
+msgstr "黑方（先行）"
 
 msgid "White"
-msgstr "白色"
+msgstr "白方"
 
 msgid "Handicap"
-msgstr "残疾"
+msgstr "让子"
 
 msgid "Komi"
 msgstr "科米人"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "白方第二步的分数"
 
 msgid "Pass"
-msgstr "通过"
+msgstr "停一手"
 
 msgid "Pass?"
-msgstr "通过了吗？"
+msgstr "停一手？"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "当两个球连续通过时，游戏结束并计数。"
@@ -150,16 +150,16 @@ msgid "Nothing left to gain: pass."
 msgstr "没有什么可获得的了：通过。"
 
 msgid "Count"
-msgstr "伯爵"
+msgstr "数子"
 
 msgid "Even"
-msgstr "偶数"
+msgstr "势均力敌"
 
 msgid "Black leads by %s"
-msgstr ""
+msgstr "黑方领先 %s"
 
 msgid "White leads by %s"
-msgstr ""
+msgstr "白方领先 %s"
 
 msgid "Rules"
 msgstr "规则"

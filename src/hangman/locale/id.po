@@ -17,14 +17,33 @@ msgstr "Sulit"
 msgid "All"
 msgstr "Semua"
 
+msgid "Animals"
+msgstr "Hewan"
+
+msgid "Countries"
+msgstr "Negara"
+
+msgid "Food"
+msgstr "Makanan"
+
+msgid "Books"
+msgstr "Buku"
+
+msgid "Science"
+msgstr "Sains"
+
+msgid "Everyday"
+msgstr "Sehari-hari"
+
 msgid "Your friend's word"
 msgstr "Kata temanmu"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d menang · %d kalah · rekor %d (best %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s salah %s tersisa"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Sisa %s kesalahan"
 
 msgid "Not in the word: %s"
 msgstr "Tidak dalam kata: %s"
@@ -57,7 +76,7 @@ msgid "%s words"
 msgstr "%s kata"
 
 msgid "Hangman"
-msgstr "Hangman"
+msgstr "Algojo"
 
 msgid "Category"
 msgstr "Kategori"
@@ -75,10 +94,10 @@ msgid "Letters and spaces"
 msgstr "Huruf dan ruang"
 
 msgid "Play"
-msgstr "Mainkan"
+msgstr "Main"
 
 msgid "At least two letters"
 msgstr "Setidaknya dua huruf"
 
 msgid "Give up"
-msgstr "Menyerahlah"
+msgstr "Menyerah"

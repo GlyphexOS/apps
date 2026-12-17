@@ -161,8 +161,7 @@ local function update_header()
   header.title = (doc.dirty and "• " or "") .. title_of()
   local lay = page_layout()
   local first, last = lay[1] and lay[1].line or 1, lay[#lay] and lay[#lay].line or 1
-  header.subtitle = trf("Lines %d–%d of %d%s%s", first, last, #doc.lines, doc.crlf and tr(" · CRLF") or "",
-    doc.binary and tr(" · binary file (view only)") or "")
+  header.subtitle = trf("Lines %d–%d of %d", first, last, #doc.lines) .. (doc.crlf and tr(" · CRLF") or "") .. (doc.binary and tr(" · binary file (view only)") or "")
 end
 
 local function redraw(kind)
@@ -409,7 +408,7 @@ local function more_menu(r)
 end
 
 screen = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-header = screen:add(ui.Header{ title = tr("Text Editor"), back = leave, actions = {
+header = screen:add(ui.Header{ title = tr("Text Editor"), back = false, actions = {
   { icon = "search", fn = function() ask_find() end },
   { label = tr("Edit page"), filled = true, fn = function() edit_page() end },
   { icon = "more", fn = function(r) more_menu(r) end },
@@ -445,7 +444,9 @@ local function start_screen()
         if open_path(p) then ui.pop_screen(); goto_line(1); redraw("full") end end }
     end
   end
-  ui.list_screen{ title = tr("Text Editor"), items = items, on_back = function() gx.exit() end }
+  local start = ui.list_screen{ title = tr("Text Editor"), items = items }
+  start.header.back = false       -- the first screen: Back in the top bar closes the app
+  start.header:redraw("text")
 end
 
 if arg ~= "" and not arg:match("^pick") then open_path(arg) else ui.after(10, start_screen) end

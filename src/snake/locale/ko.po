@@ -6,25 +6,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Relaxed"
-msgstr "편안해요"
+msgstr "여유 있게"
 
 msgid "Normal"
 msgstr "보통"
 
 msgid "Fast"
-msgstr "빨리요"
+msgstr "빠름"
 
 msgid "Score %s"
 msgstr "점수 %s"
 
-msgid "Best %s · %s%s"
-msgstr ""
+msgid "Best %s"
+msgstr "최고 %s"
 
 msgid ", walls"
-msgstr ", 벽"
+msgstr ", 벽 있음"
 
 msgid ", wraps around"
-msgstr ", 주위에 감싸인다"
+msgstr ", 벽 없음"
 
 msgid "Game over · tap to play again"
 msgstr "게임 종료 · 다시 재생하려면 탭합니다"
@@ -42,10 +42,10 @@ msgid " · walls"
 msgstr " · 벽"
 
 msgid " · wraps around"
-msgstr " · 주위에 감싸인다"
+msgstr " · 벽 없음"
 
 msgid "Walls: on"
-msgstr "벽: 켜짐"
+msgstr "벽: 켬"
 
 msgid "Walls: off (wraps around)"
 msgstr "벽: 꺼짐 (주위를 감싸고)"

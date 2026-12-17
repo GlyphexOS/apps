@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s jest teraz szary (%s)."
 
 msgid "file is"
-msgstr "plik is"
+msgstr "plik"
 
 msgid "files are"
-msgstr "pliki są"
+msgstr "pliki"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s stało się %s: %s%% mniej."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s jest już szary."
 
 msgid "file was"
-msgstr "plik was"
+msgstr "plik"
 
 msgid "files were"
-msgstr "pliki były"
+msgstr "pliki"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s pozostawiono w obecnym stanie (format, którego nie można zapisać lub jest uszkodzony)."
 
 msgid "picture was"
-msgstr "zdjęcie było"
+msgstr "obraz"
 
 msgid "pictures were"
-msgstr "zdjęcia były"
+msgstr "obrazy"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Zatrzymano: reszta nie została zmieniona."
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Szare kopie przechodzą do folderu Obrazy/Skala szarości, oryginały pozostają."
 
 msgid "Convert"
-msgstr "Przelicz"
+msgstr "Przekształć"
 
 msgid "Pictures"
 msgstr "Obrazy"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "Zmieniają się tylko zdjęcia, tekst, notatki i Twoje miejsce w książce pozostają takie same.\n"
 "\n"
-"Zastąp: szara wersja zajmuje miejsce książki. Zachowaj oba: jest on dodawany obok niego jako „… (szary)“”."
+"Zastąp: szara wersja zajmuje miejsce książki. Zachowaj oba: jest on dodawany obok niego jako „… (szary)”."
 
 msgid ""
 "%s\n"
@@ -150,7 +150,7 @@ msgid "Replace"
 msgstr "Wymień"
 
 msgid "Search: “%s”"
-msgstr "Szukaj: „%s“”"
+msgstr "Szukaj: „%s”"
 
 msgid "Search…"
 msgstr "Szukaj…"
@@ -189,7 +189,7 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "W bibliotece nie ma jeszcze plików EPUB, CBZ ani CBR. (Książki w formacie PDF i MOBI nie mogą być zmieniane"
 
 msgid "Nothing matches."
-msgstr "Nic się nie zgadza."
+msgstr "Nic nie pasuje."
 
 msgid "High"
 msgstr "Wysoka"

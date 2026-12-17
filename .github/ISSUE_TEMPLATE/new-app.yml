@@ -1,0 +1,18 @@
+name: I want to make an app
+description: Tell us before you put a lot of work into it
+labels: [new app]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What will it do?", description: "A few sentences. What is it for, and for whom?" }
+    validations: { required: true }
+  - type: input
+    id: services
+    attributes: { label: "Does it use an online service?", placeholder: "No / open-meteo.com, free, no account" }
+  - type: checkboxes
+    id: policies
+    attributes:
+      label: Policies
+      options:
+        - label: I have read POLICIES.md
+          required: true

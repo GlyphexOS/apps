@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s ganha por xeque-mate"
 
 msgid "White"
-msgstr "Branco"
+msgstr "Brancas"
 
 msgid "Black"
-msgstr "Preto"
+msgstr "Pretas"
 
 msgid "Checkmate: you win!"
 msgstr "Xeque-mate: você ganha!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Xeque-mate: o computador ganha"
 
 msgid "Draw: stalemate"
-msgstr "Empate: impasse"
+msgstr "Empate: rei afogado"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Empate: 50 lances sem captura ou peão, com um único lance de peão"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Pensando…"
 
 msgid "%s to move%s"
-msgstr "%s para mover%s"
+msgstr "Vez de: %s%s"
 
 msgid " · check!"
-msgstr " · check!"
+msgstr " · xeque!"
 
-msgid "Your move%s"
-msgstr "Seu lance%s"
+msgid "Your move"
+msgstr "Seu lance"
 
 msgid " · you are in check!"
 msgstr " · você está em cheque!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Ainda não há movimentos"
 
 msgid "Queen"
-msgstr "Rainha"
+msgstr "Dama"
 
 msgid "Rook"
-msgstr "Fumo"
+msgstr "Torre"
 
 msgid "Bishop"
 msgstr "Bispo"
 
 msgid "Knight"
-msgstr "Cavaleiro"
+msgstr "Cavalo"
 
 msgid "Promote to"
-msgstr "Promover para"
+msgstr "Promover a"
 
 msgid "Game over"
 msgstr "Fim do jogo"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "avança"
 
 msgid "%s plies"
-msgstr "%s plis"
+msgstr "%s meios-lances"
 
 msgid "Thinking time"
-msgstr "Tempo de pensar"
+msgstr "Tempo para pensar"
 
 msgid "the most it thinks per move"
 msgstr "o máximo que ele pensa por lance"
@@ -138,7 +138,7 @@ msgid "accepts (%s)"
 msgstr "aceita (%s)"
 
 msgid "Piece activity"
-msgstr "Atividade de peça"
+msgstr "Atividade das peças"
 
 msgid "how much it values active pieces"
 msgstr "o quanto ele valoriza peças ativas"
@@ -150,10 +150,10 @@ msgid "how much it shelters its king"
 msgstr "quanto ela acolhe o seu rei"
 
 msgid "Pawn structure"
-msgstr "Estrutura de peão"
+msgstr "Estrutura de peões"
 
 msgid "passed, isolated pawns"
-msgstr "passaram, peões isolados"
+msgstr "peões passados e isolados"
 
 msgid "Positional weight"
 msgstr "Peso posicional"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Redefinir"
 
 msgid "Opening book"
-msgstr "Livro de abertura"
+msgstr "Livro de aberturas"
 
 msgid "known first moves, for variety"
 msgstr "primeiros movimentos conhecidos, para variedade"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Dica"
 
 msgid "Flip"
-msgstr "Vire"
+msgstr "Virar"
 
 msgid "More"
 msgstr "Mais"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · dois jogadores"
 
 msgid "Resign"
-msgstr "Renunciar"
+msgstr "Desistir"
 
 msgid "You resigned"
-msgstr "Você renunciou"
+msgstr "Você desistiu"
 
 msgid "Hide coordinates"
 msgstr "Ocultar coordenadas"

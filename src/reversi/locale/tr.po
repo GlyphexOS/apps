@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Beginner"
-msgstr "Acemi"
+msgstr "Başlangıç"
 
 msgid "Sees one move ahead and makes mistakes"
 msgstr "Bir hareketi ileriye doğru görür ve hatalar yapar"
@@ -63,10 +63,10 @@ msgid "The game is over"
 msgstr "Oyun bitti"
 
 msgid "Black to play"
-msgstr "Siyah oynar"
+msgstr "Sıra siyahta"
 
 msgid "White to play"
-msgstr "Beyaz oynar"
+msgstr "Sıra beyazda"
 
 msgid "Your turn"
 msgstr "Sıra sende"
@@ -75,7 +75,7 @@ msgid "Two players"
 msgstr "İki oyuncu"
 
 msgid "Play against"
-msgstr "Karşısında oyna"
+msgstr "Rakip"
 
 msgid "The computer"
 msgstr "Bilgisayar"
@@ -87,7 +87,7 @@ msgid "Strength"
 msgstr "Güç"
 
 msgid "You are"
-msgstr "Sen öylesin"
+msgstr "Siz"
 
 msgid "Black (begins)"
 msgstr "Siyah (başlar)"
@@ -96,7 +96,7 @@ msgid "White"
 msgstr "Beyaz"
 
 msgid "Show where one can play"
-msgstr "Nerede oynandığını göster"
+msgstr "Nereye oynanabileceğini göster"
 
 msgid "Yes"
 msgstr "Evet"

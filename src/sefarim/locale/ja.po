@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "ハシディズム"
 
 msgid "Commentary"
-msgstr ""
+msgstr "注釈"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "ハラハー"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "ユダヤ思想"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "カバラ"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "典礼"
 
 msgid "Midrash"
-msgstr ""
+msgstr "ミドラーシュ"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "ミシュナー"
 
 msgid "Musar"
-msgstr ""
+msgstr "ムーサル"
 
 msgid "Other"
 msgstr "その他"
 
 msgid "Reference"
-msgstr ""
+msgstr "参考書"
 
 msgid "Responsa"
-msgstr ""
+msgstr "レスポンサ"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "第二神殿"
 
 msgid "Talmud"
-msgstr ""
+msgstr "タルムード"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "タナハ"
 
 msgid "Targum"
-msgstr ""
+msgstr "タルグム"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "トセフタ"
 
 msgid "saved"
 msgstr "救われた"
@@ -152,7 +152,7 @@ msgid "Settings"
 msgstr "設定"
 
 msgid "CONTINUE READING"
-msgstr "読み続けて"
+msgstr "続きを読む"
 
 msgid "TODAY'S LEARNING"
 msgstr "今日の学習"
@@ -173,7 +173,7 @@ msgid "Bookmarks"
 msgstr "ブックマーク"
 
 msgid "From Sefaria.org"
-msgstr "Sefaria"
+msgstr "Sefaria.orgより"
 
 msgid "Looking up the commentaries…"
 msgstr "注釈を調べてみたら…"
@@ -182,7 +182,7 @@ msgid "Nothing is linked to this passage."
 msgstr "この文字列にリンクするものは何もありません。"
 
 msgid "%d places"
-msgstr "%d の場所"
+msgstr "%dか所"
 
 msgid "Commentaries and connections"
 msgstr "注釈と関連性"
@@ -227,7 +227,7 @@ msgid "Original and translation"
 msgstr "原文と翻訳"
 
 msgid "Original only"
-msgstr "オリジナルのみ"
+msgstr "原文のみ"
 
 msgid "Translation only"
 msgstr "翻訳のみです"
@@ -236,10 +236,10 @@ msgid "Vowels and cantillation marks"
 msgstr "母音とカンチレーションマーク"
 
 msgid "Vowels"
-msgstr "母音"
+msgstr "母音記号"
 
 msgid "Letters only"
-msgstr "文字のみです"
+msgstr "文字のみ"
 
 msgid "Show"
 msgstr "表示"
@@ -248,7 +248,7 @@ msgid "Text size"
 msgstr "文字サイズ"
 
 msgid "Hebrew points"
-msgstr "ヘブライ語の点"
+msgstr "ヘブライ語の母音記号"
 
 msgid "Translation language"
 msgstr "翻訳言語"
@@ -272,10 +272,10 @@ msgid "Contents"
 msgstr "目次"
 
 msgid "Marked"
-msgstr "いいぞ"
+msgstr "しおり済み"
 
 msgid "Mark"
-msgstr "マーク"
+msgstr "しおり"
 
 msgid "Bookmark removed"
 msgstr "ブックマークを削除しました"
@@ -299,13 +299,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "各部分は一度にロードされるので、Wi-Fiなしでも本全体を読むことができる。"
 
 msgid "It is already saved; this loads what is missing."
-msgstr "すでに保存されています。"
+msgstr "すでに保存済みです。足りない分だけ読み込みます。"
 
 msgid "%s is saved"
 msgstr "%s が保存されました"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s: %d / %d"
 
 msgid "There is no text here."
 msgstr "ここにはテキストがありません。"
@@ -317,7 +317,7 @@ msgid "%d parts could not be loaded"
 msgstr "%d のパーツを読み込めませんでした"
 
 msgid "no connection"
-msgstr "繋がらない"
+msgstr "接続なし"
 
 msgid "The search did not work"
 msgstr "検索は失敗しました"

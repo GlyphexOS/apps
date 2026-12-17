@@ -9,19 +9,19 @@ msgid "Also:"
 msgstr "อีกอย่าง:"
 
 msgid "Did you mean?"
-msgstr "หมายความว่าไงนะ?"
+msgstr "คุณหมายถึงคำนี้หรือไม่"
 
 msgid "Starts like it"
-msgstr "เริ่มต้นแบบนี้แหละ มันก็แค่นั้น"
+msgstr "ขึ้นต้นเหมือนกัน"
 
 msgid "“%s” is not in %s"
-msgstr ""
+msgstr "ไม่มี “%s” ใน %s"
 
 msgid "any dictionary: none is switched on."
 msgstr "ไม่มีพจนานุกรม: ไม่มีพจนานุกรมเปิดใช้งาน"
 
 msgid "your dictionaries"
-msgstr "พจนานุกรมของคุณ คำแปลของคำต่างๆ"
+msgstr "พจนานุกรมของคุณ"
 
 msgid "Added to favourites"
 msgstr "เพิ่มไปยังโปรดๆ เสร็จแล้ว"
@@ -39,10 +39,10 @@ msgid "Reset flashcard progress"
 msgstr "ตั้งค่าความคืบหน้าของฟล๊อกการ์ดใหม่"
 
 msgid "Card reset"
-msgstr "รีเซ็ตการ์ด"
+msgstr "รีเซ็ตบัตรแล้ว"
 
 msgid "   ·   “%s” is a form of “%s”"
-msgstr ""
+msgstr "   ·   “%s” เป็นรูปหนึ่งของ “%s”"
 
 msgid "Type a word"
 msgstr "พิมพ์คำ"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "เพิ่ง"
 
 msgid "did you mean?"
-msgstr "หมายความว่าไง?"
+msgstr "คุณหมายถึงคำนี้หรือไม่"
 
 msgid "No matches"
-msgstr "ไม่มีไฟ ไม่มีแมตช์"
+msgstr "ไม่พบผลลัพธ์"
 
 msgid "Look up"
 msgstr "ค้นหาคำ"
@@ -69,7 +69,7 @@ msgid "in %s"
 msgstr "ใน %s"
 
 msgid "Recent searches"
-msgstr "การค้นหาล่าสุด คำค้นหาล่วงหน้า"
+msgstr "การค้นหาล่าสุด"
 
 msgid "Favourites"
 msgstr "รายการโปรด"
@@ -99,13 +99,13 @@ msgid "The list of words you looked up while reading is cleared."
 msgstr "รายการคำที่คุณค้นหาขณะอ่านจะถูกลบออก โปรดตรวจสอบว่ามีคำใดบ้างที่อยู่ในรายการนั้น"
 
 msgid "Flashcards"
-msgstr ""
+msgstr "บัตรคำ"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "ฟล๊อกการ์ดของคุณคือคำโปรดของคุณ%s คำที่คุณชอบที่สุดคืออะไร เพิ่มคำใดคำหนึ่งลงในคำจำกัดความของคำนั้นๆ เพื่อเพิ่มคำนั้นๆ เข้าไป"
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "บัตรคำของคุณคือคำโปรดและคำที่ค้นระหว่างอ่าน ติดดาวที่คำในหน้าความหมายเพื่อเพิ่ม"
 
-msgid " and the words you looked up while reading"
-msgstr " และคำที่คุณค้นหา ขณะอ่าน"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "บัตรคำของคุณคือคำโปรด ติดดาวที่คำในหน้าความหมายเพื่อเพิ่ม"
 
 msgid "OK"
 msgstr "โอเค เอาล่ะ"
@@ -113,23 +113,18 @@ msgstr "โอเค เอาล่ะ"
 msgid "All done"
 msgstr "เสร็จแล้ว เรียบร้อย"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr "วันนี้ไม่มีไพ่ที่จะอ่านอีก (%s ในเด็คของคุณ) %s"
+msgid "No card to review today (%s in your deck)."
+msgstr "วันนี้ไม่มีบัตรให้ทบทวน (ในชุดมี %s ใบ)"
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"คนต่อไปจะกลับมาใน %s วัน%s"
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "บัตรถัดไปจะกลับมาในอีก %s วัน"
 
 msgid "Review all anyway"
-msgstr "ยังไงก็ต้องตรวจดูให้หมด"
+msgstr "ทบทวนทั้งหมดต่อไป"
 
 msgid "Done for today"
-msgstr "วันนี้ก็เสร็จแล้ว สำหรับวันนี้"
+msgstr "เสร็จแล้วสำหรับวันนี้"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d จำได้ %d ต้องซ้อมอีกครั้ง"
@@ -156,10 +151,10 @@ msgid "Show the meaning"
 msgstr "แสดงความหมาย"
 
 msgid "Again"
-msgstr "อีกครั้ง อีกที"
+msgstr "อีกครั้ง"
 
 msgid "I knew it"
-msgstr ""
+msgstr "ฉันรู้คำนี้"
 
 msgid "No dictionary is switched on"
 msgstr "ไม่มีพจนานุกรมเปิดใช้งาน"
@@ -186,7 +181,7 @@ msgid "  ·  included"
 msgstr "  ·  รวมอยู่ในราคา"
 
 msgid "Move up"
-msgstr "ขึ้นไปข้างบน เร็วเข้า"
+msgstr "เลื่อนขึ้น"
 
 msgid "About this dictionary"
 msgstr "เกี่ยวกับพจนานุกรมนี้"
@@ -227,10 +222,11 @@ msgstr ""
 "คลิกพจนานุกรมเพื่อเปิดหรือปิดมัน; กดปุ่มไว้เพื่อย้ายมันขึ้น (ผลลัพธ์จะแสดงในลำดับนี้) คลิกพจนานุกรมเพื่อเปิดหรือปิดมัน; กดปุ่มไว้เพื่อย้ายมันลง (ผลลัพธ์จะแสดงในลำดับนี้) เลคเตอร์น์ใช้พจนานุกรมเดียวกัน เช่นเดียวกับ Lectern"
 
 msgid "Rescan"
-msgstr "รีสแคน"
+msgstr "สแกนใหม่"
 
-msgid "%s dictionar%s found"
-msgstr ""
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "พบพจนานุกรม %s เล่ม"
 
 msgid "Small"
 msgstr "เล็ก"
@@ -251,7 +247,7 @@ msgid "On the first screen"
 msgstr "บนหน้าจอแรก"
 
 msgid "Remember searches"
-msgstr "จำการค้นหาไว้"
+msgstr "จำการค้นหา"
 
 msgid "Keep a list of the words you look up"
 msgstr "เก็บรายชื่อคำที่คุณค้นหาไว้"
@@ -275,7 +271,7 @@ msgid "Reset"
 msgstr "รีเซ็ต"
 
 msgid "Flashcards reset"
-msgstr "รีเซ็ตฟล๊อกการ์ด รีเซ็ตไอคอน"
+msgstr "รีเซ็ตบัตรคำแล้ว"
 
 msgid "Settings"
 msgstr "การตั้งค่า"
@@ -299,7 +295,7 @@ msgid "%s to review today"
 msgstr "%s ที่จะต้องตรวจสอบในวันนี้"
 
 msgid "Nothing to review"
-msgstr "ไม่มีอะไรให้รีวิวเลย ไม่มีอะไรให้รีวิว"
+msgstr "ไม่มีอะไรให้ทบทวน"
 
 msgid "Browse A–Z"
 msgstr "ค้นหา A–Z"

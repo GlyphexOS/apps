@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Легкий"
+msgstr "Легко"
 
 msgid "Medium"
 msgstr "Середній"
 
 msgid "Hard"
-msgstr "Складний"
+msgstr "Складно"
 
 msgid "Custom"
 msgstr "Власне"
@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s виграв шах-мат"
 
 msgid "White"
-msgstr "Білий"
+msgstr "Білі"
 
 msgid "Black"
-msgstr "Чорний"
+msgstr "Чорні"
 
 msgid "Checkmate: you win!"
 msgstr "Мат: ви виграли!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Мат: комп'ютер виграв"
 
 msgid "Draw: stalemate"
-msgstr "Ніч: тупик"
+msgstr "Нічия: пат"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Нічия: 50 ходів без взяття або ходу пішака"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Думає…"
 
 msgid "%s to move%s"
-msgstr "%s для ходу%s"
+msgstr "Ходять: %s%s"
 
 msgid " · check!"
-msgstr " · перевірка!"
+msgstr " · шах!"
 
-msgid "Your move%s"
-msgstr "Ваш хід%s"
+msgid "Your move"
+msgstr "Твій хід"
 
 msgid " · you are in check!"
 msgstr " · Ви в шах!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Ще немає ходу"
 
 msgid "Queen"
-msgstr "Королева"
+msgstr "Ферзь"
 
 msgid "Rook"
-msgstr "Рок"
+msgstr "Тура"
 
 msgid "Bishop"
-msgstr "Епископ"
+msgstr "Слон"
 
 msgid "Knight"
-msgstr "Лицар"
+msgstr "Кінь"
 
 msgid "Promote to"
-msgstr "Пропоную"
+msgstr "Перетворити на"
 
 msgid "Game over"
 msgstr "Гра закінчена"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "може здатися"
 
 msgid "%s plies"
-msgstr "%s шарів"
+msgstr "%s півходів"
 
 msgid "Thinking time"
-msgstr "Час подумати"
+msgstr "Час на хід"
 
 msgid "the most it thinks per move"
 msgstr "максимально, що він думає за хід"
@@ -126,19 +126,19 @@ msgid "chance of a random move"
 msgstr "шанс випадкового ходу"
 
 msgid "Draws"
-msgstr "Нічия"
+msgstr "Нічиї"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "нижче 0 він радо робить ставки, вище 0 він грає"
 
 msgid "avoids (%s)"
-msgstr "уникнення (%s)"
+msgstr "уникає (%s)"
 
 msgid "accepts (%s)"
 msgstr "приймає (%s)"
 
 msgid "Piece activity"
-msgstr "Діяльність з фігурами"
+msgstr "Активність фігур"
 
 msgid "how much it values active pieces"
 msgstr "наскільки вона цінує активні фігури"
@@ -150,13 +150,13 @@ msgid "how much it shelters its king"
 msgstr "як вона приховує свого короля"
 
 msgid "Pawn structure"
-msgstr "Структура пішака"
+msgstr "Пішакова структура"
 
 msgid "passed, isolated pawns"
-msgstr "пройшли, ізольовані пішаки"
+msgstr "прохідні та ізольовані пішаки"
 
 msgid "Positional weight"
-msgstr "Позиційний вага"
+msgstr "Вага позиції"
 
 msgid "position against material"
 msgstr "позиція проти матеріалу"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Скинути"
 
 msgid "Opening book"
-msgstr "Книга відкриття"
+msgstr "Дебютна книга"
 
 msgid "known first moves, for variety"
 msgstr "відомі перші ходи, для різноманітності"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · двоє гравців"
 
 msgid "Resign"
-msgstr "Пішов у відставку"
+msgstr "Здатися"
 
 msgid "You resigned"
-msgstr "Ви пішли у відставку"
+msgstr "Ви здалися"
 
 msgid "Hide coordinates"
 msgstr "Сховати координати"

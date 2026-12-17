@@ -13,7 +13,7 @@ local API = "https://www.sefaria.org/api/"
 
 -- ---------------------------------------------------------------- settings, places, bookmarks
 
-store.state = { show = "both", size = 32, lang = "en", vowels = "all", layout = "stacked", history = {}, marks = {}, saved = {} }
+store.state = { show = "both", size = 32, lang = ({ fr = "fr", de = "de", es = "es", ru = "ru", it = "it", pt = "pt", pl = "pl", fa = "fa", ar = "ar" })[gx.i18n.code] or "en", vowels = "all", layout = "stacked", history = {}, marks = {}, saved = {} }
 do
   local t = json.decode(gx.fs.read("state.json") or "")
   if type(t) == "table" then for k, v in pairs(t) do store.state[k] = v end end

@@ -9,7 +9,7 @@ msgid "Paper"
 msgstr "कागज"
 
 msgid "Pebbles"
-msgstr "पत्थर"
+msgstr "कंकड़"
 
 msgid "Ink"
 msgstr "स्याही"
@@ -18,13 +18,13 @@ msgid "Typewriter"
 msgstr "टाइपराइटर"
 
 msgid "Stamps"
-msgstr "डाक टिकट"
+msgstr "मुहरें"
 
 msgid "Plain"
 msgstr "सादा"
 
 msgid "Disc"
-msgstr "डिस्क"
+msgstr "चक्र"
 
 msgid "Night"
 msgstr "रात"
@@ -93,7 +93,7 @@ msgid "At ease"
 msgstr "आराम से"
 
 msgid "free"
-msgstr "मुफ्त"
+msgstr "मुफ़्त"
 
 msgid "All found"
 msgstr "सब मिला"
@@ -121,10 +121,10 @@ msgid "Done"
 msgstr "हो गया"
 
 msgid "Well done"
-msgstr "अच्छा किया"
+msgstr "शाबाश"
 
 msgid "Perfect"
-msgstr "ठीक है"
+msgstr "बढ़िया"
 
 msgid "%d points"
 msgstr "%d अंक"
@@ -133,7 +133,7 @@ msgid "%d in a row"
 msgstr "एक पंक्ति में %d"
 
 msgid "Already there"
-msgstr "पहले से ही वहाँ है"
+msgstr "पहले ही मिल चुका"
 
 msgid "Already in the jar"
 msgstr "पहले से ही जार में है"
@@ -151,13 +151,13 @@ msgid "That costs %d coins. Bonus words fill the jar."
 msgstr "इसकी लागत %d सिक्के है। बोनस शब्दों से जार भरें।"
 
 msgid "Mix"
-msgstr "मिश्रण"
+msgstr "मिलाएँ"
 
 msgid "Letter"
-msgstr "पत्र"
+msgstr "अक्षर"
 
 msgid "Letter · 10"
-msgstr "10"
+msgstr "अक्षर · 10"
 
 msgid "Word"
 msgstr "शब्द"
@@ -181,16 +181,16 @@ msgid "OK"
 msgstr "ठीक है"
 
 msgid "Word Trail"
-msgstr "शब्द ट्रेल"
+msgstr "शब्द पथ"
 
 msgid "Draw a line through the letters to make a word. You can also tap them one by one; tap the last one twice to finish."
 msgstr "एक शब्द बनाने के लिए अक्षरों के बीच से एक रेखा खींचिए। आप उन्हें एक-एक करके टैप भी कर सकते हैं; अंतिम को समाप्त करने के लिए दो बार टैप करें।"
 
 msgid "Tiles"
-msgstr "टाइल्स"
+msgstr "टाइलें"
 
 msgid "Ring"
-msgstr "रिंग"
+msgstr "घेरा"
 
 msgid "Backdrop"
 msgstr "पृष्ठभूमि"
@@ -201,7 +201,7 @@ msgstr[0] "%d सितारे के साथ खुलता है"
 msgstr[1] "%dसितारों के साथ खुलता है"
 
 msgid "Looks"
-msgstr "देखो"
+msgstr "रूप"
 
 msgid "You have %d star"
 msgid_plural "You have %d stars"
@@ -209,13 +209,13 @@ msgstr[0] "आपके पास %d तारा है"
 msgstr[1] "आपके पास%dसितारों है"
 
 msgid "Letters"
-msgstr "पत्र"
+msgstr "अक्षर"
 
 msgid "Words"
 msgstr "शब्द"
 
 msgid "Kind of words"
-msgstr "कितने अच्छे शब्द हैं"
+msgstr "शब्दों का प्रकार"
 
 msgid "Everyday words"
 msgstr "दैनिक शब्द"
@@ -258,7 +258,7 @@ msgstr "शब्दों में"
 
 msgid "%d letter"
 msgid_plural "%d letters"
-msgstr[0] "%d पत्र"
+msgstr[0] "%d अक्षर"
 msgstr[1] "%d अक्षर"
 
 msgid "%d word"
@@ -268,8 +268,8 @@ msgstr[1] "%d शब्द"
 
 msgid "Done. %d day in a row"
 msgid_plural "Done. %d days in a row"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "हो गया। लगातार %d दिन"
+msgstr[1] "हो गया। लगातार %d दिन"
 
 msgid "Keep it up: %d day in a row"
 msgid_plural "Keep it up: %d days in a row"

@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "これはクライアントIDに見えません。"
 
 msgid "no connection"
-msgstr "繋がらない"
+msgstr "接続なし"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "HardcoverはこのクライアントIDを知りません。 hardcover.app/account/developer-appsのアプリでチェックし、「変更」をタップして再度入力します。"
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "あなたのハードカバーアプリはコードでのログインを許可していません。 hardcover.app/account/developer-appsで編集し、「デバイス認証許可」を有効にします。"
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Hardcover アプリには権限がありません。 hardcover %s."
+msgstr "Hardcoverアプリの権限が足りません。hardcover.app/account/developer-appsで編集し、次にチェックを入れてください: %s。"
 
 msgid "no answer"
 msgstr "出ないよ"
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "ユーザーなし"
 
 msgid "Want to read"
-msgstr "読みたいんだが"
+msgstr "読みたい"
 
 msgid "Currently reading"
-msgstr "読んでいる"
+msgstr "読書中"
 
 msgid "Read"
 msgstr "読む"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "一時停止中"
 
 msgid "Did not finish"
-msgstr "終わらなかった"
+msgstr "途中でやめた"
 
 msgid "Ignored"
 msgstr "無視"
@@ -96,7 +96,7 @@ msgid "%s h ago"
 msgstr "%s 時間前"
 
 msgid "%s d ago"
-msgstr ""
+msgstr "%s日前"
 
 msgid "Library"
 msgstr "ライブラリ"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "ここにトークンを入力するか、このリーダーのホームフォルダに「Hardcover token.txt」として保存して（USBまたはFTP経由）ファイルから読み込む。 ファイルはトークンが効果を発揮すると削除される。"
 
 msgid "Type the token"
-msgstr "トークンを入力してください"
+msgstr "トークンを入力"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "「ハードカバートークン"
+msgstr "「Hardcover token.txt」を読み込む"
 
 msgid "Back"
 msgstr "戻る"
 
 msgid "Hardcover"
-msgstr "ハードカバー"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "読書記録を保存し、本の評価とレビューを行い、読書目標を設定しておく。 このKoboで読むと、進捗状況が自動的にハードカバーへ移行します。"
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "クライアントIDを入力してください"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "「ハードカバークライアントid"
+msgstr "「Hardcover client id.txt」を読み込む"
 
 msgid "Sign in with a code"
 msgstr "コードでログインします"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "変更"
 
 msgid "Use a personal token instead"
-msgstr "代わりに個人トークンを使ってください"
+msgstr "代わりに個人用トークンを使う"
 
 msgid "Signed in as %s"
 msgstr "%sとしてログインしました"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "ハードカバー版ではサインインが拒否されました。"
 
 msgid "Sign-in failed: %s"
-msgstr "ログインに失敗しました: %s"
+msgstr "サインインできませんでした: %s"
 
 msgid "Signed in"
 msgstr "ログインしました"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ハードカバーアプリのクライアントIDです"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "From hardcover"
+msgstr "hardcover.app/account/developer-appsから"
 
 msgid "Save"
 msgstr "保存"
@@ -254,8 +254,8 @@ msgstr "あなたの本を見るにはWi-Fiに接続してください。"
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "棚に何もない。 検索で本を見つけるか、このKoboで読み始める。"
 
-msgid "%s pages%s"
-msgstr "%s ページ%s"
+msgid "%s pages"
+msgstr "%s ページ"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "%dページ目（全%dページ）"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "検索に失敗しました: %s"
 
 msgid "Searching Hardcover…"
-msgstr "ハードカバーを検索中…"
+msgstr "Hardcoverを検索中…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "どんな本でもハードカバーで見つけ、その状態を設定し、評価したりリストに追加することができます。"
@@ -282,14 +282,11 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s冊"
 
-msgid "%s pages"
-msgstr "%s ページ"
-
 msgid "%s readers"
 msgstr "%s 読者"
 
 msgid "Search Hardcover"
-msgstr "検索"
+msgstr "Hardcoverで検索"
 
 msgid "Everyone"
 msgstr "みんな"
@@ -307,7 +304,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "ハードカバー: ★ %.2f (%s ratings)"
 
 msgid "YOUR SHELF"
-msgstr "あなたの棚よ"
+msgstr "あなたの棚"
 
 msgid "Remove"
 msgstr "取り除く"
@@ -328,7 +325,7 @@ msgid "Update"
 msgstr "更新"
 
 msgid "Journal"
-msgstr "日記"
+msgstr "日誌"
 
 msgid "Add to list"
 msgstr "リストに追加"
@@ -343,7 +340,7 @@ msgid "Put it on a shelf first"
 msgstr "まず棚に置いておけばいい"
 
 msgid "Not changed: %s"
-msgstr "変更なし: %s"
+msgstr "変更できませんでした: %s"
 
 msgid "Remove from your shelves?"
 msgstr "棚から取り除くのか？"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "この本です"
 
 msgid "Your thoughts…"
-msgstr "あなたの考えは…"
+msgstr "感想…"
 
 msgid "Who can see it?"
 msgstr "誰が見えるの？"
@@ -388,13 +385,13 @@ msgid "The line you want to remember"
 msgstr "覚えておきたい言葉です"
 
 msgid "Quote saved"
-msgstr "引用は保存しました"
+msgstr "引用を保存しました"
 
 msgid "Could not load the journal"
 msgstr "日記を読み込めませんでした"
 
 msgid "Reading journal"
-msgstr "日記を読んでいる"
+msgstr "読書日記"
 
 msgid "%s books"
 msgstr "%s の本"
@@ -409,16 +406,16 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "まだリストがない場合は、hardcover.app.で作成してください。"
 
 msgid "Your review"
-msgstr "あなたのレビューです"
+msgstr "あなたのレビュー"
 
 msgid "What did you think?"
 msgstr "どう思った？"
 
 msgid "Publish"
-msgstr "発表しろ"
+msgstr "公開"
 
 msgid "Spoilers?"
-msgstr "スポイラー？"
+msgstr "ネタバレを含みますか?"
 
 msgid "Does your review reveal the plot?"
 msgstr "あなたのレビューは、プロットを明らかにするのですか？"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "このリストは空です。"
 
 msgid "Refreshing…"
-msgstr "清涼感…"
+msgstr "更新中…"
 
 msgid "You"
 msgstr "あなた"
@@ -457,7 +454,7 @@ msgid "READING GOALS"
 msgstr "読書目標"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr ""
+msgstr "読書目標はまだありません。hardcover.appで設定すると(例: 今年24冊)、ここで進み具合を見られます。"
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%3$s の %2$d 件中 %1$d 件目 · %4$s から %5$s"
@@ -466,7 +463,7 @@ msgid "while you read, every 15 minutes"
 msgstr "読書中に15分ごとに"
 
 msgid "while you read, every half hour"
-msgstr ""
+msgstr "読書中、30分ごと"
 
 msgid "while you read, every hour"
 msgstr "読んでいる間は毎時間"
@@ -484,7 +481,7 @@ msgid "Last sync %s"
 msgstr "最後の同期は %s"
 
 msgid "Not synced yet"
-msgstr "まだ同期されていません"
+msgstr "まだ同期していません"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "まだ何もない　まだ何も。"
 
 msgid "Sign out%s"
-msgstr "%s をログアウトします"
+msgstr "サインアウト%s"
 
 msgid " · %s pages"
 msgstr " · %s ページ"
 
 msgid "Linked"
-msgstr "連結"
+msgstr "関連付けました"
 
 msgid "Search Hardcover…"
-msgstr "検索 ハードカバー…"
+msgstr "Hardcoverで検索…"
 
 msgid "Search for %s"
 msgstr "%s を検索します"
@@ -560,16 +557,16 @@ msgid "Which book is “%s”?"
 msgstr "「%s」はどの本ですか？"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "同期済み"
 
 msgid "Requests"
-msgstr "要望"
+msgstr "リクエスト"
 
 msgid "Free member: 5,000 a month"
 msgstr "無料会員：月5,000円"
 
 msgid "Supporter: 50,000 a month"
-msgstr "サポーター：月50,000円"
+msgstr "サポーター: 月50,000件"
 
 msgid "Who can see the quotes?"
 msgstr "誰が引用を見ることができますか？"
@@ -593,7 +590,7 @@ msgid "already syncing"
 msgstr "既に同期中です"
 
 msgid "waiting for Wi-Fi"
-msgstr "wi-Fiを待ってます"
+msgstr "Wi-Fiを待っています"
 
 msgid "saving requests for later this month"
 msgstr "今月の後半に保存するよう頼んでる"

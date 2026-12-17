@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "Mekke"
 
 msgid "Madina"
-msgstr ""
+msgstr "Medine"
 
 msgid "Fajr"
-msgstr "Ateş"
+msgstr "Sabah"
 
 msgid "Sunrise"
 msgstr "Gün doğumu"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "Asr"
 
 msgid "Maghrib"
-msgstr "Güneydoğu"
+msgstr "Akşam"
 
 msgid "Isha"
 msgstr "Isha"
 
 msgid "Prayer time"
-msgstr "Dua zamanı"
+msgstr "Namaz vakti"
 
 msgid "Where are you?"
-msgstr "Neredesin?"
+msgstr "Neredesiniz?"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "saat kuşağınızdaki şehirler; bu okuyucuda kalır"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "Metod"
 
 msgid "Fajr %s°"
-msgstr "%s° ateş"
+msgstr "Sabah %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "Sabah namazından sonra %d dakika"
 
 msgid "Isha %s°"
-msgstr "%s° idi"
+msgstr "Yatsı %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "Sabah ve akşam namazı nasıl kılınmaktadır"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "Şafi, Maliki, Hanbeli, Şafiî, Maliki, Hanbeli"
 
 msgid "Adjust by minutes"
-msgstr "Dakikalar için ayarla"
+msgstr "Dakika olarak ayarla"
 
 msgid "To match your mosque"
 msgstr "Mescidine benzesin"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 gün sonra"
 
 msgid "As calculated"
-msgstr "Hesaplanan gibi"
+msgstr "Hesaplandığı gibi"
 
 msgid "1 day earlier"
 msgstr "1 gün önce"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "Bir kez"
 
 msgid "Morning adhkar"
-msgstr "Günaydın adhkar"
+msgstr "Sabah zikirleri"
 
 msgid "Evening adhkar"
-msgstr "Akşam adhkar"
+msgstr "Akşam zikirleri"
 
 msgid "Duas of the Quran"
 msgstr "Kur'an duaları"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "Tesbih"
 
 msgid "Phrase"
-msgstr "İfade"
+msgstr "Söz öbeği"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "Saymak için herhangi bir yere dokunun  ·  Toplamda %d"
@@ -305,7 +305,7 @@ msgid "They are loaded again when you open them"
 msgstr "Açtığınızda tekrar yüklenirler ve onları açtığınızda yeniden yüklenirler"
 
 msgid "Delete them?"
-msgstr "Onları silmek ister misin?"
+msgstr "Silinsin mi?"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "Çeviriler, notlar ve notlar kalır."
@@ -356,10 +356,10 @@ msgid "Bookmarks"
 msgstr "Yer imleri"
 
 msgid "Duas"
-msgstr "İki"
+msgstr "Dualar"
 
 msgid "Adhkar"
-msgstr "Adhkar"
+msgstr "Zikirler"
 
 msgid "Hijri calendar"
 msgstr "Hicri takvim"
@@ -403,11 +403,19 @@ msgstr "Not ekle"
 msgid "Every translation"
 msgstr "Her çeviri"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d çeviri"
+msgstr[1] "%d çeviri"
+
 msgid "academic, by a non-Muslim"
 msgstr "akademik, bir Müslüman olmayan tarafından"
 
 msgid "get"
-msgstr "get"
+msgstr "indir"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Önce Wi-Fi'ye bağlanın"
 
 msgid "Loading %s…"
 msgstr "%s yükleniyor…"
@@ -418,23 +426,35 @@ msgstr "%s hazır"
 msgid "Remove %s"
 msgstr "%s'yi kaldırın"
 
-msgid "Another language…"
-msgstr "Başka bir dil… Bir başka dil…"
+msgid "On this reader"
+msgstr "Bu okuyucu üzerinde"
 
-msgid "Get a translation…"
-msgstr "Bir çeviri al…"
+msgid "Transliteration"
+msgstr "Harf çevirisi"
 
-msgid "290 translations in 97 languages"
-msgstr "97 dilde 290 çeviri"
+msgid "To download: %s"
+msgstr "İndirilebilir: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "Arapça metnin Latin harfleriyle yazılışı, takip etmek için"
+
+msgid "Arabic only"
+msgstr "Yalnızca Arapça"
+
+msgid "Which translation?"
+msgstr "Hangi meal?"
 
 msgid "Translations"
 msgstr "Çeviriler"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "Her ayetin altında gösterilir ve okuyucuda kalır"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Her ayetin altında üçe kadar; bir tanesini kaldırmak için tuşuna basın"
 
 msgid "Verse by verse with translation"
-msgstr ""
+msgstr "Ayet ayet, mealiyle"
 
 msgid "Verse by verse, Arabic only"
 msgstr "Ayetlerin her biri ayrıntılı olarak açıklanmıştır"
@@ -454,15 +474,6 @@ msgstr "Çeviri ve transliterasyon"
 msgid "none"
 msgstr "hiç"
 
-msgid "Choose a translation?"
-msgstr "Bir çeviri seçmek ister misiniz?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Okuyucu üzerinde Arapça metin var. 97 dilde çeviriler Wi-Fi üzerinden yüklenebilir ve burada kalabilir."
-
-msgid "Choose"
-msgstr "Seç"
-
 msgid "This is the beginning"
 msgstr "Bu bir başlangıç"
 
@@ -476,16 +487,16 @@ msgid "Show all"
 msgstr "Hepsini göster"
 
 msgid "Memorise"
-msgstr "Hatırla"
+msgstr "Ezberle"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "Okuyun, sonra bir ayete dokunarak kontrol edin."
 
 msgid "Marked"
-msgstr "Anlaşıldı"
+msgstr "İşaretli"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "İşaretle"
 
 msgid "%d verse"
 msgid_plural "%d verses"
@@ -493,7 +504,7 @@ msgstr[0] "%d ayet"
 msgstr[1] "%d ayet"
 
 msgid "Juz %d"
-msgstr "%d"
+msgstr "Cüz %d"
 
 msgid "Page %d"
 msgstr "Sayfa %d"
@@ -514,7 +525,7 @@ msgid "There are 604 pages."
 msgstr "604 sayfadır."
 
 msgid "No longer memorised"
-msgstr "Artık hafızada tutulmuyor"
+msgstr "Artık ezberde değil"
 
 msgid "I know it by heart"
 msgstr "Onu hafızamdan biliyorum"
@@ -535,7 +546,7 @@ msgid "Rabi al-Thani"
 msgstr "Rabi el-Thani"
 
 msgid "Jumada al-Ula"
-msgstr "Allahü teâlâ"
+msgstr "Cemaziyelevvel"
 
 msgid "Jumada al-Akhirah"
 msgstr "Allahü Ekber"
@@ -556,7 +567,7 @@ msgid "Dhu al-Qadah"
 msgstr "Zül-Kedah"
 
 msgid "Dhu al-Hijjah"
-msgstr ""
+msgstr "Zilhicce"
 
 msgid "Islamic New Year"
 msgstr "İslami Yeni Yıl"

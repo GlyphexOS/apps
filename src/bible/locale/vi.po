@@ -30,7 +30,7 @@ msgid "Other ancient books"
 msgstr "Những cuốn sách cổ khác"
 
 msgid "Ancient"
-msgstr "Cổ xưa"
+msgstr "Cổ đại"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
 msgstr "Enoch, Jubilees, Jasher, di chúc của Mười hai Thượng phụ…"
@@ -39,7 +39,7 @@ msgid "Early Christian writings"
 msgstr "Các tác phẩm Kitô giáo sớm"
 
 msgid "Early Christian"
-msgstr "Cơ Đốc giáo sớm"
+msgstr "Kitô giáo sơ khai"
 
 msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
 msgstr "Barnabas, người chăn chiên của Hermas, Phúc Âm của Nicodemus…"
@@ -150,13 +150,20 @@ msgid "Get a Bible"
 msgstr "Lấy Kinh Thánh"
 
 msgid "Public domain translations from eBible.org"
-msgstr "Bản dịch miền công cộng từ eBible"
+msgstr "Bản dịch thuộc phạm vi công cộng từ eBible.org"
+
+msgid "None in %s is in the public domain at eBible.org: these are in English"
+msgstr "Trên eBible.org không có bản %s nào thuộc phạm vi công cộng: đây là các bản tiếng Anh"
 
 msgid "Language"
 msgstr "Ngôn ngữ"
 
 msgid "All languages"
 msgstr "Tất cả các ngôn ngữ"
+
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d bản dịch"
 
 msgid "Already installed"
 msgstr "Đã được cài đặt"
@@ -197,10 +204,10 @@ msgid "%s public-domain translations"
 msgstr "%s public-domain translations"
 
 msgid "Cross references"
-msgstr "Điều tra liên quan"
+msgstr "Tham chiếu chéo"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Đã cài đặt  ·  openbible"
+msgstr "Đã cài  ·  openbible.info, CC BY (từ Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Khoảng 340.000 liên kết giữa các đoạn thơ, xếp hạng theo số phiếu bầu. 2 MB."
@@ -209,7 +216,7 @@ msgid "Installed"
 msgstr "Đã cài đặt"
 
 msgid "Cross references (openbible.info)"
-msgstr "Xem thêm (openbible"
+msgstr "Tham chiếu chéo (openbible.info)"
 
 msgid "%s cross references"
 msgstr "%s tham chiếu chéo"
@@ -278,7 +285,7 @@ msgid "Main books"
 msgstr "Sổ sách chính"
 
 msgid "Own section"
-msgstr "Phần riêng"
+msgstr "Mục riêng"
 
 msgid "Book by book"
 msgstr "Sách theo sách"
@@ -296,7 +303,7 @@ msgid "You decide what counts as the Bible"
 msgstr "Bạn quyết định điều gì được coi là Kinh Thánh"
 
 msgid "  ·  reading"
-msgstr "  ·  đọc"
+msgstr "  ·  đang đọc"
 
 msgid "Remove %s"
 msgstr "Xoá %s"
@@ -343,20 +350,20 @@ msgstr "Nhấn để đọc nó; giữ để gỡ bỏ"
 msgid "Finished: all %s days"
 msgstr "Hoàn thành: tất cả %s ngày"
 
-msgid "Day %d of %d  ·  %d%%%s"
-msgstr "Ngày %d trong %d  ·  %d%%%s"
+msgid "Day %d of %d  ·  %d%%"
+msgstr "Ngày %d trong %d  ·  %d%%"
 
 msgid "  ·  %s days behind"
 msgstr "  ·  Còn %s ngày"
 
 msgid "  ·  ahead"
-msgstr "  ·  tiếp tục"
+msgstr "  ·  vượt kế hoạch"
 
 msgid "  ·  on track"
 msgstr "  ·  đang theo hướng"
 
-msgid "Day %s%s"
-msgstr ""
+msgid "Day %s"
+msgstr "Ngày %s"
 
 msgid "  (today)"
 msgstr "  (ngày nay)"
@@ -401,7 +408,7 @@ msgid "Hold a verse while reading to add one."
 msgstr "Cầm một đoạn trong khi đọc để thêm một đoạn."
 
 msgid "Sort"
-msgstr "Xếp hạng"
+msgstr "Sắp xếp"
 
 msgid "Newest first"
 msgstr "Mới nhất trước"
@@ -410,22 +417,22 @@ msgid "In Bible order"
 msgstr "Theo trật tự của Kinh Thánh"
 
 msgid "Export"
-msgstr "Xuất khẩu"
+msgstr "Xuất"
 
 msgid "Bible notes (GlyphexOS)"
 msgstr "Bible notes (GlyphexOS)"
 
 msgid "Saved in Documents/Bible notes.txt"
-msgstr "Lưu trong Tài liệu/Bible notes"
+msgstr "Đã lưu trong Documents/Bible notes.txt"
 
 msgid "Text"
 msgstr "Văn bản"
 
 msgid "Size, spacing, font, layout, italics, parallel"
-msgstr ""
+msgstr "Cỡ chữ, giãn cách, phông, bố cục, in nghiêng, song song"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Apocrypha, Enoch, Book of Mormon…: một phần của Kinh Thánh, một phần riêng của chúng, hoặc ẩn"
+msgstr "Ngụy thư, Hê-nóc, Sách Mặc Môn…: thuộc Kinh Thánh, mục riêng, hoặc ẩn"
 
 msgid "Cross references to show"
 msgstr "Xem liên kết chéo để hiển thị"
@@ -452,7 +459,7 @@ msgid "Clear the reading history"
 msgstr "Xoá lịch sử đọc"
 
 msgid "Cleared"
-msgstr "Đã sẵn sàng"
+msgstr "Đã xóa"
 
 msgid "About"
 msgstr "Giới thiệu"
@@ -499,8 +506,9 @@ msgstr "THÁNH VỊNH NGÀY HÔM NAY"
 msgid "%s  ·  DAY %s OF %s"
 msgstr "%s  ·  NGÀY %s CỦA %s"
 
-msgid "%s day%s to catch up"
-msgstr "%s ngày%s để bắt kịp"
+msgid "%s day to catch up"
+msgid_plural "%s days to catch up"
+msgstr[0] "còn %s ngày phải đọc bù"
 
 msgid "Books"
 msgstr "Sách"
@@ -557,10 +565,10 @@ msgid "Back"
 msgstr "Quay lại"
 
 msgid "Marked"
-msgstr "Được rồi"
+msgstr "Đã đánh dấu"
 
 msgid "Mark"
-msgstr "Mark"
+msgstr "Đánh dấu"
 
 msgid "Bookmark removed"
 msgstr "Đánh dấu đã được gỡ bỏ"
@@ -599,10 +607,10 @@ msgid "Dark"
 msgstr "Tối"
 
 msgid "Underline"
-msgstr "Điền dọc"
+msgstr "Gạch chân"
 
 msgid "Dashed"
-msgstr "Đổ"
+msgstr "Nét đứt"
 
 msgid "Highlight: change or remove"
 msgstr "Đặc trưng: thay đổi hoặc gỡ bỏ"
@@ -698,19 +706,19 @@ msgid "In translations that have them (KJV+)"
 msgstr "Trong các bản dịch có chúng (KJV+)"
 
 msgid "Show which words have Strong's"
-msgstr "Cho thấy những từ nào có Strong's"
+msgstr "Hiện những từ có số Strong"
 
 msgid "A thin line under them"
 msgstr "Một đường mỏng dưới đó"
 
 msgid "Parallel translation"
-msgstr ""
+msgstr "Bản dịch song song"
 
 msgid "  ·  on"
-msgstr "  ·  lên"
+msgstr "  ·  bật"
 
 msgid "  ·  off"
-msgstr "  ·  đại tá"
+msgstr "  ·  tắt"
 
 msgid "None"
 msgstr "Không có"
@@ -734,13 +742,13 @@ msgid "Not a reference I know"
 msgstr "Tôi không biết có ai tham khảo"
 
 msgid "Parallel: off"
-msgstr "Trình bày: off"
+msgstr "Song song: tắt"
 
 msgid "Parallel: on"
-msgstr "Trình bày: on"
+msgstr "Song song: bật"
 
 msgid "Choose a parallel translation in Text"
-msgstr ""
+msgstr "Chọn bản dịch song song trong mục Văn bản"
 
 msgid "Bookmark this chapter"
 msgstr "Đánh dấu chương này"
@@ -778,8 +786,9 @@ msgstr "Sự khôn ngoan và thơ ca"
 msgid "The prophets"
 msgstr "Các nhà tiên tri"
 
-msgid "%d verse%s in %s"
-msgstr "%d câu%s trong %s"
+msgid "%d verse in %s"
+msgid_plural "%d verses in %s"
+msgstr[0] "%d câu trong %s"
 
 msgid "%s: %s  ·  tap again for all"
 msgstr "%s: %s  ·  nhấn lại lần nữa cho tất cả"
@@ -800,13 +809,13 @@ msgid "All the words"
 msgstr "Tất cả các từ"
 
 msgid "The phrase"
-msgstr "Cụm từ"
+msgstr "Đúng cụm từ"
 
 msgid "Any word"
-msgstr "Bất cứ điều gì"
+msgstr "Bất kỳ từ nào"
 
 msgid "Match"
-msgstr "Đèn"
+msgstr "Khớp"
 
 msgid "Whole words"
 msgstr "Toàn bộ từ ngữ"
@@ -821,7 +830,7 @@ msgid "Other…"
 msgstr "Khác…"
 
 msgid "In"
-msgstr "In"
+msgstr "Tìm trong"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
 msgstr "Thử: “tình yêu lẫn nhau”, “tinh thần hy vọng từ thiện”, “G26” (agapē), “H7225”"
@@ -850,8 +859,8 @@ msgstr "Mở"
 msgid "%s  ·  %s found"
 msgstr "%s  ·  Tìm thấy %s"
 
-msgid "No cross references for this verse%s"
-msgstr "Không có tham chiếu chéo cho phiên bản%s này"
+msgid "No cross references for this verse"
+msgstr "Câu này không có tham chiếu chéo"
 
 msgid " (with enough votes; see Settings)."
 msgstr " (với đủ số phiếu; xem Cài đặt)."

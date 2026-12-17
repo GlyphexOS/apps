@@ -21,10 +21,10 @@ msgid "Zoom 4×"
 msgstr "4배 확대"
 
 msgid "Fit"
-msgstr "맞아요"
+msgstr "화면 맞춤"
 
 msgid "Rotate"
-msgstr "회전해"
+msgstr "회전"
 
 msgid "Details"
 msgstr "자세히"
@@ -64,8 +64,9 @@ msgstr "사진이 SD 카드에서 삭제됩니다."
 msgid "Could not delete"
 msgstr "삭제할 수 없습니다"
 
-msgid "%s picture%s%s"
-msgstr ""
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] "그림 %s개"
 
 msgid "All pictures"
 msgstr "모든 사진"
@@ -75,6 +76,3 @@ msgstr "갤러리"
 
 msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
 msgstr "사진이 아직 없습니다. 그림 폴더에 사진을 넣으면 (컴퓨터, FTP 또는 브라우저의 다운로드) 여기에 나타납니다."
-
-msgid "%s picture%s"
-msgstr "%s 그림%s"

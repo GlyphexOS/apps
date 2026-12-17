@@ -101,7 +101,7 @@ msgid "%s min"
 msgstr "%s min"
 
 msgid "Once"
-msgstr "Eén keer"
+msgstr "Eenmalig"
 
 msgid "Every day"
 msgstr "Elke dag"
@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Klok"
 
 msgid "Alarms"
-msgstr "Alarm"
+msgstr "Wekkers"
 
 msgid "Timer"
 msgstr "Timer"
@@ -133,8 +133,8 @@ msgstr "De klok is nog niet ingesteld"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "De volgende keer dat er een Wi-Fi-verbinding tot stand wordt gebracht, wordt deze ingesteld"
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Volgende wekker %s · over %s"
 
 msgid "No alarm set"
 msgstr "Geen alarm ingesteld"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Vandaag"
 
 msgid "same time"
-msgstr "op hetzelfde moment"
+msgstr "zelfde tijd"
 
 msgid "Add a city"
 msgstr "Voeg een stad toe"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Wereldklok"
 
 msgid "Move up"
-msgstr "Ga omhoog"
+msgstr "Omhoog"
 
 msgid "Remove"
 msgstr "Verwijderen"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "HERHAAL"
 
 msgid "Label"
-msgstr "Label"
+msgstr "Naam"
 
 msgid "Snooze"
-msgstr "Slapen"
+msgstr "Sluimeren"
 
 msgid "Flash the front light"
-msgstr "Het voorlicht knippert"
+msgstr "De verlichting laten knipperen"
 
 msgid "Delete this alarm"
 msgstr "Verwijder dit alarm"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s is klaar"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Timer %s"
 
 msgid "Paused"
 msgstr "Gepauzeerd"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Gaat af om %s · ook als je de app sluit of de reader slaapt"
 
 msgid "Resume"
-msgstr "Ga verder"
+msgstr "Hervatten"
 
 msgid "Pause"
 msgstr "Pauze"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Doorgaan"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Ronde"
 
 msgid "Reset"
 msgstr "Herstellen"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Rondes worden hier weergegeven. De stopwatch blijft draaien als u de app afsluit of de lezer in slaapstand zet."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "RONDE"
 
 msgid "LAP TIME"
 msgstr "RONDETIJD"
@@ -323,10 +323,10 @@ msgid "Lectern did not accept this setting"
 msgstr "Het ledikant accepteerde deze instelling niet"
 
 msgid "time was up"
-msgstr "de tijd was om"
+msgstr "tijd was om"
 
 msgid "the reader slept"
-msgstr "de lezer sliep"
+msgstr "reader ging in slaapstand"
 
 msgid "book closed"
 msgstr "boek gesloten"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "Een kopje thee"
 
 msgid "Bookworm"
-msgstr "Boekenworm"
+msgstr "Boekenwurm"
 
 msgid "Sunny day"
 msgstr "Zonnige dag"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Eenvoudige klok"
 
 msgid "Lectern's reading timer"
-msgstr "Leestimer van het spreekgestoelte"
+msgstr "Leestimer van Lectern"
 
 msgid "timer this week"
 msgstr "timer deze week"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "lees met een timer"
 
 msgid "average sitting"
-msgstr "gemiddelde zitten"
+msgstr "gemiddelde sessie"
 
 msgid "read until the end"
 msgstr "lees tot het einde"

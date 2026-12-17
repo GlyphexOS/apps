@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "Připoj %s"
 
 msgid "Attach"
-msgstr "Připojit"
+msgstr "Přiložit"
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -47,8 +47,11 @@ msgstr "%s zkopírováno: otevřete složku a klepněte na Vložit"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s k přesunutí: otevřete složku a klepněte na Vložit"
 
-msgid "Delete %s item%s?"
-msgstr "Smazat %s položku%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Smazat %s položku?"
+msgstr[1] "Smazat %s položky?"
+msgstr[2] "Smazat %s položek?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Z karty SD jsou smazány. To nelze vrátit zpět."
@@ -74,14 +77,17 @@ msgstr "Kopírování %s: %d%%"
 msgid "Stopped: %s"
 msgstr "Zastaveno: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Přesunuta %s položka"
+msgstr[1] "Přesunuty %s položky"
+msgstr[2] "Přesunuto %s položek"
 
-msgid "Moved "
-msgstr "Stránka byla přemístěna "
-
-msgid "Copied "
-msgstr "Zkopírováno "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Zkopírována %s položka"
+msgstr[1] "Zkopírovány %s položky"
+msgstr[2] "Zkopírováno %s položek"
 
 msgid "New folder"
 msgstr "Nová složka"
@@ -150,7 +156,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Není nainstalována žádná aplikace, která by otevřela tento typ souboru"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Vždy otevírá soubory .%s"
 
 msgid "Reading manager"
 msgstr "Správce čtení"
@@ -159,25 +165,25 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s teď otevírá všechny soubory .%s"
 
 msgid "Open “%s” with"
 msgstr "Otevřít „%s“ pomocí"
 
 msgid "Forget choice"
-msgstr "Zapomeňte na volbu"
+msgstr "Zapomenout volbu"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Soubory .%s zase otevírá výchozí aplikace"
 
 msgid "No app opens this kind of file."
 msgstr "Tento typ souboru neotevře žádná aplikace."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Podržte aplikaci, aby soubory .%s otevírala vždy"
 
 msgid "Cannot open “%s”"
-msgstr "Nelze otevřít „%s“”"
+msgstr "Nelze otevřít „%s“"
 
 msgid "Open with…"
 msgstr "Otevřít v…"
@@ -185,17 +191,20 @@ msgstr "Otevřít v…"
 msgid "Where: %s"
 msgstr "Kde: %s"
 
-msgid "Size: %s%s"
-msgstr "Velikost: %s%s"
+msgid "Size: %s"
+msgstr "Velikost: %s"
 
-msgid " in %d file%s"
-msgstr " v %d souboru %s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d soubor"
+msgstr[1] "%d soubory"
+msgstr[2] "%d souborů"
 
 msgid "Changed: %s"
 msgstr "Změněno: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Typ: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (vždy se otevře s %s)"

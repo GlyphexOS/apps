@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "تا %s"
 
 msgid "Repeats"
-msgstr "تکرار ميکنم"
+msgstr "تکرار می‌شود"
 
 msgid "None"
 msgstr "هیچ‌کدام"
 
 msgid "When it starts"
-msgstr "وقتي شروع ميشه"
+msgstr "هنگام شروع"
 
 msgid "5 minutes before"
 msgstr "۵ دقیقه قبل از آن"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "عنوان"
 
 msgid "Starts"
-msgstr "شروع ميشه"
+msgstr "آغاز"
 
 msgid "At"
-msgstr "آ"
+msgstr "ساعت"
 
 msgid "Ends"
-msgstr "پایان می یابد"
+msgstr "پایان"
 
 msgid "Until and including"
 msgstr "تا و شامل"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "تکرار ميکنم"
 
 msgid "Repeat until"
-msgstr "تکرار کنید تا زمانی که"
+msgstr "تکرار تا"
 
 msgid "for ever"
 msgstr "تا ابد"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "یادداشت"
 
 msgid "New event"
-msgstr "رویداد جدید"
+msgstr "رویداد تازه"
 
 msgid "Change the event"
 msgstr "رویداد را تغییر بدهید"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "تغییر"
 
 msgid "Copy to mine"
-msgstr "رونوشت به من"
+msgstr "کپی در تقویم من"
 
 msgid "Copied to your own events"
 msgstr "به رویدادهای خودتان رونوشت شده است"
@@ -171,7 +171,7 @@ msgid "Event"
 msgstr "رویداد"
 
 msgid "read %s"
-msgstr "%s را خوانده ام"
+msgstr "%s خوانده شد"
 
 msgid "finished %s"
 msgstr "%s تمام شد"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "تمام"
 
 msgid "Show how much I read"
-msgstr "به من بگو چقدر کتاب خوندم"
+msgstr "نمایش مقدار مطالعهٔ من"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "یک بار کوچک در ماه و کتاب‌ها در یک روز تمام شد"
 
 msgid "Import an .ics file…"
-msgstr "وارد کردن یک فایل"
+msgstr "وارد کردن پروندهٔ .ics…"
 
 msgid "Choose a calendar file"
 msgstr "یک پرونده تقویم انتخاب کنید"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "صادرات رویدادهای من"
 
 msgid "As Documents/Calendar.ics"
-msgstr "به عنوان Documents/Calendar"
+msgstr "به نام Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "ذخیره شده به عنوان Documents/Calendar"
+msgstr "به نام Documents/Calendar.ics ذخیره شد"
 
 msgid "Calendars"
 msgstr "تقویم ها"
@@ -324,5 +324,5 @@ msgstr "در این پرونده هیچ رویدادی وجود ندارد."
 
 msgid "Add %d event?"
 msgid_plural "Add %d events?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d رویداد افزوده شود؟"
+msgstr[1] "%d رویداد افزوده شود؟"

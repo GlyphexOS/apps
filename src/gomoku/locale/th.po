@@ -23,17 +23,17 @@ msgstr "ผู้เล่นสองคน"
 msgid "You (%s) vs computer · %s"
 msgstr "คุณ (%s) พบกับคอมพิวเตอร์ · %s"
 
-msgid "Thinking…"
-msgstr "กำลังคิด…"
-
-msgid "%s to play"
-msgstr "%s ให้เล่น กำลังเล่น"
-
 msgid "Black"
 msgstr "ดำ"
 
 msgid "White"
 msgstr "ขาว"
+
+msgid "Thinking…"
+msgstr "กำลังคิด…"
+
+msgid "%s to play"
+msgstr "ตาของ%s"
 
 msgid "Your move"
 msgstr "นายไปเถอะ"
@@ -42,7 +42,7 @@ msgid "Five or more in a row wins"
 msgstr "ห้าหรือมากกว่าในแถวชนะ"
 
 msgid "Exactly five in a row wins"
-msgstr ""
+msgstr "เรียงห้าพอดีจึงชนะ"
 
 msgid "%s wins"
 msgstr "%s ชนะ เอาชนะได้"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "คอมพิวเตอร์ชนะ"
 
 msgid "Look"
-msgstr ""
+msgstr "ดูกระดาน"
 
 msgid "New game"
 msgstr "เกมใหม่"
@@ -67,16 +67,16 @@ msgstr "มองไปข้างหน้า (มากที่สุด) �
 
 msgid "%s move"
 msgid_plural "%s moves"
-msgstr[0] "%s การเคลื่อนไหว"
+msgstr[0] "%s ตา"
 
 msgid "Thinking time"
-msgstr "คิดให้ดีๆนะคะ เวลาคิด"
+msgstr "เวลาคิด"
 
 msgid "%s s at most"
 msgstr "%s สูงสุด"
 
 msgid "Moves considered"
-msgstr "คิดถึงการย้าย ที่นั่ง คิดถึงการย้ายที่นั่ง"
+msgstr "ตาเดินที่พิจารณา"
 
 msgid "Randomness"
 msgstr "ความสุ ด"
@@ -103,7 +103,7 @@ msgid "Thinks a few seconds"
 msgstr "คิดสักสองสามวินาที คิดว่ามันเป็นเรื่องปกติ"
 
 msgid "Opponent"
-msgstr "ศัตรู"
+msgstr "คู่ต่อสู้"
 
 msgid "The computer"
 msgstr "คอมพิวเตอร์"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "เพื่อนที่อ่านหนังสือเล่มนี้"
 
 msgid "Who starts"
-msgstr "ใครจะเริ่มก่อน"
+msgstr "ใครเริ่มก่อน"
 
 msgid "You (black)"
-msgstr "คุณ (ดำ) นาย (ดำ)"
+msgstr "คุณ (ดำ)"
 
 msgid "Random"
 msgstr "สุ่ม"

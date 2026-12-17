@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "حرفه‌ای"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "برای هر حرکت حداکثر دوازده ثانیه فکر می‌کند"
 
 msgid "A draw"
 msgstr "مساوی"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "امتیازدهی به منطقه: سنگ‌های زنده و مکان‌هایی که اطراف آنها هستند. مربع‌های کوچک روی تخته نشان می‌دهند که چه کسی چه چیزی را می‌گیرد؛ سنگ‌هایی که با مربع رنگ دیگر هستند به عنوان مرده در نظر گرفته می‌شوند."
 
 msgid "The computer passes"
-msgstr "کامپیوتر رد شد"
+msgstr "رایانه پاس داد"
 
 msgid "The computer gives up."
 msgstr "کامپیوتر تسلیم می‌شود و رایانه از کار می‌افتد."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "برای پخش دوباره آنجا دوباره ضربه بزنید"
 
 msgid "Black to play"
-msgstr "بازی سیاه"
+msgstr "نوبت سیاه"
 
 msgid "White to play"
-msgstr "بازی سفید است"
+msgstr "نوبت سفید"
 
 msgid "Your turn"
 msgstr "نوبت شما"
 
 msgid "took %d"
-msgstr "%d دقیقه طول کشید"
+msgstr "%d اسیر"
 
 msgid "komi %s"
-msgstr "به جای %s"
+msgstr "Komi %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "کو: اول جایی دیگر بازی کن"
@@ -96,13 +96,13 @@ msgid "%d stones for Black"
 msgstr "%d سنگ برای سیاه"
 
 msgid "Board"
-msgstr "تخته"
+msgstr "صفحهٔ بازی"
 
 msgid "A quarter of an hour"
 msgstr "یک ربع ساعت"
 
 msgid "Play against"
-msgstr "با او بازی کن"
+msgstr "حریف"
 
 msgid "The computer"
 msgstr "رایانه"
@@ -114,16 +114,16 @@ msgid "Strength"
 msgstr "قدرت"
 
 msgid "You are"
-msgstr "تو هستي"
+msgstr "شما با"
 
 msgid "Black (begins)"
-msgstr "سیاه (اغاز)"
+msgstr "سیاه (شروع می‌کند)"
 
 msgid "White"
 msgstr "سفید"
 
 msgid "Handicap"
-msgstr "دست کم"
+msgstr "امتیاز پیش‌دستی"
 
 msgid "Komi"
 msgstr "کمي"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "امتیازات سفید برای بازی دوم"
 
 msgid "Pass"
-msgstr "قبول شدم"
+msgstr "پاس"
 
 msgid "Pass?"
-msgstr "گذرنامه؟"
+msgstr "پاس می‌دهید؟"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "وقتی هر دو یکی پس از دیگری رد می‌شوند، بازی به پایان می‌رسد و شمارش می‌شود."
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "هیچ چیز برای کسب باقی نماند: گذر."
 
 msgid "Count"
-msgstr "کنت"
+msgstr "شمارش"
 
 msgid "Even"
-msgstr "همون"
+msgstr "برابر"
 
 msgid "Black leads by %s"
 msgstr "سیاه با %s پیشی دارد"

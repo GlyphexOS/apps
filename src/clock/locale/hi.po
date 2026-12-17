@@ -107,7 +107,7 @@ msgid "Every day"
 msgstr "हर दिन"
 
 msgid "Weekdays"
-msgstr "सप्ताह के दिन"
+msgstr "कार्यदिवस"
 
 msgid "Weekends"
 msgstr "सप्ताहांत"
@@ -133,8 +133,8 @@ msgstr "घड़ी अभी तक सेट नहीं है"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "यह अगली बार जब वाई-फाई कनेक्ट होता है तो सेट किया जाता है।"
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "अगला अलार्म %s · %s में"
 
 msgid "No alarm set"
 msgstr "कोई अलार्म सेट नहीं है"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "आज"
 
 msgid "same time"
-msgstr "एक ही समय पर"
+msgstr "वही समय"
 
 msgid "Add a city"
 msgstr "एक शहर जोड़ें"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "विश्व घड़ी"
 
 msgid "Move up"
-msgstr "ऊपर चलो"
+msgstr "ऊपर ले जाएँ"
 
 msgid "Remove"
 msgstr "निकालें"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "दोहराओ"
 
 msgid "Label"
-msgstr "लेबल"
+msgstr "नाम"
 
 msgid "Snooze"
-msgstr "नींद"
+msgstr "स्नूज़"
 
 msgid "Flash the front light"
-msgstr "सामने की रोशनी चमकती है"
+msgstr "फ़्रंट लाइट झपकाएँ"
 
 msgid "Delete this alarm"
 msgstr "इस अलार्म को मिटाएँ"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s पूरा हो गया है"
 
 msgid "%s timer"
-msgstr "%s टाइमर"
+msgstr "टाइमर %s"
 
 msgid "Paused"
 msgstr "ठहरा हुआ"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "%s पर बजेगा · ऐप बंद हो या रीडर सो रहा हो तब भी"
 
 msgid "Resume"
-msgstr "फिर से शुरू करो"
+msgstr "जारी रखें"
 
 msgid "Pause"
 msgstr "रोकें"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "-1 मिनट"
 
 msgid "QUICK"
-msgstr "जल्दी से"
+msgstr "जल्दी"
 
 msgid "Name: %s"
 msgstr "नाम: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "जारी रखें"
 
 msgid "Lap"
-msgstr "लैपटॉप"
+msgstr "लैप"
 
 msgid "Reset"
 msgstr "रीसेट करें"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "राउंड यहाँ दिखाई देते हैं। जब आप ऐप बंद करते हैं या रीडर सो जाता है तो स्टॉपवॉच चलती रहती है।"
 
 msgid "LAP"
-msgstr "आई"
+msgstr "लैप"
 
 msgid "LAP TIME"
 msgstr "राउंड टाइम"
@@ -323,13 +323,13 @@ msgid "Lectern did not accept this setting"
 msgstr "लेक्टर्न ने इस सेटिंग को स्वीकार नहीं किया"
 
 msgid "time was up"
-msgstr "समय समाप्त हो गया था"
+msgstr "समय पूरा हुआ"
 
 msgid "the reader slept"
-msgstr "पाठक सो रहा था"
+msgstr "रीडर स्लीप में गया"
 
 msgid "book closed"
-msgstr "पुस्तक बंद"
+msgstr "किताब बंद हुई"
 
 msgid "Sleepy cat"
 msgstr "नींद की बिल्ली"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "एक कप चाय"
 
 msgid "Bookworm"
-msgstr "बुकवॉर्म"
+msgstr "किताबी कीड़ा"
 
 msgid "Sunny day"
 msgstr "धूप का दिन है"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "सादा घड़ी"
 
 msgid "Lectern's reading timer"
-msgstr "लेक्चरर का पढ़ने का टाइमर"
+msgstr "Lectern का पठन टाइमर"
 
 msgid "timer this week"
 msgstr "इस सप्ताह टाइमर"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "एक टाइमर के साथ पढ़ें"
 
 msgid "average sitting"
-msgstr "औसत बैठना"
+msgstr "औसत बैठक"
 
 msgid "read until the end"
 msgstr "अंत तक पढ़ें"

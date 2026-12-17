@@ -18,7 +18,7 @@ msgid "That does not look like a Client ID: copy the one shown under your app at
 msgstr "이것은 클라이언트 ID와 같지 않습니다."
 
 msgid "no connection"
-msgstr "연결이 안 됩니다"
+msgstr "연결 없음"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
 msgstr "Hardcover는 이 클라이언트 ID를 모릅니다. hardcover.app/account/developer-apps에서 앱 아래에 있는지 확인한 다음 \"변경\"을 탭하여 다시 입력하십시오."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "Hardcover 앱에서 코드로 로그인할 수 없습니다. hardcover.app/account/developer-apps에서 편집하고 \"장치 승인 부여\"를 켜십시오."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Hardcover 앱의 권한이 없습니다. hardcover %s."
+msgstr "Hardcover 앱에 권한이 부족합니다. hardcover.app/account/developer-apps에서 수정해 다음 항목에 체크하세요: %s."
 
 msgid "no answer"
 msgstr "답장이 없습니다"
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "사용자 없음"
 
 msgid "Want to read"
-msgstr "읽고 싶어요"
+msgstr "읽고 싶음"
 
 msgid "Currently reading"
-msgstr "현재 읽고 있습니다"
+msgstr "읽는 중"
 
 msgid "Read"
 msgstr "읽기"
@@ -78,10 +78,10 @@ msgid "Paused"
 msgstr "일시 정지됨"
 
 msgid "Did not finish"
-msgstr "끝내지 못했습니다"
+msgstr "중간에 그만둠"
 
 msgid "Ignored"
-msgstr "무시"
+msgstr "무시함"
 
 msgid "no results"
 msgstr "검색결과 없음"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "여기에 토큰을 입력하거나 이 리더의 홈 폴더에 “Hardcover token.txt”로 저장하고 파일에서 읽으십시오. 토큰이 작동하면 파일이 삭제됩니다."
 
 msgid "Type the token"
-msgstr "토큰을 입력하세요"
+msgstr "토큰 입력"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "“Hardcover token"
+msgstr "“Hardcover token.txt” 읽기"
 
 msgid "Back"
 msgstr "뒤로"
 
 msgid "Hardcover"
-msgstr "하드커버"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "읽은 책을 추적하고, 책에 대한 평가와 리뷰를 하며, 계속해서 독서 목표를 세우세요. 이 코보에서 읽는 동안, 진행 상황은 하드커버로 자동으로 이동됩니다."
@@ -159,7 +159,7 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s를 엽니다."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr ""
+msgstr "“Mobile, desktop, or CLI”를 고르고 이름은 아무거나(예: “My Kobo”) 쓰세요. “Device Authorization Grant”는 켜 둔 채 %s에 체크하고 저장하세요."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
 msgstr "여기에 앱의 클라이언트 ID를 입력합니다. 그것은 오직 당신만의 것입니다: 당신이 하는 일은 당신 자신의 하드커버 한계 내에서 유지됩니다."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "클라이언트 ID를 입력합니다"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "“하드커버 클라이언트 id"
+msgstr "“Hardcover client id.txt” 읽기"
 
 msgid "Sign in with a code"
 msgstr "코드로 로그인합니다"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "변경"
 
 msgid "Use a personal token instead"
-msgstr "대신 개인 토큰을 사용하세요"
+msgstr "대신 개인 토큰 사용"
 
 msgid "Signed in as %s"
 msgstr "%s로 로그인했습니다"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "Hardcover 앱의 클라이언트 ID"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "hardcover"
+msgstr "hardcover.app/account/developer-apps에서"
 
 msgid "Save"
 msgstr "저장"
@@ -254,8 +254,8 @@ msgstr "Wi-Fi에 연결하여 책을 보세요."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "아직 이 선반에 아무것도 없습니다. 검색에서 도서를 찾거나 이 Kobo에서 책을 읽기 시작하세요."
 
-msgid "%s pages%s"
-msgstr "%s 페이지%s"
+msgid "%s pages"
+msgstr "%s 페이지"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹ 페이지 %d / %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "검색 실패: %s"
 
 msgid "Searching Hardcover…"
-msgstr "하드커버 검색 중…"
+msgstr "Hardcover 검색 중…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Hardcover에서 원하는 책을 찾은 다음 상태를 설정하고, 평가하거나 목록에 추가합니다."
@@ -282,14 +282,11 @@ msgid "%s book"
 msgid_plural "%s books"
 msgstr[0] "%s권"
 
-msgid "%s pages"
-msgstr "%s 페이지"
-
 msgid "%s readers"
 msgstr "%s 리더"
 
 msgid "Search Hardcover"
-msgstr "검색 하드커버"
+msgstr "Hardcover에서 검색"
 
 msgid "Everyone"
 msgstr "모두들요"
@@ -307,7 +304,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "하드커버: ★ %.2f (%s 평가)"
 
 msgid "YOUR SHELF"
-msgstr "선반이요"
+msgstr "내 책장"
 
 msgid "Remove"
 msgstr "제거"
@@ -328,13 +325,13 @@ msgid "Update"
 msgstr "업데이트"
 
 msgid "Journal"
-msgstr "일기"
+msgstr "일지"
 
 msgid "Add to list"
 msgstr "목록에 추가하기"
 
 msgid "Review"
-msgstr "리뷰"
+msgstr "서평"
 
 msgid "On this Kobo: %s · synced"
 msgstr "이 코보에 대해서는: %s · 동기화되었습니다"
@@ -343,7 +340,7 @@ msgid "Put it on a shelf first"
 msgstr "먼저 선반에 올려놓으세요"
 
 msgid "Not changed: %s"
-msgstr "변경되지 않음: %s"
+msgstr "바꾸지 못함: %s"
 
 msgid "Remove from your shelves?"
 msgstr "선반에서 빼버리세요?"
@@ -370,7 +367,7 @@ msgid "this book"
 msgstr "이 책"
 
 msgid "Your thoughts…"
-msgstr "당신의 생각…"
+msgstr "감상…"
 
 msgid "Who can see it?"
 msgstr "누가 볼 수 있을까요?"
@@ -388,13 +385,13 @@ msgid "The line you want to remember"
 msgstr "기억하고 싶은 문장입니다"
 
 msgid "Quote saved"
-msgstr "인용구 저장됨"
+msgstr "인용문을 저장했습니다"
 
 msgid "Could not load the journal"
 msgstr "저널을 불러올 수 없습니다"
 
 msgid "Reading journal"
-msgstr "일기를 읽고 있다"
+msgstr "독서 일지"
 
 msgid "%s books"
 msgstr "%s 책"
@@ -409,16 +406,16 @@ msgid "You have no lists yet: make one on hardcover.app."
 msgstr "아직 리스트가 없으시다면 hardcover.app.에서 만들어 보세요."
 
 msgid "Your review"
-msgstr "리뷰"
+msgstr "내 서평"
 
 msgid "What did you think?"
 msgstr "뭐라고 생각했어?"
 
 msgid "Publish"
-msgstr "게시하라"
+msgstr "게시"
 
 msgid "Spoilers?"
-msgstr "스포일러?"
+msgstr "스포일러가 있나요?"
 
 msgid "Does your review reveal the plot?"
 msgstr "리뷰에서 줄거리가 드러나는가?"
@@ -445,7 +442,7 @@ msgid "This list is empty."
 msgstr "이 목록은 비어 있습니다."
 
 msgid "Refreshing…"
-msgstr "맛있게 먹고…"
+msgstr "새로 고치는 중…"
 
 msgid "You"
 msgstr "나"
@@ -466,7 +463,7 @@ msgid "while you read, every 15 minutes"
 msgstr "15분마다 읽는 동안"
 
 msgid "while you read, every half hour"
-msgstr ""
+msgstr "읽는 동안 30분마다"
 
 msgid "while you read, every hour"
 msgstr "읽는 동안, 매 시간"
@@ -484,7 +481,7 @@ msgid "Last sync %s"
 msgstr "마지막 동기화 %s"
 
 msgid "Not synced yet"
-msgstr "아직 동기화되지 않았습니다"
+msgstr "아직 동기화 안 됨"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -536,16 +533,16 @@ msgid "Nothing yet."
 msgstr "아직은 아무것도 없어요."
 
 msgid "Sign out%s"
-msgstr "%s 로그아웃"
+msgstr "로그아웃%s"
 
 msgid " · %s pages"
 msgstr " · %s 페이지"
 
 msgid "Linked"
-msgstr "연결되었습니다"
+msgstr "연결됨"
 
 msgid "Search Hardcover…"
-msgstr "검색 하드커버…"
+msgstr "Hardcover에서 검색…"
 
 msgid "Search for %s"
 msgstr "%s 를"
@@ -560,7 +557,7 @@ msgid "Which book is “%s”?"
 msgstr "“%s”는 어떤 책입니까?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "동기화됨"
 
 msgid "Requests"
 msgstr "요청"
@@ -569,7 +566,7 @@ msgid "Free member: 5,000 a month"
 msgstr "무료 회원: 월 5,000"
 
 msgid "Supporter: 50,000 a month"
-msgstr "지지자: 월 50,000"
+msgstr "후원자: 한 달에 50,000건"
 
 msgid "Who can see the quotes?"
 msgstr "인용문을 볼 수 있는 사람은 누구입니까?"
@@ -593,7 +590,7 @@ msgid "already syncing"
 msgstr "이미 동기화 중입니다"
 
 msgid "waiting for Wi-Fi"
-msgstr "wi-Fi를 기다리고 있습니다"
+msgstr "Wi-Fi 기다리는 중"
 
 msgid "saving requests for later this month"
 msgstr "이달 말까지 요청을 저장합니다"

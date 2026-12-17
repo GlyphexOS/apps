@@ -23,17 +23,17 @@ msgstr "Dua pemain"
 msgid "You (%s) vs computer · %s"
 msgstr "Anda (%s) melawan komputer · %s"
 
-msgid "Thinking…"
-msgstr "Berpikir…"
-
-msgid "%s to play"
-msgstr "%s untuk dimainkan"
-
 msgid "Black"
 msgstr "Hitam"
 
 msgid "White"
 msgstr "Putih"
+
+msgid "Thinking…"
+msgstr "Berpikir…"
+
+msgid "%s to play"
+msgstr "Giliran: %s"
 
 msgid "Your move"
 msgstr "Kalian yang ambil alih"
@@ -70,13 +70,13 @@ msgid_plural "%s moves"
 msgstr[0] "%s langkah"
 
 msgid "Thinking time"
-msgstr "Waktunya berpikir"
+msgstr "Waktu berpikir"
 
 msgid "%s s at most"
 msgstr "%s s paling banyak"
 
 msgid "Moves considered"
-msgstr "Pergerakan dipertimbangkan"
+msgstr "Langkah yang dipertimbangkan"
 
 msgid "Randomness"
 msgstr "Keacakan"
@@ -103,7 +103,7 @@ msgid "Thinks a few seconds"
 msgstr "Berpikir beberapa detik"
 
 msgid "Opponent"
-msgstr "Kelompok lawan"
+msgstr "Lawan"
 
 msgid "The computer"
 msgstr "Komputer"
@@ -112,10 +112,10 @@ msgid "A friend on this reader"
 msgstr "Seorang teman di pembaca ini"
 
 msgid "Who starts"
-msgstr "Siapa yang mulai"
+msgstr "Siapa mulai"
 
 msgid "You (black)"
-msgstr "Kau (hitam)"
+msgstr "Anda (hitam)"
 
 msgid "Random"
 msgstr "Acak"

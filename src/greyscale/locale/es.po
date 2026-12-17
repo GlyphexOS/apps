@@ -36,10 +36,10 @@ msgid "%s grey now (%s)."
 msgstr "%s gris ahora (%s)."
 
 msgid "file is"
-msgstr "el archivo es"
+msgstr "archivo"
 
 msgid "files are"
-msgstr "los archivos son"
+msgstr "archivos"
 
 msgid "%s became %s: %s %% less."
 msgstr "%s se convirtió en %s: %s %% menos."
@@ -48,19 +48,19 @@ msgid "%s grey already."
 msgstr "%s ya está gris."
 
 msgid "file was"
-msgstr "el archivo fue"
+msgstr "archivo"
 
 msgid "files were"
-msgstr "los archivos fueron"
+msgstr "archivos"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
 msgstr "%s se dejan como están (un formato que no puede escribirse o está dañado)."
 
 msgid "picture was"
-msgstr "la imagen era"
+msgstr "imagen"
 
 msgid "pictures were"
-msgstr "las fotos eran"
+msgstr "imágenes"
 
 msgid "Stopped: the rest was not changed."
 msgstr "Detenido: el resto no se cambió."
@@ -81,7 +81,7 @@ msgid "Not converted"
 msgstr "No convertido"
 
 msgid "Done"
-msgstr "Listo"
+msgstr "Hecho"
 
 msgid "Nothing to do"
 msgstr "No hay nada que hacer"
@@ -99,7 +99,7 @@ msgid "The grey copies go to Pictures/Greyscale; the originals stay."
 msgstr "Las copias grises van a Imágenes/Escala de grises; los originales se quedan."
 
 msgid "Convert"
-msgstr "Convert"
+msgstr "Convertir"
 
 msgid "Pictures"
 msgstr "Imágenes"
@@ -189,10 +189,10 @@ msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot 
 msgstr "Todavía no hay archivos EPUB, CBZ o CBR en la biblioteca. (Los libros PDF y MOBI no se pueden cambiar"
 
 msgid "Nothing matches."
-msgstr "No hay nada que coincida."
+msgstr "Nada coincide."
 
 msgid "High"
-msgstr "Alto"
+msgstr "Alta"
 
 msgid "Largest files"
 msgstr "Los archivos más grandes"
@@ -246,7 +246,7 @@ msgid "Make its pictures grey?"
 msgstr "¿Hacer sus imágenes grises?"
 
 msgid "Grey already"
-msgstr "Ya gris"
+msgstr "Ya en gris"
 
 msgid "%s has no colour in it. Nothing to do."
 msgstr "%s no tiene color. No hay nada que hacer."

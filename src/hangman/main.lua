@@ -31,6 +31,10 @@ end
 
 local word, guessed, wrong, over, category_of, max_wrong, hints
 
+-- the categories of words.lua, as they are shown
+local CATEGORY = { Animals = tr("Animals"), Countries = tr("Countries"), Food = tr("Food"), Books = tr("Books"),
+  Science = tr("Science"), Everyday = tr("Everyday") }
+
 local function pick_word()
   local lv = LEVELS[st.level] or LEVELS.normal
   local pool = {}
@@ -49,7 +53,7 @@ end
 
 local function new_game(custom)
   if custom then word, category_of = custom:upper(), tr("Your friend's word")
-  else word, category_of = pick_word() end
+  else word, category_of = pick_word(); category_of = CATEGORY[category_of] or category_of end
   guessed, wrong, over, hints = {}, 0, nil, 0
   max_wrong = (LEVELS[st.level] or LEVELS.normal)[2]
 end
@@ -93,7 +97,7 @@ function Game:draw_self()
   S.text(W - 40 - ui.font(22):width(s), 30, s, ui.font(22), ui.DARK)
   draw_gallows(60, 110, over == "lost" and max_wrong or wrong, max_wrong)
   -- lives
-  S.text(400, 130, trf("%s wrong %s left", (max_wrong - wrong), ((max_wrong - wrong) == 1 and "guess" or "guesses")), ui.font(32, true))
+  S.text(400, 130, trn("%s wrong guess left", "%s wrong guesses left", max_wrong - wrong), ui.font(32, true))
   local misses = {}
   for c, kind in pairs(guessed) do if kind == "wrong" then misses[#misses + 1] = c end end
   table.sort(misses)
@@ -102,7 +106,11 @@ function Game:draw_self()
     local f = ui.font(40, true)
     S.text(400, 320, over == "won" and tr("You got it!") or tr("The word was:"), f)
   end
-  -- the word, letter boxes wrapped by words
+  ui.unmirrored(self, self.draw_word, self)
+end
+
+-- the word, letter boxes wrapped by words (an English word: always left to right)
+function Game:draw_word()
   local fw = ui.font(56, true)
   local bw, gap = 64, 10
   local x, y = 40, 540
@@ -139,6 +147,7 @@ end
 
 -- the letters
 local Keys = ui.class(ui.View)
+Keys.no_mirror = true   -- English letters, also on a right-to-left screen
 local ROWS = { "ABCDEFGHI", "JKLMNOPQR", "STUVWXYZ" }
 function Keys:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
@@ -201,7 +210,7 @@ function Keys:on_tap(x, y)
         local names = {}
         for k in pairs(WORDS) do names[#names + 1] = k end
         table.sort(names)
-        for _, k in ipairs(names) do cats[#cats + 1] = { id = k, label = k, sub = trf("%s words", #WORDS[k]) } end
+        for _, k in ipairs(names) do cats[#cats + 1] = { id = k, label = CATEGORY[k] or k, sub = trf("%s words", #WORDS[k]) } end
         ui.action_sheet{ title = tr("Hangman"), subtitle = st.category .. " · " .. (LEVELS[st.level] or LEVELS.normal)[1],
           quick = {
             { label = tr("Easy"), icon = "play", fn = function() st.level = "easy"; save(); new_game(); ui.redraw_all("full") end },

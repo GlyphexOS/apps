@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%.1f MB/s"
-msgstr ""
+msgstr "%.1f MB/s"
 
 msgid "%d KB/s"
 msgstr "%d KB/s"
@@ -39,10 +39,10 @@ msgid "Failed: %s"
 msgstr "失败: %s"
 
 msgid "Paused%s"
-msgstr "暂停%s"
+msgstr "已暂停%s"
 
 msgid "  ·  %d%%  ·  %s of %s"
-msgstr ""
+msgstr "  ·  %d%%  ·  %s / %s"
 
 msgid "Waiting: %s"
 msgstr "等待: %s"
@@ -53,8 +53,8 @@ msgstr "等待启动"
 msgid "Connecting…"
 msgstr "正在连接…"
 
-msgid "Getting the file list from peers…%s"
-msgstr ""
+msgid "Getting the file list from peers…"
+msgstr "正在从其他节点获取文件列表…"
 
 msgid "  ·  %s peers"
 msgstr "  ·  %s 对等人"
@@ -65,11 +65,11 @@ msgstr "正在检查卡上的数据…"
 msgid "%s of %s"
 msgstr "%2$s 中的 %1$s"
 
-msgid "%s peers%s"
-msgstr "%s 对等人%s"
+msgid "%s peers"
+msgstr "%s 个节点"
 
 msgid " (%s seeds)"
-msgstr " (%s 种子 )"
+msgstr " （%s 个种子）"
 
 msgid "That did not work"
 msgstr "结果没用"
@@ -87,7 +87,7 @@ msgid "Try again"
 msgstr "重试"
 
 msgid "Resume"
-msgstr "简历"
+msgstr "继续"
 
 msgid "Pause"
 msgstr "暂停"
@@ -123,7 +123,7 @@ msgid "Delete"
 msgstr "删除"
 
 msgid "Nothing downloading"
-msgstr "无需下载"
+msgstr "没有正在下载的内容"
 
 msgid "%s  ·  %s in the list"
 msgstr "%s  ·  列表中没有 %s"
@@ -169,7 +169,7 @@ msgid "Download"
 msgstr "下载"
 
 msgid "A .torrent file…"
-msgstr "一个"
+msgstr ".torrent 文件…"
 
 msgid "From your Downloads or anywhere on the card"
 msgstr "从您的下载或卡上的任何地方"
@@ -193,16 +193,16 @@ msgid "Saved to"
 msgstr "保存到"
 
 msgid "From"
-msgstr "来自"
+msgstr "来源"
 
 msgid "Pieces"
-msgstr "件数"
+msgstr "分块"
 
 msgid "%d of %d  (%s each)"
 msgstr "%2$d 个中有 %1$d 个 (每个 %3$s )"
 
 msgid "Peers"
-msgstr "同行"
+msgstr "节点"
 
 msgid "%d connected  ·  %d known  ·  DHT %d nodes"
 msgstr "%d 已连接  ·  %d 已知  ·  DHT %d 节点"
@@ -220,16 +220,16 @@ msgid "Files"
 msgstr "文件"
 
 msgid "Trackers"
-msgstr "跟踪器"
+msgstr "Tracker 服务器"
 
 msgid "The file list comes from the peers first…"
 msgstr "文件列表首先来自同行…"
 
 msgid "  (seed)"
-msgstr "  (种子 )"
+msgstr "  （种子）"
 
-msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  拥有 %d %%  ·  %s 收到了%s"
+msgid "%s  ·  has %d%%  ·  %s received"
+msgstr "%s  ·  拥有 %d %%  ·  %s 收到了"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  等待它的轮到"
@@ -306,9 +306,6 @@ msgstr "种子连接"
 msgid "More can be faster; Wi-Fi has room for about 12"
 msgstr "更多可以更快;Wi-Fi有大约12个房间"
 
-msgid "%s peers"
-msgstr "%s 对等人"
-
 msgid "Speed limit"
 msgstr "限速"
 
@@ -325,7 +322,7 @@ msgid "Peer exchange"
 msgstr "同行交流"
 
 msgid "Learn about more peers from the connected ones"
-msgstr "从已连接的对等机器人中了解更多对等机器人的信息"
+msgstr "从已连接的节点获知更多节点"
 
 msgid "Clear finished downloads"
 msgstr "清除已完成的下载"

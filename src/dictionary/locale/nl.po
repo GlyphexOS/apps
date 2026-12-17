@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Ook:"
 
 msgid "Did you mean?"
-msgstr "Bedoelde u?"
+msgstr "Bedoelde je?"
 
 msgid "Starts like it"
-msgstr "Het begint zo"
+msgstr "Begint hetzelfde"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” staat niet in %s"
@@ -21,7 +21,7 @@ msgid "any dictionary: none is switched on."
 msgstr "any dictionary: geen woordenboek is ingeschakeld."
 
 msgid "your dictionaries"
-msgstr "uw woordenboeken"
+msgstr "je woordenboeken"
 
 msgid "Added to favourites"
 msgstr "Toegevoegd aan favorieten"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Reset flashcard voortgang"
 
 msgid "Card reset"
-msgstr "Kaart opnieuw instellen"
+msgstr "Kaartje teruggezet"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” is een vorm van “%s”"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "recent"
 
 msgid "did you mean?"
-msgstr "bedoelde u?"
+msgstr "bedoelde je?"
 
 msgid "No matches"
-msgstr "Geen match"
+msgstr "Geen resultaten"
 
 msgid "Look up"
 msgstr "Opzoeken"
@@ -101,11 +101,11 @@ msgstr "De lijst met woorden die je tijdens het lezen hebt opgezocht, wordt gewi
 msgid "Flashcards"
 msgstr "Kaarten"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Je flitskaarten zijn je favoriete woorden%s. Een sterretje op een woord om het toe te voegen aan de lijst met woorden."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Je kaartjes zijn je favoriete woorden en de woorden die je tijdens het lezen hebt opgezocht. Geef een woord bij de betekenis een ster om het toe te voegen."
 
-msgid " and the words you looked up while reading"
-msgstr " de woorden die je hebt opgezocht tijdens het lezen"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Je kaartjes zijn je favoriete woorden. Geef een woord bij de betekenis een ster om het toe te voegen."
 
 msgid "OK"
 msgstr "Oké"
@@ -113,20 +113,16 @@ msgstr "Oké"
 msgid "All done"
 msgstr "Alles klaar"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Vandaag geen kaartjes om te herhalen (%s in je stapel)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"De volgende komen terug in %s dag%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "De volgende komen over %s dag terug."
+msgstr[1] "De volgende komen over %s dagen terug."
 
 msgid "Review all anyway"
-msgstr "Bekijk alles toch"
+msgstr "Toch alles herhalen"
 
 msgid "Done for today"
 msgstr "Klaar voor vandaag"
@@ -156,7 +152,7 @@ msgid "Show the meaning"
 msgstr "Laat de betekenis zien"
 
 msgid "Again"
-msgstr "Nogmaals"
+msgstr "Nog eens"
 
 msgid "I knew it"
 msgstr "Ik wist het"
@@ -186,7 +182,7 @@ msgid "  ·  included"
 msgstr "  ·  Inclusief"
 
 msgid "Move up"
-msgstr "Ga omhoog"
+msgstr "Omhoog"
 
 msgid "About this dictionary"
 msgstr "Over dit woordenboek"
@@ -227,10 +223,12 @@ msgstr ""
 "Tik op een woordenboek om het in of uit te schakelen. Lectern gebruikt dezelfde woordenboeken."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Opnieuw inlezen"
 
-msgid "%s dictionar%s found"
-msgstr "%s woordenboek%s gevonden"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s woordenboek gevonden"
+msgstr[1] "%s woordenboeken gevonden"
 
 msgid "Small"
 msgstr "Klein"
@@ -275,7 +273,7 @@ msgid "Reset"
 msgstr "Herstellen"
 
 msgid "Flashcards reset"
-msgstr "Flashcards opnieuw instellen"
+msgstr "Kaartjes teruggezet"
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -299,7 +297,7 @@ msgid "%s to review today"
 msgstr "%s om vandaag te beoordelen"
 
 msgid "Nothing to review"
-msgstr "Niets om te beoordelen"
+msgstr "Niets te herhalen"
 
 msgid "Browse A–Z"
 msgstr "Blader door A–Z"

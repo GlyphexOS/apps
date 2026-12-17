@@ -45,7 +45,7 @@ msgid "until %s"
 msgstr "%s'ye kadar"
 
 msgid "Repeats"
-msgstr "Tekrar ediyorum"
+msgstr "Yinelenir"
 
 msgid "None"
 msgstr "Yok"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "Başlık"
 
 msgid "Starts"
-msgstr "Başlıyor"
+msgstr "Başlangıç"
 
 msgid "At"
-msgstr "At"
+msgstr "Saat"
 
 msgid "Ends"
-msgstr "Sonuç"
+msgstr "Bitiş"
 
 msgid "Until and including"
 msgstr "Sonuna kadar ve dahil olmak üzere"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Tekrar ediyorum"
 
 msgid "Repeat until"
-msgstr "Ta ki"
+msgstr "Yineleme sonu"
 
 msgid "for ever"
 msgstr "sonsuza dek"
@@ -129,7 +129,7 @@ msgid "Note"
 msgstr "Not"
 
 msgid "New event"
-msgstr "Yeni olay"
+msgstr "Yeni etkinlik"
 
 msgid "Change the event"
 msgstr "Olay değiştir"
@@ -162,7 +162,7 @@ msgid "Change"
 msgstr "Değiştir"
 
 msgid "Copy to mine"
-msgstr "Benimki de okunmuş"
+msgstr "Benimkine kopyala"
 
 msgid "Copied to your own events"
 msgstr "Kendi etkinliklerinize kopyalandı"
@@ -171,13 +171,13 @@ msgid "Event"
 msgstr "Etkinlik"
 
 msgid "read %s"
-msgstr "%s okunur"
+msgstr "%s okundu"
 
 msgid "finished %s"
-msgstr "%s tamamlandı"
+msgstr "%s bitirildi"
 
 msgid "Nothing planned"
-msgstr "Planlanmış bir şey yok"
+msgstr "Planlanan bir şey yok"
 
 msgid "and %d more"
 msgstr "ve %d daha fazla"
@@ -236,7 +236,7 @@ msgid "Hindu holidays"
 msgstr "Hindu bayramları"
 
 msgid "Holidays"
-msgstr "Tatiller"
+msgstr "Bayramlar"
 
 msgid "Not loaded: %s"
 msgstr "Yüklenmemiş: %s"
@@ -278,13 +278,13 @@ msgid "Done"
 msgstr "Bitti"
 
 msgid "Show how much I read"
-msgstr "Ne kadar çok okuduğumu göster"
+msgstr "Ne kadar okuduğumu göster"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Bir ay içinde küçük bir bar, kitaplar bir gün içinde bitti"
 
 msgid "Import an .ics file…"
-msgstr "Bir"
+msgstr ".ics dosyası içe aktar…"
 
 msgid "Choose a calendar file"
 msgstr "Bir takvim dosyası seçin"
@@ -293,10 +293,10 @@ msgid "Export my events"
 msgstr "Etkinliklerimi ihraç et"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Dosyalar/Calendar"
+msgstr "Documents/Calendar.ics olarak"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Dosyalar/Calendar"
+msgstr "Documents/Calendar.ics olarak kaydedildi"
 
 msgid "Calendars"
 msgstr "Takvimler"

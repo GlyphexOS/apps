@@ -17,14 +17,33 @@ msgstr "むずかしい"
 msgid "All"
 msgstr "すべて"
 
+msgid "Animals"
+msgstr "動物"
+
+msgid "Countries"
+msgstr "国"
+
+msgid "Food"
+msgstr "食べ物"
+
+msgid "Books"
+msgstr "本"
+
+msgid "Science"
+msgstr "科学"
+
+msgid "Everyday"
+msgstr "日常"
+
 msgid "Your friend's word"
 msgstr "友達の言葉だ"
 
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d勝%d敗%d連勝（ベスト%d）"
 
-msgid "%s wrong %s left"
-msgstr "%s 間違い %s 残り"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "あと%s回まで間違えられます"
 
 msgid "Not in the word: %s"
 msgstr "言葉ではなく: %s"
@@ -57,13 +76,13 @@ msgid "%s words"
 msgstr "%s 語"
 
 msgid "Hangman"
-msgstr "ハンガーマン"
+msgstr "ハングマン"
 
 msgid "Category"
 msgstr "カテゴリ"
 
 msgid "Two players"
-msgstr ""
+msgstr "2人で対戦"
 
 msgid "Type a word for a friend to guess"
 msgstr "友達に言葉を当ててもらう"
@@ -75,10 +94,10 @@ msgid "Letters and spaces"
 msgstr "文字とスペース"
 
 msgid "Play"
-msgstr "プレイして"
+msgstr "プレイ"
 
 msgid "At least two letters"
-msgstr ""
+msgstr "2文字以上"
 
 msgid "Give up"
-msgstr "諦めろ"
+msgstr "降参"

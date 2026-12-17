@@ -27,16 +27,16 @@ msgid "Paused"
 msgstr "ठहरा हुआ"
 
 msgid "Dropped"
-msgstr "गिरा"
+msgstr "छोड़ दी"
 
 msgid "Rereading"
-msgstr "फिर से पढ़ रहा हूँ"
+msgstr "दोबारा पढ़ रहे हैं"
 
 msgid "Not signed in"
 msgstr "लॉगइन नहीं है"
 
 msgid "no connection"
-msgstr "कोई कनेक्शन नहीं"
+msgstr "कनेक्शन नहीं"
 
 msgid "Not synced: %s"
 msgstr "सिंक नहीं: %s"
@@ -50,7 +50,7 @@ msgid "chapter %d"
 msgstr "अध्याय %d"
 
 msgid "volume %d"
-msgstr "मात्रा %d"
+msgstr "खंड %d"
 
 msgid "%s is %s"
 msgstr "%s है %s"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s AniList पर नहीं मिला: इसे अपनी श्रृंखला के तहत चुनें"
 
 msgid "Action"
-msgstr ""
+msgstr "एक्शन"
 
 msgid "Adventure"
 msgstr "साहसिक"
 
 msgid "Comedy"
-msgstr ""
+msgstr "कॉमेडी"
 
 msgid "Drama"
 msgstr "नाटक"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "कल्पना"
 
 msgid "Horror"
-msgstr ""
+msgstr "डरावनी"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "संगीत"
 
 msgid "Mystery"
 msgstr "रहस्य"
 
 msgid "Psychological"
-msgstr ""
+msgstr "मनोवैज्ञानिक"
 
 msgid "Romance"
-msgstr ""
+msgstr "रोमांस"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "विज्ञान कथा"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "रोज़मर्रा का जीवन"
 
 msgid "Sports"
-msgstr ""
+msgstr "खेल"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "अलौकिक"
 
 msgid "Thriller"
-msgstr ""
+msgstr "थ्रिलर"
 
 msgid "Syncing…"
 msgstr "सिंक कर रहा है…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "उपन्यास"
 
 msgid "One-shot"
-msgstr "एक शॉट"
+msgstr "एकल कहानी"
 
 msgid "Manhwa"
 msgstr "मंह्वा"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "आपकी सूची में नहीं है"
 
 msgid "Chapters read"
-msgstr "अध्याय पढ़ा"
+msgstr "पढ़े गए अध्याय"
 
 msgid "Volumes read"
-msgstr "मात्राएँ पढ़ी गईं"
+msgstr "पढ़े गए खंड"
 
 msgid "Score"
 msgstr "अंक"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "कोई स्कोर नहीं"
 
 msgid "Times reread"
-msgstr "टाइम्स फिर से पढ़ें"
+msgstr "कितनी बार दोबारा पढ़ी"
 
 msgid "Notes"
 msgstr "नोट्स"
@@ -212,34 +212,34 @@ msgid "Remove"
 msgstr "निकालें"
 
 msgid "Removed"
-msgstr "हटा दिया गया"
+msgstr "हटाया गया"
 
 msgid "Adaptation"
-msgstr "अनुकूलन"
+msgstr "रूपांतरण"
 
 msgid "Prequel"
-msgstr "प्रीक्वेल"
+msgstr "पिछली कहानी"
 
 msgid "Sequel"
-msgstr "आगे की कड़ी"
+msgstr "अगली कड़ी"
 
 msgid "Side story"
-msgstr "साइड स्टोरी"
+msgstr "उपकथा"
 
 msgid "Spin-off"
-msgstr "स्पिन-ऑफ"
+msgstr "उपकथा शृंखला"
 
 msgid "Alternative"
-msgstr "वैकल्पिक"
+msgstr "दूसरा संस्करण"
 
 msgid "Main story"
 msgstr "मुख्य कहानी"
 
 msgid "Same characters"
-msgstr "वही अक्षर"
+msgstr "वही पात्र"
 
 msgid "Source"
-msgstr "स्रोत"
+msgstr "मूल रचना"
 
 msgid "Related"
 msgstr "संबंधित"
@@ -257,16 +257,16 @@ msgid "Finished"
 msgstr "पूरी हुई"
 
 msgid "Still coming out"
-msgstr "अभी भी निकल रहा है"
+msgstr "अभी प्रकाशित हो रहा है"
 
 msgid "Not out yet"
-msgstr "अभी नहीं निकला है"
+msgstr "अभी प्रकाशित नहीं"
 
 msgid "Cancelled"
 msgstr "रद्द"
 
 msgid "On hiatus"
-msgstr "एक अंतराल है"
+msgstr "विराम पर"
 
 msgid "Length"
 msgstr "लंबाई"
@@ -282,7 +282,7 @@ msgstr[0] "%d अध्याय"
 msgstr[1] "%d अध्याय"
 
 msgid "By"
-msgstr "बाई"
+msgstr "लेखक"
 
 msgid "Genres"
 msgstr "विधाएँ"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "सूची में जोड़ें"
 
 msgid "Read ch. %d"
-msgstr "अध्याय पढ़ें। %d"
+msgstr "अध्याय %d पढ़ें"
 
 msgid "Download"
 msgstr "डाउनलोड करें"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "स्पॉइलर"
 
 msgid "Readers also like"
-msgstr "पाठकों को भी पसंद है"
+msgstr "पाठकों को ये भी पसंद हैं"
 
 msgid "Find it on AniList"
 msgstr "इसे AniList पर ढूंढें"
@@ -318,7 +318,7 @@ msgid "Search"
 msgstr "खोजें"
 
 msgid "Searching…"
-msgstr "खोज रहे हैं…"
+msgstr "खोज जारी है…"
 
 msgid "read to chapter %d"
 msgstr "अध्याय %d तक पढ़ें"
@@ -327,7 +327,7 @@ msgid "read to volume %d"
 msgstr "%d"
 
 msgid "started"
-msgstr "शुरू किया"
+msgstr "शुरू हुआ"
 
 msgid "not read yet"
 msgstr "अभी नहीं पढ़ा"
@@ -336,7 +336,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "aniList पर नहीं मिला, चुनने के लिए टैप करें"
 
 msgid "not synced"
-msgstr "सिंक नहीं है"
+msgstr "सिंक नहीं हुआ"
 
 msgid "matched at the next sync"
 msgstr "अगले सिंक पर मेल खाते हैं"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "%s के रूप में साइन इन किया गया"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s कॉपी हुआ। KDE Connect के साथ यह आपके फ़ोन या कंप्यूटर पर भी है।"
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "एनीलिस्ट पर लॉगइन फोन या कंप्यूटर पर होता है; केवल वह टोकन जो यह आपको देता है, रीडर पर आता है।"
 
@@ -390,7 +393,7 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. एक बार: anilist.co/settings/developer खोलें और एक नया क्लाइंट बनाएं। कोई भी नाम; रीडायरेक्ट पता के रूप में लिखें https://anilist.co/api/v2/oauth/pin. यह एक आईडी, एक छोटी संख्या दिखाता है: इसे नीचे टाइप करें।"
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  फ़ोन या कंप्यूटर पर खोलें:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3.  अनुमोदित करें और लंबे टोकन की नक़ल करें। इसे यहाँ लाएँ: जब केडीई कनेक्ट लिंक किया हुआ हो तो इसकी नक़ल करें (फिर चिपकाएँ), या इसे पाठ फ़ाइल के रूप में सहेजें और एफटीपी या यूएसबी के साथ दस्तावेज़ों में रखें।"
@@ -404,11 +407,32 @@ msgstr "खाता"
 msgid "Looking at the public lists of %s"
 msgstr "%s की सार्वजनिक सूची को देखा जा रहा है"
 
+msgid "The sign-in address"
+msgstr "साइन-इन पता"
+
 msgid "Type the client ID"
 msgstr "क्लाइंट आईडी टाइप करें"
 
 msgid "Client ID"
 msgstr "क्लाइंट आईडी"
+
+msgid "Copy the sign-in address"
+msgstr "साइन-इन पता कॉपी करें"
+
+msgid "The client ID comes first"
+msgstr "पहले क्लाइंट ID"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "साइन-इन पते में आपकी क्लाइंट ID होती है। AniList के डेवलपर पेज पर क्लाइंट बनाएँ, फिर उसकी ID यहाँ लिखें।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Copy that page's address"
+msgstr "उस पेज का पता कॉपी करें"
+
+msgid "The address"
+msgstr "पता"
 
 msgid "Paste the token"
 msgstr "टोकन चिपकाएँ"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "रोमाजी"
 
 msgid "Native"
-msgstr "मूल"
+msgstr "मूल भाषा"
 
 msgid "not signed in"
 msgstr "आप लॉग इन नहीं हैं"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "सेटिंग"
 
 msgid "Trending now"
-msgstr "अब ट्रेंड में है"
+msgstr "अभी चर्चित"
 
 msgid "Most popular"
 msgstr "सबसे लोकप्रिय"
 
 msgid "Top rated"
-msgstr "शीर्ष रेटिंग"
+msgstr "सबसे अधिक अंक"
 
 msgid "New this year"
 msgstr "इस साल नया है"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "%s AniList पर"
 
 msgid "Loaded"
-msgstr "लोड किया गया"
+msgstr "लोड हुआ"
 
 msgid "This list is empty."
 msgstr "यह सूची खाली है।"
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s सिंक किया गया"
 
 msgid "only looking"
-msgstr "सिर्फ देख रहा है"
+msgstr "केवल देखने के लिए"

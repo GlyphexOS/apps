@@ -6,16 +6,34 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Easy"
-msgstr "Лёгкий"
+msgstr "Легко"
 
 msgid "Normal"
 msgstr "Обычный"
 
 msgid "Hard"
-msgstr "Сложный"
+msgstr "Сложно"
 
 msgid "All"
 msgstr "Все"
+
+msgid "Animals"
+msgstr "Животные"
+
+msgid "Countries"
+msgstr "Страны"
+
+msgid "Food"
+msgstr "Еда"
+
+msgid "Books"
+msgstr "Книги"
+
+msgid "Science"
+msgstr "Наука"
+
+msgid "Everyday"
+msgstr "Повседневное"
 
 msgid "Your friend's word"
 msgstr "Слово твоего друга"
@@ -23,8 +41,11 @@ msgstr "Слово твоего друга"
 msgid "%d won · %d lost · streak %d (best %d)"
 msgstr "%d побед · %d поражения · серия %d (лучший результат %d)"
 
-msgid "%s wrong %s left"
-msgstr "%s неправильно %s осталось"
+msgid "%s wrong guess left"
+msgid_plural "%s wrong guesses left"
+msgstr[0] "Осталась %s ошибка"
+msgstr[1] "Осталось %s ошибки"
+msgstr[2] "Осталось %s ошибок"
 
 msgid "Not in the word: %s"
 msgstr "Не в слове: %s"
@@ -57,7 +78,7 @@ msgid "%s words"
 msgstr "%s слов"
 
 msgid "Hangman"
-msgstr "Палач"
+msgstr "Виселица"
 
 msgid "Category"
 msgstr "Категория"
@@ -81,4 +102,4 @@ msgid "At least two letters"
 msgstr "По крайней мере"
 
 msgid "Give up"
-msgstr "Сдавайтесь"
+msgstr "Сдаться"

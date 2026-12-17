@@ -19,8 +19,8 @@ msgstr "حرفه‌ای"
 
 msgid "%s hint"
 msgid_plural "%s hints"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s راهنمایی"
+msgstr[1] "%s راهنمایی"
 
 msgid "  ·  best %s"
 msgstr "  ·  بهترین %s"
@@ -28,8 +28,8 @@ msgstr "  ·  بهترین %s"
 msgid "Solved!"
 msgstr "حل شد!"
 
-msgid "Time %s%s%s"
-msgstr ""
+msgid "Time %s"
+msgstr "زمان %s"
 
 msgid " with %s hints"
 msgstr " با %s اشاره"
@@ -42,19 +42,19 @@ msgstr ""
 "بهترین زمان جدید."
 
 msgid "Look"
-msgstr "نگاه کن"
+msgstr "نگاه کردن"
 
 msgid "New puzzle"
-msgstr "معمای جدید"
+msgstr "معمای تازه"
 
 msgid "Notes: on"
-msgstr "یادداشت: on"
+msgstr "یادداشت‌ها: روشن"
 
 msgid "Notes: off"
-msgstr "یادداشت: off"
+msgstr "یادداشت‌ها: خاموش"
 
 msgid "Erase"
-msgstr "پاک کن"
+msgstr "پاک کردن"
 
 msgid "Undo"
 msgstr "واگرد"
@@ -75,10 +75,10 @@ msgid "Mistakes: hidden"
 msgstr "اشتباهات: مخفی"
 
 msgid "Tap to change"
-msgstr "برای تغییر ضربه بزنید"
+msgstr "برای تغییر لمس کنید"
 
 msgid "Check the board"
-msgstr "تخته رو چک کن"
+msgstr "بررسی جدول"
 
 msgid "No mistakes so far"
 msgstr "تا حالا اشتباهی نشده"
@@ -88,8 +88,8 @@ msgstr "%s اشتباه است"
 
 msgid "%s square is"
 msgid_plural "%s squares are"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s خانه"
+msgstr[1] "%s خانه"
 
 msgid "Start this puzzle again"
 msgstr "این معما را دوباره شروع کنید"

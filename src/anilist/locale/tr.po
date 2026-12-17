@@ -21,16 +21,16 @@ msgid "Plan to read"
 msgstr "Okumayı planla"
 
 msgid "Completed"
-msgstr "Bitti"
+msgstr "Tamamlandı"
 
 msgid "Paused"
 msgstr "Durduruldu"
 
 msgid "Dropped"
-msgstr "Düştü"
+msgstr "Bırakıldı"
 
 msgid "Rereading"
-msgstr "Tekrar okuyorum"
+msgstr "Yeniden okunuyor"
 
 msgid "Not signed in"
 msgstr "Giriş yapmadınız"
@@ -50,7 +50,7 @@ msgid "chapter %d"
 msgstr "%d"
 
 msgid "volume %d"
-msgstr "%d"
+msgstr "cilt %d"
 
 msgid "%s is %s"
 msgstr "%s, %s'dir"
@@ -59,13 +59,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s AniList'te bulunamamıştır: Sizin dizileriniz altından seçiniz"
 
 msgid "Action"
-msgstr ""
+msgstr "Aksiyon"
 
 msgid "Adventure"
 msgstr "Macera"
 
 msgid "Comedy"
-msgstr ""
+msgstr "Komedi"
 
 msgid "Drama"
 msgstr "Drama"
@@ -74,40 +74,40 @@ msgid "Fantasy"
 msgstr "Fantezi"
 
 msgid "Horror"
-msgstr ""
+msgstr "Korku"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "Mahou Shoujo"
 
 msgid "Mecha"
-msgstr ""
+msgstr "Mecha"
 
 msgid "Music"
-msgstr ""
+msgstr "Müzik"
 
 msgid "Mystery"
 msgstr "Gizem"
 
 msgid "Psychological"
-msgstr ""
+msgstr "Psikolojik"
 
 msgid "Romance"
-msgstr ""
+msgstr "Romantik"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Bilim kurgu"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "Günlük yaşam"
 
 msgid "Sports"
-msgstr ""
+msgstr "Spor"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "Doğaüstü"
 
 msgid "Thriller"
-msgstr ""
+msgstr "Gerilim"
 
 msgid "Syncing…"
 msgstr "Seçeneğiniz varsa…"
@@ -122,7 +122,7 @@ msgid "Novel"
 msgstr "Roman"
 
 msgid "One-shot"
-msgstr "Tek atış"
+msgstr "Tek bölümlük"
 
 msgid "Manhwa"
 msgstr "Manhwa"
@@ -155,7 +155,7 @@ msgid "OK"
 msgstr "Tamam"
 
 msgid "Saving…"
-msgstr "Kaydediyor…"
+msgstr "Kaydediliyor…"
 
 msgid "Saved"
 msgstr "Kaydedildi"
@@ -176,10 +176,10 @@ msgid "not in your lists"
 msgstr "listelerinizde yok"
 
 msgid "Chapters read"
-msgstr "Bölümler okunur"
+msgstr "Okunan bölümler"
 
 msgid "Volumes read"
-msgstr "Kitaplar okunur"
+msgstr "Okunan ciltler"
 
 msgid "Score"
 msgstr "Puan"
@@ -188,7 +188,7 @@ msgid "No score"
 msgstr "Notu yok"
 
 msgid "Times reread"
-msgstr "Times'ı tekrar oku"
+msgstr "Yeniden okuma sayısı"
 
 msgid "Notes"
 msgstr "Notlar"
@@ -215,31 +215,31 @@ msgid "Removed"
 msgstr "Kaldırıldı"
 
 msgid "Adaptation"
-msgstr "Uyum"
+msgstr "Uyarlama"
 
 msgid "Prequel"
-msgstr "Önsözü"
+msgstr "Öncesi"
 
 msgid "Sequel"
-msgstr "İlerleyiş"
+msgstr "Devamı"
 
 msgid "Side story"
-msgstr "Bir yan öykü"
+msgstr "Yan öykü"
 
 msgid "Spin-off"
-msgstr "Spin-off"
+msgstr "Yan seri"
 
 msgid "Alternative"
-msgstr "Alternatif"
+msgstr "Alternatif sürüm"
 
 msgid "Main story"
-msgstr "Ana hikâye"
+msgstr "Ana öykü"
 
 msgid "Same characters"
 msgstr "Aynı karakterler"
 
 msgid "Source"
-msgstr "Kaynak"
+msgstr "Özgün eser"
 
 msgid "Related"
 msgstr "İlgili"
@@ -248,16 +248,16 @@ msgid "Summary"
 msgstr "Özet"
 
 msgid "Compilation"
-msgstr "Toplama"
+msgstr "Derleme"
 
 msgid "Contains"
-msgstr "İçerisinde"
+msgstr "İçerir"
 
 msgid "Finished"
 msgstr "Bitti"
 
 msgid "Still coming out"
-msgstr "Hala çıkıyor"
+msgstr "Yayımı sürüyor"
 
 msgid "Not out yet"
 msgstr "Henüz çıkmadı"
@@ -266,7 +266,7 @@ msgid "Cancelled"
 msgstr "İptal edildi"
 
 msgid "On hiatus"
-msgstr "Bir ara var"
+msgstr "Ara verildi"
 
 msgid "Length"
 msgstr "Uzunluk"
@@ -282,13 +282,13 @@ msgstr[0] "%d bölüm"
 msgstr[1] "%d bölüm"
 
 msgid "By"
-msgstr "Hoşça kalın"
+msgstr "Yazan"
 
 msgid "Genres"
 msgstr "Türler"
 
 msgid "You"
-msgstr "Sen"
+msgstr "Siz"
 
 msgid "Change"
 msgstr "Değiştir"
@@ -297,7 +297,7 @@ msgid "Add to a list"
 msgstr "Listeye ekle"
 
 msgid "Read ch. %d"
-msgstr "Oku. %d"
+msgstr "Böl. %d oku"
 
 msgid "Download"
 msgstr "İndir"
@@ -309,7 +309,7 @@ msgid "spoiler"
 msgstr "spoiler"
 
 msgid "Readers also like"
-msgstr "Okuyucular da beğeniyor"
+msgstr "Okurların beğendikleri"
 
 msgid "Find it on AniList"
 msgstr "AniList'te bulabilirsiniz"
@@ -327,7 +327,7 @@ msgid "read to volume %d"
 msgstr "%d"
 
 msgid "started"
-msgstr "başladı"
+msgstr "başlandı"
 
 msgid "not read yet"
 msgstr "henüz okunmadı"
@@ -336,7 +336,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "aniList'te bulunmuyor, seçmek için dokunun"
 
 msgid "not synced"
-msgstr "senkronize edilmedi"
+msgstr "eşitlenmedi"
 
 msgid "matched at the next sync"
 msgstr "bir sonraki senkronizasyonda eşleştirildi"
@@ -383,6 +383,9 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr "%s olarak giriş yapıldı"
 
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%s kopyalandı. KDE Connect ile telefonunuzda veya bilgisayarınızda da var."
+
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "AniList'e telefon veya bilgisayar üzerinden giriş yapılır; sadece size verdiği token okuyucuya gelir."
 
@@ -390,10 +393,10 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1. Bir kere: anilist.co/settings/developer'ı açın ve yeni bir istemci oluşturun. Herhangi bir isim; yönlendirme adresi olarak https://anilist.co/api/v2/oauth/pin. Kısa bir numara olan bir kimlik gösterir: aşağıya yazın."
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  Telefonda veya bilgisayarda açın:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr ""
+msgstr "3.  Onaylayın ve uzun belirteci kopyalayın. Buraya getirmek için: KDE Connect bağlıyken kopyalayın (sonra Yapıştır) veya metin dosyası olarak kaydedip FTP ya da USB ile Documents klasörüne koyun."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Token sadece bu okuyucuda tutulur ve bir yıl boyunca geçerlidir."
@@ -404,11 +407,32 @@ msgstr "Hesap"
 msgid "Looking at the public lists of %s"
 msgstr "%s'nin kamusal listelerine bakılıyor"
 
+msgid "The sign-in address"
+msgstr "Giriş adresi"
+
 msgid "Type the client ID"
 msgstr "İstemci ID'sini girin"
 
 msgid "Client ID"
 msgstr "Müşteri ID"
+
+msgid "Copy the sign-in address"
+msgstr "Giriş adresini kopyala"
+
+msgid "The client ID comes first"
+msgstr "Önce istemci kimliği"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "Giriş adresi istemci kimliğinizi içerir. İstemciyi AniList'in geliştirici sayfasında oluşturun, sonra kimliğini buraya yazın."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Copy that page's address"
+msgstr "O sayfanın adresini kopyala"
+
+msgid "The address"
+msgstr "Adres"
 
 msgid "Paste the token"
 msgstr "Tokeni yapıştırın"
@@ -435,7 +459,7 @@ msgid "Not found: %s"
 msgstr "Bulunamadı: %s"
 
 msgid "Sign out"
-msgstr "Oturumu kapat"
+msgstr "Çıkış yap"
 
 msgid "Sign out?"
 msgstr "Çıkmak mı?"
@@ -453,7 +477,7 @@ msgid "Romaji"
 msgstr "Romaji"
 
 msgid "Native"
-msgstr "Yerli"
+msgstr "Özgün dil"
 
 msgid "not signed in"
 msgstr "giriş yapmadınız"
@@ -495,13 +519,13 @@ msgid "Settings"
 msgstr "Ayarlar"
 
 msgid "Trending now"
-msgstr "Şimdi trend"
+msgstr "Şu an gözde"
 
 msgid "Most popular"
 msgstr "En popüler"
 
 msgid "Top rated"
-msgstr "En yüksek puanı alan"
+msgstr "En yüksek puanlı"
 
 msgid "New this year"
 msgstr "Bu yıl yeni"
@@ -542,7 +566,7 @@ msgid "%s on AniList"
 msgstr "AniList üzerinde %s"
 
 msgid "Loaded"
-msgstr "Doldurulmuş"
+msgstr "Yüklendi"
 
 msgid "This list is empty."
 msgstr "Bu liste boştur."
@@ -557,4 +581,4 @@ msgid "synced %s"
 msgstr "%s eşlenmiştir"
 
 msgid "only looking"
-msgstr "sadece bakıyor"
+msgstr "yalnızca bakma"

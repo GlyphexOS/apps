@@ -9,10 +9,10 @@ msgid "Also:"
 msgstr "Juga:"
 
 msgid "Did you mean?"
-msgstr "Maksudmu?"
+msgstr "Maksud Anda?"
 
 msgid "Starts like it"
-msgstr "Mulai seperti itu"
+msgstr "Berawalan sama"
 
 msgid "“%s” is not in %s"
 msgstr "“%s” tidak ada di %s"
@@ -39,7 +39,7 @@ msgid "Reset flashcard progress"
 msgstr "Reset progres kartu flash"
 
 msgid "Card reset"
-msgstr "Kartu diset ulang"
+msgstr "Kartu diatur ulang"
 
 msgid "   ·   “%s” is a form of “%s”"
 msgstr "   ·   “%s” adalah bentuk dari “%s”"
@@ -51,10 +51,10 @@ msgid "recent"
 msgstr "recent"
 
 msgid "did you mean?"
-msgstr "apa maksudmu?"
+msgstr "maksud Anda?"
 
 msgid "No matches"
-msgstr "Tidak ada umpan"
+msgstr "Tidak ada hasil"
 
 msgid "Look up"
 msgstr "Cari kata"
@@ -101,11 +101,11 @@ msgstr "Daftar kata yang Anda cari saat membaca akan dihapus."
 msgid "Flashcards"
 msgstr "Kartu-kartu flash"
 
-msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
-msgstr "Kartu-kartu Anda adalah kata-kata favorit Anda%s. Tandai sebuah kata pada definisinya untuk menambahkannya."
+msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
+msgstr "Kartu Anda berisi kata favorit dan kata yang Anda cari saat membaca. Beri bintang pada kata di definisinya untuk menambahkannya."
 
-msgid " and the words you looked up while reading"
-msgstr " dan kata-kata yang Anda cari saat membaca"
+msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
+msgstr "Kartu Anda berisi kata favorit. Beri bintang pada kata di definisinya untuk menambahkannya."
 
 msgid "OK"
 msgstr "OK"
@@ -113,23 +113,18 @@ msgstr "OK"
 msgid "All done"
 msgstr "Semua sudah selesai"
 
-msgid "No card to review today (%s in your deck).%s"
-msgstr ""
+msgid "No card to review today (%s in your deck)."
+msgstr "Tidak ada kartu untuk diulang hari ini (%s di tumpukan)."
 
-msgid ""
-"\n"
-"\n"
-"The next ones come back in %s day%s."
-msgstr ""
-"\n"
-"\n"
-"Yang berikutnya akan kembali dalam %s hari%s."
+msgid "The next ones come back in %s day."
+msgid_plural "The next ones come back in %s days."
+msgstr[0] "Yang berikutnya kembali dalam %s hari."
 
 msgid "Review all anyway"
-msgstr "Periksa semuanya"
+msgstr "Tetap ulangi semua"
 
 msgid "Done for today"
-msgstr "Sudah selesai untuk hari ini"
+msgstr "Selesai untuk hari ini"
 
 msgid "%d remembered, %d to practise again"
 msgstr "%d mengingat, %d untuk berlatih lagi"
@@ -156,7 +151,7 @@ msgid "Show the meaning"
 msgstr "Tunjukkan maknanya"
 
 msgid "Again"
-msgstr "Sekali lagi"
+msgstr "Lagi"
 
 msgid "I knew it"
 msgstr "Aku tahu itu"
@@ -186,7 +181,7 @@ msgid "  ·  included"
 msgstr "  ·  termasuk"
 
 msgid "Move up"
-msgstr "Bergerak ke atas"
+msgstr "Pindah ke atas"
 
 msgid "About this dictionary"
 msgstr "Tentang kamus ini"
@@ -227,10 +222,11 @@ msgstr ""
 "Sentuh kamus untuk menyalakan atau mematikannya; tahan untuk menaikkan (hasil ditampilkan dalam urutan ini). Lectern menggunakan kamus yang sama."
 
 msgid "Rescan"
-msgstr "Rescan"
+msgstr "Pindai ulang"
 
-msgid "%s dictionar%s found"
-msgstr "%s kamus%s ditemukan"
+msgid "%s dictionary found"
+msgid_plural "%s dictionaries found"
+msgstr[0] "%s kamus ditemukan"
 
 msgid "Small"
 msgstr "Kecil"
@@ -248,7 +244,7 @@ msgid "Word of the day"
 msgstr "Kata hari ini"
 
 msgid "On the first screen"
-msgstr "Pada layar pertama"
+msgstr "Di layar pertama"
 
 msgid "Remember searches"
 msgstr "Ingat pencarian"
@@ -275,7 +271,7 @@ msgid "Reset"
 msgstr "Atur ulang"
 
 msgid "Flashcards reset"
-msgstr "Kartu-kartu flash diset ulang"
+msgstr "Kartu diatur ulang"
 
 msgid "Settings"
 msgstr "Pengaturan"
@@ -299,7 +295,7 @@ msgid "%s to review today"
 msgstr "%s untuk ditinjau hari ini"
 
 msgid "Nothing to review"
-msgstr "Tidak ada yang perlu direview"
+msgstr "Tidak ada yang perlu diulang"
 
 msgid "Browse A–Z"
 msgstr "Lihat A–Z"

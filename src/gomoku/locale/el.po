@@ -21,19 +21,19 @@ msgid "Two players"
 msgstr "Δύο παίκτες"
 
 msgid "You (%s) vs computer · %s"
-msgstr ""
+msgstr "Εσείς (%s) εναντίον υπολογιστή · %s"
+
+msgid "Black"
+msgstr "Μαύρα"
+
+msgid "White"
+msgstr "Λευκά"
 
 msgid "Thinking…"
 msgstr "Σκέφτεται…"
 
 msgid "%s to play"
-msgstr "%s για να παίξετε"
-
-msgid "Black"
-msgstr "Μαύρο"
-
-msgid "White"
-msgstr "Λευκό"
+msgstr "Σειρά: %s"
 
 msgid "Your move"
 msgstr "Η σειρά σου"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "Ο υπολογιστής κερδίζει"
 
 msgid "Look"
-msgstr "Κοίτα"
+msgstr "Προβολή"
 
 msgid "New game"
 msgstr "Νέο παιχνίδι"
@@ -71,13 +71,13 @@ msgstr[0] "%s κίνηση"
 msgstr[1] "%s κινήσεις"
 
 msgid "Thinking time"
-msgstr "Ώρα για σκέψη"
+msgstr "Χρόνος σκέψης"
 
 msgid "%s s at most"
-msgstr ""
+msgstr "το πολύ %s δ"
 
 msgid "Moves considered"
-msgstr "Κίνηση σκεπτόμενη"
+msgstr "Κινήσεις που εξετάζονται"
 
 msgid "Randomness"
 msgstr "Τυχαιότητα"
@@ -113,10 +113,10 @@ msgid "A friend on this reader"
 msgstr "Ένας φίλος σε αυτό το πρόγραμμα ανάγνωσης"
 
 msgid "Who starts"
-msgstr "Ποιος αρχίζει"
+msgstr "Ποιος ξεκινά"
 
 msgid "You (black)"
-msgstr "Εσύ (μαύρος)"
+msgstr "Εσείς (μαύρα)"
 
 msgid "Random"
 msgstr "Τυχαία"
@@ -137,7 +137,7 @@ msgid "Statistics"
 msgstr "Στατιστικά"
 
 msgid "%s won, %s lost at %s"
-msgstr ""
+msgstr "%s νίκες, %s ήττες στο %s"
 
 msgid "No games yet"
 msgstr "Δεν υπάρχουν παιχνίδια ακόμα"

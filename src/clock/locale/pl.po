@@ -108,7 +108,7 @@ msgid "Every day"
 msgstr "Codziennie"
 
 msgid "Weekdays"
-msgstr "W dni powszednie"
+msgstr "Dni robocze"
 
 msgid "Weekends"
 msgstr "W weekendy"
@@ -117,7 +117,7 @@ msgid "Clock"
 msgstr "Zegar"
 
 msgid "Alarms"
-msgstr "Alarmy"
+msgstr "Budziki"
 
 msgid "Timer"
 msgstr "Minutnik"
@@ -134,8 +134,8 @@ msgstr "Zegar nie jest jeszcze ustawiony"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Jest on ustawiany przy następnym połączeniu z siecią Wi-Fi."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Następny budzik %s · za %s"
 
 msgid "No alarm set"
 msgstr "Nie ustawiono alarmu"
@@ -159,7 +159,7 @@ msgid "Today"
 msgstr "Dzisiaj"
 
 msgid "same time"
-msgstr "w tym samym czasie"
+msgstr "ta sama godzina"
 
 msgid "Add a city"
 msgstr "Dodaj miasto"
@@ -171,7 +171,7 @@ msgid "World clock"
 msgstr "Zegar światowy"
 
 msgid "Move up"
-msgstr "Ruszaj się"
+msgstr "W górę"
 
 msgid "Remove"
 msgstr "Usuń"
@@ -219,13 +219,13 @@ msgid "REPEAT"
 msgstr "POWTARZAM"
 
 msgid "Label"
-msgstr "Etykieta"
+msgstr "Nazwa"
 
 msgid "Snooze"
 msgstr "Drzemka"
 
 msgid "Flash the front light"
-msgstr "Błyska przednie światło"
+msgstr "Błyśnij podświetleniem"
 
 msgid "Delete this alarm"
 msgstr "Usuń ten alarm"
@@ -243,16 +243,16 @@ msgid "%s is done"
 msgstr "%s jest gotowe"
 
 msgid "%s timer"
-msgstr "%s timer"
+msgstr "Minutnik %s"
 
 msgid "Paused"
 msgstr "Wstrzymane"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Zadzwoni o %s · nawet gdy zamkniesz aplikację lub czytnik śpi"
 
 msgid "Resume"
-msgstr "Wracajmy do pracy"
+msgstr "Wznów"
 
 msgid "Pause"
 msgstr "Pauza"
@@ -294,7 +294,7 @@ msgid "Continue"
 msgstr "Kontynuuj"
 
 msgid "Lap"
-msgstr ""
+msgstr "Okrążenie"
 
 msgid "Reset"
 msgstr "Przywróć"
@@ -303,7 +303,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Okrążenia pojawiają się tutaj. Stoper działa dalej po zamknięciu aplikacji lub gdy czytnik przechodzi w tryb uśpienia."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "OKRĄŻENIE"
 
 msgid "LAP TIME"
 msgstr "CZAS OKRĄŻENIA"
@@ -324,13 +324,13 @@ msgid "Lectern did not accept this setting"
 msgstr "Lectern nie zaakceptował tego ustawienia"
 
 msgid "time was up"
-msgstr "czas się skończył"
+msgstr "czas minął"
 
 msgid "the reader slept"
-msgstr "czytelnik spał"
+msgstr "czytnik przeszedł w uśpienie"
 
 msgid "book closed"
-msgstr "książka zamknięta"
+msgstr "zamknięto książkę"
 
 msgid "Sleepy cat"
 msgstr "Senny kot"
@@ -342,7 +342,7 @@ msgid "Cup of tea"
 msgstr "Filiżanka herbaty"
 
 msgid "Bookworm"
-msgstr "Księgożercy"
+msgstr "Mól książkowy"
 
 msgid "Sunny day"
 msgstr "Słoneczny dzień"
@@ -351,7 +351,7 @@ msgid "Plain clock"
 msgstr "Prosty zegar"
 
 msgid "Lectern's reading timer"
-msgstr "Timer czytania na mównicy"
+msgstr "Minutnik czytania Lectern"
 
 msgid "timer this week"
 msgstr "timer w tym tygodniu"
@@ -363,7 +363,7 @@ msgid "read with a timer"
 msgstr "odczytać z zegarem"
 
 msgid "average sitting"
-msgstr "średnie siedzenie"
+msgstr "średnia sesja"
 
 msgid "read until the end"
 msgstr "czytaj do końca"

@@ -1,0 +1,11 @@
+# Changelog
+
+## 1.1.0 (2026-12-17)
+
+- Translations come in the language of the reader when Sefaria has them, until you choose another.
+- Translations: missing texts added and wrong words corrected in all languages.
+
+## 1.0.0 (2026-12-16)
+
+- First version: the library of Sefaria in Hebrew with translations and commentaries, daily
+  learning.

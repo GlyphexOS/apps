@@ -9,7 +9,7 @@ msgid "Nothing here yet."
 msgstr "עדיין אין כאן כלום."
 
 msgid "New tab"
-msgstr "טבלה חדשה"
+msgstr "כרטיסייה חדשה"
 
 msgid "Tabs (%s)"
 msgstr "טבלים (%s)"
@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "העתק את כתובת הדף"
 
 msgid "Address copied"
-msgstr "הכתובת הודפסה"
+msgstr "הכתובת הועתקה"
 
 msgid "Remove bookmark"
 msgstr "הסר סימן קריאה"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "עזוב את תצוגת הקריאה"
 
 msgid "Reader view"
-msgstr "תצוגת קורא"
+msgstr "תצוגת קריאה"
 
 msgid "Full page (styles, pictures)"
 msgstr "דף שלם (סגנונות, תמונות)"
@@ -120,7 +120,7 @@ msgstr ""
 "בדוק את הכתובת לגבי טעויות הקלדה."
 
 msgid "Stopped"
-msgstr "עצרתי"
+msgstr "נעצר"
 
 msgid "Loading was stopped."
 msgstr "הטעינה נעצרה."
@@ -129,7 +129,7 @@ msgid "This page could not be loaded"
 msgstr "לא ניתן היה לטעון את העמוד הזה"
 
 msgid "Try again"
-msgstr "נסו שוב"
+msgstr "לנסות שוב"
 
 msgid "Continue anyway (not secure)"
 msgstr "המשך בכל מקרה (לא בטוח)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"נשמר ב-%s."
 
 msgid ""
 "\n"
@@ -247,7 +251,7 @@ msgid "Choose"
 msgstr "בחירה"
 
 msgid "Start page"
-msgstr "עמוד התחלה"
+msgstr "דף הפתיחה"
 
 msgid "Tabs (hold one to close it)"
 msgstr "טבלים (החזיקו אחד כדי לסגור אותו)"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "ניקוי"
 
 msgid "Clear history?"
-msgstr "היסטוריה ברורה?"
+msgstr "למחוק את ההיסטוריה?"
 
 msgid "Every visited page is forgotten."
 msgstr "כל דף בו ביקרנו נשכח."
@@ -313,7 +317,7 @@ msgid "Word or phrase"
 msgstr "מילה או ביטוי"
 
 msgid "Find"
-msgstr "מציאה"
+msgstr "חיפוש"
 
 msgid "Found “%s”. Use Find again for the next one."
 msgstr "נמצא “%s”. השתמש ב-Find שוב עבור הבא."
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "כבוי"
 
 msgid "The site's"
-msgstr "האתר"
+msgstr "של האתר"
 
 msgid "Always sans-serif"
 msgstr "תמיד סנס-סריף"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "גופן"
 
 msgid "Identify as"
-msgstr "זיהוי כ"
+msgstr "להזדהות בתור"
 
 msgid "Clear cookies"
 msgstr "מסנן עוגיות"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s אחסון · יוצאת ממך אתרים"
 
 msgid "Clear cookies?"
-msgstr "מקלדת?"
+msgstr "למחוק עוגיות?"
 
 msgid "You will be logged out of every site."
 msgstr "אתה תצא מכל אתר."
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "העוגיות נהרסו"
 
 msgid "Clear history"
-msgstr "היסטוריה נקייה"
+msgstr "מחיקת ההיסטוריה"
 
 msgid "History cleared"
 msgstr "ההיסטוריה נטולת משמעות"
@@ -537,7 +541,7 @@ msgstr[0] "%s פרסומת נחסמה"
 msgstr[1] "%s פרסומות נחסמו"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sפרטי"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
@@ -561,7 +565,7 @@ msgid "Full desktop pages (small text)"
 msgstr "דפי שולחן עבודה מלאים (טקסט קטן)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "מערכת ההפעלה היא \"GlyphexOS"
+msgstr "ביושר (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "אומר מה זה; כמה אתרים שולחים דפים פשוטים יותר"

@@ -15,16 +15,16 @@ msgid "Copied: paste it with the Paste button"
 msgstr "Αντιγραφή: επικολλήστε το με το κουμπί Επικόλληση"
 
 msgid "Unpin"
-msgstr "Ξεκαρφιτσώστε"
+msgstr "Ξεκαρφίτσωμα"
 
 msgid "Pin"
-msgstr "Καρφίτσα"
+msgstr "Καρφίτσωμα"
 
 msgid "Pinned: it stays in the history"
 msgstr "Καρφιτσωμένη: παραμένει στο ιστορικό"
 
 msgid "Unpinned"
-msgstr "Δεν έχει καρφιτσωθεί"
+msgstr "Ξεκαρφιτσώθηκε"
 
 msgid "Edit"
 msgstr "Επεξεργασία"
@@ -42,7 +42,7 @@ msgid "Copied text"
 msgstr "Αντιγράψαμε το κείμενο"
 
 msgid "%s · %s characters"
-msgstr ""
+msgstr "%s · %s χαρακτήρες"
 
 msgid "History"
 msgstr "Ιστορικό"
@@ -69,7 +69,7 @@ msgid "%s entries"
 msgstr "%s καταχωρήσεις"
 
 msgid "Entries to keep"
-msgstr "Καταχωρήσεις για να κρατήσετε"
+msgstr "Εγγραφές που διατηρούνται"
 
 msgid "(only spaces)"
 msgstr "(μόνο κενά)"

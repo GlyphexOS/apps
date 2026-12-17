@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "det gick inte att ta bort %s"
 
 msgid "missing: %s"
-msgstr "missing: %s"
+msgstr "saknas: %s"
 
 msgid "folders nested too deeply"
 msgstr "mappar kapslade för djupt"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "Bifoga %s"
 
 msgid "Attach"
-msgstr "Fäst"
+msgstr "Bifoga"
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -47,8 +47,10 @@ msgstr "%s kopierades: öppna en mapp och tryck på Klistra in"
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s att flytta: öppna en mapp och tryck på Klistra in"
 
-msgid "Delete %s item%s?"
-msgstr "Ta bort %s objekt%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Radera %s objekt?"
+msgstr[1] "Radera %s objekt?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "De tas bort från SD-kortet. Detta kan inte ångras."
@@ -57,13 +59,13 @@ msgid "Delete"
 msgstr "Radera"
 
 msgid "Deleted"
-msgstr "Raderat"
+msgstr "Raderad"
 
 msgid "%s could not be deleted"
 msgstr "Det gick inte att radera %s"
 
 msgid "Done"
-msgstr "Klar"
+msgstr "Klart"
 
 msgid "Paste %s"
 msgstr "Klistra in %s"
@@ -72,16 +74,17 @@ msgid "Copying %s: %d%%"
 msgstr "Kopierar %s: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Stoppad: %s"
+msgstr "Avbrutet: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "%s objekt flyttat"
+msgstr[1] "%s objekt flyttade"
 
-msgid "Moved "
-msgstr "Denna sida är flyttad "
-
-msgid "Copied "
-msgstr "Kopierat "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "%s objekt kopierat"
+msgstr[1] "%s objekt kopierade"
 
 msgid "New folder"
 msgstr "Ny mapp"
@@ -150,7 +153,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Ingen installerad app öppnar den här typen av fil"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Öppnar alltid .%s-filer"
 
 msgid "Reading manager"
 msgstr "Läsapp"
@@ -159,7 +162,7 @@ msgid "App"
 msgstr "App"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s öppnar nu alla .%s-filer"
 
 msgid "Open “%s” with"
 msgstr "Öppna ”%s” med"
@@ -168,13 +171,13 @@ msgid "Forget choice"
 msgstr "Glöm valet"
 
 msgid ".%s files open with the default app again"
-msgstr "%s-filer öppnas med standardprogrammet igen"
+msgstr ".%s-filer öppnas med standardappen igen"
 
 msgid "No app opens this kind of file."
 msgstr "Ingen app öppnar den här typen av fil."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Håll på en app för att alltid öppna .%s-filer med den"
 
 msgid "Cannot open “%s”"
 msgstr "Det går inte att öppna ”%s"
@@ -185,17 +188,19 @@ msgstr "Öppna med…"
 msgid "Where: %s"
 msgstr "Var: %s"
 
-msgid "Size: %s%s"
-msgstr "Storlek: %s%s"
+msgid "Size: %s"
+msgstr "Storlek: %s"
 
-msgid " in %d file%s"
-msgstr " i %d fil%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d fil"
+msgstr[1] "%d filer"
 
 msgid "Changed: %s"
 msgstr "Ändrad: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Typ: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (öppnas alltid med %s)"

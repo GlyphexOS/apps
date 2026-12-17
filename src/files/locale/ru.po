@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "не удалось удалить %s"
 
 msgid "missing: %s"
-msgstr "отсутствует: %s"
+msgstr "нет: %s"
 
 msgid "folders nested too deeply"
 msgstr "папки вложены слишком глубоко"
@@ -33,7 +33,7 @@ msgid "Attach %s"
 msgstr "Приложить %s"
 
 msgid "Attach"
-msgstr "Приложение"
+msgstr "Прикрепить"
 
 msgid "Cancel"
 msgstr "Отмена"
@@ -47,8 +47,11 @@ msgstr "%s скопировано: откройте папку и нажмите
 msgid "%s to move: open a folder and tap Paste"
 msgstr "%s для перемещения: откройте папку и нажмите Вставить"
 
-msgid "Delete %s item%s?"
-msgstr "Удалить %s элемент%s?"
+msgid "Delete %s item?"
+msgid_plural "Delete %s items?"
+msgstr[0] "Удалить %s объект?"
+msgstr[1] "Удалить %s объекта?"
+msgstr[2] "Удалить %s объектов?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
 msgstr "Они удаляются с SD-карты. Это нельзя отменить."
@@ -74,14 +77,17 @@ msgstr "Копирование %s: %d%%"
 msgid "Stopped: %s"
 msgstr "Остановлено: %s"
 
-msgid "%s%s item%s"
-msgstr ""
+msgid "%s item moved"
+msgid_plural "%s items moved"
+msgstr[0] "Перемещён %s объект"
+msgstr[1] "Перемещено %s объекта"
+msgstr[2] "Перемещено %s объектов"
 
-msgid "Moved "
-msgstr "Перенесено "
-
-msgid "Copied "
-msgstr "Скопировано "
+msgid "%s item copied"
+msgid_plural "%s items copied"
+msgstr[0] "Скопирован %s объект"
+msgstr[1] "Скопировано %s объекта"
+msgstr[2] "Скопировано %s объектов"
 
 msgid "New folder"
 msgstr "Новая папка"
@@ -150,7 +156,7 @@ msgid "No installed app opens this kind of file"
 msgstr "Ни одно из установленных приложений не открывает этот тип файла"
 
 msgid "Always opens .%s files"
-msgstr ""
+msgstr "Всегда открывает файлы .%s"
 
 msgid "Reading manager"
 msgstr "Приложение для чтения"
@@ -159,22 +165,22 @@ msgid "App"
 msgstr "Приложение"
 
 msgid "%s now opens every .%s file"
-msgstr ""
+msgstr "%s теперь открывает все файлы .%s"
 
 msgid "Open “%s” with"
 msgstr "Открыть “%s” с помощью"
 
 msgid "Forget choice"
-msgstr "Забудьте о выборе"
+msgstr "Забыть выбор"
 
 msgid ".%s files open with the default app again"
-msgstr ""
+msgstr "Файлы .%s снова открывает приложение по умолчанию"
 
 msgid "No app opens this kind of file."
 msgstr "Никакое приложение не открывает этот тип файла."
 
 msgid "Hold an app to always open .%s files with it"
-msgstr ""
+msgstr "Удерживайте приложение, чтобы всегда открывать им файлы .%s"
 
 msgid "Cannot open “%s”"
 msgstr "Не удается открыть “%s”"
@@ -185,17 +191,20 @@ msgstr "Открыть в…"
 msgid "Where: %s"
 msgstr "Где: %s"
 
-msgid "Size: %s%s"
-msgstr "Размер: %s%s"
+msgid "Size: %s"
+msgstr "Размер: %s"
 
-msgid " in %d file%s"
-msgstr " в %d файле%s"
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d файл"
+msgstr[1] "%d файла"
+msgstr[2] "%d файлов"
 
 msgid "Changed: %s"
 msgstr "Изменено: %s"
 
-msgid "Type: .%s%s"
-msgstr ""
+msgid "Type: .%s"
+msgstr "Тип: .%s"
 
 msgid "  (always opens with %s)"
 msgstr "  (всегда открывается с %s)"

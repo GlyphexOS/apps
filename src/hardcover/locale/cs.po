@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "váš cíl nemohl být vytvořen na Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Žádný „Hardcover client id.txt“ ve vaší domovské složce."
+msgstr "Ve vaší složce není „Hardcover client id.txt“."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Zadejte ID klienta vaší aplikace pro mobilní telefony, kterou chcete použít."
@@ -24,10 +24,10 @@ msgid "Hardcover does not know this Client ID. Check it under your app at hardco
 msgstr "Zkontrolujte jej v aplikaci na adrese hardcover.app/account/developer-apps a poté klepnutím na tlačítko „Změnit“ ho zadejte znovu."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Vaše aplikace Hardcover neumožňuje přihlášení pomocí kódu. Upravte jej na adrese hardcover.app/account/developer-apps a zapněte možnost „Udělení autorizace zařízení“”."
+msgstr "Vaše aplikace Hardcover neumožňuje přihlášení pomocí kódu. Upravte jej na adrese hardcover.app/account/developer-apps a zapněte možnost „Udělení autorizace zařízení“."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Vaší aplikaci chybí oprávnění. Upravte ji na adrese hardcover %s."
+msgstr "Vaší aplikaci Hardcover chybějí oprávnění. Upravte ji na hardcover.app/account/developer-apps a zaškrtněte: %s."
 
 msgid "no answer"
 msgstr "žádná odpověď"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Nejprve zadejte ID klienta vaší aplikace Hardcover, která je uvedena v následující tabulce."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Žádný soubor „Hardcover token.txt“ ve vaší domovské složce."
+msgstr "Ve vaší složce není „Hardcover token.txt“."
 
 msgid "Type the token."
 msgstr "Zadejte token."
@@ -66,7 +66,7 @@ msgid "no user"
 msgstr "žádný uživatel"
 
 msgid "Want to read"
-msgstr "Chci si číst"
+msgstr "Chci číst"
 
 msgid "Currently reading"
 msgstr "Právě čtu"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "Pozastaveno"
 
 msgid "Did not finish"
-msgstr "Nedokončil"
+msgstr "Nedočteno"
 
 msgid "Ignored"
 msgstr "Ignorováno"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Zadejte zde token nebo jej uložte jako „Hardcover token.txt“ do domovské složky této čtečky (přes USB nebo FTP) a přečtěte si ho ze souboru. Soubor je smazán, jakmile token funguje."
 
 msgid "Type the token"
-msgstr "Zadejte token"
+msgstr "Napsat token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Přečtěte si „Hardcover token"
+msgstr "Načíst „Hardcover token.txt“"
 
 msgid "Back"
 msgstr "Zpět"
 
 msgid "Hardcover"
-msgstr "Pevná vazba"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Sledujte, co čtete, hodnotte a recenzujte knihy, udržujte si cíle v oblasti čtení. Při čtení na tomto zařízení Kobo se váš postup přenese do pevné vazby sám od sebe."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Zadejte ID klienta"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Přečtěte si „Hardcover client id"
+msgstr "Načíst „Hardcover client id.txt“"
 
 msgid "Sign in with a code"
 msgstr "Přihlaste se pomocí kódu"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Změnit"
 
 msgid "Use a personal token instead"
-msgstr "Místo toho použijte osobní token"
+msgstr "Použít raději osobní token"
 
 msgid "Signed in as %s"
 msgstr "Přihlášen jako %s"
@@ -198,7 +198,7 @@ msgid "Sign-in was declined on Hardcover."
 msgstr "Přihlášení bylo odmítnuto na Hardcover."
 
 msgid "Sign-in failed: %s"
-msgstr "Přihlášení se nezdařilo: %s"
+msgstr "Přihlášení selhalo: %s"
 
 msgid "Signed in"
 msgstr "Jsem přihlášen"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ID klienta vaší aplikace Hardcover"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Z hardcover"
+msgstr "Z hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Uložit"
@@ -254,8 +254,8 @@ msgstr "Připojte se k síti Wi-Fi a můžete si prohlížet své knihy."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Na této polici zatím nic není. Knihy najdete ve vyhledávání nebo si můžete začít číst knihu na tomto zařízení Kobo."
 
-msgid "%s pages%s"
-msgstr "%s pages%s"
+msgid "%s pages"
+msgstr "%s stran"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Strana %d z %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Hledání se nezdařilo: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Vyhledávání knih…"
+msgstr "Prohledává se Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Vyhledejte libovolnou knihu na webu Hardcover, poté nastavte její stav, ohodnoťte ji nebo přidejte do seznamu."
@@ -284,14 +284,11 @@ msgstr[0] "%s kniha"
 msgstr[1] "%s knihy"
 msgstr[2] "%s knih"
 
-msgid "%s pages"
-msgstr "%s stran"
-
 msgid "%s readers"
 msgstr "%s čtenářů"
 
 msgid "Search Hardcover"
-msgstr "Hledat Hardcover"
+msgstr "Hledat na Hardcover"
 
 msgid "Everyone"
 msgstr "Všichni"
@@ -309,7 +306,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "Pevná vazba: ★ %.2f (%s ratings)"
 
 msgid "YOUR SHELF"
-msgstr "VAŠE POLICE"
+msgstr "VAŠE POLIČKA"
 
 msgid "Remove"
 msgstr "Odebrat"
@@ -330,7 +327,7 @@ msgid "Update"
 msgstr "Aktualizovat"
 
 msgid "Journal"
-msgstr "Deníček"
+msgstr "Deník"
 
 msgid "Add to list"
 msgstr "Přidat do seznamu"
@@ -372,7 +369,7 @@ msgid "this book"
 msgstr "tuto knihu"
 
 msgid "Your thoughts…"
-msgstr "Vaše myšlenky…"
+msgstr "Vaše dojmy…"
 
 msgid "Who can see it?"
 msgstr "Kdo to může vidět?"
@@ -390,13 +387,13 @@ msgid "The line you want to remember"
 msgstr "Řádek, který si chcete zapamatovat"
 
 msgid "Quote saved"
-msgstr "Citace uložena"
+msgstr "Citát uložen"
 
 msgid "Could not load the journal"
 msgstr "Nelze načíst deník"
 
 msgid "Reading journal"
-msgstr "Čtení deníku"
+msgstr "Deník čtení"
 
 msgid "%s books"
 msgstr "%s books"
@@ -417,7 +414,7 @@ msgid "What did you think?"
 msgstr "Co si myslíte?"
 
 msgid "Publish"
-msgstr "Publikuj"
+msgstr "Zveřejnit"
 
 msgid "Spoilers?"
 msgstr "Spoilery?"
@@ -447,7 +444,7 @@ msgid "This list is empty."
 msgstr "Tento seznam je prázdný."
 
 msgid "Refreshing…"
-msgstr "Osvěžující…"
+msgstr "Obnovuje se…"
 
 msgid "You"
 msgstr "Vy"
@@ -486,7 +483,7 @@ msgid "Last sync %s"
 msgstr "Poslední synchronizace %s"
 
 msgid "Not synced yet"
-msgstr "Zatím není synchronizováno"
+msgstr "Zatím nesynchronizováno"
 
 msgid "%s book linked"
 msgid_plural "%s books linked"
@@ -540,7 +537,7 @@ msgid "Nothing yet."
 msgstr "Zatím nic."
 
 msgid "Sign out%s"
-msgstr "Odhlásit %s"
+msgstr "Odhlásit%s"
 
 msgid " · %s pages"
 msgstr " · %s stránek"
@@ -549,7 +546,7 @@ msgid "Linked"
 msgstr "Propojeno"
 
 msgid "Search Hardcover…"
-msgstr "Hledat Hardcover…"
+msgstr "Hledat na Hardcover…"
 
 msgid "Search for %s"
 msgstr "Hledat %s"
@@ -564,10 +561,10 @@ msgid "Which book is “%s”?"
 msgstr "Která kniha je „%s“?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Synchronizováno"
 
 msgid "Requests"
-msgstr "Žádosti"
+msgstr "Požadavky"
 
 msgid "Free member: 5,000 a month"
 msgstr "Bezplatný člen: 5 000 měsíčně"

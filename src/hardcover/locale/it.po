@@ -9,7 +9,7 @@ msgid "your goal could not be created on Hardcover: %s"
 msgstr "impossibile creare il tuo obiettivo su Hardcover: %s"
 
 msgid "No “Hardcover client id.txt” in your home folder."
-msgstr "Nessun “Hardcover client id.txt” nella tua cartella home."
+msgstr "Nessun “Hardcover client id.txt” nella tua cartella."
 
 msgid "Type the Client ID of your Hardcover app."
 msgstr "Digita l'ID cliente della tua app per dispositivi mobili."
@@ -27,7 +27,7 @@ msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcov
 msgstr "La tua app Hardcover non consente l'accesso con un codice. Modificalo in hardcover.app/account/developer-apps e attiva “Concessione dell’autorizzazione del dispositivo”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "L'app Hardcover non dispone delle autorizzazioni necessarie. Modificalo su hardcover %s."
+msgstr "Alla tua app Hardcover mancano dei permessi. Modificala su hardcover.app/account/developer-apps e spunta: %s."
 
 msgid "no answer"
 msgstr "nessuna risposta"
@@ -36,7 +36,7 @@ msgid "Type the Client ID of your Hardcover app first."
 msgstr "Digita prima l'ID cliente della tua app Hardcover."
 
 msgid "No “Hardcover token.txt” in your home folder."
-msgstr "Nessun “Hardcover token.txt” nella tua cartella home."
+msgstr "Nessun “Hardcover token.txt” nella tua cartella."
 
 msgid "Type the token."
 msgstr "Digita il token."
@@ -66,10 +66,10 @@ msgid "no user"
 msgstr "nessun utente"
 
 msgid "Want to read"
-msgstr "Voglio leggere"
+msgstr "Da leggere"
 
 msgid "Currently reading"
-msgstr "Attualmente in lettura"
+msgstr "In lettura"
 
 msgid "Read"
 msgstr "Leggi"
@@ -78,7 +78,7 @@ msgid "Paused"
 msgstr "In pausa"
 
 msgid "Did not finish"
-msgstr "Non ha finito"
+msgstr "Non finito"
 
 msgid "Ignored"
 msgstr "Ignorato"
@@ -138,16 +138,16 @@ msgid "Type the token here, or save it as “Hardcover token.txt” in the home 
 msgstr "Digitare il token qui, o salvarlo come “Hardcover token.txt” nella cartella home di questo lettore (tramite USB o FTP) e leggerlo dal file. Il file viene eliminato una volta che il token funziona."
 
 msgid "Type the token"
-msgstr "Digita il token"
+msgstr "Scrivi il token"
 
 msgid "Read “Hardcover token.txt”"
-msgstr "Leggi “Hardcover token"
+msgstr "Leggi “Hardcover token.txt”"
 
 msgid "Back"
 msgstr "Indietro"
 
 msgid "Hardcover"
-msgstr "Copertina rigida"
+msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
 msgstr "Tieni traccia di ciò che leggi, valuta e recensisci libri, segui gli obiettivi di lettura. Mentre leggi su questo Kobo, i tuoi progressi passano automaticamente alla versione in copertina rigida."
@@ -168,7 +168,7 @@ msgid "Type the Client ID"
 msgstr "Digitare l'ID del cliente"
 
 msgid "Read “Hardcover client id.txt”"
-msgstr "Leggi “Hardcover client id"
+msgstr "Leggi “Hardcover client id.txt”"
 
 msgid "Sign in with a code"
 msgstr "Accedi con un codice"
@@ -183,7 +183,7 @@ msgid "Change"
 msgstr "Cambia"
 
 msgid "Use a personal token instead"
-msgstr "Utilizza invece un token personale"
+msgstr "Usa invece un token personale"
 
 msgid "Signed in as %s"
 msgstr "Accedi come %s"
@@ -219,7 +219,7 @@ msgid "Client ID of your Hardcover app"
 msgstr "ID client della tua app Hardcover"
 
 msgid "From hardcover.app/account/developer-apps"
-msgstr "Da hardcover"
+msgstr "Da hardcover.app/account/developer-apps"
 
 msgid "Save"
 msgstr "Salva"
@@ -254,8 +254,8 @@ msgstr "Collegati al Wi-Fi per vedere i tuoi libri."
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
 msgstr "Ancora niente su questo scaffale. Trova i libri nella ricerca, oppure inizia a leggerne uno su questo Kobo."
 
-msgid "%s pages%s"
-msgstr "%s pagine%s"
+msgid "%s pages"
+msgstr "%s pagine"
 
 msgid "‹  Page %d of %d  ›"
 msgstr "‹  Pagina %d di %d  ›"
@@ -270,7 +270,7 @@ msgid "Search failed: %s"
 msgstr "Ricerca fallita: %s"
 
 msgid "Searching Hardcover…"
-msgstr "Ricerca per Copertina rigida…"
+msgstr "Ricerca su Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
 msgstr "Trova qualsiasi libro su Hardcover, quindi imposta il suo stato, valutalo o aggiungilo a una lista."
@@ -283,14 +283,11 @@ msgid_plural "%s books"
 msgstr[0] "%s libro"
 msgstr[1] "%s libri"
 
-msgid "%s pages"
-msgstr "%s pagine"
-
 msgid "%s readers"
 msgstr "%s lettori"
 
 msgid "Search Hardcover"
-msgstr "Copertina rigida"
+msgstr "Cerca su Hardcover"
 
 msgid "Everyone"
 msgstr "Tutti"
@@ -308,7 +305,7 @@ msgid "Hardcover: ★ %.2f (%s ratings)"
 msgstr "Copertina rigida: ★ %.2f (%s valutazioni)"
 
 msgid "YOUR SHELF"
-msgstr "LA TUA MENSOLA"
+msgstr "IL TUO SCAFFALE"
 
 msgid "Remove"
 msgstr "Rimuovi"
@@ -344,7 +341,7 @@ msgid "Put it on a shelf first"
 msgstr "Mettilo prima su uno scaffale"
 
 msgid "Not changed: %s"
-msgstr "Non cambiato: %s"
+msgstr "Non modificato: %s"
 
 msgid "Remove from your shelves?"
 msgstr "Rimuovere dagli scaffali?"
@@ -371,7 +368,7 @@ msgid "this book"
 msgstr "questo libro"
 
 msgid "Your thoughts…"
-msgstr "I tuoi pensieri…"
+msgstr "Le tue impressioni…"
 
 msgid "Who can see it?"
 msgstr "Chi può vederlo?"
@@ -389,7 +386,7 @@ msgid "The line you want to remember"
 msgstr "La riga che vuoi ricordare"
 
 msgid "Quote saved"
-msgstr "La citazione è stata salvata"
+msgstr "Citazione salvata"
 
 msgid "Could not load the journal"
 msgstr "Impossibile caricare il diario"
@@ -446,7 +443,7 @@ msgid "This list is empty."
 msgstr "Questa lista è vuota."
 
 msgid "Refreshing…"
-msgstr "Rinfrescante…"
+msgstr "Aggiornamento…"
 
 msgid "You"
 msgstr "Tu"
@@ -538,7 +535,7 @@ msgid "Nothing yet."
 msgstr "Ancora niente."
 
 msgid "Sign out%s"
-msgstr "Esci %s"
+msgstr "Esci%s"
 
 msgid " · %s pages"
 msgstr " · %s pagine"
@@ -547,7 +544,7 @@ msgid "Linked"
 msgstr "Collegato"
 
 msgid "Search Hardcover…"
-msgstr "Copertina rigida…"
+msgstr "Cerca su Hardcover…"
 
 msgid "Search for %s"
 msgstr "Cerca %s"
@@ -562,7 +559,7 @@ msgid "Which book is “%s”?"
 msgstr "Quale libro è “%s”?"
 
 msgid "Synced"
-msgstr "Synced"
+msgstr "Sincronizzato"
 
 msgid "Requests"
 msgstr "Richieste"
@@ -571,7 +568,7 @@ msgid "Free member: 5,000 a month"
 msgstr "Membro gratuito: 5"
 
 msgid "Supporter: 50,000 a month"
-msgstr "Supporter: 50"
+msgstr "Sostenitore: 50.000 al mese"
 
 msgid "Who can see the quotes?"
 msgstr "Chi può vedere le quotazioni?"
@@ -595,7 +592,7 @@ msgid "already syncing"
 msgstr "già in sincronizzazione"
 
 msgid "waiting for Wi-Fi"
-msgstr "in attesa di Wi-Fi"
+msgstr "in attesa del Wi-Fi"
 
 msgid "saving requests for later this month"
 msgstr "salvo le richieste per il mese"

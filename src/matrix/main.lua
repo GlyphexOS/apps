@@ -35,8 +35,23 @@ gx.fs.mkdir("/home/reader/.local/share/org.glyphex.matrix")
 K.sim = os.getenv and os.getenv("GXSIM_MATRIX") ~= nil      -- gxsim runs HTTP synchronously: no long-polling
 
 local open_room, show_rooms, settings_screen, verification_screen, security_prompt, room_info   -- forward
-local rooms_view, room_view
+local rooms_view, room_view, settings_view
+local verified_before                  -- what crypto.is_verified() said last
 local current = nil       -- the open room id
+
+-- Pictures and keys arrive one by one: one redraw for all that came within a moment.
+local redraw_due = {}
+local function redraw_soon(view)
+  if not view or redraw_due[view] then return end
+  redraw_due[view] = true
+  ui.after(400, function()
+    redraw_due[view] = nil
+    if not K.in_background and (view == rooms_view or view == room_view) then view:redraw("text") end
+  end)
+end
+
+-- What changed is written within a second; see store.lua.
+store.on_dirty = function() ui.after(1000, store.flush) end
 
 local function busy(text) return ui.toast(text, 60000) end
 local function done_busy(t) if t then ui.close_overlay(t) end end
@@ -55,7 +70,7 @@ local function draw_avatar(mxc, name, x, y, size, view)
     img = K.thumb_now(mxc, size * 2)
     if not img and not (view and view.avatar_requested and view.avatar_requested[mxc]) then
       if view then view.avatar_requested = view.avatar_requested or {}; view.avatar_requested[mxc] = true end
-      K.thumbnail(mxc, size * 2, function(i) if i and view then ui.after(20, function() view:redraw("text") end) end end)
+      K.thumbnail(mxc, size * 2, function(i) if i then redraw_soon(view) end end)
     end
   end
   if img then
@@ -100,7 +115,7 @@ local function login_screen()
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   local server = store.session.last_server or "matrix.org"
   local user, password, token_mode = "", "", false
-  scr:add(ui.Header{ title = tr("Matrix"), subtitle = tr("Sign in to your account"), back = function() gx.exit() end })
+  scr:add(ui.Header{ title = tr("Matrix"), subtitle = tr("Sign in to your account"), back = false })
   local Form = ui.class(ui.View)
   local fields = {}
   function Form:draw_self()
@@ -239,6 +254,7 @@ function verification_screen(start)
     if verify.state and verify.state ~= "done" and verify.state ~= "cancelled" then verify.cancel(tr("Cancelled on the Kobo")) end
     verify.on_change = nil
     ui.pop_screen()
+    if rooms_view and ui.screen_depth() == 0 then rooms_view:refresh() end
   end })
   local Body = ui.class(ui.View)
   function Body:draw_self()
@@ -295,9 +311,9 @@ function verification_screen(start)
       para(tr("Waiting for your other device to confirm…"), fb)
     elseif st == "done" then
       para(tr("Verified. This device can now read your encrypted messages and is trusted by your other devices."), fb)
-      button(tr("Done"), true, function() verify.on_change = nil; ui.pop_screen() end)
+      button(tr("Done"), true, function() verify.on_change = nil; ui.pop_screen(); if rooms_view and ui.screen_depth() == 0 then rooms_view:refresh() end end)
     elseif st == "cancelled" then
-      para(trf("Verification stopped%s", (verify.reason and (": " .. verify.reason) or ".")), fb)
+      para(verify.reason and trf("Verification stopped: %s", verify.reason) or tr("Verification stopped."), fb)
       button(tr("Close"), false, function() verify.on_change = nil; ui.pop_screen() end)
       button(tr("Try again"), true, function() local ok, err = verify.start(); if not ok then ui.toast(err) end end)
     else
@@ -329,7 +345,7 @@ verify.on_done = function(device_id)
   -- trust it both ways: sign it (if we can) and ask it for the secrets we lack
   if crypto.secret("m.cross_signing.self_signing") then crypto.cross_sign_device(device_id) end
   if not crypto.secret("m.cross_signing.self_signing") or not crypto.backup_key() then crypto.request_secrets(device_id) end
-  crypto.query({ K.me })
+  crypto.await_verified(ui.after)
   -- verified now: our other devices answer key requests they refused before, so ask again
   -- for every message still locked (1.0 never asked twice: old messages stayed locked)
   ui.after(3000, K.retry_undecrypted)
@@ -377,10 +393,11 @@ end
 local function status_text()
   if K.sync_error then return trf("Offline: %s", K.sync_error) end
   if not K.ready then return tr("Connecting…") end
-  if not crypto.is_verified() then return tr("This device is not verified yet") end
+  -- right after the start the device list may not have been read yet: say nothing wrong
+  if not crypto.is_verified() and crypto.devices_of(K.me)[K.device] then return tr("This device is not verified yet") end
 end
 
--- Leaving Matrix (Back in the top bar or the Chats header): keep running in
+-- Leaving Matrix (Back in the top bar): keep running in
 -- the background for notifications if the setting says so, else close.
 local function leave()
   if K.settings and K.settings().background ~= false and gx.system.background then
@@ -402,7 +419,7 @@ ui.on_exit = leave
 
 function show_rooms()
   rooms_view = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
-  local header = rooms_view:add(ui.Header{ title = tr("Chats"), subtitle = status_text(), back = leave, actions = {
+  local header = rooms_view:add(ui.Header{ title = tr("Chats"), subtitle = status_text(), back = false, actions = {
     { icon = "plus", fn = function(r)
         ui.menu{ anchor = r, w = 560, items = {
           { label = tr("New chat with…"), sub = "@name:server", fn = function()
@@ -481,6 +498,13 @@ function show_rooms()
   end
   rooms_view:add(Empty{ x = 0, y = TOP, w = W, h = 600 })
   rooms_view.pager = pager
+  -- only the line under the title, also while another screen is on top
+  function rooms_view:status()
+    local t = status_text()
+    if t == header.subtitle then return end
+    header.subtitle = t
+    if not K.in_background then header:redraw("text") end
+  end
   function rooms_view:refresh()
     header.subtitle = status_text()
     header.actions[2].badge = gx.notify and gx.notify.unread() or 0
@@ -505,7 +529,7 @@ function open_room(id)
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
   room_view = scr
   local header = scr:add(ui.Header{ title = r.name or K.room_name(r), subtitle = (r.encrypted and tr("Encrypted · ") or "") ..
-    ((r.joined or 0) > 0 and (trf("%s members", r.joined)) or ""), back = function()
+    ((r.joined or 0) > 0 and (trn("%s member", "%s members", r.joined)) or ""), back = function()
       current = nil
       K.visible_room = nil
       room_view = nil
@@ -581,7 +605,7 @@ function open_room(id)
     for _, b in ipairs(page) do used = used + b.h end
     local y = self.y + math.max(10, self.h - used - 10)
     if page_from_end == #ps then
-      local t = r.prev_batch and tr("Swipe right or tap here for older messages") or tr("Beginning of the conversation")
+      local t = (r.prev_batch or r.trimmed) and tr("Swipe right or tap here for older messages") or tr("Beginning of the conversation")
       S.text((W - fs:width(t)) // 2, self.y + 14, t, fs, ui.GRAY)
       self.older_y = self.y + 14
     else self.older_y = nil end
@@ -614,7 +638,7 @@ function open_room(id)
           local src = it.content and (it.content.file or it.content.url)
           local img = src and K.thumb_now(src, 420)
           if not img and src then
-            K.thumbnail(src, 420, function(i) if i and room_view == scr then ui.after(10, function() if room_view == scr then scr:redraw("text") end end) end end)
+            K.thumbnail(src, 420, function(i) if i then redraw_soon(scr) end end)
           end
           if img then
             local im = img:fit(b.img_w, b.img_h)
@@ -630,7 +654,7 @@ function open_room(id)
           ui.draw_icon("file", x + 10, cy + 10, 60, 60, 44, ui.BLACK)
           local size = it.content and it.content.info and it.content.info.size
           S.text_ellipsis(x + 80, cy + 10, it.body or tr("file"), fb, body_w - 100)
-          S.text(x + 80, cy + 14 + fb:height(), trf("%stap to download", (size and ui.size_text(size) .. " · " or "")), fs, ui.DARK)
+          S.text(x + 80, cy + 14 + fb:height(), (size and ui.size_text(size) .. " · " or "") .. tr("Tap to download"), fs, ui.DARK)
           rect.file = true
           cy = cy + 90
         else
@@ -662,7 +686,7 @@ function open_room(id)
   local function older()
     local ps = pages()
     if page_from_end < #ps then page_from_end = page_from_end + 1; scr:redraw("text") return end
-    if r.prev_batch then
+    if r.prev_batch or r.trimmed then
       ui.toast(tr("Loading older messages…"), 1500)
       K.load_older(id, function(ok, n)
         if ok and n and n > 0 then
@@ -796,7 +820,7 @@ function open_room(id)
   -- encrypted rooms: know the members' devices before the first message
   if r.encrypted then K.load_members(id, function() crypto.ensure_devices(K.joined_users(r), function() end) end)
   else K.load_members(id) end
-  if #r.timeline < 10 and r.prev_batch then K.load_older(id) end
+  if #r.timeline < 10 and (r.prev_batch or r.trimmed) then K.load_older(id) end
 end
 
 -- ---------------------------------------------------------------- room info
@@ -809,12 +833,12 @@ function room_info(id)
     if r.topic and r.topic ~= "" then items[#items + 1] = { title = tr("Topic"), sub = r.topic } end
     items[#items + 1] = { title = r.encrypted and tr("End-to-end encrypted") or tr("Not encrypted"), icon = r.encrypted and "lock" or nil,
       sub = r.encrypted and tr("Only the people here can read the messages") or tr("The server can read the messages") }
-    items[#items + 1] = { title = r.muted and tr("Notifications: off") or tr("Notifications: on"), sub = trf("Tap to turn them %s for this chat", (r.muted and "on" or "off")),
+    items[#items + 1] = { title = r.muted and tr("Notifications: off") or tr("Notifications: on"), sub = r.muted and tr("Tap to turn them on for this chat") or tr("Tap to turn them off for this chat"),
       fn = function() K.set_muted(id, not r.muted); ui.pop_screen(); room_info(id) end }
     local members = {}
     for uid, m in pairs(r.members) do if m.membership == "join" then members[#members + 1] = { uid = uid, m = m } end end
     table.sort(members, function(a, b) return K.display_name(a.uid, id):lower() < K.display_name(b.uid, id):lower() end)
-    items[#items + 1] = { title = trf("Members (%s%s)", #members, (r.members_loaded and "" or "+")), bold = true }
+    items[#items + 1] = { title = trf("Members (%s)", #members .. (r.members_loaded and "" or "+")), bold = true }
     for _, x in ipairs(members) do
       items[#items + 1] = { title = K.display_name(x.uid, id), sub = x.uid, icon = "person", fn = function()
         if x.uid == K.me then return end
@@ -844,6 +868,7 @@ end
 -- ---------------------------------------------------------------- settings
 
 function settings_screen()
+  local scr
   local s = K.settings()
   local function onoff(v) return v and tr("On") or tr("Off") end
   local function build()
@@ -852,7 +877,7 @@ function settings_screen()
     return {
       { title = K.profile.displayname or K.me, sub = trf("%s  ·  tap to change your name", K.me), icon = "person", bold = true, fn = function()
           ui.ask_text{ title = tr("Display name"), text = K.profile.displayname or "", done_label = tr("Save"), on_done = function(n)
-            K.set_display_name(n, function(ok, e) ui.toast(ok and tr("Name changed") or tostring(e)); ui.pop_screen(); settings_screen() end)
+            K.set_display_name(n, function(ok, e) ui.toast(ok and tr("Name changed") or tostring(e)); scr.again() end)
           end }
         end },
       { title = tr("Profile picture"), sub = tr("Choose a picture with the file manager"), icon = "image", fn = function()
@@ -861,15 +886,15 @@ function settings_screen()
           if not ok then ui.toast(tostring(err)) end
         end },
       { title = tr("Notifications"), right = onoff(s.notifications ~= false), sub = tr("New messages in the system notifications"), fn = function()
-          s.notifications = s.notifications == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
+          s.notifications = s.notifications == false; store.save("session", true); scr.again() end },
       { title = tr("Show message text in notifications"), right = onoff(not s.hide_text), fn = function()
-          s.hide_text = not s.hide_text; store.save("session", true); ui.pop_screen(); settings_screen() end },
+          s.hide_text = not s.hide_text; store.save("session", true); scr.again() end },
       { title = tr("Keep running in the background"), right = onoff(s.background ~= false),
         sub = tr("Leaving the app keeps it connected (for notifications). Off: leaving closes it."), fn = function()
-          s.background = s.background == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
+          s.background = s.background == false; store.save("session", true); scr.again() end },
       { title = tr("Send read receipts"), right = onoff(s.send_receipts ~= false), sub = tr("Others see when you read their messages"),
-        fn = function() s.send_receipts = s.send_receipts == false; store.save("session", true); ui.pop_screen(); settings_screen() end },
-      { title = trf("This device: %s", (verified and "verified" or tr("not verified"))), icon = verified and "shield" or "lock",
+        fn = function() s.send_receipts = s.send_receipts == false; store.save("session", true); scr.again() end },
+      { title = trf("This device: %s", (verified and tr("verified") or tr("not verified"))), icon = verified and "shield" or "lock",
         sub = trf("Key %s…", crypto.fingerprint():sub(1, 39)), bold = true },
       { title = tr("Verify with another device"), sub = tr("Compare emoji with your phone or computer"), fn = function() verification_screen(true) end },
       { title = tr("Use recovery key or passphrase"), sub = tr("Verifies this device and restores old messages"), fn = recovery_key_flow },
@@ -888,7 +913,7 @@ function settings_screen()
               local known = crypto.devices_of(K.me)[d.device_id]
               local this = d.device_id == K.device
               items[#items + 1] = { title = (d.display_name or d.device_id) .. (this and tr(" (this device)") or ""),
-                sub = d.device_id .. "  ·  " .. ((known and known.cross_signed) and "verified" or tr("not verified")) ..
+                sub = d.device_id .. "  ·  " .. ((known and known.cross_signed or this and crypto.is_verified()) and tr("verified") or tr("not verified")) ..
                       (d.last_seen_ts and ("  ·  " .. time_text(d.last_seen_ts)) or ""),
                 fn = function()
                   local acts = { { label = tr("Rename"), fn = function()
@@ -919,7 +944,13 @@ function settings_screen()
         end },
     }
   end
-  ui.list_screen{ title = tr("Settings"), items = build(), item_h = 116 }
+  scr = ui.list_screen{ title = tr("Settings"), items = build(), item_h = 116, on_back = function()
+    settings_view = nil
+    ui.pop_screen()
+    if rooms_view then rooms_view:refresh() end
+  end }
+  function scr.again() scr:set_items(build()); if not ui.is_covered or not ui.is_covered(scr) then scr:redraw("text") end end
+  settings_view = scr
 end
 
 -- ---------------------------------------------------------------- events
@@ -927,24 +958,40 @@ end
 K.on_change = function(kind, room)
   if kind == "logout" then
     while ui.screen_depth() > 0 do ui.pop_screen() end
-    rooms_view, room_view, current = nil, nil, nil
+    rooms_view, room_view, settings_view, current, verified_before = nil, nil, nil, nil, nil
     local blank = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
     ui.set_root(blank)
     login_screen()
     return
   end
   if K.in_background then return end
-  if kind == "timeline" and room_view and room == current then room_view:redraw("text") end
+  if kind == "timeline" and room_view and room == current then
+    redraw_soon(room_view)
+    if K.visible_room == room then K.mark_read(room) end          -- it is on the screen: read
+  end
   if (kind == "rooms" or kind == "sync" or kind == "ready" or kind == "profile") and rooms_view and not room_view and ui.screen_depth() == 0 then
     rooms_view:refresh()
   end
-  if kind == "ready" and room_view and current then room_view:redraw("text") end
+  if kind == "ready" and room_view and current then redraw_soon(room_view) end
 end
 
-crypto.on_own_devices = function() K.on_change("profile") end
+-- Our device list changed (another device signed this one, or it was signed out): the chat
+-- list and the settings say at once whether this device is verified.
+crypto.on_own_devices = function()
+  local now = crypto.is_verified()
+  if now and verified_before == false then
+    crypto.log("this device is verified")
+    K.retry_undecrypted()
+  end
+  verified_before = now
+  if rooms_view then rooms_view:status() end
+  if settings_view then settings_view.again() end
+  K.on_change("profile")
+end
+crypto.on_session_repaired = function(user) if user == K.me then ui.after(2000, crypto.retry_secrets) end end
 
 crypto.on_room_key = function(room)
-  if room_view and current == room and not K.in_background then ui.after(50, function() if room_view then room_view:redraw("text") end end) end
+  if current == room then redraw_soon(room_view) end
 end
 
 local function handle_arg(arg)
@@ -1012,19 +1059,18 @@ ui.run{
   end,
   on_pause = function(ev) if ev.reason == "background" then K.in_background = true end K.flush() end,
   on_notify = function() if rooms_view and not room_view and ui.screen_depth() == 0 and not K.in_background then rooms_view:refresh() end end,
-  on_quit = function() K.flush() end,
   on_wifi = function(ev)
     if not K.in_background then ui.wifi_event(ev.what) end
     local st = gx.wifi and gx.wifi.status()
     local up = st and st.connected or false
-    if up and not K.wifi_up and K.signed_in() then K.reconnect(tr("Wi-Fi connected")) end
+    if up and not K.wifi_up and K.signed_in() then K.reconnect("Wi-Fi connected") end
     K.wifi_up = up
   end,
   -- Awake again: the open request died with the Wi-Fi. Wi-Fi needs a few seconds (the
   -- "connected" event asks at once); this is for a reader whose Wi-Fi never went away.
   on_wake = function()
     K.wifi_up = false
-    if K.signed_in() then ui.after(1500, function() if gx.net.online() then K.wifi_up = true; K.reconnect(tr("woke up")) end end) end
+    if K.signed_in() then ui.after(1500, function() if gx.net.online() then K.wifi_up = true; K.reconnect("woke up") end end) end
   end,
 }
 K.flush()

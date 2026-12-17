@@ -14,8 +14,8 @@ msgstr "Salvo"
 msgid "New text"
 msgstr "Novo texto"
 
-msgid "Lines %d–%d of %d%s%s"
-msgstr ""
+msgid "Lines %d–%d of %d"
+msgstr "Linhas %d–%d de %d"
 
 msgid " · CRLF"
 msgstr " · CRLF"
@@ -63,7 +63,7 @@ msgid "“%s” not found"
 msgstr "“%s” não encontrado"
 
 msgid "Find"
-msgstr "Encontrar"
+msgstr "Procurar"
 
 msgid "Save as"
 msgstr "Salvar como"
@@ -84,10 +84,10 @@ msgid "Save changes to %s?"
 msgstr "Salvar alterações para %s?"
 
 msgid "Your changes are lost otherwise."
-msgstr "Caso contrário."
+msgstr "Senão, suas alterações se perdem."
 
 msgid "Don't save"
-msgstr "Não poupe"
+msgstr "Não salvar"
 
 msgid "Cancel"
 msgstr "Cancelar"
@@ -108,13 +108,13 @@ msgid "Go"
 msgstr "Ir"
 
 msgid "Find next"
-msgstr "Encontrar próximo"
+msgstr "Buscar próximo"
 
 msgid "Don't wrap long lines"
 msgstr "Não enrole linhas longas"
 
 msgid "Wrap long lines"
-msgstr "Enrole as linhas longas"
+msgstr "Quebrar linhas longas"
 
 msgid "Proportional font"
 msgstr "Fonte proporcional"

@@ -49,13 +49,13 @@ msgid "No such chapters"
 msgstr "Zo'n hoofdstuk bestaat niet"
 
 msgid "Still coming out"
-msgstr "Nog steeds aan het komen"
+msgstr "Verschijnt nog"
 
 msgid "Finished"
 msgstr "Uit"
 
 msgid "On hiatus"
-msgstr "Er is een pauze"
+msgstr "Pauze"
 
 msgid "Cancelled"
 msgstr "Geannuleerd"
@@ -105,19 +105,19 @@ msgid "Off"
 msgstr "Uit"
 
 msgid "Stop following"
-msgstr "Stop met volgen"
+msgstr "Niet meer volgen"
 
 msgid "Followed: you are told about new chapters."
 msgstr "Gevolgd: je wordt verteld over nieuwe hoofdstukken."
 
 msgid "Order"
-msgstr "Orde"
+msgstr "Volgorde"
 
 msgid "Read"
 msgstr "Lezen"
 
 msgid "Download again"
-msgstr "Download opnieuw"
+msgstr "Opnieuw downloaden"
 
 msgid "Delete the file"
 msgstr "Verwijder het bestand"
@@ -126,7 +126,7 @@ msgid "Already in the queue"
 msgstr "Al in de rij"
 
 msgid "Following"
-msgstr "Volgend"
+msgstr "Gevolgd"
 
 msgid "Follow"
 msgstr "Volgen"
@@ -164,6 +164,9 @@ msgstr "Meerdere talen"
 msgid "Languages on MangaDex"
 msgstr "Talen op MangaDex"
 
+msgid "Add a source first (Browse)."
+msgstr "Voeg eerst een bron toe (Bladeren)."
+
 msgid "Searching…"
 msgstr "Zoeken…"
 
@@ -200,6 +203,34 @@ msgstr "Adres van de repository"
 msgid "Add"
 msgstr "Toevoegen"
 
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Copy the address"
+msgstr "Kopieer het adres en plak het op de pagina"
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Open in Browser"
+msgstr "Openen in de browser"
+
+msgid "Where to find repositories"
+msgstr "Waar je repository's vindt"
+
+msgid ""
+"This app comes without sources. The community keeps a list of extension repositories at:\n"
+"\n"
+"%s\n"
+"\n"
+"Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
+msgstr ""
+"Deze app komt zonder bronnen. De community houdt een lijst met extensierepository's bij op:\n"
+"\n"
+"%s\n"
+"\n"
+"Kopieer daar het adres van een repository en voeg het hier toe. GlyphexOS heeft niets met deze sites te maken en controleert ze niet."
+
 msgid "Switch this source off"
 msgstr "Schakel deze bron uit"
 
@@ -220,26 +251,32 @@ msgstr "Een extensie-repository toevoegen…"
 msgid "The address you use in Mihon or one of its forks"
 msgstr "Het adres dat u gebruikt in Mihon of een van de splitsingen daarvan"
 
+msgid "A list kept by the community"
+msgstr "Een lijst van de community"
+
 msgid "How sources work"
 msgstr "Hoe bronnen werken"
 
-msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
-msgstr ""
+msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
+msgstr "<p>Deze app komt zonder bronnen. Sites komen uit <b>extensierepository's</b>, dezelfde adressen die Mihon en zijn varianten gebruiken: voeg er hier een toe en zet de sites aan die je wilt.</p><p>De extensies zelf zijn Android-programma's en werken niet op deze reader. Maar de meeste staan voor honderden sites die met dezelfde paar systemen zijn gemaakt, en die begrijpt deze app. Sommige sites werken niet: sites die alleen volledige browsers toelaten en sites die hun pagina's met opzet verbergen.</p><p>Je kunt zelf een bron schrijven in Lua en in de map <i>.local/share/org.glyphex.mangadl/sources</i> zetten.</p><p>GlyphexOS heeft niets te maken met welke site of repository dan ook. Download alleen wat mag en steun de makers: koop wat je mooi vindt.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Houd er één vast om het uit te schakelen"
+
+msgid "None yet: add an extension repository"
+msgstr "Nog geen: voeg een extensierepository toe"
 
 msgid "Stopped: %s"
 msgstr "Gestopt: %s"
 
 msgid "making the comic"
-msgstr "het maken van de strip"
+msgstr "strip wordt gemaakt"
 
 msgid "page %d of %d"
 msgstr "pagina %d van %d"
 
 msgid "waiting"
-msgstr "wachten"
+msgstr "wacht"
 
 msgid "Try again"
 msgstr "Opnieuw proberen"
@@ -262,7 +299,7 @@ msgid "Nothing is being downloaded."
 msgstr "Er wordt niets gedownload."
 
 msgid "Go on"
-msgstr "Ga je gang"
+msgstr "Doorgaan"
 
 msgid "Pause"
 msgstr "Pauze"
@@ -295,13 +332,13 @@ msgid "Margins and page numbers"
 msgstr "Marges en paginanummers"
 
 msgid "Split"
-msgstr "Split"
+msgstr "Splitsen"
 
 msgid "Two pages, the right one first for manga"
 msgstr "Twee pagina's, de rechterpagina eerst voor manga, de linkerpagina voor strip"
 
 msgid "Turn"
-msgstr "Draai"
+msgstr "Draaien"
 
 msgid "One page, the reader held sideways"
 msgstr "Eén pagina, de lezer zijwaarts gehouden"
@@ -332,9 +369,6 @@ msgstr "Nooit vergroten"
 
 msgid "Small pages stay small; large ones are always shrunk"
 msgstr "Kleine pagina's blijven klein; grote pagina's worden altijd kleiner"
-
-msgid "Leave"
-msgstr "Ga weg"
 
 msgid "Close wide gaps between rows"
 msgstr "Brede openingen tussen de rijen dicht"
@@ -394,7 +428,7 @@ msgid "Size"
 msgstr "Grootte"
 
 msgid "Gaps between panels"
-msgstr "Gaten tussen de panelen"
+msgstr "Ruimte tussen de plaatjes"
 
 msgid "Cut long strips into screens"
 msgstr "Snijd lange stroken in schermen"
@@ -406,7 +440,7 @@ msgid "Gamma"
 msgstr "Gamma"
 
 msgid "1.0 leaves the gray tones alone; more is darker"
-msgstr "1"
+msgstr "1.0 laat de grijstinten met rust; hoger is donkerder"
 
 msgid "Deepen black and white"
 msgstr "Zwart en wit verdiepen"
@@ -415,16 +449,16 @@ msgid "Pale scans get real blacks"
 msgstr "Bleke scans krijgen echte zwarten"
 
 msgid "Smooth screentones"
-msgstr "Soepele schermtonen"
+msgstr "Rasters verzachten"
 
 msgid "Against wavy patterns in dotted areas; a little softer"
 msgstr "Tegen golvende patronen in stippelgebieden; iets zachter"
 
 msgid "Sharpen"
-msgstr "Scherper"
+msgstr "Verscherpen"
 
 msgid "Borders"
-msgstr "Grenzen"
+msgstr "Randen"
 
 msgid "To fill the screen around the page"
 msgstr "Om het scherm rond de pagina te vullen"
@@ -505,19 +539,19 @@ msgid "Look for new chapters"
 msgstr "Kijk voor nieuwe hoofdstukken"
 
 msgid "Delete chapters you have finished"
-msgstr "Verwijder hoofdstukken die u hebt afgerond"
+msgstr "Uitgelezen hoofdstukken verwijderen"
 
 msgid "Only files this app made"
 msgstr "Alleen bestanden die deze app heeft gemaakt"
+
+msgid "Show adult sources and manga"
+msgstr "Toon bronnen voor volwassenen en manga"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Kleinere afbeeldingen van MangaDex"
 
 msgid "Faster, and good enough for this screen"
 msgstr "Sneller en goed genoeg voor dit scherm"
-
-msgid "Show adult sources and manga"
-msgstr "Toon bronnen voor volwassenen en manga"
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -541,6 +575,9 @@ msgstr "Geen nieuwe hoofdstukken"
 
 msgid "Its source is switched off."
 msgstr "De bron is uitgeschakeld."
+
+msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
+msgstr "Deze app komt zonder bronnen. Tik op Bladeren om een extensierepository toe te voegen, zoals Mihon ze gebruikt, en kies de sites die je wilt."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
 msgstr "Zoek een manga onder Bladeren of met de zoekfunctie. De series die je volgt worden hier weergegeven, samen met het aantal nieuwe hoofdstukken."
@@ -567,7 +604,7 @@ msgid "Chapter %s"
 msgstr "Hoofdstuk %s"
 
 msgid "One-shot"
-msgstr "One-shot"
+msgstr "Kort verhaal"
 
 msgid "this chapter is encrypted by the site"
 msgstr "dit hoofdstuk is versleuteld door de site"

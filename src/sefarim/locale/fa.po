@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "حسیدیسم"
 
 msgid "Commentary"
-msgstr ""
+msgstr "تفسیر"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "هلاخا"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "اندیشهٔ یهودی"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "کابالا"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "نیایش‌ها"
 
 msgid "Midrash"
-msgstr ""
+msgstr "میدراش"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "میشنا"
 
 msgid "Musar"
-msgstr ""
+msgstr "موسار"
 
 msgid "Other"
 msgstr "سایر"
 
 msgid "Reference"
-msgstr ""
+msgstr "مراجع"
 
 msgid "Responsa"
-msgstr ""
+msgstr "پاسخ‌های فقهی"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "معبد دوم"
 
 msgid "Talmud"
-msgstr ""
+msgstr "تلمود"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "تنخ"
 
 msgid "Targum"
-msgstr ""
+msgstr "ترگوم"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "توسفتا"
 
 msgid "saved"
 msgstr "ذخیره شد"
@@ -102,8 +102,8 @@ msgstr "هنوز چیزی نخوانده ام."
 
 msgid "%d part"
 msgid_plural "%d parts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d بخش"
+msgstr[1] "%d بخش"
 
 msgid "Delete the texts kept on the reader"
 msgstr "حذف متن‌های نگه داشته شده در خواننده"
@@ -154,7 +154,7 @@ msgid "Settings"
 msgstr "تنظیمات"
 
 msgid "CONTINUE READING"
-msgstr "به خواندن ادامه دهید"
+msgstr "ادامهٔ خواندن"
 
 msgid "TODAY'S LEARNING"
 msgstr "یادگیری امروز"
@@ -175,7 +175,7 @@ msgid "Bookmarks"
 msgstr "نشانک‌ها"
 
 msgid "From Sefaria.org"
-msgstr "از Sefaria"
+msgstr "از Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "در حال جستجو برای توضیحات…"
@@ -184,7 +184,7 @@ msgid "Nothing is linked to this passage."
 msgstr "هیچ چیز به این بخش مرتبط نیست."
 
 msgid "%d places"
-msgstr "%d مکان"
+msgstr "%d جا"
 
 msgid "Commentaries and connections"
 msgstr "نظرات و ارتباطات"
@@ -229,7 +229,7 @@ msgid "Original and translation"
 msgstr "متن اصلی و ترجمه"
 
 msgid "Original only"
-msgstr "تنها نسخه اصلی"
+msgstr "فقط متن اصلی"
 
 msgid "Translation only"
 msgstr "فقط ترجمه"
@@ -238,10 +238,10 @@ msgid "Vowels and cantillation marks"
 msgstr "صداهای و علامت‌های کانتیلاسیون"
 
 msgid "Vowels"
-msgstr "صداهای صامت"
+msgstr "اعراب"
 
 msgid "Letters only"
-msgstr "فقط نامه ها"
+msgstr "فقط حروف"
 
 msgid "Show"
 msgstr "نمایش"
@@ -250,7 +250,7 @@ msgid "Text size"
 msgstr "اندازهٔ متن"
 
 msgid "Hebrew points"
-msgstr "نقاط عبری"
+msgstr "اعراب عبری"
 
 msgid "Translation language"
 msgstr "زبان ترجمه"
@@ -274,10 +274,10 @@ msgid "Contents"
 msgstr "فهرست مطالب"
 
 msgid "Marked"
-msgstr "مشخصه"
+msgstr "نشان‌شده"
 
 msgid "Mark"
-msgstr "مارک"
+msgstr "نشانه‌گذاری"
 
 msgid "Bookmark removed"
 msgstr "چوب الف حذف شد"
@@ -301,13 +301,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "هر قسمت یک بار بارگذاری می‌شود، بنابراین می‌توان کل کتاب را بدون وای‌فای خواند."
 
 msgid "It is already saved; this loads what is missing."
-msgstr "این از قبل ذخیره شده است؛ این آنچه را که گم شده بارگذاری می‌کند."
+msgstr "از پیش ذخیره شده؛ فقط آنچه کم است دریافت می‌شود."
 
 msgid "%s is saved"
 msgstr "%s ذخیره شد"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s: %d از %d"
 
 msgid "There is no text here."
 msgstr "اینجا هیچ متنی وجود ندارد."
@@ -319,7 +319,7 @@ msgid "%d parts could not be loaded"
 msgstr "%d قسمت را نمی‌توان بار کرد"
 
 msgid "no connection"
-msgstr "هیچ اتصالی وجود ندارد"
+msgstr "بدون اتصال"
 
 msgid "The search did not work"
 msgstr "جستجو جواب نداده است"

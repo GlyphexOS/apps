@@ -24,7 +24,7 @@ msgid "Copy page address"
 msgstr "คัดลอกที่อยู่หน้า"
 
 msgid "Address copied"
-msgstr "คัดลอกที่อยู่แล้ว คัดลอกแล้ว"
+msgstr "คัดลอกที่อยู่แล้ว"
 
 msgid "Remove bookmark"
 msgstr "ลบที่คั่นหน้าออก"
@@ -42,7 +42,7 @@ msgid "Leave reader view"
 msgstr "ออกจากมุมมองผู้อ่าน ออกไป"
 
 msgid "Reader view"
-msgstr "มุมมองผู้อ่าน"
+msgstr "มุมมองการอ่าน"
 
 msgid "Full page (styles, pictures)"
 msgstr "เต็มหน้า (สไตล์, รูปภาพ)"
@@ -207,8 +207,12 @@ msgid ""
 "%s\n"
 "%s\n"
 "\n"
-"It is saved to %s.%s"
+"It is saved to %s."
 msgstr ""
+"%s\n"
+"%s\n"
+"\n"
+"จะบันทึกไว้ที่ %s"
 
 msgid ""
 "\n"
@@ -232,7 +236,7 @@ msgid "Download complete"
 msgstr "ดาวน์โหลดเสร็จสมบูรณ์แล้ว ขอบคุณ"
 
 msgid "%s (%s) is in %s"
-msgstr ""
+msgstr "%s (%s) อยู่ใน %s"
 
 msgid "Saved: %s"
 msgstr "บันทึก: %s"
@@ -271,7 +275,7 @@ msgid "Clear"
 msgstr "ล้าง"
 
 msgid "Clear history?"
-msgstr "ประวัติศาสตร์ชัดเจนมั้ย?"
+msgstr "ล้างประวัติหรือไม่"
 
 msgid "Every visited page is forgotten."
 msgstr "ทุกหน้าที่เข้าเยี่ยมชมจะถูกลืมไป ทุกอย่างที่เคยทำก็จะถูกลืมไป"
@@ -286,7 +290,7 @@ msgid "Back and forward"
 msgstr "ไปข้างหน้า ไปข้างหลัง"
 
 msgid "Smallest"
-msgstr "เล็กที่สุด ขนาดเล็กที่สุด"
+msgstr "เล็กที่สุด"
 
 msgid "Small"
 msgstr "เล็ก"
@@ -298,10 +302,10 @@ msgid "Large"
 msgstr "ใหญ่"
 
 msgid "Larger"
-msgstr "ใหญ่กว่านี้"
+msgstr "ใหญ่ขึ้น"
 
 msgid "Largest"
-msgstr ""
+msgstr "ใหญ่ที่สุด"
 
 msgid "Text size"
 msgstr "ขนาดตัวอักษร"
@@ -328,7 +332,7 @@ msgid "Off"
 msgstr "ปิด"
 
 msgid "The site's"
-msgstr "เว็บไซต์ของ มันเป็น"
+msgstr "ของเว็บไซต์"
 
 msgid "Always sans-serif"
 msgstr "แบบอักษร sans-serif เสมอ"
@@ -340,7 +344,7 @@ msgid "Search engine"
 msgstr "เครื่องมือค้นหา"
 
 msgid "Private browsing"
-msgstr ""
+msgstr "ท่องเว็บแบบส่วนตัว"
 
 msgid "No history; cookies forgotten when the browser closes"
 msgstr "ไม่มีประวัติ; คุกกี้ถูกลืมเมื่อปิดเบราว์เซอร์"
@@ -391,7 +395,7 @@ msgid "Font"
 msgstr "แบบอักษร"
 
 msgid "Identify as"
-msgstr "ระบุตัวตนเป็น"
+msgstr "แสดงตัวเป็น"
 
 msgid "Clear cookies"
 msgstr "ลบคุกกี้ออก"
@@ -400,7 +404,7 @@ msgid "%s stored · logs you out of sites"
 msgstr "%s เก็บไว้ · ล็อกออกจากเว็บไซต์"
 
 msgid "Clear cookies?"
-msgstr "ล้างคุกกี้หรือไม่?"
+msgstr "ล้างคุกกี้หรือไม่"
 
 msgid "You will be logged out of every site."
 msgstr "คุณจะถูกล็อกออกจากทุกเว็บไซต์ หากคุณไม่เข้าสู่ระบบในเวลานี้"
@@ -409,7 +413,7 @@ msgid "Cookies cleared"
 msgstr "คุกกี้ถูกลบ ยกเลิก"
 
 msgid "Clear history"
-msgstr "ทำความสะอาดประวัติศาสตร์"
+msgstr "ล้างประวัติ"
 
 msgid "History cleared"
 msgstr "ประวัติถูกลบออกแล้ว"
@@ -517,7 +521,7 @@ msgid "Text"
 msgstr "ข้อความ"
 
 msgid "Done"
-msgstr "เสร็จ"
+msgstr "เสร็จสิ้น"
 
 msgid "End of the page"
 msgstr "สุดหน้า ขอบคุณครับ"
@@ -536,7 +540,7 @@ msgid_plural "%s ads blocked"
 msgstr[0] "โฆษณา%sรายการถูกบล็อก ปิดการใช้งาน"
 
 msgid "%sPrivate"
-msgstr "%sPrivate"
+msgstr "%sส่วนตัว"
 
 msgid "DuckDuckGo Lite"
 msgstr "ดักดักโก ลิตต์"
@@ -560,7 +564,7 @@ msgid "Full desktop pages (small text)"
 msgstr "หน้าจอเต็ม (ข้อความเล็ก) หน้าจอเต็ม (ข้อความใหญ่)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "ความซื่อสัตย์ (GlyphexOS)"
+msgstr "ตามจริง (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "บอกสิ่งที่มันเป็น บางเว็บไซต์ส่งหน้าที่เรียบง่ายกว่า บางเว็บไซต์ส่งหน้าที่ยาวกว่า"

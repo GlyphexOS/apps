@@ -45,13 +45,13 @@ msgid "until %s"
 msgstr "do %s"
 
 msgid "Repeats"
-msgstr "Powtarzam"
+msgstr "Powtarza się"
 
 msgid "None"
 msgstr "Brak"
 
 msgid "When it starts"
-msgstr "Kiedy się zacznie"
+msgstr "W chwili rozpoczęcia"
 
 msgid "5 minutes before"
 msgstr "5 minut wcześniej"
@@ -93,13 +93,13 @@ msgid "Title"
 msgstr "Tytuł"
 
 msgid "Starts"
-msgstr "Startuje"
+msgstr "Początek"
 
 msgid "At"
-msgstr "At"
+msgstr "Godzina"
 
 msgid "Ends"
-msgstr "Kończy się"
+msgstr "Koniec"
 
 msgid "Until and including"
 msgstr "Do i włącznie"
@@ -108,7 +108,7 @@ msgid "Repeat"
 msgstr "Powtarzam"
 
 msgid "Repeat until"
-msgstr "Powtarzaj aż do momentu"
+msgstr "Powtarzaj do"
 
 msgid "for ever"
 msgstr "na wieki"
@@ -141,7 +141,7 @@ msgid "Reminder: %s"
 msgstr "Przypomnienie: %s"
 
 msgid "From the calendar “%s”"
-msgstr "Z kalendarza „%s“”"
+msgstr "Z kalendarza „%s”"
 
 msgid "Delete"
 msgstr "Usuń"
@@ -162,22 +162,22 @@ msgid "Change"
 msgstr "Zmień"
 
 msgid "Copy to mine"
-msgstr "Odpis do mnie"
+msgstr "Kopiuj do mojego"
 
 msgid "Copied to your own events"
 msgstr "Skopiowane do własnych wydarzeń"
 
 msgid "Event"
-msgstr "Event"
+msgstr "Wydarzenie"
 
 msgid "read %s"
-msgstr "czytaj %s"
+msgstr "przeczytano %s"
 
 msgid "finished %s"
-msgstr "%s zakończone"
+msgstr "ukończono %s"
 
 msgid "Nothing planned"
-msgstr "Nic nie zaplanowano"
+msgstr "Nic w planach"
 
 msgid "and %d more"
 msgstr "i %d więcej"
@@ -279,13 +279,13 @@ msgid "Done"
 msgstr "Gotowe"
 
 msgid "Show how much I read"
-msgstr "Pokaż"
+msgstr "Pokazuj, ile czytam"
 
 msgid "A small bar in the month, and the books finished on a day"
 msgstr "Mały bar w miesiącu, a książki skończone w jeden dzień"
 
 msgid "Import an .ics file…"
-msgstr "Importuj plik"
+msgstr "Importuj plik .ics…"
 
 msgid "Choose a calendar file"
 msgstr "Wybierz plik kalendarza"
@@ -294,10 +294,10 @@ msgid "Export my events"
 msgstr "Eksportuj moje wydarzenia"
 
 msgid "As Documents/Calendar.ics"
-msgstr "Jako Dokumenty/Calendar"
+msgstr "Jako Documents/Calendar.ics"
 
 msgid "Saved as Documents/Calendar.ics"
-msgstr "Zapisane jako Dokumenty/Calendar"
+msgstr "Zapisano jako Documents/Calendar.ics"
 
 msgid "Calendars"
 msgstr "Kalendarze"

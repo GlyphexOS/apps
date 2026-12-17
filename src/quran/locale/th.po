@@ -6,13 +6,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Mecca"
-msgstr ""
+msgstr "เมกกะ"
 
 msgid "Madina"
-msgstr ""
+msgstr "เมดินา"
 
 msgid "Fajr"
-msgstr "ยิง"
+msgstr "ฟัจร์"
 
 msgid "Sunrise"
 msgstr "พระอาทิตย์ขึ้น"
@@ -24,16 +24,16 @@ msgid "Asr"
 msgstr "ศอ"
 
 msgid "Maghrib"
-msgstr "ตอนเช้า มะกะรีบ"
+msgstr "มัฆริบ"
 
 msgid "Isha"
 msgstr "อิชา"
 
 msgid "Prayer time"
-msgstr "เวลาสวดมนต์ ตอนนี้เวลาสวดมนต์แล้ว"
+msgstr "เวลาละหมาด"
 
 msgid "Where are you?"
-msgstr "นายอยู่ไหนวะ นายอยู่ที่ไหน?"
+msgstr "คุณอยู่ที่ไหน"
 
 msgid "Cities in your time zone; it stays on this reader"
 msgstr "เมืองในเขตเวลาของคุณ; มันจะอยู่บนเครื่องอ่านนี้"
@@ -42,16 +42,16 @@ msgid "No city found. Search, or enter the coordinates."
 msgstr "ไม่มีเมืองที่พบ. ค้นหา หรือป้อนพิกัด คลิกที่นี่"
 
 msgid "City"
-msgstr ""
+msgstr "เมือง"
 
 msgid "Search"
 msgstr "ค้นหา"
 
 msgid "Coordinates"
-msgstr ""
+msgstr "พิกัด"
 
 msgid "Latitude, longitude"
-msgstr ""
+msgstr "ละติจูด, ลองจิจูด"
 
 msgid "Save"
 msgstr "บันทึก"
@@ -75,13 +75,13 @@ msgid "Method"
 msgstr "วิธีการ"
 
 msgid "Fajr %s°"
-msgstr "ไฟ %s°"
+msgstr "ฟัจร์ %s°"
 
 msgid "Isha %d min after Maghrib"
 msgstr "ตอนนี้เวลา %d นาทีหลังจากมะกะรีบ"
 
 msgid "Isha %s°"
-msgstr "ฉันเป็น %s°"
+msgstr "อิชาอ์ %s°"
 
 msgid "How Fajr and Isha are worked out"
 msgstr "วิธีการทำงานของฟัจร์และอิชะฮ์ และการทำความสะอาด"
@@ -93,7 +93,7 @@ msgid "Shafi, Maliki, Hanbali"
 msgstr "ชาฟี, มาลิกี, ฮันบาลี, ฮานบาลี"
 
 msgid "Adjust by minutes"
-msgstr "ปรับแต่งตามนาที ปรับแต่งตามวินาที"
+msgstr "ปรับเป็นนาที"
 
 msgid "To match your mosque"
 msgstr "เพื่อให้เหมาะสมกับมัสยิดของคุณ"
@@ -105,7 +105,7 @@ msgid "Today"
 msgstr "วันนี้"
 
 msgid "Prayer times"
-msgstr ""
+msgstr "เวลาละหมาด"
 
 msgid "Qibla"
 msgstr "กิบลา ทิศตะวันออก"
@@ -141,7 +141,7 @@ msgid "Adjust"
 msgstr "ปรับแต่ง"
 
 msgid "The month began"
-msgstr "เดือนเริ่มต้นขึ้น เดือนนี้เริ่มต้นขึ้นแล้ว"
+msgstr "เดือนเริ่มขึ้นแล้ว"
 
 msgid "2 days later"
 msgstr "2 วันต่อมา หลังจากนั้น2วัน"
@@ -150,7 +150,7 @@ msgid "1 day later"
 msgstr "1 วันต่อมา"
 
 msgid "As calculated"
-msgstr "ตามที่คำนวณไว้ ตามที่คาดการณ์ไว้"
+msgstr "ตามการคำนวณ"
 
 msgid "1 day earlier"
 msgstr "1 วันก่อนหน้านี้"
@@ -165,10 +165,10 @@ msgid "Once"
 msgstr "ครั้งเดียว"
 
 msgid "Morning adhkar"
-msgstr "อรุณสวัสดิ์ อดะคาร์"
+msgstr "อัซการยามเช้า"
 
 msgid "Evening adhkar"
-msgstr "สวัสดีค่ะ อ๊อดคาร์"
+msgstr "อัซการยามเย็น"
 
 msgid "Duas of the Quran"
 msgstr "คำอธิษฐานในอัลกุรอาน อัล-มะลาอิกะฮ์"
@@ -177,7 +177,7 @@ msgid "Tasbih"
 msgstr "ขอพระองค์ทรงโปรดปราน"
 
 msgid "Phrase"
-msgstr "วลี คำศัพท์ ประโยค"
+msgstr "วลี"
 
 msgid "Tap anywhere to count  ·  %d in all"
 msgstr "คลิกที่ไหนก็ได้เพื่อนับ นับได้ทุกที่  ·  %d ในทั้งหมด"
@@ -187,7 +187,7 @@ msgstr "33 + 33 + 34: จบแล้ว"
 
 msgid "%d chapter"
 msgid_plural "%d chapters"
-msgstr[0] ""
+msgstr[0] "%d ตอน"
 
 msgid "Hadith %d–%d"
 msgstr "ฮะดีษ %d–%d"
@@ -304,7 +304,7 @@ msgid "They are loaded again when you open them"
 msgstr "พวกเขาจะโหลดใหม่เมื่อคุณเปิดมันขึ้นมา และคุณสามารถเปิดได้อีกครั้ง"
 
 msgid "Delete them?"
-msgstr "ลบมันออกเหรอ?"
+msgstr "ลบหรือไม่"
 
 msgid "Translations, bookmarks and notes stay."
 msgstr "การแปล , คั่นหน้า และโน้ต จะยังคงอยู่"
@@ -331,7 +331,7 @@ msgstr ""
 "เวลาแห่งการละหมาดและดวงจันทร์ฮิจญ์นั้นเป็นเวลาที่ถูกกำหนดไว้ ดังนั้นเจ้าจงมุ่งหน้าไปทางมัสยิดของเจ้า ณ ที่ใดก็ตามที่มันแตกต่างกันไป และเจ้าจงมุ่งหน้า"
 
 msgid "CONTINUE READING"
-msgstr "อ่านต่อไป"
+msgstr "อ่านต่อ"
 
 msgid "START READING"
 msgstr "เริ่มอ่านได้แล้ว เริ่มอ่าน"
@@ -346,19 +346,19 @@ msgid "VERSE OF THE DAY"
 msgstr "บทสวดของวัน บทสวดประจำวัน"
 
 msgid "Surahs"
-msgstr "สุราน บทสวดมนต์"
+msgstr "ซูเราะฮ์"
 
 msgid "Plan"
-msgstr "แผน วางแผน"
+msgstr "แผน"
 
 msgid "Bookmarks"
 msgstr "ที่คั่นหนังสือ"
 
 msgid "Duas"
-msgstr "สอง สาม"
+msgstr "ดุอาอ์"
 
 msgid "Adhkar"
-msgstr "อะดะคาร์"
+msgstr "อัซการ"
 
 msgid "Hijri calendar"
 msgstr "ปฏิทินฮิจญ์ร"
@@ -367,7 +367,7 @@ msgid "Revealed in %s  ·  %d verses"
 msgstr "ปรากฏใน %s  ·  บทกวี %d บท"
 
 msgid "prostration"
-msgstr "ถอยหลัง"
+msgstr "สุญูด (หมอบกราบ)"
 
 msgid "Explained together with verse %d"
 msgstr "คำอธิบายร่วมกับประโยค %d"
@@ -402,11 +402,18 @@ msgstr "เพิ่มโน้ต ใส่ข้อความ"
 msgid "Every translation"
 msgstr "การแปลทุกครั้ง ทุกคำแปล"
 
+msgid "%d translation"
+msgid_plural "%d translations"
+msgstr[0] "%d ฉบับแปล"
+
 msgid "academic, by a non-Muslim"
 msgstr "นักวิชาการ โดยคนที่ไม่ใช่มุสลิม"
 
 msgid "get"
-msgstr "ไปได้แล้ว"
+msgstr "โหลด"
+
+msgid "Connect to Wi-Fi first"
+msgstr "เชื่อมต่อกับ Wi-Fi ก่อน"
 
 msgid "Loading %s…"
 msgstr "กำลังโหลด %s…"
@@ -417,17 +424,29 @@ msgstr "%s พร้อมแล้ว"
 msgid "Remove %s"
 msgstr "เอา %s ออกไป ลบมันออก"
 
-msgid "Another language…"
-msgstr "ภาษาอื่นๆ…"
+msgid "On this reader"
+msgstr "บนเครื่องอ่านนี้"
 
-msgid "Get a translation…"
-msgstr "ดาวน์โหลดแปล…"
+msgid "Transliteration"
+msgstr "การถอดอักษร"
 
-msgid "290 translations in 97 languages"
-msgstr "290 แปลภาษาใน 97 ภาษา"
+msgid "To download: %s"
+msgstr "ให้ดาวน์โหลด: %s"
+
+msgid "The Arabic in Latin letters, to read along"
+msgstr "ภาษาอาหรับในอักษรละติน สำหรับอ่านตาม"
+
+msgid "Arabic only"
+msgstr "เฉพาะภาษาอาหรับ"
+
+msgid "Which translation?"
+msgstr "ต้องการฉบับแปลใด"
 
 msgid "Translations"
 msgstr "การแปล งานแปล งานแปลภาษา"
+
+msgid "It is shown under each verse and stays on the reader"
+msgstr "แสดงใต้แต่ละโองการและเก็บไว้ในเครื่อง"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "สูงสุดสามครั้ง ใต้แต่ละประโยค กดปุ่มหนึ่งครั้งเพื่อลบมันออกไป"
@@ -453,15 +472,6 @@ msgstr "การแปลและอักษรย่อ บริการ�
 msgid "none"
 msgstr "ไม่มี"
 
-msgid "Choose a translation?"
-msgstr "เลือกการแปลหรือไม่?"
-
-msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "ข้อความภาษาอาหรับอยู่บนเครื่องอ่าน. สามารถโหลดแปลภาษาได้ถึง 97 ภาษาผ่านทาง Wi-Fi และเก็บไว้ที่นี่"
-
-msgid "Choose"
-msgstr "เลือก"
-
 msgid "This is the beginning"
 msgstr "นี่คือจุดเริ่มต้น"
 
@@ -475,23 +485,23 @@ msgid "Show all"
 msgstr "แสดงทั้งหมด"
 
 msgid "Memorise"
-msgstr "จดจำ จำไว้"
+msgstr "ท่องจำ"
 
 msgid "Recite, then tap a verse to check it."
 msgstr "ถวายคำนับแล้วแตะข้อหนึ่งเพื่อตรวจสอบมัน หลังจากนั้นก็อ่านต่อไป"
 
 msgid "Marked"
-msgstr "ดีมาก ถูกต้อง"
+msgstr "ทำเครื่องหมายแล้ว"
 
 msgid "Mark"
-msgstr "มาร์ค"
+msgstr "คั่นหน้า"
 
 msgid "%d verse"
 msgid_plural "%d verses"
-msgstr[0] ""
+msgstr[0] "%d โองการ"
 
 msgid "Juz %d"
-msgstr "ผ่านไป %d แล้ว"
+msgstr "ญุซ %d"
 
 msgid "Page %d"
 msgstr "หน้า %d"
@@ -512,7 +522,7 @@ msgid "There are 604 pages."
 msgstr "จำนวนหน้า 604 หน้า หนังสือเล่มนี้"
 
 msgid "No longer memorised"
-msgstr "ไม่ได้จำไว้อีกต่อไปแล้ว จำได้แค่ว่า"
+msgstr "ไม่ได้ท่องจำแล้ว"
 
 msgid "I know it by heart"
 msgstr "ฉันจำได้แน่นอน ฉันรู้จักมันเป็นใจ"
@@ -521,7 +531,7 @@ msgid "the download is damaged"
 msgstr "ไฟล์ที่ดาวนโหลดเสียหายแล้ว"
 
 msgid "Muharram"
-msgstr ""
+msgstr "มุฮัรรอม"
 
 msgid "Safar"
 msgstr "ซาฟารฺ"
@@ -533,7 +543,7 @@ msgid "Rabi al-Thani"
 msgstr "ท่านราบี อัล-ธานี"
 
 msgid "Jumada al-Ula"
-msgstr "พระเจ้าแห่งอัลลอฮ์ อัล-อูลา"
+msgstr "ญุมาดัลอูลา"
 
 msgid "Jumada al-Akhirah"
 msgstr "ขอให้มีวันสิ้นโลก"
@@ -542,13 +552,13 @@ msgid "Rajab"
 msgstr "เดือนรอจับบะฮ์"
 
 msgid "Shaban"
-msgstr ""
+msgstr "ชะอ์บาน"
 
 msgid "Ramadan"
 msgstr "เดือนรอมฎอน"
 
 msgid "Shawwal"
-msgstr ""
+msgstr "เชาวาล"
 
 msgid "Dhu al-Qadah"
 msgstr "ดุอัลกัดาห์"
@@ -569,7 +579,7 @@ msgid "Isra and Miraj"
 msgstr "อิสราและมิราดะห์"
 
 msgid "Mid-Shaban"
-msgstr ""
+msgstr "กลางเดือนชะอ์บาน"
 
 msgid "First day of Ramadan"
 msgstr "วันแรกของเดือนรอมฎอน วันนี้เป็นวันแรกของเดือนรอมฎอน"

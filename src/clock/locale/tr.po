@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Saat"
 
 msgid "Alarms"
-msgstr "Alarm"
+msgstr "Alarmlar"
 
 msgid "Timer"
 msgstr "Zamanlayıcı"
@@ -133,8 +133,8 @@ msgstr "Saat henüz ayarlanmadı"
 msgid "It is set the next time Wi-Fi connects."
 msgstr "Bir sonraki Wi-Fi bağlantısında ayarlanır."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Sonraki alarm %s · %s sonra"
 
 msgid "No alarm set"
 msgstr "Alarm ayarlanmadı"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Bugün"
 
 msgid "same time"
-msgstr "aynı zamanda"
+msgstr "aynı saat"
 
 msgid "Add a city"
 msgstr "Şehir ekle"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Dünya saati"
 
 msgid "Move up"
-msgstr "Yukarıya çık"
+msgstr "Yukarı taşı"
 
 msgid "Remove"
 msgstr "Kaldır"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "TEKRAR EDIYORUM"
 
 msgid "Label"
-msgstr "Etiket"
+msgstr "Ad"
 
 msgid "Snooze"
-msgstr "Uyandır"
+msgstr "Ertele"
 
 msgid "Flash the front light"
-msgstr "Ön ışık parlıyor"
+msgstr "Ön ışığı yakıp söndür"
 
 msgid "Delete this alarm"
 msgstr "Bu alarmı sil"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s tamamlandı"
 
 msgid "%s timer"
-msgstr "%s zamanlayıcı"
+msgstr "Zamanlayıcı %s"
 
 msgid "Paused"
 msgstr "Durduruldu"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "%s saatinde çalar · uygulamayı kapatsanız veya okuyucu uyusa da"
 
 msgid "Resume"
-msgstr "Devam et"
+msgstr "Sürdür"
 
 msgid "Pause"
 msgstr "Duraklat"
@@ -266,7 +266,7 @@ msgid "−1 min"
 msgstr "-1 dk"
 
 msgid "QUICK"
-msgstr "ÇABUK"
+msgstr "HIZLI"
 
 msgid "Name: %s"
 msgstr "Adı: %s"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Devam et"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Tur"
 
 msgid "Reset"
 msgstr "Sıfırla"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Turlar burada görüntülenir. Uygulamayı kapatınca veya okuyucu uykuya daldığında, kronometre çalışmaya devam eder."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "TUR"
 
 msgid "LAP TIME"
 msgstr "TUR ZAMANI"
@@ -323,13 +323,13 @@ msgid "Lectern did not accept this setting"
 msgstr "Lectern bu ayarlamayı kabul etmedi"
 
 msgid "time was up"
-msgstr "zaman doldu"
+msgstr "süre doldu"
 
 msgid "the reader slept"
-msgstr "okuyucu uyuyordu"
+msgstr "okuyucu uykuya geçti"
 
 msgid "book closed"
-msgstr "kitap kapatıldı"
+msgstr "kitap kapandı"
 
 msgid "Sleepy cat"
 msgstr "Uykusuz kedi"
@@ -341,7 +341,7 @@ msgid "Cup of tea"
 msgstr "Bir fincan çay"
 
 msgid "Bookworm"
-msgstr "Kitap kurtları"
+msgstr "Kitap kurdu"
 
 msgid "Sunny day"
 msgstr "Güneşli bir gün"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Sadece saat"
 
 msgid "Lectern's reading timer"
-msgstr "Lectern'ın okuma zamanlayıcı"
+msgstr "Lectern'in okuma zamanlayıcısı"
 
 msgid "timer this week"
 msgstr "bu haftaki zamanlayıcı"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "bir zamanlayıcı ile okuyun"
 
 msgid "average sitting"
-msgstr "ortalama oturur"
+msgstr "ortalama oturum"
 
 msgid "read until the end"
 msgstr "sonuna kadar okuyun"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "Kapalı"
 
 msgid "HISTORY"
-msgstr "TARIH"
+msgstr "GEÇMİŞ"
 
 msgid "Clear"
 msgstr "Temizle"

@@ -21,10 +21,10 @@ msgid "%s wins by checkmate"
 msgstr "%s wygrywa przez mat"
 
 msgid "White"
-msgstr "Biały"
+msgstr "Białe"
 
 msgid "Black"
-msgstr "Czarny"
+msgstr "Czarne"
 
 msgid "Checkmate: you win!"
 msgstr "Szach mat: wygrywasz!"
@@ -33,7 +33,7 @@ msgid "Checkmate: the computer wins"
 msgstr "Szach mat: wygrywa komputer"
 
 msgid "Draw: stalemate"
-msgstr "Remis: impas"
+msgstr "Remis: pat"
 
 msgid "Draw: 50 moves without a capture or pawn move"
 msgstr "Remis: 50 ruchów bez biegu pionka lub bicia"
@@ -54,13 +54,13 @@ msgid "Thinking…"
 msgstr "Myśli…"
 
 msgid "%s to move%s"
-msgstr "%s do przesunięcia%s"
+msgstr "Ruch: %s%s"
 
 msgid " · check!"
-msgstr " · sprawdź!"
+msgstr " · szach!"
 
-msgid "Your move%s"
-msgstr "Twój ruch%s"
+msgid "Your move"
+msgstr "Twój ruch"
 
 msgid " · you are in check!"
 msgstr " · jesteś w szachu!"
@@ -69,19 +69,19 @@ msgid "No moves yet"
 msgstr "Jeszcze nie ma ruchów"
 
 msgid "Queen"
-msgstr "Królowa"
+msgstr "Hetman"
 
 msgid "Rook"
-msgstr "Ogień"
+msgstr "Wieża"
 
 msgid "Bishop"
-msgstr "Biskup"
+msgstr "Goniec"
 
 msgid "Knight"
-msgstr "Rycerz"
+msgstr "Skoczek"
 
 msgid "Promote to"
-msgstr "Promuj to"
+msgstr "Promuj na"
 
 msgid "Game over"
 msgstr "Koniec gry"
@@ -102,10 +102,10 @@ msgid "moves ahead it may look"
 msgstr "może się wydawać"
 
 msgid "%s plies"
-msgstr "%s ścieżek"
+msgstr "%s półruchów"
 
 msgid "Thinking time"
-msgstr "Czas na przemyślenia"
+msgstr "Czas na namysł"
 
 msgid "the most it thinks per move"
 msgstr "najwięcej myśli na ruch"
@@ -126,7 +126,7 @@ msgid "chance of a random move"
 msgstr "szansa na losowy ruch"
 
 msgid "Draws"
-msgstr "Remis"
+msgstr "Remisy"
 
 msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "poniżej 0 z radością rysowuje, powyżej 0 gra dalej"
@@ -135,25 +135,25 @@ msgid "avoids (%s)"
 msgstr "unika (%s)"
 
 msgid "accepts (%s)"
-msgstr "akceptuje (%s)"
+msgstr "przyjmuje (%s)"
 
 msgid "Piece activity"
-msgstr "Aktywność"
+msgstr "Aktywność figur"
 
 msgid "how much it values active pieces"
 msgstr "jak bardzo ceni aktywne figury"
 
 msgid "King safety"
-msgstr "Król bezpieczeństwa"
+msgstr "Bezpieczeństwo króla"
 
 msgid "how much it shelters its king"
 msgstr "jak bardzo chroni swojego króla"
 
 msgid "Pawn structure"
-msgstr "Struktura pionków"
+msgstr "Struktura pionów"
 
 msgid "passed, isolated pawns"
-msgstr "przejściowe, odosobnione pionki"
+msgstr "wolne i izolowane pionki"
 
 msgid "Positional weight"
 msgstr "Waga pozycji"
@@ -168,7 +168,7 @@ msgid "Reset"
 msgstr "Przywróć"
 
 msgid "Opening book"
-msgstr "Książka otwarcia"
+msgstr "Księga otwarć"
 
 msgid "known first moves, for variety"
 msgstr "znane pierwsze ruchy, dla różnorodności"
@@ -207,7 +207,7 @@ msgid "Hint"
 msgstr "Podpowiedź"
 
 msgid "Flip"
-msgstr "Przewrócić"
+msgstr "Obróć"
 
 msgid "More"
 msgstr "Więcej"
@@ -225,10 +225,10 @@ msgid " · two players"
 msgstr " · dwóch graczy"
 
 msgid "Resign"
-msgstr "Zrezygnuj"
+msgstr "Poddaj się"
 
 msgid "You resigned"
-msgstr "Zrezygnował pan"
+msgstr "Poddałeś partię"
 
 msgid "Hide coordinates"
 msgstr "Ukryj współrzędne"

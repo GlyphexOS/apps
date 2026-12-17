@@ -21,22 +21,22 @@ msgid "Plan to read"
 msgstr "読書を計画しよう"
 
 msgid "Completed"
-msgstr "完了しました"
+msgstr "完了"
 
 msgid "Paused"
 msgstr "一時停止中"
 
 msgid "Dropped"
-msgstr "落とした"
+msgstr "中止"
 
 msgid "Rereading"
-msgstr "読み直してる"
+msgstr "再読中"
 
 msgid "Not signed in"
 msgstr "ログインしていません"
 
 msgid "no connection"
-msgstr "繋がらない"
+msgstr "接続なし"
 
 msgid "Not synced: %s"
 msgstr "非同期: %s"
@@ -49,7 +49,7 @@ msgid "chapter %d"
 msgstr "%d章"
 
 msgid "volume %d"
-msgstr "ボリューム %d"
+msgstr "第%d巻"
 
 msgid "%s is %s"
 msgstr "%sは %sです"
@@ -58,13 +58,13 @@ msgid "%s was not found on AniList: choose it under Your series"
 msgstr "%s がAniListに見つかりませんでした"
 
 msgid "Action"
-msgstr ""
+msgstr "アクション"
 
 msgid "Adventure"
 msgstr "冒険"
 
 msgid "Comedy"
-msgstr ""
+msgstr "コメディ"
 
 msgid "Drama"
 msgstr "ドラマ"
@@ -73,40 +73,40 @@ msgid "Fantasy"
 msgstr "ファンタジー"
 
 msgid "Horror"
-msgstr ""
+msgstr "ホラー"
 
 msgid "Mahou Shoujo"
-msgstr ""
+msgstr "魔法少女"
 
 msgid "Mecha"
-msgstr ""
+msgstr "メカ"
 
 msgid "Music"
-msgstr ""
+msgstr "音楽"
 
 msgid "Mystery"
-msgstr "謎、謎、謎"
+msgstr "ミステリー"
 
 msgid "Psychological"
-msgstr ""
+msgstr "心理"
 
 msgid "Romance"
-msgstr ""
+msgstr "恋愛"
 
 msgid "Sci-Fi"
-msgstr ""
+msgstr "SF"
 
 msgid "Slice of Life"
-msgstr ""
+msgstr "日常"
 
 msgid "Sports"
-msgstr ""
+msgstr "スポーツ"
 
 msgid "Supernatural"
-msgstr ""
+msgstr "超自然"
 
 msgid "Thriller"
-msgstr ""
+msgstr "スリラー"
 
 msgid "Syncing…"
 msgstr "同期中…"
@@ -121,7 +121,7 @@ msgid "Novel"
 msgstr "小説"
 
 msgid "One-shot"
-msgstr "ワンショットだ"
+msgstr "読み切り"
 
 msgid "Manhwa"
 msgstr "マンガ"
@@ -154,7 +154,7 @@ msgid "OK"
 msgstr "わかった"
 
 msgid "Saving…"
-msgstr "保存中…"
+msgstr "保存しています…"
 
 msgid "Saved"
 msgstr "保存しました"
@@ -175,10 +175,10 @@ msgid "not in your lists"
 msgstr "リストにはないわ"
 
 msgid "Chapters read"
-msgstr "章を読み"
+msgstr "読んだ章"
 
 msgid "Volumes read"
-msgstr "読み込んだボリューム"
+msgstr "読んだ巻数"
 
 msgid "Score"
 msgstr "スコア"
@@ -187,7 +187,7 @@ msgid "No score"
 msgstr "得点なし"
 
 msgid "Times reread"
-msgstr "タイムズを読み直し"
+msgstr "再読回数"
 
 msgid "Notes"
 msgstr "メモ"
@@ -211,34 +211,34 @@ msgid "Remove"
 msgstr "取り除く"
 
 msgid "Removed"
-msgstr "取り除いた"
+msgstr "取り除きました"
 
 msgid "Adaptation"
-msgstr "適応"
+msgstr "翻案"
 
 msgid "Prequel"
-msgstr "プリキュア"
+msgstr "前日譚"
 
 msgid "Sequel"
 msgstr "続編"
 
 msgid "Side story"
-msgstr "別の話だ"
+msgstr "番外編"
 
 msgid "Spin-off"
 msgstr "スピンオフ"
 
 msgid "Alternative"
-msgstr "代替案"
+msgstr "別バージョン"
 
 msgid "Main story"
-msgstr "メインストーリー"
+msgstr "本編"
 
 msgid "Same characters"
-msgstr "同じ人物で同じ性格"
+msgstr "同じ登場人物"
 
 msgid "Source"
-msgstr "出典"
+msgstr "原作"
 
 msgid "Related"
 msgstr "関連する"
@@ -247,28 +247,28 @@ msgid "Summary"
 msgstr "要約"
 
 msgid "Compilation"
-msgstr "コンピレーション"
+msgstr "総集編"
 
 msgid "Contains"
-msgstr "含有量"
+msgstr "収録作品"
 
 msgid "Finished"
 msgstr "読了"
 
 msgid "Still coming out"
-msgstr "まだ出てるよ"
+msgstr "連載中"
 
 msgid "Not out yet"
-msgstr "まだ出てないよ"
+msgstr "未発売"
 
 msgid "Cancelled"
 msgstr "キャンセルします"
 
 msgid "On hiatus"
-msgstr "休みだ"
+msgstr "休載中"
 
 msgid "Length"
-msgstr "身長"
+msgstr "長さ"
 
 msgid "%d volume"
 msgid_plural "%d volumes"
@@ -279,7 +279,7 @@ msgid_plural "%d chapters"
 msgstr[0] "%d章"
 
 msgid "By"
-msgstr "バイ"
+msgstr "作者"
 
 msgid "Genres"
 msgstr "ジャンル"
@@ -294,7 +294,7 @@ msgid "Add to a list"
 msgstr "リストに追加します"
 
 msgid "Read ch. %d"
-msgstr "章を読む。 %d"
+msgstr "第%d章を読む"
 
 msgid "Download"
 msgstr "ダウンロード"
@@ -303,10 +303,10 @@ msgid "Install Manga Downloads from the App Store to load chapters onto the read
 msgstr "チャプターを読み込むにはApp StoreからManga Downloadsをインストールしてください。"
 
 msgid "spoiler"
-msgstr "スポイラーだ"
+msgstr "ネタバレ"
 
 msgid "Readers also like"
-msgstr "読者も好きだし"
+msgstr "読者のおすすめ"
 
 msgid "Find it on AniList"
 msgstr "AniListで見つけることができます"
@@ -324,7 +324,7 @@ msgid "read to volume %d"
 msgstr "ボリューム %d に読み込む"
 
 msgid "started"
-msgstr "始めた"
+msgstr "読み始めた"
 
 msgid "not read yet"
 msgstr "まだ読んでない"
@@ -333,7 +333,7 @@ msgid "not found on AniList, tap to choose"
 msgstr "aniListに見つからない場合はタップして選択します"
 
 msgid "not synced"
-msgstr "合わない"
+msgstr "未同期"
 
 msgid "matched at the next sync"
 msgstr "次の同期で一致した"
@@ -373,9 +373,15 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
+"AniListからの応答: %s\n"
+"\n"
+"トークン全体をコピーしてください。長さは約1000文字です。"
 
 msgid "Signed in as %s"
 msgstr "%sとしてログインしました"
+
+msgid "%s is copied. With KDE Connect it is on your phone or computer too."
+msgstr "%sをコピーしました。KDE Connectがあればスマートフォンやパソコンにも届きます。"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "AniListにログインするには携帯電話やコンピュータを使う必要があり、リーダーに入力されるのはそれによって得られたトークンだけです。"
@@ -384,13 +390,13 @@ msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any
 msgstr "1.  一度：anilist.co/settings/developerを開き、新しいクライアントを作成。 任意の名前;リダイレクトアドレスとしてhttps://anilist.co/api/v2/oauth/pin.を書く。 短い番号のIDが表示されます。"
 
 msgid "2.  On the phone or computer open:"
-msgstr "2"
+msgstr "2.  スマートフォンかパソコンで開く:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
 msgstr "3. 承認し、ロングトークンをコピー。 ここに持って来て：KDE Connectがリンクされている間コピー（貼り付け）するか、テキストファイルとして保存してFTPまたはUSBを使ってドキュメントに入れる。"
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr ""
+msgstr "トークンはこのリーダーだけに保存され、1年間有効です。"
 
 msgid "Account"
 msgstr "口座"
@@ -398,11 +404,32 @@ msgstr "口座"
 msgid "Looking at the public lists of %s"
 msgstr "%s の公開リストを見ています"
 
+msgid "The sign-in address"
+msgstr "サインイン用アドレス"
+
 msgid "Type the client ID"
 msgstr "クライアントIDを入力してください"
 
 msgid "Client ID"
 msgstr "クライアントID"
+
+msgid "Copy the sign-in address"
+msgstr "サインイン用アドレスをコピー"
+
+msgid "The client ID comes first"
+msgstr "先にクライアントIDが必要です"
+
+msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
+msgstr "サインイン用アドレスにはクライアントIDが含まれます。AniListの開発者ページでクライアントを作り、そのIDをここに入力してください。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Copy that page's address"
+msgstr "そのページのアドレスをコピー"
+
+msgid "The address"
+msgstr "アドレス"
 
 msgid "Paste the token"
 msgstr "トークンを貼り付けて"
@@ -447,7 +474,7 @@ msgid "Romaji"
 msgstr "羅馬字"
 
 msgid "Native"
-msgstr "ネイティブ"
+msgstr "原語"
 
 msgid "not signed in"
 msgstr "ログインしていません"
@@ -489,13 +516,13 @@ msgid "Settings"
 msgstr "設定"
 
 msgid "Trending now"
-msgstr "トレンドですよね"
+msgstr "話題の作品"
 
 msgid "Most popular"
 msgstr "最も人気のある"
 
 msgid "Top rated"
-msgstr "最高評価"
+msgstr "高評価"
 
 msgid "New this year"
 msgstr "今年は新しい"
@@ -535,7 +562,7 @@ msgid "%s on AniList"
 msgstr "AniList に %s があります"
 
 msgid "Loaded"
-msgstr "装填済み"
+msgstr "読み込み済み"
 
 msgid "This list is empty."
 msgstr "このリストは空です。"
@@ -550,4 +577,4 @@ msgid "synced %s"
 msgstr "%s を同期しました"
 
 msgid "only looking"
-msgstr "見てるだけだ"
+msgstr "閲覧のみ"

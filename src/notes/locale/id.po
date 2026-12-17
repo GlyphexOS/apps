@@ -59,8 +59,9 @@ msgstr "Bookmark: %s"
 msgid "Favourite chapter: %s"
 msgstr "Bab Kegemaran: %s"
 
-msgid "%s note%s"
-msgstr "%s catatan%s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s catatan"
 
 msgid "Open book"
 msgstr "Buka buku"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%s highlights"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s catatan"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s bookmark"
 
-msgid "%s favourite%s"
-msgstr "%s favorit%s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "%s favorit"
 
 msgid "Rename"
 msgstr "Ganti nama"

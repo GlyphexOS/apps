@@ -6,55 +6,55 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Chasidut"
-msgstr ""
+msgstr "哈西德"
 
 msgid "Commentary"
-msgstr ""
+msgstr "注释"
 
 msgid "Halakhah"
-msgstr ""
+msgstr "哈拉哈"
 
 msgid "Jewish Thought"
-msgstr ""
+msgstr "犹太思想"
 
 msgid "Kabbalah"
-msgstr ""
+msgstr "卡巴拉"
 
 msgid "Liturgy"
-msgstr ""
+msgstr "礼拜仪式"
 
 msgid "Midrash"
-msgstr ""
+msgstr "米德拉什"
 
 msgid "Mishnah"
-msgstr ""
+msgstr "密西拿"
 
 msgid "Musar"
-msgstr ""
+msgstr "穆萨尔"
 
 msgid "Other"
 msgstr "其他"
 
 msgid "Reference"
-msgstr ""
+msgstr "参考书"
 
 msgid "Responsa"
-msgstr ""
+msgstr "答问集"
 
 msgid "Second Temple"
-msgstr ""
+msgstr "第二圣殿"
 
 msgid "Talmud"
-msgstr ""
+msgstr "塔木德"
 
 msgid "Tanakh"
-msgstr ""
+msgstr "塔纳赫"
 
 msgid "Targum"
-msgstr ""
+msgstr "塔尔古姆"
 
 msgid "Tosefta"
-msgstr ""
+msgstr "托塞夫塔"
 
 msgid "saved"
 msgstr "保存"
@@ -173,7 +173,7 @@ msgid "Bookmarks"
 msgstr "书签"
 
 msgid "From Sefaria.org"
-msgstr "来自 Sefaria"
+msgstr "来自 Sefaria.org"
 
 msgid "Looking up the commentaries…"
 msgstr "查看评注…"
@@ -182,7 +182,7 @@ msgid "Nothing is linked to this passage."
 msgstr "没有任何东西与这段经文相关。"
 
 msgid "%d places"
-msgstr "%d 位"
+msgstr "%d 处"
 
 msgid "Commentaries and connections"
 msgstr "评注和联系"
@@ -227,7 +227,7 @@ msgid "Original and translation"
 msgstr "原文和译文"
 
 msgid "Original only"
-msgstr "仅限原件"
+msgstr "仅原文"
 
 msgid "Translation only"
 msgstr "仅翻译"
@@ -236,10 +236,10 @@ msgid "Vowels and cantillation marks"
 msgstr "元音和重复符号"
 
 msgid "Vowels"
-msgstr "元音"
+msgstr "元音符号"
 
 msgid "Letters only"
-msgstr "仅限信件"
+msgstr "仅字母"
 
 msgid "Show"
 msgstr "显示"
@@ -248,7 +248,7 @@ msgid "Text size"
 msgstr "文字大小"
 
 msgid "Hebrew points"
-msgstr "希伯来点"
+msgstr "希伯来文元音符号"
 
 msgid "Translation language"
 msgstr "翻译语言"
@@ -272,10 +272,10 @@ msgid "Contents"
 msgstr "目录"
 
 msgid "Marked"
-msgstr "标记"
+msgstr "已标记"
 
 msgid "Mark"
-msgstr "马克"
+msgstr "书签"
 
 msgid "Bookmark removed"
 msgstr "已删除书签"
@@ -299,13 +299,13 @@ msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
 msgstr "每个部分只需加载一次,因此无需Wi-Fi即可阅读整本书。"
 
 msgid "It is already saved; this loads what is missing."
-msgstr "它已经保存;这将加载缺失的内容。"
+msgstr "已经保存；这只会加载缺少的部分。"
 
 msgid "%s is saved"
 msgstr "%s 已保存"
 
 msgid "%s: %d of %d"
-msgstr ""
+msgstr "%s：%d / %d"
 
 msgid "There is no text here."
 msgstr "此处没有文本."

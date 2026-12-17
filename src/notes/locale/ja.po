@@ -59,11 +59,12 @@ msgstr "ブックマーク: %s"
 msgid "Favourite chapter: %s"
 msgstr "好きな章: %s"
 
-msgid "%s note%s"
-msgstr "%s ノート %s"
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s枚"
 
 msgid "Open book"
-msgstr "開けた本を見て"
+msgstr "本を開く"
 
 msgid "Edit note"
 msgstr "メモを編集します"
@@ -84,7 +85,7 @@ msgid "Book"
 msgstr "本"
 
 msgid "note"
-msgstr "注意"
+msgstr "メモ"
 
 msgid "All"
 msgstr "すべて"
@@ -132,16 +133,13 @@ msgid "%s highlight"
 msgid_plural "%s highlights"
 msgstr[0] "%sつのハイライト"
 
-msgid "%s note"
-msgid_plural "%s notes"
-msgstr[0] "%s枚"
-
 msgid "%s bookmark"
 msgid_plural "%s bookmarks"
 msgstr[0] "%s本のブックマーク"
 
-msgid "%s favourite%s"
-msgstr "%s ファミリーリスト %s"
+msgid "%s favourite"
+msgid_plural "%s favourites"
+msgstr[0] "お気に入り%s件"
 
 msgid "Rename"
 msgstr "名前を変更"

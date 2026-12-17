@@ -9,37 +9,37 @@ msgid "USB power"
 msgstr "Điện USB"
 
 msgid "on battery"
-msgstr "trên pin"
+msgstr "dùng pin"
 
 msgid "Battery"
 msgstr "Pin"
 
-msgid "%d mV · %s%s"
-msgstr ""
+msgid "%d mV · %s"
+msgstr "%d mV · %s"
 
 msgid " · health %d%%"
 msgstr " · sức khỏe %d%%"
 
 msgid "Power draw"
-msgstr "Đánh mất sức mạnh"
+msgstr "Mức tiêu thụ điện"
 
 msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "còn %s"
 
 msgid "time left: learning"
-msgstr "thời gian còn lại: học tập"
+msgstr "thời gian còn lại: đang tính"
 
 msgid "%d interrupts/s"
 msgstr "%d interrupt/s"
 
 msgid "Memory free"
-msgstr "Bộ nhớ sẵn sàng"
+msgstr "Bộ nhớ trống"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "cỡ của %d MB · ứng dụng này %d KB"
 
 msgid "Storage free"
-msgstr "Nhà kho miễn phí"
+msgstr "Dung lượng trống"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "Chạy đi"
+msgstr "Đã chạy"
 
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "Hệ thống giám sát"
 
 msgid "Busiest tasks"
-msgstr "Nhiệm vụ bận rộn nhất"
+msgstr "Tác vụ bận nhất"
 
 msgid "Hardware"
 msgstr "Phần cứng"

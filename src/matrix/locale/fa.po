@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS در Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr "ورود به سیستم شکست خورد: %s"
+msgstr "ورود ناموفق: %s"
 
 msgid "Cannot reach that server."
 msgstr "به آن کارگزار دسترسی ندارم."
@@ -24,10 +24,10 @@ msgid "The server signed this device out."
 msgstr "سرور این دستگاه را امضا کرد."
 
 msgid "Invitation"
-msgstr "دعوتنامه"
+msgstr "دعوت"
 
 msgid "Empty room"
-msgstr "اتاق خالي"
+msgstr "اتاق خالی"
 
 msgid " and %s others"
 msgstr " و %s دیگر"
@@ -45,19 +45,19 @@ msgid "%s changed their picture"
 msgstr "%s تصویرش را تغییر داد"
 
 msgid " joined"
-msgstr " پیوسته"
+msgstr " پیوست"
 
 msgid " left"
-msgstr " چپ"
+msgstr " رفت"
 
 msgid " was invited"
-msgstr " دعوت شدم"
+msgstr " دعوت شد"
 
 msgid " was banned"
-msgstr " ممنوع شد"
+msgstr " محروم شد"
 
 msgid " asked to join"
-msgstr " از من خواستند که به آن بپیوندم"
+msgstr " درخواست پیوستن داد"
 
 msgid "%s named the room “%s”"
 msgstr "%s اتاق را «%s» نامید"
@@ -84,7 +84,7 @@ msgid "You"
 msgstr "شما"
 
 msgid "sent a picture"
-msgstr "عکس فرستادم"
+msgstr "تصویری فرستاد"
 
 msgid "sent %s"
 msgstr "%s فرستاده شد"
@@ -110,8 +110,8 @@ msgstr "%s پیام جدید · %s"
 msgid "%s invited you to %s"
 msgstr "%s شما را به %s دعوت کرده است"
 
-msgid "no answer for 150 s"
-msgstr "هیچ پاسخی برای ۱۵۰ ثانیه"
+msgid "Not sent: %s"
+msgstr "فرستاده نشد: %s"
 
 msgid "The file is gone."
 msgstr "پرونده رفته."
@@ -140,6 +140,24 @@ msgstr "نمی توان %s را نوشت"
 msgid "could not decrypt: %s"
 msgstr "نتوانست رمزگشایی کند: %s"
 
+msgid "This account has no secure backup (secret storage) yet."
+msgstr "این حساب هنوز پشتیبان امن ندارد."
+
+msgid "That is not a valid recovery key."
+msgstr "این کلید بازیابی معتبر نیست."
+
+msgid "Wrong recovery key or passphrase."
+msgstr "کلید بازیابی یا عبارت عبور نادرست است."
+
+msgid "Unlock with your recovery key first."
+msgstr "اول با کلید بازیابی قفل را باز کنید."
+
+msgid "No key backup on the server."
+msgstr "پشتیبان کلیدها روی سرور نیست."
+
+msgid "The backup key does not match the backup on the server."
+msgstr "کلید پشتیبان با پشتیبان روی سرور نمی‌خواند."
+
 msgid "Matrix"
 msgstr "ماتریکس"
 
@@ -147,7 +165,7 @@ msgid "Sign in to your account"
 msgstr "به حساب کاربری خود وارد شوید"
 
 msgid "Homeserver"
-msgstr "سرور خانگی"
+msgstr "سرور"
 
 msgid "Login token"
 msgstr "توکن ورود"
@@ -159,7 +177,7 @@ msgid "User name"
 msgstr "نام کاربری"
 
 msgid "@name:matrix.org or name"
-msgstr "@name:matrix"
+msgstr "‎@name:matrix.org یا فقط نام"
 
 msgid "Password"
 msgstr "گذرواژه"
@@ -210,13 +228,13 @@ msgid "EsTc …"
 msgstr "EsTc … EsTc…"
 
 msgid "Unlock"
-msgstr "قفلشو باز کن"
+msgstr "باز کردن قفل"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
 msgstr "کلید بازیابی که هنگام تنظیم پشتیبان‌گیری امن (۴۸ حرف و رقم در گروه‌های ۴ تایی) ذخیره کردید، یا عبارت عبور امنیتی شما."
 
 msgid "Not unlocked"
-msgstr "قفل نشده"
+msgstr "قفل باز نشد"
 
 msgid "Unlocked, but nothing was stored there"
 msgstr "قفل آن باز شد، اما چیزی در آنجا ذخیره نشده بود"
@@ -237,7 +255,7 @@ msgid "Later"
 msgstr "بعداً"
 
 msgid "Recovery key"
-msgstr "کليدِ بازيابي"
+msgstr "کلید بازیابی"
 
 msgid "Other device"
 msgstr "دستگاه دیگر"
@@ -261,7 +279,7 @@ msgid "Declined"
 msgstr "رد شد"
 
 msgid "Verify"
-msgstr "تایید"
+msgstr "تأیید"
 
 msgid "Connecting to your other device…"
 msgstr "در حال اتصال به دستگاه دیگر شما…"
@@ -273,10 +291,10 @@ msgid "Numbers: %s"
 msgstr "اعداد: %s"
 
 msgid "They don't match"
-msgstr "با هم جور نمیشند"
+msgstr "یکسان نیستند"
 
 msgid "They match"
-msgstr "با هم جور میشن"
+msgstr "یکسان‌اند"
 
 msgid "Waiting for your other device to confirm…"
 msgstr "در حال انتظار تأیید دستگاه دیگرتان…"
@@ -284,14 +302,17 @@ msgstr "در حال انتظار تأیید دستگاه دیگرتان…"
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
 msgstr "تایید شده. این دستگاه می‌تواند پیام‌های رمزگذاری شده شما را بخواند و دیگر دستگاه‌ها به آن اعتماد می‌کنند."
 
-msgid "Verification stopped%s"
-msgstr "احراز هویت متوقف شد%s"
+msgid "Verification stopped: %s"
+msgstr "تأیید متوقف شد: %s"
+
+msgid "Verification stopped."
+msgstr "تأیید متوقف شد."
 
 msgid "Close"
 msgstr "بستن"
 
 msgid "Try again"
-msgstr "دوباره امتحان کنید"
+msgstr "تلاش دوباره"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
 msgstr "این دستگاه را با یک دستگاه دیگر که وارد آن شده‌اید (موبایل یا کامپیوتر) تأیید کنید. شما چند تا از اموجی ها را مقایسه می کنید."
@@ -324,7 +345,7 @@ msgid "Chats"
 msgstr "چت ها"
 
 msgid "New chat with…"
-msgstr "گپ جدید با…"
+msgstr "گفتگوی تازه با…"
 
 msgid "Start a chat with"
 msgstr "شروع به گفتگو با"
@@ -342,13 +363,13 @@ msgid "#room:server"
 msgstr "#room:server"
 
 msgid "Room address"
-msgstr "آدرس اتاق"
+msgstr "نشانی اتاق"
 
 msgid "#room:matrix.org"
-msgstr "#room:matrix"
+msgstr "#room:matrix.org"
 
 msgid "Join"
-msgstr "به ما ملحق شو"
+msgstr "پیوستن"
 
 msgid "Joining…"
 msgstr "در حال پیوستن…"
@@ -357,13 +378,13 @@ msgid "From %s"
 msgstr "از %s"
 
 msgid "muted"
-msgstr "خاموش"
+msgstr "بی‌صدا"
 
 msgid "%s invited you."
 msgstr "%s شما را دعوت کرد."
 
 msgid "Decline"
-msgstr "رد شد"
+msgstr "رد"
 
 msgid "No chats yet. Tap + to start one."
 msgstr "هنوز هیچ چتی وجود ندارد. برای شروع یک مورد به + ضربه بزنید."
@@ -377,8 +398,10 @@ msgstr "این چت در دسترس نیست"
 msgid "Encrypted · "
 msgstr "رمزگذاری شده · "
 
-msgid "%s members"
-msgstr "%s اعضای گروه"
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s عضو"
+msgstr[1] "%s عضو"
 
 msgid "Swipe right or tap here for older messages"
 msgstr "برای پیام‌های قدیمی‌تر به سمت راست بکشید یا اینجا را بزنید"
@@ -396,10 +419,10 @@ msgid "Loading the picture…"
 msgstr "در حال بارگذاری تصویر…"
 
 msgid "file"
-msgstr "file"
+msgstr "پرونده"
 
-msgid "%stap to download"
-msgstr "%stap برای بارگیری"
+msgid "Tap to download"
+msgstr "برای بارگیری بزنید"
 
 msgid "Not sent: %s (hold to retry)"
 msgstr "فرستاده نشد: %s (برای تلاش مجدد نگه دارید)"
@@ -450,7 +473,7 @@ msgid "Send"
 msgstr "فرست"
 
 msgid "Send again"
-msgstr "دوباره بفرست"
+msgstr "ارسال دوباره"
 
 msgid "Reply"
 msgstr "پاسخ"
@@ -542,11 +565,14 @@ msgstr "اطلاعیه ها: غیرفعال"
 msgid "Notifications: on"
 msgstr "اطلاعیه ها: روشن"
 
-msgid "Tap to turn them %s for this chat"
-msgstr "برای تبدیل کردن آنها به %s برای این گپ زدن، ضربه بزنید"
+msgid "Tap to turn them on for this chat"
+msgstr "برای روشن کردن در این گفت‌وگو بزنید"
 
-msgid "Members (%s%s)"
-msgstr ""
+msgid "Tap to turn them off for this chat"
+msgstr "برای خاموش کردن در این گفت‌وگو بزنید"
+
+msgid "Members (%s)"
+msgstr "اعضا (%s)"
 
 msgid "Leave this chat"
 msgstr "این چت را ترک کنید"
@@ -558,7 +584,7 @@ msgid "You stop receiving its messages."
 msgstr "شما دیگر پیام‌هایش را دریافت نمی‌کنید."
 
 msgid "Leave"
-msgstr "برو"
+msgstr "ترک کردن"
 
 msgid "Chat"
 msgstr "چت"
@@ -611,6 +637,9 @@ msgstr "دیگران می‌بینند که پیام‌هایشان را می‌
 msgid "This device: %s"
 msgstr "این دستگاه: %s"
 
+msgid "verified"
+msgstr "تأییدشده"
+
 msgid "not verified"
 msgstr "تأیید نشده"
 
@@ -636,7 +665,7 @@ msgid "%s room keys on this device"
 msgstr "%s کلیدهای اتاق در این دستگاه وجود دارد"
 
 msgid "Sessions"
-msgstr "جلسات"
+msgstr "نشست‌ها"
 
 msgid "Your signed-in devices: rename, sign out"
 msgstr "دستگاه‌های ثبت‌نام شده شما: تغییر نام، خروج"
@@ -654,7 +683,7 @@ msgid "Session name"
 msgstr "نام نشست"
 
 msgid "Renamed"
-msgstr "نامگذاری شده"
+msgstr "نام عوض شد"
 
 msgid "Sign out this session"
 msgstr "از این نشست خارج شوید"
@@ -663,7 +692,7 @@ msgid "Your password (to confirm)"
 msgstr "رمز عبور شما (برای تأیید)"
 
 msgid "Sign out"
-msgstr "خروج"
+msgstr "خروج از حساب"
 
 msgid "Signed out"
 msgstr "خارج شدم"
@@ -710,11 +739,20 @@ msgstr "عکس پروفایل تغییر کرد"
 msgid "Sending %s…"
 msgstr "در حال ارسال %s…"
 
-msgid "Not sent: %s"
-msgstr "فرستاده نشد: %s"
+msgid "You have no other device signed in to this account."
+msgstr "دستگاه دیگری با این حساب وارد نشده است."
 
-msgid "Wi-Fi connected"
-msgstr "وای-فای متصل شد"
+msgid "The key list did not match"
+msgstr "فهرست کلیدها یکسان نبود"
 
-msgid "woke up"
-msgstr "بيدار شدم"
+msgid "A key did not match"
+msgstr "یکی از کلیدها یکسان نبود"
+
+msgid "The emoji did not match"
+msgstr "ایموجی‌ها یکسان نبودند"
+
+msgid "Only emoji verification is supported"
+msgstr "فقط تأیید با ایموجی پشتیبانی می‌شود"
+
+msgid "The other device's key did not match its commitment"
+msgstr "کلید دستگاه دیگر با آنچه اعلام کرده بود نمی‌خواند"

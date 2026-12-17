@@ -107,7 +107,7 @@ msgid "Every day"
 msgstr "Jeden Tag"
 
 msgid "Weekdays"
-msgstr "Wochentage"
+msgstr "Werktage"
 
 msgid "Weekends"
 msgstr "Wochenenden"
@@ -116,7 +116,7 @@ msgid "Clock"
 msgstr "Uhr"
 
 msgid "Alarms"
-msgstr "Alarm"
+msgstr "Wecker"
 
 msgid "Timer"
 msgstr "Timer"
@@ -131,10 +131,10 @@ msgid "The clock is not set yet"
 msgstr "Die Uhr ist noch nicht eingestellt"
 
 msgid "It is set the next time Wi-Fi connects."
-msgstr ""
+msgstr "Wird eingestellt, sobald das WLAN das nächste Mal verbunden ist."
 
-msgid "Next alarm %s%s · in %s"
-msgstr ""
+msgid "Next alarm %s · in %s"
+msgstr "Nächster Wecker %s · in %s"
 
 msgid "No alarm set"
 msgstr "Kein Wecker eingestellt"
@@ -158,7 +158,7 @@ msgid "Today"
 msgstr "Heute"
 
 msgid "same time"
-msgstr "zur gleichen Zeit"
+msgstr "gleiche Zeit"
 
 msgid "Add a city"
 msgstr "Fügen Sie eine Stadt hinzu"
@@ -170,7 +170,7 @@ msgid "World clock"
 msgstr "Weltuhr"
 
 msgid "Move up"
-msgstr "Gehen Sie nach oben"
+msgstr "Nach oben"
 
 msgid "Remove"
 msgstr "Entfernen"
@@ -218,13 +218,13 @@ msgid "REPEAT"
 msgstr "WIEDERHOLEN"
 
 msgid "Label"
-msgstr "Label"
+msgstr "Bezeichnung"
 
 msgid "Snooze"
 msgstr "Schlummern"
 
 msgid "Flash the front light"
-msgstr "Blinkt das Frontlicht"
+msgstr "Frontlicht blinken lassen"
 
 msgid "Delete this alarm"
 msgstr "Diesen Wecker löschen"
@@ -242,16 +242,16 @@ msgid "%s is done"
 msgstr "%s ist fertig"
 
 msgid "%s timer"
-msgstr "%s Timer"
+msgstr "Timer: %s"
 
 msgid "Paused"
 msgstr "Angehalten"
 
-msgid "Rings at %s%s · even if you close the app or the reader sleeps"
-msgstr ""
+msgid "Rings at %s · even if you close the app or the reader sleeps"
+msgstr "Klingelt um %s · auch wenn du die App schließt oder der Reader schläft"
 
 msgid "Resume"
-msgstr "Mache weiter"
+msgstr "Weiter"
 
 msgid "Pause"
 msgstr "Pause"
@@ -293,7 +293,7 @@ msgid "Continue"
 msgstr "Weiter"
 
 msgid "Lap"
-msgstr "Lap"
+msgstr "Runde"
 
 msgid "Reset"
 msgstr "Zurücksetzen"
@@ -302,7 +302,7 @@ msgid "Laps appear here. The stopwatch keeps running when you close the app or t
 msgstr "Hier werden die Runden angezeigt. Die Stoppuhr läuft weiter, wenn Sie die App schließen oder das Lesegerät in den Ruhezustand versetzt wird."
 
 msgid "LAP"
-msgstr "LAP"
+msgstr "RUNDE"
 
 msgid "LAP TIME"
 msgstr "RUNDENZEIT"
@@ -323,10 +323,10 @@ msgid "Lectern did not accept this setting"
 msgstr "Das Rednerpult akzeptierte diese Einstellung nicht"
 
 msgid "time was up"
-msgstr "Die Zeit war um"
+msgstr "Zeit abgelaufen"
 
 msgid "the reader slept"
-msgstr "Der Leser schlief"
+msgstr "Reader im Ruhezustand"
 
 msgid "book closed"
 msgstr "Buch geschlossen"
@@ -350,7 +350,7 @@ msgid "Plain clock"
 msgstr "Schlichte Uhr"
 
 msgid "Lectern's reading timer"
-msgstr "Lesezustand des Rednerpults"
+msgstr "Lesetimer von Lectern"
 
 msgid "timer this week"
 msgstr "Timer diese Woche"
@@ -362,7 +362,7 @@ msgid "read with a timer"
 msgstr "Mit einem Timer lesen"
 
 msgid "average sitting"
-msgstr "Durchschnittliches Sitzen"
+msgstr "mittlere Sitzung"
 
 msgid "read until the end"
 msgstr "Lesen Sie bis zum Ende"
@@ -395,7 +395,7 @@ msgid "Off"
 msgstr "Aus"
 
 msgid "HISTORY"
-msgstr "GESCHICHTE"
+msgstr "VERLAUF"
 
 msgid "Clear"
 msgstr "Leeren"

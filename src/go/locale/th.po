@@ -21,7 +21,7 @@ msgid "Expert"
 msgstr "ผู้เชี่ยวชาญ"
 
 msgid "Thinks up to twelve seconds a move"
-msgstr ""
+msgstr "คิดไม่เกินสิบสองวินาทีต่อตา"
 
 msgid "A draw"
 msgstr "เสมอ"
@@ -48,7 +48,7 @@ msgid "Area scoring: living stones and the places they surround. The small squar
 msgstr "การให้คะแนนพื้นที่: หินที่มีชีวิตและที่อยู่รอบๆ มัน สีเขียวเล็กๆบนกระดานแสดงว่าใครจะได้รับอะไร หินที่มีสีเขียวของสีอื่นถูกถือว่าตาย"
 
 msgid "The computer passes"
-msgstr "คอมพิวเตอร์ผ่าน เข้าระบบได้"
+msgstr "คอมพิวเตอร์ขอผ่าน"
 
 msgid "The computer gives up."
 msgstr "คอมพิวเตอร์ยอมแพ้."
@@ -69,19 +69,19 @@ msgid "Tap again to play there"
 msgstr "คลิกอีกครั้งเพื่อเล่นที่นั่น"
 
 msgid "Black to play"
-msgstr "ดำเล่น สีดำเล่น"
+msgstr "ตาของดำ"
 
 msgid "White to play"
-msgstr "ขาวไป ขาวเล่น"
+msgstr "ตาของขาว"
 
 msgid "Your turn"
 msgstr "ตาคุณ"
 
 msgid "took %d"
-msgstr "ใช้เวลา %d"
+msgstr "จับได้ %d"
 
 msgid "komi %s"
-msgstr "ขอบคุณ %s มาถึงแล้ว"
+msgstr "โคมิ %s"
 
 msgid "Ko: play somewhere else first"
 msgstr "ไปเล่นที่อื่นก่อนสิ"
@@ -99,10 +99,10 @@ msgid "Board"
 msgstr "กระดาน"
 
 msgid "A quarter of an hour"
-msgstr ""
+msgstr "สิบห้านาที"
 
 msgid "Play against"
-msgstr "เดิมพันกับ ต่อสู้กับ"
+msgstr "คู่แข่ง"
 
 msgid "The computer"
 msgstr "คอมพิวเตอร์"
@@ -111,19 +111,19 @@ msgid "A friend, on this reader"
 msgstr "เพื่อนคนหนึ่งที่อ่านหนังสือเล่มนี้"
 
 msgid "Strength"
-msgstr ""
+msgstr "ฝีมือ"
 
 msgid "You are"
-msgstr "ใช่แล้ว คุณเป็น จริงๆ"
+msgstr "คุณเล่นเป็น"
 
 msgid "Black (begins)"
-msgstr "ดำ (เริ่ม)"
+msgstr "ดำ (เริ่มก่อน)"
 
 msgid "White"
 msgstr "ขาว"
 
 msgid "Handicap"
-msgstr "ฮานดิแคป ความพิการ"
+msgstr "แต้มต่อ"
 
 msgid "Komi"
 msgstr "โคมิ"
@@ -132,10 +132,10 @@ msgid "Points White gets for playing second"
 msgstr "จุดที่ไวท์ได้รับจากการเล่นเป็นตัวที่สอง"
 
 msgid "Pass"
-msgstr "ผ่าน ผ่านแล้ว"
+msgstr "ผ่าน"
 
 msgid "Pass?"
-msgstr "ผ่านหรือยัง?"
+msgstr "ผ่านตานี้หรือไม่"
 
 msgid "When both pass one after the other, the game ends and is counted."
 msgstr "เมื่อทั้งคู่ผ่านไปตามลำดับกัน เกมจบลงและนับคะแนน"
@@ -150,10 +150,10 @@ msgid "Nothing left to gain: pass."
 msgstr "ไม่มีอะไรเหลือให้ได้เลย: ผ่าน"
 
 msgid "Count"
-msgstr "เคาน์ท์ ขอบคุณ"
+msgstr "นับแต้ม"
 
 msgid "Even"
-msgstr ""
+msgstr "เท่ากัน"
 
 msgid "Black leads by %s"
 msgstr "ดำนำ %s"

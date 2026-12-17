@@ -9,37 +9,37 @@ msgid "USB power"
 msgstr "USB电源"
 
 msgid "on battery"
-msgstr "电池上"
+msgstr "使用电池"
 
 msgid "Battery"
 msgstr "电池"
 
-msgid "%d mV · %s%s"
-msgstr "%d mV · %s %s"
+msgid "%d mV · %s"
+msgstr "%d mV · %s "
 
 msgid " · health %d%%"
 msgstr " · 健康 %d %%"
 
 msgid "Power draw"
-msgstr "电源抽取"
+msgstr "功耗"
 
 msgid "%s mW"
 msgstr "%s 毫瓦"
 
 msgid "%+d mA · %s"
-msgstr ""
+msgstr "%+d mA · %s"
 
 msgid "%s left"
 msgstr "剩余 %s"
 
 msgid "time left: learning"
-msgstr "剩下的时间:学习"
+msgstr "剩余时间：计算中"
 
 msgid "%d interrupts/s"
 msgstr "%d 中断/秒"
 
 msgid "Memory free"
-msgstr "内存免费"
+msgstr "可用内存"
 
 msgid "%d MB"
 msgstr "%d MB"
@@ -48,16 +48,16 @@ msgid "of %d MB · this app %d KB"
 msgstr "%d MB · 这款应用程序%d KB"
 
 msgid "Storage free"
-msgstr "存储免费"
+msgstr "可用存储"
 
 msgid "%.1f GB"
-msgstr ""
+msgstr "%.1f GB"
 
 msgid "of %.1f GB"
-msgstr ""
+msgstr "of %.1f GB"
 
 msgid "Running for"
-msgstr "跑去"
+msgstr "已运行"
 
 msgid "Wi-Fi"
 msgstr "无线网络"
@@ -75,7 +75,7 @@ msgid "System Monitor"
 msgstr "系统监视器"
 
 msgid "Busiest tasks"
-msgstr "最忙碌的任务"
+msgstr "最忙的任务"
 
 msgid "Hardware"
 msgstr "硬件"

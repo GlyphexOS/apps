@@ -23,17 +23,17 @@ msgstr "दो खिलाड़ी"
 msgid "You (%s) vs computer · %s"
 msgstr "आप (%s) कंप्यूटर के खिलाफ · %s"
 
-msgid "Thinking…"
-msgstr "सोच रहा है…"
-
-msgid "%s to play"
-msgstr "खेलने के लिए %s"
-
 msgid "Black"
 msgstr "काला"
 
 msgid "White"
 msgstr "सफ़ेद"
+
+msgid "Thinking…"
+msgstr "सोच रहा है…"
+
+msgid "%s to play"
+msgstr "बारी: %s"
 
 msgid "Your move"
 msgstr "आपकी चाल"
@@ -54,7 +54,7 @@ msgid "The computer wins"
 msgstr "कंप्यूटर जीतता है"
 
 msgid "Look"
-msgstr "देखो"
+msgstr "देखें"
 
 msgid "New game"
 msgstr "नया खेल"
@@ -77,7 +77,7 @@ msgid "%s s at most"
 msgstr "अधिकतम %s s"
 
 msgid "Moves considered"
-msgstr "चालों पर विचार किया गया"
+msgstr "विचार की गई चालें"
 
 msgid "Randomness"
 msgstr "यादृच्छिकता"
@@ -113,7 +113,7 @@ msgid "A friend on this reader"
 msgstr "इस पाठक पर एक दोस्त"
 
 msgid "Who starts"
-msgstr "कौन शुरू करता है"
+msgstr "कौन शुरू करेगा"
 
 msgid "You (black)"
 msgstr "आप (काला)"
@@ -137,7 +137,7 @@ msgid "Statistics"
 msgstr "आँकड़े"
 
 msgid "%s won, %s lost at %s"
-msgstr ""
+msgstr "%s जीते, %s हारे, स्तर %s"
 
 msgid "No games yet"
 msgstr "अभी तक कोई खेल नहीं"
