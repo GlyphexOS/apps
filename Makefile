@@ -63,13 +63,16 @@ BIBLE_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/bible/native/*.c
 # Chess: rules and the computer opponent -> src/chess/lib/chesscore.so
 CHESS_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/chess/native/*.c))
 
+# Manga Downloads: converting comics for the reader -> src/mangadl/lib/comicconv.so
+CONV_OBJS := $(patsubst %.c,$(BUILD)/native/%.o,$(wildcard src/mangadl/native/*.c))
+
 # KDE Connect: the protocol + its own mbedTLS (with a TLS server and certificate writing,
 # kdec_mbedtls_config.h) -> src/kdeconnect/lib/kdec.so
 KDEC_CFLAGS  := -Isrc/kdeconnect/native -DMBEDTLS_CONFIG_FILE='<kdec_mbedtls_config.h>'
 KDEC_MBEDTLS := $(patsubst $(G)/%.c,$(BUILD)/native/kdec-mbedtls/%.o,$(wildcard $(G)/third_party/mbedtls/library/*.c))
 KDEC_OBJS    := $(BUILD)/native/kdec/kdec.o $(KDEC_MBEDTLS)
 
-LIBS := src/kdeconnect/lib/kdec.so src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so
+LIBS := src/kdeconnect/lib/kdec.so src/browser/lib/web.so src/matrix/lib/matrix.so src/downloads/lib/dl.so src/bible/lib/biblecore.so src/chess/lib/chesscore.so src/mangadl/lib/comicconv.so
 
 .PHONY: all repo check clean packages
 .DEFAULT_GOAL := all
@@ -124,6 +127,7 @@ $(eval $(call native_lib,src/matrix/lib/matrix.so,$(MX_OBJS)))
 $(eval $(call native_lib,src/downloads/lib/dl.so,$(DL_OBJS)))
 $(eval $(call native_lib,src/bible/lib/biblecore.so,$(BIBLE_OBJS)))
 $(eval $(call native_lib,src/chess/lib/chesscore.so,$(CHESS_OBJS)))
+$(eval $(call native_lib,src/mangadl/lib/comicconv.so,$(CONV_OBJS)))
 $(eval $(call native_lib,src/kdeconnect/lib/kdec.so,$(KDEC_OBJS)))
 
 check: $(LIBS)
