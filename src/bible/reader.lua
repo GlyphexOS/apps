@@ -175,9 +175,9 @@ local HEAD_H, FOOT_H, STATUS_H = 60, 54, 40
 local function tap_zones() return (gx.settings and gx.settings.get("reading.tap_zones")) or "sides" end
 
 -- position of a chapter in the whole Bible (0..1), for the status bar
-local function bible_progress(b, code, ch)
+local function bible_progress(code, ch)
   local before, total, found = 0, 0, false
-  for _, bk in ipairs(b:books()) do
+  for _, bk in ipairs(C.part(C.part_of(code))) do
     if bk.code == code then found = true; before = total + ch - 1 end
     total = total + bk.chapters
   end
@@ -200,8 +200,12 @@ end
 
 function R.open(code, ch, verse, opts)
   opts = opts or {}
-  local b, tid = C.current()
+  local b, tid = C.source(code)
   if not b then ui.toast(tr("Download a Bible first")) return end
+  if not C.have(code) then
+    ui.toast(trf("%s is not in the texts you have: see Library", C.book_name(code)), 3000)
+    return
+  end
   local W, H = ui.SCREEN_W or ui.W, ui.SCREEN_H or ui.H
   local st = { code = code, ch = ch, page = 1, pages = {}, plan = opts.plan, sel = nil }
   local scr = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE, fullscreen = true }
@@ -211,7 +215,7 @@ function R.open(code, ch, verse, opts)
   local text_h = H - HEAD_H - FOOT_H - 24
 
   local function build()
-    b, tid = C.current()
+    b, tid = C.source(st.code)
     M = store.cfg.margins
     local vs = b:chapter(st.code, st.ch)
     if #vs == 0 then
@@ -299,7 +303,7 @@ function R.open(code, ch, verse, opts)
     local lt = left == 0 and tr("Last page in chapter") or left == 1 and tr("1 page left in chapter") or (trf("%s pages left in chapter", left))
     if st.plan then lt = trf("Reading %d of %d today", st.plan.i, #st.plan.list) end
     -- middle: page in the chapter and how far into the Bible
-    local pr = bible_progress(b, st.code, st.ch)
+    local pr = bible_progress(st.code, st.ch)
     local mt = string.format("%d / %d", st.page, #st.pages) .. (pr and string.format("  ·  %d%%", math.floor(pr * 100 + 0.5)) or "")
     -- right: clock and battery
     local clock = gx.time.clock()
@@ -443,8 +447,8 @@ function R.open(code, ch, verse, opts)
       st.plan = nil
       return false
     end
-    local c2, h2 = C.step(st.code, st.ch, 1, b)
-    if not c2 then ui.toast(tr("The end of this Bible")) return false end
+    local c2, h2 = C.step(st.code, st.ch, 1)
+    if not c2 then ui.toast(tr("The last chapter")) return false end
     st.code, st.ch, st.page = c2, h2, 1
     return true
   end
@@ -466,7 +470,7 @@ function R.open(code, ch, verse, opts)
       if st.page > 1 then st.page = st.page - 1
       else
         if st.plan then return end
-        local c2, h2 = C.step(st.code, st.ch, -1, b)
+        local c2, h2 = C.step(st.code, st.ch, -1)
         if not c2 then return end
         st.code, st.ch = c2, h2
         build()
@@ -514,7 +518,7 @@ function R.menu_open(st)
   local ov = { x = 0, y = 0, w = W, h = H, kind = "popover" }
   local ft, fs = ui.font(30, true), ui.font(24)
   local b, tid = st.bible()
-  local nch = C.chapters(st.code, b)
+  local nch = C.chapters(st.code)
   local slider_label
   local views = {}
   local function rebuild() st.redraw(); ui.close_overlay(ov) end
@@ -599,13 +603,13 @@ function R.menu_open(st)
   local prevb = ui.Button{ x = 24, y = H - 112, w = bw, h = 88, label = tr("‹ Previous chapter"), style = "outline" }
   local nextb = ui.Button{ x = 24 + bw + 24, y = H - 112, w = bw, h = 88, label = tr("Next chapter ›"), style = "outline" }
   prevb.on_tap = function()
-    local c2, h2 = C.step(st.code, st.ch, -1, b)
+    local c2, h2 = C.step(st.code, st.ch, -1)
     if not c2 then ui.toast(tr("This is the first chapter")) return end
     ui.close_overlay(ov)
     R.goto_chapter(c2, h2)
   end
   nextb.on_tap = function()
-    local c2, h2 = C.step(st.code, st.ch, 1, b)
+    local c2, h2 = C.step(st.code, st.ch, 1)
     if not c2 then ui.toast(tr("This is the last chapter")) return end
     ui.close_overlay(ov)
     R.goto_chapter(c2, h2)
@@ -651,7 +655,7 @@ function R.verse_menu(st, v, anchor, done, strongs_run)
     end },
     { label = note and tr("Edit note") or tr("Add a note"), fn = function()
       ui.edit_text{ title = trf("Note on %s", C.ref_text(st.code, st.ch, v)), text = note and note.note or "",
-        hint = C.plain(C.current():verses(st.code, st.ch, v) or ""), done_label = tr("Save"),
+        hint = C.plain(C.verses(st.code, st.ch, v) or ""), done_label = tr("Save"),
         on_done = function(t)
           if t:match("^%s*$") then store.remove_mark(ref, "note") else store.set_mark(ref, "note", 1, t) end
           done()
@@ -678,7 +682,9 @@ end
 
 function R.choose_translation(after)
   local opts = {}
-  for _, b in ipairs(store.installed) do opts[#opts + 1] = { id = b.id, label = b.title, sub = b.language .. "  ·  " .. C.short(b.id) } end
+  for _, b in ipairs(store.installed) do
+    if not C.is_pack(b.id) then opts[#opts + 1] = { id = b.id, label = b.title, sub = b.language .. "  ·  " .. C.short(b.id) } end
+  end
   if #opts == 0 then ui.toast(tr("No Bible downloaded yet")) return end
   ui.choose{ title = tr("Translation"), options = opts, selected = store.cfg.translation, on_choose = function(id)
     store.cfg.translation = id

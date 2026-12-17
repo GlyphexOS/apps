@@ -34,24 +34,66 @@ local ABBR = {
   phlm = "PHM", phm = "PHM", philem = "PHM", heb = "HEB", jas = "JAS", jam = "JAS", james = "JAS", ["1pet"] = "1PE",
   ["1pe"] = "1PE", ["2pet"] = "2PE", ["2pe"] = "2PE", ["1john"] = "1JN", ["1jn"] = "1JN", ["2john"] = "2JN", ["2jn"] = "2JN",
   ["3john"] = "3JN", ["3jn"] = "3JN", jude = "JUD", jud = "JUD", rev = "REV", re = "REV", revelation = "REV", apoc = "REV",
+  dc = "DNC", ["d&c"] = "DNC", enoch = "1EN", ["1ne"] = "1NE", ["2ne"] = "2NE", ["3ne"] = "3NE", ["4ne"] = "4NE", hermas = "1HE",
   tob = "TOB", jdt = "JDT", wis = "WIS", sir = "SIR", ecclus = "SIR", bar = "BAR", ["1macc"] = "1MA", ["2macc"] = "2MA",
 }
 
+for _, b in ipairs(C.BOOKS) do b.en = b.name; b.name = tr(b.name) end
 function C.book_name(code) return C.by_code[code] and C.by_code[code].name or code end
+
+-- ---------------------------------------------------------------- sections: what counts as a main book
+
+--[[ Books belong to a section (the letter from the native part). The Old and New
+     Testament are the main books. Every other section, or a single book of it,
+     can be "main" (in its place among them: turning pages runs through it, "the
+     whole Bible" searches it), "own" (a section of its own, the default) or
+     "hide". Kept in settings.txt as canon_<section letter> / canon_<book>. ]]
+C.SECTIONS = {
+  { id = "O", name = tr("Old Testament"), short = tr("OT") },
+  { id = "N", name = tr("New Testament"), short = tr("NT") },
+  { id = "D", name = tr("Apocrypha / Deuterocanon"), short = tr("Apocrypha"),
+    sub = tr("Tobit, Judith, Wisdom, Sirach, Baruch, Maccabees… Part of Catholic and Orthodox Bibles") },
+  { id = "P", name = tr("Other ancient books"), short = tr("Ancient"),
+    sub = tr("Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…") },
+  { id = "E", name = tr("Early Christian writings"), short = tr("Early Christian"),
+    sub = tr("Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…") },
+  { id = "L", name = tr("Latter-day Saint scriptures"), short = tr("Latter-day Saint"),
+    sub = tr("The Book of Mormon, Doctrine and Covenants, Pearl of Great Price") },
+}
+C.section_by_id = {}
+for _, s in ipairs(C.SECTIONS) do C.section_by_id[s.id] = s end
+
+function C.section_place(id) return (id == "O" or id == "N") and "main" or store.cfg["canon_" .. id] or "own" end
+--- "main", "own" or "hide"
+function C.place(code)
+  local b = C.by_code[code]
+  if not b then return "hide" end
+  if b.testament == "O" or b.testament == "N" then return "main" end
+  return store.cfg["canon_" .. code] or C.section_place(b.testament)
+end
+function C.set_section_place(id, place)
+  store.cfg["canon_" .. id] = place
+  for _, b in ipairs(C.BOOKS) do if b.testament == id then store.cfg["canon_" .. b.code] = nil end end
+  store.save_cfg()
+end
+function C.set_place(code, place)
+  local t = C.by_code[code].testament
+  store.cfg["canon_" .. code] = place ~= C.section_place(t) and place or nil
+  store.save_cfg()
+end
 
 --- "John 3:16" / "jn 3 16" / "1 cor 13" / "Ps 23:1-4" -> code, ch, v1, v2
 function C.parse_ref(s)
   s = (s or ""):lower():gsub("^%s+", ""):gsub("%s+$", "")
-  local num, rest = s:match("^([123])%s*(.*)$")
-  local name, tail = (rest or s):match("^([%a%.]+)%s*(.*)$")
+  local num, rest = s:match("^([1234])%s*(.*)$")
+  local name, tail = (rest or s):match("^([%a%.&]+)%s*(.*)$")
   if not name then return nil end
   name = name:gsub("%.", "")
   local key = (num or "") .. name
   local code = ABBR[key]
   if not code then
     for _, b in ipairs(C.BOOKS) do
-      local bn = b.name:lower():gsub("%s", "")
-      if bn:sub(1, #key) == key then code = b.code break end
+      if b.en:lower():gsub("%s", ""):sub(1, #key) == key or b.name:lower():gsub("%s", ""):sub(1, #key) == key then code = b.code break end
     end
   end
   if not code then return nil end
@@ -91,12 +133,16 @@ function C.bible(id)
   end
   return open[id] or nil
 end
-function C.forget(id) open[id] = nil; bc.close(id) end
+function C.forget(id) open[id] = nil; bc.close(id); C.books_changed() end
 
 function C.current()
   local id = store.cfg.translation
-  if (not id or id == "" or not store.find_installed(id)) and store.installed[1] then
-    id = store.installed[1].id
+  if not id or id == "" or not store.find_installed(id) then
+    -- the first translation; a pack (the Book of Mormon, ...) only when there is nothing else
+    local first = store.installed[1]
+    for _, ins in ipairs(store.installed) do if not C.is_pack(ins.id) then first = ins break end end
+    if not first then return nil end
+    id = first.id
     store.cfg.translation = id
     store.save_cfg()
   end
@@ -109,21 +155,112 @@ function C.short(id)
   local known = { ["eng-kjv2006"] = "KJV+", ["eng-kjv"] = "KJV", engwebp = "WEB", ["eng-web"] = "WEB", ["eng-asv"] = "ASV",
                   engbsb = "BSB", engBBE = "BBE", engDBY = "Darby", engDRA = "DRA", enggnv = "Geneva", engylt = "YLT",
                   ["eng-rv"] = "RV", engjps = "JPS", deu1912 = "Luther", grcbyz = "Byz", hbo = "WLC" }
+  if C.PACKS[id] then
+    return ({ D = tr("Apocrypha"), P = tr("Ancient"), E = tr("Early Christian") })[C.PACKS[id].section] or tr(C.PACKS[id].title)
+  end
   return known[id] or (t:match("^(%u%u%u?%u?)") or id)
 end
 
---- chapters of a book in the current translation (or nil)
-function C.chapters(code, b)
-  b = b or C.current()
-  if not b then return 0 end
-  for _, bk in ipairs(b:books()) do if bk.code == code then return bk.chapters end end
-  return 0
+-- ---------------------------------------------------------------- which text a book is read from
+
+--[[ The packs (the "more scriptures": x-…) are texts like the translations, with
+     the books the Bible being read does not have. A book comes from that Bible
+     when it has it, else from the first installed pack, then the first other
+     translation, that has it. ]]
+C.PACKS = {}
+do
+  for line in (gx.package.read("scriptures.tsv") or ""):gmatch("[^\n]+") do
+    if not line:match("^#") then
+      local f = store.split(line)
+      local p = { id = f[1], title = f[2], section = f[3], size = tonumber(f[4]) or 0, from = f[6], books = {}, chapters = {} }
+      for code, n in (f[5] or ""):gmatch("(%w+):(%d+)") do p.books[#p.books + 1] = code; p.chapters[code] = tonumber(n) end
+      C.PACKS[#C.PACKS + 1] = p
+      C.PACKS[p.id] = p
+    end
+  end
+end
+function C.is_pack(id) return C.PACKS[id or ""] ~= nil end
+
+local all_books, all_for          -- every book there is to read, with its text; made again when something changes
+function C.books_changed() all_books = nil end
+function C.all_books()
+  local b, tid = C.current()
+  if all_books and all_for == tid then return all_books end
+  local list, by = {}, {}
+  if b then
+    for _, bk in ipairs(b:books()) do
+      local x = { code = bk.code, name = C.book_name(bk.code), testament = bk.testament, chapters = bk.chapters, src = tid }
+      list[#list + 1] = x
+      by[bk.code] = x
+    end
+  end
+  for _, ins in ipairs(store.installed) do
+    local p = C.PACKS[ins.id]
+    for _, code in ipairs(p and p.books or {}) do
+      if not by[code] and C.by_code[code] then
+        local x = { code = code, name = C.book_name(code), testament = C.by_code[code].testament, chapters = p.chapters[code], src = p.id }
+        list[#list + 1] = x
+        by[code] = x
+      end
+    end
+  end
+  table.sort(list, function(a, c) return C.by_code[a.code].index < C.by_code[c.code].index end)
+  all_books, all_for = { list = list, by = by }, tid
+  return all_books
+end
+function C.have(code) return C.all_books().by[code] ~= nil end
+
+--- the books of a part: "main", or a section letter (its books that have a section of their own)
+function C.part(id)
+  local out = {}
+  for _, bk in ipairs(C.all_books().list) do
+    local place = C.place(bk.code)
+    if id == "main" then if place == "main" then out[#out + 1] = bk end
+    elseif bk.testament == id and place == "own" then out[#out + 1] = bk end
+  end
+  return out
+end
+--- the parts there are: { {id, name, books}, ... }
+function C.parts()
+  local out = { { id = "main", name = tr("The Bible"), short = tr("Bible"), books = C.part("main") } }
+  if #out[1].books == 0 then out = {} end
+  for _, s in ipairs(C.SECTIONS) do
+    if s.id ~= "O" and s.id ~= "N" then
+      local l = C.part(s.id)
+      if #l > 0 then out[#out + 1] = { id = s.id, name = s.name, short = s.short, books = l } end
+    end
+  end
+  return out
+end
+function C.part_of(code)
+  if C.place(code) == "main" then return "main" end
+  return C.by_code[code] and C.by_code[code].testament or "main"
 end
 
---- the next / previous chapter, across books
-function C.step(code, ch, d, b)
-  b = b or C.current()
-  local books = b:books()
+--- the text to read a book from: the bible object and its id
+function C.source(code)
+  local b, tid = C.current()
+  local bk = C.all_books().by[code]
+  if bk and bk.src ~= tid then
+    local p = C.bible(bk.src)
+    if p then return p, bk.src end
+  end
+  return b, tid
+end
+function C.verses(code, ch, v1, v2)
+  local b = C.source(code)
+  return b and b:verses(code, ch, v1, v2)
+end
+
+--- chapters of a book (0: there is no text of it)
+function C.chapters(code)
+  local bk = C.all_books().by[code]
+  return bk and bk.chapters or 0
+end
+
+--- the next / previous chapter, across the books of the same part
+function C.step(code, ch, d)
+  local books = C.part(C.part_of(code))
   for i, bk in ipairs(books) do
     if bk.code == code then
       if d > 0 then
@@ -138,10 +275,40 @@ function C.step(code, ch, d, b)
   end
 end
 
+--- search the texts: books = a set of codes (nil: the main books). -> results, total, hits per book
+function C.search(query, opts, books)
+  local by_src, order = {}, {}
+  for _, bk in ipairs(C.all_books().list) do
+    if (books and books[bk.code]) or (not books and C.place(bk.code) == "main") then
+      if not by_src[bk.src] then by_src[bk.src] = {}; order[#order + 1] = bk.src end
+      by_src[bk.src][bk.code] = true
+    end
+  end
+  local results, total, per = {}, 0, {}
+  for _, src in ipairs(order) do
+    local b = C.bible(src)
+    if b then
+      local r, n, p = b:search(query, { mode = opts.mode, whole = opts.whole, books = by_src[src], max = opts.max or 800 })
+      for _, x in ipairs(r) do results[#results + 1] = x end
+      total = total + n
+      for k, v in pairs(p) do per[k] = (per[k] or 0) + v end
+    end
+  end
+  if #order > 1 then
+    table.sort(results, function(a, c)
+      local ia, ic = C.by_code[a.book].index, C.by_code[c.book].index
+      if ia ~= ic then return ia < ic end
+      if a.ch ~= c.ch then return a.ch < c.ch end
+      return a.v < c.v
+    end)
+  end
+  return results, total, per
+end
+
 -- ---------------------------------------------------------------- reading plans
 
 local PROTESTANT = {}
-for _, b in ipairs(C.BOOKS) do if b.testament ~= "D" then PROTESTANT[#PROTESTANT + 1] = b.code end end
+for _, b in ipairs(C.BOOKS) do if b.testament == "O" or b.testament == "N" then PROTESTANT[#PROTESTANT + 1] = b.code end end
 -- chapter counts of the 66 books (the plans are the same whatever the translation)
 local COUNTS = { GEN = 50, EXO = 40, LEV = 27, NUM = 36, DEU = 34, JOS = 24, JDG = 21, RUT = 4, ["1SA"] = 31, ["2SA"] = 24,
   ["1KI"] = 22, ["2KI"] = 25, ["1CH"] = 29, ["2CH"] = 36, EZR = 10, NEH = 13, EST = 10, JOB = 42, PSA = 150, PRO = 31, ECC = 12,

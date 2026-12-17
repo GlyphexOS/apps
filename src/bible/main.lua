@@ -121,7 +121,6 @@ local function sort_marks(list)
 end
 
 local function marks_screen(kind)
-  local b = C.current()
   local scr
   local by_time = false
   local function items()
@@ -131,7 +130,7 @@ local function marks_screen(kind)
     local out = {}
     for _, m in ipairs(list) do
       local code, ch, v = C.split_key(m.ref)
-      local t = b and v and b:verses(code, ch, v)
+      local t = v and C.verses(code, ch, v)
       out[#out + 1] = { title = C.ref_text(code, ch, v), sub = kind == "note" and m.note or (t and C.plain(t) or ""), m = m }
     end
     return out
@@ -145,15 +144,15 @@ local function marks_screen(kind)
         for _, it in ipairs(items()) do
           lines[#lines + 1] = it.title
           local code, ch, v = C.split_key(it.m.ref)
-          local t = b and v and b:verses(code, ch, v)
+          local t = v and C.verses(code, ch, v)
           if t then lines[#lines + 1] = "  " .. C.plain(t) end
           lines[#lines + 1] = "  > " .. it.m.note:gsub("\n", "\n  > ")
           lines[#lines + 1] = ""
         end
-        gx.fs.mkdir("/home/reader/Documents")
-        local path = "/home/reader/Documents/Bible notes.txt"
-        gx.fs.write(path, table.concat(lines, "\n"))
-        ui.toast("Saved in Documents/Bible notes.txt", 3000)
+        local dir = gx.paths.home .. "/Documents"
+        gx.fs.mkdir(dir)
+        gx.fs.write(dir .. "/Bible notes.txt", table.concat(lines, "\n"))
+        ui.toast(tr("Saved in Documents/Bible notes.txt"), 3000)
       end } or nil },
     draw_item = function(it, x, y, w, h)
       S.fill(x, y, w, h, ui.WHITE)
@@ -181,6 +180,8 @@ local function settings_screen()
     local c = store.cfg
     return {
       { title = tr("Text"), sub = tr("Size, spacing, font, layout, italics, parallel"), fn = function() R.text_settings() end },
+      { title = tr("Main books and other scriptures"), sub = tr("Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"),
+        fn = function() Lib.canon_screen() end },
       { title = tr("Cross references to show"), right = (c.xref_min or 5) <= 0 and tr("All") or (trf("≥ %s votes", c.xref_min)), fn = function()
         ui.choose{ title = tr("Cross references"), options = { { id = -100, label = tr("All of them") }, { id = 1, label = tr("With a vote or more") },
           { id = 5, label = tr("With 5 votes or more") }, { id = 20, label = tr("Only the strongest (20+)") } }, selected = c.xref_min,
@@ -192,7 +193,7 @@ local function settings_screen()
         ui.toast(tr("Cleared"))
       end },
       { title = tr("About"), sub = tr("Sources and licences"), fn = function()
-        ui.dialog{ title = tr("Bible"), text = tr("Bible texts: public domain, from eBible.org.\n\nStrong's dictionaries: Open Scriptures (CC BY-SA), from James Strong's 1890/1894 dictionaries.\n\nCross references: openbible.info (CC BY), drawing mostly on the Treasury of Scripture Knowledge.\n\nThe British Crown holds rights in the King James Version in the United Kingdom."), buttons = { { label = tr("OK") } } }
+        ui.dialog{ title = tr("Bible"), text = tr("Bible texts: public domain, from eBible.org.\n\nMore scriptures: old public-domain translations collected by the Scrollmapper project and the bcbooks scriptures-json project.\n\nStrong's dictionaries: Open Scriptures (CC BY-SA), from James Strong's 1890/1894 dictionaries.\n\nCross references: openbible.info (CC BY), drawing mostly on the Treasury of Scripture Knowledge.\n\nThe British Crown holds rights in the King James Version in the United Kingdom."), buttons = { { label = tr("OK") } } }
       end },
     }
   end
@@ -224,17 +225,19 @@ function Home:draw_self()
   -- continue reading
   local code, ch = store.cfg.last:match("^(%S+) (%d+)")
   code, ch = code or "JHN", tonumber(ch) or 1
+  if not C.have(code) then code, ch = C.all_books().list[1].code, 1 end
+  local _, rtid = C.source(code)
   S.rrect(M, y, W - 2 * M, 150, 24, ui.BLACK)
   S.text(M + 30, y + 22, tr("CONTINUE READING"), fl, ui.LIGHT)
   S.text_ellipsis(M + 30, y + 54, C.book_name(code) .. " " .. ch, fb, W - 2 * M - 220, ui.WHITE)
-  local t = C.short(tid)
+  local t = C.short(rtid)
   S.text(W - M - 30 - f:width(t), y + 60, t, f, ui.LIGHT)
   local page = store.cfg.last_page
   self.zones[#self.zones + 1] = { y = y, h = 150, fn = function() R.open(code, ch, nil, { page = page }) end }
   y = y + 174
   -- verse of the day
   local vc, vch, vv = C.votd()
-  local vt = b:verses(vc, vch, vv)
+  local vt = C.verses(vc, vch, vv)
   if vt then
     S.rrect(M, y, W - 2 * M, 250, 24, ui.LIGHT)
     S.text(M + 30, y + 20, tr("VERSE OF THE DAY"), fl, ui.DARK)

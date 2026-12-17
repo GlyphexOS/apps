@@ -42,7 +42,7 @@
 
 /* ------------------------------------------------------------ books */
 
-struct book { const char *code, *osis, *name; char t; };        /* t: O, N, D */
+struct book { const char *code, *osis, *name; char t; };        /* t: O, N, D, P, E, L (see C.SECTIONS in core.lua) */
 static const struct book BOOKS[] = {
     { "GEN", "Gen", "Genesis", 'O' }, { "EXO", "Exod", "Exodus", 'O' }, { "LEV", "Lev", "Leviticus", 'O' },
     { "NUM", "Num", "Numbers", 'O' }, { "DEU", "Deut", "Deuteronomy", 'O' }, { "JOS", "Josh", "Joshua", 'O' },
@@ -64,6 +64,20 @@ static const struct book BOOKS[] = {
     { "2MA", "2Macc", "2 Maccabees", 'D' }, { "3MA", "3Macc", "3 Maccabees", 'D' }, { "4MA", "4Macc", "4 Maccabees", 'D' },
     { "1ES", "1Esd", "1 Esdras", 'D' }, { "2ES", "2Esd", "2 Esdras", 'D' }, { "MAN", "PrMan", "Prayer of Manasseh", 'D' },
     { "PS2", "AddPs", "Psalm 151", 'D' }, { "DAG", "DanGr", "Daniel (Greek)", 'D' }, { "ODA", "Odes", "Odes", 'D' },
+    /* ancient books around the Old Testament */
+    { "1EN", "1EN.", "1 Enoch", 'P' }, { "2EN", "2EN.", "2 Enoch", 'P' }, { "JUB", "JUB.", "Jubilees", 'P' },
+    { "JSR", "JSR.", "Jasher", 'P' }, { "1AD", "1AD.", "1 Adam and Eve", 'P' }, { "2AD", "2AD.", "2 Adam and Eve", 'P' },
+    { "TAB", "TAB.", "Testament of Abraham", 'P' }, { "JNA", "JNA.", "Joseph and Asenath", 'P' },
+    { "TRE", "TRE.", "Testament of Reuben", 'P' }, { "TSI", "TSI.", "Testament of Simeon", 'P' },
+    { "TLE", "TLE.", "Testament of Levi", 'P' }, { "TJU", "TJU.", "Testament of Judah", 'P' },
+    { "TIS", "TIS.", "Testament of Issachar", 'P' }, { "TZE", "TZE.", "Testament of Zebulun", 'P' },
+    { "TDA", "TDA.", "Testament of Dan", 'P' }, { "TNA", "TNA.", "Testament of Naphtali", 'P' },
+    { "TGA", "TGA.", "Testament of Gad", 'P' }, { "TAS", "TAS.", "Testament of Asher", 'P' },
+    { "TJO", "TJO.", "Testament of Joseph", 'P' }, { "TBE", "TBE.", "Testament of Benjamin", 'P' },
+    { "ASM", "ASM.", "Testament of Moses", 'P' }, { "TJB", "TJB.", "Testament of Job", 'P' },
+    { "TSO", "TSO.", "Testament of Solomon", 'P' }, { "PSO", "PSO.", "Psalms of Solomon", 'P' },
+    { "ODS", "ODS.", "Odes of Solomon", 'P' }, { "2BA", "2BA.", "2 Baruch", 'P' }, { "3BA", "3BA.", "3 Baruch", 'P' },
+    { "ASI", "ASI.", "Ascension of Isaiah", 'P' }, { "AHI", "AHI.", "Wisdom of Ahikar", 'P' },
     { "MAT", "Matt", "Matthew", 'N' }, { "MRK", "Mark", "Mark", 'N' }, { "LUK", "Luke", "Luke", 'N' },
     { "JHN", "John", "John", 'N' }, { "ACT", "Acts", "Acts", 'N' }, { "ROM", "Rom", "Romans", 'N' },
     { "1CO", "1Cor", "1 Corinthians", 'N' }, { "2CO", "2Cor", "2 Corinthians", 'N' }, { "GAL", "Gal", "Galatians", 'N' },
@@ -74,6 +88,18 @@ static const struct book BOOKS[] = {
     { "1PE", "1Pet", "1 Peter", 'N' }, { "2PE", "2Pet", "2 Peter", 'N' }, { "1JN", "1John", "1 John", 'N' },
     { "2JN", "2John", "2 John", 'N' }, { "3JN", "3John", "3 John", 'N' }, { "JUD", "Jude", "Jude", 'N' },
     { "REV", "Rev", "Revelation", 'N' },
+    /* early Christian writings, then the Latter-day Saints' scriptures */
+    { "BRN", "BRN.", "Barnabas", 'E' }, { "1HE", "1HE.", "1 Hermas", 'E' }, { "2HE", "2HE.", "2 Hermas", 'E' },
+    { "3HE", "3HE.", "3 Hermas", 'E' }, { "NIC", "NIC.", "Gospel of Nicodemus", 'E' },
+    { "APE", "APE.", "Apocalypse of Peter", 'E' }, { "REC", "REC.", "History of the Rechabites", 'E' },
+    { "1NE", "1NE.", "1 Nephi", 'L' }, { "2NE", "2NE.", "2 Nephi", 'L' }, { "JCB", "JCB.", "Jacob", 'L' },
+    { "ENS", "ENS.", "Enos", 'L' }, { "JRM", "JRM.", "Jarom", 'L' }, { "OMN", "OMN.", "Omni", 'L' },
+    { "WOM", "WOM.", "Words of Mormon", 'L' }, { "MSH", "MSH.", "Mosiah", 'L' }, { "ALM", "ALM.", "Alma", 'L' },
+    { "HEL", "HEL.", "Helaman", 'L' }, { "3NE", "3NE.", "3 Nephi", 'L' }, { "4NE", "4NE.", "4 Nephi", 'L' },
+    { "MRM", "MRM.", "Mormon", 'L' }, { "ETH", "ETH.", "Ether", 'L' }, { "MRN", "MRN.", "Moroni", 'L' },
+    { "DNC", "DNC.", "Doctrine and Covenants", 'L' }, { "MOS", "MOS.", "Moses", 'L' }, { "ABR", "ABR.", "Abraham", 'L' },
+    { "JSM", "JSM.", "Joseph Smith–Matthew", 'L' }, { "JSH", "JSH.", "Joseph Smith–History", 'L' },
+    { "AOF", "AOF.", "Articles of Faith", 'L' },
 };
 #define NBOOKS ((int)(sizeof(BOOKS) / sizeof(BOOKS[0])))
 
@@ -81,7 +107,7 @@ static const struct book BOOKS[] = {
 static const char *const ALIAS[][2] = {
     { "SOL", "SNG" }, { "EZE", "EZK" }, { "JOE", "JOL" }, { "NAH", "NAM" }, { "MAR", "MRK" }, { "JOH", "JHN" },
     { "PHI", "PHP" }, { "JAM", "JAS" }, { "1JO", "1JN" }, { "2JO", "2JN" }, { "3JO", "3JN" }, { "PRA", "S3Y" },
-    { "PRM", "MAN" }, { "4ES", "2ES" }, { "EPJ", "LJE" }, { "ODE", "ODA" }, { "PSS", "PS2" }, { "ESTG", "ESG" },
+    { "PRM", "MAN" }, { "4ES", "2ES" }, { "EPJ", "LJE" }, { "ODE", "ODA" }, { "PSS", "PS2" }, { "PSX", "PS2" }, { "ESTG", "ESG" },
     { "SIRP", "SIR" }, { "DNG", "DAG" }, { "JUDI", "JDT" },
 };
 

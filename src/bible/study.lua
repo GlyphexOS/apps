@@ -21,7 +21,10 @@ function Study.navigator(go)
   local b = C.current()
   if not b then return end
   go = go or function(code, ch) R.open(code, ch) end
-  local books = b:books()
+  local parts = C.parts()
+  local last_code = store.cfg.last:match("^(%S+)") or ""
+  local cur = 1
+  for i, p in ipairs(parts) do if p.id == C.part_of(last_code) then cur = i end end
   local function chapters(bk)
     local items = {}
     for c = 1, bk.chapters do items[#items + 1] = { title = tostring(c), c = c } end
@@ -39,12 +42,12 @@ function Study.navigator(go)
     end
     scr:redraw("full")
   end
-  local items = {}
-  local last_t
-  for _, bk in ipairs(books) do
-    items[#items + 1] = { title = bk.name, bk = bk, t = bk.testament }
+  local function books_items()
+    local items = {}
+    for _, bk in ipairs(parts[cur] and parts[cur].books or {}) do items[#items + 1] = { title = bk.name, bk = bk, t = bk.testament } end
+    return items
   end
-  local scr = ui.list_screen{ title = tr("Books"), items = items, item_h = 96,
+  local scr = ui.list_screen{ title = tr("Books"), items = books_items(), item_h = 96, empty = tr("No books here."),
     actions = { { label = tr("Go to…"), fn = function()
       ui.ask_text{ title = tr("Go to"), placeholder = tr("John 3:16, Ps 23, 1 Cor 13…"), done_label = tr("Go"), allow_empty = false,
         on_done = function(t)
@@ -56,14 +59,46 @@ function Study.navigator(go)
     end } },
     draw_item = function(it, x, y, w, h)
       S.fill(x, y, w, h, ui.WHITE)
-      local f = ui.font(28, it.bk.code == store.cfg.last:match("^(%S+)"))
+      local f = ui.font(28, it.bk.code == last_code)
       S.text_ellipsis(x + 24, y + (h - f:height()) // 2, it.title, f, w - 70)
-      local tag = it.t == "O" and "OT" or it.t == "N" and "NT" or "DC"
+      local tag = it.t == "O" and tr("OT") or it.t == "N" and tr("NT") or parts[cur].id == "main" and C.section_by_id[it.t].short or ""
       local ft = ui.font(18)
       S.text(x + w - 20 - ft:width(tag), y + (h - ft:height()) // 2, tag, ft, ui.GRAY)
       S.fill(x + 20, y + h - 1, w - 40, 1, ui.LIGHT)
     end }
   scr.pager.cols = 2
+  if #parts > 1 then
+    -- the parts: the Bible, and the sections that stand on their own
+    local Tabs = ui.class(ui.View)
+    function Tabs:draw_self()
+      S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
+      local f = ui.font(24, true)
+      local total = 0
+      for _, p in ipairs(parts) do total = total + f:width(p.short) end
+      local pad = math.min(28, math.max(8, (W - 2 * M - total - (#parts - 1) * 12) // (2 * #parts)))
+      local x = M
+      for i, p in ipairs(parts) do
+        local w = f:width(p.short) + 2 * pad
+        p.x, p.w = x, w
+        if i == cur then S.rrect(x, self.y + 14, w, 60, 30, ui.BLACK) else S.rrect_outline(x, self.y + 14, w, 60, 30, 2, ui.BLACK) end
+        S.text(x + pad, self.y + 14 + (60 - f:height()) // 2, p.short, f, i == cur and ui.WHITE or ui.BLACK)
+        x = x + w + 12
+      end
+    end
+    function Tabs:on_tap(x)
+      for i, p in ipairs(parts) do
+        if x >= p.x and x < p.x + p.w and i ~= cur then
+          cur = i
+          scr:set_items(books_items())
+          scr.pager.page = 1
+          scr:redraw("text")
+          return
+        end
+      end
+    end
+    scr.pager.y, scr.pager.h = 112 + 88, H - 112 - 88
+    scr:add(Tabs{ x = 0, y = 112, w = W, h = 88 })
+  end
   scr.pager.on_item = function(_, it)
     if it.bk.chapters == 1 then ui.pop_screen(); go(it.bk.code, 1) else chapters(it.bk) end
   end
@@ -73,7 +108,8 @@ end
 -- ---------------------------------------------------------------- search
 
 local SCOPES = {
-  { id = "all", label = tr("Whole Bible") },
+  { id = "all", label = tr("The main books") },
+  { id = "every", label = tr("Every book you have") },
   { id = "ot", label = tr("Old Testament") },
   { id = "nt", label = tr("New Testament") },
   { id = "gospels", label = tr("Gospels"), books = { "MAT", "MRK", "LUK", "JHN" } },
@@ -86,6 +122,8 @@ local SCOPES = {
 local function scope_books(id)
   if id == "all" then return nil end
   local set = {}
+  if id == "every" then for _, bk in ipairs(C.all_books().list) do if C.place(bk.code) ~= "hide" then set[bk.code] = true end end return set end
+  if id:match("^part:") then for _, bk in ipairs(C.part(id:sub(6))) do set[bk.code] = true end return set end
   for _, s in ipairs(SCOPES) do
     if s.id == id and s.books then for _, c in ipairs(s.books) do set[c] = true end return set end
   end
@@ -104,7 +142,7 @@ local function show_results(query, opts, results, total, per)
     total == 1 and "" or "s", C.short(tid)) })
   -- distribution of hits
   local books = {}
-  for _, bk in ipairs(b:books()) do if per[bk.code] then books[#books + 1] = { code = bk.code, n = per[bk.code], t = bk.testament } end end
+  for _, bk in ipairs(C.all_books().list) do if per[bk.code] then books[#books + 1] = { code = bk.code, n = per[bk.code], t = bk.testament } end end
   local Dist = ui.class(ui.View)
   function Dist:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
@@ -201,7 +239,7 @@ function Study.search(query, books)
     self.rows = {}
     chips(tr("Find"), { { "all", tr("All the words") }, { "phrase", tr("The phrase") }, { "any", tr("Any word") } }, opts.mode, 1)
     chips(tr("Match"), { { true, tr("Whole words") }, { false, tr("Parts of words") } }, opts.whole, 2)
-    local sc = { { "all", tr("All") }, { "ot", "OT" }, { "nt", "NT" }, { "more", opts.scope ~= "all" and opts.scope ~= "ot" and opts.scope ~= "nt" and
+    local sc = { { "all", tr("All") }, { "ot", tr("OT") }, { "nt", tr("NT") }, { "more", opts.scope ~= "all" and opts.scope ~= "ot" and opts.scope ~= "nt" and
       (opts.scope == "custom" and tr("This book") or tr("Other…")) or tr("Other…") } }
     chips(tr("In"), sc, (opts.scope == "all" or opts.scope == "ot" or opts.scope == "nt") and opts.scope or "more", 3)
     -- history of searches
@@ -221,8 +259,9 @@ function Study.search(query, books)
             elseif ri == 2 then opts.whole = c.id
             elseif c.id == "more" then
               local o = {}
-              for _, s in ipairs(SCOPES) do if s.books then o[#o + 1] = { id = s.id, label = s.label } end end
-              for _, bk in ipairs(b:books()) do o[#o + 1] = { id = "book:" .. bk.code, label = bk.name } end
+              for _, s in ipairs(SCOPES) do if s.books or s.id == "every" then o[#o + 1] = { id = s.id, label = s.label } end end
+              for _, p in ipairs(C.parts()) do if p.id ~= "main" then o[#o + 1] = { id = "part:" .. p.id, label = p.name } end end
+              for _, bk in ipairs(C.all_books().list) do o[#o + 1] = { id = "book:" .. bk.code, label = bk.name } end
               ui.choose{ title = tr("Search in"), options = o, selected = opts.scope, on_choose = function(id)
                 if id:match("^book:") then custom = { [id:sub(6)] = true }; opts.scope = "custom"
                 else opts.scope = id end
@@ -242,7 +281,7 @@ function Study.search(query, books)
   function Study.run_search()
     if edit_text == "" then return end
     local set = opts.scope == "custom" and custom or scope_books(opts.scope)
-    local results, total, per = b:search(edit_text, { mode = opts.mode, whole = opts.whole, books = set, max = 800 })
+    local results, total, per = C.search(edit_text, opts, set)
     if total == 0 then ui.toast(tr("Nothing found"), 2500) return end
     show_results(edit_text, opts, results, total, per)
   end
@@ -271,8 +310,7 @@ function Study.compare(code, ch, v)
       S.fill(x + M, y + h - 1, w - 2 * M, 1, ui.LIGHT)
     end }
   scr.pager.on_item = function(_, it)
-    store.cfg.translation = it.id
-    store.save_cfg()
+    if not C.is_pack(it.id) then store.cfg.translation = it.id; store.save_cfg() end
     ui.pop_screen()
     R.open(code, ch, v)
   end
@@ -284,7 +322,7 @@ local function xref_items(list, b)
   local items = {}
   for _, x in ipairs(list) do
     local v2 = (x.book2 == x.book and x.ch2 == x.ch) and x.v2 or x.v
-    local t = b and b:verses(x.book, x.ch, x.v, v2)
+    local t = C.verses(x.book, x.ch, x.v, v2)
     items[#items + 1] = { title = C.ref_text(x.book, x.ch, x.v, v2), sub = t and C.plain(t) or "", votes = x.votes, x = x }
   end
   return items
@@ -315,7 +353,7 @@ function Study.xrefs(code, ch, v)
 end
 
 function Study.chapter_xrefs(code, ch)
-  local b = C.current()
+  local b = C.source(code)
   local vs = b:chapter(code, ch)
   local items = {}
   local any = false
@@ -439,12 +477,12 @@ end
 -- ---------------------------------------------------------------- words of a chapter
 
 function Study.words(code, ch)
-  local b = C.current()
+  local b = C.source(code)
   local list = b:words(code, ch)
   local items = {}
   for _, w in ipairs(list) do
     items[#items + 1] = { title = w.word, right = w.n .. "×", fn = function()
-      local results, total, per = b:search(w.word, { whole = true, max = 800 })
+      local results, total, per = C.search(w.word, { whole = true })
       show_results(w.word, {}, results, total, per)
     end }
   end

@@ -1,0 +1,8 @@
+# id	title	section	bytes	books	from   (tools/mkscriptures.py)
+x-apocrypha-kjv	Apocrypha (King James Version)	D	262744	TOB:14 JDT:16 ESG:16 WIS:19 SIR:51 BAR:6 S3Y:1 SUS:1 BEL:1 1MA:16 2MA:15 1ES:9 MAN:1 2ES:16	eBible.org
+x-apocrypha-web	Apocrypha (World English Bible)	D	326635	TOB:14 JDT:16 ESG:10 WIS:19 SIR:51 BAR:6 1MA:16 2MA:15 1ES:9 MAN:1 PS2:1 3MA:7 2ES:16 4MA:18 DAG:14	eBible.org
+x-ancient	Enoch, Jubilees, Jasher and other ancient books	P	691070	1EN:108 2EN:68 JUB:50 JSR:91 1AD:79 2AD:22 TAB:20 JNA:29 TRE:2 TSI:3 TLE:5 TJU:4 TIS:2 TZE:2 TDA:2 TNA:2 TGA:2 TAS:1 TJO:2 TBE:2 ASM:12 TJB:12 TSO:1 PSO:18 ODS:42 2BA:87 3BA:17 ASI:11 AHI:7	Scrollmapper's extrabiblical texts (Charles, Platt, Conybeare and others)
+x-early	Early Christian writings	E	117932	BRN:21 1HE:4 2HE:12 3HE:9 NIC:23 APE:17 REC:22	Scrollmapper's extrabiblical texts (Wake, James and others)
+x-mormon	Book of Mormon	L	404186	1NE:22 2NE:33 JCB:7 ENS:1 JRM:1 OMN:1 WOM:1 MSH:29 ALM:63 HEL:16 3NE:30 4NE:1 MRM:9 ETH:15 MRN:10	the bcbooks scriptures-json project
+x-doctrine	Doctrine and Covenants	L	184705	DNC:138	the bcbooks scriptures-json project
+x-pearl	Pearl of Great Price	L	44590	MOS:8 ABR:5 JSM:1 JSH:1 AOF:1	the bcbooks scriptures-json project

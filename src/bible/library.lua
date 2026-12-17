@@ -111,7 +111,7 @@ end
 
 function L.install(e, done)
   local zip = DATA .. "/tmp/" .. e.id .. ".zip"
-  local url = EBIBLE .. e.id .. (e.format == "usfm" and "_usfm.zip" or "_vpl.zip")
+  local url = e.url or EBIBLE .. e.id .. (e.format == "usfm" and "_usfm.zip" or "_vpl.zip")
   fetch(url, zip, e.title .. " (" .. e.language .. ")", function(path, finish)
     local out = DATA .. "/bibles/" .. e.id .. ".txt"
     return import_async(e.format == "usfm" and "usfm" or "vpl", path, out, function(n, err)
@@ -123,7 +123,8 @@ function L.install(e, done)
     local st = gx.fs.stat(out)
     b.size = st and st.size or 0
     store.save_installed()
-    if store.cfg.translation == "" or not store.find_installed(store.cfg.translation) then store.cfg.translation = e.id; store.save_cfg() end
+    C.books_changed()
+    if not C.is_pack(e.id) and (store.cfg.translation == "" or C.is_pack(store.cfg.translation) or not store.find_installed(store.cfg.translation)) then store.cfg.translation = e.id; store.save_cfg() end
       ui.toast(trf("%s: %s verses", e.title, n), 2500)
       finish(true)
       if done then done() end
@@ -136,8 +137,9 @@ function L.remove(id)
   gx.fs.remove(DATA .. "/bibles/" .. id .. ".txt")
   local _, i = store.find_installed(id)
   if i then table.remove(store.installed, i) end
+  C.books_changed()
   store.save_installed()
-  if store.cfg.translation == id then store.cfg.translation = store.installed[1] and store.installed[1].id or ""; store.save_cfg() end
+  if store.cfg.translation == id then store.cfg.translation = ""; C.current(); store.save_cfg() end
   if store.cfg.parallel == id then store.cfg.parallel = ""; store.cfg.parallel_on = false; store.save_cfg() end
 end
 
@@ -145,7 +147,7 @@ end
 
 function L.browse(done)
   local cat = L.catalog()
-  local lang = tr("English")
+  local lang = "English"
   local scr
   local function items()
     local out = {}
@@ -205,7 +207,7 @@ function L.refresh_catalog(after)
       if not header then header = {} for k, n in ipairs(f) do header[n] = k end
       else
         local function g(n) return f[header[n] or 0] or "" end
-        if g(tr("Copyright")):lower():match("^public domain") and g("downloadable") == "True" then
+        if g("Copyright"):lower():match("^public domain") and g("downloadable") == "True" then
           out[#out + 1] = table.concat({ g("translationId"), g("languageNameInEnglish"), (g("shortTitle") ~= "" and g("shortTitle") or g("title")),
             g("OTbooks"), g("NTbooks"), g("DCbooks"), g("translationId") == "eng-kjv2006" and "usfm" or "vpl" }, "\t")
         end
@@ -262,11 +264,102 @@ function L.study_tools()
         fn = function()
           if store.find_installed("eng-kjv2006") then ui.toast(tr("Installed")) return end
           for _, e in ipairs(L.catalog()) do if e.id == "eng-kjv2006" then L.install(e, function() scr:set_items(items()); scr:redraw("text") end) return end end
-          L.install({ id = "eng-kjv2006", title = "King James Version", language = tr("English"), format = "usfm", ot = 39, nt = 27, dc = 0 })
+          L.install({ id = "eng-kjv2006", title = "King James Version", language = "English", format = "usfm", ot = 39, nt = 27, dc = 0 })
         end },
     }
   end
   scr = ui.list_screen{ title = tr("Study tools"), items = items(), item_h = 140 }
+end
+
+-- ---------------------------------------------------------------- more scriptures (Apocrypha, Enoch, Book of Mormon, ...)
+
+local PACKS_URL = "https://raw.githubusercontent.com/GlyphexOS/apps/main/data/scriptures/"
+
+local function pack_books(p)
+  local n = {}
+  for _, code in ipairs(p.books) do n[#n + 1] = C.book_name(code) end
+  return table.concat(n, ", ")
+end
+
+function L.more_scriptures(done)
+  local scr
+  local function items()
+    local out = {}
+    for _, p in ipairs(C.PACKS) do
+      local have = store.find_installed(p.id)
+      out[#out + 1] = { title = tr(p.title), sub = pack_books(p), right = have and tr("installed") or ui.size_text(p.size), p = p }
+    end
+    return out
+  end
+  local function changed() scr:set_items(items()); scr:redraw("text"); if done then done() end end
+  scr = ui.list_screen{ title = tr("More scriptures"), subtitle = tr("Books outside most Bibles, in old public-domain English translations"),
+    items = items(), item_h = 130,
+    actions = { { label = tr("Where they go"), fn = function() L.canon_screen(done) end } } }
+  scr.pager.on_item = function(_, it)
+    local p = it.p
+    local have = store.find_installed(p.id)
+    ui.dialog{ title = tr(p.title), text = pack_books(p) .. "\n\n" .. trf("Text from %s.", p.from), buttons = {
+      { label = tr("Cancel") },
+      have and { label = tr("Remove"), on_tap = function() L.remove(p.id); changed() end } or
+      { label = tr("Download"), on_tap = function()
+        L.install({ id = p.id, title = p.title, language = "English", format = "vpl", url = PACKS_URL .. p.id .. ".zip" }, changed)
+      end } } }
+  end
+end
+
+--- main books, a section of their own or hidden: for a whole section, or book by book
+function L.canon_screen(done)
+  local PLACES = { { id = "main", label = tr("Among the main books"), sub = tr("Part of the Bible: turning pages and searching include them") },
+                   { id = "own", label = tr("In a section of their own"), sub = tr("Apart from the Bible, one tap away in Books") },
+                   { id = "hide", label = tr("Hidden"), sub = tr("Not shown and not searched") } }
+  local NAME = { main = tr("Main books"), own = tr("Own section"), hide = tr("Hidden"), mixed = tr("Book by book") }
+  local scr
+  local function books_of(sec)
+    local l = {}
+    for _, b in ipairs(C.BOOKS) do if b.testament == sec.id then l[#l + 1] = b end end
+    return l
+  end
+  local function place_of(sec)
+    local p
+    for _, b in ipairs(books_of(sec)) do
+      local q = C.place(b.code)
+      if p and q ~= p then return "mixed" end
+      p = q
+    end
+    return p
+  end
+  local function book_screen(sec, changed)
+    local s2
+    local function items()
+      local out = {}
+      for _, b in ipairs(books_of(sec)) do
+        out[#out + 1] = { title = b.name, sub = not C.have(b.code) and tr("Not downloaded") or nil, right = NAME[C.place(b.code)], fn = function()
+          ui.choose{ title = b.name, options = PLACES, selected = C.place(b.code), on_choose = function(id)
+            C.set_place(b.code, id); s2:set_items(items()); s2:redraw("text"); changed() end }
+        end }
+      end
+      return out
+    end
+    s2 = ui.list_screen{ title = sec.name, items = items(), item_h = 100 }
+  end
+  local function items()
+    local out = {}
+    for _, sec in ipairs(C.SECTIONS) do
+      if sec.id ~= "O" and sec.id ~= "N" then
+        out[#out + 1] = { title = sec.name, sub = sec.sub, right = NAME[place_of(sec)], fn = function()
+          local function changed() scr:set_items(items()); scr:redraw("text"); if done then done() end end
+          local o = { table.unpack(PLACES) }
+          o[#o + 1] = { id = "books", label = tr("Choose for each book…") }
+          ui.choose{ title = sec.name, options = o, selected = place_of(sec), on_choose = function(id)
+            if id == "books" then book_screen(sec, function() scr:set_items(items()) end)
+            else C.set_section_place(sec.id, id); changed() end
+          end }
+        end }
+      end
+    end
+    return out
+  end
+  scr = ui.list_screen{ title = tr("Main books and other scriptures"), subtitle = tr("You decide what counts as the Bible"), items = items(), item_h = 130 }
 end
 
 function L.screen(done)
@@ -274,6 +367,7 @@ function L.screen(done)
   local function items()
     local out = {}
     for _, b in ipairs(store.installed) do
+      if not C.is_pack(b.id) then
       out[#out + 1] = { title = b.title, sub = b.language .. "  ·  " .. C.short(b.id) .. "  ·  " .. ui.size_text(b.size or 0) ..
         (b.id == store.cfg.translation and tr("  ·  reading") or ""), check = b.id == store.cfg.translation,
         fn = function() store.cfg.translation = b.id; store.save_cfg(); scr:set_items(items()); scr:redraw("text"); if done then done() end end,
@@ -283,9 +377,17 @@ function L.screen(done)
               L.remove(b.id); scr:set_items(items()); scr:redraw("text") end }
           end } } }
         end }
+      end
     end
     out[#out + 1] = { title = tr("Get a Bible…"), sub = tr("Over 100 public-domain translations, many languages"), icon = "download",
       fn = function() L.browse(function() scr:set_items(items()); scr:redraw("text") end) end }
+    local n = 0
+    for _, p in ipairs(C.PACKS) do if store.find_installed(p.id) then n = n + 1 end end
+    out[#out + 1] = { title = tr("More scriptures…"), sub = tr("Apocrypha, Enoch, Jubilees, early Christian writings, Book of Mormon…"), icon = "folder",
+      right = n > 0 and trf("%d installed", n) or nil,
+      fn = function() L.more_scriptures(function() scr:set_items(items()); if done then done() end end) end }
+    out[#out + 1] = { title = tr("Main books and other scriptures…"), sub = tr("Which books count as the Bible, which have a section of their own"), icon = "settings",
+      fn = function() L.canon_screen(done) end }
     out[#out + 1] = { title = tr("Study tools…"), sub = tr("Strong's dictionaries, cross references"), icon = "book", fn = L.study_tools }
     return out
   end
