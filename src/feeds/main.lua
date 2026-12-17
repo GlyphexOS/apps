@@ -128,7 +128,7 @@ local function article(list, i)
     if left == 0 or not gx.net.online() then return end
     gx.fs.mkdir(gx.package.cache_dir .. "/img")
     for _, src in ipairs(wanted) do
-      http.save(src, store.image_file(src), { max = 12 << 20, headers = { Referer = it.link } }, function(path)
+      http.save(src, store.image_file(src), { max = 12 << 20, low = true, headers = { Referer = it.link } }, function(path)
         if not path then images[src] = false
         else
           -- pictures are kept gray and no larger than the screen
