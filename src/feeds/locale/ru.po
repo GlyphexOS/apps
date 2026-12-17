@@ -1,0 +1,294 @@
+# feeds: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "World news"
+msgstr "Мировые новости"
+
+msgid "Technology"
+msgstr "Технология"
+
+msgid "Science"
+msgstr "Наука"
+
+msgid "Books and culture"
+msgstr "Книги и культура"
+
+msgid "E-readers and manga"
+msgstr "Электронные читалки и манга"
+
+msgid "Comics"
+msgstr "Комиксы"
+
+msgid "Essays and long reads"
+msgstr "Эссе и длинные чтения"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d новая статья"
+msgstr[1] "%d новые статьи"
+msgstr[2] "%d новых статей"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi отключен. Включите его в верхней панели, чтобы получить новости."
+
+msgid "Looking for news…"
+msgstr "В поисках новостей…"
+
+msgid "Nothing new"
+msgstr "Ничего нового"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d канал не ответил"
+msgstr[1] "%d канала не ответили"
+msgstr[2] "%d каналов не ответили"
+
+msgid "Open in the Browser"
+msgstr "Открыть в браузере"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Установите браузер из App Store, чтобы открывать веб-страницы. Адрес был скопирован."
+
+msgid "OK"
+msgstr "Ладно"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Этот канал отправляет только заголовок. Нажмите на середину страницы, затем на Полный текст."
+
+msgid "Loading the whole article…"
+msgstr "Загрузить всю статью…"
+
+msgid "Not loaded: %s"
+msgstr "Не загружен: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "На странице не найдено текста статьи. Браузер может показать его."
+
+msgid "The last article"
+msgstr "Последняя статья"
+
+msgid "The first article"
+msgstr "Первая статья"
+
+msgid "Copy the address"
+msgstr "Скопируйте адрес"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Starred"
+msgstr "С участием"
+
+msgid "Star"
+msgstr "Звезда"
+
+msgid "Kept under Starred"
+msgstr "Сохранено под Звездочками"
+
+msgid "No longer starred"
+msgstr "Больше не снимается"
+
+msgid "Full text"
+msgstr "Полный текст"
+
+msgid "Browser"
+msgstr "Браузер"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Unread"
+msgstr "Непрочитанное"
+
+msgid "Mark everything here as read?"
+msgstr "Отметить все здесь как прочитанное?"
+
+msgid "Mark as read"
+msgstr "Отметить как прочитанное"
+
+msgid "Nothing unread."
+msgstr "Ничего непрочитанного."
+
+msgid "Nothing here yet."
+msgstr "Здесь еще ничего нет."
+
+msgid "Add a feed"
+msgstr "Добавить канал"
+
+msgid "The address of a feed or a website"
+msgstr "Адрес канала или веб-сайта"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Looking for feeds…"
+msgstr "Поиск каналов…"
+
+msgid "No feed was found there."
+msgstr "Никаких кормов там не было найдено."
+
+msgid "%s added"
+msgstr "Добавлено %s"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Добавлено, но еще не загружено: %s"
+
+msgid "Which one?"
+msgstr "Какой?"
+
+msgid "Tap to switch on or off"
+msgstr "Нажмите, чтобы включить или выключить"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d корм"
+msgstr[1] "%d корма"
+msgstr[2] "%d кормов"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "Еще одна передача…"
+
+msgid "By the address of the feed or the website"
+msgstr "По адресу канала или сайта"
+
+msgid "Import an OPML file…"
+msgstr "Импортировать файл OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "Список каналов от другого читателя"
+
+msgid "Choose an OPML file"
+msgstr "Выберите файл OPML"
+
+msgid "Add feeds"
+msgstr "Добавить каналы"
+
+msgid "Don't notify about new articles"
+msgstr "Не уведомлять о новых статьях"
+
+msgid "Notify about new articles"
+msgstr "Сообщите о новых статьях"
+
+msgid "Looking for news in the background is now on."
+msgstr "Поиск новостей в фоновом режиме теперь включено."
+
+msgid "Show what the feed sends"
+msgstr "Показывает"
+
+msgid "Always load the whole article"
+msgstr "Всегда загружайте всю статью"
+
+msgid "Folder…"
+msgstr "Папка…"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Rename…"
+msgstr "Переименовать…"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Remove %s?"
+msgstr "Удалить %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Его статьи удаляются, а также те, которые отмечены звездочкой."
+
+msgid "Look for news in the background"
+msgstr "Поиск новостей в фоновом режиме"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Когда считыватель не спят и в Wi-Fi. Использует небольшую батарею."
+
+msgid "How often"
+msgstr "Как часто"
+
+msgid "every %s"
+msgstr "каждые %s"
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Для выбранных вами каналов: удерживайте канал на первом экране"
+
+msgid "Pictures"
+msgstr "Изображения"
+
+msgid "Export the list of feeds"
+msgstr "Экспортировать список каналов"
+
+msgid "As an OPML file in Documents"
+msgstr "В качестве файла OPML в документах"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Сохранено как Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Удалить загруженные картинки"
+
+msgid "Deleted"
+msgstr "Удалено"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Feeds"
+msgstr "Каналы"
+
+msgid "Choose feeds"
+msgstr "Выберите каналы"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Новости, наука, книги, комиксы на многих языках; или любой сайт"
+
+msgid "All articles"
+msgstr "Все статьи"
+
+msgid "Checked %s"
+msgstr "Проверено %s"
+
+msgid "Not loaded yet"
+msgstr "Еще не загружено"
+
+msgid "Last look: %s"
+msgstr "Последний взгляд: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "Добавлен %d канал"
+msgstr[1] "Добавлено %d канала"
+msgstr[2] "Добавлено %d каналов"
+
+msgid "not a feed"
+msgstr "не корм"
+
+msgid "the server answered %d"
+msgstr "сервер ответил %d"
+
+msgid "the feed could not be read"
+msgstr "канал не может быть прочитан"

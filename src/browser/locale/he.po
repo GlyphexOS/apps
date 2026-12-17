@@ -1,0 +1,582 @@
+# browser: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "עדיין אין כאן כלום."
+
+msgid "New tab"
+msgstr "טבלה חדשה"
+
+msgid "Tabs (%s)"
+msgstr "טבלים (%s)"
+
+msgid "Bookmarks"
+msgstr "סימניות"
+
+msgid "History"
+msgstr "היסטוריה"
+
+msgid "Copy page address"
+msgstr "העתק את כתובת הדף"
+
+msgid "Address copied"
+msgstr "הכתובת הודפסה"
+
+msgid "Remove bookmark"
+msgstr "הסר סימן קריאה"
+
+msgid "Bookmark this page"
+msgstr "הוספת סימן קריאה לדף זה"
+
+msgid "Bookmarked"
+msgstr "רשמתי בסימני חיפוש"
+
+msgid "Bookmark removed"
+msgstr "הסימון הוסר"
+
+msgid "Leave reader view"
+msgstr "עזוב את תצוגת הקריאה"
+
+msgid "Reader view"
+msgstr "תצוגת קורא"
+
+msgid "Full page (styles, pictures)"
+msgstr "דף שלם (סגנונות, תמונות)"
+
+msgid "Light mode (text only, faster)"
+msgstr "מצב קל (רק טקסט, מהיר יותר)"
+
+msgid "Text size…"
+msgstr "גודל הטקסט…"
+
+msgid "Find in page…"
+msgstr "חפש בדף…"
+
+msgid "Allow ads on %s"
+msgstr "הרשאת פרסומות ב-%s"
+
+msgid "Block ads on %s"
+msgstr "חסימת פרסומות ב-%s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "פרסומות מותר באתר זה; טעינה מחדש"
+
+msgid "Blocking ads again; reloading"
+msgstr "שוב חסימת פרסומות; טעינה מחדש"
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "Close browser"
+msgstr "סגירת הדפדפן"
+
+msgid "Search with %s or type an address"
+msgstr "חפש עם %s או הקליד כתובת"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "דפדפן פרטי: לא נשמר היסטוריה והעוגיות נשכחות כשאתה סגור את הדפדפן."
+
+msgid "Recently visited"
+msgstr "ביקר לאחרונה"
+
+msgid "Unknown error"
+msgstr "שגיאה לא ידועה"
+
+msgid "No internet connection"
+msgstr "אין חיבור לאינטרנט"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "ה-Wi-Fi הוא %s. התחבר לרשת באפשרויות > Wi-Fi ו-FTP, ולאחר מכן לחץ על נסי שוב."
+
+msgid "on but not connected"
+msgstr "דלוק אך לא מחובר"
+
+msgid "This connection is not secure"
+msgstr "החיבור הזה אינו בטוח"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"מישהו יכול להעמיד פנים שהוא האתר הזה. אם אתה בוטח בו (למשל, מכשיר ברשת שלך), אתה יכול להמשיך בכל מקרה."
+
+msgid "Site not found"
+msgstr "האתר לא נמצא"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"בדוק את הכתובת לגבי טעויות הקלדה."
+
+msgid "Stopped"
+msgstr "עצרתי"
+
+msgid "Loading was stopped."
+msgstr "הטעינה נעצרה."
+
+msgid "This page could not be loaded"
+msgstr "לא ניתן היה לטעון את העמוד הזה"
+
+msgid "Try again"
+msgstr "נסו שוב"
+
+msgid "Continue anyway (not secure)"
+msgstr "המשך בכל מקרה (לא בטוח)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "פתח העתק ארכיון (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "איך להתחבר"
+
+msgid "Turn Wi-Fi on"
+msgstr "הפעל את ה-Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "הקש והחזיק את אייקון ה-Wi-Fi על מסך הבית כדי לבחור רשת"
+
+msgid "The site is checking for a full browser"
+msgstr "האתר בודק אם יש דפדפן מלא"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "האתר הזה בודק את הדפדפן לפני שהוא נפתח. הבדיקה מתבצעת כאן ובדרך כלל לוקחת כמה שניות; אם היא ממשיכה לחזור, האתר לא מקבל את הדפדפן הזה."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "האתר הזה בודק את הדפדפן עם JavaScript, אשר נכבה בהגדרות הדפדפן."
+
+msgid "This page is still building itself"
+msgstr "הדף הזה עדיין בונה את עצמו"
+
+msgid "This page may need JavaScript"
+msgstr "דף זה עשוי להזדקק ל-JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "התסריטים שלו עובדים. אם לא מופיע כלום, נסו תצוגת קורא או עותק ארכיון."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "מעט תוכן הגיע ללא תסריטים. הפעל את JavaScript בהגדרות הדפדפן, או נסה תצוגת קורא."
+
+msgid "Archived copy"
+msgstr "עורך דין מומחה בענייני ירושה"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Open"
+msgstr "פתיחה"
+
+msgid "Open in a new tab"
+msgstr "פתוח בתפריט חדש"
+
+msgid "Bookmark link"
+msgstr "סימני חיפוש לקישור"
+
+msgid "Copy link"
+msgstr "העתק קישור"
+
+msgid "Link copied"
+msgstr "הקישור הודפס"
+
+msgid "Download with Downloads"
+msgstr "הורדה עם הורדות"
+
+msgid "Open picture"
+msgstr "תמונה פתוחה"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "ספרים/הורדות (הוא מופיע בספרייה שלך)"
+
+msgid "the Downloads folder"
+msgstr "תיקיית ההורדות"
+
+msgid "Save this file?"
+msgstr "שמור את הקובץ הזה?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"\"הורדות\" מקבל אותו ברקע ויכול להמשיך בו (קישורים שדורשים שתהיה חתום בלבד עובדים עם Save)."
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "Download complete"
+msgstr "ההורדה הסתיימה"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) נמצא ב-%s"
+
+msgid "Saved: %s"
+msgstr "נשמר: %s"
+
+msgid "Could not save the file"
+msgstr "לא ניתן לשמור את הקובץ"
+
+msgid "(empty)"
+msgstr "(ריק)"
+
+msgid "Choose"
+msgstr "בחירה"
+
+msgid "Start page"
+msgstr "עמוד התחלה"
+
+msgid "Tabs (hold one to close it)"
+msgstr "טבלים (החזיקו אחד כדי לסגור אותו)"
+
+msgid "Close all"
+msgstr "סגרו הכל"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Open in new tab"
+msgstr "פתוח בלחצן חדש"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "סימניות (החזיקו כדי להסיר)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "עדיין אין סימני מפתח. פתח את המנה בדף ובחר \"הוספת סימן קריאה לדף זה\"."
+
+msgid "Clear"
+msgstr "ניקוי"
+
+msgid "Clear history?"
+msgstr "היסטוריה ברורה?"
+
+msgid "Every visited page is forgotten."
+msgstr "כל דף בו ביקרנו נשכח."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "הדפדפן הפרטי פעיל: לא נשמר היסטוריה."
+
+msgid "No pages visited yet."
+msgstr "עדיין לא נצפה בדפים."
+
+msgid "Back and forward"
+msgstr "קדימה ואחורה"
+
+msgid "Smallest"
+msgstr "הקטן ביותר"
+
+msgid "Small"
+msgstr "קטן"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Large"
+msgstr "גדול"
+
+msgid "Larger"
+msgstr "גדול יותר"
+
+msgid "Largest"
+msgstr "הגדול ביותר"
+
+msgid "Text size"
+msgstr "גודל הטקסט"
+
+msgid "Find in page"
+msgstr "חפש בדף"
+
+msgid "Word or phrase"
+msgstr "מילה או ביטוי"
+
+msgid "Find"
+msgstr "מציאה"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "נמצא “%s”. השתמש ב-Find שוב עבור הבא."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” אינו בדף זה"
+
+msgid "On"
+msgstr "פועל"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "The site's"
+msgstr "האתר"
+
+msgid "Always sans-serif"
+msgstr "תמיד סנס-סריף"
+
+msgid "Always serif"
+msgstr "תמיד סריף"
+
+msgid "Search engine"
+msgstr "מנוע חיפוש"
+
+msgid "Private browsing"
+msgstr "דפדפן פרטי"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "אין היסטוריה; העוגיות נשכחות כאשר הדפדפן נסגר"
+
+msgid "Block ads and trackers"
+msgstr "חסימת פרסומות ותוכנות מעקב"
+
+msgid "Turn off for one site from the page menu"
+msgstr "כבה את האפשרות לאתר אחד בתפריט הדף"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "להסתיר מוטות דביקים ופאנלים של עוגיות"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "כותרות קבועות, דפדפנים וכרוזים של הסכמה"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "בקש מאתרים לא לעקוב אחריך (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "חסום עוגיות של צד שלישי"
+
+msgid "Stops most cross-site tracking"
+msgstr "מעכב את רוב העיקוב בין אתרים"
+
+msgid "Accept cookies"
+msgstr "קבלת עוגיות"
+
+msgid "Needed to stay logged in"
+msgstr "היה צריך להישאר מחובר"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "דרוש על ידי אתרים רבים ובדיקות דפדפן; כבוי: עמודים מהירים ושקטים יותר"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "השתמש תחילה בחיבורים מאובטחים (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "מצב אור לכל אתר"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "טקסט בלבד: ללא סגנונות דף או תמונות, מהיר בהרבה"
+
+msgid "Load pictures"
+msgstr "תארו תמונות"
+
+msgid "Font"
+msgstr "גופן"
+
+msgid "Identify as"
+msgstr "זיהוי כ"
+
+msgid "Clear cookies"
+msgstr "מסנן עוגיות"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s אחסון · יוצאת ממך אתרים"
+
+msgid "Clear cookies?"
+msgstr "מקלדת?"
+
+msgid "You will be logged out of every site."
+msgstr "אתה תצא מכל אתר."
+
+msgid "Cookies cleared"
+msgstr "העוגיות נהרסו"
+
+msgid "Clear history"
+msgstr "היסטוריה נקייה"
+
+msgid "History cleared"
+msgstr "ההיסטוריה נטולת משמעות"
+
+msgid "Reload blocking lists"
+msgstr "רענן את רשימת החסימה"
+
+msgid "Blocking lists reloaded"
+msgstr "רשימות החסימה הוטלו מחדש"
+
+msgid "About this browser"
+msgstr "על הדפדפן הזה"
+
+msgid "What works and what does not"
+msgstr "מה עובד ומה לא עובד"
+
+msgid "About the browser"
+msgstr "על הדפדפן"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"מנוע האינטרנט של GlyphexOS: HTML, CSS (כולל Flexbox, שאלות מדיה ומשתנים), תמונות (JPEG, PNG, GIF), חיבורים מאובטחים (TLS 1.2), עוגיות, טופסים, חסימת פרסומות ונקודת מבט של קורא.\n"
+"\n"
+"הוא מפעיל JavaScript (QuickJS: JavaScript מודרני, ה-DOM, fetch, WebSockets, canvas, storage), כך שרוב אתרי האינטרנט ובקרות הדפדפן עובדות. אין WebGL, וידאו או אודיו, ודפים משובצים מחדש פעמיים בשנייה לכל היותר על E Ink. כבה את JavaScript בהגדרות אלה כדי לקבל קריאה מהירה ושקטה יותר."
+
+msgid "Browser settings"
+msgstr "הגדרות דפדפן"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "הקישור הזה דורש JavaScript (כבה בהגדרות הדפדפן)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "לא ניתן לפתוח כאן קישורים לדוא\"ל ולטלפון"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "התקן את אפליקציית ההורדות כדי לפתוח קישורים מגנטיים"
+
+msgid "Close a tab first (8 at most)"
+msgstr "סגרו תחילה לוחית (8 לכל היותר)"
+
+msgid "Search or enter an address"
+msgstr "חיפוש או הקלדה של כתובת"
+
+msgid "Search with %s"
+msgstr "חיפוש עם %s"
+
+msgid "Go"
+msgstr "מעבר"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "הקלידו מילים לחיפוש עם %s, או כתובת כמו gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "חיפוש או הקלדה של כתובת"
+
+msgid "Reader · %s"
+msgstr "קורא · %s"
+
+msgid "This is the first page"
+msgstr "זהו העמוד הראשון"
+
+msgid "Loading %s…"
+msgstr "אני טוען %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"לחץ על ✕ בחלק העליון כדי לעצור."
+
+msgid "Getting the page's styles"
+msgstr "מקבל את סגנונות הדף"
+
+msgid "Waiting for the site"
+msgstr "מחכה לאתר"
+
+msgid "File"
+msgstr "תיק"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "זהו קובץ, לא דף אינטרנט (%s, %s)."
+
+msgid "unknown type"
+msgstr "סוג לא ידוע"
+
+msgid "Uploading files is not supported yet"
+msgstr "העלאת קבצים עדיין לא נתמכת"
+
+msgid "This button does nothing here"
+msgstr "הכפתור הזה לא עושה כאן כלום"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "הכפתור הזה דורש JavaScript (כבה בהגדרות הדפדפן)"
+
+msgid "Password"
+msgstr "סיסמה"
+
+msgid "Text"
+msgstr "טקסט"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "End of the page"
+msgstr "סוף העמוד"
+
+msgid "Page %d of %d"
+msgstr "עמוד %d מתוך %d"
+
+msgid "Pictures %d/%d"
+msgstr "תמונות %d/%d"
+
+msgid "Loading…"
+msgstr "טוען…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s פרסומת נחסמה"
+msgstr[1] "%s פרסומות נחסמו"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "חיפוש אמיץ"
+
+msgid "Google (basic)"
+msgstr "גוגל (בסיסי)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "טלפון (כרום באנדרואיד)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "דפים בגודל טלפון; התצוגה הטובה ביותר על המסך הזה"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "מחשב (כרום ב-Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "דפי שולחן עבודה מלאים (טקסט קטן)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "מערכת ההפעלה היא \"GlyphexOS"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "אומר מה זה; כמה אתרים שולחים דפים פשוטים יותר"
+
+msgid "Project Gutenberg (free books)"
+msgstr "פרויקט גוטנברג (ספרים חופשיים)"
+
+msgid "Standard Ebooks"
+msgstr "ספרים אלקטרוניים סטנדרטיים"
+
+msgid "NPR text-only news"
+msgstr "NPR - חדשות רק בטקסט"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

@@ -1,0 +1,246 @@
+# chess: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "Mudah"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "Hard"
+msgstr "Sulit"
+
+msgid "Custom"
+msgstr "Khusus"
+
+msgid "%s wins by checkmate"
+msgstr "%s menang dengan skak mati"
+
+msgid "White"
+msgstr "Putih"
+
+msgid "Black"
+msgstr "Hitam"
+
+msgid "Checkmate: you win!"
+msgstr "Checkmate: Anda menang!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Checkmate: komputer menang"
+
+msgid "Draw: stalemate"
+msgstr "Berakhir imbang: jalan buntu"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Draw: 50 gerakan tanpa mengambil atau bergerak pion"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Draw: tidak cukup bilah untuk mate"
+
+msgid "Draw: the same position three times"
+msgstr "Draw: posisi yang sama tiga kali"
+
+msgid "Two players"
+msgstr "Dua pemain"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Anda (%s) melawan komputer · %s"
+
+msgid "Thinking…"
+msgstr "Berpikir…"
+
+msgid "%s to move%s"
+msgstr "%s untuk bergerak%s"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "Gerakan Anda%s"
+
+msgid " · you are in check!"
+msgstr " · Anda di cek!"
+
+msgid "No moves yet"
+msgstr "Belum ada langkah"
+
+msgid "Queen"
+msgstr "Ratu"
+
+msgid "Rook"
+msgstr "Menara"
+
+msgid "Bishop"
+msgstr "Uskup"
+
+msgid "Knight"
+msgstr "Ksatria"
+
+msgid "Promote to"
+msgstr "Meningkatkan"
+
+msgid "Game over"
+msgstr "Game over"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d menang, %d kalah, %d seri."
+
+msgid "Look at the board"
+msgstr "Lihatlah papan itu"
+
+msgid "New game"
+msgstr "Permainan baru"
+
+msgid "Search depth"
+msgstr "Kedalaman pencarian"
+
+msgid "moves ahead it may look"
+msgstr "bergerak maju sepertinya"
+
+msgid "%s plies"
+msgstr "%s layer"
+
+msgid "Thinking time"
+msgstr "Waktunya berpikir"
+
+msgid "the most it thinks per move"
+msgstr "paling banyak yang dipikirkan per gerakan"
+
+msgid "Randomness"
+msgstr "Keacakan"
+
+msgid "how loosely it picks among good moves"
+msgstr "betapa lapangnya memilih antara gerakan-gerakan yang baik"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Kesalahan"
+
+msgid "chance of a random move"
+msgstr "peluang dari gerakan acak"
+
+msgid "Draws"
+msgstr "Berakhir imbang"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "di bawah 0 ia senang untuk menarik, di atas 0 ia bermain"
+
+msgid "avoids (%s)"
+msgstr "menghindari (%s)"
+
+msgid "accepts (%s)"
+msgstr "menerima (%s)"
+
+msgid "Piece activity"
+msgstr "Aktivitas potongan"
+
+msgid "how much it values active pieces"
+msgstr "seberapa banyak nilainya pada bilah aktif"
+
+msgid "King safety"
+msgstr "Keamanan raja"
+
+msgid "how much it shelters its king"
+msgstr "betapa banyaknya ia melindungi rajanya"
+
+msgid "Pawn structure"
+msgstr "Struktur pion"
+
+msgid "passed, isolated pawns"
+msgstr "pion yang terisolasi"
+
+msgid "Positional weight"
+msgstr "Berat posisi"
+
+msgid "position against material"
+msgstr "posisi terhadap material"
+
+msgid "Custom computer"
+msgstr "Komputer custom"
+
+msgid "Reset"
+msgstr "Atur ulang"
+
+msgid "Opening book"
+msgstr "Buku dibuka"
+
+msgid "known first moves, for variety"
+msgstr "yang dikenal langkah pertama, untuk keragaman"
+
+msgid "Computer"
+msgstr "Komputer"
+
+msgid "A friend"
+msgstr "Seorang teman"
+
+msgid "YOU PLAY"
+msgstr "KAU MAINKAN"
+
+msgid "Random"
+msgstr "Acak"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d menang · %d kalah · %d seri pada tingkat ini"
+
+msgid "No games at this level yet"
+msgstr "Belum ada permainan pada tingkat ini"
+
+msgid "Adjust the custom computer…"
+msgstr "Atur komputer custom…"
+
+msgid "Start"
+msgstr "Mulai"
+
+msgid "New"
+msgstr "Baru"
+
+msgid "Undo"
+msgstr "Urungkan"
+
+msgid "Hint"
+msgstr "Petunjuk"
+
+msgid "Flip"
+msgstr "Flip"
+
+msgid "More"
+msgstr "Lainnya"
+
+msgid "Thinking of a hint…"
+msgstr "Berpikir tentang petunjuk…"
+
+msgid "Hint: %s"
+msgstr "Tip: %s"
+
+msgid "Chess"
+msgstr "Catur"
+
+msgid " · two players"
+msgstr " · dua pemain"
+
+msgid "Resign"
+msgstr "Mengundurkan diri"
+
+msgid "You resigned"
+msgstr "Kau mengundurkan diri"
+
+msgid "Hide coordinates"
+msgstr "Sembunyikan koordinat"
+
+msgid "Show coordinates"
+msgstr "Tunjukkan koordinat"
+
+msgid "Custom computer…"
+msgstr "Komputer custom…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Salin posisi (FEN) ke Catatan"
+
+msgid "Saved in Notes"
+msgstr "Di simpan di Catatan"

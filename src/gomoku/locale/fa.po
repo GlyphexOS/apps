@@ -1,0 +1,149 @@
+# gomoku: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "آسان"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "سخت"
+
+msgid "Custom"
+msgstr "سفارشی"
+
+msgid "Two players"
+msgstr "دو بازیکن"
+
+msgid "You (%s) vs computer · %s"
+msgstr "شما (%s) در مقابل کامپیوتر · %s"
+
+msgid "Thinking…"
+msgstr "در حال فکر کردن…"
+
+msgid "%s to play"
+msgstr "%s برای بازی کردن"
+
+msgid "Black"
+msgstr "سیاه"
+
+msgid "White"
+msgstr "سفید"
+
+msgid "Your move"
+msgstr "نوبت توئه"
+
+msgid "Five or more in a row wins"
+msgstr "پنج یا بیشتر در یک ردیف برنده می‌شود"
+
+msgid "Exactly five in a row wins"
+msgstr "دقیقا پنج تا روی هم برنده می‌شوند"
+
+msgid "%s wins"
+msgstr "%s برنده شد"
+
+msgid "You win!"
+msgstr "تو بردي!"
+
+msgid "The computer wins"
+msgstr "کامپیوتر برنده می‌شود"
+
+msgid "Look"
+msgstr "نگاه کن"
+
+msgid "New game"
+msgstr "بازی جدید"
+
+msgid "Draw: the board is full"
+msgstr "برد: تخته پر است"
+
+msgid "Look ahead (at most)"
+msgstr "به جلو نگاه کنید"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Thinking time"
+msgstr "وقت فکر کردنه"
+
+msgid "%s s at most"
+msgstr "حداکثر %s s"
+
+msgid "Moves considered"
+msgstr "حرکتها در نظر گرفته شده اند"
+
+msgid "Randomness"
+msgstr "تصادفی"
+
+msgid "Attack or defence"
+msgstr "حمله يا دفاع"
+
+msgid "Custom computer"
+msgstr "کامپیوتر سفارشی"
+
+msgid "Gomoku"
+msgstr "گوموکو"
+
+msgid "five or more"
+msgstr "پنج یا بیشتر"
+
+msgid "exactly five"
+msgstr "دقیقا پنج تا"
+
+msgid "Level"
+msgstr "سطح"
+
+msgid "Thinks a few seconds"
+msgstr "چند ثانیه فکر کرد"
+
+msgid "Opponent"
+msgstr "مخالف"
+
+msgid "The computer"
+msgstr "رایانه"
+
+msgid "A friend on this reader"
+msgstr "یک دوست در این خواننده"
+
+msgid "Who starts"
+msgstr "کي اول مياد"
+
+msgid "You (black)"
+msgstr "تو (سفید پوست)"
+
+msgid "Random"
+msgstr "تصادفی"
+
+msgid "Rules"
+msgstr "قوانین"
+
+msgid "Five or more in a row"
+msgstr "پنج یا بیشتر در یک ردیف"
+
+msgid "Exactly five"
+msgstr "دقیقا پنج تا"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "دقیقاً پنج (خط‌های بالا برنده نمی‌شوند)"
+
+msgid "Statistics"
+msgstr "آمار"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s برنده شد، %s در %s باخت"
+
+msgid "No games yet"
+msgstr "هنوز بازی نیست"
+
+msgid "Undo"
+msgstr "واگرد"
+
+msgid "Options"
+msgstr "گزینه‌ها"

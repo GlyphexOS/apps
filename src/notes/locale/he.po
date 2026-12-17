@@ -1,0 +1,153 @@
+# notes: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "כרטיס ללא שם"
+
+msgid "Could not save: %s"
+msgstr "לא ניתן לשמור: %s"
+
+msgid "Saved"
+msgstr "נשמר"
+
+msgid "Today %s"
+msgstr "היום %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "עמוד %d מתוך %d  ·  "
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Delete “%s”?"
+msgstr "האם למחוק את “%s”?"
+
+msgid "The note is deleted from the SD card."
+msgstr "הפתק ימוחק מכרטיס ה-SD."
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Note deleted"
+msgstr "הערה נמחקה"
+
+msgid "New note"
+msgstr "פתק חדש"
+
+msgid "The first line is the title…"
+msgstr "השורה הראשונה היא הכותרת…"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "The book is no longer in the library"
+msgstr "הספר כבר לא נמצא בספרייה, הוא נגנב מהספרייה והוא לא זמין יותר"
+
+msgid "Cannot open the book"
+msgstr "לא ניתן לפתוח את הספר"
+
+msgid "Bookmark: %s"
+msgstr "סימן זיהוי: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "פרק אהוב: %s"
+
+msgid "%s note%s"
+msgstr "%s הערה%s"
+
+msgid "Open book"
+msgstr "ספר פתוח"
+
+msgid "Edit note"
+msgstr "ערוך הערה"
+
+msgid "Add note"
+msgstr "הוספת הערה"
+
+msgid "Note"
+msgstr "הערה"
+
+msgid "Delete this %s?"
+msgstr "האם למחוק את %s הזה?"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Book"
+msgstr "ספר"
+
+msgid "note"
+msgstr "הערה"
+
+msgid "All"
+msgstr "הכול"
+
+msgid "Highlights"
+msgstr "הדגשות"
+
+msgid "Notes"
+msgstr "הערות"
+
+msgid "Bookmarks"
+msgstr "סימניות"
+
+msgid "Favourites"
+msgstr "מועדפים"
+
+msgid "Nothing here."
+msgstr "אין כאן כלום."
+
+msgid "Add a note about this book"
+msgstr "הוספת הערה על הספר הזה"
+
+msgid "Note on %s"
+msgstr "הערה על %s"
+
+msgid "the book"
+msgstr "הספר"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "אין עדיין הערות ספרים. בזמן קריאה, החזיקו מילה כדי להדגיש אותה או להוסיף הערה; החזיקו את הפינה הימנית העליונה של עמוד כדי להוסיף לו סימן."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "עדיין אין אהובים. בחר טקסט בספרו ולחץ על הכוכב, או החזיק מעמד פרק מסוים בתוכן."
+
+msgid "My notes"
+msgstr "הרשימות שלי"
+
+msgid "Book notes"
+msgstr "רשימות"
+
+msgid "(empty)"
+msgstr "(ריק)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s בלט"
+msgstr[1] "%s הנקודות הבולטות"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s"
+msgstr[1] "%s כרטיסיות"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s סימן ספרות"
+msgstr[1] "%s סימני ציון"
+
+msgid "%s favourite%s"
+msgstr "%s אהוב%s"
+
+msgid "Rename"
+msgstr "שינוי שם"
+
+msgid "Rename note"
+msgstr "שינוי שם הפתקה"

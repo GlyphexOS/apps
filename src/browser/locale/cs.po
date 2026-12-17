@@ -1,0 +1,583 @@
+# browser: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "Zatím zde nic není."
+
+msgid "New tab"
+msgstr "Nová záložka"
+
+msgid "Tabs (%s)"
+msgstr "Karty (%s)"
+
+msgid "Bookmarks"
+msgstr "Záložky"
+
+msgid "History"
+msgstr "Historie"
+
+msgid "Copy page address"
+msgstr "Zkopírujte adresu stránky"
+
+msgid "Address copied"
+msgstr "Adresa zkopírována"
+
+msgid "Remove bookmark"
+msgstr "Odebrat záložku"
+
+msgid "Bookmark this page"
+msgstr "Přidejte si tuto stránku do záložek"
+
+msgid "Bookmarked"
+msgstr "Přidáno do záložek"
+
+msgid "Bookmark removed"
+msgstr "Záložka byla odebrána"
+
+msgid "Leave reader view"
+msgstr "Ukončete zobrazení pro čtení"
+
+msgid "Reader view"
+msgstr "Zobrazení pro čtení"
+
+msgid "Full page (styles, pictures)"
+msgstr "Celá stránka (styly, obrázky)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Režim Light (pouze text, rychlejší)"
+
+msgid "Text size…"
+msgstr "Velikost textu…"
+
+msgid "Find in page…"
+msgstr "Najít na stránce…"
+
+msgid "Allow ads on %s"
+msgstr "Povolit reklamy na %s"
+
+msgid "Block ads on %s"
+msgstr "Blokovat reklamy na %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Reklamy povolené na tomto webu; reloading"
+
+msgid "Blocking ads again; reloading"
+msgstr "Opět blokování reklam; znovu načítání"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Close browser"
+msgstr "Zavřete prohlížeč"
+
+msgid "Search with %s or type an address"
+msgstr "Hledat pomocí %s nebo zadejte adresu"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Soukromé prohlížení: neukládá se žádná historie a při zavření prohlížeče jsou soubory cookie zapomenuty."
+
+msgid "Recently visited"
+msgstr "Nedávno navštíveno"
+
+msgid "Unknown error"
+msgstr "Neznámá chyba"
+
+msgid "No internet connection"
+msgstr "Není připojení k internetu"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi je %s. Připojte se k síti v Nastavení > Wi-Fi a FTP, klepněte na možnost Zkontrolovat připojení a poté klepněte na možnost Zkusit znovu."
+
+msgid "on but not connected"
+msgstr "zapnuto"
+
+msgid "This connection is not secure"
+msgstr "Toto připojení není zabezpečené"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Někdo by mohl předstírat, že je tímto webem. Pokud mu důvěřujete (například zařízení ve vaší vlastní síti), můžete přesto pokračovat."
+
+msgid "Site not found"
+msgstr "Stránka nenalezena"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Zkontrolujte, zda jste zadali adresu stránky správně."
+
+msgid "Stopped"
+msgstr "Zastaveno"
+
+msgid "Loading was stopped."
+msgstr "Načítání bylo zastaveno."
+
+msgid "This page could not be loaded"
+msgstr "Stránka nebyla nalezena"
+
+msgid "Try again"
+msgstr "Zkusit znovu"
+
+msgid "Continue anyway (not secure)"
+msgstr "Pokračovat přesto (nebezpečné)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Otevřít archivní kopii (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Jak se připojit"
+
+msgid "Turn Wi-Fi on"
+msgstr "Zapněte Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Na domovské obrazovce stiskněte a podržte ikonu Wi-Fi a vyberte síť"
+
+msgid "The site is checking for a full browser"
+msgstr "Stránka kontroluje, zda je k dispozici plnohodnotný prohlížeč"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Tento web před otevřením zkontroluje prohlížeč. Zde se spustí kontrola, která obvykle trvá několik sekund."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Tato stránka kontroluje prohlížeč s JavaScriptem, který je vypnutý v nastavení prohlížeče."
+
+msgid "This page is still building itself"
+msgstr "Tato stránka se stále vytváří"
+
+msgid "This page may need JavaScript"
+msgstr "Tato stránka může vyžadovat JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Jeho skripty jsou spuštěny. Pokud se nic nezobrazí, zkuste zobrazení pro čtení nebo archivovanou kopii."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Bez skriptů přišlo jen málo obsahu. V nastavení prohlížeče povolte JavaScript nebo zkuste zobrazení ve čtečce."
+
+msgid "Archived copy"
+msgstr "Archivní kopie"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Open in a new tab"
+msgstr "Otevřít v nové záložce"
+
+msgid "Bookmark link"
+msgstr "Přidat odkaz do záložek"
+
+msgid "Copy link"
+msgstr "Zkopírujte odkaz"
+
+msgid "Link copied"
+msgstr "Odkaz zkopírován"
+
+msgid "Download with Downloads"
+msgstr "Stahování pomocí funkce Ke stažení"
+
+msgid "Open picture"
+msgstr "Otevřete obrázek"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Knihy/Stažené (objeví se ve vaší knihovně)"
+
+msgid "the Downloads folder"
+msgstr "ve složce Stažené soubory"
+
+msgid "Save this file?"
+msgstr "Uložit tento soubor?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"„Stahování“ jej načte na pozadí a může v něm pokračovat (odkazy, které vyžadují přihlášení, fungují pouze s Uložit)."
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Downloads"
+msgstr "Stahování"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Download complete"
+msgstr "Stahování je dokončeno"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) je v %s"
+
+msgid "Saved: %s"
+msgstr "Uloženo: %s"
+
+msgid "Could not save the file"
+msgstr "Soubor nelze uložit"
+
+msgid "(empty)"
+msgstr "(prázdný)"
+
+msgid "Choose"
+msgstr "Vybrat"
+
+msgid "Start page"
+msgstr "Úvodní stránka"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Karty (jednu zavřete podržením)"
+
+msgid "Close all"
+msgstr "Zavřít vše"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Open in new tab"
+msgstr "Otevřít v nové záložce"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Záložky (podržením odstraníte)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Zatím žádné záložky. Otevřete menu na stránce a zvolte „Přidat tuto stránku do záložek“”."
+
+msgid "Clear"
+msgstr "Vymazat"
+
+msgid "Clear history?"
+msgstr "Vymazat historii?"
+
+msgid "Every visited page is forgotten."
+msgstr "Každá navštívená stránka je zapomenuta."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Je zapnuto anonymní prohlížení: neukládá se žádná historie."
+
+msgid "No pages visited yet."
+msgstr "Zatím nebyly navštíveny žádné stránky."
+
+msgid "Back and forward"
+msgstr "Dopředu a dozadu"
+
+msgid "Smallest"
+msgstr "Nejmenší"
+
+msgid "Small"
+msgstr "Malé"
+
+msgid "Normal"
+msgstr "Běžné"
+
+msgid "Large"
+msgstr "Velké"
+
+msgid "Larger"
+msgstr "Větší"
+
+msgid "Largest"
+msgstr "Největší"
+
+msgid "Text size"
+msgstr "Velikost textu"
+
+msgid "Find in page"
+msgstr "Najít na stránce"
+
+msgid "Word or phrase"
+msgstr "Slovo nebo fráze"
+
+msgid "Find"
+msgstr "Najít"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "Nalezeno „%s“”. Pro další položku použijte znovu tlačítko Najít."
+
+msgid "“%s” is not on this page"
+msgstr "„%s“ není na této stránce"
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "The site's"
+msgstr "Na webu"
+
+msgid "Always sans-serif"
+msgstr "Vždy sans-serif"
+
+msgid "Always serif"
+msgstr "Vždy serif"
+
+msgid "Search engine"
+msgstr "Vyhledávač"
+
+msgid "Private browsing"
+msgstr "Soukromé prohlížení"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Žádná historie; cookies jsou zapomenuty po zavření prohlížeče"
+
+msgid "Block ads and trackers"
+msgstr "Blokujte reklamy a sledovací prvky"
+
+msgid "Turn off for one site from the page menu"
+msgstr "V nabídce stránek vypněte pro jeden web"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Skrýt lepivé lišty a bannery cookie"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Opraveny záhlaví, vyskakovací okna a bannery souhlasu"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Požádat webové stránky, aby vás nesledovaly (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Blokovat soubory cookie třetích stran"
+
+msgid "Stops most cross-site tracking"
+msgstr "Zastaví většinu sledování napříč weby"
+
+msgid "Accept cookies"
+msgstr "Přijmout cookies"
+
+msgid "Needed to stay logged in"
+msgstr "Musí zůstat přihlášen"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Potřebné pro mnoho stránek a kontroly prohlížeče; vypnuto: rychlejší, tišší stránky"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Nejprve používejte zabezpečená připojení (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Režim osvětlení pro každé místo"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Pouze text: žádné styly stránek ani obrázky, mnohem rychleji"
+
+msgid "Load pictures"
+msgstr "Načíst obrázky"
+
+msgid "Font"
+msgstr "Písmo"
+
+msgid "Identify as"
+msgstr "Identifikovat jako"
+
+msgid "Clear cookies"
+msgstr "Vymazat soubory cookie"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s uloženo · odhlásí vás z webů"
+
+msgid "Clear cookies?"
+msgstr "Vymazat soubory cookie?"
+
+msgid "You will be logged out of every site."
+msgstr "Budete odhlášeni ze všech stránek."
+
+msgid "Cookies cleared"
+msgstr "Soubory cookie byly vymazány"
+
+msgid "Clear history"
+msgstr "Vyčistěte historii"
+
+msgid "History cleared"
+msgstr "Historie vymazána"
+
+msgid "Reload blocking lists"
+msgstr "Znovu načíst seznamy blokování"
+
+msgid "Blocking lists reloaded"
+msgstr "Blokovací seznamy byly znovu načteny"
+
+msgid "About this browser"
+msgstr "O tomto prohlížeči"
+
+msgid "What works and what does not"
+msgstr "Co funguje a co ne"
+
+msgid "About the browser"
+msgstr "O prohlížeči"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"Vlastní webový engine GlyphexOS: HTML, CSS (včetně flexoboxu, mediálních dotazů a proměnných), obrázky (JPEG, PNG, GIF), zabezpečená připojení (TLS 1.2), cookies, formuláře, blokování reklam a čtecí zobrazení.\n"
+"\n"
+"Spustí JavaScript (QuickJS: moderní JavaScript, DOM, fetch, WebSockets, canvas, storage), takže většina stránek a kontrol prohlížeče funguje. Není zde žádná technologie WebGL, video ani zvuk a stránky se na displeji E Ink překreslují maximálně dvakrát za sekundu. Pro rychlejší a tišší čtení vypněte v tomto nastavení JavaScript."
+
+msgid "Browser settings"
+msgstr "Nastavení prohlížeče"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Tento odkaz vyžaduje JavaScript (vypnutý v nastavení prohlížeče)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "E-mailové a telefonní odkazy zde nelze otevřít"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Nainstalujte si aplikaci Stahování, abyste mohli otevírat magnetické odkazy"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Nejprve zavřete jednu kartu (maximálně 8)"
+
+msgid "Search or enter an address"
+msgstr "Vyhledejte nebo zadejte adresu"
+
+msgid "Search with %s"
+msgstr "Hledat pomocí %s"
+
+msgid "Go"
+msgstr "Přejít"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Zadejte slova, která chcete vyhledat pomocí %s, nebo adresu jako gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Vyhledejte nebo zadejte adresu"
+
+msgid "Reader · %s"
+msgstr "Čtečka · %s"
+
+msgid "This is the first page"
+msgstr "Toto je první stránka"
+
+msgid "Loading %s…"
+msgstr "Načítám %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Klepnutím na ✕ v horní části obrazovky přehrávání zastavíte."
+
+msgid "Getting the page's styles"
+msgstr "Získání stylů stránky"
+
+msgid "Waiting for the site"
+msgstr "Čekám na stránky"
+
+msgid "File"
+msgstr "Soubor"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Toto je soubor, nikoli webová stránka (%s, %s)."
+
+msgid "unknown type"
+msgstr "neznámý typ"
+
+msgid "Uploading files is not supported yet"
+msgstr "Nahrávání souborů zatím není podporováno"
+
+msgid "This button does nothing here"
+msgstr "Toto tlačítko zde nic nedělá"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Toto tlačítko vyžaduje JavaScript (vypnutý v nastavení prohlížeče)"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "End of the page"
+msgstr "Konec stránky"
+
+msgid "Page %d of %d"
+msgstr "Strana %d z %d"
+
+msgid "Pictures %d/%d"
+msgstr "Obrázky %d/%d"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s reklama zablokována"
+msgstr[1] "%s reklamy blokovány"
+msgstr[2] "%s reklam blokováno"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (základní)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Telefon (Chrome na Androidu)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Stránky velikosti telefonu; nejlepší rozvržení na této obrazovce"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Počítač (Chrome ve Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Plné desktopové stránky (malý text)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Čestný (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Říká, co to je; některé stránky posílají jednodušší stránky"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Projekt Gutenberg (knihy zdarma)"
+
+msgid "Standard Ebooks"
+msgstr "Standardní e-knihy"
+
+msgid "NPR text-only news"
+msgstr "NPR text-only zprávy"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

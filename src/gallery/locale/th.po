@@ -1,0 +1,80 @@
+# gallery: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Home"
+msgstr "หน้าแรก"
+
+msgid "Cannot show this picture: %s"
+msgstr "ไม่สามารถแสดงภาพนี้ได้: %s"
+
+msgid "%d of %d"
+msgstr "%d จาก %d"
+
+msgid "Zoom 2×"
+msgstr "ขยาย2เท่า"
+
+msgid "Zoom 4×"
+msgstr "ขยาย4เท่า"
+
+msgid "Fit"
+msgstr "เหมาะสม"
+
+msgid "Rotate"
+msgstr "หมุนไป"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Last picture"
+msgstr "รูปสุดท้าย ภาพสุดท้าย"
+
+msgid "First picture"
+msgstr "รูปแรก ภาพแรก"
+
+msgid ""
+"Folder: %s\n"
+"Size: %s%s"
+msgstr ""
+"โฟลเดอร์: %s\n"
+"ขนาด: %s%s"
+
+msgid ""
+"\n"
+"Pixels: %d × %d"
+msgstr ""
+"\n"
+"พิกเซล: %d × %d"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Delete “%s”?"
+msgstr "ลบ “%s”?"
+
+msgid "The picture is deleted from the SD card."
+msgstr "รูปภาพจะถูกลบออกจากแคชเอสดี."
+
+msgid "Could not delete"
+msgstr "ไม่สามารถลบได้ ลบไม่ได้"
+
+msgid "%s picture%s%s"
+msgstr ""
+
+msgid "All pictures"
+msgstr "รูปทั้งหมด ทุกรูป"
+
+msgid "Gallery"
+msgstr "ภาพถ่าย รูปภาพ ภาพวาด"
+
+msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
+msgstr "ยังไม่ได้ถ่ายรูป ยังไม่มีเลย ใส่รูปภาพลงในโฟลเดอร์ Pictures (จากคอมพิวเตอร์, FTP หรือการดาวน์โหลดของเบราว์เซอร์) และมันจะปรากฏที่นี่"
+
+msgid "%s picture%s"
+msgstr "%s รูปภาพ%s"

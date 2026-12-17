@@ -1,0 +1,306 @@
+# feeds: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "World news"
+msgstr "أخبار العالم"
+
+msgid "Technology"
+msgstr "التكنولوجيا"
+
+msgid "Science"
+msgstr "العلوم"
+
+msgid "Books and culture"
+msgstr "الكتب والثقافة"
+
+msgid "E-readers and manga"
+msgstr "أجهزة القراءة الإلكترونية والمنغا"
+
+msgid "Comics"
+msgstr "القصص المصورة"
+
+msgid "Essays and long reads"
+msgstr "مقالات ومطالعات طويلة"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "لا مقالات جديدة"
+msgstr[1] "مادة جديدة واحدة"
+msgstr[2] "مادة جديدة"
+msgstr[3] "%d مواد جديدة"
+msgstr[4] "%d مقالة جديدة"
+msgstr[5] "%d مقالة جديدة"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "الاتصال اللاسلكي مطفأ. قم بتشغيله في الشريط العلوي للحصول على الأخبار."
+
+msgid "Looking for news…"
+msgstr "أبحث عن أخبار…"
+
+msgid "Nothing new"
+msgstr "ليس هناك شيء جديد"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "لم يرد أي تغذية"
+msgstr[1] "لم يرد أحد المغذيات"
+msgstr[2] "لم يرد مصدران"
+msgstr[3] "لم ترد %d ملفات"
+msgstr[4] "لم يرد %d مصدرا"
+msgstr[5] "لم يرد %d من المغذيات"
+
+msgid "Open in the Browser"
+msgstr "افتح في المتصفح"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "قم بتثبيت المتصفح من متجر التطبيقات لفتح صفحات الويب. وقد تم استنساخ العنوان."
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "هذا التغذية لا ترسل إلا العنوان الرئيسي. انقر في منتصف الصفحة، ثم النص الكامل."
+
+msgid "Loading the whole article…"
+msgstr "تحميل المقالة بأكملها…"
+
+msgid "Not loaded: %s"
+msgstr "غير محملة: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "لم يعثر على نص مقالة في هذه الصفحة. يمكن للمتصفح أن يظهرها."
+
+msgid "The last article"
+msgstr "المقالة الأخيرة"
+
+msgid "The first article"
+msgstr "المادة الأولى"
+
+msgid "Copy the address"
+msgstr "نسخة من العنوان"
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Starred"
+msgstr "نجومية"
+
+msgid "Star"
+msgstr "نجم"
+
+msgid "Kept under Starred"
+msgstr "احتفظ بها تحت تصنيف معروضة"
+
+msgid "No longer starred"
+msgstr "لم يعد نجماً"
+
+msgid "Full text"
+msgstr "النص الكامل"
+
+msgid "Browser"
+msgstr "متصفح الإنترنت"
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Text size"
+msgstr "حجم النص"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Unread"
+msgstr "غير مقروء"
+
+msgid "Mark everything here as read?"
+msgstr "علامة كل شيء هنا على أنه قراءة؟"
+
+msgid "Mark as read"
+msgstr "ضع علامة على الصفحة باعتبارها مقروءة"
+
+msgid "Nothing unread."
+msgstr "لا شيء غير مقروء."
+
+msgid "Nothing here yet."
+msgstr "لا شيء هنا بعد."
+
+msgid "Add a feed"
+msgstr "إضافة تغذية"
+
+msgid "The address of a feed or a website"
+msgstr "عنوان تغذية أو موقع على شبكة الإنترنت"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Looking for feeds…"
+msgstr "أبحث عن تغذيات…"
+
+msgid "No feed was found there."
+msgstr "لم يعثر على أي تغذية هناك."
+
+msgid "%s added"
+msgstr "أضيف %s"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "أضيف ولكن لم يحمل بعد: %s"
+
+msgid "Which one?"
+msgstr "أيهما؟"
+
+msgid "Tap to switch on or off"
+msgstr "لمس لتشغيل أو إطفاء"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "لا توجد مصادر"
+msgstr[1] "%d تغذية"
+msgstr[2] "%d تغذية"
+msgstr[3] "%d تغذيات"
+msgstr[4] "%d تغذية"
+msgstr[5] "%d تغذية"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "تغذية أخرى…"
+
+msgid "By the address of the feed or the website"
+msgstr "بعنوان التغذية أو الموقع الشبكي"
+
+msgid "Import an OPML file…"
+msgstr "استيراد ملف OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "قائمة التغذيات من قارئ آخر"
+
+msgid "Choose an OPML file"
+msgstr "اختار ملف OPML"
+
+msgid "Add feeds"
+msgstr "إضافة المغذيات"
+
+msgid "Don't notify about new articles"
+msgstr "لا أخطرك بالمقالات الجديدة"
+
+msgid "Notify about new articles"
+msgstr "إخطارك بالمقالات الجديدة"
+
+msgid "Looking for news in the background is now on."
+msgstr "يبدأ الآن البحث عن الأخبار في الخلفية."
+
+msgid "Show what the feed sends"
+msgstr "يظهر ما يرسله التغذية"
+
+msgid "Always load the whole article"
+msgstr "تحميل المقالة بكاملها دائما"
+
+msgid "Folder…"
+msgstr "المجلد…"
+
+msgid "Folder"
+msgstr "مجلد"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Rename…"
+msgstr "إعادة تسمية…"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Remove %s?"
+msgstr "هل تريد حذف %s؟"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "وتُحذف مقالاته، ومقالاته المميزة أيضاً."
+
+msgid "Look for news in the background"
+msgstr "ابحث عن الأخبار في الخلفية"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "بينما يكون القارئ مستيقظاً ومرتبطاً بشبكة الواي فاي. يستخدم بطارية صغيرة."
+
+msgid "How often"
+msgstr "كم مرة"
+
+msgid "every %s"
+msgstr "كل %s"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "بالنسبة للتغذيات التي اخترتها: ضع تغذية على الشاشة الأولى"
+
+msgid "Pictures"
+msgstr "الصور"
+
+msgid "Export the list of feeds"
+msgstr "تصدير قائمة المغذيات"
+
+msgid "As an OPML file in Documents"
+msgstr "كملف OPML في الوثائق"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "تم حفظها بوصفها Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "حذف الصور المحملة"
+
+msgid "Deleted"
+msgstr "تم الحذف"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Feeds"
+msgstr "التغذية"
+
+msgid "Choose feeds"
+msgstr "اختار الملفات"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "الأخبار، والعلوم، والكتب، والمسلسلات الهزلية، بلغات كثيرة؛ أو أي موقع على شبكة الإنترنت"
+
+msgid "All articles"
+msgstr "جميع المقالات"
+
+msgid "Checked %s"
+msgstr "تم التحقق من %s"
+
+msgid "Not loaded yet"
+msgstr "لم يتم تحميلها بعد"
+
+msgid "Last look: %s"
+msgstr "نظرة أخيرة: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "لم تضاف أي ملفات"
+msgstr[1] "أضيف تغذية واحدة"
+msgstr[2] "أضيف مصدران"
+msgstr[3] "أضيفت %d ملفات"
+msgstr[4] "أضيف %d تغذية"
+msgstr[5] "أضيفت %d تغذية"
+
+msgid "not a feed"
+msgstr "ليس تغذية"
+
+msgid "the server answered %d"
+msgstr "أجاب الخادم %d"
+
+msgid "the feed could not be read"
+msgstr "لم يكن من الممكن قراءة التغذية"

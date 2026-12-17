@@ -1,0 +1,327 @@
+# sefarim: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Chasidut"
+msgstr ""
+
+msgid "Commentary"
+msgstr ""
+
+msgid "Halakhah"
+msgstr ""
+
+msgid "Jewish Thought"
+msgstr ""
+
+msgid "Kabbalah"
+msgstr ""
+
+msgid "Liturgy"
+msgstr ""
+
+msgid "Midrash"
+msgstr ""
+
+msgid "Mishnah"
+msgstr ""
+
+msgid "Musar"
+msgstr ""
+
+msgid "Other"
+msgstr "Другое"
+
+msgid "Reference"
+msgstr ""
+
+msgid "Responsa"
+msgstr ""
+
+msgid "Second Temple"
+msgstr ""
+
+msgid "Talmud"
+msgstr ""
+
+msgid "Tanakh"
+msgstr ""
+
+msgid "Targum"
+msgstr ""
+
+msgid "Tosefta"
+msgstr ""
+
+msgid "saved"
+msgstr "сохранено"
+
+msgid "Library"
+msgstr "Библиотека"
+
+msgid "More results…"
+msgstr "Больше результатов…"
+
+msgid "Searching…"
+msgstr "Поиск…"
+
+msgid "Not found"
+msgstr "Не найдено"
+
+msgid "%d result"
+msgid_plural "%d results"
+msgstr[0] "%d результат"
+msgstr[1] "%d результата"
+msgstr[2] "%d результатов"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Genesis 1:3, Berakhot 2a, Rashi, or any words"
+msgstr "Бытие 1:3, Берахот 2а, Раши или любые слова"
+
+msgid "Not loaded: %s"
+msgstr "Не загружен: %s"
+
+msgid "Search the texts for “%s”"
+msgstr "Поиск текстов по “%s”"
+
+msgid "Bookmarks and notes"
+msgstr "Закладки и заметки"
+
+msgid "Hold a passage while reading to bookmark it or write a note."
+msgstr "Подержите отрывок во время чтения, чтобы сделать закладку или записать заметку."
+
+msgid "History"
+msgstr "История"
+
+msgid "Nothing read yet."
+msgstr "Еще ничего не читал."
+
+msgid "%d part"
+msgid_plural "%d parts"
+msgstr[0] "%d ч"
+msgstr[1] "%d части"
+msgstr[2] "%d ч"
+
+msgid "Delete the texts kept on the reader"
+msgstr "Стереть тексты, хранящиеся на считывателе"
+
+msgid "Bookmarks and notes stay"
+msgstr "Закладки и заметки остаются"
+
+msgid "Delete the texts?"
+msgstr "Исключить тексты?"
+
+msgid "They are loaded again when you open them."
+msgstr "Они загружаются снова, когда вы их открываете."
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "On this reader"
+msgstr "На этом прочтителе"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Original and translation, size, vowels, language"
+msgstr "Оригинал и перевод, размер, гласные, язык"
+
+msgid "Books saved for reading without Wi-Fi"
+msgstr "Книги сохранены для чтения без Wi-Fi"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "Sefarim"
+msgstr "Сефарим"
+
+msgid ""
+"The texts, translations and connections come from Sefaria.org, a non-profit library of Jewish texts. Each text carries its own licence, shown at its end.\n"
+"\n"
+"Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
+msgstr ""
+"Тексты, переводы и ссылки взяты из Sefaria.org, некоммерческой библиотеки еврейских текстов. Каждый текст имеет свою лицензию, которая указывается в конце.\n"
+"\n"
+"Шрифт на иврите: Noto Serif Hebrew (SIL Open Font License)."
+
+msgid "OK"
+msgstr "Ладно"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "CONTINUE READING"
+msgstr "ЧИТАТЬ ДАЛЕЕ"
+
+msgid "TODAY'S LEARNING"
+msgstr "СЕГОДНЯШНЕЕ ОБУЧЕНИЕ"
+
+msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
+msgstr "Включите Wi-Fi, чтобы увидеть еженедельную порцию, Daf Yomi и многое другое."
+
+msgid "Loading…"
+msgstr "Загрузка…"
+
+msgid "LIBRARY"
+msgstr "БИБЛИОТЕКА"
+
+msgid "All texts"
+msgstr "Все тексты"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "From Sefaria.org"
+msgstr "Из Sefaria"
+
+msgid "Looking up the commentaries…"
+msgstr "Просмотр комментариев…"
+
+msgid "Nothing is linked to this passage."
+msgstr "Ничто не связано с этим отрывком."
+
+msgid "%d places"
+msgstr "%d мест"
+
+msgid "Commentaries and connections"
+msgstr "Комментарии и связи"
+
+msgid "Looking up %s…"
+msgstr "Поиск %s…"
+
+msgid "No entry for %s"
+msgstr "Нет записи для %s"
+
+msgid "Dictionaries of Sefaria"
+msgstr "Словари Сефарии"
+
+msgid "Which word?"
+msgstr "Какое слово?"
+
+msgid "Remove bookmark"
+msgstr "Удалить закладку"
+
+msgid "Bookmark"
+msgstr "Закладка"
+
+msgid "Edit note"
+msgstr "Отредактируйте примечание"
+
+msgid "Add a note"
+msgstr "Добавить примечание"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Look up a word"
+msgstr "Поиск слов"
+
+msgid "Original and translation"
+msgstr "Оригинал и перевод"
+
+msgid "Original only"
+msgstr "Только оригинал"
+
+msgid "Translation only"
+msgstr "Только перевод"
+
+msgid "Vowels and cantillation marks"
+msgstr "Гласные и знаки кантилирования"
+
+msgid "Vowels"
+msgstr "Гласные"
+
+msgid "Letters only"
+msgstr "Только письма"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Hebrew points"
+msgstr "Еврейские точки"
+
+msgid "Translation language"
+msgstr "Язык перевода"
+
+msgid "English is used where a text has no translation in it"
+msgstr "Английский язык используется в тех случаях, когда текст не имеет перевода"
+
+msgid "This text could not be loaded: %s"
+msgstr "Этот текст не может быть загружен: %s"
+
+msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
+msgstr "Wi-Fi отключен. Тексты, которые вы читали ранее или сохранили, открываются без него."
+
+msgid "This is the beginning"
+msgstr "Это начало"
+
+msgid "This is the end"
+msgstr "Это конец"
+
+msgid "Contents"
+msgstr "Содержание"
+
+msgid "Marked"
+msgstr "Заметка"
+
+msgid "Mark"
+msgstr "Марк"
+
+msgid "Bookmark removed"
+msgstr "Закладка удалена"
+
+msgid "Bookmarked"
+msgstr "Закладка"
+
+msgid "Connections"
+msgstr "Соединения"
+
+msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
+msgstr "Держите отрывок для его комментариев, словаря и примечаний. Нажмите на середину для меню."
+
+msgid "The contents could not be loaded: %s"
+msgstr "Содержимое не может быть загружено: %s"
+
+msgid "Save %s on the reader?"
+msgstr "Сохранить %s на считывающем устройстве?"
+
+msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
+msgstr "Каждая часть загружается один раз, поэтому всю книгу можно читать без Wi-Fi."
+
+msgid "It is already saved; this loads what is missing."
+msgstr "Он уже сохранен; это загружает то, что отсутствует."
+
+msgid "%s is saved"
+msgstr "%s сохранен"
+
+msgid "%s: %d of %d"
+msgstr "%s: %d из %d"
+
+msgid "There is no text here."
+msgstr "Здесь нет текста."
+
+msgid "Another book is being saved"
+msgstr "Сохраняется еще одна книга"
+
+msgid "%d parts could not be loaded"
+msgstr "%d частей не удалось загрузить"
+
+msgid "no connection"
+msgstr "подключения нет"
+
+msgid "The search did not work"
+msgstr "Поиск не удался"

@@ -1,0 +1,273 @@
+# greyscale: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d of %d"
+msgstr "%2$d件中%1$d件目です"
+
+msgid "One moment"
+msgstr "ちょっと待って"
+
+msgid "Page or file %d of %d"
+msgstr "ページまたはファイル%d / %d"
+
+msgid "%s saved so far"
+msgstr "これまでに %s が保存されています"
+
+msgid "Making it grey"
+msgstr "灰色にする"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "長い漫画は数分で終わる。 いつでも止めることができ、完成したものは残り、作業中のファイルは色を保持します。"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "not enough free space on the card"
+msgstr "カードの空き容量が足りません"
+
+msgid "%s (grey)"
+msgstr "%s (グレー)"
+
+msgid "%s grey now (%s)."
+msgstr "%sは現在灰色 (%s) です。"
+
+msgid "file is"
+msgstr "ファイルは"
+
+msgid "files are"
+msgstr "ファイルは"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s が %s に変更されました: %s%% 減少。"
+
+msgid "%s grey already."
+msgstr "%s は既にグレーです。"
+
+msgid "file was"
+msgstr "ファイルは"
+
+msgid "files were"
+msgstr "ファイルは"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%sはそのまま残されています（書き込めないフォーマット、あるいは損傷している）。"
+
+msgid "picture was"
+msgstr "写真は"
+
+msgid "pictures were"
+msgstr "写真は"
+
+msgid "Stopped: the rest was not changed."
+msgstr "停止:残りは変更されなかった。"
+
+msgid "… and %s more"
+msgstr "…そして %s もあります"
+
+msgid "Nothing was changed."
+msgstr "何も変わらなかった。"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Not converted"
+msgstr "変換されていません"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Nothing to do"
+msgstr "何もしないで"
+
+msgid "%s selected"
+msgstr "%s が選択されました"
+
+msgid "%s · tap to select"
+msgstr "%s · 選択するにはタップしてください"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "オリジナルは置き換えられ、色は永遠に消え去る。"
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "グレーのコピーは「写真/グレースケール」に移動するが、オリジナルは残る。"
+
+msgid "Convert"
+msgstr "変換"
+
+msgid "Pictures"
+msgstr "画像"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "まだ写真はありません。 ブラウザやダウンロードアプリでいくつかダウンロードしたり、USB、FTP、KDE Connectを使ってコピーしてこちらに戻ってください。"
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"絵だけが変わるが、テキストやメモ、本の中でのあなたの位置は変わらない。\n"
+"\n"
+"置換：グレーのバージョンが本の代わりになる。 両方を保持する：その隣に「…（灰色）」として追加される。"
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"また %s が1ページ目にある。"
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBRファイルがCBZファイルに変換され、起動します"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBRファイルはCBZファイルに変換され、開始します"
+
+msgid "book or comic"
+msgstr "本か漫画か"
+
+msgid "books and comics"
+msgstr "本や漫画"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Keep both"
+msgstr "両方持ってて"
+
+msgid "Replace"
+msgstr "置き換えて"
+
+msgid "Search: “%s”"
+msgstr "検索: “%s”"
+
+msgid "Search…"
+msgstr "検索…"
+
+msgid "Title, author or series"
+msgstr "題名、著者、シリーズ"
+
+msgid "Search books"
+msgstr "書籍を検索してみて"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Show everything"
+msgstr "すべて見せろ"
+
+msgid "Show books only"
+msgstr "本のみ表示"
+
+msgid "Show comics only"
+msgstr "漫画のみを表示します"
+
+msgid "Select all shown"
+msgstr "表示されている全てを選択します"
+
+msgid "For a whole series: search for it first"
+msgstr "シリーズ全体の場合は、まず検索してください"
+
+msgid "Select none"
+msgstr "選択しない"
+
+msgid "Books & comics"
+msgstr "本・コミック"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "ライブラリにはまだEPUB、CBZ、CBRファイルがありません。 （PDFやMOBIの本は変更できません"
+
+msgid "Nothing matches."
+msgstr "何も一致しない。"
+
+msgid "High"
+msgstr "ハイ"
+
+msgid "Largest files"
+msgstr "最大のファイル"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "No visible difference on this screen"
+msgstr "この画面では見える違いはありません"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "最小のファイルで、細かいパターンは少し損なわれる"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "ダウンロード、画像、その他のフォルダから"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "EPUB、CBZ、CBRファイル内の画像"
+
+msgid "Keep the original pictures"
+msgstr "オリジナルの写真を保存してください"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "オフ: 原画像の代わりにグレー色の画像が表示される"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "オン: グレーのコピーは Pictures/Greyscale に移動します"
+
+msgid "Shrink to the screen"
+msgstr "画面に縮小してください"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "%s × %s より大きい: 最も速く開きますが、ズームするには詳細度は低いです"
+
+msgid "Stronger contrast"
+msgstr "コントラストが強くなり"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "一番暗いグレーは黒、一番明るいものは白になる"
+
+msgid "Quality of JPEG pictures"
+msgstr "JPEG画像の品質"
+
+msgid "That file is gone"
+msgstr "ファイルは消えた"
+
+msgid "Make its pictures grey?"
+msgstr "写真を灰色にする？"
+
+msgid "Grey already"
+msgstr "もうグレーだよ"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%sには色がありません。 何もしないで."
+
+msgid "Make this picture grey?"
+msgstr "この画像を灰色にしますか？"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"写真/グレースケールにコピーされます。"
+
+msgid "Make a copy"
+msgstr "コピーを作ってくれ"
+
+msgid "Greyscale"
+msgstr "グレースケール"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "このスクリーンはグレーを表示しています。 色が無ければ、ファイルは小さくて開きやすい。"

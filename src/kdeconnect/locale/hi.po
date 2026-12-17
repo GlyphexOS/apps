@@ -1,0 +1,168 @@
+# kdeconnect: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kobo Clara HD"
+msgstr "कोबो क्लारा एचडी"
+
+msgid "Wants to pair with this reader"
+msgstr "इस रीडर के साथ जोड़ना चाहता है"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "प्रतीक्षा कर रहा है: कंप्यूटर पर अनुरोध स्वीकार करें"
+
+msgid "Paired · connected%s"
+msgstr "जोड़ा · जुड़ा%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "जोड़ा · अब पहुंचने योग्य नहीं है (उसी वाई-फाई? केडीई कनेक्ट चल रहा है?"
+
+msgid "Found in your network · not paired"
+msgstr "आपके नेटवर्क में मिला · जोड़ा नहीं गया"
+
+msgid "Connecting…"
+msgstr "कनेक्ट हो रहा है…"
+
+msgid "Seen in your network"
+msgstr "अपने नेटवर्क में देखा गया"
+
+msgid "KDE Connect"
+msgstr "केडीई कनेक्ट"
+
+msgid "Not running: %s"
+msgstr "नहीं चल रहा है: %s"
+
+msgid "unknown error"
+msgstr "अज्ञात त्रुटि"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "वाई-फाई बंद है या कनेक्ट नहीं है: कंप्यूटर केवल वाई-फाई पर रीडर को ढूंढ सकते हैं।"
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "केडीई कनेक्ट%2$s में “%1$s” के रूप में दिखाई देता है"
+
+msgid "Rename"
+msgstr "नाम बदलें"
+
+msgid "Search again"
+msgstr "फिर से खोजें"
+
+msgid "Clipboard…"
+msgstr "क्लिपबोर्ड…"
+
+msgid "Devices"
+msgstr "उपकरण"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"अभी तक कोई कंप्यूटर नहीं मिला।\n"
+"\n"
+"अपने कंप्यूटर पर केडीई कनेक्ट स्थापित करें (लिनक्स: kdeconnect पैकेज; विंडोज़ और मैकओएस: kdeconnect.kde.org; ग्नोम: जीएसकनेक्ट एक्सटेंशन) और इसे रीडर के रूप में उसी वाई-फाई में रखें। तब रीडर उपकरणों की सूची में “%s” के रूप में दिखाई देगा: इसे वहां से या यहां से जोड़ें।"
+
+msgid "Accept"
+msgstr "स्वीकार"
+
+msgid "Decline"
+msgstr "अस्वीकार"
+
+msgid "Send file"
+msgstr "फ़ाइल भेजें"
+
+msgid "More"
+msgstr "और"
+
+msgid "Pair"
+msgstr "जोड़ा"
+
+msgid "Files"
+msgstr "फ़ाइलें"
+
+msgid "from %s"
+msgstr "%s से"
+
+msgid "to %s"
+msgstr "%s को"
+
+msgid "failed: %s"
+msgstr "असफल: %s"
+
+msgid "Pair with %s?"
+msgstr "%s के साथ जोड़ा?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "तब कंप्यूटर इस रीडर को फ़ाइलें और क्लिपबोर्ड भेज सकता है, और जो कुछ आप यहाँ कॉपी करते हैं उसे प्राप्त करता है। केवल तब स्वीकार करें जब आप उस कंप्यूटर पर इसके लिए पूछें।"
+
+msgid "Paired with %s"
+msgstr "%s के साथ जोड़ा गया"
+
+msgid "Send to %s"
+msgstr "%s को भेजें"
+
+msgid "No file manager"
+msgstr "कोई फ़ाइल प्रबंधक नहीं"
+
+msgid "Send the clipboard"
+msgstr "क्लिपबोर्ड भेजें"
+
+msgid "What you copied last on the reader"
+msgstr "आपने रीडर पर आखिरी बार क्या कॉपी किया था"
+
+msgid "Sent"
+msgstr "सेंट"
+
+msgid "Ping"
+msgstr "पिंग"
+
+msgid "A notification on the computer"
+msgstr "कंप्यूटर पर एक अधिसूचना"
+
+msgid "Pinged"
+msgstr "पिंज्ड"
+
+msgid "Unpair"
+msgstr "जोड़ा तोड़ दें"
+
+msgid "Forget this computer"
+msgstr "इस कंप्यूटर को भूल जाओ"
+
+msgid "Unpair %s?"
+msgstr "%s का जोड़ा तोड़ें?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "जब तक आप फिर से जोड़ नहीं देते, तब तक यह कुछ भी नहीं भेज सकता है।"
+
+msgid "Name of this reader"
+msgstr "इस रीडर का नाम"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "आपके कंप्यूटर पर केडीई कनेक्ट में रीडर कैसे दिखाई देता है।"
+
+msgid "Looking for computers…"
+msgstr "कंप्यूटर की तलाश में…"
+
+msgid "Clipboard"
+msgstr "क्लिपबोर्ड"
+
+msgid "Copied"
+msgstr "कॉपी हुआ"
+
+msgid "Paired"
+msgstr "जोड़ा"
+
+msgid "Accept the request on the computer"
+msgstr "कंप्यूटर पर अनुरोध स्वीकार करें"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "जोड़ने की अनुरोध की अवधि समाप्त हो गई है: कंप्यूटर से फिर से जोड़ें"
+
+msgid "Sending…"
+msgstr "भेज रहा है…"
+
+msgid "Sending %s files…"
+msgstr "%s फ़ाइलें भेजी जा रही हैं…"

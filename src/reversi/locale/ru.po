@@ -1,0 +1,120 @@
+# reversi: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Новичок"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "Видит, как кто-то движется вперед и совершает ошибки"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "Expert"
+msgstr "Эксперт"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr "Подумывает до шести секунд, играет конец отлично"
+
+msgid "A draw"
+msgstr "Ничья"
+
+msgid "Black wins"
+msgstr "Выигрывают черные"
+
+msgid "White wins"
+msgstr "Белые выигрывают"
+
+msgid "You win"
+msgstr "Вы победили"
+
+msgid "The computer wins"
+msgstr "Выигрывает компьютер"
+
+msgid "Black %d, white %d"
+msgstr "Черные %d, белые %d"
+
+msgid "Black cannot move and passes"
+msgstr "Чёрные не могут двигаться и пропускают"
+
+msgid "White cannot move and passes"
+msgstr "Белые не могут двигаться и пропускают"
+
+msgid "Reversi"
+msgstr "Реверси"
+
+msgid "New game"
+msgstr "Новая игра"
+
+msgid "Thinking…"
+msgstr "Думает…"
+
+msgid "The game is over"
+msgstr "Игра закончена"
+
+msgid "Black to play"
+msgstr "Чёрные играть"
+
+msgid "White to play"
+msgstr "Белые играют"
+
+msgid "Your turn"
+msgstr "Ваш ход"
+
+msgid "Two players"
+msgstr "Два игрока"
+
+msgid "Play against"
+msgstr "Играть против"
+
+msgid "The computer"
+msgstr "Компьютер"
+
+msgid "A friend, on this reader"
+msgstr "Друг, на этом читателе"
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "You are"
+msgstr "Ты"
+
+msgid "Black (begins)"
+msgstr "Чёрный (начинает)"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Show where one can play"
+msgstr "Показать"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Hint"
+msgstr "Подсказка"
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "Положите диск так, чтобы ряд другого цвета лежал между ним и другим вашим диском: все они переходят в ваш цвет. Кто не может этого сделать. Когда никто не может двигаться, выигрывает тот, у кого больше дисков. Углы никогда не оборачиваются назад."
+
+msgid "OK"
+msgstr "Ладно"

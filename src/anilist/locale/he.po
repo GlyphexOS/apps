@@ -1,0 +1,560 @@
+# anilist: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList מבקשת לחכות דקה; נסה שוב בקרוב."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "זמן ההרשמה נגמר. היכנס שוב להגדרות."
+
+msgid "no such user"
+msgstr "אין משתמש כזה"
+
+msgid "Reading"
+msgstr "קריאה"
+
+msgid "Plan to read"
+msgstr "תכנן לקרוא"
+
+msgid "Completed"
+msgstr "הושלם"
+
+msgid "Paused"
+msgstr "בשיחה"
+
+msgid "Dropped"
+msgstr "נפלתי"
+
+msgid "Rereading"
+msgstr "אני קורא מחדש"
+
+msgid "Not signed in"
+msgstr "לא נכנסת"
+
+msgid "no connection"
+msgstr "אין חיבור"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "שינוי %d נשלח"
+msgstr[1] "%d שינויים נשלחו"
+
+msgid "chapter %d"
+msgstr "פרק %d"
+
+msgid "volume %d"
+msgstr "כרך %d"
+
+msgid "%s is %s"
+msgstr "%s הוא %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s לא נמצא בAniList: בחר אותו תחת הסדרה שלך"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "הרפתקה"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "דרמה"
+
+msgid "Fantasy"
+msgstr "פנטזיה"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "מסתורין"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "סנכרון…"
+
+msgid "Everything is up to date"
+msgstr "הכל עדכני"
+
+msgid "Manga"
+msgstr "מאנגה"
+
+msgid "Novel"
+msgstr "רומן"
+
+msgid "One-shot"
+msgstr "ירי אחד"
+
+msgid "Manhwa"
+msgstr "מאנגה"
+
+msgid "Manhua"
+msgstr "מאנגה"
+
+msgid "vol. %s"
+msgstr ""
+
+msgid "ch. %s"
+msgstr "בן-גוריון. %s"
+
+msgid "Loading…"
+msgstr "טוען…"
+
+msgid "Not loaded: %s"
+msgstr "לא עמוס: %s"
+
+msgid "Nothing found"
+msgstr "לא נמצא דבר"
+
+msgid "Sign in first"
+msgstr "תיכנס קודם"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "לשינוי הרשימה שלך דרושה הרשמה: הגדרות > חשבון."
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Saving…"
+msgstr "שומרת…"
+
+msgid "Saved"
+msgstr "נשמר"
+
+msgid "Not saved: %s"
+msgstr "לא נשמר: %s"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "A number, please"
+msgstr "מספר, בבקשה"
+
+msgid "Status"
+msgstr "מצב"
+
+msgid "not in your lists"
+msgstr "לא ברשימתכם"
+
+msgid "Chapters read"
+msgstr "פרקים נקראים"
+
+msgid "Volumes read"
+msgstr "כרכים נקראים"
+
+msgid "Score"
+msgstr "ניקוד"
+
+msgid "No score"
+msgstr "אין נקודות"
+
+msgid "Times reread"
+msgstr "קרא מחדש את הטיימס"
+
+msgid "Notes"
+msgstr "הערות"
+
+msgid "Private"
+msgstr "פרטי"
+
+msgid "Only you see it on AniList"
+msgstr "רק אתה רואה את זה בAniList"
+
+msgid "Remove from my lists"
+msgstr "הסר מהרשימות שלי"
+
+msgid "Remove %s?"
+msgstr "להוריד %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "התקדמות, ציון ורשימות בAniList נמחקו."
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Removed"
+msgstr "הוסר"
+
+msgid "Adaptation"
+msgstr "הסתגלות"
+
+msgid "Prequel"
+msgstr "פרק ראשון"
+
+msgid "Sequel"
+msgstr "סרט המשך"
+
+msgid "Side story"
+msgstr "סיפור משני"
+
+msgid "Spin-off"
+msgstr "ספין-אוף"
+
+msgid "Alternative"
+msgstr "אלטרנטיבה"
+
+msgid "Main story"
+msgstr "הסיפור העיקרי"
+
+msgid "Same characters"
+msgstr "אותם דמויות"
+
+msgid "Source"
+msgstr "מקור"
+
+msgid "Related"
+msgstr "קשורים"
+
+msgid "Summary"
+msgstr "סיכום"
+
+msgid "Compilation"
+msgstr "אוסף"
+
+msgid "Contains"
+msgstr "מכיל"
+
+msgid "Finished"
+msgstr "הסתיים"
+
+msgid "Still coming out"
+msgstr "עדיין יוצאת"
+
+msgid "Not out yet"
+msgstr "עדיין לא יצא"
+
+msgid "Cancelled"
+msgstr "בוטלה"
+
+msgid "On hiatus"
+msgstr "יש הפסקה"
+
+msgid "Length"
+msgstr "אורך"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d כרך"
+msgstr[1] "%d כרכים"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "פרק %d"
+msgstr[1] "%d פרקים"
+
+msgid "By"
+msgstr "ביי"
+
+msgid "Genres"
+msgstr "ז'אנרים"
+
+msgid "You"
+msgstr "את/ה"
+
+msgid "Change"
+msgstr "שינוי"
+
+msgid "Add to a list"
+msgstr "הוסף לרשימה"
+
+msgid "Read ch. %d"
+msgstr "קרא פרק. %d"
+
+msgid "Download"
+msgstr "הורדה"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "התקן Manga Downloads מה-App Store כדי לטעון פרקים לקורא."
+
+msgid "spoiler"
+msgstr "ספוילר"
+
+msgid "Readers also like"
+msgstr "גם הקוראים אוהבים"
+
+msgid "Find it on AniList"
+msgstr "תמצאו אותו בAniList"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Searching…"
+msgstr "מחפש…"
+
+msgid "read to chapter %d"
+msgstr "קרוא לפרק %d"
+
+msgid "read to volume %d"
+msgstr "קרא לנפח %d"
+
+msgid "started"
+msgstr "התחיל"
+
+msgid "not read yet"
+msgstr "לא קראת עדיין"
+
+msgid "not found on AniList, tap to choose"
+msgstr "לא נמצא בAniList, לחץ כדי לבחור"
+
+msgid "not synced"
+msgstr "לא מסונכרן"
+
+msgid "matched at the next sync"
+msgstr "התאמה בעת הסנכרון הבא"
+
+msgid "Show on AniList"
+msgstr "התוכנית באתר AniList"
+
+msgid "Choose another…"
+msgstr "בחר אחר…"
+
+msgid "Choose the manga…"
+msgstr "בחר את המאנגה…"
+
+msgid "Sync this series"
+msgstr "סנכרון הסדרה הזו"
+
+msgid "Never sync this series"
+msgstr "לעולם אל תסנכרן את הסדרה הזו"
+
+msgid "Your series"
+msgstr "הסדרה שלך"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "הקומיקס של הספרייה שלך ומה הם בAniList"
+
+msgid "No comic series in the library yet."
+msgstr "עדיין אין סדרת קומיקס בספרייה."
+
+msgid "Sync"
+msgstr "סינכרון"
+
+msgid "Signing in…"
+msgstr "מתקשרים…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList ענה: %s\n"
+"\n"
+"העתק את כל התג; הוא באורך של בערך אלף תווים."
+
+msgid "Signed in as %s"
+msgstr "נכנסת כ-%s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "ההרשמה ל-AniList מתבצעת בטלפון או במחשב; רק הטוקבקים שהיא נותנת לך מגיעים אל הקריאה."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "פעם אחת: פתחו את anilist.co/settings/developer ויצרו לקוח חדש. כל שם; ככתובת הפניה כתוב https://anilist.co/api/v2/oauth/pin. הוא מראה זיהוי, מספר קצר: הקלידו אותו למטה."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "הטוקבקים נשמרים רק על הקריאה הזו והם תקפים למשך שנה."
+
+msgid "Account"
+msgstr "חשבון"
+
+msgid "Looking at the public lists of %s"
+msgstr "מסתכלת ברשימת הציבור של %s"
+
+msgid "Type the client ID"
+msgstr "הקלידו את מזהה הלקוח"
+
+msgid "Client ID"
+msgstr "לקוח ID"
+
+msgid "Paste the token"
+msgstr "הדבק את התג"
+
+msgid "Which one is the token?"
+msgstr "איזה מהם הוא האות?"
+
+msgid "Token from a file"
+msgstr "תו תקן מקובץ"
+
+msgid "The file with the token"
+msgstr "הקובץ עם הטוקן"
+
+msgid "Only a user name"
+msgstr "רק שם משתמש"
+
+msgid "AniList user name"
+msgstr "שם המשתמש AniList"
+
+msgid "Show"
+msgstr "הצגה"
+
+msgid "Not found: %s"
+msgstr "לא נמצא: %s"
+
+msgid "Sign out"
+msgstr "יציאה"
+
+msgid "Sign out?"
+msgstr "יוצאת?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "הטוקבקים והרשימות נמחקים מהקורא; AniList שומרת על הכל."
+
+msgid "As in my AniList settings"
+msgstr "כמו בהגדרות AniList שלי"
+
+msgid "English"
+msgstr "אנגלית"
+
+msgid "Romaji"
+msgstr "רומאגי"
+
+msgid "Native"
+msgstr "ילידי"
+
+msgid "not signed in"
+msgstr "לא נכנסת"
+
+msgid "Sync in the background"
+msgstr "הסנכרון ברקע"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "מה שאתה קורא משנה את ההתקדמות שלך בAniList לבד"
+
+msgid "How often"
+msgstr "באיזו תדירות"
+
+msgid "every %s"
+msgstr "כל %s"
+
+msgid "Match new series by themselves"
+msgstr "סדרות חדשות מתואמות בעצמן"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "רק כאשר השם מתאים; אחרת בחר תחת הסדרה שלך"
+
+msgid "Add new entries as private"
+msgstr "הוספת רשימות חדשות כפרטיות"
+
+msgid "Titles"
+msgstr "כותרות"
+
+msgid "Show adult manga"
+msgstr "מאנגה למבוגרים"
+
+msgid "What was synced"
+msgstr "מה היה מסונכרן"
+
+msgid "Nothing yet."
+msgstr "עדיין שום דבר."
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "Trending now"
+msgstr "מגמה עכשיו"
+
+msgid "Most popular"
+msgstr "הפופולרי ביותר"
+
+msgid "Top rated"
+msgstr "דירוג גבוה ביותר"
+
+msgid "New this year"
+msgstr "חדש השנה"
+
+msgid "Finished series"
+msgstr "סדרה הסתיימה"
+
+msgid "Manhwa (Korea)"
+msgstr "מאנגה (קוריאה)"
+
+msgid "Manhua (China)"
+msgstr "מאנווה (סין)"
+
+msgid "Light novels"
+msgstr "רומנים קלים"
+
+msgid "By genre…"
+msgstr "לפי סוג…"
+
+msgid "Discover"
+msgstr "גילוי"
+
+msgid "Search manga"
+msgstr "חיפוש מאנגה"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d מאנגה"
+msgstr[1] "%d מאנגה"
+
+msgid "Mean score %s"
+msgstr "ציון ממוצע %s"
+
+msgid "Years"
+msgstr "שנים"
+
+msgid "%s on AniList"
+msgstr "%s בAniList"
+
+msgid "Loaded"
+msgstr "טעון"
+
+msgid "This list is empty."
+msgstr "הרשימה הזו ריקה."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "כנסו, או הצג את הרשימה הציבורית של שם משתמש: הגדרות > חשבון. תגלה וחפש עבודה ללא חשבון."
+
+msgid "Statistics"
+msgstr "סטטיסטיקה"
+
+msgid "synced %s"
+msgstr "סנכרן %s"
+
+msgid "only looking"
+msgstr "רק מסתכל"

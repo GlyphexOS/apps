@@ -1,0 +1,583 @@
+# browser: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "Тут ще нічого немає."
+
+msgid "New tab"
+msgstr "Нова вкладка"
+
+msgid "Tabs (%s)"
+msgstr "Вкладки (%s)"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "History"
+msgstr "Історія"
+
+msgid "Copy page address"
+msgstr "Скопіюйте адресу сторінки"
+
+msgid "Address copied"
+msgstr "Адреса скопійована"
+
+msgid "Remove bookmark"
+msgstr "Вилучити закладку"
+
+msgid "Bookmark this page"
+msgstr "Зробіть закладку цієї сторінки"
+
+msgid "Bookmarked"
+msgstr "Закладка"
+
+msgid "Bookmark removed"
+msgstr "Закладку вилучено"
+
+msgid "Leave reader view"
+msgstr "Закрити перегляд читання"
+
+msgid "Reader view"
+msgstr "Вид для читання"
+
+msgid "Full page (styles, pictures)"
+msgstr "Повна сторінка (стилі, зображення)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Легкий режим (тільки текст, швидше)"
+
+msgid "Text size…"
+msgstr "Розмір тексту…"
+
+msgid "Find in page…"
+msgstr "Знайти на сторінці…"
+
+msgid "Allow ads on %s"
+msgstr "Дозволити рекламу на %s"
+
+msgid "Block ads on %s"
+msgstr "Блокувати рекламу на %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Реклама дозволена на цьому сайті; перезавантаження"
+
+msgid "Blocking ads again; reloading"
+msgstr "Знову блокування реклами; перезавантаження"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Close browser"
+msgstr "Закрити браузер"
+
+msgid "Search with %s or type an address"
+msgstr "Пошук за допомогою %s або введіть адресу"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Приватне переглядання: не зберігається історія, а куки забуваються після закриття браузера."
+
+msgid "Recently visited"
+msgstr "Нещодавно відвіданий"
+
+msgid "Unknown error"
+msgstr "Невідома помилка"
+
+msgid "No internet connection"
+msgstr "Немає підключення до Інтернету"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi — %s. З'єднайтеся з мережею в Налаштування > Wi-Fi і FTP, а потім натисніть Спробувати ще раз."
+
+msgid "on but not connected"
+msgstr "ввімкнено"
+
+msgid "This connection is not secure"
+msgstr "Це з'єднання не є безпечним"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Хтось може вдаватися до цього сайту. Якщо ви довіряєте цьому пристрою (наприклад, пристрою у вашій власній мережі), то можете продовжувати."
+
+msgid "Site not found"
+msgstr "Сайт не знайдено"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Перевірте адресу на набір помилок."
+
+msgid "Stopped"
+msgstr "Зупинився"
+
+msgid "Loading was stopped."
+msgstr "Завантаження було зупинено."
+
+msgid "This page could not be loaded"
+msgstr "Цю сторінку неможливо завантажити"
+
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+msgid "Continue anyway (not secure)"
+msgstr "Продовжити все одно (небезпечно)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Відкрити архівну копію (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Як підключитися"
+
+msgid "Turn Wi-Fi on"
+msgstr "Ввімкніть Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Натисніть і утримуйте піктограму Wi-Fi на домашньому екрані, щоб вибрати мережу"
+
+msgid "The site is checking for a full browser"
+msgstr "Сайт перевіряє наявність повноцінного браузера"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Цей сайт перевіряє браузер перед тим, як його відкрити. Перевірка виконується тут і зазвичай займає кілька секунд; якщо вона продовжує повертатися, сайт не приймає цей браузер."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Цей сайт перевіряє браузер за допомогою JavaScript, який вимкнутий у налаштуваннях браузера."
+
+msgid "This page is still building itself"
+msgstr "Ця сторінка все ще створюється"
+
+msgid "This page may need JavaScript"
+msgstr "Ця сторінка може вимагати JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Його скрипти працюють. Якщо нічого не з’являється, спробуйте перегляд у режимі читання або архівовану копію."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Невелика кількість вмісту надходила без скриптів. Увімкніть JavaScript у налаштуваннях браузера або спробуйте режим читання."
+
+msgid "Archived copy"
+msgstr "Архівована копія"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Open in a new tab"
+msgstr "Відкрити у новій вкладці"
+
+msgid "Bookmark link"
+msgstr "Закладка посилання"
+
+msgid "Copy link"
+msgstr "Скопіюйте посилання"
+
+msgid "Link copied"
+msgstr "Посилання скопійовано"
+
+msgid "Download with Downloads"
+msgstr "Завантажити з Downloads"
+
+msgid "Open picture"
+msgstr "Відкрити зображення"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Книги/Звантаження (вони з'являться у вашій бібліотеці)"
+
+msgid "the Downloads folder"
+msgstr "папка Звантаження"
+
+msgid "Save this file?"
+msgstr "Зберегти файл?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"«Звантаження» отримує його у фоновому режимі і може відновити його (посилання, які вимагають підпису працюють тільки зі Збереженням)."
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Downloads"
+msgstr "Завантаження"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Download complete"
+msgstr "Завантаження завершено"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) знаходиться в %s"
+
+msgid "Saved: %s"
+msgstr "Збережено: %s"
+
+msgid "Could not save the file"
+msgstr "Не вдалося зберегти файл"
+
+msgid "(empty)"
+msgstr "(порожній)"
+
+msgid "Choose"
+msgstr "Вибрати"
+
+msgid "Start page"
+msgstr "Початкова сторінка"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Вкладки (натисніть одну, щоб закрити її)"
+
+msgid "Close all"
+msgstr "Закрити всі"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Open in new tab"
+msgstr "Відкрити в новій вкладці"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Закладки (утримуйте)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Закладок ще немає. Відкрийте меню на сторінці і виберіть «Закладка цієї сторінки»."
+
+msgid "Clear"
+msgstr "Очистити"
+
+msgid "Clear history?"
+msgstr "Чиста історія?"
+
+msgid "Every visited page is forgotten."
+msgstr "Кожна відвідувана сторінка забуває."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Ввімкнено приватне переглядання: історія не зберігається."
+
+msgid "No pages visited yet."
+msgstr "Поки що не відвідано жодної сторінки."
+
+msgid "Back and forward"
+msgstr "Там і вперед"
+
+msgid "Smallest"
+msgstr "Найменший"
+
+msgid "Small"
+msgstr "Малий"
+
+msgid "Normal"
+msgstr "Звичайний"
+
+msgid "Large"
+msgstr "Великий"
+
+msgid "Larger"
+msgstr "Більший"
+
+msgid "Largest"
+msgstr "Найбільший"
+
+msgid "Text size"
+msgstr "Розмір тексту"
+
+msgid "Find in page"
+msgstr "Знайти на сторінці"
+
+msgid "Word or phrase"
+msgstr "Слово або фраза"
+
+msgid "Find"
+msgstr "Знайти"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "Знайдено «%s». Скористайтеся пошуком знову для наступного."
+
+msgid "“%s” is not on this page"
+msgstr "«%s» не на цій сторінці"
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "The site's"
+msgstr "Сайт"
+
+msgid "Always sans-serif"
+msgstr "Завжди без засічок"
+
+msgid "Always serif"
+msgstr "Завжди засіф"
+
+msgid "Search engine"
+msgstr "Пошуковий рушій"
+
+msgid "Private browsing"
+msgstr "Приватне переглядання"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Немає історії; куки забувають, коли браузер закривається"
+
+msgid "Block ads and trackers"
+msgstr "Блокувати рекламу та трекери"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Вимкнути для одного сайту з меню сторінки"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Сховати ліпикові панелі і баннери куки"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Виправлені заголовки, вигулькні вікна і банери згоди"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Запитувати сайти не стежити (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Блокувати куки сторонніх програм"
+
+msgid "Stops most cross-site tracking"
+msgstr "Зупиняє більшість відстеження між сайтами"
+
+msgid "Accept cookies"
+msgstr "Прийняти куки"
+
+msgid "Needed to stay logged in"
+msgstr "Потрібно залишатися в системі"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Потрібний багатьом сайтам і перевіркам браузера; вимкнено: швидші, тихіші сторінки"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Спочатку використовуйте безпечні з'єднання (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Режим світла для кожного сайту"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Тільки текст: без стилів сторінок або зображень, набагато швидше"
+
+msgid "Load pictures"
+msgstr "Завантажити зображення"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Identify as"
+msgstr "Ідентифікувати як"
+
+msgid "Clear cookies"
+msgstr "Очистити куки"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s зберігається · виходить з сайтів"
+
+msgid "Clear cookies?"
+msgstr "Очистити куки?"
+
+msgid "You will be logged out of every site."
+msgstr "Ви будете виключені з усіх сайтів."
+
+msgid "Cookies cleared"
+msgstr "Куки очистили"
+
+msgid "Clear history"
+msgstr "Очистити історію"
+
+msgid "History cleared"
+msgstr "Історія очищена"
+
+msgid "Reload blocking lists"
+msgstr "Перезавантажити списки блокування"
+
+msgid "Blocking lists reloaded"
+msgstr "Перезавантажено списки блокування"
+
+msgid "About this browser"
+msgstr "Про цей переглядач"
+
+msgid "What works and what does not"
+msgstr "Що працює, а що ні"
+
+msgid "About the browser"
+msgstr "Про браузер"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"Власний веб-двигун GlyphexOS: HTML, CSS (включаючи flexbox, медіа запиту та змінні), зображення (JPEG, PNG, GIF), безпечні з'єднання (TLS 1.2), куки, форми, блокування реклами і перегляд читача.\n"
+"\n"
+"Він запускає JavaScript (QuickJS: сучасний JavaScript, DOM, fetch, WebSockets, canvas, storage), тому більшість сайтів і перевірок браузера працюють. На екрані E Ink немає WebGL, відео або аудіо, а сторінки перемальовуються не більше двох разів на секунду. Вимкніть JavaScript в цих параметрах для швидшого, тихішого читання."
+
+msgid "Browser settings"
+msgstr "Параметри браузера"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Це посилання вимагає JavaScript (вимкнутий у налаштуваннях браузера)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "Посилання на електронну пошту та телефон не можна відкрити тут"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Встановіть програму «Звантаження», щоб відкривати магнітні посилання"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Спочатку закрити вкладку (максимум 8)"
+
+msgid "Search or enter an address"
+msgstr "Пошук або введіть адресу"
+
+msgid "Search with %s"
+msgstr "Пошук за допомогою %s"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Введіть слова для пошуку з %s або адресу, наприклад gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Пошук або введіть адресу"
+
+msgid "Reader · %s"
+msgstr "Зчитувач · %s"
+
+msgid "This is the first page"
+msgstr "Це перша сторінка"
+
+msgid "Loading %s…"
+msgstr "Завантаження %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Натисніть ✕ вгорі, щоб зупинитися."
+
+msgid "Getting the page's styles"
+msgstr "Отримання стилів сторінки"
+
+msgid "Waiting for the site"
+msgstr "Очікування на сайт"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Це файл, а не веб-сторінка (%s, %s)."
+
+msgid "unknown type"
+msgstr "невідомий тип"
+
+msgid "Uploading files is not supported yet"
+msgstr "Вивантаження файлів ще не підтримується"
+
+msgid "This button does nothing here"
+msgstr "Ця кнопка тут нічого не робить"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Ця кнопка вимагає JavaScript (вимкнутий в налаштуваннях браузера)"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "End of the page"
+msgstr "Кінець сторінки"
+
+msgid "Page %d of %d"
+msgstr "Сторінка %d з %d"
+
+msgid "Pictures %d/%d"
+msgstr "Фото %d/%d"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s реклама заблокована"
+msgstr[1] "%s реклами заблоковані"
+msgstr[2] "%s реклами заблоковано"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (basic)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Телефон (Chrome на Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Сторінки розміром з телефон; найкращий макет на цьому екрані"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Комп'ютер (Chrome на Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Сторінки на всю робочу поверхню (малий текст)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Honest (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Вказує, що це таке; деякі сайти надсилають простіші сторінки"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Проект Гутенберг (безкоштовні книги)"
+
+msgid "Standard Ebooks"
+msgstr "Стандартні електронні книги"
+
+msgid "NPR text-only news"
+msgstr "NPR text-only news"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

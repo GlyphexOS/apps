@@ -1,0 +1,326 @@
+# calendar: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(không có tiêu đề)"
+
+msgid "All day"
+msgstr "Cả ngày"
+
+msgid "the server answered %d"
+msgstr "máy chủ trả lời %d"
+
+msgid "not a calendar"
+msgstr "không phải là lịch"
+
+msgid "Does not repeat"
+msgstr "Không lặp lại"
+
+msgid "Every day"
+msgstr "Mỗi ngày"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Mỗi ngày trong tuần (thứ hai đến thứ sáu)"
+
+msgid "Every week"
+msgstr "Mỗi tuần"
+
+msgid "Every two weeks"
+msgstr "Mỗi hai tuần một lần"
+
+msgid "Every month, on this date"
+msgstr "Mỗi tháng, vào ngày này"
+
+msgid "Every month, on this weekday"
+msgstr "Mỗi tháng, vào ngày này trong tuần"
+
+msgid "Every year"
+msgstr "Mỗi năm"
+
+msgid "until %s"
+msgstr "cho đến %s"
+
+msgid "Repeats"
+msgstr "Lặp lại"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "When it starts"
+msgstr "Khi nó bắt đầu"
+
+msgid "5 minutes before"
+msgstr "5 phút trước"
+
+msgid "10 minutes before"
+msgstr "10 phút trước"
+
+msgid "30 minutes before"
+msgstr "30 phút trước"
+
+msgid "1 hour before"
+msgstr "1 giờ trước"
+
+msgid "2 hours before"
+msgstr "2 giờ trước"
+
+msgid "1 day before"
+msgstr "1 ngày trước"
+
+msgid "2 days before"
+msgstr "2 ngày trước"
+
+msgid "%d minutes before"
+msgstr "%d phút trước"
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Hour"
+msgstr "Một giờ"
+
+msgid "Minutes"
+msgstr "Một phút nữa"
+
+msgid "What is it?"
+msgstr "- Có chuyện gì vậy?"
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Starts"
+msgstr "Bắt đầu"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Kết thúc"
+
+msgid "Until and including"
+msgstr "Cho đến và bao gồm"
+
+msgid "Repeat"
+msgstr "Lặp lại"
+
+msgid "Repeat until"
+msgstr "Lặp lại cho đến khi"
+
+msgid "for ever"
+msgstr "vĩnh viễn"
+
+msgid "For ever"
+msgstr "Vĩnh viễn"
+
+msgid "Choose a day…"
+msgstr "Chọn một ngày…"
+
+msgid "Reminder"
+msgstr "Nhắc nhở"
+
+msgid "Place"
+msgstr "Địa điểm"
+
+msgid "Note"
+msgstr "Ghi chú"
+
+msgid "New event"
+msgstr "Sự kiện mới"
+
+msgid "Change the event"
+msgstr "Thay đổi sự kiện"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Reminder: %s"
+msgstr "Nhắc nhở: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Từ lịch “%s”"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Only this day"
+msgstr "Chỉ hôm nay thôi"
+
+msgid "This and all later ones"
+msgstr "Đây và tất cả các lần sau đó"
+
+msgid "The whole series"
+msgstr "Toàn bộ loạt phim"
+
+msgid "Delete “%s”?"
+msgstr "Xoá “%s”?"
+
+msgid "Change"
+msgstr "Thay đổi"
+
+msgid "Copy to mine"
+msgstr "Rõ rồi"
+
+msgid "Copied to your own events"
+msgstr "Sao chép vào các sự kiện của bạn"
+
+msgid "Event"
+msgstr "Sự kiện"
+
+msgid "read %s"
+msgstr "đọc %s"
+
+msgid "finished %s"
+msgstr "hoàn tất %s"
+
+msgid "Nothing planned"
+msgstr "Không có kế hoạch"
+
+msgid "and %d more"
+msgstr "và %d nữa"
+
+msgid "What comes next"
+msgstr "Điều gì sẽ xảy ra tiếp theo"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Không có kế hoạch gì cho năm tới. Nhấn + để thêm gì đó."
+
+msgid "today"
+msgstr "hôm nay"
+
+msgid "tomorrow"
+msgstr "ngày mai"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "trong %s ngày"
+
+msgid "Address of the calendar"
+msgstr "Địa chỉ của lịch"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Loading the calendar…"
+msgstr "Đang tải lịch…"
+
+msgid "Not added"
+msgstr "Chưa thêm"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Dùng địa chỉ kết thúc bằng .ics: trong Google Calendar nó là “Địa chỉ bí mật theo định dạng iCal” của cài đặt lịch; trong Nextcloud là “Sao chép liên kết đăng ký”."
+
+msgid "%s added"
+msgstr "%s đã được thêm vào"
+
+msgid "Jewish holidays"
+msgstr "Lễ hội Do Thái"
+
+msgid "Muslim holidays"
+msgstr "Lễ hội Hồi giáo"
+
+msgid "Christian holidays"
+msgstr "Lễ hội Cơ Đốc"
+
+msgid "Hindu holidays"
+msgstr "Ngày lễ Hindu"
+
+msgid "Holidays"
+msgstr "Ngày nghỉ"
+
+msgid "Not loaded: %s"
+msgstr "Không tải: %s"
+
+msgid "Loaded %s"
+msgstr "Đã tải %s"
+
+msgid "Rename…"
+msgstr "Đổi tên…"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Add a calendar by its address…"
+msgstr "Thêm lịch theo địa chỉ của nó…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, bất kỳ địa chỉ .ics nào. Chỉ được hiển thị ở đây, không thay đổi."
+
+msgid "Add holidays…"
+msgstr "Thêm ngày lễ…"
+
+msgid "Of a country or a religion"
+msgstr "Của một quốc gia hay một tôn giáo"
+
+msgid "Load the calendars again"
+msgstr "Tải lịch lại"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Bằng cách tự động khi bạn mở ứng dụng và một ngày đã trôi qua"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Show how much I read"
+msgstr "Cho thấy tôi đọc bao nhiêu"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Một cái bar nhỏ trong tháng, và những cuốn sách kết thúc trong một ngày"
+
+msgid "Import an .ics file…"
+msgstr "Nhập một tập tin"
+
+msgid "Choose a calendar file"
+msgstr "Chọn một tập tin lịch"
+
+msgid "Export my events"
+msgstr "Xuất khẩu sự kiện của tôi"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Như Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Lưu dưới dạng Documents/Calendar"
+
+msgid "Calendars"
+msgstr "Lịch"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Nhấn để hiển thị hoặc ẩn, giữ để đổi tên hoặc gỡ bỏ"
+
+msgid "Week"
+msgstr "Tuần"
+
+msgid "List"
+msgstr "Danh sách"
+
+msgid "Month"
+msgstr "Tháng"
+
+msgid "Calendar"
+msgstr "Lịch"
+
+msgid "Today"
+msgstr "Hôm nay"
+
+msgid "No events in that file."
+msgstr "Không có sự kiện nào trong tập tin đó."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Thêm %d sự kiện?"

@@ -1,0 +1,311 @@
+# dictionary: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Also:"
+msgstr "Также:"
+
+msgid "Did you mean?"
+msgstr "Вы имели в виду?"
+
+msgid "Starts like it"
+msgstr "Начинается так"
+
+msgid "“%s” is not in %s"
+msgstr "«%s» не в %s"
+
+msgid "any dictionary: none is switched on."
+msgstr "любой словарь: ни один не включен."
+
+msgid "your dictionaries"
+msgstr "ваши словари"
+
+msgid "Added to favourites"
+msgstr "Добавлено в избранное"
+
+msgid "Removed from favourites"
+msgstr "Удалено из избранного"
+
+msgid "Random word"
+msgstr "Случайное слово"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Reset flashcard progress"
+msgstr "Сброс прогресса флешкарты"
+
+msgid "Card reset"
+msgstr "Сброс карты"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   «%s» является формой «%s»"
+
+msgid "Type a word"
+msgstr "Введите слово"
+
+msgid "recent"
+msgstr "недавний"
+
+msgid "did you mean?"
+msgstr "вы имели в виду?"
+
+msgid "No matches"
+msgstr "Нет совпадений"
+
+msgid "Look up"
+msgstr "Найти в словаре"
+
+msgid "box %s"
+msgstr "ящик %s"
+
+msgid "Remove from favourites"
+msgstr "Удалить из избранного"
+
+msgid "in %s"
+msgstr "в %s"
+
+msgid "Recent searches"
+msgstr "Последние поиски"
+
+msgid "Favourites"
+msgstr "Избранное"
+
+msgid "Words from your books"
+msgstr "Слова из твоих книг"
+
+msgid "Words you look up appear here."
+msgstr "Здесь отображаются слова, которые вы ищете."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Нажмите звездочку на определении, чтобы сохранить слово здесь. Избранные также являются ваши флешкарты."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Здесь появляются слова, которые вы ищете во время чтения в Лекции, а также книга, из которой они взяты."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear recent searches?"
+msgstr "Очистить последние поиски?"
+
+msgid "Forget words from your books?"
+msgstr "Забыли слова из своих книг?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "Список слов, которые вы искали во время чтения, очищается."
+
+msgid "Flashcards"
+msgstr "Картинки"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "Ваши флешкарты - это ваши любимые слова%s. Чтобы добавить слово, нажмите звездочку рядом с его определением."
+
+msgid " and the words you looked up while reading"
+msgstr " и слова, которые вы искали во время чтения"
+
+msgid "OK"
+msgstr "Ладно"
+
+msgid "All done"
+msgstr "Все сделано"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"Следующие вернуться через %s день%s."
+
+msgid "Review all anyway"
+msgstr "Просмотреть все в любом случае"
+
+msgid "Done for today"
+msgstr "На сегодня сделано"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d запомнили, %d повторили"
+
+msgid "box %s of 5"
+msgstr "коробка %s из 5"
+
+msgid "new card"
+msgstr "новая карта"
+
+msgid "(no definition found)"
+msgstr "(определение не найдено)"
+
+msgid "Do you know what it means?"
+msgstr "Знаете, что это значит?"
+
+msgid "Card %d of %d"
+msgstr "Карта %d из %d"
+
+msgid "Finished"
+msgstr "Прочитано"
+
+msgid "Show the meaning"
+msgstr "Показать значение"
+
+msgid "Again"
+msgstr "Опять"
+
+msgid "I knew it"
+msgstr "Я знал это"
+
+msgid "No dictionary is switched on"
+msgstr "Словарь не включен"
+
+msgid "Dictionary"
+msgstr "Словарь"
+
+msgid "Browse which dictionary?"
+msgstr "Каким словарём?"
+
+msgid "‹  Previous"
+msgstr "‹  Предыдущий"
+
+msgid "Next  ›"
+msgstr "Далее ›"
+
+msgid "%s words%s"
+msgstr "%s слов%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  папку Словари"
+
+msgid "  ·  included"
+msgstr "  ·  входит"
+
+msgid "Move up"
+msgstr "Двигайся вверх"
+
+msgid "About this dictionary"
+msgstr "О словаре"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s записей\n"
+"%s"
+
+msgid "No description."
+msgstr "Описание отсутствует."
+
+msgid "Dictionaries"
+msgstr "Словари"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Словарь не установлен. Копирование словаря StarDict (.ifo, .idx и .dict или .dict.dz файлы) в папку Словари (/home/reader/Dictionaries) через USB или FTP."
+
+msgid "Help"
+msgstr "Помощь"
+
+msgid "Adding dictionaries"
+msgstr "Добавление словарей"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS считывает словари StarDict: скопируйте файлы .ifo, .idx и .dict (или .dict.dz) в папку или отдельно в каталог Dictionarys на карте (/home/reader/Dictionaries) через USB или FTP, затем нажмите кнопку Rescan.\n"
+"\n"
+"Нажмите на словарь, чтобы включить или выключить его; удерживайте, чтобы переместить его вверх (результаты отображаются в этом порядке). Лектерн использует те же словари."
+
+msgid "Rescan"
+msgstr "Рескан"
+
+msgid "%s dictionar%s found"
+msgstr "%s словарь%s найден"
+
+msgid "Small"
+msgstr "Мелкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Large"
+msgstr "Крупный"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Word of the day"
+msgstr "Слово дня"
+
+msgid "On the first screen"
+msgstr "На первом экране"
+
+msgid "Remember searches"
+msgstr "Запомнить поиски"
+
+msgid "Keep a list of the words you look up"
+msgstr "Ведите список слов, которые вы ищете"
+
+msgid "Words from your books in flashcards"
+msgstr "Слова из ваших книг в флешкартах"
+
+msgid "Not only favourites"
+msgstr "Не только любимые"
+
+msgid "Which to search, in which order"
+msgstr "Какие искать, в каком порядке"
+
+msgid "Reset all flashcards?"
+msgstr "Сбросить все карточки?"
+
+msgid "Every card starts again from the first box."
+msgstr "Каждая карта начинается снова с первой коробки."
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Flashcards reset"
+msgstr "Сброс флешкарт"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Look up a word"
+msgstr "Поиск слов"
+
+msgid "WORD OF THE DAY"
+msgstr "СЛОВО ДНЯ"
+
+msgid "None yet"
+msgstr "Пока нет"
+
+msgid "Star words to keep them"
+msgstr "Звездные слова"
+
+msgid "Looked up in Lectern"
+msgstr "Посмотрел в скамейку"
+
+msgid "%s to review today"
+msgstr "%s для просмотра сегодня"
+
+msgid "Nothing to review"
+msgstr "Нет ничего"
+
+msgid "Browse A–Z"
+msgstr "Просмотр от А до Я"
+
+msgid "Learn something new"
+msgstr "Узнайте что-то новое"
+
+msgid "No dictionary"
+msgstr "Нет словаря"

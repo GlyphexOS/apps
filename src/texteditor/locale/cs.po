@@ -1,0 +1,186 @@
+# texteditor: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Nelze uložit: %s"
+
+msgid "Saved"
+msgstr "Uloženo"
+
+msgid "New text"
+msgstr "Nový text"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · binární soubor (pouze prohlížení)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Klepnutím upravíte řádek  ·  přejetím nebo klepnutím na strany můžete otáčet stránky"
+
+msgid "End of the file"
+msgstr "Konec souboru"
+
+msgid "Line %s"
+msgstr "Řádek %s"
+
+msgid "Edit from here"
+msgstr "Upravte odsud"
+
+msgid "Insert a line above"
+msgstr "Vložit řádek výše"
+
+msgid "Insert a line below"
+msgstr "Vložit řádek níže"
+
+msgid "Duplicate line"
+msgstr "Duplicitní řádek"
+
+msgid "Delete line"
+msgstr "Odstranit řádek"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Toto je binární soubor: jeho úprava by jej poškodila"
+
+msgid "Lines %d–%d"
+msgstr "Řádky %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Soubor je velký: upravte jej část po části (klepněte na řádek)"
+
+msgid "Continued from the top"
+msgstr "Pokračujeme od začátku"
+
+msgid "“%s” not found"
+msgstr "„%s“ nebyl nalezen"
+
+msgid "Find"
+msgstr "Najít"
+
+msgid "Save as"
+msgstr "Uložit jako"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Replace %s?"
+msgstr "Nahradit %s?"
+
+msgid "A file with that name exists there."
+msgstr "Soubor s tímto názvem tam existuje."
+
+msgid "Replace"
+msgstr "Vyměňte"
+
+msgid "Save changes to %s?"
+msgstr "Uložit změny do %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "V opačném případě budou vaše změny ztraceny."
+
+msgid "Don't save"
+msgstr "Nešetřete"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Save as…"
+msgstr "Uložit jako…"
+
+msgid "Edit the whole file"
+msgstr "Upravte celý soubor"
+
+msgid "Go to line…"
+msgstr "Přejít na řádek…"
+
+msgid "Go to line (1–%s)"
+msgstr "Přejít na řádek (1–%s)"
+
+msgid "Go"
+msgstr "Přejít"
+
+msgid "Find next"
+msgstr "Najít další"
+
+msgid "Don't wrap long lines"
+msgstr "Nezavírejte dlouhé linky"
+
+msgid "Wrap long lines"
+msgstr "Obal dlouhé šňůry"
+
+msgid "Proportional font"
+msgstr "Proporcionální písmo"
+
+msgid "Monospace font"
+msgstr "Monospace font"
+
+msgid "Text size…"
+msgstr "Velikost textu…"
+
+msgid "Text size"
+msgstr "Velikost textu"
+
+msgid "Small"
+msgstr "Malé"
+
+msgid "Medium"
+msgstr "Střední"
+
+msgid "Normal"
+msgstr "Běžné"
+
+msgid "Large"
+msgstr "Velké"
+
+msgid "Extra large"
+msgstr "Extra velký"
+
+msgid "Hide line numbers"
+msgstr "Skrýt čísla řádků"
+
+msgid "Show line numbers"
+msgstr "Zobrazit čísla řádků"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Používejte unixové konce řádků (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Používejte konce řádků systému Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Formát JSON"
+
+msgid "Reload from the card"
+msgstr "Dobít z karty"
+
+msgid "Text Editor"
+msgstr "Textový editor"
+
+msgid "Edit page"
+msgstr "Upravit stránku"
+
+msgid "Cannot open %s: %s"
+msgstr "Nelze otevřít %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Vypadá to jako binární soubor: zobrazeno jen pro čtení"
+
+msgid "Start an empty file"
+msgstr "Začněte prázdný soubor"
+
+msgid "Open a file…"
+msgstr "Otevřít soubor…"
+
+msgid "Choose with the file manager"
+msgstr "Vyberte si ve správci souborů"
+
+msgid "Open a text file"
+msgstr "Otevřete textový soubor"

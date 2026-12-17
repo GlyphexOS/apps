@@ -1,0 +1,186 @@
+# texteditor: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Không thể lưu: %s"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "New text"
+msgstr "Văn bản mới"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · tập tin nhị phân (chỉ xem)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Nhấn vào một dòng để sửa nó  ·  kéo hoặc chạm vào các cạnh để lật trang"
+
+msgid "End of the file"
+msgstr "Kết thúc tập tin"
+
+msgid "Line %s"
+msgstr "Đường %s"
+
+msgid "Edit from here"
+msgstr "Sửa từ đây"
+
+msgid "Insert a line above"
+msgstr "Chèn một dòng ở trên"
+
+msgid "Insert a line below"
+msgstr "Chèn một dòng dưới đây"
+
+msgid "Duplicate line"
+msgstr "Đường chéo"
+
+msgid "Delete line"
+msgstr "Xoá dòng"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Đây là một tập tin nhị phân: sửa đổi nó sẽ làm hỏng nó"
+
+msgid "Lines %d–%d"
+msgstr "Các dòng %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Tập tin lớn: sửa từng phần một (nhấp vào một dòng)"
+
+msgid "Continued from the top"
+msgstr "Tiếp tục từ trên xuống dưới"
+
+msgid "“%s” not found"
+msgstr "Không tìm thấy “%s"
+
+msgid "Find"
+msgstr "Tìm"
+
+msgid "Save as"
+msgstr "Lưu như"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Replace %s?"
+msgstr "Thay thế %s?"
+
+msgid "A file with that name exists there."
+msgstr "Một tập tin có tên đó tồn tại ở đó."
+
+msgid "Replace"
+msgstr "Thay thế"
+
+msgid "Save changes to %s?"
+msgstr "Lưu thay đổi vào %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Nếu không."
+
+msgid "Don't save"
+msgstr "Đừng tiết kiệm"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Save as…"
+msgstr "Lưu như…"
+
+msgid "Edit the whole file"
+msgstr "Sửa đổi toàn bộ tập tin"
+
+msgid "Go to line…"
+msgstr "Đi đến dòng…"
+
+msgid "Go to line (1–%s)"
+msgstr "Đi đến dòng (1–%s)"
+
+msgid "Go"
+msgstr "Đi"
+
+msgid "Find next"
+msgstr "Tìm tiếp theo"
+
+msgid "Don't wrap long lines"
+msgstr "Đừng bao quanh các dòng dài"
+
+msgid "Wrap long lines"
+msgstr "Bọc vòng sợi dài"
+
+msgid "Proportional font"
+msgstr "Phông chữ tỷ lệ"
+
+msgid "Monospace font"
+msgstr "Phông chữ đơn khoảng"
+
+msgid "Text size…"
+msgstr "Cỡ chữ…"
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "Small"
+msgstr "Nhỏ"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Normal"
+msgstr "Bình thường"
+
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Extra large"
+msgstr "Rất lớn"
+
+msgid "Hide line numbers"
+msgstr "Ẩn số dòng"
+
+msgid "Show line numbers"
+msgstr "Hiện số dòng"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Dùng kết thúc dòng Unix (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Dùng kết thúc dòng Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Dạng thức JSON"
+
+msgid "Reload from the card"
+msgstr "Đổ lại từ thẻ"
+
+msgid "Text Editor"
+msgstr "Bộ biên tập văn bản"
+
+msgid "Edit page"
+msgstr "Sửa trang"
+
+msgid "Cannot open %s: %s"
+msgstr "Không thể mở %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Trông giống như một tập tin nhị phân: chỉ được xem"
+
+msgid "Start an empty file"
+msgstr "Bắt đầu với một tập tin rỗng"
+
+msgid "Open a file…"
+msgstr "Mở tập tin…"
+
+msgid "Choose with the file manager"
+msgstr "Chọn với trình quản lý tập tin"
+
+msgid "Open a text file"
+msgstr "Mở tập tin văn bản"

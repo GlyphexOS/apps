@@ -1,0 +1,611 @@
+# hardcover: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "하드커버: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "홈 폴더에 “Hardcover client id.txt”가 없습니다."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Hardcover 앱의 Client ID를 입력합니다."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "이것은 클라이언트 ID와 같지 않습니다."
+
+msgid "no connection"
+msgstr "연결이 안 됩니다"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Hardcover는 이 클라이언트 ID를 모릅니다. hardcover.app/account/developer-apps에서 앱 아래에 있는지 확인한 다음 \"변경\"을 탭하여 다시 입력하십시오."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Hardcover 앱에서 코드로 로그인할 수 없습니다. hardcover.app/account/developer-apps에서 편집하고 \"장치 승인 부여\"를 켜십시오."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Hardcover 앱의 권한이 없습니다. hardcover %s."
+
+msgid "no answer"
+msgstr "답장이 없습니다"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "먼저 Hardcover 앱의 Client ID를 입력합니다."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "홈 폴더에 “Hardcover token.txt”가 없습니다."
+
+msgid "Type the token."
+msgstr "토큰을 입력하세요."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Hardcover는 이 토큰을 받아들이지 않았습니다. %s에서 새 폴더를 만듭니다."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover 님이 %s 에게 대답했습니다"
+
+msgid "not signed in"
+msgstr "로그인되지 않았습니다"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "hardcover가 이달에 허용하는 %d 요청이 사용되었습니다"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Hardcover 이 독자가 사인 아웃되었습니다"
+
+msgid "signed out by Hardcover"
+msgstr "하드커버에 의해 서명되었습니다"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "토큰이 수락되지 않았습니다(기한 만료 또는 해지됨)"
+
+msgid "no user"
+msgstr "사용자 없음"
+
+msgid "Want to read"
+msgstr "읽고 싶어요"
+
+msgid "Currently reading"
+msgstr "현재 읽고 있습니다"
+
+msgid "Read"
+msgstr "읽기"
+
+msgid "Paused"
+msgstr "일시 정지됨"
+
+msgid "Did not finish"
+msgstr "끝내지 못했습니다"
+
+msgid "Ignored"
+msgstr "무시"
+
+msgid "no results"
+msgstr "검색결과 없음"
+
+msgid "just now"
+msgstr "방금"
+
+msgid "%s min ago"
+msgstr "%s 분 전"
+
+msgid "%s h ago"
+msgstr "%s 시간 전"
+
+msgid "%s d ago"
+msgstr "%s 일 전"
+
+msgid "Library"
+msgstr "서재"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Lists"
+msgstr "목록"
+
+msgid "Goals"
+msgstr "목표"
+
+msgid "Sync"
+msgstr "동기화"
+
+msgid "Sign in to Hardcover"
+msgstr "Hardcover에 로그인하세요"
+
+msgid "On your phone or computer, open"
+msgstr "휴대폰 또는 컴퓨터에서 열기"
+
+msgid "and enter this code:"
+msgstr "그리고 이 코드를 입력하십시오:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "귀하의 Hardcover 앱을 승인하기를 기다리는 중…"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Personal token"
+msgstr "개인 토큰"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s를 열어 토큰을 만듭니다. 다음과 같은 권한을 부여합니다: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "여기에 토큰을 입력하거나 이 리더의 홈 폴더에 “Hardcover token.txt”로 저장하고 파일에서 읽으십시오. 토큰이 작동하면 파일이 삭제됩니다."
+
+msgid "Type the token"
+msgstr "토큰을 입력하세요"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "“Hardcover token"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Hardcover"
+msgstr "하드커버"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "읽은 책을 추적하고, 책에 대한 평가와 리뷰를 하며, 계속해서 독서 목표를 세우세요. 이 코보에서 읽는 동안, 진행 상황은 하드커버로 자동으로 이동됩니다."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "자신만의 Hardcover 앱을 연결합니다"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s를 엽니다."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr ""
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "여기에 앱의 클라이언트 ID를 입력합니다. 그것은 오직 당신만의 것입니다: 당신이 하는 일은 당신 자신의 하드커버 한계 내에서 유지됩니다."
+
+msgid "Type the Client ID"
+msgstr "클라이언트 ID를 입력합니다"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "“하드커버 클라이언트 id"
+
+msgid "Sign in with a code"
+msgstr "코드로 로그인합니다"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "휴대폰이나 컴퓨터에서 승인: Kobo에 비밀번호를 입력하지 않습니다."
+
+msgid "Your Hardcover app: %s"
+msgstr "하드커버 앱: %s"
+
+msgid "Change"
+msgstr "변경"
+
+msgid "Use a personal token instead"
+msgstr "대신 개인 토큰을 사용하세요"
+
+msgid "Signed in as %s"
+msgstr "%s로 로그인했습니다"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "로그인했지만 프로필을 읽을 수 없습니다: %s"
+
+msgid "The code expired. Try again."
+msgstr "코드가 만료되었습니다. 다시 시도해 보세요."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "하드커버 판에 대한 로그인이 거부되었습니다."
+
+msgid "Sign-in failed: %s"
+msgstr "로그인 실패: %s"
+
+msgid "Signed in"
+msgstr "로그인했습니다"
+
+msgid "Connect to Wi-Fi first"
+msgstr "먼저 Wi-Fi에 연결하세요"
+
+msgid "Checking the token…"
+msgstr "토큰 확인 중…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "클라이언트 ID 저장: 이제 코드로 로그인하십시오"
+
+msgid "Asking Hardcover for a code…"
+msgstr "코드를 요청하는 하드커버…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "Hardcover 앱의 클라이언트 ID"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "hardcover"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Your Hardcover token"
+msgstr "하드커버 토큰이에요"
+
+msgid "Paste or type the whole token"
+msgstr "전체 토큰을 붙여넣거나 입력합니다"
+
+msgid "Sign in"
+msgstr "로그인"
+
+msgid "Reading"
+msgstr "읽기"
+
+msgid "Reading all your shelves…"
+msgstr "선반을 읽고 있네요…"
+
+msgid "Looking for changes…"
+msgstr "변화를 찾고 있습니다…"
+
+msgid "Could not load: %s"
+msgstr "로드할 수 없음: %s"
+
+msgid "Loading your books…"
+msgstr "책을 로드 중…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Wi-Fi에 연결하여 책을 보세요."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "아직 이 선반에 아무것도 없습니다. 검색에서 도서를 찾거나 이 Kobo에서 책을 읽기 시작하세요."
+
+msgid "%s pages%s"
+msgstr "%s 페이지%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹ 페이지 %d / %d  ›"
+
+msgid "Refresh"
+msgstr "새로 고침"
+
+msgid "Title, author, series or ISBN"
+msgstr "제목, 저자, 시리즈 또는 ISBN"
+
+msgid "Search failed: %s"
+msgstr "검색 실패: %s"
+
+msgid "Searching Hardcover…"
+msgstr "하드커버 검색 중…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Hardcover에서 원하는 책을 찾은 다음 상태를 설정하고, 평가하거나 목록에 추가합니다."
+
+msgid "No books found."
+msgstr "책을 찾을 수 없습니다."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s권"
+
+msgid "%s pages"
+msgstr "%s 페이지"
+
+msgid "%s readers"
+msgstr "%s 리더"
+
+msgid "Search Hardcover"
+msgstr "검색 하드커버"
+
+msgid "Everyone"
+msgstr "모두들요"
+
+msgid "Followers"
+msgstr "팔로워"
+
+msgid "Only me"
+msgstr "나만"
+
+msgid "Book"
+msgstr "책"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "하드커버: ★ %.2f (%s 평가)"
+
+msgid "YOUR SHELF"
+msgstr "선반이요"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "YOUR RATING"
+msgstr "귀하의 평가입니다"
+
+msgid "PROGRESS"
+msgstr "진행 중입니다"
+
+msgid "page %d of %d"
+msgstr "%2$d의 %1$d 페이지"
+
+msgid "page %s"
+msgstr "페이지 %s"
+
+msgid "Update"
+msgstr "업데이트"
+
+msgid "Journal"
+msgstr "일기"
+
+msgid "Add to list"
+msgstr "목록에 추가하기"
+
+msgid "Review"
+msgstr "리뷰"
+
+msgid "On this Kobo: %s · synced"
+msgstr "이 코보에 대해서는: %s · 동기화되었습니다"
+
+msgid "Put it on a shelf first"
+msgstr "먼저 선반에 올려놓으세요"
+
+msgid "Not changed: %s"
+msgstr "변경되지 않음: %s"
+
+msgid "Remove from your shelves?"
+msgstr "선반에서 빼버리세요?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "이 책에 대한 평가, 리뷰 및 읽은 내용이 삭제됩니다."
+
+msgid "Page you are on"
+msgstr "현재 페이지입니다"
+
+msgid "Page"
+msgstr "페이지"
+
+msgid "A page number, please"
+msgstr "페이지 번호를 주세요"
+
+msgid "+ Add a note"
+msgstr "+ 메모 추가"
+
+msgid "Note about %s"
+msgstr "%s에 대한 주의"
+
+msgid "this book"
+msgstr "이 책"
+
+msgid "Your thoughts…"
+msgstr "당신의 생각…"
+
+msgid "Who can see it?"
+msgstr "누가 볼 수 있을까요?"
+
+msgid "Note saved"
+msgstr "메모 저장됨"
+
+msgid "+ Add a quote"
+msgstr "+ 인용문을 추가합니다"
+
+msgid "Quote from %s"
+msgstr "%s 에서 인용"
+
+msgid "The line you want to remember"
+msgstr "기억하고 싶은 문장입니다"
+
+msgid "Quote saved"
+msgstr "인용구 저장됨"
+
+msgid "Could not load the journal"
+msgstr "저널을 불러올 수 없습니다"
+
+msgid "Reading journal"
+msgstr "일기를 읽고 있다"
+
+msgid "%s books"
+msgstr "%s 책"
+
+msgid "Added to %s"
+msgstr "%s에 추가되었습니다"
+
+msgid "Add to a list"
+msgstr "목록에 추가하기"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "아직 리스트가 없으시다면 hardcover.app.에서 만들어 보세요."
+
+msgid "Your review"
+msgstr "리뷰"
+
+msgid "What did you think?"
+msgstr "뭐라고 생각했어?"
+
+msgid "Publish"
+msgstr "게시하라"
+
+msgid "Spoilers?"
+msgstr "스포일러?"
+
+msgid "Does your review reveal the plot?"
+msgstr "리뷰에서 줄거리가 드러나는가?"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "Review saved"
+msgstr "리뷰 저장됨"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "Your lists"
+msgstr "귀하의 목록"
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "아직 목록이 없습니다. hardcover.app에서 만든 목록이 여기에 나타납니다."
+
+msgid "This list is empty."
+msgstr "이 목록은 비어 있습니다."
+
+msgid "Refreshing…"
+msgstr "맛있게 먹고…"
+
+msgid "You"
+msgstr "나"
+
+msgid " · %s books"
+msgstr " · %s 책"
+
+msgid "READING GOALS"
+msgstr "목표를 읽는다"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "아직 독서 목표가 없습니다. hardcover.app에 하나를 설정하세요(예: 올해 24권) 그리고 여기에서 따라가세요."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%2$d개 중 %1$d번째 %3$s · %4$s에서 %5$s까지"
+
+msgid "while you read, every 15 minutes"
+msgstr "15분마다 읽는 동안"
+
+msgid "while you read, every half hour"
+msgstr ""
+
+msgid "while you read, every hour"
+msgstr "읽는 동안, 매 시간"
+
+msgid "while you read, every 3 hours"
+msgstr "3시간마다 읽는 동안"
+
+msgid "Sync from this Kobo"
+msgstr "이 Kobo에서 동기화합니다"
+
+msgid "Syncing now…"
+msgstr "지금 동기화 중…"
+
+msgid "Last sync %s"
+msgstr "마지막 동기화 %s"
+
+msgid "Not synced yet"
+msgstr "아직 동기화되지 않았습니다"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s권이 연결되었습니다"
+
+msgid "Sync now"
+msgstr "지금 동기화하세요"
+
+msgid "Sync in the background"
+msgstr "백그라운드에서 동기화합니다"
+
+msgid "Link books by themselves"
+msgstr "책들을 스스로 연결합니다"
+
+msgid "when the title and an author clearly match"
+msgstr "제목과 저자가 명확하게 일치하는 경우"
+
+msgid "Mark books as read"
+msgstr "책을 읽은 것으로 표시합니다"
+
+msgid "when you finish them on this Kobo"
+msgstr "이 코보에서 그것들을 마칠 때"
+
+msgid "Share reading goals"
+msgstr "독서 목표를 공유합니다"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "연간 목표는 여기와 하드커버에 동일하게 유지됩니다"
+
+msgid "Share highlights as quotes"
+msgstr "강조된 부분을 인용문으로 공유하세요"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "새로운 하이라이트는 읽기 저널(%s)로 이동합니다"
+
+msgid "%d of %d requests used this month"
+msgstr "이달에 사용된 %2$d개의 요청 중 %1$d개"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "일치하는 값이 필요합니다(%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "탭하여 하드커버 책을 선택합니다"
+
+msgid "WHAT WAS SENT"
+msgstr "보낸 것이 무엇인가요"
+
+msgid "Nothing yet."
+msgstr "아직은 아무것도 없어요."
+
+msgid "Sign out%s"
+msgstr "%s 로그아웃"
+
+msgid " · %s pages"
+msgstr " · %s 페이지"
+
+msgid "Linked"
+msgstr "연결되었습니다"
+
+msgid "Search Hardcover…"
+msgstr "검색 하드커버…"
+
+msgid "Search for %s"
+msgstr "%s 를"
+
+msgid "It is not on Hardcover"
+msgstr "하드커버가 아닙니다"
+
+msgid "Never sync this book"
+msgstr "이 책을 동기화하지 않습니다"
+
+msgid "Which book is “%s”?"
+msgstr "“%s”는 어떤 책입니까?"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "요청"
+
+msgid "Free member: 5,000 a month"
+msgstr "무료 회원: 월 5,000"
+
+msgid "Supporter: 50,000 a month"
+msgstr "지지자: 월 50,000"
+
+msgid "Who can see the quotes?"
+msgstr "인용문을 볼 수 있는 사람은 누구입니까?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Hardcover에서 로그아웃하시겠습니까?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "이 리더는 동기화를 중지합니다. 하드커버에 있는 데이터는 그대로 유지됩니다."
+
+msgid "Sign out"
+msgstr "로그아웃"
+
+msgid "not sent: %s"
+msgstr "보내지 않음: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "하드커버는 변경을 거부했습니다: %s"
+
+msgid "already syncing"
+msgstr "이미 동기화 중입니다"
+
+msgid "waiting for Wi-Fi"
+msgstr "wi-Fi를 기다리고 있습니다"
+
+msgid "saving requests for later this month"
+msgstr "이달 말까지 요청을 저장합니다"
+
+msgid "could not read your shelves: %s"
+msgstr "선반을 읽을 수 없습니다: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "“%s” 를 Hardcover에 연결했습니다"
+
+msgid "search for “%s” failed: %s"
+msgstr "“%s” 검색 실패: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: 하드커버 책을 선택하십시오"

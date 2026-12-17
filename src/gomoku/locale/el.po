@@ -1,0 +1,149 @@
+# gomoku: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Εύκολο"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Hard"
+msgstr "Δύσκολο"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Two players"
+msgstr "Δύο παίκτες"
+
+msgid "You (%s) vs computer · %s"
+msgstr ""
+
+msgid "Thinking…"
+msgstr "Σκέφτεται…"
+
+msgid "%s to play"
+msgstr "%s για να παίξετε"
+
+msgid "Black"
+msgstr "Μαύρο"
+
+msgid "White"
+msgstr "Λευκό"
+
+msgid "Your move"
+msgstr "Η σειρά σου"
+
+msgid "Five or more in a row wins"
+msgstr "Πέντε ή περισσότερα στη σειρά κερδίζουν"
+
+msgid "Exactly five in a row wins"
+msgstr "Ακριβώς πέντε στη σειρά κερδίζει"
+
+msgid "%s wins"
+msgstr "Ο %s κερδίζει"
+
+msgid "You win!"
+msgstr "Κερδίζετε!"
+
+msgid "The computer wins"
+msgstr "Ο υπολογιστής κερδίζει"
+
+msgid "Look"
+msgstr "Κοίτα"
+
+msgid "New game"
+msgstr "Νέο παιχνίδι"
+
+msgid "Draw: the board is full"
+msgstr "Ισοπαλία: το ταμπλό είναι γεμάτο"
+
+msgid "Look ahead (at most)"
+msgstr "Κοίτα μπροστά (το πολύ)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s κίνηση"
+msgstr[1] "%s κινήσεις"
+
+msgid "Thinking time"
+msgstr "Ώρα για σκέψη"
+
+msgid "%s s at most"
+msgstr ""
+
+msgid "Moves considered"
+msgstr "Κίνηση σκεπτόμενη"
+
+msgid "Randomness"
+msgstr "Τυχαιότητα"
+
+msgid "Attack or defence"
+msgstr "Επίθεση ή άμυνα"
+
+msgid "Custom computer"
+msgstr "Προσαρμοσμένος υπολογιστής"
+
+msgid "Gomoku"
+msgstr "Γκομόκου"
+
+msgid "five or more"
+msgstr "πέντε ή περισσότερα"
+
+msgid "exactly five"
+msgstr "ακριβώς πέντε"
+
+msgid "Level"
+msgstr "Επίπεδο"
+
+msgid "Thinks a few seconds"
+msgstr "Σκέφτεται για λίγα δευτερόλεπτα"
+
+msgid "Opponent"
+msgstr "Αντίπαλος"
+
+msgid "The computer"
+msgstr "Ο υπολογιστής"
+
+msgid "A friend on this reader"
+msgstr "Ένας φίλος σε αυτό το πρόγραμμα ανάγνωσης"
+
+msgid "Who starts"
+msgstr "Ποιος αρχίζει"
+
+msgid "You (black)"
+msgstr "Εσύ (μαύρος)"
+
+msgid "Random"
+msgstr "Τυχαία"
+
+msgid "Rules"
+msgstr "Κανόνες"
+
+msgid "Five or more in a row"
+msgstr "Πέντε ή περισσότερα στη σειρά"
+
+msgid "Exactly five"
+msgstr "Ακριβώς πέντε"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Ακριβώς πέντε (οι υπεργραμμές δεν κερδίζουν)"
+
+msgid "Statistics"
+msgstr "Στατιστικά"
+
+msgid "%s won, %s lost at %s"
+msgstr ""
+
+msgid "No games yet"
+msgstr "Δεν υπάρχουν παιχνίδια ακόμα"
+
+msgid "Undo"
+msgstr "Αναίρεση"
+
+msgid "Options"
+msgstr "Επιλογές"

@@ -1,0 +1,613 @@
+# hardcover: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "आपका लक्ष्य बनाया नहीं जा सका हैडकवर: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "अपने होम फ़ोल्डर में कोई “हार्डकवर क्लाइंट id.txt” नहीं है।"
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "अपने हार्डकवर ऐप का क्लाइंट आईडी टाइप करें।"
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "यह क्लाइंट आईडी की तरह नहीं दिखता है: अपने ऐप के तहत दिखाई देने वाली एक कॉपी को hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "कोई कनेक्शन नहीं"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "हार्डकवर को यह क्लाइंट आईडी नहीं पता है। इसे अपने ऐप के तहत hardcover.app/account/developer-apps पर जाँचें, फिर इसे फिर से टाइप करने के लिए “Change” टैप करें।"
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "आपका हार्डकवर ऐप कोड के साथ साइन-इन की अनुमति नहीं देता है। इसे hardcover.app/account/developer-apps पर संपादित करें और “डिवाइस प्राधिकरण अनुदान” को चालू करें।"
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "आपके हार्डकवर ऐप में अनुमतियां नहीं हैं। इसे hardcover %s."
+
+msgid "no answer"
+msgstr "कोई जवाब नहीं"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "पहले अपने हार्डकवर ऐप का क्लाइंट आईडी टाइप करें।"
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "अपने होम फ़ोल्डर में कोई “हार्डकवर टोकन.txt” नहीं है।"
+
+msgid "Type the token."
+msgstr "टोकन टाइप करें।"
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "हार्डकवर ने इस टोकन को स्वीकार नहीं किया। %s पर एक नया बनाएँ।"
+
+msgid "Hardcover answered %s"
+msgstr "हार्डकवर ने जवाब दिया %s"
+
+msgid "not signed in"
+msgstr "आप लॉग इन नहीं हैं"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "हार्डकवर इस महीने जो %d अनुरोध स्वीकार करता है, वे सभी खत्म हो चुके हैं"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "हार्डकवर ने इस रीडर पर साइन आउट किया है: फिर से साइन इन करें"
+
+msgid "signed out by Hardcover"
+msgstr "हार्डकवर द्वारा हस्ताक्षरित"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "टोकन स्वीकार नहीं किया गया (म्याद समाप्त या रद्द)"
+
+msgid "no user"
+msgstr "कोई उपयोक्ता नहीं"
+
+msgid "Want to read"
+msgstr "पढ़ना चाहता हूँ"
+
+msgid "Currently reading"
+msgstr "वर्तमान में पढ़ रहे हैं"
+
+msgid "Read"
+msgstr "पढ़ें"
+
+msgid "Paused"
+msgstr "ठहरा हुआ"
+
+msgid "Did not finish"
+msgstr "समाप्त नहीं हुआ"
+
+msgid "Ignored"
+msgstr "अनदेखा"
+
+msgid "no results"
+msgstr "कोई परिणाम नहीं"
+
+msgid "just now"
+msgstr "अभी-अभी"
+
+msgid "%s min ago"
+msgstr "%s मिनट पहले"
+
+msgid "%s h ago"
+msgstr "%s घंटे पहले"
+
+msgid "%s d ago"
+msgstr "%s अगस्त को"
+
+msgid "Library"
+msgstr "लाइब्रेरी"
+
+msgid "Search"
+msgstr "खोजें"
+
+msgid "Lists"
+msgstr "सूची"
+
+msgid "Goals"
+msgstr "लक्ष्य"
+
+msgid "Sync"
+msgstr "सिंक"
+
+msgid "Sign in to Hardcover"
+msgstr "हार्डकवर में लॉग इन करें"
+
+msgid "On your phone or computer, open"
+msgstr "अपने फोन या कंप्यूटर पर, खोलें"
+
+msgid "and enter this code:"
+msgstr "और इस कोड को दर्ज करें:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "आपके द्वारा अपने हार्डकवर ऐप को मंजूरी देने के लिए इंतज़ार कर रहा हूँ…"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Personal token"
+msgstr "व्यक्तिगत टोकन"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "एक फोन या कंप्यूटर पर, हार्डकवर में लॉग इन करें और टोकन बनाने के लिए %s खोलें। इसे ये अनुमतियाँ दें: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "टोकन यहाँ टाइप करें, या इसे इस रीडर के होम फ़ोल्डर में “हार्डकवर टोकन.txt” के रूप में सहेजें (यूएसबी या एफटीपी के माध्यम से) और इसे फ़ाइल से पढ़ें। एक बार टोकन काम करने पर फ़ाइल को मिटाया जाता है।"
+
+msgid "Type the token"
+msgstr "टोकन टाइप करें"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "“हार्डकवर टोकन"
+
+msgid "Back"
+msgstr "वापस"
+
+msgid "Hardcover"
+msgstr "हार्ड कवर"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "आप क्या पढ़ते हैं, किताबों का मूल्यांकन और समीक्षा करें, पढ़ने के लक्ष्य बनाए रखें। जब आप इस कोबो पर पढ़ रहे होते हैं, तो आपकी प्रगति खुद ही हार्डकवर में जाती है।"
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "अपने खुद के हार्डकवर ऐप को (एक बार) कनेक्ट करें"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "फोन या कंप्यूटर पर, हार्डकवर में लॉग इन करें और %s खोलें।"
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "“मोबाइल, डेस्कटॉप या सीएलआई” चुनें, कोई भी नाम (उदाहरण के लिए, मोबाइल, डेस्कटॉप या सीएलआई)। “मेरा कोबो”), “डिवाइस प्राधिकरण अनुदान” चालू रखें और चेक करें: %s. सहेजें।"
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "यहाँ ऐप का क्लाइंट आईडी टाइप करें। यह सिर्फ आपका है: जो भी आप करते हैं वह अपनी ही हार्डकवर सीमाओं के भीतर रहता है।"
+
+msgid "Type the Client ID"
+msgstr "क्लाइंट आईडी टाइप करें"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "“हार्डकवर क्लाइंट id"
+
+msgid "Sign in with a code"
+msgstr "कोड के साथ लॉग इन करें"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "आप अपने फोन या कंप्यूटर पर मंजूरी देते हैं: कोबो पर कोई पासवर्ड टाइप नहीं किया जाता है।"
+
+msgid "Your Hardcover app: %s"
+msgstr "आपका हार्डकवर ऐप: %s"
+
+msgid "Change"
+msgstr "बदलें"
+
+msgid "Use a personal token instead"
+msgstr "इसके बजाय एक व्यक्तिगत टोकन का उपयोग करें"
+
+msgid "Signed in as %s"
+msgstr "%s के रूप में साइन इन किया गया"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "आप लॉगइन हो गए, लेकिन आपका प्रोफ़ाइल पढ़ा नहीं जा सका: %s"
+
+msgid "The code expired. Try again."
+msgstr "कोड की अवधि समाप्त हो गई है। फिर से कोशिश करें।"
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "हार्डकवर पर साइन-इन अस्वीकृत किया गया।"
+
+msgid "Sign-in failed: %s"
+msgstr "साइन-इन असफल: %s"
+
+msgid "Signed in"
+msgstr "साइन इन"
+
+msgid "Connect to Wi-Fi first"
+msgstr "पहले वाई-फाई से कनेक्ट करें"
+
+msgid "Checking the token…"
+msgstr "टोकन की जांच कर रहा है…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "क्लाइंट आईडी सहेजा गया: अब कोड के साथ लॉग इन करें"
+
+msgid "Asking Hardcover for a code…"
+msgstr "एक कोड के लिए हार्डकवर पूछ रहा है…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "अपने हार्डकवर ऐप की क्लाइंट आईडी"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "हार्डकवर"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Your Hardcover token"
+msgstr "आपका हार्डकवर टोकन"
+
+msgid "Paste or type the whole token"
+msgstr "पूरे टोकन को चिपकाएँ या टाइप करें"
+
+msgid "Sign in"
+msgstr "साइन इन करें"
+
+msgid "Reading"
+msgstr "पढ़ना"
+
+msgid "Reading all your shelves…"
+msgstr "अपने सभी शेल्फ पढ़ना…"
+
+msgid "Looking for changes…"
+msgstr "बदलावों की तलाश में…"
+
+msgid "Could not load: %s"
+msgstr "लोड नहीं कर सका: %s"
+
+msgid "Loading your books…"
+msgstr "अपनी किताबें लोड कर रहा है…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "अपनी किताबें देखने के लिए वाई-फाई से कनेक्ट करें।"
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "अभी इस शेल्फ पर कुछ नहीं है। खोज में किताबें ढूंढें, या इस कोबो पर एक पढ़ना शुरू करें।"
+
+msgid "%s pages%s"
+msgstr "%s पृष्ठ%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹  पृष्ठ %d, कुल %d ›"
+
+msgid "Refresh"
+msgstr "ताज़ा करें"
+
+msgid "Title, author, series or ISBN"
+msgstr "शीर्षक, लेखक, श्रृंखला या आईएसबीएन"
+
+msgid "Search failed: %s"
+msgstr "खोज असफल: %s"
+
+msgid "Searching Hardcover…"
+msgstr "हार्डकवर खोज रहा है…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "हार्डकवर पर किसी भी पुस्तक को ढूंढें, फिर उसकी स्थिति सेट करें, इसे रेटिंग दें या सूची में जोड़ें।"
+
+msgid "No books found."
+msgstr "कोई किताबें नहीं मिलीं।"
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s पुस्तक"
+msgstr[1] "%s पुस्तकें"
+
+msgid "%s pages"
+msgstr "%s पृष्ठ"
+
+msgid "%s readers"
+msgstr "%s पाठक"
+
+msgid "Search Hardcover"
+msgstr "खोज हार्डकवर"
+
+msgid "Everyone"
+msgstr "सबको"
+
+msgid "Followers"
+msgstr "अनुयायी"
+
+msgid "Only me"
+msgstr "सिर्फ मैं"
+
+msgid "Book"
+msgstr "किताब"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "हार्डकवर: ★ %.2f (%s रेटिंग्स)"
+
+msgid "YOUR SHELF"
+msgstr "आपकी शेल्फ"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "YOUR RATING"
+msgstr "आपकी रेटिंग"
+
+msgid "PROGRESS"
+msgstr "प्रगति"
+
+msgid "page %d of %d"
+msgstr "%2$d में से पृष्ठ %1$d"
+
+msgid "page %s"
+msgstr "पृष्ठ %s"
+
+msgid "Update"
+msgstr "अपडेट करें"
+
+msgid "Journal"
+msgstr "जर्नल"
+
+msgid "Add to list"
+msgstr "सूची में जोड़ें"
+
+msgid "Review"
+msgstr "समीक्षा"
+
+msgid "On this Kobo: %s · synced"
+msgstr "इस कोबो पर: %s · सिंक"
+
+msgid "Put it on a shelf first"
+msgstr "इसे पहले एक शेल्फ पर रखो"
+
+msgid "Not changed: %s"
+msgstr "नहीं बदला: %s"
+
+msgid "Remove from your shelves?"
+msgstr "अपने शेल्फ से हटा दें?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "इस किताब के हार्डकवर संस्करण की आपकी रेटिंग, समीक्षा और पढ़ी गई पुस्तकें मिटाई जा रही हैं।"
+
+msgid "Page you are on"
+msgstr "आप जिस पेज पर हैं वह पृष्ठ"
+
+msgid "Page"
+msgstr "पृष्ठ"
+
+msgid "A page number, please"
+msgstr "एक पृष्ठ संख्या, कृपया"
+
+msgid "+ Add a note"
+msgstr "+ एक नोट जोड़ें"
+
+msgid "Note about %s"
+msgstr "%s के बारे में ध्यान दें"
+
+msgid "this book"
+msgstr "यह पुस्तक"
+
+msgid "Your thoughts…"
+msgstr "आपके विचार…"
+
+msgid "Who can see it?"
+msgstr "कौन देख सकता है?"
+
+msgid "Note saved"
+msgstr "नोट सहेजा गया"
+
+msgid "+ Add a quote"
+msgstr "+ एक उद्धरण जोड़ें"
+
+msgid "Quote from %s"
+msgstr "%s से उद्धृत"
+
+msgid "The line you want to remember"
+msgstr "वह पंक्ति जिसे आप याद रखना चाहते हैं"
+
+msgid "Quote saved"
+msgstr "उद्धरण सहेजा गया"
+
+msgid "Could not load the journal"
+msgstr "जर्नल लोड नहीं कर सका"
+
+msgid "Reading journal"
+msgstr "जर्नल पढ़ना"
+
+msgid "%s books"
+msgstr "%s पुस्तकें"
+
+msgid "Added to %s"
+msgstr "%s में जोड़ा गया"
+
+msgid "Add to a list"
+msgstr "सूची में जोड़ें"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "आपके पास अभी तक कोई सूची नहीं है: hardcover.app."
+
+msgid "Your review"
+msgstr "आपकी समीक्षा"
+
+msgid "What did you think?"
+msgstr "तुम्हें क्या लगा?"
+
+msgid "Publish"
+msgstr "प्रकाशित करें"
+
+msgid "Spoilers?"
+msgstr "स्पॉइलर्स?"
+
+msgid "Does your review reveal the plot?"
+msgstr "क्या आपकी समीक्षा में कहानी का खुलासा हुआ है?"
+
+msgid "No"
+msgstr "नहीं"
+
+msgid "Review saved"
+msgstr "समीक्षा सहेजी गई"
+
+msgid "Yes"
+msgstr "हाँ"
+
+msgid "Your lists"
+msgstr "आपकी सूची"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "अभी तक कोई सूची नहीं है। जो सूची आप hardcover.app पर बनाते हैं वह यहाँ दिखाई देती है।"
+
+msgid "This list is empty."
+msgstr "यह सूची खाली है।"
+
+msgid "Refreshing…"
+msgstr "ताजा…"
+
+msgid "You"
+msgstr "आप"
+
+msgid " · %s books"
+msgstr " · %s पुस्तकें"
+
+msgid "READING GOALS"
+msgstr "लक्ष्यों को पढ़ना"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "अभी तक कोई पढ़ने का लक्ष्य नहीं है। हार्डकवर.एप्प पर एक सेट करें (उदाहरण के लिए: इस साल 24 किताबें) और इसे यहाँ फॉलो करें।"
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%2$d में से %1$d %3$s · %4$s से %5$s"
+
+msgid "while you read, every 15 minutes"
+msgstr "जब आप पढ़ रहे हों, तो हर 15 मिनट में"
+
+msgid "while you read, every half hour"
+msgstr "जब आप पढ़ रहे हों, तो हर आधे घंटे पर"
+
+msgid "while you read, every hour"
+msgstr "जब आप पढ़ रहे हों, हर घंटे"
+
+msgid "while you read, every 3 hours"
+msgstr "जब आप पढ़ रहे हों, हर3घंटे में"
+
+msgid "Sync from this Kobo"
+msgstr "इस कोबो से सिंक करें"
+
+msgid "Syncing now…"
+msgstr "अब सिंक कर रहा है…"
+
+msgid "Last sync %s"
+msgstr "आखिरी सिंक %s"
+
+msgid "Not synced yet"
+msgstr "अभी तक सिंक नहीं किया गया है"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s पुस्तक लिंक्ड"
+msgstr[1] "%sपुस्तकें जुड़ी हुई हैं"
+
+msgid "Sync now"
+msgstr "अब सिंक करें"
+
+msgid "Sync in the background"
+msgstr "बैकग्राउंड में सिंक्रोनाइज"
+
+msgid "Link books by themselves"
+msgstr "खुद से किताबों को लिंक करें"
+
+msgid "when the title and an author clearly match"
+msgstr "जब शीर्षक और लेखक स्पष्ट रूप से मेल खाते हैं"
+
+msgid "Mark books as read"
+msgstr "पुस्तकों को पढ़ा हुआ चिह्नित करें"
+
+msgid "when you finish them on this Kobo"
+msgstr "जब आप उन्हें इस कोबो पर समाप्त कर देते हैं"
+
+msgid "Share reading goals"
+msgstr "पढ़ने के लक्ष्यों को साझा करें"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "वार्षिक लक्ष्य यहाँ और हार्डकवर पर एक ही बनाए रखा जाता है"
+
+msgid "Share highlights as quotes"
+msgstr "उद्धरणों के रूप में हाइलाइट को साझा करें"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "नए हाइलाइट आपके पढ़ने के जर्नल (%s) में चले जाते हैं"
+
+msgid "%d of %d requests used this month"
+msgstr "इस महीने %2$d अनुरोधों में से %1$d का उपयोग किया गया"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "एक मैच की ज़रूरत है (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "हार्डकवर पुस्तक चुनने के लिए टैप करें"
+
+msgid "WHAT WAS SENT"
+msgstr "क्या भेजा गया था"
+
+msgid "Nothing yet."
+msgstr "अभी तक कुछ नहीं."
+
+msgid "Sign out%s"
+msgstr "साइन आउट करें%s"
+
+msgid " · %s pages"
+msgstr " · %s पृष्ठ"
+
+msgid "Linked"
+msgstr "लिंक्ड"
+
+msgid "Search Hardcover…"
+msgstr "खोज हार्डकवर…"
+
+msgid "Search for %s"
+msgstr "%s के लिए खोजें"
+
+msgid "It is not on Hardcover"
+msgstr "यह हार्डकवर पर नहीं है"
+
+msgid "Never sync this book"
+msgstr "इस पुस्तक को कभी भी सिंक न करें"
+
+msgid "Which book is “%s”?"
+msgstr "“%s” कौन सी किताब है?"
+
+msgid "Synced"
+msgstr "सिंचेड"
+
+msgid "Requests"
+msgstr "अनुरोध"
+
+msgid "Free member: 5,000 a month"
+msgstr "मुफ्त सदस्य: 5,000 प्रति माह"
+
+msgid "Supporter: 50,000 a month"
+msgstr "समर्थक: 50,000 प्रति माह"
+
+msgid "Who can see the quotes?"
+msgstr "कौन उद्धरण देख सकता है?"
+
+msgid "Sign out of Hardcover?"
+msgstr "हार्डकवर से साइन आउट करें?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "यह रीडर सिंक करना बंद कर देता है। हार्डकवर पर आपका डाटा रहता है।"
+
+msgid "Sign out"
+msgstr "साइन आउट करें"
+
+msgid "not sent: %s"
+msgstr "भेजा नहीं गया: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "हार्डकवर ने एक परिवर्तन से इनकार कर दिया: %s"
+
+msgid "already syncing"
+msgstr "पहले से ही सिंक कर रहा है"
+
+msgid "waiting for Wi-Fi"
+msgstr "वाई-फाई के लिए प्रतीक्षा कर रहा है"
+
+msgid "saving requests for later this month"
+msgstr "इस महीने के बाद के लिए अनुरोधों को बचा रहा है"
+
+msgid "could not read your shelves: %s"
+msgstr "मैं अपने शेल्फ पढ़ नहीं सका: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "“%s” को हार्डकवर से लिंक किया गया है"
+
+msgid "search for “%s” failed: %s"
+msgstr "“%s” के लिए खोज असफल: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: कृपया हार्डकवर पुस्तक चुनें"

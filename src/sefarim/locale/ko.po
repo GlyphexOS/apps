@@ -1,0 +1,323 @@
+# sefarim: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Chasidut"
+msgstr ""
+
+msgid "Commentary"
+msgstr ""
+
+msgid "Halakhah"
+msgstr ""
+
+msgid "Jewish Thought"
+msgstr ""
+
+msgid "Kabbalah"
+msgstr ""
+
+msgid "Liturgy"
+msgstr ""
+
+msgid "Midrash"
+msgstr ""
+
+msgid "Mishnah"
+msgstr ""
+
+msgid "Musar"
+msgstr ""
+
+msgid "Other"
+msgstr "기타"
+
+msgid "Reference"
+msgstr ""
+
+msgid "Responsa"
+msgstr ""
+
+msgid "Second Temple"
+msgstr ""
+
+msgid "Talmud"
+msgstr ""
+
+msgid "Tanakh"
+msgstr ""
+
+msgid "Targum"
+msgstr ""
+
+msgid "Tosefta"
+msgstr ""
+
+msgid "saved"
+msgstr "저장되었습니다"
+
+msgid "Library"
+msgstr "서재"
+
+msgid "More results…"
+msgstr "더 많은 결과…"
+
+msgid "Searching…"
+msgstr "검색 중…"
+
+msgid "Not found"
+msgstr "찾을 수 없음"
+
+msgid "%d result"
+msgid_plural "%d results"
+msgstr[0] "%d 결과"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Genesis 1:3, Berakhot 2a, Rashi, or any words"
+msgstr "창세기 1장 3절, 베라핫 2a, 라시 또는 어떤 단어든지"
+
+msgid "Not loaded: %s"
+msgstr "로드되지 않음: %s"
+
+msgid "Search the texts for “%s”"
+msgstr "“%s”를 텍스트에서 검색합니다"
+
+msgid "Bookmarks and notes"
+msgstr "북마크와 노트"
+
+msgid "Hold a passage while reading to bookmark it or write a note."
+msgstr "책갈피를 추가하거나 메모를 작성하기 위해 읽는 동안 구절을 길게 누르십시오."
+
+msgid "History"
+msgstr "기록"
+
+msgid "Nothing read yet."
+msgstr "아직 읽은 것이 없습니다."
+
+msgid "%d part"
+msgid_plural "%d parts"
+msgstr[0] "%d 부분"
+
+msgid "Delete the texts kept on the reader"
+msgstr "리더에 저장된 텍스트를 지우십시오"
+
+msgid "Bookmarks and notes stay"
+msgstr "북마크와 노트는 그대로 남아 있습니다"
+
+msgid "Delete the texts?"
+msgstr "텍스트를 삭제하시겠습니까?"
+
+msgid "They are loaded again when you open them."
+msgstr "열면 다시 로드됩니다."
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "On this reader"
+msgstr "이 리더기에요"
+
+msgid "Text"
+msgstr "텍스트"
+
+msgid "Original and translation, size, vowels, language"
+msgstr "원본과 번역, 크기, 모음, 언어"
+
+msgid "Books saved for reading without Wi-Fi"
+msgstr "Wi-Fi 없이도 읽을 수 있도록 저장된 책"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Sefarim"
+msgstr "세파림"
+
+msgid ""
+"The texts, translations and connections come from Sefaria.org, a non-profit library of Jewish texts. Each text carries its own licence, shown at its end.\n"
+"\n"
+"Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
+msgstr ""
+"본문, 번역 및 연결은 유대인의 본문을 수집하는 비영리 도서관인 Sefaria.org에서 가져왔습니다. 각 텍스트는 끝에 나타난 자체 라이선스를 가지고 있습니다.\n"
+"\n"
+"Hebrew 글꼴: Noto Serif Hebrew (SIL Open Font License)."
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "CONTINUE READING"
+msgstr "계속 읽어보세요"
+
+msgid "TODAY'S LEARNING"
+msgstr "오늘의 학습"
+
+msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
+msgstr "Wi-Fi를 켜면 주간 포스트, 다프 요미 등을 볼 수 있습니다."
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "LIBRARY"
+msgstr "도서관"
+
+msgid "All texts"
+msgstr "모든 텍스트"
+
+msgid "Bookmarks"
+msgstr "북마크"
+
+msgid "From Sefaria.org"
+msgstr "출처 Sefaria"
+
+msgid "Looking up the commentaries…"
+msgstr "댓글을 보는 중…"
+
+msgid "Nothing is linked to this passage."
+msgstr "이 구절과 연결된 것은 없습니다."
+
+msgid "%d places"
+msgstr "%d 곳"
+
+msgid "Commentaries and connections"
+msgstr "논평과 연결"
+
+msgid "Looking up %s…"
+msgstr "%s 찾는 중…"
+
+msgid "No entry for %s"
+msgstr "%s에 대한 항목이 없습니다"
+
+msgid "Dictionaries of Sefaria"
+msgstr "세파리아의 사전"
+
+msgid "Which word?"
+msgstr "어떤 단어?"
+
+msgid "Remove bookmark"
+msgstr "북마크 제거"
+
+msgid "Bookmark"
+msgstr "북마크"
+
+msgid "Edit note"
+msgstr "노트 편집"
+
+msgid "Add a note"
+msgstr "메모를 추가합니다"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Look up a word"
+msgstr "단어를 찾아보세요"
+
+msgid "Original and translation"
+msgstr "원본과 번역"
+
+msgid "Original only"
+msgstr "원본만"
+
+msgid "Translation only"
+msgstr "번역만 가능합니다"
+
+msgid "Vowels and cantillation marks"
+msgstr "모음과 변화모음"
+
+msgid "Vowels"
+msgstr "모음"
+
+msgid "Letters only"
+msgstr "편지만 가능합니다"
+
+msgid "Show"
+msgstr "보기"
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Hebrew points"
+msgstr "히브리어 포인트"
+
+msgid "Translation language"
+msgstr "번역 언어"
+
+msgid "English is used where a text has no translation in it"
+msgstr "번역이 없는 경우에는 영어가 사용됩니다"
+
+msgid "This text could not be loaded: %s"
+msgstr "이 텍스트를 불러올 수 없습니다: %s"
+
+msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
+msgstr "Wi-Fi가 꺼져 있습니다. 이전에 읽거나 저장한 텍스트는 그것 없이도 열 수 있습니다."
+
+msgid "This is the beginning"
+msgstr "이것이 시작입니다"
+
+msgid "This is the end"
+msgstr "이제 끝이야"
+
+msgid "Contents"
+msgstr "차례"
+
+msgid "Marked"
+msgstr "표시되어 있습니다"
+
+msgid "Mark"
+msgstr "마크"
+
+msgid "Bookmark removed"
+msgstr "북마크가 제거되었습니다"
+
+msgid "Bookmarked"
+msgstr "북마크되었습니다"
+
+msgid "Connections"
+msgstr "연결"
+
+msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
+msgstr "주석, 사전 및 메모에 대한 구절을 보관하십시오. 가운데를 눌러 메뉴를 엽니다."
+
+msgid "The contents could not be loaded: %s"
+msgstr "콘텐츠를 불러올 수 없습니다: %s"
+
+msgid "Save %s on the reader?"
+msgstr "리더에 %s를 저장하시겠습니까?"
+
+msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
+msgstr "각 부분은 한 번만 로드되므로 Wi-Fi 없이도 전체 책을 읽을 수 있습니다."
+
+msgid "It is already saved; this loads what is missing."
+msgstr "이미 저장되어 있으며, 누락된 부분을 로드합니다."
+
+msgid "%s is saved"
+msgstr "%s가 저장되었습니다"
+
+msgid "%s: %d of %d"
+msgstr ""
+
+msgid "There is no text here."
+msgstr "여기에는 텍스트가 없습니다."
+
+msgid "Another book is being saved"
+msgstr "다른 책이 저장되고 있습니다"
+
+msgid "%d parts could not be loaded"
+msgstr "%d 파트를 로드할 수 없습니다"
+
+msgid "no connection"
+msgstr "연결이 안 됩니다"
+
+msgid "The search did not work"
+msgstr "검색이 실패했습니다"

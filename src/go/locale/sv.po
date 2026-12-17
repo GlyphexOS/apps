@@ -1,0 +1,171 @@
+# go: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Nybörjare"
+
+msgid "Easy"
+msgstr "Lätt"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Hard"
+msgstr "Svår"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Tänker upp till tolv sekunder per drag"
+
+msgid "A draw"
+msgstr "Oavgjort"
+
+msgid "Black wins"
+msgstr "Svart vinner"
+
+msgid "White wins"
+msgstr "Vit vinner"
+
+msgid "You win"
+msgstr "Du vann"
+
+msgid "The computer wins"
+msgstr "Datorn vinner"
+
+msgid "By %d points."
+msgstr "Med %d poäng."
+
+msgid "By %s points."
+msgstr "Med %s poäng."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Områdespoäng: levande stenar och de platser som omger dem. De små rutorna på brädet visar vem som får vad; stenar med den andra färgens ruta räknas som döda."
+
+msgid "The computer passes"
+msgstr "Datorn passerar"
+
+msgid "The computer gives up."
+msgstr "Datorn ger upp."
+
+msgid "Go"
+msgstr "Gå"
+
+msgid "New game"
+msgstr "Nytt spel"
+
+msgid "Thinking…"
+msgstr "Tänker…"
+
+msgid "The game is over"
+msgstr "Spelet är slut"
+
+msgid "Tap again to play there"
+msgstr "Tryck igen för att spela upp där"
+
+msgid "Black to play"
+msgstr "Svart att spela"
+
+msgid "White to play"
+msgstr "Vit att spela"
+
+msgid "Your turn"
+msgstr "Din tur"
+
+msgid "took %d"
+msgstr "tog %d"
+
+msgid "komi %s"
+msgstr "kom till %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: spela någon annanstans först"
+
+msgid "That stone would have no liberties"
+msgstr "Den stenen skulle inte ha några friheter"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "%d stones for Black"
+msgstr "%d stenar för svart"
+
+msgid "Board"
+msgstr "Styrelse"
+
+msgid "A quarter of an hour"
+msgstr "En kvart"
+
+msgid "Play against"
+msgstr "Spela mot"
+
+msgid "The computer"
+msgstr "Datorn"
+
+msgid "A friend, on this reader"
+msgstr "En vän, på denna läsare"
+
+msgid "Strength"
+msgstr "Styrka"
+
+msgid "You are"
+msgstr "Det är du"
+
+msgid "Black (begins)"
+msgstr "Svart (börjar)"
+
+msgid "White"
+msgstr "Vit"
+
+msgid "Handicap"
+msgstr "Handikap"
+
+msgid "Komi"
+msgstr "Kom igen"
+
+msgid "Points White gets for playing second"
+msgstr "Poäng Vit får för att spela som tvåa"
+
+msgid "Pass"
+msgstr "Pass"
+
+msgid "Pass?"
+msgstr "Pass?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "När båda passerar efter varandra är spelet slut och räknas."
+
+msgid "Undo"
+msgstr "Ångra"
+
+msgid "Hint"
+msgstr "Tips"
+
+msgid "Nothing left to gain: pass."
+msgstr "Inget kvar att vinna: pass."
+
+msgid "Count"
+msgstr "Greve"
+
+msgid "Even"
+msgstr "Jämnt"
+
+msgid "Black leads by %s"
+msgstr "Svart leder med %s"
+
+msgid "White leads by %s"
+msgstr "Vit leder med %s"
+
+msgid "Rules"
+msgstr "Regler"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Spelarna turas om att placera en sten på en punkt och sedan lägger de ut den på bordet. Sammankopplade stenar utan en tom punkt bredvid dem tas bort och de som inte har det tas bort. En position får inte upprepas på en gång (ko) och kan inte upprepas flera gånger. Passera när det inte finns något kvar att vinna."
+
+msgid "OK"
+msgstr "Okej"

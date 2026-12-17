@@ -1,0 +1,611 @@
+# hardcover: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "あなたのゴールは、ハードカバー: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "ホームフォルダに「Hardcover client id.txt」がありません。"
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "ハードカバーアプリのクライアントIDを入力します。"
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "これはクライアントIDに見えません。"
+
+msgid "no connection"
+msgstr "繋がらない"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "HardcoverはこのクライアントIDを知りません。 hardcover.app/account/developer-appsのアプリでチェックし、「変更」をタップして再度入力します。"
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "あなたのハードカバーアプリはコードでのログインを許可していません。 hardcover.app/account/developer-appsで編集し、「デバイス認証許可」を有効にします。"
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Hardcover アプリには権限がありません。 hardcover %s."
+
+msgid "no answer"
+msgstr "出ないよ"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "まず、ハードカバーアプリのクライアントIDを入力します。"
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "ホームフォルダに「Hardcover token.txt」がありません。"
+
+msgid "Type the token."
+msgstr "トークンを入力してください。"
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "ハードカバーはこのトークンを受け入れませんでした。 %s で新しいものを作成します。"
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover が %s に返信しました"
+
+msgid "not signed in"
+msgstr "ログインしていません"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "ハードカバーが今月許可したリクエストの %d は使い切られました"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "ハードカバー この読者はログアウトしました"
+
+msgid "signed out by Hardcover"
+msgstr "ハードカバーでサイン入り"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "トークンは受け入れられませんでした（有効期限が切れたか、または取り消された）"
+
+msgid "no user"
+msgstr "ユーザーなし"
+
+msgid "Want to read"
+msgstr "読みたいんだが"
+
+msgid "Currently reading"
+msgstr "読んでいる"
+
+msgid "Read"
+msgstr "読む"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Did not finish"
+msgstr "終わらなかった"
+
+msgid "Ignored"
+msgstr "無視"
+
+msgid "no results"
+msgstr "結果が出ません"
+
+msgid "just now"
+msgstr "たった今"
+
+msgid "%s min ago"
+msgstr "%s 分前"
+
+msgid "%s h ago"
+msgstr "%s 時間前"
+
+msgid "%s d ago"
+msgstr ""
+
+msgid "Library"
+msgstr "ライブラリ"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Lists"
+msgstr "リスト"
+
+msgid "Goals"
+msgstr "目標"
+
+msgid "Sync"
+msgstr "シンクロ"
+
+msgid "Sign in to Hardcover"
+msgstr "ハードカバーにログインしてください"
+
+msgid "On your phone or computer, open"
+msgstr "携帯電話やパソコンで、「アプリ」を開き、「設定」を選択します"
+
+msgid "and enter this code:"
+msgstr "次のコードを入力してください:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "あなたのハードカバーアプリの承認を待っています…"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Personal token"
+msgstr "パーソナル・トークン"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "携帯電話やコンピュータで、Hardcoverにログインし、%sを開いてトークンを作成します。 次の権限を与えてください: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "ここにトークンを入力するか、このリーダーのホームフォルダに「Hardcover token.txt」として保存して（USBまたはFTP経由）ファイルから読み込む。 ファイルはトークンが効果を発揮すると削除される。"
+
+msgid "Type the token"
+msgstr "トークンを入力してください"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "「ハードカバートークン"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Hardcover"
+msgstr "ハードカバー"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "読書記録を保存し、本の評価とレビューを行い、読書目標を設定しておく。 このKoboで読むと、進捗状況が自動的にハードカバーへ移行します。"
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "独自のハードカバーアプリを接続する（一度）"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "携帯電話やコンピュータで、Hardcoverにログインして %sを開きます。"
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "「モバイル、デスクトップまたはCLI」を選択し、任意の名前（例えば、モバイル、デスクトップ、CLI）を選択します。 「マイコボ」）、「デバイス認証の授与」をオンにしてチェック: %s. 保存。"
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "アプリケーションのクライアントIDを入力します。 それはあなただけのものであり、あなたが行うことはあなた自身の限界内に留まる。"
+
+msgid "Type the Client ID"
+msgstr "クライアントIDを入力してください"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "「ハードカバークライアントid"
+
+msgid "Sign in with a code"
+msgstr "コードでログインします"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "携帯電話やパソコンで認証するので、Koboにパスワードを入力しなくてもOKです。"
+
+msgid "Your Hardcover app: %s"
+msgstr "あなたのハードカバーアプリ: %s"
+
+msgid "Change"
+msgstr "変更"
+
+msgid "Use a personal token instead"
+msgstr "代わりに個人トークンを使ってください"
+
+msgid "Signed in as %s"
+msgstr "%sとしてログインしました"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "ログインしましたが、プロフィールを読み込めませんでした: %s"
+
+msgid "The code expired. Try again."
+msgstr "コードが有効期限を過ぎました。 もう一度やってみて。"
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "ハードカバー版ではサインインが拒否されました。"
+
+msgid "Sign-in failed: %s"
+msgstr "ログインに失敗しました: %s"
+
+msgid "Signed in"
+msgstr "ログインしました"
+
+msgid "Connect to Wi-Fi first"
+msgstr "まずWi-Fiに接続してください"
+
+msgid "Checking the token…"
+msgstr "トークンをチェック中…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "クライアントIDが保存されました"
+
+msgid "Asking Hardcover for a code…"
+msgstr "ハードカバーのコードを求める…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "ハードカバーアプリのクライアントIDです"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "From hardcover"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Your Hardcover token"
+msgstr "ハードカバーのトークンだ"
+
+msgid "Paste or type the whole token"
+msgstr "トークン全体を貼り付けまたはタイプします"
+
+msgid "Sign in"
+msgstr "サインイン"
+
+msgid "Reading"
+msgstr "読書"
+
+msgid "Reading all your shelves…"
+msgstr "あなたの棚を読んでいる…"
+
+msgid "Looking for changes…"
+msgstr "変化を求めて…"
+
+msgid "Could not load: %s"
+msgstr "読み込めませんでした: %s"
+
+msgid "Loading your books…"
+msgstr "あなたの本を読み込んでいます…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "あなたの本を見るにはWi-Fiに接続してください。"
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "棚に何もない。 検索で本を見つけるか、このKoboで読み始める。"
+
+msgid "%s pages%s"
+msgstr "%s ページ%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "%dページ目（全%dページ）"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Title, author, series or ISBN"
+msgstr "題名、著者、シリーズ、ISBN"
+
+msgid "Search failed: %s"
+msgstr "検索に失敗しました: %s"
+
+msgid "Searching Hardcover…"
+msgstr "ハードカバーを検索中…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "どんな本でもハードカバーで見つけ、その状態を設定し、評価したりリストに追加することができます。"
+
+msgid "No books found."
+msgstr "本が見つかりません。"
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s冊"
+
+msgid "%s pages"
+msgstr "%s ページ"
+
+msgid "%s readers"
+msgstr "%s 読者"
+
+msgid "Search Hardcover"
+msgstr "検索"
+
+msgid "Everyone"
+msgstr "みんな"
+
+msgid "Followers"
+msgstr "フォロワー"
+
+msgid "Only me"
+msgstr "私だけだよ"
+
+msgid "Book"
+msgstr "本"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "ハードカバー: ★ %.2f (%s ratings)"
+
+msgid "YOUR SHELF"
+msgstr "あなたの棚よ"
+
+msgid "Remove"
+msgstr "取り除く"
+
+msgid "YOUR RATING"
+msgstr "あなたの評価です"
+
+msgid "PROGRESS"
+msgstr "進行中です"
+
+msgid "page %d of %d"
+msgstr "%dページ目 / %d件表示"
+
+msgid "page %s"
+msgstr "%sページ"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Journal"
+msgstr "日記"
+
+msgid "Add to list"
+msgstr "リストに追加"
+
+msgid "Review"
+msgstr "レビュー"
+
+msgid "On this Kobo: %s · synced"
+msgstr "このコーボについては、こちらをご覧ください: %s · 同期済み"
+
+msgid "Put it on a shelf first"
+msgstr "まず棚に置いておけばいい"
+
+msgid "Not changed: %s"
+msgstr "変更なし: %s"
+
+msgid "Remove from your shelves?"
+msgstr "棚から取り除くのか？"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "この本の評価、レビュー、読書記録は削除されます。"
+
+msgid "Page you are on"
+msgstr "ページです"
+
+msgid "Page"
+msgstr "ページ"
+
+msgid "A page number, please"
+msgstr "ページ番号をお願いします"
+
+msgid "+ Add a note"
+msgstr "+メモを追加します"
+
+msgid "Note about %s"
+msgstr "%s についての注意"
+
+msgid "this book"
+msgstr "この本です"
+
+msgid "Your thoughts…"
+msgstr "あなたの考えは…"
+
+msgid "Who can see it?"
+msgstr "誰が見えるの？"
+
+msgid "Note saved"
+msgstr "メモを保存しました"
+
+msgid "+ Add a quote"
+msgstr "+引用を追加"
+
+msgid "Quote from %s"
+msgstr "%s から引用"
+
+msgid "The line you want to remember"
+msgstr "覚えておきたい言葉です"
+
+msgid "Quote saved"
+msgstr "引用は保存しました"
+
+msgid "Could not load the journal"
+msgstr "日記を読み込めませんでした"
+
+msgid "Reading journal"
+msgstr "日記を読んでいる"
+
+msgid "%s books"
+msgstr "%s の本"
+
+msgid "Added to %s"
+msgstr "%sに追加しました"
+
+msgid "Add to a list"
+msgstr "リストに追加します"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "まだリストがない場合は、hardcover.app.で作成してください。"
+
+msgid "Your review"
+msgstr "あなたのレビューです"
+
+msgid "What did you think?"
+msgstr "どう思った？"
+
+msgid "Publish"
+msgstr "発表しろ"
+
+msgid "Spoilers?"
+msgstr "スポイラー？"
+
+msgid "Does your review reveal the plot?"
+msgstr "あなたのレビューは、プロットを明らかにするのですか？"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Review saved"
+msgstr "レビューを保存しました"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "Your lists"
+msgstr "あなたのリストです"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "まだリストはありません。 hardcover.appで作成したリストがここに表示されます。"
+
+msgid "This list is empty."
+msgstr "このリストは空です。"
+
+msgid "Refreshing…"
+msgstr "清涼感…"
+
+msgid "You"
+msgstr "あなた"
+
+msgid " · %s books"
+msgstr " · %s の本"
+
+msgid "READING GOALS"
+msgstr "読書目標"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr ""
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%3$s の %2$d 件中 %1$d 件目 · %4$s から %5$s"
+
+msgid "while you read, every 15 minutes"
+msgstr "読書中に15分ごとに"
+
+msgid "while you read, every half hour"
+msgstr ""
+
+msgid "while you read, every hour"
+msgstr "読んでいる間は毎時間"
+
+msgid "while you read, every 3 hours"
+msgstr "読書中は3時間ごとに"
+
+msgid "Sync from this Kobo"
+msgstr "このKoboから同期"
+
+msgid "Syncing now…"
+msgstr "シンクロ中…"
+
+msgid "Last sync %s"
+msgstr "最後の同期は %s"
+
+msgid "Not synced yet"
+msgstr "まだ同期されていません"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s冊リンク"
+
+msgid "Sync now"
+msgstr "すぐに同期する"
+
+msgid "Sync in the background"
+msgstr "バックグラウンドで同期"
+
+msgid "Link books by themselves"
+msgstr "それ自体が本をリンクする"
+
+msgid "when the title and an author clearly match"
+msgstr "著者とタイトルが一致する場合に 出版される"
+
+msgid "Mark books as read"
+msgstr "読み終わったとマークする"
+
+msgid "when you finish them on this Kobo"
+msgstr "こちらのKoboで読み終えた時に"
+
+msgid "Share reading goals"
+msgstr "読書目標を共有し"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "年間の目標はこちらとハードカバーで同じです"
+
+msgid "Share highlights as quotes"
+msgstr "引用としてハイライトを共有する"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "新しいハイライトは読書日記 (%s) に移動します"
+
+msgid "%d of %d requests used this month"
+msgstr "この月の%2$d件のリクエストのうち%1$d件が使用されました"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "マッチが必要です (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "タップしてハードカバー本を選択します"
+
+msgid "WHAT WAS SENT"
+msgstr "送られたもの"
+
+msgid "Nothing yet."
+msgstr "まだ何もない　まだ何も。"
+
+msgid "Sign out%s"
+msgstr "%s をログアウトします"
+
+msgid " · %s pages"
+msgstr " · %s ページ"
+
+msgid "Linked"
+msgstr "連結"
+
+msgid "Search Hardcover…"
+msgstr "検索 ハードカバー…"
+
+msgid "Search for %s"
+msgstr "%s を検索します"
+
+msgid "It is not on Hardcover"
+msgstr "ハードカバーではありません"
+
+msgid "Never sync this book"
+msgstr "この本を同期しない"
+
+msgid "Which book is “%s”?"
+msgstr "「%s」はどの本ですか？"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "要望"
+
+msgid "Free member: 5,000 a month"
+msgstr "無料会員：月5,000円"
+
+msgid "Supporter: 50,000 a month"
+msgstr "サポーター：月50,000円"
+
+msgid "Who can see the quotes?"
+msgstr "誰が引用を見ることができますか？"
+
+msgid "Sign out of Hardcover?"
+msgstr "ハードカバー？"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "このリーダーは同期を停止しました。 ハードカバーのデータは残ります。"
+
+msgid "Sign out"
+msgstr "サインアウト"
+
+msgid "not sent: %s"
+msgstr "送信できません: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "ハードカバーは変更を拒否した: %s"
+
+msgid "already syncing"
+msgstr "既に同期中です"
+
+msgid "waiting for Wi-Fi"
+msgstr "wi-Fiを待ってます"
+
+msgid "saving requests for later this month"
+msgstr "今月の後半に保存するよう頼んでる"
+
+msgid "could not read your shelves: %s"
+msgstr "棚を読めなかった: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "“%s” が Hardcover にリンクされています"
+
+msgid "search for “%s” failed: %s"
+msgstr "“%s” の検索に失敗しました: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: ハードカバー本を選んでください"

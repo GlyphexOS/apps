@@ -1,0 +1,564 @@
+# anilist: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList žádá, abyste chvíli počkali."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Platnost přihlášení vypršela. Znovu se přihlaste v Nastavení."
+
+msgid "no such user"
+msgstr "žádný takový uživatel"
+
+msgid "Reading"
+msgstr "Čtení"
+
+msgid "Plan to read"
+msgstr "Naplánujte si čtení"
+
+msgid "Completed"
+msgstr "Dokončeno"
+
+msgid "Paused"
+msgstr "Pozastaveno"
+
+msgid "Dropped"
+msgstr "Vypadl"
+
+msgid "Rereading"
+msgstr "Přečtu si to znovu"
+
+msgid "Not signed in"
+msgstr "Nejste přihlášeni"
+
+msgid "no connection"
+msgstr "žádné připojení"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d změna odeslána"
+msgstr[1] "%d změny odeslány"
+msgstr[2] "%d změn odesláno"
+
+msgid "chapter %d"
+msgstr "kapitola %d"
+
+msgid "volume %d"
+msgstr "svazek %d"
+
+msgid "%s is %s"
+msgstr "%s je %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s nebyl nalezen na AniList: vyberte jej pod Vaše série"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Dobrodružství"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Fantasy"
+msgstr "Fantasy"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Tajemství"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Synchronizace…"
+
+msgid "Everything is up to date"
+msgstr "Vše je aktuální"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Novela"
+
+msgid "One-shot"
+msgstr "Jeden výstřel"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "Not loaded: %s"
+msgstr "Nenaloženo: %s"
+
+msgid "Nothing found"
+msgstr "Nic nenalezeno"
+
+msgid "Sign in first"
+msgstr "Nejprve se přihlaste"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Pro změnu seznamů je nutné přihlášení: Nastavení > Účet."
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "Saving…"
+msgstr "Saving…"
+
+msgid "Saved"
+msgstr "Uloženo"
+
+msgid "Not saved: %s"
+msgstr "Není uloženo: %s"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "A number, please"
+msgstr "Číslo, prosím"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "not in your lists"
+msgstr "hotel není ve vašich seznamech"
+
+msgid "Chapters read"
+msgstr "Kapitoly čte"
+
+msgid "Volumes read"
+msgstr "Svazky čtení"
+
+msgid "Score"
+msgstr "Skóre"
+
+msgid "No score"
+msgstr "Žádné skóre"
+
+msgid "Times reread"
+msgstr "Znovu si přečtěte Times"
+
+msgid "Notes"
+msgstr "Poznámky"
+
+msgid "Private"
+msgstr "Soukromý"
+
+msgid "Only you see it on AniList"
+msgstr "Jen vy ji vidíte na AniListu"
+
+msgid "Remove from my lists"
+msgstr "Odebrat z mých seznamů"
+
+msgid "Remove %s?"
+msgstr "Odstranit %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Postup, skóre a poznámky na AniListu budou smazány."
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Removed"
+msgstr "Odstraněno"
+
+msgid "Adaptation"
+msgstr "Adaptace"
+
+msgid "Prequel"
+msgstr "Prequel"
+
+msgid "Sequel"
+msgstr "Pokračování"
+
+msgid "Side story"
+msgstr "Vedlejší příběh"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternativa"
+
+msgid "Main story"
+msgstr "Hlavní příběh"
+
+msgid "Same characters"
+msgstr "Stejné postavy"
+
+msgid "Source"
+msgstr "Zdroj"
+
+msgid "Related"
+msgstr "Související"
+
+msgid "Summary"
+msgstr "Shrnutí"
+
+msgid "Compilation"
+msgstr "Kompilace"
+
+msgid "Contains"
+msgstr "Obsahuje"
+
+msgid "Finished"
+msgstr "Dočteno"
+
+msgid "Still coming out"
+msgstr "Stále vychází"
+
+msgid "Not out yet"
+msgstr "Ještě není venku"
+
+msgid "Cancelled"
+msgstr "Zrušeno"
+
+msgid "On hiatus"
+msgstr "Je tu přestávka"
+
+msgid "Length"
+msgstr "Délka"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d svazek"
+msgstr[1] "%d svazky"
+msgstr[2] "%d svazků"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d kapitola"
+msgstr[1] "%d kapitoly"
+msgstr[2] "%d kapitol"
+
+msgid "By"
+msgstr "By"
+
+msgid "Genres"
+msgstr "Žánry"
+
+msgid "You"
+msgstr "Vy"
+
+msgid "Change"
+msgstr "Změnit"
+
+msgid "Add to a list"
+msgstr "Přidat do seznamu"
+
+msgid "Read ch. %d"
+msgstr "Přečtěte si kap. %d"
+
+msgid "Download"
+msgstr "Stáhnout"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Nainstalujte si Manga Downloads z App Storu a načtěte kapitoly do čtečky."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Čtenářům se také líbí"
+
+msgid "Find it on AniList"
+msgstr "Najdete ho na AniList"
+
+msgid "Search"
+msgstr "Hledat"
+
+msgid "Searching…"
+msgstr "Hledání…"
+
+msgid "read to chapter %d"
+msgstr "čtení do kapitoly %d"
+
+msgid "read to volume %d"
+msgstr "čtení do svazku %d"
+
+msgid "started"
+msgstr "začalo"
+
+msgid "not read yet"
+msgstr "zatím nečteno"
+
+msgid "not found on AniList, tap to choose"
+msgstr "aniList nenalezeno, klepnutím vyberte"
+
+msgid "not synced"
+msgstr "not synced"
+
+msgid "matched at the next sync"
+msgstr "při další synchronizaci se shodují"
+
+msgid "Show on AniList"
+msgstr "Ukázat na AniList"
+
+msgid "Choose another…"
+msgstr "Vyberte si jinou…"
+
+msgid "Choose the manga…"
+msgstr "Vyberte si manga…"
+
+msgid "Sync this series"
+msgstr "Synchronizovat tuto sérii"
+
+msgid "Never sync this series"
+msgstr "Nikdy nesynchronizovat tuto sérii"
+
+msgid "Your series"
+msgstr "Vaše série"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Komiksy ve vaší knihovně a co jsou zač na AniListu"
+
+msgid "No comic series in the library yet."
+msgstr "V knihovně zatím nejsou žádné komiksové série."
+
+msgid "Sync"
+msgstr "Synchronizace"
+
+msgid "Signing in…"
+msgstr "Přihlašuji se…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList odpověděl: %s\n"
+"\n"
+"Zkopírujte celý token."
+
+msgid "Signed in as %s"
+msgstr "Přihlášen jako %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Přihlášení na AniList probíhá na telefonu nebo počítači."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  Jednou: otevřete anilist.co/settings/developer a vytvořte nového klienta. Jakýkoli název; jako adresu přesměrování napište https://anilist.co/api/v2/oauth/pin. Zobrazí ID, krátké číslo: zadejte jej níže."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Token je uložen pouze na této čtečce a platí po dobu jednoho roku."
+
+msgid "Account"
+msgstr "Účet"
+
+msgid "Looking at the public lists of %s"
+msgstr "Prohlížím veřejné konference uživatele %s"
+
+msgid "Type the client ID"
+msgstr "Zadejte ID klienta"
+
+msgid "Client ID"
+msgstr "ID klienta"
+
+msgid "Paste the token"
+msgstr "Vložte token"
+
+msgid "Which one is the token?"
+msgstr "Který z nich je symbolem?"
+
+msgid "Token from a file"
+msgstr "Token ze souboru"
+
+msgid "The file with the token"
+msgstr "Soubor s tokenem"
+
+msgid "Only a user name"
+msgstr "Pouze uživatelské jméno"
+
+msgid "AniList user name"
+msgstr "Uživatelské jméno AniList"
+
+msgid "Show"
+msgstr "Zobrazit"
+
+msgid "Not found: %s"
+msgstr "Nenalezeno: %s"
+
+msgid "Sign out"
+msgstr "Odhlásit se"
+
+msgid "Sign out?"
+msgstr "Chcete se odhlásit?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Token a seznamy jsou ze čtečky odstraněny."
+
+msgid "As in my AniList settings"
+msgstr "Stejně jako v nastavení AniListu"
+
+msgid "English"
+msgstr "Anglicky"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Nativní"
+
+msgid "not signed in"
+msgstr "nejste přihlášeni"
+
+msgid "Sync in the background"
+msgstr "Synchronizace na pozadí"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "To, co čtete, vás posune vpřed na AniListu samo o sobě"
+
+msgid "How often"
+msgstr "Jak často"
+
+msgid "every %s"
+msgstr "každých %s"
+
+msgid "Match new series by themselves"
+msgstr "Přiřazují nové série samy"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Pouze pokud název odpovídá; jinak zvolte v části Vaše série"
+
+msgid "Add new entries as private"
+msgstr "Přidávejte nové záznamy jako soukromé"
+
+msgid "Titles"
+msgstr "Názvy"
+
+msgid "Show adult manga"
+msgstr "Zobrazit manga pro dospělé"
+
+msgid "What was synced"
+msgstr "Co bylo synchronizováno"
+
+msgid "Nothing yet."
+msgstr "Zatím nic."
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Trending now"
+msgstr "Nyní v módě"
+
+msgid "Most popular"
+msgstr "Nejoblíbenější"
+
+msgid "Top rated"
+msgstr "Nejlépe hodnocené"
+
+msgid "New this year"
+msgstr "Letošní novinka"
+
+msgid "Finished series"
+msgstr "Dokončená série"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Korea)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Čína)"
+
+msgid "Light novels"
+msgstr "Light novely"
+
+msgid "By genre…"
+msgstr "Podle žánru…"
+
+msgid "Discover"
+msgstr "Objevovat"
+
+msgid "Search manga"
+msgstr "Hledat manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d manga"
+msgstr[1] "%d manga"
+msgstr[2] "%d mang"
+
+msgid "Mean score %s"
+msgstr "Průměrné skóre %s"
+
+msgid "Years"
+msgstr "Roky"
+
+msgid "%s on AniList"
+msgstr "%s na AniList"
+
+msgid "Loaded"
+msgstr "Naloženo"
+
+msgid "This list is empty."
+msgstr "Tento seznam je prázdný."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Přihlášení nebo zobrazení veřejných seznamů uživatelského jména: Nastavení > Účet. Objevujte a vyhledávejte práci bez účtu."
+
+msgid "Statistics"
+msgstr "Statistiky"
+
+msgid "synced %s"
+msgstr "synchronizováno %s"
+
+msgid "only looking"
+msgstr "jen se dívám"

@@ -1,0 +1,69 @@
+# minesweeper: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Новичок"
+
+msgid "Intermediate"
+msgstr "Средний уровень"
+
+msgid "Expert"
+msgstr "Эксперт"
+
+msgid "Custom"
+msgstr "Своё"
+
+msgid "Cleared!"
+msgstr "Чисто!"
+
+msgid "Boom!"
+msgstr "Бум!"
+
+msgid "Time %s s%s"
+msgstr "Время %s с%s"
+
+msgid " · a new best time"
+msgstr " · новое лучшее время"
+
+msgid "You opened a mine."
+msgstr "Вы открыли шахту."
+
+msgid "Look"
+msgstr "Послушай"
+
+msgid "New game"
+msgstr "Новая игра"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s мин осталось"
+
+msgid "  ·  best %s s"
+msgstr "  ·  лучший %s с"
+
+msgid "Flag: on"
+msgstr "Флаг: вкл"
+
+msgid "Flag: off"
+msgstr "Флаг: отключен"
+
+msgid "Level"
+msgstr "Уровень"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s мин%s"
+
+msgid " · best %s s"
+msgstr " · лучший %s с"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s мин (нажмите для изменения)"
+
+msgid "Columns, rows, mines"
+msgstr "Колонны, ряды, мины"
+
+msgid "Play"
+msgstr "Играть"

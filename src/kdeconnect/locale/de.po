@@ -33,13 +33,13 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 msgid "Not running: %s"
-msgstr "Nicht läuft: Läuft nicht: %s"
+msgstr "Nicht ausgeführt: %s"
 
 msgid "unknown error"
 msgstr "Unbekannter Fehler"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "WLAN ist deaktiviert oder nicht verbunden: Computer können das Lesegerät nur über WLAN finden, wenn es mit dem Internet verbunden ist."
+msgstr "WLAN ist ausgeschaltet oder nicht verbunden: Computer können das Lesegerät nur über WLAN finden."
 
 msgid "Visible as “%s” in KDE Connect%s"
 msgstr "Sichtbar als „%s“ in KDE Connect%s"
@@ -90,7 +90,7 @@ msgid "to %s"
 msgstr "zu %s"
 
 msgid "failed: %s"
-msgstr ""
+msgstr "failed: %s"
 
 msgid "Pair with %s?"
 msgstr "Mit %s koppeln?"
@@ -129,19 +129,19 @@ msgid "Unpair"
 msgstr "Entpaaren"
 
 msgid "Forget this computer"
-msgstr "Vergessen Sie diesen Computer, vergessen Sie den Computer"
+msgstr "Vergessen Sie diesen Computer"
 
 msgid "Unpair %s?"
 msgstr "%s trennen?"
 
 msgid "It can no longer send anything until you pair again."
-msgstr "Er kann nichts mehr senden, bis Sie ihn erneut koppeln und es wieder auf die normale Weise starten."
+msgstr "Es kann nichts mehr senden, bis Sie es erneut koppeln."
 
 msgid "Name of this reader"
 msgstr "Name des Readers"
 
 msgid "How the reader appears in KDE Connect on your computers."
-msgstr "Wie der Reader in KDE Connect auf Ihren Computern erscheint: Hier erfahren Sie, wie das Programm funktioniert."
+msgstr "Wie der Reader in KDE Connect auf Ihren Computern erscheint, erfahren Sie hier."
 
 msgid "Looking for computers…"
 msgstr "Auf der Suche nach Computern…"

@@ -1,0 +1,84 @@
+# hangman: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Facile"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Hard"
+msgstr "Difficile"
+
+msgid "All"
+msgstr "Tout"
+
+msgid "Your friend's word"
+msgstr "Le mot de votre ami"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d victoires · %d défaites · série de %d (meilleur %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s erreur %s gauche"
+
+msgid "Not in the word: %s"
+msgstr "Pas dans le mot: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Pas de mauvaises devines encore"
+
+msgid "You got it!"
+msgstr "Vous l'avez!"
+
+msgid "The word was:"
+msgstr "Le mot était:"
+
+msgid "Next word"
+msgstr "Mot suivant"
+
+msgid "Hint"
+msgstr "Indice"
+
+msgid "Options"
+msgstr "Options"
+
+msgid "No guess left to pay for a hint"
+msgstr "Il ne reste plus à deviner pour payer un indice"
+
+msgid "All categories"
+msgstr "Toutes les catégories"
+
+msgid "%s words"
+msgstr "%s mots"
+
+msgid "Hangman"
+msgstr "Pendu"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Two players"
+msgstr "Deux joueurs"
+
+msgid "Type a word for a friend to guess"
+msgstr "Tapez un mot pour qu'un ami le devine"
+
+msgid "A word for your friend"
+msgstr "Un mot pour ton ami"
+
+msgid "Letters and spaces"
+msgstr "Lettres et espaces"
+
+msgid "Play"
+msgstr "Jouer"
+
+msgid "At least two letters"
+msgstr "Au moins deux lettres"
+
+msgid "Give up"
+msgstr "Abandonnez"

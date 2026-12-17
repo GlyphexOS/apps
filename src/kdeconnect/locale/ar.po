@@ -1,0 +1,168 @@
+# kdeconnect: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "كوبو كلارا إتش دي"
+
+msgid "Wants to pair with this reader"
+msgstr "يريد الازدواج مع هذا القارئ"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "الانتظار: قبول الطلب على الحاسوب"
+
+msgid "Paired · connected%s"
+msgstr "زوج · متصل بـ%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "· لا يمكن الوصول إليها الآن (نفس شبكة الواي فاي؟ هل يعمل اتصال كدي؟)"
+
+msgid "Found in your network · not paired"
+msgstr "عُثر عليه في شبكتك · غير مزوّد"
+
+msgid "Connecting…"
+msgstr "جارٍ الاتصال…"
+
+msgid "Seen in your network"
+msgstr "لقد رأيت في شبكتك"
+
+msgid "KDE Connect"
+msgstr "اتصال كيدي"
+
+msgid "Not running: %s"
+msgstr "غير قيد التشغيل: %s"
+
+msgid "unknown error"
+msgstr "خطأ غير معروف"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "إذا كان الواي فاي مطفأ أو غير متصل: لا تستطيع الحواسيب العثور على القارئ إلا عبر الواي فاي."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "مرئي بوصفه “%s” في اتصال كيدي%s"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Search again"
+msgstr "ابحث مرة أخرى"
+
+msgid "Clipboard…"
+msgstr "بريدك الإلكتروني…"
+
+msgid "Devices"
+msgstr "الأجهزة"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"لم يُعثر على أي حاسوب بعد.\n"
+"\n"
+"ضع برنامج KDE Connect على حاسوبك (لينكس: حزمة kdeconnect؛ ويندوز وماك أو إس: kdeconnect.kde.org؛ جنوم: امتداد GSConnect) واتركه في نفس الشبكة اللاسلكية التي يوجد بها قارئ البطاقة. ثم يظهر القارئ في قائمة الأجهزة بوصفه “%s”: قم بزوجه من هناك أو من هنا."
+
+msgid "Accept"
+msgstr "أنا أقبل"
+
+msgid "Decline"
+msgstr "انخفاض"
+
+msgid "Send file"
+msgstr "إرسال الملف"
+
+msgid "More"
+msgstr "المزيد"
+
+msgid "Pair"
+msgstr "زوج"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "from %s"
+msgstr "من %s"
+
+msgid "to %s"
+msgstr "إلى %s"
+
+msgid "failed: %s"
+msgstr "فشل: %s"
+
+msgid "Pair with %s?"
+msgstr "هل تريد التزاوج مع %s؟"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "ويمكن للحاسوب عندئذ أن يرسل الملفات وقسم التجميع الخاص به إلى هذا القارئ، ويحصل على ما تنسخه هنا. لا تقبلها إلا إذا طلبتها على ذلك الحاسوب."
+
+msgid "Paired with %s"
+msgstr "زوج مع %s"
+
+msgid "Send to %s"
+msgstr "أرسل إلى %s"
+
+msgid "No file manager"
+msgstr "لا يوجد مدير ملفات"
+
+msgid "Send the clipboard"
+msgstr "أرسل القرص الصلب"
+
+msgid "What you copied last on the reader"
+msgstr "ماذا قمت بنسخه أخيرا على قارئ الذاكرة"
+
+msgid "Sent"
+msgstr "المرسلة"
+
+msgid "Ping"
+msgstr "بينغ"
+
+msgid "A notification on the computer"
+msgstr "إشعار على الحاسوب"
+
+msgid "Pinged"
+msgstr "تم تسجيله"
+
+msgid "Unpair"
+msgstr "فك الارتباط"
+
+msgid "Forget this computer"
+msgstr "انسى هذا الحاسوب"
+
+msgid "Unpair %s?"
+msgstr "هل تريد إلغاء زوج %s؟"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "ولم يعد بإمكانه إرسال أي شيء إلى أن تقوم بإعادة زوجته."
+
+msgid "Name of this reader"
+msgstr "اسم هذا القارئ"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "كيف يظهر القارئ في اتصال كيدي على حواسيبك."
+
+msgid "Looking for computers…"
+msgstr "أبحث عن حواسيب…"
+
+msgid "Clipboard"
+msgstr "الحافظة"
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Paired"
+msgstr "زوج"
+
+msgid "Accept the request on the computer"
+msgstr "قبل الطلب على الحاسوب"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "انتهى أجل طلب الاقتران: اقوم بالاقتران مرة أخرى من الحاسوب"
+
+msgid "Sending…"
+msgstr "إرسال…"
+
+msgid "Sending %s files…"
+msgstr "إرسال ملفات %s…"

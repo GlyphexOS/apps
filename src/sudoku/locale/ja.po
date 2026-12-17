@@ -1,0 +1,99 @@
+# sudoku: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "やさしい"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "むずかしい"
+
+msgid "Expert"
+msgstr "エキスパート"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "ヒント%sつ"
+
+msgid "  ·  best %s"
+msgstr "  ·  最高の %s"
+
+msgid "Solved!"
+msgstr "解決した！"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " %s のヒントで"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"新記録。"
+
+msgid "Look"
+msgstr "見て"
+
+msgid "New puzzle"
+msgstr "新しいパズルです"
+
+msgid "Notes: on"
+msgstr "注：オン"
+
+msgid "Notes: off"
+msgstr "注：オフ"
+
+msgid "Erase"
+msgstr "消せ"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Hint"
+msgstr "ヒント"
+
+msgid "More"
+msgstr "その他"
+
+msgid "Sudoku"
+msgstr "数独"
+
+msgid "Mistakes: shown at once"
+msgstr "誤り：一度に表示される"
+
+msgid "Mistakes: hidden"
+msgstr "誤り：隠し"
+
+msgid "Tap to change"
+msgstr "変更するにはタップしてください"
+
+msgid "Check the board"
+msgstr "板を確認してくれ"
+
+msgid "No mistakes so far"
+msgstr "これまでミスはなかった"
+
+msgid "%s wrong"
+msgstr "%s 間違いです"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%sつの四角がある"
+
+msgid "Start this puzzle again"
+msgstr "もう一度パズルを始めてみてください"
+
+msgid "Best times"
+msgstr "最高のタイムだった"
+
+msgid "None yet"
+msgstr "まだありません"

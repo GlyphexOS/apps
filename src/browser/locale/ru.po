@@ -1,0 +1,583 @@
+# browser: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "Здесь еще ничего нет."
+
+msgid "New tab"
+msgstr "Новая вкладка"
+
+msgid "Tabs (%s)"
+msgstr "Вкладки (%s)"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "History"
+msgstr "История"
+
+msgid "Copy page address"
+msgstr "Скопируйте адрес страницы"
+
+msgid "Address copied"
+msgstr "Адрес скопирован"
+
+msgid "Remove bookmark"
+msgstr "Удалить закладку"
+
+msgid "Bookmark this page"
+msgstr "Закладка этой страницы"
+
+msgid "Bookmarked"
+msgstr "Закладка"
+
+msgid "Bookmark removed"
+msgstr "Закладка удалена"
+
+msgid "Leave reader view"
+msgstr "Выйти из режима чтения"
+
+msgid "Reader view"
+msgstr "Вид сбоку"
+
+msgid "Full page (styles, pictures)"
+msgstr "Полная страница (стили, картинки)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Легкий режим (только текст, быстрее)"
+
+msgid "Text size…"
+msgstr "Размер шрифта…"
+
+msgid "Find in page…"
+msgstr "Найти на странице…"
+
+msgid "Allow ads on %s"
+msgstr "Разрешить рекламу на %s"
+
+msgid "Block ads on %s"
+msgstr "Блокировать рекламу на %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "На этом сайте разрешена реклама; перезагрузка"
+
+msgid "Blocking ads again; reloading"
+msgstr "Блокировка рекламы снова; перезагрузка"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Close browser"
+msgstr "Закрыть браузер"
+
+msgid "Search with %s or type an address"
+msgstr "Поиск с помощью %s или введите адрес"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Частный просмотр: история не сохраняется, а файлы cookie забывается при закрытии браузера."
+
+msgid "Recently visited"
+msgstr "Недавно посетил"
+
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+msgid "No internet connection"
+msgstr "Отсутствует подключение к Интернету"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi — %s. Подключитесь к сети в Настройки > Wi-Fi и FTP, а затем нажмите Попробовать еще раз."
+
+msgid "on but not connected"
+msgstr "включен"
+
+msgid "This connection is not secure"
+msgstr "Это соединение не защищено"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Кто-то может притворяться, что это этот сайт. Если вы доверяете ему (например, устройству в вашей собственной сети), вы можете продолжать в любом случае."
+
+msgid "Site not found"
+msgstr "Сайт не найден"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Проверьте адрес на наличие опечаток."
+
+msgid "Stopped"
+msgstr "Остановился"
+
+msgid "Loading was stopped."
+msgstr "Загрузка была остановлена."
+
+msgid "This page could not be loaded"
+msgstr "Эта страница не может быть загружена"
+
+msgid "Try again"
+msgstr "Повторить"
+
+msgid "Continue anyway (not secure)"
+msgstr "Продолжить в любом случае (небезопасно)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Открыть архивную копию (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Как подключиться"
+
+msgid "Turn Wi-Fi on"
+msgstr "Включите Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Нажмите и удерживайте значок Wi-Fi на главном экране, чтобы выбрать сеть"
+
+msgid "The site is checking for a full browser"
+msgstr "Сайт проверяет наличие полноценного браузера"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Этот сайт проверяет браузер перед тем, как он откроется. Проверка выполняется здесь и обычно занимает несколько секунд; если она продолжает возвращаться, сайт не принимает этот браузер."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Этот сайт проверяет браузер с помощью JavaScript, который отключен в настройках браузера."
+
+msgid "This page is still building itself"
+msgstr "Эта страница все еще строится сама"
+
+msgid "This page may need JavaScript"
+msgstr "Для работы этой страницы может потребоваться JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Его сценарии работают. Если ничего не отображается, попробуйте использовать режим чтения или архивированную копию."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Без скриптов пришло мало контента. Включите JavaScript в настройках браузера или попробуйте режим чтения."
+
+msgid "Archived copy"
+msgstr "Архивная копия"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Open in a new tab"
+msgstr "Открыть в новой вкладке"
+
+msgid "Bookmark link"
+msgstr "Закладка ссылка"
+
+msgid "Copy link"
+msgstr "Скопируйте ссылку"
+
+msgid "Link copied"
+msgstr "Ссылка скопирована"
+
+msgid "Download with Downloads"
+msgstr "Загрузить с помощью Загрузки"
+
+msgid "Open picture"
+msgstr "Открыть картинку"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Книги/Загрузки (он появляется в вашей библиотеке)"
+
+msgid "the Downloads folder"
+msgstr "папка Загрузки"
+
+msgid "Save this file?"
+msgstr "Сохранить этот файл?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"«Загрузки» получает его в фоновом режиме и может возобновить его (ссылки, которые требуют, чтобы вы были зарегистрированы, работают только с Save)."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Download complete"
+msgstr "Загрузка завершена"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) находится в %s"
+
+msgid "Saved: %s"
+msgstr "Сохранено: %s"
+
+msgid "Could not save the file"
+msgstr "Не удалось сохранить файл"
+
+msgid "(empty)"
+msgstr "(пустое)"
+
+msgid "Choose"
+msgstr "Выбрать"
+
+msgid "Start page"
+msgstr "Начальная страница"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Вкладки (удерживайте одну, чтобы закрыть ее)"
+
+msgid "Close all"
+msgstr "Закрыть все"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Open in new tab"
+msgstr "Открыть в новой вкладке"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Закладки (удерживайте)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Еще нет закладок. Откройте меню на странице и выберите «Закладка для этой страницы»."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear history?"
+msgstr "Чистая история?"
+
+msgid "Every visited page is forgotten."
+msgstr "Каждая посещенная страница забывается."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Включен режим конфиденциального просмотра: история не сохраняется."
+
+msgid "No pages visited yet."
+msgstr "Еще не было просмотрено ни одной страницы."
+
+msgid "Back and forward"
+msgstr "Вперед и назад"
+
+msgid "Smallest"
+msgstr "Самый маленький"
+
+msgid "Small"
+msgstr "Мелкий"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Large"
+msgstr "Крупный"
+
+msgid "Larger"
+msgstr "Больше"
+
+msgid "Largest"
+msgstr "Самый большой"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Find in page"
+msgstr "Найти в странице"
+
+msgid "Word or phrase"
+msgstr "Слово или фраза"
+
+msgid "Find"
+msgstr "Найти"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "Найдено “%s”. Используйте снова Найти для следующего."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” не на этой странице"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "The site's"
+msgstr "Сайта"
+
+msgid "Always sans-serif"
+msgstr "Всегда беззаурядный"
+
+msgid "Always serif"
+msgstr "Всегда засериф"
+
+msgid "Search engine"
+msgstr "Поисковая система"
+
+msgid "Private browsing"
+msgstr "Частный просмотр"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Отсутствие истории; файлы cookie забывается при закрытии браузера"
+
+msgid "Block ads and trackers"
+msgstr "Блокировка рекламы и трекеров"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Выключите для одного сайта из меню страницы"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Скрыть липкие панели и баннеры cookie"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Исправлены заголовки, всплывающие окна и баннеры согласия"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Запросить у сайтов не отслеживать (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Блокировать сторонние файлы cookie"
+
+msgid "Stops most cross-site tracking"
+msgstr "Остановка большинства видов межсайтового отслеживания"
+
+msgid "Accept cookies"
+msgstr "Принять файлы cookie"
+
+msgid "Needed to stay logged in"
+msgstr "Необходимо оставаться вошедшим в систему"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Необходимо для многих сайтов и проверок браузера; выключено: более быстрые, тихие страницы"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Используйте в первую очередь безопасные соединения (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Световой режим для каждого сайта"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Только текст: без стилей страницы или изображений, гораздо быстрее"
+
+msgid "Load pictures"
+msgstr "Загрузить фотографии"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Identify as"
+msgstr "Идентифицируйте как"
+
+msgid "Clear cookies"
+msgstr "Очистить файлы cookie"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s stored · выводит вас из системы сайтов"
+
+msgid "Clear cookies?"
+msgstr "Очистить файлы cookie?"
+
+msgid "You will be logged out of every site."
+msgstr "Вы будете выведены из всех сайтов."
+
+msgid "Cookies cleared"
+msgstr "Куки-файлы удалены"
+
+msgid "Clear history"
+msgstr "Чистая история"
+
+msgid "History cleared"
+msgstr "История очищена"
+
+msgid "Reload blocking lists"
+msgstr "Перезагрузка списков блокировки"
+
+msgid "Blocking lists reloaded"
+msgstr "Перезагрузка списков блокировки"
+
+msgid "About this browser"
+msgstr "Об этом браузере"
+
+msgid "What works and what does not"
+msgstr "Что работает, а что нет"
+
+msgid "About the browser"
+msgstr "О браузере"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"Веб-движок GlyphexOS: HTML, CSS (включая flexbox, медиазапросы и переменные), изображения (JPEG, PNG, GIF), безопасные соединения (TLS 1.2), файлы cookie, формы, блокировка рекламы и вид для чтения.\n"
+"\n"
+"Он работает на JavaScript (QuickJS: современный JavaScript, DOM, fetch, WebSockets, canvas, storage), поэтому большинство сайтов и проверок браузера работают. На экране отсутствует WebGL, видео или аудио, а страницы перерисовываются не более чем два раза в секунду на E Ink. Выключите JavaScript в этих настройках для более быстрого и тихого чтения."
+
+msgid "Browser settings"
+msgstr "Настройки браузера"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Для работы этой ссылки необходим JavaScript (отключен в настройках браузера)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "Ссылки на электронную почту и телефон нельзя открыть здесь"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Установите приложение Загрузки, чтобы открывать магнитные ссылки"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Сначала закройте одну вкладку (максимум 8)"
+
+msgid "Search or enter an address"
+msgstr "Поиск или введите адрес"
+
+msgid "Search with %s"
+msgstr "Поиск с %s"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Введите слова для поиска с %s или адрес, например gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Поиск или введите адрес"
+
+msgid "Reader · %s"
+msgstr "Считывающее устройство · %s"
+
+msgid "This is the first page"
+msgstr "Это первая страница"
+
+msgid "Loading %s…"
+msgstr "Загрузить %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Нажмите ✕ вверху, чтобы остановить."
+
+msgid "Getting the page's styles"
+msgstr "Получение стилей страницы"
+
+msgid "Waiting for the site"
+msgstr "Ожидание сайта"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Это файл, а не веб-страница (%s, %s)."
+
+msgid "unknown type"
+msgstr "неизвестный тип"
+
+msgid "Uploading files is not supported yet"
+msgstr "Загрузка файлов пока не поддерживается"
+
+msgid "This button does nothing here"
+msgstr "Эта кнопка здесь ничего не делает"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Для работы этой кнопки необходим JavaScript (отключен в настройках браузера)"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "End of the page"
+msgstr "Конец страницы"
+
+msgid "Page %d of %d"
+msgstr "Страница %d из %d"
+
+msgid "Pictures %d/%d"
+msgstr "Фото %d/%d"
+
+msgid "Loading…"
+msgstr "Загрузка…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s объявление заблокировано"
+msgstr[1] "%s объявления заблокированы"
+msgstr[2] "%s объявлений заблокировано"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Храбрый поиск"
+
+msgid "Google (basic)"
+msgstr "Google (основы)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Телефон (Chrome на Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Страницы размером с телефон; лучший макет на этом экране"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Компьютер (Chrome в Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Полные настольные страницы (маленький текст)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Честный (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Показывает, что это; некоторые сайты посылают более простые страницы"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Проект Гутенберг (бесплатные книги)"
+
+msgid "Standard Ebooks"
+msgstr "Стандартные электронные книги"
+
+msgid "NPR text-only news"
+msgstr "NPR"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Хакерские новости"

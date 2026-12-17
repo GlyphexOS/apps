@@ -1,0 +1,582 @@
+# browser: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "Burada henüz bir şey yok."
+
+msgid "New tab"
+msgstr "Yeni sekme"
+
+msgid "Tabs (%s)"
+msgstr "Semboller (%s)"
+
+msgid "Bookmarks"
+msgstr "Yer imleri"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Copy page address"
+msgstr "Sayfa adresini kopyala"
+
+msgid "Address copied"
+msgstr "Adres kopyalandı"
+
+msgid "Remove bookmark"
+msgstr "İpucu sil"
+
+msgid "Bookmark this page"
+msgstr "Bu sayfayı bir not defteri oluşturun"
+
+msgid "Bookmarked"
+msgstr "İyi notlar"
+
+msgid "Bookmark removed"
+msgstr "İndirim kodu kaldırıldı"
+
+msgid "Leave reader view"
+msgstr "Okuyucu görünümünden çıkın"
+
+msgid "Reader view"
+msgstr "Okuyucu görünümü"
+
+msgid "Full page (styles, pictures)"
+msgstr "Tam sayfa (stil, resimler)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Işık modu (yalnızca metin, daha hızlı)"
+
+msgid "Text size…"
+msgstr "Metin büyüklüğü…"
+
+msgid "Find in page…"
+msgstr "Sayfada bul…"
+
+msgid "Allow ads on %s"
+msgstr "%s üzerinde reklamlara izin ver"
+
+msgid "Block ads on %s"
+msgstr "%s üzerindeki reklamları engelle"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Bu sitede reklamlar izin verilmektedir; reloading"
+
+msgid "Blocking ads again; reloading"
+msgstr "Reklamları tekrar engelleme; yeniden yükleme"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Close browser"
+msgstr "Tarayıcınızı kapatınız"
+
+msgid "Search with %s or type an address"
+msgstr "%s ile arayın veya bir adres yazın"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Gizli tarayıcı: hiçbir geçmiş tutulmaz ve tarayıcınızı kapadığınızda çerezler unutulur."
+
+msgid "Recently visited"
+msgstr "Son ziyaret"
+
+msgid "Unknown error"
+msgstr "Bilinmeyen hata"
+
+msgid "No internet connection"
+msgstr "İnternet bağlantısı yok"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi %s. Ayarlar > Wi-Fi ve FTP'de bir ağına bağlanın, sonra tekrar deneyin."
+
+msgid "on but not connected"
+msgstr "açılmış ama bağlanmamış"
+
+msgid "This connection is not secure"
+msgstr "Bu bağlantı güvenli değildir"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Birileri bu sitenin sahibi olduğunu sahtekarlıkla iddia edebilir. Eğer ona güveniyorsanız (örneğin kendi ağınızdaki bir cihaz), yine de devam edebilirsiniz."
+
+msgid "Site not found"
+msgstr "Site bulunamamıştır"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Adresi hatalı yazılmış olup olmadığını kontrol edin."
+
+msgid "Stopped"
+msgstr "Durdu"
+
+msgid "Loading was stopped."
+msgstr "Yükleme durduruldu."
+
+msgid "This page could not be loaded"
+msgstr "Bu sayfa yüklenemedi"
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Continue anyway (not secure)"
+msgstr "Yine de devam et (güvenli değil)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Arşivlenmiş bir kopyayı açın (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Nasıl bağlanılır"
+
+msgid "Turn Wi-Fi on"
+msgstr "Wi-Fi'yi açın"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Bir ağ seçmek için ana ekranda Wi-Fi simgesini tutarak tutun"
+
+msgid "The site is checking for a full browser"
+msgstr "Site tam bir tarayıcı için kontrol ediliyor"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr ""
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Bu site, tarayıcı ayarlarında kapalı olan JavaScript ile tarayıcıyı kontrol eder."
+
+msgid "This page is still building itself"
+msgstr "Bu sayfa hala kendisini inşa etmektedir"
+
+msgid "This page may need JavaScript"
+msgstr "Bu sayfa JavaScript gerektirebilir"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Scriptleri çalışıyor. Hiçbir şey görünmezse, Okuyucu görünümü veya arşivlenmiş bir kopyayı deneyin."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Yazısız çok az içerik geldi. Tarayıcının ayarlarında JavaScript'i etkinleştirin veya Okuyucu görünümünü deneyin."
+
+msgid "Archived copy"
+msgstr "Arşiv kopyası"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open in a new tab"
+msgstr "Yeni bir sekmede açın"
+
+msgid "Bookmark link"
+msgstr "Linki not defterine ekle"
+
+msgid "Copy link"
+msgstr "Linki kopyala"
+
+msgid "Link copied"
+msgstr "Link kopyalandı"
+
+msgid "Download with Downloads"
+msgstr "İndirme ile indir"
+
+msgid "Open picture"
+msgstr "Resim aç"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Kitaplar/İndirimler (kütüphanenizde görünecektir)"
+
+msgid "the Downloads folder"
+msgstr "i̇ndirmeler klasörüne"
+
+msgid "Save this file?"
+msgstr "Bu dosyayı kaydeder misiniz?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“İndirimler” onu arka planda alır ve devam edebilir (sizin giriş yapmanız gerektiği bağlantılar sadece Kaydet ile çalışır)."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Download complete"
+msgstr "İndirim tamamlandı"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) %s'tedir"
+
+msgid "Saved: %s"
+msgstr "Kaydedildi: %s"
+
+msgid "Could not save the file"
+msgstr "Dosya kaydedilemedi"
+
+msgid "(empty)"
+msgstr "(boş)"
+
+msgid "Choose"
+msgstr "Seç"
+
+msgid "Start page"
+msgstr "Başlangıç sayfası"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Semboller (bir tanesini kapatmak için tutarak)"
+
+msgid "Close all"
+msgstr "Hepsini kapat"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Open in new tab"
+msgstr "Yeni sekmede açın"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "İndirimler (kaldırmak için tuşuna basın)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Henüz hiç not defteri yok. Bir sayfadaki menüyü açın ve “Bu Sayfayı İndirim Koduna Ekle”yi seçin."
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear history?"
+msgstr "Tarihi anladın mı?"
+
+msgid "Every visited page is forgotten."
+msgstr "Ziyaret edilen her sayfa unutulur."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Gizli tarayıcı ayarları açık: geçmiş kaydedilmiyor."
+
+msgid "No pages visited yet."
+msgstr "Henüz ziyaret edilen sayfalar yok."
+
+msgid "Back and forward"
+msgstr "Öne ve arkaya"
+
+msgid "Smallest"
+msgstr "En küçük"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Larger"
+msgstr "Daha büyük"
+
+msgid "Largest"
+msgstr "En büyük"
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Find in page"
+msgstr "Sayfada bul"
+
+msgid "Word or phrase"
+msgstr "Kelimeler veya cümleler"
+
+msgid "Find"
+msgstr "Bul"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "“%s” bulundu. Bir sonraki için Tekrar Bul'u kullanın."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” bu sayfada yok"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "The site's"
+msgstr "Sitenin"
+
+msgid "Always sans-serif"
+msgstr "Her zaman sans-serif"
+
+msgid "Always serif"
+msgstr "Her zaman serif"
+
+msgid "Search engine"
+msgstr "Arama motoru"
+
+msgid "Private browsing"
+msgstr "Gizli tarayıcı"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Tarih yok; çerezler tarayıcı kapandığında unutulur"
+
+msgid "Block ads and trackers"
+msgstr "Reklamları ve takipçileri engelle"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Sayfa menüden bir site için kapatın"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Yapışkan çubuklar ve kurabiye banerlerini gizle"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Başlıklar, pop-uplar ve izin bannerleri sabitlendi"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Sitelere izleme istemelerini söyleyin (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Üçüncü taraf çerezlerini engelle"
+
+msgid "Stops most cross-site tracking"
+msgstr "Siteler arası takip etmenin çoğunu durdurur"
+
+msgid "Accept cookies"
+msgstr "Küpleri kabul et"
+
+msgid "Needed to stay logged in"
+msgstr "Giriş yapmış olmanız gerekiyor"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Birçok site ve tarayıcı tarafından gereklidir; kapalı: daha hızlı, sessiz sayfalar"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Önce güvenli bağlantıları kullanın (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Her site için ışık modu"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Sadece metin: sayfa stilleri veya resimler yok, çok daha hızlı"
+
+msgid "Load pictures"
+msgstr "Resimler yükleniyor"
+
+msgid "Font"
+msgstr "Yazı tipi"
+
+msgid "Identify as"
+msgstr "Aynı şekilde tanımla"
+
+msgid "Clear cookies"
+msgstr "Kurabiyeleri temizle"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s depolandı · sitelerden çıkış yapmanıza izin verir"
+
+msgid "Clear cookies?"
+msgstr "Çerezleri silmek mi istiyorsunuz?"
+
+msgid "You will be logged out of every site."
+msgstr "Her siteden çıkış yapmış olacaksınız."
+
+msgid "Cookies cleared"
+msgstr "Kurabiyeler silinmiş"
+
+msgid "Clear history"
+msgstr "Tarihi temizle"
+
+msgid "History cleared"
+msgstr "Tarih temizlendi"
+
+msgid "Reload blocking lists"
+msgstr "Blok listelerini yeniden yükle"
+
+msgid "Blocking lists reloaded"
+msgstr "Blok listeleri yeniden yüklendi"
+
+msgid "About this browser"
+msgstr "Bu tarayıcı hakkında"
+
+msgid "What works and what does not"
+msgstr "Ne işe yarar ne de yaramaz"
+
+msgid "About the browser"
+msgstr "Tarayıcıyla ilgili"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"GlyphexOS'un kendi web motoru: HTML, CSS (flexbox, medya sorguları ve değişkenler dahil), resimler (JPEG, PNG, GIF), güvenli bağlantılar (TLS 1.2), çerezler, formlar, reklam engelleme ve okuyucu görünümü.\n"
+"\n"
+"JavaScript (QuickJS: modern JavaScript, DOM, fetch, WebSockets, canvas, depolama) çalıştırır, bu yüzden çoğu site ve tarayıcının kontrolleri çalışır. WebGL, video veya ses yok ve sayfalar E Ink'te saniyede en fazla iki kez yeniden çizilir. Daha hızlı ve sessiz bir okuma için bu ayarlarda JavaScript'i kapatınız."
+
+msgid "Browser settings"
+msgstr "Tarayıcının ayarları"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Bu bağlantı için JavaScript gerekiyor (tarayıcı ayarlarında kapalı)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "E-posta ve telefon bağlantıları burada açılamaz"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Manyetik bağlantıları açmak için İndirmeler uygulamasını yükleyin"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Önce bir sekmeyi kapatınız (en fazla 8)"
+
+msgid "Search or enter an address"
+msgstr "Adresi arayın veya girin"
+
+msgid "Search with %s"
+msgstr "%s ile arayın"
+
+msgid "Go"
+msgstr "Git"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "%s ile arama yapmak için kelimeleri veya gutenberg.org gibi bir adresi girin."
+
+msgid "Search or enter address"
+msgstr "Adresi arayın veya girin"
+
+msgid "Reader · %s"
+msgstr "Okuyucu · %s"
+
+msgid "This is the first page"
+msgstr "Bu ilk sayfa"
+
+msgid "Loading %s…"
+msgstr "%s yükleniyor…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Durdurmak için üstte bulunan ✕'ya dokun."
+
+msgid "Getting the page's styles"
+msgstr "Sayfanın stilleri alınıyor"
+
+msgid "Waiting for the site"
+msgstr "Siteyi bekliyorum"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Bu bir dosya, bir web sayfası değildir (%s, %s)."
+
+msgid "unknown type"
+msgstr "bilinmeyen tür"
+
+msgid "Uploading files is not supported yet"
+msgstr "Dosya yükleme henüz desteklenmiyor"
+
+msgid "This button does nothing here"
+msgstr "Bu düğme burada hiçbir şey yapmıyor"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Bu düğmeye JavaScript gerekiyor (tarayıcı ayarlarında kapalı)"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "End of the page"
+msgstr "Sayfanın sonu"
+
+msgid "Page %d of %d"
+msgstr "Sayfa %d / %d"
+
+msgid "Pictures %d/%d"
+msgstr "Resimler %d/%d"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s reklam engellendi"
+msgstr[1] "%s reklam engellendi"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Cesur Arama"
+
+msgid "Google (basic)"
+msgstr "Google (basic)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Telefon (Android'de Chrome)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Telefon boyutunda sayfalar; bu ekranda en iyi düzenleme"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Bilgisayar (Windows üzerinde Chrome)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Tam masaüstü sayfaları (küçük metin)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Honest (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Ne olduğunu söyler; bazı siteler daha basit sayfalar gönderir"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Project Gutenberg (free books) (İngilizce)"
+
+msgid "Standard Ebooks"
+msgstr "Standard Ebooks"
+
+msgid "NPR text-only news"
+msgstr "NPR text-only news"
+
+msgid "CNN lite"
+msgstr "CNN"
+
+msgid "Hacker News"
+msgstr "Hacker News"

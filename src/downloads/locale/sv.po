@@ -1,0 +1,366 @@
+# downloads: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "%s kvar"
+
+msgid "%s min left"
+msgstr "%s min kvar"
+
+msgid "%d h %02d left"
+msgstr "%d h %02d kvar"
+
+msgid "%s days left"
+msgstr "%s dagar kvar"
+
+msgid "in your library"
+msgstr "i ditt bibliotek"
+
+msgid "in %s"
+msgstr "i %s"
+
+msgid "Downloads"
+msgstr "Nedladdningar"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Klar  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Misslyckades: %s"
+
+msgid "Paused%s"
+msgstr "Pausad%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s av %s"
+
+msgid "Waiting: %s"
+msgstr "Väntar: %s"
+
+msgid "Waiting to start"
+msgstr "Väntar på att starta"
+
+msgid "Connecting…"
+msgstr "Ansluter…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Hämtar fillistan från peers…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s peers"
+
+msgid "Checking the data on the card…"
+msgstr "Kontrollerar uppgifterna på kortet…"
+
+msgid "%s of %s"
+msgstr "%s av %s"
+
+msgid "%s peers%s"
+msgstr "%s peers%s"
+
+msgid " (%s seeds)"
+msgstr " (%s frön)"
+
+msgid "That did not work"
+msgstr "Det fungerade inte"
+
+msgid "Torrent added"
+msgstr "Torrent tillagd"
+
+msgid "Magnet link added: finding peers"
+msgstr "Magnetlänk tillagd: hitta kamrater"
+
+msgid "Download added"
+msgstr "Nedladdning tillagd"
+
+msgid "Try again"
+msgstr "Försök igen"
+
+msgid "Resume"
+msgstr "Fortsätt"
+
+msgid "Pause"
+msgstr "Paus"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Show in Files"
+msgstr "Visa i Filer"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Remove from the list"
+msgstr "Ta bort från listan"
+
+msgid "Remove and delete the files"
+msgstr "Ta bort och radera filerna"
+
+msgid "Delete the files?"
+msgstr "Ta bort filerna?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"De nedladdade data tas bort från kortet."
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "Nothing downloading"
+msgstr "Ingenting att ladda ner"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s i listan"
+
+msgid "%s active"
+msgstr "%s aktiv"
+
+msgid "Nothing active"
+msgstr "Inget aktivt"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Finished"
+msgstr "Utläst"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"Tryck på + för att ladda ner en fil från en länk, magnetlänk eller .torrent-fil.\n"
+"\n"
+"Nedladdningen fortsätter när du lämnar appen. Böckerna går direkt till ditt bibliotek.\n"
+"\n"
+"Torrents här laddar bara ner: ingenting laddas upp eller delas tillbaka."
+
+msgid "The copied link"
+msgstr "Den kopierade länken"
+
+msgid "A link or magnet link…"
+msgstr "En länk eller magnetlänk…"
+
+msgid "Download a link"
+msgstr "Ladda ner en länk"
+
+msgid "Download"
+msgstr "Ladda ner"
+
+msgid "A .torrent file…"
+msgstr "En"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Från dina nedladdningar eller var som helst på kortet"
+
+msgid "Choose a torrent"
+msgstr "Välj en torrent"
+
+msgid "Add a download"
+msgstr "Lägg till en nedladdning"
+
+msgid "Size"
+msgstr "Storlek"
+
+msgid "not known yet"
+msgstr "inte känt ännu"
+
+msgid "Downloaded"
+msgstr "Nedladdad"
+
+msgid "Saved to"
+msgstr "Sparade till"
+
+msgid "From"
+msgstr "Från"
+
+msgid "Pieces"
+msgstr "Bitar"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d av %d  (%s vardera)"
+
+msgid "Peers"
+msgstr "Peers"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d anslutna  ·  %d kända  ·  DHT %d noder"
+
+msgid "Private"
+msgstr "Privat"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "endast trackers (ingen DHT eller peer-utbyte)"
+
+msgid "Hash"
+msgstr "Hash"
+
+msgid "Files"
+msgstr "Filer"
+
+msgid "Trackers"
+msgstr "Spårare"
+
+msgid "The file list comes from the peers first…"
+msgstr "Fillistan kommer från peers först…"
+
+msgid "  (seed)"
+msgstr "  (frö)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  har %d%%  ·  %s fick%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  väntar på sin tur"
+
+msgid "No peer connected right now"
+msgstr "Ingen peer är ansluten just nu"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d frön, %d kamrater"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  igen i %s"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Inga trackers: peers kommer från DHT och andra peers"
+
+msgid "No limit"
+msgstr "Ingen gräns"
+
+msgid "100 KB/s"
+msgstr "100 kB/s"
+
+msgid "250 KB/s"
+msgstr "250 kB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "Spara nedladdningar i"
+
+msgid "Books/Downloads (the library)"
+msgstr "Böcker/Nedladdningar (biblioteket)"
+
+msgid "Home"
+msgstr "Hem"
+
+msgid "Documents"
+msgstr "Dokument"
+
+msgid "Put books in the library"
+msgstr "Lägg böcker i biblioteket"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, serier… gå till Böcker/Nedladdningar"
+
+msgid "Notifications"
+msgstr "Aviseringar"
+
+msgid "When a download is done or fails"
+msgstr "När en nedladdning är klar eller misslyckas"
+
+msgid "Stay awake while downloading"
+msgstr "Håll dig vaken medan du laddar ner"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo somnar inte (Wi-Fi avbryts när den sover) och det går inte att koppla in en extern laddare"
+
+msgid "Files at the same time"
+msgstr "Filer samtidigt"
+
+msgid "Torrent connections"
+msgstr "Torrent-anslutningar"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Fler kan vara snabbare; Wi-Fi har plats för ca 12"
+
+msgid "%s peers"
+msgstr "%s peers"
+
+msgid "Speed limit"
+msgstr "Hastighetsbegränsning"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Hitta peers utan trackers (krävs av många magnetlänkar) och hitta peers som inte har trackers"
+
+msgid "Peer exchange"
+msgstr "Utbyte mellan kollegor"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Lär dig mer om fler peers från de som är anslutna"
+
+msgid "Clear finished downloads"
+msgstr "Rensa slutförda nedladdningar"
+
+msgid "From the list (the files stay)"
+msgstr "Från listan (filerna stannar kvar)"
+
+msgid "%s removed from the list"
+msgstr "%s togs bort från listan"
+
+msgid "About"
+msgstr "Om"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Endast nedladdning: torrenter laddas aldrig upp eller sprids"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"En nedladdnings- och BitTorrent-klient för GlyphexOS, som är en del av GNU/Linux.\n"
+"\n"
+"Länkar: http och https, återupptagbar. Torrents: .torrent-filer och magnetlänkar, HTTP- och UDP-trackers, DHT (skrivskyddad) och peer exchange. Varje bit kontrolleras mot sin hash.\n"
+"\n"
+"Torrents här endast ladda ner: ingenting erbjuds till andra peers, och när en torrent är klar dess anslutningar stänger.\n"
+"\n"
+"Du får bara ladda ner det du har rätt att ladda ner."
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "Settings"
+msgstr "Inställningar"

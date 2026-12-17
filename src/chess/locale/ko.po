@@ -1,0 +1,246 @@
+# chess: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "쉬움"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Hard"
+msgstr "어려움"
+
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgid "%s wins by checkmate"
+msgstr "%s가 체크메이트로 이긴다"
+
+msgid "White"
+msgstr "흰색"
+
+msgid "Black"
+msgstr "검은색"
+
+msgid "Checkmate: you win!"
+msgstr "체크메이트: 당신이 이겼어요!"
+
+msgid "Checkmate: the computer wins"
+msgstr "체크메이트: 컴퓨터가 이긴다"
+
+msgid "Draw: stalemate"
+msgstr "무승부: 패배"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "무승부: 포획이나 폰 이동 없이 50수"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "무승부: 메이트할 기물이 부족하다"
+
+msgid "Draw: the same position three times"
+msgstr "드로우: 같은 위치에서 세 번"
+
+msgid "Two players"
+msgstr "플레이어 두 명"
+
+msgid "You (%s) vs computer · %s"
+msgstr "당신 (%s) 대 컴퓨터 · %s"
+
+msgid "Thinking…"
+msgstr "생각 중…"
+
+msgid "%s to move%s"
+msgstr "%s 을%s로 이동합니다"
+
+msgid " · check!"
+msgstr " 체크!"
+
+msgid "Your move%s"
+msgstr "당신의 이동%s입니다"
+
+msgid " · you are in check!"
+msgstr " · 당신은 체크에 있습니다!"
+
+msgid "No moves yet"
+msgstr "아직 이동이 없습니다"
+
+msgid "Queen"
+msgstr "퀸"
+
+msgid "Rook"
+msgstr "로크"
+
+msgid "Bishop"
+msgstr "비숍"
+
+msgid "Knight"
+msgstr "기사"
+
+msgid "Promote to"
+msgstr "승진시켜라"
+
+msgid "Game over"
+msgstr "게임 종료"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d승, %d패, %d무."
+
+msgid "Look at the board"
+msgstr "보드를 봐"
+
+msgid "New game"
+msgstr "새 게임"
+
+msgid "Search depth"
+msgstr "검색 깊이"
+
+msgid "moves ahead it may look"
+msgstr "앞으로 이동 그것은 보일 수 있습니다"
+
+msgid "%s plies"
+msgstr "%s 겹"
+
+msgid "Thinking time"
+msgstr "생각할 시간이야"
+
+msgid "the most it thinks per move"
+msgstr "이동당 생각하는 최대치"
+
+msgid "Randomness"
+msgstr "무작위성"
+
+msgid "how loosely it picks among good moves"
+msgstr "좋은 움직임 중에서 얼마나 느슨하게 선택하는지"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "실수"
+
+msgid "chance of a random move"
+msgstr "무작위 이동의 가능성"
+
+msgid "Draws"
+msgstr "무승부"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "0 이하에서는 즐겁게 그립니다"
+
+msgid "avoids (%s)"
+msgstr "피한다 (%s)"
+
+msgid "accepts (%s)"
+msgstr "받아들임 (%s)"
+
+msgid "Piece activity"
+msgstr "조각 활동"
+
+msgid "how much it values active pieces"
+msgstr "얼마나 그것은 활성 조각을 가치가 있습니다"
+
+msgid "King safety"
+msgstr "킹 안전"
+
+msgid "how much it shelters its king"
+msgstr "얼마나 그것이 그의 왕을 보호하는지"
+
+msgid "Pawn structure"
+msgstr "폰 구조"
+
+msgid "passed, isolated pawns"
+msgstr "패스, 고립된 폰"
+
+msgid "Positional weight"
+msgstr "위치 중량"
+
+msgid "position against material"
+msgstr "물질에 대한 위치"
+
+msgid "Custom computer"
+msgstr "맞춤형 컴퓨터"
+
+msgid "Reset"
+msgstr "초기화"
+
+msgid "Opening book"
+msgstr "책을 열어보세요"
+
+msgid "known first moves, for variety"
+msgstr "다양성을 위해 알려진 첫 번째 이동"
+
+msgid "Computer"
+msgstr "컴퓨터"
+
+msgid "A friend"
+msgstr "친구요"
+
+msgid "YOU PLAY"
+msgstr "너가 연주해"
+
+msgid "Random"
+msgstr "무작위"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d승 · %d패 · %d무"
+
+msgid "No games at this level yet"
+msgstr "아직 이 수준의 게임이 없습니다"
+
+msgid "Adjust the custom computer…"
+msgstr "사용자 정의 컴퓨터 조정…"
+
+msgid "Start"
+msgstr "시작"
+
+msgid "New"
+msgstr "새로 만들기"
+
+msgid "Undo"
+msgstr "실행 취소"
+
+msgid "Hint"
+msgstr "힌트"
+
+msgid "Flip"
+msgstr "뒤집어"
+
+msgid "More"
+msgstr "더 보기"
+
+msgid "Thinking of a hint…"
+msgstr "힌트를 생각하고 있어요…"
+
+msgid "Hint: %s"
+msgstr "힌트: %s"
+
+msgid "Chess"
+msgstr "체스"
+
+msgid " · two players"
+msgstr " · 두 명의 선수"
+
+msgid "Resign"
+msgstr "사임하라"
+
+msgid "You resigned"
+msgstr "사임했잖아요"
+
+msgid "Hide coordinates"
+msgstr "좌표 숨기기"
+
+msgid "Show coordinates"
+msgstr "좌표 보기"
+
+msgid "Custom computer…"
+msgstr "사용자 지정 컴퓨터…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "위치(FEN)를 노트에 복사합니다"
+
+msgid "Saved in Notes"
+msgstr "노트에 저장되었습니다"

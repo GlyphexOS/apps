@@ -1,0 +1,326 @@
+# calendar: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(tanpa judul)"
+
+msgid "All day"
+msgstr "Sepanjang hari"
+
+msgid "the server answered %d"
+msgstr "server menjawab %d"
+
+msgid "not a calendar"
+msgstr "bukan kalender"
+
+msgid "Does not repeat"
+msgstr "Tidak mengulangi"
+
+msgid "Every day"
+msgstr "Setiap hari"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Setiap hari kerja (Senin sampai Jumat)"
+
+msgid "Every week"
+msgstr "Setiap minggunya"
+
+msgid "Every two weeks"
+msgstr "Setiap dua minggu sekali"
+
+msgid "Every month, on this date"
+msgstr "Setiap bulan, pada tanggal ini"
+
+msgid "Every month, on this weekday"
+msgstr "Setiap bulan, pada hari kerja ini"
+
+msgid "Every year"
+msgstr "Setiap tahun"
+
+msgid "until %s"
+msgstr "sampai %s"
+
+msgid "Repeats"
+msgstr "Diulang"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "When it starts"
+msgstr "Ketika itu dimulai"
+
+msgid "5 minutes before"
+msgstr "5 menit sebelumnya"
+
+msgid "10 minutes before"
+msgstr "10 menit sebelum"
+
+msgid "30 minutes before"
+msgstr "30 menit sebelum"
+
+msgid "1 hour before"
+msgstr "1 jam sebelumnya"
+
+msgid "2 hours before"
+msgstr "2 jam sebelumnya"
+
+msgid "1 day before"
+msgstr "1 hari sebelumnya"
+
+msgid "2 days before"
+msgstr "2 hari sebelumnya"
+
+msgid "%d minutes before"
+msgstr "%d menit sebelumnya"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Hour"
+msgstr "Jam"
+
+msgid "Minutes"
+msgstr "menit"
+
+msgid "What is it?"
+msgstr "Apa ini?"
+
+msgid "Title"
+msgstr "Judul"
+
+msgid "Starts"
+msgstr "Mulai"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Berakhir"
+
+msgid "Until and including"
+msgstr "Sampai dan termasuk"
+
+msgid "Repeat"
+msgstr "Ulangi"
+
+msgid "Repeat until"
+msgstr "Ulangi sampai"
+
+msgid "for ever"
+msgstr "selamanya"
+
+msgid "For ever"
+msgstr "Selamanya"
+
+msgid "Choose a day…"
+msgstr "Pilihlah hari…"
+
+msgid "Reminder"
+msgstr "Pengingat"
+
+msgid "Place"
+msgstr "Tempat"
+
+msgid "Note"
+msgstr "Catatan"
+
+msgid "New event"
+msgstr "Acara baru"
+
+msgid "Change the event"
+msgstr "Ubah acaranya"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Reminder: %s"
+msgstr "Pengingat: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Dari kalender “%s”"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Only this day"
+msgstr "Hanya hari ini"
+
+msgid "This and all later ones"
+msgstr "Ini dan semua yang berikutnya"
+
+msgid "The whole series"
+msgstr "Seluruh serinya"
+
+msgid "Delete “%s”?"
+msgstr "Hapus “%s”?"
+
+msgid "Change"
+msgstr "Ubah"
+
+msgid "Copy to mine"
+msgstr "Diterima"
+
+msgid "Copied to your own events"
+msgstr "Disalin ke acara Anda sendiri"
+
+msgid "Event"
+msgstr "Event"
+
+msgid "read %s"
+msgstr "baca %s"
+
+msgid "finished %s"
+msgstr "selesai %s"
+
+msgid "Nothing planned"
+msgstr "Tidak ada rencana"
+
+msgid "and %d more"
+msgstr "dan %d lagi"
+
+msgid "What comes next"
+msgstr "Apa yang akan terjadi selanjutnya"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Tidak ada yang direncanakan untuk tahun depan. Tekan + untuk menambahkan sesuatu."
+
+msgid "today"
+msgstr "hari ini"
+
+msgid "tomorrow"
+msgstr "besok"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "dalam %s hari"
+
+msgid "Address of the calendar"
+msgstr "Alamat kalender"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Loading the calendar…"
+msgstr "Memuat kalender…"
+
+msgid "Not added"
+msgstr "Belum ditambahkan"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Gunakan alamat yang berakhiran .ics: di Google Calendar adalah “Alamat rahasia dalam format iCal” dari pengaturan kalender; di Nextcloud “Salin tautan langganan”."
+
+msgid "%s added"
+msgstr "%s ditambahkan"
+
+msgid "Jewish holidays"
+msgstr "Hari libur Yahudi"
+
+msgid "Muslim holidays"
+msgstr "Hari libur Muslim"
+
+msgid "Christian holidays"
+msgstr "Hari libur Kristen"
+
+msgid "Hindu holidays"
+msgstr "Hari libur Hindu"
+
+msgid "Holidays"
+msgstr "Hari libur"
+
+msgid "Not loaded: %s"
+msgstr "Tidak dimuat: %s"
+
+msgid "Loaded %s"
+msgstr "Memuat %s"
+
+msgid "Rename…"
+msgstr "Namakan Semula…"
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Remove"
+msgstr "Hilangkan"
+
+msgid "Add a calendar by its address…"
+msgstr "Tambahkan kalender dengan alamatnya…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, alamat .ics apapun. Hanya ditampilkan di sini, tidak berubah."
+
+msgid "Add holidays…"
+msgstr "Tambahkan hari libur…"
+
+msgid "Of a country or a religion"
+msgstr "Dari negara atau agama, dari sebuah bangsa atau agama"
+
+msgid "Load the calendars again"
+msgstr "Muatkan kalender lagi"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Dilakukan sendiri ketika Anda membuka aplikasi dan satu hari telah berlalu"
+
+msgid "Loading…"
+msgstr "Memuat…"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Show how much I read"
+msgstr "Tunjukkan seberapa banyak saya membaca"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Sebuah bar kecil di bulan, dan buku-buku selesai dalam satu hari"
+
+msgid "Import an .ics file…"
+msgstr "Impor berkas"
+
+msgid "Choose a calendar file"
+msgstr "Pilih berkas kalender"
+
+msgid "Export my events"
+msgstr "Ekspor acaraku"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Sebagai Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Disimpan sebagai Documents/Calendar"
+
+msgid "Calendars"
+msgstr "Kalender"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Tekan untuk menunjukkan atau menyembunyikan, tahan untuk mengganti nama atau menghapus"
+
+msgid "Week"
+msgstr "Minggu"
+
+msgid "List"
+msgstr "Daftar"
+
+msgid "Month"
+msgstr "Bulan"
+
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "Today"
+msgstr "Hari ini"
+
+msgid "No events in that file."
+msgstr "Tidak ada peristiwa dalam berkas itu."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Tambahkan %d acara?"

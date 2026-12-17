@@ -1,0 +1,273 @@
+# files: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "Chọn một tập tin"
+
+msgid "could not delete %s"
+msgstr "không thể xóa %s"
+
+msgid "missing: %s"
+msgstr "missing: %s"
+
+msgid "folders nested too deeply"
+msgstr "thư mục lồng quá sâu"
+
+msgid "cannot copy a folder into itself"
+msgstr "không thể sao chép thư mục vào chính nó"
+
+msgid "Cannot open %s: %s"
+msgstr "Không thể mở %s: %s"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "SD card"
+msgstr "Thẻ SD"
+
+msgid "Attach %s"
+msgstr "Gắn %s"
+
+msgid "Attach"
+msgstr "Đóng"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "%s selected"
+msgstr "%s đã được chọn"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s đã sao chép: mở thư mục và nhấn vào dán"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s để di chuyển: mở thư mục và nhấn vào dán"
+
+msgid "Delete %s item%s?"
+msgstr "Xoá %s item%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "Chúng sẽ bị xóa khỏi thẻ SD. Việc này không thể hủy bỏ được."
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Deleted"
+msgstr "Đã xóa"
+
+msgid "%s could not be deleted"
+msgstr "Không thể xóa %s"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Paste %s"
+msgstr "dán %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Đang sao chép %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Dừng: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Đi "
+
+msgid "Copied "
+msgstr "Đã sao chép "
+
+msgid "New folder"
+msgstr "Thư mục mới"
+
+msgid "Folder name"
+msgstr "Tên thư mục"
+
+msgid "Create"
+msgstr "Tạo ra"
+
+msgid "“%s” already exists"
+msgstr "“%s” đã tồn tại"
+
+msgid "Could not create the folder"
+msgstr "Không thể tạo thư mục"
+
+msgid "Sort by…"
+msgstr "Xếp theo…"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Newest first"
+msgstr "Mới nhất trước"
+
+msgid "Largest first"
+msgstr "Lớn nhất trước"
+
+msgid "Sort by"
+msgstr "Xếp theo"
+
+msgid "Date (newest first)"
+msgstr "Ngày (cập nhật trước)"
+
+msgid "Size (largest first)"
+msgstr "Cỡ (lớn nhất trước)"
+
+msgid "Type"
+msgstr "Kiểu"
+
+msgid "Hide hidden files"
+msgstr "Ẩn tập tin"
+
+msgid "Show hidden files"
+msgstr "Hiện tập tin ẩn"
+
+msgid "Storage"
+msgstr "Bộ nhớ"
+
+msgid "%s free of %s"
+msgstr "%s không còn %s"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Clear the clipboard"
+msgstr "Xoá bỏ bảng tạm"
+
+msgid "Not found: %s"
+msgstr "Không tìm thấy: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Không có ứng dụng nào được cài đặt để mở loại tập tin này"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Ứng dụng đọc"
+
+msgid "App"
+msgstr "Phần mềm"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Mở “%s” bằng"
+
+msgid "Forget choice"
+msgstr "Quên đi sự lựa chọn"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Không ứng dụng nào mở được loại tập tin này."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Không thể mở “%s”"
+
+msgid "Open with…"
+msgstr "Mở bằng…"
+
+msgid "Where: %s"
+msgstr "Địa điểm: %s"
+
+msgid "Size: %s%s"
+msgstr "Cỡ: %s%s"
+
+msgid " in %d file%s"
+msgstr " in %d file%s"
+
+msgid "Changed: %s"
+msgstr "Đã thay đổi: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (luôn luôn mở bằng %s)"
+
+msgid "Opens with: %s"
+msgstr "Mở đầu với: %s"
+
+msgid "Rename"
+msgstr "Đổi tên"
+
+msgid "Could not rename: %s"
+msgstr "Không thể đổi tên: %s"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Sao chép: mở thư mục và nhấn dán"
+
+msgid "Move"
+msgstr "Di chuyển"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Mở thư mục mới và nhấn vào dán"
+
+msgid "Delete “%s”?"
+msgstr "Xoá “%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Thư mục và mọi thứ trong đó sẽ bị xóa khỏi thẻ SD."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Tập tin sẽ bị xóa khỏi thẻ SD. Việc này không thể hủy bỏ được."
+
+msgid "Details"
+msgstr "Chi tiết"
+
+msgid "Books"
+msgstr "Sách"
+
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgid "Pictures"
+msgstr "Hình ảnh"
+
+msgid "Notes"
+msgstr "Ghi chú"
+
+msgid "Sketches"
+msgstr "Sơ đồ"
+
+msgid "Apps"
+msgstr "Ứng dụng"
+
+msgid "Fonts"
+msgstr "Phông chữ"
+
+msgid "SD card (everything)"
+msgstr "Thẻ SD (tất cả)"
+
+msgid "Places"
+msgstr "Địa điểm"
+
+msgid "Files"
+msgstr "Tệp"
+
+msgid "No matching files here."
+msgstr "Không có tập tin tương ứng ở đây."
+
+msgid "This folder is empty."
+msgstr "Thư mục này trống."

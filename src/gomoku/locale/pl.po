@@ -1,0 +1,150 @@
+# gomoku: pl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Łatwy"
+
+msgid "Medium"
+msgstr "Średni"
+
+msgid "Hard"
+msgstr "Trudny"
+
+msgid "Custom"
+msgstr "Własne"
+
+msgid "Two players"
+msgstr "Dwóch graczy"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Ty (%s) kontra komputer · %s"
+
+msgid "Thinking…"
+msgstr "Myśli…"
+
+msgid "%s to play"
+msgstr "%s do gry"
+
+msgid "Black"
+msgstr "Czarny"
+
+msgid "White"
+msgstr "Biały"
+
+msgid "Your move"
+msgstr "Twój ruch"
+
+msgid "Five or more in a row wins"
+msgstr "Pięć lub więcej z rzędu wygrywa"
+
+msgid "Exactly five in a row wins"
+msgstr "Dokładnie pięć z rzędu wygrywa"
+
+msgid "%s wins"
+msgstr "%s wygrywa"
+
+msgid "You win!"
+msgstr "Wygrałeś!"
+
+msgid "The computer wins"
+msgstr "Komputer wygrywa"
+
+msgid "Look"
+msgstr "Spójrz"
+
+msgid "New game"
+msgstr "Nowa gra"
+
+msgid "Draw: the board is full"
+msgstr "Remis: plansza jest pełna"
+
+msgid "Look ahead (at most)"
+msgstr "Patrz w przyszłość (co najwyżej)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s ruch"
+msgstr[1] "%s ruchy"
+msgstr[2] "%s ruchów"
+
+msgid "Thinking time"
+msgstr "Czas na przemyślenia"
+
+msgid "%s s at most"
+msgstr "%s s maksymalnie"
+
+msgid "Moves considered"
+msgstr "Ruchy rozważane"
+
+msgid "Randomness"
+msgstr "Przypadkowość"
+
+msgid "Attack or defence"
+msgstr "Atak lub obrona"
+
+msgid "Custom computer"
+msgstr "Komputer na zamówienie"
+
+msgid "Gomoku"
+msgstr "Gomoku"
+
+msgid "five or more"
+msgstr "pięć lub więcej"
+
+msgid "exactly five"
+msgstr "dokładnie pięć"
+
+msgid "Level"
+msgstr "Poziom"
+
+msgid "Thinks a few seconds"
+msgstr "Zastanawia się kilka sekund"
+
+msgid "Opponent"
+msgstr "Przeciwnik"
+
+msgid "The computer"
+msgstr "Komputer"
+
+msgid "A friend on this reader"
+msgstr "Znajomy na tym czytniku"
+
+msgid "Who starts"
+msgstr "Kto zaczyna"
+
+msgid "You (black)"
+msgstr "Ty (czarny)"
+
+msgid "Random"
+msgstr "Losowo"
+
+msgid "Rules"
+msgstr "Zasady"
+
+msgid "Five or more in a row"
+msgstr "Pięć lub więcej z rzędu"
+
+msgid "Exactly five"
+msgstr "Dokładnie pięć"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Dokładnie pięć (nadpisy nie wygrywają)"
+
+msgid "Statistics"
+msgstr "Statystyki"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s wygrał, %s przegrał na %s"
+
+msgid "No games yet"
+msgstr "Brak gier"
+
+msgid "Undo"
+msgstr "Cofnij"
+
+msgid "Options"
+msgstr "Opcje"

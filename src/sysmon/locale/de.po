@@ -15,7 +15,7 @@ msgid "Battery"
 msgstr "Akku"
 
 msgid "%d mV · %s%s"
-msgstr ""
+msgstr "%d mV · %s %s"
 
 msgid " · health %d%%"
 msgstr " · Gesundheit %d%%"
@@ -27,10 +27,10 @@ msgid "%s mW"
 msgstr "%s mW"
 
 msgid "%+d mA · %s"
-msgstr "%+d mA · %s"
+msgstr ""
 
 msgid "%s left"
-msgstr "%s übrig"
+msgstr "noch %s"
 
 msgid "time left: learning"
 msgstr "Zeit übrig: Lernen"

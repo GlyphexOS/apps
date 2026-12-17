@@ -1,0 +1,120 @@
+# reversi: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "มือใหม่"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "เห็นคนหนึ่งเดินหน้าไปข้างหน้า และทำผิดพลาด"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "Expert"
+msgstr "ผู้เชี่ยวชาญ"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr "คิดถึงหกวินาที เลี้ยงจบได้อย่างสมบูรณ์แบบ"
+
+msgid "A draw"
+msgstr "เสมอ"
+
+msgid "Black wins"
+msgstr "สีดำชนะ ดำชนะ"
+
+msgid "White wins"
+msgstr "ขาวชนะ"
+
+msgid "You win"
+msgstr "คุณชนะ"
+
+msgid "The computer wins"
+msgstr "คอมพิวเตอร์ชนะ"
+
+msgid "Black %d, white %d"
+msgstr "ดำ %d ขาว %d"
+
+msgid "Black cannot move and passes"
+msgstr "ดำย้ายไม่ได้ จึงต้องพาส"
+
+msgid "White cannot move and passes"
+msgstr "ขาวย้ายไม่ได้และต้องพาส ขาวก็จะไปต่อ"
+
+msgid "Reversi"
+msgstr "รีเวอร์ซิ"
+
+msgid "New game"
+msgstr "เกมใหม่"
+
+msgid "Thinking…"
+msgstr "กำลังคิด…"
+
+msgid "The game is over"
+msgstr "เกมจบแล้ว หมดเวลาแล้ว"
+
+msgid "Black to play"
+msgstr "ดำเล่น สีดำเล่น"
+
+msgid "White to play"
+msgstr "ขาวไป ขาวเล่น"
+
+msgid "Your turn"
+msgstr "ตาคุณ"
+
+msgid "Two players"
+msgstr "ผู้เล่นสองคน"
+
+msgid "Play against"
+msgstr "เดิมพันกับ ต่อสู้กับ"
+
+msgid "The computer"
+msgstr "คอมพิวเตอร์"
+
+msgid "A friend, on this reader"
+msgstr "เพื่อนคนหนึ่งที่อ่านหนังสือเล่มนี้"
+
+msgid "Strength"
+msgstr ""
+
+msgid "You are"
+msgstr "ใช่แล้ว คุณเป็น จริงๆ"
+
+msgid "Black (begins)"
+msgstr "ดำ (เริ่ม)"
+
+msgid "White"
+msgstr "ขาว"
+
+msgid "Show where one can play"
+msgstr "แสดงให้เห็นว่าเล่นได้ที่ไหน"
+
+msgid "Yes"
+msgstr "ใช่"
+
+msgid "No"
+msgstr "ไม่"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Hint"
+msgstr "คำใบ้"
+
+msgid "Rules"
+msgstr "กติกา"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "วางดิสก์ไว้ให้มีแถวของสีอื่นอยู่ระหว่างมันกับดิสก์ของคุณ พวกเขาจะเปลี่ยนเป็นสีของคุณ และคุณก็จะได้รับสีใหม่ ใครทำไม่สำเร็จก็ผ่านไป ใครทำได้ก็ผ่าน ถ้าไม่มีใครย้ายได้ คนที่มีดิสก์มากที่สุดจะชนะ มุมมองไม่เคยหันกลับไป ไม่มีวันหยุด"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"

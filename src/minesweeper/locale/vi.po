@@ -1,0 +1,69 @@
+# minesweeper: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Người mới"
+
+msgid "Intermediate"
+msgstr "Giai đoạn trung cấp"
+
+msgid "Expert"
+msgstr "Chuyên gia"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Cleared!"
+msgstr "Đã sạch!"
+
+msgid "Boom!"
+msgstr "Boom!"
+
+msgid "Time %s s%s"
+msgstr "Thời gian %s s%s"
+
+msgid " · a new best time"
+msgstr " · một thời gian tốt nhất mới"
+
+msgid "You opened a mine."
+msgstr "Anh mở một mỏ."
+
+msgid "Look"
+msgstr "Nhìn này"
+
+msgid "New game"
+msgstr "Ván mới"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s còn lại"
+
+msgid "  ·  best %s s"
+msgstr "  ·  %s tốt nhất s"
+
+msgid "Flag: on"
+msgstr "Cờ: bật"
+
+msgid "Flag: off"
+msgstr "Cờ: tắt"
+
+msgid "Level"
+msgstr "Cấp độ"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s mìn%s"
+
+msgid " · best %s s"
+msgstr " · tốt nhất %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s mìn (nhấp để thay đổi)"
+
+msgid "Columns, rows, mines"
+msgstr "Cột, hàng, mỏ"
+
+msgid "Play"
+msgstr "Chơi"

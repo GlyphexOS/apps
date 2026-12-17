@@ -1,0 +1,186 @@
+# texteditor: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Не удалось сохранить: %s"
+
+msgid "Saved"
+msgstr "Сохранено"
+
+msgid "New text"
+msgstr "Новый текст"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · двоичный файл (только просмотр)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Нажмите на строку, чтобы ее отредактировать  ·  проведите пальцем по бокам, чтобы переворачивать страницы"
+
+msgid "End of the file"
+msgstr "Конец файла"
+
+msgid "Line %s"
+msgstr "Строка %s"
+
+msgid "Edit from here"
+msgstr "Редактировать здесь"
+
+msgid "Insert a line above"
+msgstr "Вставить строку выше"
+
+msgid "Insert a line below"
+msgstr "Вставить строку ниже"
+
+msgid "Duplicate line"
+msgstr "Дублировать строку"
+
+msgid "Delete line"
+msgstr "Удалить строку"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Это двоичный файл: его редактирование может повредить его"
+
+msgid "Lines %d–%d"
+msgstr "Строки %d—%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Файл большой: редактируйте его по частям (нажмите на строку)"
+
+msgid "Continued from the top"
+msgstr "Продолжается с вершины"
+
+msgid "“%s” not found"
+msgstr "“%s” не найден"
+
+msgid "Find"
+msgstr "Найти"
+
+msgid "Save as"
+msgstr "Сохранить как"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Replace %s?"
+msgstr "Заменить %s?"
+
+msgid "A file with that name exists there."
+msgstr "Там уже существует файл с таким именем."
+
+msgid "Replace"
+msgstr "Заменить"
+
+msgid "Save changes to %s?"
+msgstr "Сохранить изменения в %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "В противном случае ваши изменения будут утрачены."
+
+msgid "Don't save"
+msgstr "Не экономить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Save as…"
+msgstr "Сохранить как…"
+
+msgid "Edit the whole file"
+msgstr "Редактировать весь файл"
+
+msgid "Go to line…"
+msgstr "Перейти к строке…"
+
+msgid "Go to line (1–%s)"
+msgstr "Перейти к строке (1–%s)"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Find next"
+msgstr "Найти следующий"
+
+msgid "Don't wrap long lines"
+msgstr "Не оборачивайте длинные линии"
+
+msgid "Wrap long lines"
+msgstr "Оберните длинные линии"
+
+msgid "Proportional font"
+msgstr "Пропорциональный шрифт"
+
+msgid "Monospace font"
+msgstr "Моноширокий шрифт"
+
+msgid "Text size…"
+msgstr "Размер шрифта…"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Small"
+msgstr "Мелкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Large"
+msgstr "Крупный"
+
+msgid "Extra large"
+msgstr "Очень большой"
+
+msgid "Hide line numbers"
+msgstr "Скрыть номера строк"
+
+msgid "Show line numbers"
+msgstr "Показать номера строк"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Используйте окончания строк Unix (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Используйте окончания строк Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Формат JSON"
+
+msgid "Reload from the card"
+msgstr "Перезарядка с карты"
+
+msgid "Text Editor"
+msgstr "Текстовый редактор"
+
+msgid "Edit page"
+msgstr "Редактировать страницу"
+
+msgid "Cannot open %s: %s"
+msgstr "Не удается открыть %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Это выглядит как двоичный файл: показано только для чтения"
+
+msgid "Start an empty file"
+msgstr "Запустить пустой файл"
+
+msgid "Open a file…"
+msgstr "Открыть файл…"
+
+msgid "Choose with the file manager"
+msgstr "Выберите с файловым менеджером"
+
+msgid "Open a text file"
+msgstr "Открыть текстовый файл"

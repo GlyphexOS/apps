@@ -1,0 +1,556 @@
+# anilist: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList meminta Anda menunggu sebentar; coba lagi nanti."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Waktu masuk telah habis. Log masuk lagi ke Settings."
+
+msgid "no such user"
+msgstr "tidak ada pengguna seperti itu"
+
+msgid "Reading"
+msgstr "Membaca"
+
+msgid "Plan to read"
+msgstr "Berencana untuk membaca"
+
+msgid "Completed"
+msgstr "Selesai"
+
+msgid "Paused"
+msgstr "Dijeda"
+
+msgid "Dropped"
+msgstr "Terjatuh"
+
+msgid "Rereading"
+msgstr "Membaca ulang"
+
+msgid "Not signed in"
+msgstr "Tidak terdaftar"
+
+msgid "no connection"
+msgstr "tidak ada koneksi"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d perubahan dikirim"
+
+msgid "chapter %d"
+msgstr "bab %d"
+
+msgid "volume %d"
+msgstr "volume %d"
+
+msgid "%s is %s"
+msgstr "%s adalah %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s tidak ditemukan di AniList: pilih di bawah Serial Anda"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Petualangan"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Fantasy"
+msgstr "Fantasi"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Misteri"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Menyaring… Mensinkronkan…"
+
+msgid "Everything is up to date"
+msgstr "Semuanya sudah up to date"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Novel"
+
+msgid "One-shot"
+msgstr "Satu tembakan"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Memuat…"
+
+msgid "Not loaded: %s"
+msgstr "Tidak dimuat: %s"
+
+msgid "Nothing found"
+msgstr "Tidak ada yang ditemukan"
+
+msgid "Sign in first"
+msgstr "Log masuk dulu"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Mengubah daftar Anda memerlukan log in: Pengaturan > Akun."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Saving…"
+msgstr "Saving…"
+
+msgid "Saved"
+msgstr "Tersimpan"
+
+msgid "Not saved: %s"
+msgstr "Tidak disimpan: %s"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "A number, please"
+msgstr "Tolong nomor telepon"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "not in your lists"
+msgstr "tidak ada di daftar Anda"
+
+msgid "Chapters read"
+msgstr "Baca bab-babnya"
+
+msgid "Volumes read"
+msgstr "Volume dibaca"
+
+msgid "Score"
+msgstr "Skor"
+
+msgid "No score"
+msgstr "Tidak ada skor"
+
+msgid "Times reread"
+msgstr "Times baca lagi"
+
+msgid "Notes"
+msgstr "Catatan"
+
+msgid "Private"
+msgstr "Pribadi"
+
+msgid "Only you see it on AniList"
+msgstr "Hanya Anda yang melihatnya di AniList"
+
+msgid "Remove from my lists"
+msgstr "Buang dari daftarku"
+
+msgid "Remove %s?"
+msgstr "Buang %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Progres, skor dan catatan di AniList dihapus."
+
+msgid "Remove"
+msgstr "Hilangkan"
+
+msgid "Removed"
+msgstr "Dibuang"
+
+msgid "Adaptation"
+msgstr "Adaptasi"
+
+msgid "Prequel"
+msgstr "Prequel"
+
+msgid "Sequel"
+msgstr "Sequel"
+
+msgid "Side story"
+msgstr "Cerita sampingan"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternatif"
+
+msgid "Main story"
+msgstr "Cerita utama"
+
+msgid "Same characters"
+msgstr "Karakter yang sama"
+
+msgid "Source"
+msgstr "Sumber"
+
+msgid "Related"
+msgstr "Terkait"
+
+msgid "Summary"
+msgstr "Ringkasan"
+
+msgid "Compilation"
+msgstr "Kompilasi"
+
+msgid "Contains"
+msgstr "Berisi"
+
+msgid "Finished"
+msgstr "Selesai"
+
+msgid "Still coming out"
+msgstr "Masih keluar"
+
+msgid "Not out yet"
+msgstr "Belum keluar"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "On hiatus"
+msgstr "Ada hiatus"
+
+msgid "Length"
+msgstr "Panjang"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d volume"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d bab"
+
+msgid "By"
+msgstr "Bye"
+
+msgid "Genres"
+msgstr "Genre"
+
+msgid "You"
+msgstr "Anda"
+
+msgid "Change"
+msgstr "Ubah"
+
+msgid "Add to a list"
+msgstr "Tambahkan ke daftar"
+
+msgid "Read ch. %d"
+msgstr "Baca bab. %d"
+
+msgid "Download"
+msgstr "Unduh"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Pasang Manga Downloads dari App Store untuk memuat bab-bab ke dalam pembaca."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Pembaca juga menyukainya"
+
+msgid "Find it on AniList"
+msgstr "Dapatkan di AniList"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Searching…"
+msgstr "Mencari…"
+
+msgid "read to chapter %d"
+msgstr "baca ke bab %d"
+
+msgid "read to volume %d"
+msgstr "baca ke volume %d"
+
+msgid "started"
+msgstr "dimulai"
+
+msgid "not read yet"
+msgstr "belum dibaca"
+
+msgid "not found on AniList, tap to choose"
+msgstr "tidak ditemukan pada AniList, tap untuk memilih"
+
+msgid "not synced"
+msgstr "tidak tersinkronisasi"
+
+msgid "matched at the next sync"
+msgstr "yang cocok pada sinkronisasi berikutnya"
+
+msgid "Show on AniList"
+msgstr "Tampilkan di AniList"
+
+msgid "Choose another…"
+msgstr "Pilih yang lain…"
+
+msgid "Choose the manga…"
+msgstr "Pilih manga…"
+
+msgid "Sync this series"
+msgstr "Sinkronkan seri ini"
+
+msgid "Never sync this series"
+msgstr "Jangan pernah sinkronkan serial ini"
+
+msgid "Your series"
+msgstr "Serialmu"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Komik dari perpustakaan Anda dan apa yang mereka adalah di AniList"
+
+msgid "No comic series in the library yet."
+msgstr "Belum ada seri komik di perpustakaan."
+
+msgid "Sync"
+msgstr "Sinkronisasi"
+
+msgid "Signing in…"
+msgstr "Memasuki…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList menjawab: %s\n"
+"\n"
+"Salin seluruh token; panjangnya sekitar seribu karakter."
+
+msgid "Signed in as %s"
+msgstr "Terdaftar sebagai %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Memasukkan data ke AniList dilakukan di telepon atau komputer; hanya token yang diberikan akan masuk ke pembaca."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  Sekali: buka anilist.co/settings/developer dan buat klien baru. Nama apapun; sebagai alamat redirect tulis https://anilist.co/api/v2/oauth/pin. Ini menunjukkan ID, sebuah nomor pendek: ketik di bawah."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Token hanya disimpan pada pembaca ini dan berlaku selama satu tahun."
+
+msgid "Account"
+msgstr "Akun"
+
+msgid "Looking at the public lists of %s"
+msgstr "Melihat daftar publik dari %s"
+
+msgid "Type the client ID"
+msgstr "Masukkan ID klien"
+
+msgid "Client ID"
+msgstr "ID Klien"
+
+msgid "Paste the token"
+msgstr "Tepekkan tokennya"
+
+msgid "Which one is the token?"
+msgstr "Yang mana yang menjadi tanda?"
+
+msgid "Token from a file"
+msgstr "Token dari berkas"
+
+msgid "The file with the token"
+msgstr "Berkas dengan token"
+
+msgid "Only a user name"
+msgstr "Hanya nama pengguna"
+
+msgid "AniList user name"
+msgstr "Nama pengguna AniList"
+
+msgid "Show"
+msgstr "Tampilkan"
+
+msgid "Not found: %s"
+msgstr "Tidak ditemukan: %s"
+
+msgid "Sign out"
+msgstr "Keluar"
+
+msgid "Sign out?"
+msgstr "Keluar?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Token dan daftar dihapus dari pembaca; AniList menyimpan semuanya."
+
+msgid "As in my AniList settings"
+msgstr "Seperti pada pengaturan AniList saya"
+
+msgid "English"
+msgstr "Bahasa Inggris"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Pribumi"
+
+msgid "not signed in"
+msgstr "anda belum terdaftar"
+
+msgid "Sync in the background"
+msgstr "Sinkronisasi di latar belakang"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Apa yang Anda baca akan memicu kemajuan Anda di AniList"
+
+msgid "How often"
+msgstr "Seberapa sering"
+
+msgid "every %s"
+msgstr "setiap %s"
+
+msgid "Match new series by themselves"
+msgstr "Sesuai dengan seri baru sendiri"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Hanya jika nama sesuai; jika tidak pilih di bawah Seri Anda"
+
+msgid "Add new entries as private"
+msgstr "Tambahkan entri baru sebagai pribadi"
+
+msgid "Titles"
+msgstr "Judul"
+
+msgid "Show adult manga"
+msgstr "Tampilkan manga dewasa"
+
+msgid "What was synced"
+msgstr "Apa yang disensorkan"
+
+msgid "Nothing yet."
+msgstr "Belum ada apa-apa."
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Trending now"
+msgstr "Trending sekarang"
+
+msgid "Most popular"
+msgstr "Paling populer"
+
+msgid "Top rated"
+msgstr "Rating tertinggi"
+
+msgid "New this year"
+msgstr "Baru tahun ini"
+
+msgid "Finished series"
+msgstr "Serial selesai"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Korea)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Cina)"
+
+msgid "Light novels"
+msgstr "Novel ringan"
+
+msgid "By genre…"
+msgstr "Menurut genre…"
+
+msgid "Discover"
+msgstr "Jelajahi"
+
+msgid "Search manga"
+msgstr "Cari manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d manga"
+
+msgid "Mean score %s"
+msgstr "Skor rata-rata %s"
+
+msgid "Years"
+msgstr "Tahun-tahun"
+
+msgid "%s on AniList"
+msgstr "%s di AniList"
+
+msgid "Loaded"
+msgstr "Diisi"
+
+msgid "This list is empty."
+msgstr "Daftar ini kosong."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Log masuk, atau tunjukkan daftar publik nama pengguna: Pengaturan > Akun. Temukan dan cari karya tanpa akun."
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "synced %s"
+msgstr "%s disensorkan"
+
+msgid "only looking"
+msgstr "hanya melihat"

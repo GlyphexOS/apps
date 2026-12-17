@@ -1,0 +1,246 @@
+# chess: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "Dễ"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Hard"
+msgstr "Khó"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "%s wins by checkmate"
+msgstr "%s thắng bằng cờ tướng"
+
+msgid "White"
+msgstr "Trắng"
+
+msgid "Black"
+msgstr "Đen"
+
+msgid "Checkmate: you win!"
+msgstr "Cờ mat: bạn thắng!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Cờ mat: máy tính thắng"
+
+msgid "Draw: stalemate"
+msgstr "Hòa: bế tắc"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Trận hòa: 50 nước không có đánh hay di chuyển Tốt"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Trượt: không đủ quân để mat"
+
+msgid "Draw: the same position three times"
+msgstr "Draw: cùng vị trí ba lần"
+
+msgid "Two players"
+msgstr "Hai người chơi"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Bạn (%s) vs máy tính · %s"
+
+msgid "Thinking…"
+msgstr "Đang nghĩ…"
+
+msgid "%s to move%s"
+msgstr "%s để di chuyển%s"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "Lượt của anh%s"
+
+msgid " · you are in check!"
+msgstr " · Bạn đã chấp!"
+
+msgid "No moves yet"
+msgstr "Chưa có động thái nào"
+
+msgid "Queen"
+msgstr "Nữ hoàng"
+
+msgid "Rook"
+msgstr "Nổi"
+
+msgid "Bishop"
+msgstr "Giám mục"
+
+msgid "Knight"
+msgstr "Knight"
+
+msgid "Promote to"
+msgstr "Tăng chức đi"
+
+msgid "Game over"
+msgstr "Trò chơi kết thúc"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d thắng, %d thua, %d hòa."
+
+msgid "Look at the board"
+msgstr "Nhìn bảng này xem"
+
+msgid "New game"
+msgstr "Ván mới"
+
+msgid "Search depth"
+msgstr "Độ sâu tìm kiếm"
+
+msgid "moves ahead it may look"
+msgstr "có thể trông như vậy"
+
+msgid "%s plies"
+msgstr "%s lớp"
+
+msgid "Thinking time"
+msgstr "Thời gian suy nghĩ"
+
+msgid "the most it thinks per move"
+msgstr "số lần nó nghĩ nhiều nhất mỗi nước đi"
+
+msgid "Randomness"
+msgstr "Ngẫu nhiên"
+
+msgid "how loosely it picks among good moves"
+msgstr "nó chọn những nước đi tốt một cách lỏng lẻo như thế nào"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Lỗi lầm"
+
+msgid "chance of a random move"
+msgstr "cơ hội của một bước đi ngẫu nhiên"
+
+msgid "Draws"
+msgstr "Hòa"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "dưới 0 nó vui vẻ thua, trên 0 nó tiếp tục chơi"
+
+msgid "avoids (%s)"
+msgstr "tránh (%s)"
+
+msgid "accepts (%s)"
+msgstr "chấp nhận (%s)"
+
+msgid "Piece activity"
+msgstr "Hoạt động mảnh"
+
+msgid "how much it values active pieces"
+msgstr "nó đánh giá mảnh hoạt động như thế nào"
+
+msgid "King safety"
+msgstr "An toàn cho vua"
+
+msgid "how much it shelters its king"
+msgstr "nó che chở vua của mình như thế nào"
+
+msgid "Pawn structure"
+msgstr "Cấu trúc quân bài"
+
+msgid "passed, isolated pawns"
+msgstr "đi qua, quân bài cô lập"
+
+msgid "Positional weight"
+msgstr "Trọng lượng vị trí"
+
+msgid "position against material"
+msgstr "vị trí đối với vật liệu"
+
+msgid "Custom computer"
+msgstr "Máy tính riêng"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Opening book"
+msgstr "Cuốn sách mở đầu"
+
+msgid "known first moves, for variety"
+msgstr "đầu tiên là những nước đi đã biết, vì sự đa dạng"
+
+msgid "Computer"
+msgstr "Máy tính"
+
+msgid "A friend"
+msgstr "Một người bạn"
+
+msgid "YOU PLAY"
+msgstr "ANH CHƠI ĐI"
+
+msgid "Random"
+msgstr "Ngẫu nhiên"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d thắng · %d thua · %d hòa ở cấp độ này"
+
+msgid "No games at this level yet"
+msgstr "Vẫn chưa có trò chơi ở cấp độ này"
+
+msgid "Adjust the custom computer…"
+msgstr "Điều chỉnh máy tính tùy chỉnh…"
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "New"
+msgstr "Mới"
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Hint"
+msgstr "Gợi ý"
+
+msgid "Flip"
+msgstr "Lật"
+
+msgid "More"
+msgstr "Thêm nữa"
+
+msgid "Thinking of a hint…"
+msgstr "Đang nghĩ về một gợi ý…"
+
+msgid "Hint: %s"
+msgstr "Gợi ý: %s"
+
+msgid "Chess"
+msgstr "Cờ vua"
+
+msgid " · two players"
+msgstr " · hai người chơi"
+
+msgid "Resign"
+msgstr "Từ chức đi"
+
+msgid "You resigned"
+msgstr "Anh từ chức đi"
+
+msgid "Hide coordinates"
+msgstr "Ẩn tọa độ"
+
+msgid "Show coordinates"
+msgstr "Hiện tọa độ"
+
+msgid "Custom computer…"
+msgstr "Máy tính tùy chỉnh…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Sao chép vị trí (FEN) vào Ghi chú"
+
+msgid "Saved in Notes"
+msgstr "Lưu trong Ghi chú"

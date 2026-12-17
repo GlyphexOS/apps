@@ -1,0 +1,273 @@
+# greyscale: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d of %d"
+msgstr "%d dari %d"
+
+msgid "One moment"
+msgstr "Tunggu sebentar"
+
+msgid "Page or file %d of %d"
+msgstr "Halaman atau berkas %d dari %d"
+
+msgid "%s saved so far"
+msgstr "%s disimpan sejauh ini"
+
+msgid "Making it grey"
+msgstr "Membuatnya kelabu"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "Komik panjang membutuhkan waktu beberapa menit. Anda dapat menghentikannya kapan saja: apa yang sudah selesai tetap ada, dan berkas yang sedang dikerjakan tetap memiliki warna."
+
+msgid "Stop"
+msgstr "Berhenti"
+
+msgid "not enough free space on the card"
+msgstr "tidak cukup ruang bebas di kartu"
+
+msgid "%s (grey)"
+msgstr "%s (kelabu)"
+
+msgid "%s grey now (%s)."
+msgstr "%s abu-abu sekarang (%s)."
+
+msgid "file is"
+msgstr "berkas ini adalah"
+
+msgid "files are"
+msgstr "berkas-berkas adalah"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s menjadi %s: %s%% kurang."
+
+msgid "%s grey already."
+msgstr "%s sudah kelabu."
+
+msgid "file was"
+msgstr "berkas was"
+
+msgid "files were"
+msgstr "berkas-berkas itu"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s dibiarkan seperti sekarang (format yang tidak dapat ditulis, atau rusak)."
+
+msgid "picture was"
+msgstr "gambar adalah"
+
+msgid "pictures were"
+msgstr "gambar-gambarnya"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Dihentikan: sisanya tidak berubah."
+
+msgid "… and %s more"
+msgstr "… dan %s lagi"
+
+msgid "Nothing was changed."
+msgstr "Tidak ada yang berubah."
+
+msgid "Show"
+msgstr "Tampilkan"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Not converted"
+msgstr "Tidak dikonversi"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Nothing to do"
+msgstr "Tidak ada yang bisa dilakukan"
+
+msgid "%s selected"
+msgstr "%s dipilih"
+
+msgid "%s · tap to select"
+msgstr "%s · tekan untuk memilih"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Warna aslinya digantikan: warna-warna itu hilang untuk selamanya."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "Salinan abu-abu akan pergi ke Pictures/Grayscale; aslinya tetap ada."
+
+msgid "Convert"
+msgstr "Konversi"
+
+msgid "Pictures"
+msgstr "Gambar"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Belum ada gambar. Unduh beberapa dengan Browser atau aplikasi Downloads, atau salin mereka melalui USB, FTP atau KDE Connect, lalu kembali ke sini."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Hanya gambar yang berubah; teks, catatan dan tempat Anda di buku tetap sama.\n"
+"\n"
+"Pengganti: versi abu-abu mengambil tempat buku. Simpan keduanya: ia ditambahkan di sebelahnya sebagai “… (kelabu)”."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s lagi di halaman 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "Berkas CBR menjadi berkas CBZ dan mulai"
+
+msgid "CBR files become CBZ files and start"
+msgstr "Berkas CBR menjadi berkas CBZ dan mulai"
+
+msgid "book or comic"
+msgstr "buku atau komik"
+
+msgid "books and comics"
+msgstr "buku dan komik"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Keep both"
+msgstr "Simpanlah keduanya"
+
+msgid "Replace"
+msgstr "Ganti"
+
+msgid "Search: “%s”"
+msgstr "Cari: “%s”"
+
+msgid "Search…"
+msgstr "Cari…"
+
+msgid "Title, author or series"
+msgstr "Judul, penulis atau seri"
+
+msgid "Search books"
+msgstr "Cari buku"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Show everything"
+msgstr "Tunjukkan semuanya"
+
+msgid "Show books only"
+msgstr "Hanya menampilkan buku"
+
+msgid "Show comics only"
+msgstr "Hanya menampilkan komik"
+
+msgid "Select all shown"
+msgstr "Pilih semua yang ditampilkan"
+
+msgid "For a whole series: search for it first"
+msgstr "Untuk seluruh seri: carilah terlebih dahulu"
+
+msgid "Select none"
+msgstr "Pilih tidak ada"
+
+msgid "Books & comics"
+msgstr "Buku & komik"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Belum ada berkas EPUB, CBZ atau CBR di perpustakaan. (Buku PDF dan MOBI tidak dapat diubah"
+
+msgid "Nothing matches."
+msgstr "Tidak ada yang cocok."
+
+msgid "High"
+msgstr "Tinggi"
+
+msgid "Largest files"
+msgstr "Berkas terbesar"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "No visible difference on this screen"
+msgstr "Tidak ada perbedaan yang terlihat pada layar ini"
+
+msgid "Small"
+msgstr "Kecil"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "Berkas terkecil; pola halus kehilangan sedikit"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "Dari Unduh, Gambar dan folder lainnya"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "Gambar-gambar di dalam berkas EPUB, CBZ dan CBR"
+
+msgid "Keep the original pictures"
+msgstr "Simpanlah foto aslinya"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Mati: gambar abu-abu mengambil tempat aslinya"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "On: salinan abu-abu pergi ke Pictures/Greyscale"
+
+msgid "Shrink to the screen"
+msgstr "Kecilkan ke layar"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "Lebih besar dari %s × %s: membuka paling cepat, tetapi kurang detail untuk dizoom"
+
+msgid "Stronger contrast"
+msgstr "Kontras yang lebih kuat"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "Warna abu-abu paling gelap menjadi hitam, yang paling terang menjadi putih"
+
+msgid "Quality of JPEG pictures"
+msgstr "Kualitas gambar JPEG"
+
+msgid "That file is gone"
+msgstr "Berkas itu hilang"
+
+msgid "Make its pictures grey?"
+msgstr "Buat gambarnya kelabu?"
+
+msgid "Grey already"
+msgstr "Sudah abu-abu"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s tidak memiliki warna. Tidak ada yang bisa dilakukan."
+
+msgid "Make this picture grey?"
+msgstr "Buat gambar ini kelabu?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"Salin akan pergi ke Gambar/Skala kelabu."
+
+msgid "Make a copy"
+msgstr "Buatlah salinan"
+
+msgid "Greyscale"
+msgstr "Skala abu-abu"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Layar ini menunjukkan warna abu-abu. Tanpa warna, berkas menjadi lebih kecil dan dibuka lebih cepat."

@@ -1,0 +1,273 @@
+# greyscale: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr ""
+
+msgid "One moment"
+msgstr "یک لحظه صبر کن"
+
+msgid "Page or file %d of %d"
+msgstr ""
+
+msgid "%s saved so far"
+msgstr "%s تا کنون ذخیره شده است"
+
+msgid "Making it grey"
+msgstr "خاکستری کردنش"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "یک کمیک طولانی چند دقیقه طول می‌کشد. شما می‌توانید در هر زمان متوقف شوید: آنچه تمام شده باقی می‌ماند و فایلی که روی آن کار می‌کنید رنگ‌های خود را حفظ می‌کند."
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "not enough free space on the card"
+msgstr "فضای آزاد کافی در کارت وجود ندارد"
+
+msgid "%s (grey)"
+msgstr "%s (خاکستری)"
+
+msgid "%s grey now (%s)."
+msgstr "%s حالا خاکستری است (%s)."
+
+msgid "file is"
+msgstr "فایل is"
+
+msgid "files are"
+msgstr "فایل ها"
+
+msgid "%s became %s: %s %% less."
+msgstr ""
+
+msgid "%s grey already."
+msgstr "%s از قبل خاکستری است."
+
+msgid "file was"
+msgstr "فایل was"
+
+msgid "files were"
+msgstr "فایل ها بودند"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s به همان شکلی که هستند باقی می‌مانند (فرمایی که نمی‌توان آن را نوشت یا آسیب دیده است)."
+
+msgid "picture was"
+msgstr "تصویر بود"
+
+msgid "pictures were"
+msgstr "عکس ها بودند"
+
+msgid "Stopped: the rest was not changed."
+msgstr "متوقف شده: بقیه تغییر نکردند."
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "هیچ چیز تغییر نکرده."
+
+msgid "Show"
+msgstr "نمایش"
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Not converted"
+msgstr "تبدیل نشده"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "Nothing to do"
+msgstr "کاري نميشه کرد"
+
+msgid "%s selected"
+msgstr "%s انتخاب شد"
+
+msgid "%s · tap to select"
+msgstr ""
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "نسخه‌های اصلی جایگزین می‌شوند: رنگ‌ها برای همیشه از بین می‌روند."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "کپی‌های خاکستری به Pictures/Greyscale می‌روند؛ نسخه اصلی باقی می‌ماند."
+
+msgid "Convert"
+msgstr "تبدیل"
+
+msgid "Pictures"
+msgstr "تصاویر"
+
+msgid "All"
+msgstr "همه"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "هنوز عکسی نیست. برخی از آنها را با مرورگر یا برنامه دانلودها بارگیری کنید، یا آنها را از طریق USB، FTP یا KDE Connect کپی کنید، سپس به اینجا برگردید."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"تنها تصاویر تغییر می‌کنند؛ متن، یادداشت‌ها و جایگاه شما در کتاب باقی می‌مانند.\n"
+"\n"
+"جایگزینی: نسخه خاکستری جای کتاب را می‌گیرد. هر دو را نگه دارید: در کنار آن به صورت “…(خاکستری)” اضافه می‌شود."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"دوباره %s در صفحه ۱."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "فایل CBR تبدیل به یک پرونده CBZ می‌شود و شروع به کار می‌کند"
+
+msgid "CBR files become CBZ files and start"
+msgstr "فایل های CBR تبدیل به فایل های CBZ می شوند و شروع"
+
+msgid "book or comic"
+msgstr "کتاب یا کمیک"
+
+msgid "books and comics"
+msgstr "کتاب‌ها و کمیک‌بوک‌ها"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Keep both"
+msgstr "هر دو تا رو نگه دار"
+
+msgid "Replace"
+msgstr "جایگزین کن"
+
+msgid "Search: “%s”"
+msgstr "جستجو: «%s»"
+
+msgid "Search…"
+msgstr "جستجو…"
+
+msgid "Title, author or series"
+msgstr "عنوان، نویسنده یا سری"
+
+msgid "Search books"
+msgstr "کتاب ها رو جستجو کنيد"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Show everything"
+msgstr "همه چيز رو نشون بده"
+
+msgid "Show books only"
+msgstr "فقط کتابها را نشان دهید"
+
+msgid "Show comics only"
+msgstr "فقط کمیک‌ها را نشان دهید"
+
+msgid "Select all shown"
+msgstr "همه نمایش داده شده را انتخاب کنید"
+
+msgid "For a whole series: search for it first"
+msgstr "برای یک سری کامل: ابتدا آن را جستجو کنید"
+
+msgid "Select none"
+msgstr "هیچ‌کدام را انتخاب نکنید"
+
+msgid "Books & comics"
+msgstr "کتابها و کمیک"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "هنوز هیچ فایل EPUB، CBZ یا CBR در کتابخانه وجود ندارد. (کتاب‌های PDF و MOBI قابل تغییر نیستند)"
+
+msgid "Nothing matches."
+msgstr "هيچ تطابقي نيست."
+
+msgid "High"
+msgstr "بالا"
+
+msgid "Largest files"
+msgstr "بزرگترین فایل‌ها"
+
+msgid "Normal"
+msgstr "معمولی"
+
+msgid "No visible difference on this screen"
+msgstr "هیچ تفاوتی در این صفحه نمایش دیده نمی شود"
+
+msgid "Small"
+msgstr "کوچک"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "کوچکترین فایل‌ها؛ الگوهای ریز کمی از دست می‌دهند"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "از پوشه‌های دانلودها، تصاویر و دیگر پوشه‌ها"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "تصاویر داخل فایل‌های EPUB، CBZ و CBR"
+
+msgid "Keep the original pictures"
+msgstr "عکس های اصلی را نگه دارید"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "خاموش: تصویر خاکستری جایگزین تصویر اصلی می‌شود"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "روشن: کپی‌های خاکستری به Pictures/Greyscale می‌روند"
+
+msgid "Shrink to the screen"
+msgstr "به صفحه کوچکتر کنيد"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "بزرگتر از %s × %s: سریع‌ترین باز شدن، اما جزئیات کمتری برای بزرگنمایی"
+
+msgid "Stronger contrast"
+msgstr "کنتراست قوی تر"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "تیره ترین خاکستری سیاه می شود، روشن ترین سفید"
+
+msgid "Quality of JPEG pictures"
+msgstr "کیفیت تصاویر JPEG"
+
+msgid "That file is gone"
+msgstr "اون پرونده رفته بود"
+
+msgid "Make its pictures grey?"
+msgstr "عکسهاش رو خاکستری کن؟"
+
+msgid "Grey already"
+msgstr "داره خاکستری میشه"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s هیچ رنگی ندارد. کاري نميشه کرد."
+
+msgid "Make this picture grey?"
+msgstr "اين تصوير رو خاکستري کنيد؟"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"یک کپی به Pictures/Greyscale می‌رود."
+
+msgid "Make a copy"
+msgstr "يه کپي بساز"
+
+msgid "Greyscale"
+msgstr "رنگ خاکستری"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "این صفحه نمایش رنگ خاکستری را نشان می‌دهد. بدون رنگ، فایل‌ها کوچکتر و سریع‌تر باز می‌شوند."

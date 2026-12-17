@@ -1,0 +1,69 @@
+# minesweeper: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Beginner"
+
+msgid "Intermediate"
+msgstr "Gemiddeld"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Custom"
+msgstr "Aangepast"
+
+msgid "Cleared!"
+msgstr "- Klaar!"
+
+msgid "Boom!"
+msgstr "Boem!"
+
+msgid "Time %s s%s"
+msgstr "Tijd %s s%s"
+
+msgid " · a new best time"
+msgstr " · een nieuwe beste tijd"
+
+msgid "You opened a mine."
+msgstr "Je hebt een mijn geopend."
+
+msgid "Look"
+msgstr "Kijk"
+
+msgid "New game"
+msgstr "Nieuw spel"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s mijnen over"
+
+msgid "  ·  best %s s"
+msgstr "  ·  beste %s s"
+
+msgid "Flag: on"
+msgstr "Vlag: aan"
+
+msgid "Flag: off"
+msgstr "Vlag: uit"
+
+msgid "Level"
+msgstr "Niveau"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s mijnen%s"
+
+msgid " · best %s s"
+msgstr " · beste %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s mijnen (tik om te veranderen)"
+
+msgid "Columns, rows, mines"
+msgstr "Kolommen, rijen, mijnen"
+
+msgid "Play"
+msgstr "Speel"

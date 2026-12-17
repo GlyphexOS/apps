@@ -68,9 +68,6 @@ msgstr "Kochbücher"
 msgid "Texts of the Wikimedia library, in your language"
 msgstr "Texte der Wikimedia-Bibliothek, in deiner Sprache"
 
-msgid "Free books by genre"
-msgstr "Kostenlose Bücher nach Genre"
-
 msgid "Books under Creative Commons licences"
 msgstr "Bücher unter Creative Commons Lizenzen"
 
@@ -123,13 +120,13 @@ msgid "Download failed"
 msgstr "Der Download ist fehlgeschlagen"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "the server sent something else"
 msgstr "Der Server hat etwas anderes gesendet"
 
 msgid "Loading “%s”"
-msgstr "„%s“ wird geladen"
+msgstr "„%s“ wird geladen”"
 
 msgid "Read"
 msgstr "Lesen"
@@ -204,7 +201,7 @@ msgid "Connecting…"
 msgstr "Verbinden…"
 
 msgid "It works"
-msgstr ""
+msgstr "Es funktioniert"
 
 msgid "No connection"
 msgstr "Keine Verbindung"
@@ -216,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Das Lesegerät und der Computer müssen sich im selben WLAN befinden, damit die Kartenübertragung funktioniert. Öffnet sich die Adresse in einem Browser?"
+"Das Lesegerät und der Computer müssen sich im selben WLAN-Netzwerk befinden und mit demselben Netzwerk verbunden sein Öffnet sich die Adresse in einem Browser?"
 
 msgid "Remove this server"
 msgstr "Diesen Server entfernen"
@@ -261,7 +258,7 @@ msgid "Your servers"
 msgstr "Ihre Server"
 
 msgid "Add your calibre, Komga or Kavita"
-msgstr ""
+msgstr "Fügen Sie Ihr Kaliber, Komga oder Kavita hinzu"
 
 msgid "Or any other catalogue with OPDS"
 msgstr "Oder jeden anderen Katalog mit OPDS"
@@ -270,7 +267,7 @@ msgid "Free libraries"
 msgstr "Freie Bibliotheken"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "Der Server fordert einen Benutzernamen und ein Passwort an (oder lehnt diese ab"
+msgstr "Der Server fordert einen Benutzernamen und ein Passwort an (oder lehnt diese ab)"
 
 msgid "the server answered %d"
 msgstr "Der Server antwortete %d"
@@ -282,7 +279,7 @@ msgid "Show"
 msgstr "Anzeigen"
 
 msgid "this is not a catalogue (OPDS)"
-msgstr "Dies ist kein Katalog (OPDS"
+msgstr "Dies ist kein Katalog (OPDS)"
 
 msgid "this catalogue has no search"
 msgstr "Dieser Katalog hat keine Suche"

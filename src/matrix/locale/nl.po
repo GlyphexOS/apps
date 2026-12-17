@@ -1,0 +1,720 @@
+# matrix: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Kan een Matrix-server op “%s” niet bereiken. Controleer het adres en de wifi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Deze server staat alleen eenmalige aanmelding toe. Meld u aan op een ander apparaat, maak daar een inlogtoken aan (of gebruik “Aanmelden met een token”) en voer deze hier in."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS op de Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Aanmelden mislukt: %s"
+
+msgid "Cannot reach that server."
+msgstr "Kan die server niet bereiken."
+
+msgid "The server signed this device out."
+msgstr "De server heeft dit apparaat afgemeld."
+
+msgid "Invitation"
+msgstr "Uitnodiging"
+
+msgid "Empty room"
+msgstr "Lege kamer"
+
+msgid " and %s others"
+msgstr " en %s anderen"
+
+msgid "Message deleted"
+msgstr "Bericht verwijderd"
+
+msgid "Waiting for the key to this message…"
+msgstr "Wachten op de sleutel tot dit bericht…"
+
+msgid "%s is now %s"
+msgstr "%s is nu %s"
+
+msgid "%s changed their picture"
+msgstr "%s heeft zijn foto gewijzigd"
+
+msgid " joined"
+msgstr " lid geworden"
+
+msgid " left"
+msgstr " links"
+
+msgid " was invited"
+msgstr " ik was uitgenodigd"
+
+msgid " was banned"
+msgstr " werd verboden"
+
+msgid " asked to join"
+msgstr " gevraagd om mee te doen"
+
+msgid "%s named the room “%s”"
+msgstr "%s heeft de ruimte “%s” genoemd"
+
+msgid "%s changed the topic"
+msgstr "%s heeft het onderwerp gewijzigd"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Berichten hier zijn end-to-end versleuteld"
+
+msgid "%s created the room"
+msgstr "%s heeft de ruimte aangemaakt"
+
+msgid "%s changed the room picture"
+msgstr "%s heeft de afbeelding van de ruimte gewijzigd"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Verzonden voordat dit apparaat de sleutel kreeg: het vragen van uw andere apparaten en de back-up van de sleutel…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Kan niet decoderen (%s)"
+
+msgid "You"
+msgstr "Jij"
+
+msgid "sent a picture"
+msgstr "een foto gestuurd"
+
+msgid "sent %s"
+msgstr "%s verzonden"
+
+msgid "a file"
+msgstr "een bestand"
+
+msgid "New message"
+msgstr "Nieuw bericht"
+
+msgid "Sent a picture"
+msgstr "Een foto gestuurd"
+
+msgid "Sent a file"
+msgstr "Een bestand verzonden"
+
+msgid "Encrypted message"
+msgstr "Versleuteld bericht"
+
+msgid "%s new messages · %s"
+msgstr "%s nieuwe berichten · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s heeft je uitgenodigd voor %s"
+
+msgid "no answer for 150 s"
+msgstr "geen antwoord voor 150 s"
+
+msgid "The file is gone."
+msgstr "Het bestand is verdwenen."
+
+msgid "The file is larger than 50 MB."
+msgstr ""
+
+msgid "Cannot read the file."
+msgstr "Kan het bestand niet lezen."
+
+msgid "upload failed: %s"
+msgstr "upload mislukt: %s"
+
+msgid "Cannot read the picture"
+msgstr "Kan de afbeelding niet lezen"
+
+msgid "the file was changed"
+msgstr "het bestand is gewijzigd"
+
+msgid "no file"
+msgstr "geen bestand"
+
+msgid "cannot write %s"
+msgstr "kan %s niet schrijven"
+
+msgid "could not decrypt: %s"
+msgstr "kon niet decoderen: %s"
+
+msgid "Matrix"
+msgstr "De matrix"
+
+msgid "Sign in to your account"
+msgstr "Meld u aan bij uw account"
+
+msgid "Homeserver"
+msgstr "Homeserver"
+
+msgid "Login token"
+msgstr "Inlogtoken"
+
+msgid "From another signed-in device"
+msgstr "Vanaf een ander aangemeld apparaat"
+
+msgid "User name"
+msgstr "Gebruikersnaam"
+
+msgid "@name:matrix.org or name"
+msgstr "@naam:matrix"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Sign in"
+msgstr "Inloggen"
+
+msgid "Sign in with a password instead"
+msgstr "Meld u in plaats daarvan aan met een wachtwoord"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Aanmelden met een token (single sign-on servers)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Berichten worden end-to-end versleuteld op dit apparaat. Nadat u zich hebt aangemeld, kunt u dit verifiëren met uw telefoon of computer, of met uw herstelsleutel om oudere versleutelde berichten te lezen."
+
+msgid "Fill in every field first"
+msgstr "Vul eerst elk veld in"
+
+msgid "Signing in…"
+msgstr "Aanmelden…"
+
+msgid "Could not sign in"
+msgstr "Kan niet inloggen"
+
+msgid "OK"
+msgstr "Oké"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "This device is verified"
+msgstr "Dit apparaat is geverifieerd"
+
+msgid "Could not sign this device: %s"
+msgstr "Kan dit apparaat niet ondertekenen: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Sleutels worden hersteld vanuit de back-up…"
+
+msgid "%s room keys restored"
+msgstr "%s kamersleutels hersteld"
+
+msgid "Recovery key or security passphrase"
+msgstr "Herstelsleutel of beveiligingswachtwoordzin"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Ontgrendelen"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "De herstelsleutel die u hebt opgeslagen toen u de beveiligde back-up instelde (48 letters en cijfers in groepen van 4), of uw beveiligingswachtwoordzin."
+
+msgid "Not unlocked"
+msgstr "Niet ontgrendeld"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Ontgrendeld, maar er was niets opgeslagen"
+
+msgid "Unlocked: %s secrets"
+msgstr "Ontgrendeld: %s geheimen"
+
+msgid "Waiting for your account data…"
+msgstr "Wachten op uw accountgegevens…"
+
+msgid "Verify this device"
+msgstr "Controleer dit apparaat"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Als u uw versleutelde berichten hier wilt lezen en anderen dit apparaat wilt laten vertrouwen, verifieert u het met een ander apparaat waarop u bent aangemeld of met uw herstelsleutel."
+
+msgid "Later"
+msgstr "Later"
+
+msgid "Recovery key"
+msgstr "Herstelsleutel"
+
+msgid "Other device"
+msgstr "Ander apparaat"
+
+msgid "Cancelled on the Kobo"
+msgstr "Geannuleerd op de Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Open Element (of een andere Matrix-app) op je telefoon of computer. Er verschijnt een verzoek om dit apparaat te verifiëren: accepteer het."
+
+msgid "Waiting for your other device…"
+msgstr "Wachten op je andere apparaat…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Uw apparaat “%s” wil deze verifiëren."
+
+msgid "Not now"
+msgstr "Niet nu"
+
+msgid "Declined"
+msgstr "Afgewezen"
+
+msgid "Verify"
+msgstr "Controleer"
+
+msgid "Connecting to your other device…"
+msgstr "Verbinding maken met je andere apparaat…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Controleer of je andere apparaat dezelfde emoji toont, in dezelfde volgorde:"
+
+msgid "Numbers: %s"
+msgstr "Cijfers: %s"
+
+msgid "They don't match"
+msgstr "Ze komen niet overeen"
+
+msgid "They match"
+msgstr "Ze komen overeen"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Wachten op bevestiging van je andere apparaat…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Geverifieerd. Dit apparaat kan nu uw versleutelde berichten lezen en wordt vertrouwd door uw andere apparaten."
+
+msgid "Verification stopped%s"
+msgstr "Verificatie gestopt%s"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Verifieer dit apparaat met een ander apparaat waarop u bent aangemeld (telefoon of computer). Je gaat een paar emoji vergelijken."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Verification request"
+msgstr "Verificatieaanvraag"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Een ander apparaat wil deze Kobo verifiëren, dus moet je de Kobo-app gebruiken."
+
+msgid "Offline: %s"
+msgstr "Offline: %s"
+
+msgid "Connecting…"
+msgstr "Verbinden…"
+
+msgid "This device is not verified yet"
+msgstr "Dit apparaat is nog niet geverifieerd"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Te veel apps draaien op de achtergrond: Matrix sluit en het scherm wordt weergegeven"
+
+msgid "Chats"
+msgstr "Chats"
+
+msgid "New chat with…"
+msgstr "Nieuwe chat met…"
+
+msgid "Start a chat with"
+msgstr "Start een gesprek met"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Een matrix-ID ziet eruit als @naam:server"
+
+msgid "Creating the chat…"
+msgstr "De chat wordt aangemaakt…"
+
+msgid "Join a room…"
+msgstr "Word lid van een ruimte…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Kameradres"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Doe mee"
+
+msgid "Joining…"
+msgstr "Aansluiten…"
+
+msgid "From %s"
+msgstr "Van %s"
+
+msgid "muted"
+msgstr "gedempt"
+
+msgid "%s invited you."
+msgstr "%s heeft je uitgenodigd."
+
+msgid "Decline"
+msgstr "Afwijzing"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Nog geen chats. Tik op + om er een te starten."
+
+msgid "Loading your chats…"
+msgstr "Uw chats worden geladen…"
+
+msgid "That chat is not available"
+msgstr "Deze chat is niet beschikbaar"
+
+msgid "Encrypted · "
+msgstr "Versleuteld · "
+
+msgid "%s members"
+msgstr "%s leden"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Veeg naar rechts of tik hier voor oudere berichten"
+
+msgid "Beginning of the conversation"
+msgstr "Begin van het gesprek"
+
+msgid "a message"
+msgstr "een bericht"
+
+msgid "Sending…"
+msgstr "Verzenden…"
+
+msgid "Loading the picture…"
+msgstr "De afbeelding wordt geladen…"
+
+msgid "file"
+msgstr "bestand"
+
+msgid "%stap to download"
+msgstr "%stap om te downloaden"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Niet verzonden: %s (vasthouden om opnieuw te proberen)"
+
+msgid "(edited)"
+msgstr "(bewerkt)"
+
+msgid "Loading older messages…"
+msgstr "Oudere berichten worden geladen…"
+
+msgid "Opening the picture…"
+msgstr "De foto wordt geopend…"
+
+msgid "Could not open: %s"
+msgstr "Kon niet openen: %s"
+
+msgid "Picture from %s"
+msgstr "Afbeelding van %s"
+
+msgid "Downloading %s…"
+msgstr "%s aan het downloaden…"
+
+msgid "the file"
+msgstr "het bestand"
+
+msgid "Download failed: %s"
+msgstr "Downloaden mislukt: %s"
+
+msgid "Download complete"
+msgstr "Download voltooid"
+
+msgid "%s is in Downloads"
+msgstr "%s bevindt zich in Downloads"
+
+msgid "Edit message"
+msgstr "Bericht bewerken"
+
+msgid "Reply to %s"
+msgstr "Antwoord op %s"
+
+msgid "Message"
+msgstr "Bericht"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Send"
+msgstr "Verzenden"
+
+msgid "Send again"
+msgstr "Verstuur opnieuw"
+
+msgid "Reply"
+msgstr "Antwoord"
+
+msgid "React…"
+msgstr "Reageer…"
+
+msgid "React"
+msgstr "Reageer"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Duimen omhoog"
+
+msgid "❤  Heart"
+msgstr "❤  Hart"
+
+msgid "😂  Laugh"
+msgstr "😂 Lach"
+
+msgid "😮  Surprised"
+msgstr "😮  Verrast"
+
+msgid "🎉  Party"
+msgstr "🎉 Feest"
+
+msgid "😢  Sad"
+msgstr "😢  Sad"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Duimen omlaag"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Delete this message?"
+msgstr "Wilt u dit bericht verwijderen?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Het wordt verwijderd voor iedereen in de chat, dus ook voor jezelf."
+
+msgid "Details"
+msgstr "Details"
+
+msgid "From: %s"
+msgstr "Van: %s"
+
+msgid "Sent: %s"
+msgstr "Verzonden: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Versleuteld: nog niet ontsleuteld"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Versleuteld (end-to-end)"
+
+msgid "Event: %s"
+msgstr "Evenement: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Een versleuteld bericht schrijven…"
+
+msgid "Write a message…"
+msgstr "Schrijf een bericht…"
+
+msgid "Send a file"
+msgstr "Een bestand verzenden"
+
+msgid "Topic"
+msgstr "Onderwerp"
+
+msgid "End-to-end encrypted"
+msgstr "End-to-end versleuteld"
+
+msgid "Not encrypted"
+msgstr "Niet versleuteld"
+
+msgid "Only the people here can read the messages"
+msgstr "Alleen de mensen hier kunnen de berichten lezen, dus alleen zij kunnen ze lezen"
+
+msgid "The server can read the messages"
+msgstr "De server kan de berichten lezen"
+
+msgid "Notifications: off"
+msgstr "Meldingen: uit"
+
+msgid "Notifications: on"
+msgstr "Meldingen: aan"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Tik om ze te veranderen in %s voor deze chat"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Verlaat deze chat"
+
+msgid "Leave “%s”?"
+msgstr "Verlaat “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Je ontvangt geen berichten meer."
+
+msgid "Leave"
+msgstr "Ga weg"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  tik op om je naam te wijzigen"
+
+msgid "Display name"
+msgstr "Weergavenaam"
+
+msgid "Name changed"
+msgstr "Naam veranderd"
+
+msgid "Profile picture"
+msgstr "Profielfoto"
+
+msgid "Choose a picture with the file manager"
+msgstr "Kies een afbeelding met de bestandsbeheerder"
+
+msgid "Your profile picture"
+msgstr "Je profielfoto"
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "New messages in the system notifications"
+msgstr "Nieuwe berichten in de systeemmeldingen"
+
+msgid "Show message text in notifications"
+msgstr "Berichttekst in meldingen weergeven"
+
+msgid "Keep running in the background"
+msgstr "Blijf op de achtergrond draaien"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Als je de app verlaat, blijft deze verbonden (voor meldingen). Uit: als je het scherm verlaat."
+
+msgid "Send read receipts"
+msgstr "Leesbevestigingen verzenden"
+
+msgid "Others see when you read their messages"
+msgstr ""
+
+msgid "This device: %s"
+msgstr "Dit apparaat: %s"
+
+msgid "not verified"
+msgstr "niet geverifieerd"
+
+msgid "Key %s…"
+msgstr "Sleutel %s…"
+
+msgid "Verify with another device"
+msgstr "Controleer dit met een ander apparaat"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Vergelijk emoji met je telefoon of computer"
+
+msgid "Use recovery key or passphrase"
+msgstr "Gebruik een herstelsleutel of wachtwoordzin"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Dit apparaat wordt gecontroleerd en oude berichten worden hersteld"
+
+msgid "Restore messages from key backup"
+msgstr "Herstel berichten vanuit een sleutelback-up"
+
+msgid "%s room keys on this device"
+msgstr "%s kamer sleutels op dit apparaat"
+
+msgid "Sessions"
+msgstr "Sessies"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Uw aangemelde apparaten: naam wijzigen, afmelden"
+
+msgid "Loading your sessions…"
+msgstr "Uw sessies worden geladen…"
+
+msgid " (this device)"
+msgstr " (dit apparaat)"
+
+msgid "Rename"
+msgstr "Naam wijzigen"
+
+msgid "Session name"
+msgstr "Sessienaam"
+
+msgid "Renamed"
+msgstr "Hernoemd"
+
+msgid "Sign out this session"
+msgstr "Log uit van deze sessie"
+
+msgid "Your password (to confirm)"
+msgstr "Uw wachtwoord (om te bevestigen)"
+
+msgid "Sign out"
+msgstr "Uitloggen"
+
+msgid "Signed out"
+msgstr "Uitgelogd"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Versleutelde berichten zijn hier achteraf onleesbaar, tenzij u opnieuw verifieert"
+
+msgid "Sign out of %s?"
+msgstr "Afmelden bij %s?"
+
+msgid "This device's keys are deleted."
+msgstr "De sleutels van dit apparaat worden verwijderd."
+
+msgid "Signing out…"
+msgstr "Uitloggen…"
+
+msgid "About"
+msgstr "Over"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Matrix client voor GlyphexOS · encryptie: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Matrix voor GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Server: %s\n"
+"Apparaat: %s\n"
+"Identiteitssleutel: %s"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Uploading your picture…"
+msgstr "Je foto wordt geüpload…"
+
+msgid "Profile picture changed"
+msgstr "Profielfoto gewijzigd"
+
+msgid "Sending %s…"
+msgstr "%s wordt verzonden…"
+
+msgid "Not sent: %s"
+msgstr "Niet verzonden: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi verbonden"
+
+msgid "woke up"
+msgstr "ik werd wakker"

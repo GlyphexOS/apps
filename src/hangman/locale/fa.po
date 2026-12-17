@@ -1,0 +1,84 @@
+# hangman: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "آسان"
+
+msgid "Normal"
+msgstr "معمولی"
+
+msgid "Hard"
+msgstr "سخت"
+
+msgid "All"
+msgstr "همه"
+
+msgid "Your friend's word"
+msgstr "حرف دوستت رو ميگي"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr ""
+
+msgid "%s wrong %s left"
+msgstr "%s اشتباه %s باقی مانده"
+
+msgid "Not in the word: %s"
+msgstr "نه در کلمه: %s"
+
+msgid "No wrong guesses yet"
+msgstr "هنوز هیچ حدس اشتباهی زده نشده است"
+
+msgid "You got it!"
+msgstr "فهميدي!"
+
+msgid "The word was:"
+msgstr "کلمه این بود:"
+
+msgid "Next word"
+msgstr "کلمه بعدي"
+
+msgid "Hint"
+msgstr "راهنمایی"
+
+msgid "Options"
+msgstr "گزینه‌ها"
+
+msgid "No guess left to pay for a hint"
+msgstr "هیچ حدسی برای پرداختن به یک اشاره باقی نمانده است"
+
+msgid "All categories"
+msgstr "همه دسته‌ها"
+
+msgid "%s words"
+msgstr "%s کلمات"
+
+msgid "Hangman"
+msgstr "دارزن"
+
+msgid "Category"
+msgstr "دسته"
+
+msgid "Two players"
+msgstr "دو بازیکن"
+
+msgid "Type a word for a friend to guess"
+msgstr "یک کلمه را تایپ کنید تا دوستتان حدس بزند"
+
+msgid "A word for your friend"
+msgstr "يه حرفي براي دوستت"
+
+msgid "Letters and spaces"
+msgstr "حروف و فضاها"
+
+msgid "Play"
+msgstr "بازي کن"
+
+msgid "At least two letters"
+msgstr "حداقل دو حرف"
+
+msgid "Give up"
+msgstr "تسلیم شو"

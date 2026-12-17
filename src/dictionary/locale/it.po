@@ -1,0 +1,311 @@
+# dictionary: it
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Also:"
+msgstr "Inoltre:"
+
+msgid "Did you mean?"
+msgstr "Intendevi?"
+
+msgid "Starts like it"
+msgstr "Comincia così"
+
+msgid "“%s” is not in %s"
+msgstr "“%s” non è in %s"
+
+msgid "any dictionary: none is switched on."
+msgstr "qualsiasi dizionario: nessuno è acceso."
+
+msgid "your dictionaries"
+msgstr "i tuoi dizionari"
+
+msgid "Added to favourites"
+msgstr "Aggiunto ai preferiti"
+
+msgid "Removed from favourites"
+msgstr "Rimosso dai preferiti"
+
+msgid "Random word"
+msgstr "Parola casuale"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Reset flashcard progress"
+msgstr "Resetta il progresso della flashcard"
+
+msgid "Card reset"
+msgstr "Reimpostazione della scheda"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s” è una forma di “%s”"
+
+msgid "Type a word"
+msgstr "Digita una parola"
+
+msgid "recent"
+msgstr "recent"
+
+msgid "did you mean?"
+msgstr "intendevi?"
+
+msgid "No matches"
+msgstr "Nessun fiammifero"
+
+msgid "Look up"
+msgstr "Cerca la parola"
+
+msgid "box %s"
+msgstr "casella %s"
+
+msgid "Remove from favourites"
+msgstr "Rimuovi dai preferiti"
+
+msgid "in %s"
+msgstr "in %s"
+
+msgid "Recent searches"
+msgstr "Ricerche recenti"
+
+msgid "Favourites"
+msgstr "Preferiti"
+
+msgid "Words from your books"
+msgstr "Parole dai tuoi libri"
+
+msgid "Words you look up appear here."
+msgstr "Le parole che cerchi vengono visualizzate qui."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Toccare la stella su una definizione per mantenere qui la parola. I preferiti sono anche le tue flashcard."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Le parole che cerchi mentre leggi in Lectern appaiono qui, con il libro da cui provengono."
+
+msgid "Clear"
+msgstr "Cancella"
+
+msgid "Clear recent searches?"
+msgstr "Cancellare le ricerche recenti?"
+
+msgid "Forget words from your books?"
+msgstr "Dimenticate le parole dei vostri libri?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "L'elenco delle parole che hai cercato durante la lettura viene cancellato."
+
+msgid "Flashcards"
+msgstr "Flashcards"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr ""
+
+msgid " and the words you looked up while reading"
+msgstr " le parole che hai cercato mentre leggevi"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "All done"
+msgstr "Tutto fatto"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"I prossimi torneranno in %s giorno%s."
+
+msgid "Review all anyway"
+msgstr "Rivedi tutto comunque"
+
+msgid "Done for today"
+msgstr "Per oggi è tutto"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d ricordato, %d per praticare di nuovo"
+
+msgid "box %s of 5"
+msgstr "box %s di 5"
+
+msgid "new card"
+msgstr "nuova scheda"
+
+msgid "(no definition found)"
+msgstr "(nessuna definizione trovata)"
+
+msgid "Do you know what it means?"
+msgstr "Sapete cosa significa?"
+
+msgid "Card %d of %d"
+msgstr "Scheda %d di %d"
+
+msgid "Finished"
+msgstr "Finito"
+
+msgid "Show the meaning"
+msgstr "Mostra il significato"
+
+msgid "Again"
+msgstr "Di nuovo"
+
+msgid "I knew it"
+msgstr "Lo sapevo"
+
+msgid "No dictionary is switched on"
+msgstr "Nessun dizionario è attivo"
+
+msgid "Dictionary"
+msgstr "Dizionario"
+
+msgid "Browse which dictionary?"
+msgstr "Sfogliare quale dizionario?"
+
+msgid "‹  Previous"
+msgstr "‹  Precedente"
+
+msgid "Next  ›"
+msgstr "Avanti ›"
+
+msgid "%s words%s"
+msgstr "%s parole%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  nella cartella Dizionari"
+
+msgid "  ·  included"
+msgstr "  ·  Incluso"
+
+msgid "Move up"
+msgstr "Muoviti"
+
+msgid "About this dictionary"
+msgstr "Informazioni su questo dizionario"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s voci\n"
+"%s"
+
+msgid "No description."
+msgstr "Nessuna descrizione."
+
+msgid "Dictionaries"
+msgstr "Dizionari"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Nessun dizionario installato. Copiare un dizionario StarDict (file .ifo, .idx e .dict o .dict.dz) nella cartella Dizionari (/home/reader/Dictionaries) tramite USB o FTP."
+
+msgid "Help"
+msgstr "Aiuto"
+
+msgid "Adding dictionaries"
+msgstr "Aggiunta di dizionari"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS legge i dizionari StarDict: copiare i file .ifo, .idx e .dict (o .dict.dz), in una cartella o singoli, nei Dizionari sulla scheda (/home/reader/Dictionaries) tramite USB o FTP, quindi toccare Riscansione.\n"
+"\n"
+"Toccare un dizionario per attivarlo o disattivarlo; tenerlo premuto per spostarlo verso l'alto (i risultati vengono visualizzati in questo ordine). Lectern utilizza gli stessi dizionari."
+
+msgid "Rescan"
+msgstr "Rescan"
+
+msgid "%s dictionar%s found"
+msgstr ""
+
+msgid "Small"
+msgstr "Piccolo"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Text size"
+msgstr "Dimensione testo"
+
+msgid "Word of the day"
+msgstr "Parola del giorno"
+
+msgid "On the first screen"
+msgstr "Sulla prima schermata"
+
+msgid "Remember searches"
+msgstr "Ricorda le ricerche"
+
+msgid "Keep a list of the words you look up"
+msgstr "Tieni un elenco delle parole che cerchi e delle parole che non cerchi"
+
+msgid "Words from your books in flashcards"
+msgstr "Parole dai tuoi libri in flashcard"
+
+msgid "Not only favourites"
+msgstr "Non solo i preferiti"
+
+msgid "Which to search, in which order"
+msgstr "Quale ricercare, in quale ordine"
+
+msgid "Reset all flashcards?"
+msgstr "Ripristinare tutte le schede?"
+
+msgid "Every card starts again from the first box."
+msgstr "Ogni carta ricomincia dalla prima scatola e si riparte dalla prima scatola."
+
+msgid "Reset"
+msgstr "Ripristina"
+
+msgid "Flashcards reset"
+msgstr "Flashcards reset"
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Look up a word"
+msgstr "Cerca una parola"
+
+msgid "WORD OF THE DAY"
+msgstr "PAROLA DEL GIORNO"
+
+msgid "None yet"
+msgstr "Nessuno ancora"
+
+msgid "Star words to keep them"
+msgstr "Parole di stelle per tenerle"
+
+msgid "Looked up in Lectern"
+msgstr "Alzò lo sguardo verso il Leggio"
+
+msgid "%s to review today"
+msgstr "%s da recensire oggi"
+
+msgid "Nothing to review"
+msgstr "Niente da recensire"
+
+msgid "Browse A–Z"
+msgstr "Sfoglia dalla A alla Z"
+
+msgid "Learn something new"
+msgstr "Imparare qualcosa di nuovo"
+
+msgid "No dictionary"
+msgstr "Nessun dizionario"

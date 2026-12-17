@@ -1,0 +1,108 @@
+# clipboard: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "That entry is gone"
+msgstr "Bu kayıt yok oldu"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Kopyalandı: Yapıştır düğmesi ile yapıştırın"
+
+msgid "Unpin"
+msgstr "Çıkar"
+
+msgid "Pin"
+msgstr "Pin"
+
+msgid "Pinned: it stays in the history"
+msgstr "Bağlandı: tarihte kalır"
+
+msgid "Unpinned"
+msgstr "Çıkarıldı"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Delete this entry?"
+msgstr "Bu girdiyi silmek ister misiniz?"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Copied text"
+msgstr "Metin kopyalandı"
+
+msgid "%s · %s characters"
+msgstr "%s · %s karakter"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Keep a history: on"
+msgstr "Tarih tut: açın"
+
+msgid "Keep a history: off"
+msgstr "Tarih tut: kapalı"
+
+msgid "Older entries stay to paste again"
+msgstr "Daha eski girdiler tekrar yapıştırmak için kalır"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Sadece son kopya, yeniden başlatma sırasında unutulur"
+
+msgid "Entries to keep: %s"
+msgstr "Saklamak istediğiniz kayıtlar: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Değiştirmek için dokun (fikse olanlar da ek olarak tutulur)"
+
+msgid "%s entries"
+msgstr "%s girdileri"
+
+msgid "Entries to keep"
+msgstr "Kayıtları sakla"
+
+msgid "(only spaces)"
+msgstr "(yalnızca boşluklar)"
+
+msgid "Paste inserts this · "
+msgstr "Yapıştır bu · "
+
+msgid "Copy again"
+msgstr "Tekrar aldım"
+
+msgid "Clipboard"
+msgstr "Pano"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Henüz hiçbir şey kopyalanmadı.\n"
+"\n"
+"Bir uygulamada metin kopyalayın (bir metin alanını tutarak veya bir kitaptan bir bölüm seçip kopyalama düğmesine basarak) ya da KDE Connect uygulaması yüklü olan bilgisayarınıza kopyalayın. Kopyaladığınız her şey burada görüntülenir."
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "New clipboard text"
+msgstr "Yeni klipboard metni"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear the history?"
+msgstr "Tarihi silmek istiyor musun?"
+
+msgid "Pinned entries stay."
+msgstr "Dikilmiş girdiler kalır."

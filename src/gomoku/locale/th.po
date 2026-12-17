@@ -1,0 +1,148 @@
+# gomoku: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "Two players"
+msgstr "ผู้เล่นสองคน"
+
+msgid "You (%s) vs computer · %s"
+msgstr "คุณ (%s) พบกับคอมพิวเตอร์ · %s"
+
+msgid "Thinking…"
+msgstr "กำลังคิด…"
+
+msgid "%s to play"
+msgstr "%s ให้เล่น กำลังเล่น"
+
+msgid "Black"
+msgstr "ดำ"
+
+msgid "White"
+msgstr "ขาว"
+
+msgid "Your move"
+msgstr "นายไปเถอะ"
+
+msgid "Five or more in a row wins"
+msgstr "ห้าหรือมากกว่าในแถวชนะ"
+
+msgid "Exactly five in a row wins"
+msgstr ""
+
+msgid "%s wins"
+msgstr "%s ชนะ เอาชนะได้"
+
+msgid "You win!"
+msgstr "คุณชนะแล้ว นายชนะแล้ว!"
+
+msgid "The computer wins"
+msgstr "คอมพิวเตอร์ชนะ"
+
+msgid "Look"
+msgstr ""
+
+msgid "New game"
+msgstr "เกมใหม่"
+
+msgid "Draw: the board is full"
+msgstr "ดวล: กระดานเต็มแล้ว มือจับได้"
+
+msgid "Look ahead (at most)"
+msgstr "มองไปข้างหน้า (มากที่สุด) มองไปข้างหน้า"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s การเคลื่อนไหว"
+
+msgid "Thinking time"
+msgstr "คิดให้ดีๆนะคะ เวลาคิด"
+
+msgid "%s s at most"
+msgstr "%s สูงสุด"
+
+msgid "Moves considered"
+msgstr "คิดถึงการย้าย ที่นั่ง คิดถึงการย้ายที่นั่ง"
+
+msgid "Randomness"
+msgstr "ความสุ ด"
+
+msgid "Attack or defence"
+msgstr "โจมตีหรือป้องกัน เข้าโจมตีหรือป้องกัน"
+
+msgid "Custom computer"
+msgstr "คอมพิวเตอร์ที่ทำเอง"
+
+msgid "Gomoku"
+msgstr "โกโมคุ"
+
+msgid "five or more"
+msgstr "ห้าหรือมากกว่านั้น"
+
+msgid "exactly five"
+msgstr "ห้านาทีแน่นอน"
+
+msgid "Level"
+msgstr "ระดับ"
+
+msgid "Thinks a few seconds"
+msgstr "คิดสักสองสามวินาที คิดว่ามันเป็นเรื่องปกติ"
+
+msgid "Opponent"
+msgstr "ศัตรู"
+
+msgid "The computer"
+msgstr "คอมพิวเตอร์"
+
+msgid "A friend on this reader"
+msgstr "เพื่อนที่อ่านหนังสือเล่มนี้"
+
+msgid "Who starts"
+msgstr "ใครจะเริ่มก่อน"
+
+msgid "You (black)"
+msgstr "คุณ (ดำ) นาย (ดำ)"
+
+msgid "Random"
+msgstr "สุ่ม"
+
+msgid "Rules"
+msgstr "กติกา"
+
+msgid "Five or more in a row"
+msgstr "ห้าหรือมากกว่าต่อเนื่องกัน"
+
+msgid "Exactly five"
+msgstr "ห้านาทีแน่นอน"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "แน่นอนห้า (โอเวอร์ไลน์ไม่ชนะ)"
+
+msgid "Statistics"
+msgstr "สถิติ"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s ชนะ, %s แพ้ที่ %s"
+
+msgid "No games yet"
+msgstr "ยังไม่มีการแข่งขัน ยังไม่มีเกม"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Options"
+msgstr "ตัวเลือก"

@@ -1,0 +1,294 @@
+# feeds: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "World news"
+msgstr "Světové zprávy"
+
+msgid "Technology"
+msgstr "Technologie"
+
+msgid "Science"
+msgstr "Věda"
+
+msgid "Books and culture"
+msgstr "Knihy a kultura"
+
+msgid "E-readers and manga"
+msgstr "E-čtečky a manga"
+
+msgid "Comics"
+msgstr "Komiksy"
+
+msgid "Essays and long reads"
+msgstr "Eseje a rozsáhlá četba"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d nový článek"
+msgstr[1] "%d nové články"
+msgstr[2] "%d nových článků"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi je vypnuté. Zapněte si ji v horním panelu a budete dostávat zprávy."
+
+msgid "Looking for news…"
+msgstr "Hledám novinky…"
+
+msgid "Nothing new"
+msgstr "Nic nového"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d zdroj neodpověděl"
+msgstr[1] "%d zdroje neodpověděly"
+msgstr[2] "%d zdrojů neodpovědělo"
+
+msgid "Open in the Browser"
+msgstr "Otevřete v prohlížeči"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Nainstalujte si prohlížeč z App Storu a můžete otevřít webové stránky, které jste si stáhli. Adresa byla zkopírována."
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Tento kanál odesílá pouze titulek. Klepněte na střed stránky a poté klepněte na možnost Celý text."
+
+msgid "Loading the whole article…"
+msgstr "Načítám celý článek…"
+
+msgid "Not loaded: %s"
+msgstr "Nenaloženo: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Na stránce nebyl nalezen žádný text. Prohlížeč to dokáže zobrazit."
+
+msgid "The last article"
+msgstr "Poslední článek"
+
+msgid "The first article"
+msgstr "První článek"
+
+msgid "Copy the address"
+msgstr "Zkopírujte adresu"
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Starred"
+msgstr "Hvězdné"
+
+msgid "Star"
+msgstr "Hvězda"
+
+msgid "Kept under Starred"
+msgstr "Kept under Hvězdné"
+
+msgid "No longer starred"
+msgstr "Už se v něm neobjevuje"
+
+msgid "Full text"
+msgstr "Plný text"
+
+msgid "Browser"
+msgstr "Prohlížeč"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text size"
+msgstr "Velikost textu"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "All"
+msgstr "Vše"
+
+msgid "Unread"
+msgstr "Nepřečtené"
+
+msgid "Mark everything here as read?"
+msgstr "Označit vše jako přečtené?"
+
+msgid "Mark as read"
+msgstr "Označit jako přečtené"
+
+msgid "Nothing unread."
+msgstr "Nic nepřečteného."
+
+msgid "Nothing here yet."
+msgstr "Zatím zde nic není."
+
+msgid "Add a feed"
+msgstr "Přidat zdroj"
+
+msgid "The address of a feed or a website"
+msgstr "Adresa zdroje nebo webové stránky"
+
+msgid "Add"
+msgstr "Přidat"
+
+msgid "Looking for feeds…"
+msgstr "Hledám zdroje…"
+
+msgid "No feed was found there."
+msgstr "Nebyl zde nalezen žádný zdroj."
+
+msgid "%s added"
+msgstr "Přidáno %s"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Přidáno, ale zatím nenačteno: %s"
+
+msgid "Which one?"
+msgstr "Který?"
+
+msgid "Tap to switch on or off"
+msgstr "Klepnutím zapnete nebo vypnete"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d krmení"
+msgstr[1] "%d krmení"
+msgstr[2] "%d krmení"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "Další zdroj…"
+
+msgid "By the address of the feed or the website"
+msgstr "Podle adresy zdroje nebo webové stránky"
+
+msgid "Import an OPML file…"
+msgstr "Importovat soubor OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "Seznam kanálů z jiné čtečky"
+
+msgid "Choose an OPML file"
+msgstr "Vyberte soubor OPML"
+
+msgid "Add feeds"
+msgstr "Přidávejte zdroje"
+
+msgid "Don't notify about new articles"
+msgstr "Nezobrazovat upozornění na nové články"
+
+msgid "Notify about new articles"
+msgstr "Upozornit na nové články"
+
+msgid "Looking for news in the background is now on."
+msgstr "Hledání zpráv na pozadí je nyní zapnuto."
+
+msgid "Show what the feed sends"
+msgstr "Zobrazí"
+
+msgid "Always load the whole article"
+msgstr "Vždy načíst celý článek"
+
+msgid "Folder…"
+msgstr "Složka…"
+
+msgid "Folder"
+msgstr "Složka"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Rename…"
+msgstr "Přejmenovat…"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Remove %s?"
+msgstr "Odstranit %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Jeho články jsou mazány, i ty označené hvězdičkou."
+
+msgid "Look for news in the background"
+msgstr "Podívejte se na zprávy v pozadí"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Pokud je čtečka v režimu spánku a připojena k síti Wi-Fi. Používá malou baterii."
+
+msgid "How often"
+msgstr "Jak často"
+
+msgid "every %s"
+msgstr "každých %s"
+
+msgid "Notifications"
+msgstr "Oznámení"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "U vybraných kanálů: podržte kanál na první obrazovce"
+
+msgid "Pictures"
+msgstr "Obrázky"
+
+msgid "Export the list of feeds"
+msgstr "Export seznamu zdrojů"
+
+msgid "As an OPML file in Documents"
+msgstr "Jako soubor OPML v Dokumentech"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Uloženo jako Dokumenty/Zdroje"
+
+msgid "Delete loaded pictures"
+msgstr "Odstraní načtené obrázky"
+
+msgid "Deleted"
+msgstr "Smazáno"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Feeds"
+msgstr "Kanály"
+
+msgid "Choose feeds"
+msgstr "Vyberte zdroje"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Zprávy, věda, knihy, komiksy v mnoha jazycích; nebo jakýkoli web"
+
+msgid "All articles"
+msgstr "Všechny články"
+
+msgid "Checked %s"
+msgstr "Zkontrolováno %s"
+
+msgid "Not loaded yet"
+msgstr "Zatím nenačteno"
+
+msgid "Last look: %s"
+msgstr "Poslední pohled: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "Přidán %d zdroj"
+msgstr[1] "Přidány %d zdroje"
+msgstr[2] "Přidáno %d zdrojů"
+
+msgid "not a feed"
+msgstr "není zdroj"
+
+msgid "the server answered %d"
+msgstr "server odpověděl %d"
+
+msgid "the feed could not be read"
+msgstr "stránka, kterou hledáte, nebyla nalezena"

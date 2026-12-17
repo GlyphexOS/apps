@@ -6,7 +6,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Ein Matrix-Server unter „%s“ kann nicht erreicht werden. Überprüfen Sie die Adresse und das WLAN."
+msgstr "Ein Matrix-Server unter „%s“ kann nicht erreicht werden”. Überprüfen Sie die Adresse und das WLAN."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
 msgstr "Dieser Server erlaubt nur Single-Sign-On. Melden Sie sich auf einem anderen Gerät an, erstellen Sie dort ein Login-Token (oder verwenden Sie „Mit Token anmelden“) und geben Sie es hier ein."
@@ -15,7 +15,7 @@ msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS auf dem Kobo Clara HD"
 
 msgid "Sign-in failed: %s"
-msgstr ""
+msgstr "Anmeldung fehlgeschlagen: %s"
 
 msgid "Cannot reach that server."
 msgstr "Dieser Server kann nicht erreicht werden."
@@ -60,7 +60,7 @@ msgid " asked to join"
 msgstr " Ich habe mich eingeladen gefühlt"
 
 msgid "%s named the room “%s”"
-msgstr "%s hat den Raum „%s“ benannt"
+msgstr "%s hat den Raum „%s“ benannt”"
 
 msgid "%s changed the topic"
 msgstr "%s hat das Thema geändert"
@@ -117,13 +117,13 @@ msgid "The file is gone."
 msgstr "Die Datei ist verschwunden."
 
 msgid "The file is larger than 50 MB."
-msgstr "Die Datei ist größer als 50 MB und hat eine Größe von 1,2 GB."
+msgstr "Die Datei ist größer als 50 MB."
 
 msgid "Cannot read the file."
 msgstr "Die Datei kann nicht gelesen werden."
 
 msgid "upload failed: %s"
-msgstr ""
+msgstr "Hochladen fehlgeschlagen: %s"
 
 msgid "Cannot read the picture"
 msgstr "Das Bild kann nicht gelesen werden"
@@ -138,7 +138,7 @@ msgid "cannot write %s"
 msgstr "%s kann nicht geschrieben werden"
 
 msgid "could not decrypt: %s"
-msgstr ""
+msgstr "Konnte nicht entschlüsseln: %s"
 
 msgid "Matrix"
 msgstr "Matrix"
@@ -171,7 +171,7 @@ msgid "Sign in with a password instead"
 msgstr "Melden Sie sich stattdessen mit einem Passwort an"
 
 msgid "Sign in with a token (single sign-on servers)"
-msgstr "Anmeldung mit einem Token (Single-Sign-On-Server"
+msgstr "Anmeldung mit einem Token (Single-Sign-On-Server)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
 msgstr "Nachrichten werden auf diesem Gerät Ende-zu-Ende verschlüsselt. Nach der Anmeldung können Sie diese mit Ihrem Telefon oder Computer oder mit Ihrem Wiederherstellungsschlüssel verifizieren, um ältere verschlüsselte Nachrichten zu lesen."
@@ -195,7 +195,7 @@ msgid "This device is verified"
 msgstr "Dieses Gerät ist verifiziert"
 
 msgid "Could not sign this device: %s"
-msgstr ""
+msgstr "Dieses Gerät konnte nicht signiert werden: %s"
 
 msgid "Restoring keys from the backup…"
 msgstr "Schlüssel aus dem Backup wiederherstellen…"
@@ -207,7 +207,7 @@ msgid "Recovery key or security passphrase"
 msgstr "Wiederherstellungsschlüssel oder Sicherheitskennphrase"
 
 msgid "EsTc …"
-msgstr ""
+msgstr "EsTc … EsTc…"
 
 msgid "Unlock"
 msgstr "Entsperren"
@@ -222,7 +222,7 @@ msgid "Unlocked, but nothing was stored there"
 msgstr "Entsperrt, aber dort war nichts gespeichert"
 
 msgid "Unlocked: %s secrets"
-msgstr "Freigeschaltet: 100%: %s Secrets"
+msgstr "Freigeschaltet: %s Secrets"
 
 msgid "Waiting for your account data…"
 msgstr "Warten auf Ihre Kontoinformationen…"
@@ -246,7 +246,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Auf dem Kobo abgebrochen"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Öffnen Sie Element (oder eine andere Matrix-App) auf Ihrem Smartphone oder Computer. Dort wird eine Aufforderung zur Überprüfung dieses Geräts angezeigt: Akzeptieren Sie sie."
+msgstr "Öffnen Sie Element (oder eine andere Matrix-App) auf Ihrem Smartphone oder Computer. Dort erscheint eine Aufforderung, dieses Gerät zu verifizieren: Akzeptieren Sie diese."
 
 msgid "Waiting for your other device…"
 msgstr "Warten auf Ihr anderes Gerät…"
@@ -270,7 +270,7 @@ msgid "Check that your other device shows the same emoji, in the same order:"
 msgstr "Überprüfen Sie, ob auf Ihrem anderen Gerät dasselbe Emoji in derselben Reihenfolge angezeigt wird:"
 
 msgid "Numbers: %s"
-msgstr ""
+msgstr "Zahlen: %s"
 
 msgid "They don't match"
 msgstr "Sie stimmen nicht überein"
@@ -294,7 +294,7 @@ msgid "Try again"
 msgstr "Nochmal versuchen"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Überprüfen Sie dieses Gerät mit einem anderen Gerät, auf dem Sie angemeldet sind (Telefon oder Computer. Sie werden ein paar Emojis vergleichen."
+msgstr "Überprüfen Sie dieses Gerät mit einem anderen Gerät, auf dem Sie angemeldet sind (Telefon oder Computer). Sie werden ein paar Emojis vergleichen."
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -306,10 +306,10 @@ msgid "Verification request"
 msgstr "Verifizierungsanfrage"
 
 msgid "Another of your devices wants to verify this Kobo."
-msgstr "Ein anderes Gerät möchte diesen Kobo verifizieren, bitte gehen Sie wie folgt vor"
+msgstr "Ein anderes Ihrer Geräte möchte diesen Kobo verifizieren."
 
 msgid "Offline: %s"
-msgstr "Offline: 10: %s"
+msgstr "Offline: %s"
 
 msgid "Connecting…"
 msgstr "Verbinden…"
@@ -330,7 +330,7 @@ msgid "Start a chat with"
 msgstr "Chatten Sie mit"
 
 msgid "A Matrix ID looks like @name:server"
-msgstr "Eine Matrix-ID sieht wie folgt aus: @name:server"
+msgstr "Eine Matrix-ID sieht aus wie @name:server"
 
 msgid "Creating the chat…"
 msgstr "Der Chat wird erstellt…"
@@ -366,7 +366,7 @@ msgid "Decline"
 msgstr "Absage"
 
 msgid "No chats yet. Tap + to start one."
-msgstr "Noch keine Chats. Tippen Sie auf +, um eine zu starten."
+msgstr "Noch keine Chats. Tippen Sie auf +."
 
 msgid "Loading your chats…"
 msgstr "Ihre Chats werden geladen…"
@@ -402,10 +402,10 @@ msgid "%stap to download"
 msgstr "%stap zum Herunterladen"
 
 msgid "Not sent: %s (hold to retry)"
-msgstr ""
+msgstr "Nicht gesendet: %s (halten)"
 
 msgid "(edited)"
-msgstr "(bearbeitet"
+msgstr "(bearbeitet)"
 
 msgid "Loading older messages…"
 msgstr "Ältere Nachrichten werden geladen…"
@@ -426,7 +426,7 @@ msgid "the file"
 msgstr "Die Datei"
 
 msgid "Download failed: %s"
-msgstr "Download fehlgeschlagen: Fehler beim Herunterladen: %s"
+msgstr "Download fehlgeschlagen: %s"
 
 msgid "Download complete"
 msgstr "Der Download ist abgeschlossen"
@@ -501,16 +501,16 @@ msgid "From: %s"
 msgstr "Von: %s"
 
 msgid "Sent: %s"
-msgstr "Sent: 10: %s"
+msgstr "Gesendet: %s"
 
 msgid "Encrypted: not decrypted yet"
 msgstr "Verschlüsselt: noch nicht entschlüsselt"
 
 msgid "Encrypted (end-to-end)"
-msgstr "Verschlüsselt (End-to-End"
+msgstr "Verschlüsselt (End-to-End)"
 
 msgid "Event: %s"
-msgstr "Veranstaltung: Event: %s"
+msgstr "Veranstaltung: %s"
 
 msgid "Write an encrypted message…"
 msgstr "Schreiben Sie eine verschlüsselte Nachricht…"
@@ -531,7 +531,7 @@ msgid "Not encrypted"
 msgstr "Nicht verschlüsselt"
 
 msgid "Only the people here can read the messages"
-msgstr "Nur die Leute hier können die Nachrichten lesen, nur sie können die Nachrichten lesen"
+msgstr "Nur die Leute hier können die Nachrichten lesen, nur sie können sie lesen"
 
 msgid "The server can read the messages"
 msgstr "Der Server kann die Nachrichten lesen"
@@ -570,7 +570,7 @@ msgid "Off"
 msgstr "Aus"
 
 msgid "%s  ·  tap to change your name"
-msgstr "%s  ·  Tippen Sie auf, um Ihren Namen zu ändern"
+msgstr "%s  ·  Tippen Sie auf"
 
 msgid "Display name"
 msgstr "Anzeigename"
@@ -600,7 +600,7 @@ msgid "Keep running in the background"
 msgstr "Laufen Sie weiter im Hintergrund"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Beim Verlassen der App bleibt sie verbunden (für Benachrichtigungen. Aus: Beim Verlassen wird sie geschlossen."
+msgstr "Beim Verlassen der App bleibt sie verbunden (für Benachrichtigungen). Aus: Beim Verlassen wird sie geschlossen."
 
 msgid "Send read receipts"
 msgstr "Lesebestätigungen senden"
@@ -621,16 +621,16 @@ msgid "Verify with another device"
 msgstr "Überprüfen Sie die Daten mit einem anderen Gerät"
 
 msgid "Compare emoji with your phone or computer"
-msgstr "Vergleichen Sie Emoji mit Ihrem Handy oder Computer und sehen Sie, ob es funktioniert"
+msgstr "Vergleichen Sie Emoji mit Ihrem Handy oder Computer"
 
 msgid "Use recovery key or passphrase"
-msgstr "Verwenden Sie einen Wiederherstellungsschlüssel oder eine Passphrase"
+msgstr "Wiederherstellungsschlüssel oder Passphrase verwenden"
 
 msgid "Verifies this device and restores old messages"
 msgstr "Überprüft dieses Gerät und stellt alte Nachrichten wieder her"
 
 msgid "Restore messages from key backup"
-msgstr "Wiederherstellen von Nachrichten aus einer Schlüsselsicherung"
+msgstr "Nachrichten aus Schlüsselsicherung wiederherstellen"
 
 msgid "%s room keys on this device"
 msgstr "%s Zimmerschlüssel auf diesem Gerät"
@@ -645,7 +645,7 @@ msgid "Loading your sessions…"
 msgstr "Ihre Sitzungen werden geladen…"
 
 msgid " (this device)"
-msgstr " (dieses Gerät"
+msgstr " (dieses Gerät)"
 
 msgid "Rename"
 msgstr "Umbenennen"
@@ -660,7 +660,7 @@ msgid "Sign out this session"
 msgstr "Melden Sie sich von dieser Sitzung ab"
 
 msgid "Your password (to confirm)"
-msgstr "Ihr Passwort (zur Bestätigung"
+msgstr "Ihr Passwort (zur Bestätigung)"
 
 msgid "Sign out"
 msgstr "Abmelden"
@@ -695,8 +695,8 @@ msgid ""
 "Identity key: %s"
 msgstr ""
 "Server: %s\n"
-"Gerät: Samsung NP305V5AI %s\n"
-"Identitätsschlüssel: Identity Key: %s"
+"Gerätetyp: %s\n"
+"Identitätsschlüssel: %s"
 
 msgid "Settings"
 msgstr "Einstellungen"
@@ -711,7 +711,7 @@ msgid "Sending %s…"
 msgstr "%s wird gesendet…"
 
 msgid "Not sent: %s"
-msgstr ""
+msgstr "Nicht gesendet: %s"
 
 msgid "Wi-Fi connected"
 msgstr "WLAN verbunden"

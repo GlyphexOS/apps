@@ -1,0 +1,273 @@
+# greyscale: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d of %d"
+msgstr ""
+
+msgid "One moment"
+msgstr "等一下"
+
+msgid "Page or file %d of %d"
+msgstr "页面或文件%d,共%d个"
+
+msgid "%s saved so far"
+msgstr "迄今已保存 %s"
+
+msgid "Making it grey"
+msgstr "让它变成灰色"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "漫画长度很长，需要几分钟。 您可以随时停止:已完成的内容保留,正在处理的文件保留其颜色。"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "not enough free space on the card"
+msgstr "卡上没有足够的可用空间"
+
+msgid "%s (grey)"
+msgstr "%s (灰色 )"
+
+msgid "%s grey now (%s)."
+msgstr "%s 现在是灰色的 ( %s )。"
+
+msgid "file is"
+msgstr "文件是"
+
+msgid "files are"
+msgstr "文件是"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s 变成了 %s: 减少 %s %%。"
+
+msgid "%s grey already."
+msgstr "%s 已经灰色。"
+
+msgid "file was"
+msgstr "文件是"
+
+msgid "files were"
+msgstr "文件被"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s 保持原样(无法写入的格式或损坏 )。"
+
+msgid "picture was"
+msgstr "图片是"
+
+msgid "pictures were"
+msgstr "图片是"
+
+msgid "Stopped: the rest was not changed."
+msgstr "停止:其余部分没有改变。"
+
+msgid "… and %s more"
+msgstr "还有 %s 更多"
+
+msgid "Nothing was changed."
+msgstr "没有什么改变."
+
+msgid "Show"
+msgstr "显示"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Not converted"
+msgstr "未转换"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Nothing to do"
+msgstr "没事"
+
+msgid "%s selected"
+msgstr "已选择 %s"
+
+msgid "%s · tap to select"
+msgstr "%s · 点击以选择"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "原件被替换：颜色永远消失."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "灰色副本移至图片/灰度;原始文件保留。"
+
+msgid "Convert"
+msgstr "转换"
+
+msgid "Pictures"
+msgstr "图片"
+
+msgid "All"
+msgstr "全部"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "还没有图片。 使用浏览器或下载应用程序下载一些文件,或者通过USB、FTP或KDE Connect复制它们,然后回到这里。"
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"只有图片会改变;文本、笔记和你在书中的位置都不会改变。\n"
+"\n"
+"替换: 灰色版本取代书籍。 两者都保留:它在旁边添加为“ … (灰色 ) ”。"
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s 在第1页再次出现。"
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBR文件变成CBZ文件并开始"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBR文件变成CBZ文件并开始"
+
+msgid "book or comic"
+msgstr "书或漫画"
+
+msgid "books and comics"
+msgstr "书籍和漫画"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Keep both"
+msgstr "两个都留下"
+
+msgid "Replace"
+msgstr "更换"
+
+msgid "Search: “%s”"
+msgstr "搜索 : “ %s ”"
+
+msgid "Search…"
+msgstr "搜索…"
+
+msgid "Title, author or series"
+msgstr "标题、作者或系列"
+
+msgid "Search books"
+msgstr "搜索书籍"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Show everything"
+msgstr "展示一切"
+
+msgid "Show books only"
+msgstr "仅显示书籍"
+
+msgid "Show comics only"
+msgstr "仅显示漫画"
+
+msgid "Select all shown"
+msgstr "选择所有显示的"
+
+msgid "For a whole series: search for it first"
+msgstr "对于整个系列:首先搜索它"
+
+msgid "Select none"
+msgstr "选择无"
+
+msgid "Books & comics"
+msgstr "书籍和漫画"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "图书馆中尚无EPUB、CBZ或CBR文件。 (PDF和MOBI图书不能更改"
+
+msgid "Nothing matches."
+msgstr "没有匹配的结果。"
+
+msgid "High"
+msgstr "高"
+
+msgid "Largest files"
+msgstr "最大的文件"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "No visible difference on this screen"
+msgstr "这个屏幕上没有明显的差异"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "最小的文件;细图案会有点失去"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "从下载、图片和其他文件夹中"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "EPUB、CBZ和CBR文件中的图片"
+
+msgid "Keep the original pictures"
+msgstr "保留原始图片"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "关闭: 灰色图片取代原始图片"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "开:灰色副本转到图片/灰度"
+
+msgid "Shrink to the screen"
+msgstr "缩小到屏幕大小"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "比 %s × %s 更大:打开速度最快,但可放大细节较少"
+
+msgid "Stronger contrast"
+msgstr "对比度更强"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "最深的灰色变成黑色，最浅的白色"
+
+msgid "Quality of JPEG pictures"
+msgstr "JPEG图片的质量"
+
+msgid "That file is gone"
+msgstr "文件不见了"
+
+msgid "Make its pictures grey?"
+msgstr "让它的图片变成灰色？"
+
+msgid "Grey already"
+msgstr "已经是灰色了"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s 没有颜色。 没事可做."
+
+msgid "Make this picture grey?"
+msgstr "把这张图片变成灰色？"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"副本将被保存在图片/灰度目录中。"
+
+msgid "Make a copy"
+msgstr "复制一份"
+
+msgid "Greyscale"
+msgstr "灰度"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "此屏幕显示灰度。 没有颜色,文件就会变小,打开速度也会更快。"

@@ -1,0 +1,99 @@
+# sudoku: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "Dễ"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Hard"
+msgstr "Khó"
+
+msgid "Expert"
+msgstr "Chuyên gia"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s gợi ý"
+
+msgid "  ·  best %s"
+msgstr "  ·  tốt nhất %s"
+
+msgid "Solved!"
+msgstr "Hết!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " với %s gợi ý"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Thời gian tốt nhất mới."
+
+msgid "Look"
+msgstr "Nhìn này"
+
+msgid "New puzzle"
+msgstr "Câu đố mới"
+
+msgid "Notes: on"
+msgstr "Ghi chú: on"
+
+msgid "Notes: off"
+msgstr "Ghi chú: off"
+
+msgid "Erase"
+msgstr "Xoá đi"
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Hint"
+msgstr "Gợi ý"
+
+msgid "More"
+msgstr "Thêm nữa"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Lỗi: được hiển thị ngay lập tức"
+
+msgid "Mistakes: hidden"
+msgstr "Lỗi: ẩn"
+
+msgid "Tap to change"
+msgstr "Nhấn để thay đổi"
+
+msgid "Check the board"
+msgstr "Kiểm tra bảng"
+
+msgid "No mistakes so far"
+msgstr "Cho đến nay chưa có lỗi nào"
+
+msgid "%s wrong"
+msgstr "%s sai"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s hình vuông là"
+
+msgid "Start this puzzle again"
+msgstr "Bắt đầu lại câu đố này"
+
+msgid "Best times"
+msgstr "Thời điểm tốt nhất"
+
+msgid "None yet"
+msgstr "Chưa có"

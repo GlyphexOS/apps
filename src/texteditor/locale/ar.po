@@ -1,0 +1,186 @@
+# texteditor: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "لم يكن بالإمكان حفظ: %s"
+
+msgid "Saved"
+msgstr "تم الحفظ"
+
+msgid "New text"
+msgstr "نص جديد"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · وزارة الصحة"
+
+msgid " · binary file (view only)"
+msgstr " · ملف ثنائي (للعرض فقط)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "انقر على خط لتحريره  ·  حرك أو لمس الجوانب لتحويل الصفحات"
+
+msgid "End of the file"
+msgstr "نهاية الملف"
+
+msgid "Line %s"
+msgstr "السطر %s"
+
+msgid "Edit from here"
+msgstr "تحرير من هنا"
+
+msgid "Insert a line above"
+msgstr "يدرج سطر أعلى"
+
+msgid "Insert a line below"
+msgstr "يدرج سطر تحته"
+
+msgid "Duplicate line"
+msgstr "سطر مكررة"
+
+msgid "Delete line"
+msgstr "يحذف السطر"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "هذا ملف ثنائي: وتحريره سيؤدي إلى تلفه"
+
+msgid "Lines %d–%d"
+msgstr "السطور %d-%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "الملف كبير: قم بتحرير جزء منه جزءا (انقر على سطر)"
+
+msgid "Continued from the top"
+msgstr "يستمر من القمة"
+
+msgid "“%s” not found"
+msgstr "لم يتم العثور على “%s"
+
+msgid "Find"
+msgstr "بحث"
+
+msgid "Save as"
+msgstr "حفظ ك"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Replace %s?"
+msgstr "هل تريد استبدال %s؟"
+
+msgid "A file with that name exists there."
+msgstr "يوجد ملف بهذا الاسم هناك، وهناك ملف آخر بنفس الاسم."
+
+msgid "Replace"
+msgstr "يستعاض عن عبارة"
+
+msgid "Save changes to %s?"
+msgstr "هل تريد حفظ التغييرات في %s؟"
+
+msgid "Your changes are lost otherwise."
+msgstr "وإلا فإن تغييراتك ستفقد."
+
+msgid "Don't save"
+msgstr "لا تدخروا"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Save as…"
+msgstr "حفظ كـ…"
+
+msgid "Edit the whole file"
+msgstr "قم بتحرير الملف بأكمله"
+
+msgid "Go to line…"
+msgstr "انتقل إلى السطر التالي…"
+
+msgid "Go to line (1–%s)"
+msgstr "انتقل إلى السطر (1–%s)"
+
+msgid "Go"
+msgstr "انتقال"
+
+msgid "Find next"
+msgstr "ابحث عن التالي"
+
+msgid "Don't wrap long lines"
+msgstr "لا تلتف حول خطوط طويلة"
+
+msgid "Wrap long lines"
+msgstr "لف الخطوط الطويلة حول بعضها البعض"
+
+msgid "Proportional font"
+msgstr "خط تناسبي"
+
+msgid "Monospace font"
+msgstr "خط Monospace"
+
+msgid "Text size…"
+msgstr "حجم النص…"
+
+msgid "Text size"
+msgstr "حجم النص"
+
+msgid "Small"
+msgstr "صغير"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Large"
+msgstr "كبير"
+
+msgid "Extra large"
+msgstr "كبير جدا"
+
+msgid "Hide line numbers"
+msgstr "إخفاء أرقام السطور"
+
+msgid "Show line numbers"
+msgstr "أظهر أرقام الأسطر"
+
+msgid "Use Unix line endings (LF)"
+msgstr "استخدم نهاية سطر يونكس (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "استخدم نهاية سطر ويندوز (CRLF)"
+
+msgid "Format JSON"
+msgstr "شكل JSON"
+
+msgid "Reload from the card"
+msgstr "أعيد شحن البطاقه"
+
+msgid "Text Editor"
+msgstr "محرر نصوص"
+
+msgid "Edit page"
+msgstr "تحرير الصفحة"
+
+msgid "Cannot open %s: %s"
+msgstr "لا يمكن فتح %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "يبدو هذا الملف كأنه ملف ثنائي: يظهر قراءة فقط"
+
+msgid "Start an empty file"
+msgstr "يبدأ ملف فارغ"
+
+msgid "Open a file…"
+msgstr "فتح ملف…"
+
+msgid "Choose with the file manager"
+msgstr "اختار مع مدير الملفات"
+
+msgid "Open a text file"
+msgstr "افتح ملف نصي"

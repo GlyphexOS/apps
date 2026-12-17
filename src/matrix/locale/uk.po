@@ -1,0 +1,720 @@
+# matrix: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Неможливо зв'язатися з сервером Matrix на «%s». Перевірте адресу і Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Цей сервер дозволяє тільки єдиний вход. Увійдіть на іншому пристрої, створіть там токен для входу (або скористайтеся функцією «Вхід з токеном») і введіть його тут."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS на Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Помилка входу: %s"
+
+msgid "Cannot reach that server."
+msgstr "Неможливо зв'язатися з цим сервером."
+
+msgid "The server signed this device out."
+msgstr "Сервер виключив цей пристрій."
+
+msgid "Invitation"
+msgstr "Запрошення"
+
+msgid "Empty room"
+msgstr "Порожня кімната"
+
+msgid " and %s others"
+msgstr " і %s інших"
+
+msgid "Message deleted"
+msgstr "Повідомлення вилучено"
+
+msgid "Waiting for the key to this message…"
+msgstr "Очікування на ключ до цього повідомлення…"
+
+msgid "%s is now %s"
+msgstr "%s тепер є %s"
+
+msgid "%s changed their picture"
+msgstr "%s змінив"
+
+msgid " joined"
+msgstr " приєднався"
+
+msgid " left"
+msgstr " ліворуч"
+
+msgid " was invited"
+msgstr " був запрошений"
+
+msgid " was banned"
+msgstr " був заборонений"
+
+msgid " asked to join"
+msgstr " просив приєднатися"
+
+msgid "%s named the room “%s”"
+msgstr "%s назвав кімнату «%s»"
+
+msgid "%s changed the topic"
+msgstr "%s змінив тему"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Повідомлення тут зашифровані з кінця до кінця"
+
+msgid "%s created the room"
+msgstr "%s створив кімнату"
+
+msgid "%s changed the room picture"
+msgstr "%s змінив зображення кімнати"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Відправлено до того, як це пристрої отримало ключ: запитання ваших інших пристроїв і резервного копіювання ключа…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Неможливо розшифрувати (%s)"
+
+msgid "You"
+msgstr "Ви"
+
+msgid "sent a picture"
+msgstr "надіслав фото"
+
+msgid "sent %s"
+msgstr "надіслано %s"
+
+msgid "a file"
+msgstr "файл"
+
+msgid "New message"
+msgstr "Нове повідомлення"
+
+msgid "Sent a picture"
+msgstr "Надіслали фото"
+
+msgid "Sent a file"
+msgstr "Надіслано файл"
+
+msgid "Encrypted message"
+msgstr "Зашифроване повідомлення"
+
+msgid "%s new messages · %s"
+msgstr "%s нових повідомлень · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s запросив вас до %s"
+
+msgid "no answer for 150 s"
+msgstr "немає відповіді протягом 150 с"
+
+msgid "The file is gone."
+msgstr "Файл зник."
+
+msgid "The file is larger than 50 MB."
+msgstr "Файл більший за 50 МБ."
+
+msgid "Cannot read the file."
+msgstr "Неможливо прочитати файл."
+
+msgid "upload failed: %s"
+msgstr "спроба завантаження зазнала невдачі: %s"
+
+msgid "Cannot read the picture"
+msgstr "Неможливо прочитати зображення"
+
+msgid "the file was changed"
+msgstr "файл був змінений"
+
+msgid "no file"
+msgstr "немає файлу"
+
+msgid "cannot write %s"
+msgstr "неможливо записати %s"
+
+msgid "could not decrypt: %s"
+msgstr "не вдалося розшифрувати: %s"
+
+msgid "Matrix"
+msgstr "Матриця"
+
+msgid "Sign in to your account"
+msgstr "Увійдіть у свій обліковий запис"
+
+msgid "Homeserver"
+msgstr "Домашній сервер"
+
+msgid "Login token"
+msgstr "Токен для входу"
+
+msgid "From another signed-in device"
+msgstr "З іншого вхідного пристрою"
+
+msgid "User name"
+msgstr "Ім'я користувача"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Sign in with a password instead"
+msgstr "Замість цього введіть пароль"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Вхід за допомогою токена (сервери одноразового входу)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Повідомлення зашифровані на цьому пристрої. Після входу ви можете перевірити його за допомогою телефону або комп'ютера, або з ключем відновлення, щоб прочитати старіші зашифровані повідомлення."
+
+msgid "Fill in every field first"
+msgstr "Спочатку заповніть всі поля"
+
+msgid "Signing in…"
+msgstr "Вхід…"
+
+msgid "Could not sign in"
+msgstr "Не вдалося увійти"
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "This device is verified"
+msgstr "Цей пристрій перевірений"
+
+msgid "Could not sign this device: %s"
+msgstr "Не вдалося підписати пристрій: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Відновлення ключів з резервної копії…"
+
+msgid "%s room keys restored"
+msgstr "Ключі кімнати %s відновлені"
+
+msgid "Recovery key or security passphrase"
+msgstr "Ключ відновлення або пароль безпеки"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Відблокувати"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Ключ відновлення, який ви зберегли при налаштуванні безпечного резервного копіювання (48 літер і цифр у групах по 4), або пароль безпеки."
+
+msgid "Not unlocked"
+msgstr "Не розблоковано"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Розблоковано, але там нічого не було збережено"
+
+msgid "Unlocked: %s secrets"
+msgstr "Розблоковано: %s секрети"
+
+msgid "Waiting for your account data…"
+msgstr "Очікування на дані вашого облікового запису…"
+
+msgid "Verify this device"
+msgstr "Перевірте цей пристрій"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Щоб прочитати свої зашифровані повідомлення тут і дозволити іншим довіряти цьому пристрою, перевірте його на іншому пристрої, на якому ви ввійшли в систему, або за допомогою вашого ключа відновлення."
+
+msgid "Later"
+msgstr "Пізніше"
+
+msgid "Recovery key"
+msgstr "Ключ відновлення"
+
+msgid "Other device"
+msgstr "Інше пристрої"
+
+msgid "Cancelled on the Kobo"
+msgstr "Скасовано на Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Відкрийте Element (або інше застосування Matrix) на своєму телефоні або комп'ютері. Там з'являється запит на перевірку цього пристрою: прийняти його."
+
+msgid "Waiting for your other device…"
+msgstr "Очікування на інше пристрої…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Ваш пристрій «%s» хоче перевірити цей."
+
+msgid "Not now"
+msgstr "Не зараз"
+
+msgid "Declined"
+msgstr "Відмовлено"
+
+msgid "Verify"
+msgstr "Перевірити"
+
+msgid "Connecting to your other device…"
+msgstr "З'єднання з іншим пристроєм…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Перевірте, чи на іншому пристрої відображаються ті ж емоджи в тому ж порядку:"
+
+msgid "Numbers: %s"
+msgstr "Числа: %s"
+
+msgid "They don't match"
+msgstr "Вони не збігаються"
+
+msgid "They match"
+msgstr "Вони збігаються"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Очікування на підтвердження з іншого пристрою…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Перевірено. Цей пристрій тепер може читати ваші зашифровані повідомлення і має довіру інших ваших пристроїв."
+
+msgid "Verification stopped%s"
+msgstr "Перевірка зупинена%s"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Перевірте цей пристрій на іншому пристрої, на якому ви ввійшли в систему (телефон або комп'ютер). Ви порівняєте кілька емодзі."
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Start"
+msgstr "Почати"
+
+msgid "Verification request"
+msgstr "Запит на перевірку"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Інший з ваших пристроїв хоче перевірити цей Kobo."
+
+msgid "Offline: %s"
+msgstr "Автономний: %s"
+
+msgid "Connecting…"
+msgstr "З'єднання…"
+
+msgid "This device is not verified yet"
+msgstr "Цей пристрій ще не перевірений"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Занадто багато програм працює у фоновому режимі: Matrix закривається"
+
+msgid "Chats"
+msgstr "Чати"
+
+msgid "New chat with…"
+msgstr "Новий чат з…"
+
+msgid "Start a chat with"
+msgstr "Почати розмову з"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr ""
+
+msgid "Creating the chat…"
+msgstr "Створення чату…"
+
+msgid "Join a room…"
+msgstr "Приєднатися до кімнати…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Адреса кімнати"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Приєднайтесь"
+
+msgid "Joining…"
+msgstr "Приєднання…"
+
+msgid "From %s"
+msgstr "Від %s"
+
+msgid "muted"
+msgstr "вимкнено"
+
+msgid "%s invited you."
+msgstr "Вас запросив %s."
+
+msgid "Decline"
+msgstr "Відмовляють"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Ще немає чатів. Натисніть +."
+
+msgid "Loading your chats…"
+msgstr "Завантаження ваших чатів…"
+
+msgid "That chat is not available"
+msgstr "Цей чат недоступний"
+
+msgid "Encrypted · "
+msgstr "Зашифровано · "
+
+msgid "%s members"
+msgstr "%s членів"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Перетягніть вправо або натисніть тут для старих повідомлень"
+
+msgid "Beginning of the conversation"
+msgstr "Початок розмови"
+
+msgid "a message"
+msgstr "повідомлення"
+
+msgid "Sending…"
+msgstr "Надіслання…"
+
+msgid "Loading the picture…"
+msgstr "Завантаження зображення…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap для завантаження"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Не надіслано: %s (притримуйте)"
+
+msgid "(edited)"
+msgstr "(редакція)"
+
+msgid "Loading older messages…"
+msgstr "Завантаження старих повідомлень…"
+
+msgid "Opening the picture…"
+msgstr "Відкривається зображення…"
+
+msgid "Could not open: %s"
+msgstr "Не вдалося відкрити: %s"
+
+msgid "Picture from %s"
+msgstr "Зображення з %s"
+
+msgid "Downloading %s…"
+msgstr "Звантаження %s…"
+
+msgid "the file"
+msgstr "файл"
+
+msgid "Download failed: %s"
+msgstr "Спроба завантаження зазнала невдачі: %s"
+
+msgid "Download complete"
+msgstr "Завантаження завершено"
+
+msgid "%s is in Downloads"
+msgstr "%s знаходиться в Звантаженнях"
+
+msgid "Edit message"
+msgstr "Редагувати повідомлення"
+
+msgid "Reply to %s"
+msgstr "Відповісти %s"
+
+msgid "Message"
+msgstr "Повідомлення"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Send"
+msgstr "Відіслати"
+
+msgid "Send again"
+msgstr "Надіслати ще раз"
+
+msgid "Reply"
+msgstr "Відповідь"
+
+msgid "React…"
+msgstr "Реагувати…"
+
+msgid "React"
+msgstr "Реакція"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Великі пальці вгору"
+
+msgid "❤  Heart"
+msgstr "❤  Серце"
+
+msgid "😂  Laugh"
+msgstr "😂  Сміх"
+
+msgid "😮  Surprised"
+msgstr "😮 Здивований"
+
+msgid "🎉  Party"
+msgstr "🎉  Вечірка"
+
+msgid "😢  Sad"
+msgstr "😢  Смутно"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Великі пальці вниз"
+
+msgid "Edit"
+msgstr "Редагувати"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Delete this message?"
+msgstr "Вилучити це повідомлення?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Його вилучають для всіх учасників чату."
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "From: %s"
+msgstr "Від: %s"
+
+msgid "Sent: %s"
+msgstr "Надіслано: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Зашифровано: ще не розшифровано"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Зашифровано (з кінця до кінця)"
+
+msgid "Event: %s"
+msgstr "Подія: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Написати зашифроване повідомлення…"
+
+msgid "Write a message…"
+msgstr "Написати повідомлення…"
+
+msgid "Send a file"
+msgstr "Надіслати файл"
+
+msgid "Topic"
+msgstr "Тема"
+
+msgid "End-to-end encrypted"
+msgstr "Сквозне шифрування"
+
+msgid "Not encrypted"
+msgstr "Незашифроване"
+
+msgid "Only the people here can read the messages"
+msgstr "Тільки люди тут можуть читати повідомлення"
+
+msgid "The server can read the messages"
+msgstr "Сервер може читати повідомлення"
+
+msgid "Notifications: off"
+msgstr "Повідомлення: вимкнено"
+
+msgid "Notifications: on"
+msgstr "Повідомлення: вкл"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Натисніть, щоб перетворити їх на %s для цього чату"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Покиньте цей чат"
+
+msgid "Leave “%s”?"
+msgstr "Покинути «%s»?"
+
+msgid "You stop receiving its messages."
+msgstr "Ви перестаєте отримувати його повідомлення."
+
+msgid "Leave"
+msgstr "Йди"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  натисніть"
+
+msgid "Display name"
+msgstr "Показувати ім'я"
+
+msgid "Name changed"
+msgstr "Змінилося ім'я"
+
+msgid "Profile picture"
+msgstr "Фото профілю"
+
+msgid "Choose a picture with the file manager"
+msgstr "Виберіть зображення за допомогою менеджера файлів"
+
+msgid "Your profile picture"
+msgstr "Ваше фото в профілі"
+
+msgid "Notifications"
+msgstr "Сповіщення"
+
+msgid "New messages in the system notifications"
+msgstr "Нові повідомлення в системних сповіщеннях"
+
+msgid "Show message text in notifications"
+msgstr "Показувати текст повідомлення в сповіщеннях"
+
+msgid "Keep running in the background"
+msgstr "Продовжувати працювати у фоновому режимі"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Завершення роботи програми зберігає її підключеною (для повідомлень). Вимкнено: вихід закриває його."
+
+msgid "Send read receipts"
+msgstr "Надіслати підтвердження про прочитання"
+
+msgid "Others see when you read their messages"
+msgstr "Інші бачать, коли ви читаєте їхні повідомлення"
+
+msgid "This device: %s"
+msgstr "Це пристрій: %s"
+
+msgid "not verified"
+msgstr "не перевірено"
+
+msgid "Key %s…"
+msgstr "Ключ %s…"
+
+msgid "Verify with another device"
+msgstr "Перевірте з іншим пристроєм"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Порівняйте емоджи з телефоном або комп'ютером"
+
+msgid "Use recovery key or passphrase"
+msgstr "Використовуйте ключ відновлення або пароль"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Перевіряє цей пристрій і відновлює старі повідомлення"
+
+msgid "Restore messages from key backup"
+msgstr "Відновлення повідомлень з резервної копії ключа"
+
+msgid "%s room keys on this device"
+msgstr "%s ключі кімнати на цьому пристрої"
+
+msgid "Sessions"
+msgstr "Сеанси"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Ваші введені пристрої: перейменувати, вийти"
+
+msgid "Loading your sessions…"
+msgstr "Завантаження ваших сеансів…"
+
+msgid " (this device)"
+msgstr " (це пристрої)"
+
+msgid "Rename"
+msgstr "Перейменувати"
+
+msgid "Session name"
+msgstr "Назва сеансу"
+
+msgid "Renamed"
+msgstr "Перейменовано"
+
+msgid "Sign out this session"
+msgstr "Вихід з цього сеансу"
+
+msgid "Your password (to confirm)"
+msgstr "Ваш пароль (для підтвердження)"
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "Signed out"
+msgstr "Вихід"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Зашифровані повідомлення неможливо прочитати тут, якщо ви не перевірите їх знову"
+
+msgid "Sign out of %s?"
+msgstr "Вихід з %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Ключі цього пристрою вилучено."
+
+msgid "Signing out…"
+msgstr "Вихід з системи…"
+
+msgid "About"
+msgstr "Про програму"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Клієнт Matrix для GlyphexOS · шифрування: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Матриця для GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Сервер: %s\n"
+"Пристрій: %s\n"
+"Ключ ідентифікації: %s"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Uploading your picture…"
+msgstr "Вивантаження вашого зображення…"
+
+msgid "Profile picture changed"
+msgstr "Змінилося зображення профілю"
+
+msgid "Sending %s…"
+msgstr "Надіслання %s…"
+
+msgid "Not sent: %s"
+msgstr "Не надіслано: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi з'єднано"
+
+msgid "woke up"
+msgstr "прокинувся"

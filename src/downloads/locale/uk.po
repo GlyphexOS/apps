@@ -1,0 +1,366 @@
+# downloads: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d КБ/с"
+
+msgid "%s s left"
+msgstr "В запасі залишилося %s"
+
+msgid "%s min left"
+msgstr "Залишилося %s хв"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "Залишилося %s днів"
+
+msgid "in your library"
+msgstr "у вашій бібліотеці"
+
+msgid "in %s"
+msgstr "в %s"
+
+msgid "Downloads"
+msgstr "Завантаження"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Готово  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Не вдалося: %s"
+
+msgid "Paused%s"
+msgstr "%s призупинено"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s з %s"
+
+msgid "Waiting: %s"
+msgstr "Очікування: %s"
+
+msgid "Waiting to start"
+msgstr "Очікування запуску"
+
+msgid "Connecting…"
+msgstr "З'єднання…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Отримання списку файлів від однокласників…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s однокласників"
+
+msgid "Checking the data on the card…"
+msgstr "Перевірка даних на карті…"
+
+msgid "%s of %s"
+msgstr "%s з %s"
+
+msgid "%s peers%s"
+msgstr "%s роутери%s"
+
+msgid " (%s seeds)"
+msgstr " (%s насіння)"
+
+msgid "That did not work"
+msgstr "Це не спрацювало"
+
+msgid "Torrent added"
+msgstr "Додано торрент"
+
+msgid "Magnet link added: finding peers"
+msgstr "Додано посилання на магніт: знаходження спільників"
+
+msgid "Download added"
+msgstr "Додано завантаження"
+
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+msgid "Resume"
+msgstr "Продовжуйте"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Show in Files"
+msgstr "Показати у файлах"
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "Remove from the list"
+msgstr "Вилучити зі списку"
+
+msgid "Remove and delete the files"
+msgstr "Вилучити і вилучити файли"
+
+msgid "Delete the files?"
+msgstr "Вилучити файли?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Звантажені дані вилучаються з карти."
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Nothing downloading"
+msgstr "Нічого не завантажується"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s в списку"
+
+msgid "%s active"
+msgstr "%s активний"
+
+msgid "Nothing active"
+msgstr "Нічого активного"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Active"
+msgstr "Активний"
+
+msgid "Finished"
+msgstr "Прочитано"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"Натисніть +, щоб завантажити файл з посилання, магнітного посилання або .torrent-файлу.\n"
+"\n"
+"Завантаження продовжуються, коли ви закриваєте програму; ви отримуєте повідомлення, коли завантаження завершено. Книги прямують прямо до вашої бібліотеки.\n"
+"\n"
+"Торенти тут тільки завантажуються: нічого не завантажується або не поширюється назад."
+
+msgid "The copied link"
+msgstr "Скопійоване посилання"
+
+msgid "A link or magnet link…"
+msgstr "Посилання або магнітне посилання…"
+
+msgid "Download a link"
+msgstr "Завантажити посилання"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "A .torrent file…"
+msgstr "Файл"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "З ваших завантажень або будь-де на карті"
+
+msgid "Choose a torrent"
+msgstr "Виберіть торент"
+
+msgid "Add a download"
+msgstr "Додати завантаження"
+
+msgid "Size"
+msgstr "Розмір"
+
+msgid "not known yet"
+msgstr "ще невідомо"
+
+msgid "Downloaded"
+msgstr "Завантажено"
+
+msgid "Saved to"
+msgstr "Зберегти"
+
+msgid "From"
+msgstr "Від"
+
+msgid "Pieces"
+msgstr "Куски"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d з %d (%s кожного)"
+
+msgid "Peers"
+msgstr "Ровесники"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d з'єднано  ·  Відомо %d  ·  DHT %d вузлів"
+
+msgid "Private"
+msgstr "Приватний"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "тільки трекери (без DHT або обміну)"
+
+msgid "Hash"
+msgstr "Хеш"
+
+msgid "Files"
+msgstr "Файли"
+
+msgid "Trackers"
+msgstr "Трекери"
+
+msgid "The file list comes from the peers first…"
+msgstr "Список файлів отримується від роутерів спочатку…"
+
+msgid "  (seed)"
+msgstr "  (Насінина)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  має %d%%  ·  %s отримав%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  чекаючи своєї черги"
+
+msgid "No peer connected right now"
+msgstr "В даний момент немає з'єднаних вузлів"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d насінин, %d партнери"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  знову в %s"
+
+msgid "%s min"
+msgstr "%s хв"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Без трекерів: роутери надходять з DHT і інших роутерів"
+
+msgid "No limit"
+msgstr "Без обмежень"
+
+msgid "100 KB/s"
+msgstr "100 Кб/с"
+
+msgid "250 KB/s"
+msgstr "250 Кб/с"
+
+msgid "500 KB/s"
+msgstr "500 Кб/с"
+
+msgid "1 MB/s"
+msgstr "1 МБ/с"
+
+msgid "2 MB/s"
+msgstr "2 МБ/с"
+
+msgid "Save downloads in"
+msgstr "Зберегти завантаження в"
+
+msgid "Books/Downloads (the library)"
+msgstr "Книги/Завантаження (бібліотека)"
+
+msgid "Home"
+msgstr "Головна"
+
+msgid "Documents"
+msgstr "Документи"
+
+msgid "Put books in the library"
+msgstr "Покладіть книги в бібліотеку"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, комікси… перейдіть до Книжки/Звантаження"
+
+msgid "Notifications"
+msgstr "Сповіщення"
+
+msgid "When a download is done or fails"
+msgstr "Коли завантаження завершено або зазнало невдачі"
+
+msgid "Stay awake while downloading"
+msgstr "Не засинайте під час завантаження"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo не засинає (Wi-Fi припиняє роботу, коли він спить)"
+
+msgid "Files at the same time"
+msgstr "Одночасно з файлами"
+
+msgid "Torrent connections"
+msgstr "Торрент-з'єднання"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Більше може бути швидше; Wi-Fi має місце для близько 12"
+
+msgid "%s peers"
+msgstr "%s однокласників"
+
+msgid "Speed limit"
+msgstr "Обмеження швидкості"
+
+msgid "%s KB/s"
+msgstr "%s Кб/с"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Знайдіть роутери без тракерів (потрібні для багатьох магнітних посилань)"
+
+msgid "Peer exchange"
+msgstr "Обмін між однолітками"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Довідайтеся більше про роутери від підключених"
+
+msgid "Clear finished downloads"
+msgstr "Спорожнити завершені завантаження"
+
+msgid "From the list (the files stay)"
+msgstr "Зі списку (файли залишаються)"
+
+msgid "%s removed from the list"
+msgstr "%s вилучено зі списку"
+
+msgid "About"
+msgstr "Про програму"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Тільки завантаження: торенти ніколи не завантажуються або не викладаються"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Менеджер завантаження і BitTorrent-клієнт для GlyphexOS.\n"
+"\n"
+"Посилання: http і https, відновлювані. Торенти: .torrent файли і магнітні посилання, HTTP і UDP-трекери, DHT (тільки для читання) і обмін одноранговими файлами. Кожна частина перевіряється на відповідність своєму гешу.\n"
+"\n"
+"Торенти тут тільки завантажуються: нічого не пропонується іншим учасникам, і коли торрент завершений, його з'єднання закриваються.\n"
+"\n"
+"Завантажуйте тільки те, що вам дозволено."
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "Settings"
+msgstr "Налаштування"

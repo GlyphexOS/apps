@@ -1,0 +1,69 @@
+# minesweeper: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Новачок"
+
+msgid "Intermediate"
+msgstr "Середній рівень"
+
+msgid "Expert"
+msgstr "Експерт"
+
+msgid "Custom"
+msgstr "Власне"
+
+msgid "Cleared!"
+msgstr "Чисто!"
+
+msgid "Boom!"
+msgstr "Бум!"
+
+msgid "Time %s s%s"
+msgstr "Час %s с%s"
+
+msgid " · a new best time"
+msgstr " · новий найкращий час"
+
+msgid "You opened a mine."
+msgstr "Ти відкрив шахту."
+
+msgid "Look"
+msgstr "Дивіться"
+
+msgid "New game"
+msgstr "Нова гра"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s мін залишилося"
+
+msgid "  ·  best %s s"
+msgstr "  ·  найкращий %s с"
+
+msgid "Flag: on"
+msgstr "Прапор: ввімкнено"
+
+msgid "Flag: off"
+msgstr "Прапор: вимк"
+
+msgid "Level"
+msgstr "Рівень"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s мін%s"
+
+msgid " · best %s s"
+msgstr " · найкращий %s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s мін (натисніть, щоб змінити)"
+
+msgid "Columns, rows, mines"
+msgstr "Колонки, рядки, міни"
+
+msgid "Play"
+msgstr "Відтворити"

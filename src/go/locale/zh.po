@@ -1,0 +1,171 @@
+# go: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "新手"
+
+msgid "Easy"
+msgstr "简单"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "困难"
+
+msgid "Expert"
+msgstr "专家"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "平局"
+
+msgid "Black wins"
+msgstr "黑方胜出"
+
+msgid "White wins"
+msgstr "白方胜出"
+
+msgid "You win"
+msgstr "你赢了"
+
+msgid "The computer wins"
+msgstr "电脑赢了"
+
+msgid "By %d points."
+msgstr "分数为 %d 分。"
+
+msgid "By %s points."
+msgstr "得分为 %s 分。"
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "区域评分:活石及其周围的位置。 棋盘上的小方格显示谁得到什么;有不同颜色的方格的石头被视为死了。"
+
+msgid "The computer passes"
+msgstr "电脑通过了"
+
+msgid "The computer gives up."
+msgstr "电脑放弃了."
+
+msgid "Go"
+msgstr "前往"
+
+msgid "New game"
+msgstr "新游戏"
+
+msgid "Thinking…"
+msgstr "思考中…"
+
+msgid "The game is over"
+msgstr "游戏结束了"
+
+msgid "Tap again to play there"
+msgstr "再点击一次即可在那里播放"
+
+msgid "Black to play"
+msgstr "黑色的牌"
+
+msgid "White to play"
+msgstr "白方出局"
+
+msgid "Your turn"
+msgstr "轮到你了"
+
+msgid "took %d"
+msgstr "花了 %d"
+
+msgid "komi %s"
+msgstr "来自 %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: 先去别的地方玩吧"
+
+msgid "That stone would have no liberties"
+msgstr "那块石头将没有自由，不会有任何自由"
+
+msgid "None"
+msgstr "无"
+
+msgid "%d stones for Black"
+msgstr "黑色的 %d 石头"
+
+msgid "Board"
+msgstr "板子"
+
+msgid "A quarter of an hour"
+msgstr ""
+
+msgid "Play against"
+msgstr "对手打牌"
+
+msgid "The computer"
+msgstr "电脑"
+
+msgid "A friend, on this reader"
+msgstr "一个朋友，在这个读者"
+
+msgid "Strength"
+msgstr "力量"
+
+msgid "You are"
+msgstr "你是"
+
+msgid "Black (begins)"
+msgstr "黑(开始)"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Handicap"
+msgstr "残疾"
+
+msgid "Komi"
+msgstr "科米人"
+
+msgid "Points White gets for playing second"
+msgstr "白方第二步的分数"
+
+msgid "Pass"
+msgstr "通过"
+
+msgid "Pass?"
+msgstr "通过了吗？"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "当两个球连续通过时，游戏结束并计数。"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Hint"
+msgstr "提示"
+
+msgid "Nothing left to gain: pass."
+msgstr "没有什么可获得的了：通过。"
+
+msgid "Count"
+msgstr "伯爵"
+
+msgid "Even"
+msgstr "偶数"
+
+msgid "Black leads by %s"
+msgstr ""
+
+msgid "White leads by %s"
+msgstr ""
+
+msgid "Rules"
+msgstr "规则"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "玩家轮流在一个点上放置一块石头。 连接的石头如果旁边没有空点就会被移走。 一个位置不能一次重复(ko)。 当没有什么可以获得时,传递;两次传递后,谁拥有更多的棋盘赢了,白方得到komi在顶部。"
+
+msgid "OK"
+msgstr "好了"

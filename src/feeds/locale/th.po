@@ -1,0 +1,286 @@
+# feeds: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "World news"
+msgstr ""
+
+msgid "Technology"
+msgstr "เทคโนโลยี"
+
+msgid "Science"
+msgstr "วิทยาศาสตร์"
+
+msgid "Books and culture"
+msgstr "หนังสือและวัฒนธรรม"
+
+msgid "E-readers and manga"
+msgstr "เครื่องอ่านหนังสืออิเล็กทรอนิกส์และมังงะ เครื่องอ่านมังงะ"
+
+msgid "Comics"
+msgstr "การ์ตูน"
+
+msgid "Essays and long reads"
+msgstr "บทความและหนังสืออ่านยาวๆ นิยาย และหนังสืออ่านยาวๆ"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "บทความใหม่%dบทความ"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "ไวไฟปิดแล้ว ปิด Wi-Fi เปิดมันในแถบด้านบนเพื่อรับข่าว ปิดมันในแถบด้านล่างเพื่อรับข่าว"
+
+msgid "Looking for news…"
+msgstr "กำลังมองหาข่าว…"
+
+msgid "Nothing new"
+msgstr "ไม่มีอะไรใหม่เลย ไม่มีอะไรใหม่"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d ฟีดไม่ตอบกลับ"
+
+msgid "Open in the Browser"
+msgstr "เปิดในเบราว์เซอร์ คลิกที่นี่"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "ติดตั้งเบราว์เซอร์จาก App Store เพื่อเปิดหน้าเว็บ เปิดแอปพลิเคชันที่คุณต้องการใช้ ที่อยู่อีเมล์ถูกคัดลอกแล้ว ขอบคุณ"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "ฟีดนี้ส่งเพียงพาดหัวข่าวเท่านั้น ไม่มีเนื้อหาอื่นใด คลิกที่กลางหน้า แล้วก็ Full text (ข้อความเต็ม)"
+
+msgid "Loading the whole article…"
+msgstr "กำลังโหลดบทความทั้งหมด…"
+
+msgid "Not loaded: %s"
+msgstr "ยังไม่ได้โหลด: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "ไม่มีข้อความของบทความถูกพบบนหน้านี้ ไม่พบข้อความของบทความในหน้านี้ เบราว์เซอร์สามารถแสดงมันได้ โปรดดูที่นี่"
+
+msgid "The last article"
+msgstr "บทความสุดท้าย"
+
+msgid "The first article"
+msgstr "บทความแรก บทความที่หนึ่ง"
+
+msgid "Copy the address"
+msgstr "คัดลอกที่อยู่ เอาไว้เลย"
+
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "Starred"
+msgstr "ดาวเด่น"
+
+msgid "Star"
+msgstr ""
+
+msgid "Kept under Starred"
+msgstr "เก็บไว้ในหมวดหมู่ Starred"
+
+msgid "No longer starred"
+msgstr "ไม่มีนักแสดงอีกต่อไป ไม่ได้มีบทบาทในภาพยนตร์"
+
+msgid "Full text"
+msgstr "ข้อความเต็ม"
+
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgid "Text"
+msgstr "ข้อความ"
+
+msgid "Text size"
+msgstr "ขนาดตัวอักษร"
+
+msgid "Next"
+msgstr "ถัดไป"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Unread"
+msgstr "ยังไม่อ่าน"
+
+msgid "Mark everything here as read?"
+msgstr "ทำการพิมพ์ทุกอย่างที่นี่ว่าอ่านแล้วหรือไม่?"
+
+msgid "Mark as read"
+msgstr "ทำเครื่องหมายว่าอ่านแล้ว"
+
+msgid "Nothing unread."
+msgstr "ไม่มีอะไรที่ยังไม่ได้อ่าน."
+
+msgid "Nothing here yet."
+msgstr "ยังไม่มีอะไรที่นี่เลย ยังไม่ได้ทำอะไรเลย"
+
+msgid "Add a feed"
+msgstr "เพิ่มแหล่งป้อน"
+
+msgid "The address of a feed or a website"
+msgstr "ที่อยู่ของฟีดหรือเว็บไซต์"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "Looking for feeds…"
+msgstr "กำลังมองหาแหล่งป้อน…"
+
+msgid "No feed was found there."
+msgstr "ไม่มีฟีดที่พบในนั้น ไม่มีข้อมูลใดๆ ที่เกี่ยวข้องกับเรื่องนี้"
+
+msgid "%s added"
+msgstr "%s ถูกเพิ่มเข้าไป"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "เพิ่มแล้วแต่ยังไม่โหลด: %s"
+
+msgid "Which one?"
+msgstr "อันไหนล่ะ?"
+
+msgid "Tap to switch on or off"
+msgstr "กดเพื่อเปิดหรือปิด"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d ฟิด"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "อีกฟีดหนึ่ง…"
+
+msgid "By the address of the feed or the website"
+msgstr "โดยที่อยู่ของฟีดหรือเว็บไซต์ ตามที่คุณต้องการ"
+
+msgid "Import an OPML file…"
+msgstr "นำเข้าแฟ้ม OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "รายการของแหล่งป้อนจากผู้อ่านอื่นๆ"
+
+msgid "Choose an OPML file"
+msgstr "เลือกแฟ้ม OPML เลือกแฟ้มที่ต้องการใช้"
+
+msgid "Add feeds"
+msgstr "เพิ่มแหล่งป้อน เพิ่มฟีด"
+
+msgid "Don't notify about new articles"
+msgstr "อย่าแจ้งให้ทราบเกี่ยวกับบทความใหม่ๆ นะครับ"
+
+msgid "Notify about new articles"
+msgstr "แจ้งเตือนเกี่ยวกับบทความใหม่ๆ และแจ้งให้ทราบถึงการเปลี่ยนแปลง"
+
+msgid "Looking for news in the background is now on."
+msgstr "ตอนนี้การค้นหาข่าวในเบื้องหลังจะเปิดขึ้นแล้ว"
+
+msgid "Show what the feed sends"
+msgstr "แสดงสิ่งที่แหล่งป้อนส่งมา แสดงข้อมูลที่แหล่งป้อนส่งมา"
+
+msgid "Always load the whole article"
+msgstr "โหลดบทความเต็มเสมอ โหลดได้ทุกที่"
+
+msgid "Folder…"
+msgstr "โฟลเดอร์…"
+
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Rename…"
+msgstr "เปลี่ยนชื่อ…"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Remove"
+msgstr "นำออก"
+
+msgid "Remove %s?"
+msgstr "ลบ %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "บทความของมันถูกลบออกไป บทความที่มีดาวก็เช่นกัน"
+
+msgid "Look for news in the background"
+msgstr "มองหาข่าวในเบื้องหลัง ตามไปด้วย"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "ขณะที่เครื่องอ่านกำลังทำงานและเชื่อมต่อกับ Wi-Fi ใช้แบตเตอรี่เล็กๆ ใช้ไฟฟ้าน้อย"
+
+msgid "How often"
+msgstr "บ่อยแค่ไหน"
+
+msgid "every %s"
+msgstr "ทุกๆ %s"
+
+msgid "Notifications"
+msgstr "การแจ้งเตือน"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "สำหรับแหล่งข่าวที่คุณเลือก: กดและค้างไว้บนหน้าจอแรก"
+
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+msgid "Export the list of feeds"
+msgstr "ส่งออกรายการแหล่งป้อนข้อมูล นำเข้ารายการแหล่งป้อนข้อมูล"
+
+msgid "As an OPML file in Documents"
+msgstr "ในรูปแบบแฟ้ม OPML ในเอกสาร"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "บันทึกไว้ในรูปแบบ Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "ลบรูปภาพที่โหลดไว้ ลบรูปภาพที่โหลดแล้ว"
+
+msgid "Deleted"
+msgstr "ลบแล้ว"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Feeds"
+msgstr ""
+
+msgid "Choose feeds"
+msgstr "เลือกแหล่งป้อน"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "ข่าวสาร วิทยาศาสตร์ หนังสือ การ์ตูน ในหลายภาษา หรือเว็บไซต์ใดๆก็ตาม"
+
+msgid "All articles"
+msgstr "บทความทั้งหมด"
+
+msgid "Checked %s"
+msgstr "ตรวจสอบ %s เสร็จสิ้นแล้ว"
+
+msgid "Not loaded yet"
+msgstr "ยังไม่โหลด ยังไม่มีข้อมูล"
+
+msgid "Last look: %s"
+msgstr "ภาพสุดท้าย: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "เพิ่มฟีด%dฟีด"
+
+msgid "not a feed"
+msgstr "ไม่ใช่ฟีด ไม่ใช่แค่ข้อมูล"
+
+msgid "the server answered %d"
+msgstr "เซิร์ฟเวอร์ตอบกลับ %d"
+
+msgid "the feed could not be read"
+msgstr "ไม่สามารถอ่านแหล่งป้อนได้ ไม่มีข้อมูลที่ถูกต้อง"

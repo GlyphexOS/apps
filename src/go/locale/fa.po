@@ -1,0 +1,171 @@
+# go: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "مبتدی"
+
+msgid "Easy"
+msgstr "آسان"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "سخت"
+
+msgid "Expert"
+msgstr "حرفه‌ای"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "مساوی"
+
+msgid "Black wins"
+msgstr "سیاه برنده می‌شود"
+
+msgid "White wins"
+msgstr "سفید برنده می‌شود"
+
+msgid "You win"
+msgstr "شما بردید"
+
+msgid "The computer wins"
+msgstr "کامپیوتر برنده می‌شود"
+
+msgid "By %d points."
+msgstr "با %d امتیاز."
+
+msgid "By %s points."
+msgstr "با %s امتیاز."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "امتیازدهی به منطقه: سنگ‌های زنده و مکان‌هایی که اطراف آنها هستند. مربع‌های کوچک روی تخته نشان می‌دهند که چه کسی چه چیزی را می‌گیرد؛ سنگ‌هایی که با مربع رنگ دیگر هستند به عنوان مرده در نظر گرفته می‌شوند."
+
+msgid "The computer passes"
+msgstr "کامپیوتر رد شد"
+
+msgid "The computer gives up."
+msgstr "کامپیوتر تسلیم می‌شود و رایانه از کار می‌افتد."
+
+msgid "Go"
+msgstr "برو"
+
+msgid "New game"
+msgstr "بازی جدید"
+
+msgid "Thinking…"
+msgstr "در حال فکر کردن…"
+
+msgid "The game is over"
+msgstr "بازی تموم شد"
+
+msgid "Tap again to play there"
+msgstr "برای پخش دوباره آنجا دوباره ضربه بزنید"
+
+msgid "Black to play"
+msgstr "بازی سیاه"
+
+msgid "White to play"
+msgstr "بازی سفید است"
+
+msgid "Your turn"
+msgstr "نوبت شما"
+
+msgid "took %d"
+msgstr "%d دقیقه طول کشید"
+
+msgid "komi %s"
+msgstr "به جای %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "کو: اول جایی دیگر بازی کن"
+
+msgid "That stone would have no liberties"
+msgstr "این سنگ هیچ آزادی ای نخواهد داشت، این سنگ هیچ آزادی ای نخواهد داشت"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "%d stones for Black"
+msgstr "%d سنگ برای سیاه"
+
+msgid "Board"
+msgstr "تخته"
+
+msgid "A quarter of an hour"
+msgstr "یک ربع ساعت"
+
+msgid "Play against"
+msgstr "با او بازی کن"
+
+msgid "The computer"
+msgstr "رایانه"
+
+msgid "A friend, on this reader"
+msgstr "یک دوست، روی این خواننده"
+
+msgid "Strength"
+msgstr "قدرت"
+
+msgid "You are"
+msgstr "تو هستي"
+
+msgid "Black (begins)"
+msgstr "سیاه (اغاز)"
+
+msgid "White"
+msgstr "سفید"
+
+msgid "Handicap"
+msgstr "دست کم"
+
+msgid "Komi"
+msgstr "کمي"
+
+msgid "Points White gets for playing second"
+msgstr "امتیازات سفید برای بازی دوم"
+
+msgid "Pass"
+msgstr "قبول شدم"
+
+msgid "Pass?"
+msgstr "گذرنامه؟"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "وقتی هر دو یکی پس از دیگری رد می‌شوند، بازی به پایان می‌رسد و شمارش می‌شود."
+
+msgid "Undo"
+msgstr "واگرد"
+
+msgid "Hint"
+msgstr "راهنمایی"
+
+msgid "Nothing left to gain: pass."
+msgstr "هیچ چیز برای کسب باقی نماند: گذر."
+
+msgid "Count"
+msgstr "کنت"
+
+msgid "Even"
+msgstr "همون"
+
+msgid "Black leads by %s"
+msgstr "سیاه با %s پیشی دارد"
+
+msgid "White leads by %s"
+msgstr "سفید با %s پیشی دارد"
+
+msgid "Rules"
+msgstr "قوانین"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "بازیکنان به نوبت یک سنگ را روی نقطه ای قرار می دهند. سنگ‌های متصل شده بدون نقطه خالی در کنارشان برداشته می‌شوند. یک موقعیت نمی‌تواند در یک زمان تکرار شود (ko). وقتی که چیزی برای کسب باقی نماند، پاس دهید؛ بعد از دو پاس هر کسی که بیشتر از صفحه را در دست داشته باشد برنده است و سفید کمی را به بالا می‌برد."
+
+msgid "OK"
+msgstr "باشه"

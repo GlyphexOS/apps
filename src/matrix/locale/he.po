@@ -1,0 +1,720 @@
+# matrix: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "לא ניתן להגיע לשרת Matrix ב-\"%s\". בדוק את הכתובת ואת ה-WiFi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "השרת הזה מאפשר רק כניסה בודדת. היכנסו למכשיר אחר, יצרו שם תואם התחברות (או השתמשו ב\"התחברות עם תואם\"), והכניסו אותו כאן."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS על Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "כניסתו למערכת נכשלה: %s"
+
+msgid "Cannot reach that server."
+msgstr "לא ניתן להגיע לשרת הזה."
+
+msgid "The server signed this device out."
+msgstr "השרת חתם על המכשיר הזה."
+
+msgid "Invitation"
+msgstr "הזמנה"
+
+msgid "Empty room"
+msgstr "חדר ריק"
+
+msgid " and %s others"
+msgstr " ו %s אחרים"
+
+msgid "Message deleted"
+msgstr "ההודעה נמחקה"
+
+msgid "Waiting for the key to this message…"
+msgstr "מחכה למפתח להודעה זו…"
+
+msgid "%s is now %s"
+msgstr "%s הוא עכשיו %s"
+
+msgid "%s changed their picture"
+msgstr "%s החליף את התמונות שלו"
+
+msgid " joined"
+msgstr " הצטרף"
+
+msgid " left"
+msgstr " שמאל"
+
+msgid " was invited"
+msgstr " הוזמנתי"
+
+msgid " was banned"
+msgstr " אסורה"
+
+msgid " asked to join"
+msgstr " ביקש להצטרף"
+
+msgid "%s named the room “%s”"
+msgstr "%s קרא לחדר “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s שינה את הנושא"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "הודעות כאן מוצפנות מסוף לסוף"
+
+msgid "%s created the room"
+msgstr "%s יצר את החדר"
+
+msgid "%s changed the room picture"
+msgstr "%s שינה את תמונה החדר"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "נשלח לפני שהמכשיר הזה קיבל את המפתח: שואלת את המכשירים האחרים שלך ואת גיבוי המפתח…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "לא ניתן לפענח (%s)"
+
+msgid "You"
+msgstr "את/ה"
+
+msgid "sent a picture"
+msgstr "שלחתי תמונה"
+
+msgid "sent %s"
+msgstr "שלחתי %s"
+
+msgid "a file"
+msgstr "תיקיה"
+
+msgid "New message"
+msgstr "הודעה חדשה"
+
+msgid "Sent a picture"
+msgstr "שלחתי תמונה"
+
+msgid "Sent a file"
+msgstr "שלחתי קובץ"
+
+msgid "Encrypted message"
+msgstr "הודעה מוצפנת"
+
+msgid "%s new messages · %s"
+msgstr "%s הודעות חדשות · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s הזמין אותך ל-%s"
+
+msgid "no answer for 150 s"
+msgstr "אין תשובה למשך 150 שניות"
+
+msgid "The file is gone."
+msgstr "התיק נעלם."
+
+msgid "The file is larger than 50 MB."
+msgstr "הקובץ גדול מ-50 מגה בייט."
+
+msgid "Cannot read the file."
+msgstr "לא ניתן לקרוא את הקובץ."
+
+msgid "upload failed: %s"
+msgstr "העלאה נכשלה: %s"
+
+msgid "Cannot read the picture"
+msgstr "לא ניתן לקרוא את התמונה"
+
+msgid "the file was changed"
+msgstr "הקובץ השתנה"
+
+msgid "no file"
+msgstr "אין קבצים"
+
+msgid "cannot write %s"
+msgstr "לא ניתן לכתוב %s"
+
+msgid "could not decrypt: %s"
+msgstr "לא ניתן לפצח: %s"
+
+msgid "Matrix"
+msgstr "המטריקס"
+
+msgid "Sign in to your account"
+msgstr "היכנס לחשבון שלך"
+
+msgid "Homeserver"
+msgstr "שרת בית"
+
+msgid "Login token"
+msgstr "תו התקשורת"
+
+msgid "From another signed-in device"
+msgstr "ממכשיר אחר שבו נכנסת"
+
+msgid "User name"
+msgstr "שם משתמש"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "סיסמה"
+
+msgid "Sign in"
+msgstr "כניסה"
+
+msgid "Sign in with a password instead"
+msgstr "במקום זאת, כנס עם סיסמה"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "כניסה עם סימן (שרתים של הכניסה היחידה)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "הודעות מוצפנות מסוף לסוף במכשיר זה. לאחר ההרשמה, ניתן לאמת את החשבון עם הטלפון או המחשב, או עם מפתח השיקום שלך, כדי לקרוא הודעות מוצפנות ישנות יותר."
+
+msgid "Fill in every field first"
+msgstr "מלא את כל השדות קודם"
+
+msgid "Signing in…"
+msgstr "מתקשרים…"
+
+msgid "Could not sign in"
+msgstr "לא ניתן היה להתחבר"
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "This device is verified"
+msgstr "המכשיר הזה מאושר"
+
+msgid "Could not sign this device: %s"
+msgstr "לא ניתן לחתום על המכשיר הזה: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "השתלת מפתחות מהגיבוי…"
+
+msgid "%s room keys restored"
+msgstr "מפתחות החדר של %s שוחזרו"
+
+msgid "Recovery key or security passphrase"
+msgstr "מפתח שיקום או ביטוי סיסמה לאבטחת מידע"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "תפתחי"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "מפתח ההחזר ששמרתם כאשר הקמתם גיבוי אמין (48 אותיות ומספרים בקבוצות של 4), או ביטוי הסיסמה האבטחה שלכם."
+
+msgid "Not unlocked"
+msgstr "לא נפתח"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "נפתח, אבל לא היה שם כלום"
+
+msgid "Unlocked: %s secrets"
+msgstr "פתרון: %s סודות"
+
+msgid "Waiting for your account data…"
+msgstr "מחכה לנתוני החשבון שלך…"
+
+msgid "Verify this device"
+msgstr "תבדוק את המכשיר הזה"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "כדי לקרוא את ההודעות המוצפן כאן ולתת לאחרים לבטוח במכשיר זה, אימות אותו עם מכשיר אחר שבו אתה מחובר, או עם מפתח ההחזר שלך."
+
+msgid "Later"
+msgstr "מאוחר יותר"
+
+msgid "Recovery key"
+msgstr "מפתח שיקום"
+
+msgid "Other device"
+msgstr "מכשיר אחר"
+
+msgid "Cancelled on the Kobo"
+msgstr "בוטלה על הקובו"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "פתחו את האלמנט (או אפליקציה אחרת של מטריקס) בטלפון או במחשב. שם מופיעה בקשה לאמת את המכשיר הזה: קבלו אותה."
+
+msgid "Waiting for your other device…"
+msgstr "מחכה למכשיר האחר שלך…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "המכשיר שלך “%s” רוצה לאמת את זה."
+
+msgid "Not now"
+msgstr "לא עכשיו"
+
+msgid "Declined"
+msgstr "נדחתה"
+
+msgid "Verify"
+msgstr "אבדוק"
+
+msgid "Connecting to your other device…"
+msgstr "מתחבר למכשיר האחר שלך…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "בדוק שהמכשיר השני שלך מראה את אותו אמוג'י, באותו סדר:"
+
+msgid "Numbers: %s"
+msgstr "מספרים: %s"
+
+msgid "They don't match"
+msgstr "הם לא מתאימים"
+
+msgid "They match"
+msgstr "הם מתאימים"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "מחכה למכשיר האחר שלך לאשר… אני מחכה למכשיר האחר שלך לאשר…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "אושר. המכשיר הזה יכול עכשיו לקרוא את ההודעות המוצפן שלך והוא מוסמך על ידי המכשירים האחרים שלך."
+
+msgid "Verification stopped%s"
+msgstr "האותור נעצר%s"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Try again"
+msgstr "נסו שוב"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "וודאו את המכשיר הזה עם מכשיר אחר אליו אתם מחוברים (טלפון או מחשב). תשווה כמה אמוג'ים."
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Start"
+msgstr "התחלה"
+
+msgid "Verification request"
+msgstr "בקשה לאישור"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "מכשיר אחר שלך רוצה לאמת את הקובו הזה, עכשיו אתה יכול לעשות זאת."
+
+msgid "Offline: %s"
+msgstr "מחוץ לרשת: %s"
+
+msgid "Connecting…"
+msgstr "מתחבר…"
+
+msgid "This device is not verified yet"
+msgstr "המכשיר הזה עדיין לא אושר"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "יותר מדי אפליקציות עובדות ברקע: המטריקס נסגרת"
+
+msgid "Chats"
+msgstr "צ'אטים"
+
+msgid "New chat with…"
+msgstr "צ'אט חדש עם…"
+
+msgid "Start a chat with"
+msgstr "התחל שיחה עם"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr ""
+
+msgid "Creating the chat…"
+msgstr "יצירת הצ'אט…"
+
+msgid "Join a room…"
+msgstr "הצטרף לחדר…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "כתובת החדר"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "הצטרף"
+
+msgid "Joining…"
+msgstr "מצטרף…"
+
+msgid "From %s"
+msgstr "מ-%s"
+
+msgid "muted"
+msgstr "כבוי"
+
+msgid "%s invited you."
+msgstr "%s הזמין אותך."
+
+msgid "Decline"
+msgstr "דחייה"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "עדיין אין צ'אטים. לחץ על + כדי להתחיל."
+
+msgid "Loading your chats…"
+msgstr "אני ממלא את צ'אטים שלך…"
+
+msgid "That chat is not available"
+msgstr "הצ'אט הזה אינו זמין"
+
+msgid "Encrypted · "
+msgstr "· "
+
+msgid "%s members"
+msgstr "%s חברים"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "הזז ימינה או הקש כאן עבור הודעות ישנות יותר"
+
+msgid "Beginning of the conversation"
+msgstr "תחילת השיחה"
+
+msgid "a message"
+msgstr "הודעה"
+
+msgid "Sending…"
+msgstr "שליחה…"
+
+msgid "Loading the picture…"
+msgstr "אני טוען את התמונה…"
+
+msgid "file"
+msgstr "קובץ"
+
+msgid "%stap to download"
+msgstr "%stap להוריד"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "לא נשלח: %s (החזיקו כדי לנסות שוב)"
+
+msgid "(edited)"
+msgstr "(עריכה)"
+
+msgid "Loading older messages…"
+msgstr "אני טוען הודעות ישנות יותר…"
+
+msgid "Opening the picture…"
+msgstr "פתיחת התמונה…"
+
+msgid "Could not open: %s"
+msgstr "לא ניתן לפתוח: %s"
+
+msgid "Picture from %s"
+msgstr "תמונה מ-%s"
+
+msgid "Downloading %s…"
+msgstr "הורדת %s…"
+
+msgid "the file"
+msgstr "התיק"
+
+msgid "Download failed: %s"
+msgstr "ההורדה נכשלה: %s"
+
+msgid "Download complete"
+msgstr "ההורדה הסתיימה"
+
+msgid "%s is in Downloads"
+msgstr "%s נמצא בהורדות"
+
+msgid "Edit message"
+msgstr "עריכת הודעה"
+
+msgid "Reply to %s"
+msgstr "תשובה ל-%s"
+
+msgid "Message"
+msgstr "הודעה"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "Send"
+msgstr "שלח"
+
+msgid "Send again"
+msgstr "שלח שוב"
+
+msgid "Reply"
+msgstr "תשובה"
+
+msgid "React…"
+msgstr "להגיב…"
+
+msgid "React"
+msgstr "להגיב"
+
+msgid "👍  Thumbs up"
+msgstr "👍  אגודל למעלה"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂  צחוק"
+
+msgid "😮  Surprised"
+msgstr "😮  מופתע"
+
+msgid "🎉  Party"
+msgstr "🎉  מסיבה"
+
+msgid "😢  Sad"
+msgstr "😢 עצוב"
+
+msgid "👎  Thumbs down"
+msgstr "👎  אגודל למטה"
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Delete this message?"
+msgstr "מחק את ההודעה הזו?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "הוא מוסר עבור כולם בצ'אט."
+
+msgid "Details"
+msgstr "פרטים"
+
+msgid "From: %s"
+msgstr "מ: %s"
+
+msgid "Sent: %s"
+msgstr "נשלח: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "מוצפן: עדיין לא פותח"
+
+msgid "Encrypted (end-to-end)"
+msgstr "מוצפן (מסוף לסוף)"
+
+msgid "Event: %s"
+msgstr "אירוע: %s"
+
+msgid "Write an encrypted message…"
+msgstr "כתיבה של הודעה מוצפנת…"
+
+msgid "Write a message…"
+msgstr "כתוב הודעה…"
+
+msgid "Send a file"
+msgstr "שלח קובץ"
+
+msgid "Topic"
+msgstr "נושא"
+
+msgid "End-to-end encrypted"
+msgstr "צפייה מצד לצד"
+
+msgid "Not encrypted"
+msgstr "לא מוצפן"
+
+msgid "Only the people here can read the messages"
+msgstr "רק האנשים כאן יכולים לקרוא את ההודעות, רק הם יכולים לקרוא את ההודעות"
+
+msgid "The server can read the messages"
+msgstr "השרת יכול לקרוא את ההודעות, והשרת יכול להגיב להודעות"
+
+msgid "Notifications: off"
+msgstr "הודעות: כבה"
+
+msgid "Notifications: on"
+msgstr "הודעות: על"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "לחץ כדי להפוך אותם ל %s עבור צ'אט זה"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "עזוב את הצ'אט הזה"
+
+msgid "Leave “%s”?"
+msgstr "עזוב את “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "אתה מפסיק לקבל את ההודעות שלו."
+
+msgid "Leave"
+msgstr "עזוב"
+
+msgid "Chat"
+msgstr "צ'אט"
+
+msgid "On"
+msgstr "פועל"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  לחץ כדי לשנות את השם שלך"
+
+msgid "Display name"
+msgstr "שם מופיע"
+
+msgid "Name changed"
+msgstr "השם השתנה"
+
+msgid "Profile picture"
+msgstr "תמונה בפרופיל"
+
+msgid "Choose a picture with the file manager"
+msgstr "בחר תמונה עם מנהל הקבצים"
+
+msgid "Your profile picture"
+msgstr "תמונה בפרופיל שלך"
+
+msgid "Notifications"
+msgstr "התראות"
+
+msgid "New messages in the system notifications"
+msgstr "הודעות חדשות בתצוגת התראות המערכת"
+
+msgid "Show message text in notifications"
+msgstr "הראה טקסט הודעה בתזכורות"
+
+msgid "Keep running in the background"
+msgstr "תמשיך לרוץ ברקע"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "עזיבה של האפליקציה שומרת עליה מחוברת (לצורכי תזכורות). כבה: היציאה סוגרת אותו."
+
+msgid "Send read receipts"
+msgstr "לשלוח אישור קריאה"
+
+msgid "Others see when you read their messages"
+msgstr "אחרים רואים כאשר אתה קורא את ההודעות שלהם, ואחרים רואים כאשר אתה קורא את ההודעות שלהם"
+
+msgid "This device: %s"
+msgstr "המכשיר הזה: %s"
+
+msgid "not verified"
+msgstr "לא אושר"
+
+msgid "Key %s…"
+msgstr "מפתח %s…"
+
+msgid "Verify with another device"
+msgstr "בדוק עם מכשיר אחר"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "השוו אמוג'י עם הטלפון או המחשב שלכם"
+
+msgid "Use recovery key or passphrase"
+msgstr "השתמש במפתח שיקום או ביטוי סיסמה"
+
+msgid "Verifies this device and restores old messages"
+msgstr "מאשר את המכשיר ומחזיר הודעות ישנות"
+
+msgid "Restore messages from key backup"
+msgstr "שחזור הודעות מגיבוי מפתח"
+
+msgid "%s room keys on this device"
+msgstr "%s מפתחות חדר על המכשיר הזה"
+
+msgid "Sessions"
+msgstr "סדנת משחקים"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "המכשירים שבהם נכנסת: שינוי שם, צא"
+
+msgid "Loading your sessions…"
+msgstr "אני טוען את השיעורים שלך…"
+
+msgid " (this device)"
+msgstr " (המכשיר הזה)"
+
+msgid "Rename"
+msgstr "שינוי שם"
+
+msgid "Session name"
+msgstr "שם הישיבה"
+
+msgid "Renamed"
+msgstr "שונה השם"
+
+msgid "Sign out this session"
+msgstr "צא מהישיבה הזו"
+
+msgid "Your password (to confirm)"
+msgstr "הסיסמה שלך (לאישור)"
+
+msgid "Sign out"
+msgstr "יציאה"
+
+msgid "Signed out"
+msgstr "יוצאת"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "הודעות מוצפנות אינן ניתנות לקריאה כאן לאחר מכן אלא אם כן אתה מאשר אותן שוב"
+
+msgid "Sign out of %s?"
+msgstr "יוצאת מ-%s?"
+
+msgid "This device's keys are deleted."
+msgstr "מפתחות המכשיר הזה נמחקו."
+
+msgid "Signing out…"
+msgstr "יוצאת…"
+
+msgid "About"
+msgstr "אודות"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "לקוח Matrix עבור GlyphexOS · הצפנה: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "מטריקס ל-GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"שרת: %s\n"
+"מכשיר: %s\n"
+"מפתח זהות: %s"
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "Uploading your picture…"
+msgstr "מעלה את התמונה שלך…"
+
+msgid "Profile picture changed"
+msgstr "תמונת הפרופיל השתנתה"
+
+msgid "Sending %s…"
+msgstr "שליחת %s…"
+
+msgid "Not sent: %s"
+msgstr "לא נשלח: %s"
+
+msgid "Wi-Fi connected"
+msgstr "חיבור Wi-Fi מחובר"
+
+msgid "woke up"
+msgstr "התעוררתי"

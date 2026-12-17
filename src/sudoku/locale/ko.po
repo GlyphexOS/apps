@@ -1,0 +1,99 @@
+# sudoku: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "쉬움"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Hard"
+msgstr "어려움"
+
+msgid "Expert"
+msgstr "전문가"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s가지 힌트"
+
+msgid "  ·  best %s"
+msgstr "  ·  최고의 %s"
+
+msgid "Solved!"
+msgstr "해결!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " %s 힌트가 있습니다"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"새로운 최고 기록."
+
+msgid "Look"
+msgstr "보세요"
+
+msgid "New puzzle"
+msgstr "새로운 퍼즐이네요"
+
+msgid "Notes: on"
+msgstr "참고: 켜짐"
+
+msgid "Notes: off"
+msgstr "참고: 꺼짐"
+
+msgid "Erase"
+msgstr "지워라"
+
+msgid "Undo"
+msgstr "실행 취소"
+
+msgid "Hint"
+msgstr "힌트"
+
+msgid "More"
+msgstr "더 보기"
+
+msgid "Sudoku"
+msgstr "스도쿠"
+
+msgid "Mistakes: shown at once"
+msgstr "실수: 한 번에 표시됩니다"
+
+msgid "Mistakes: hidden"
+msgstr "실수: 숨겨진"
+
+msgid "Tap to change"
+msgstr "탭하여 변경합니다"
+
+msgid "Check the board"
+msgstr "보드를 확인해"
+
+msgid "No mistakes so far"
+msgstr "지금까지 실수는 없습니다"
+
+msgid "%s wrong"
+msgstr "%s 잘못되었습니다"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s 사각형입니다"
+
+msgid "Start this puzzle again"
+msgstr "이 퍼즐을 다시 시작하세요"
+
+msgid "Best times"
+msgstr "최고의 시간이야"
+
+msgid "None yet"
+msgstr "아직 없어요"

@@ -1,0 +1,84 @@
+# hangman: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Your friend's word"
+msgstr "Слово твоего друга"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d побед · %d поражения · серия %d (лучший результат %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s неправильно %s осталось"
+
+msgid "Not in the word: %s"
+msgstr "Не в слове: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Еще не было никаких ошибок"
+
+msgid "You got it!"
+msgstr "Да!"
+
+msgid "The word was:"
+msgstr "Слово было:"
+
+msgid "Next word"
+msgstr "Следующее слово"
+
+msgid "Hint"
+msgstr "Подсказка"
+
+msgid "Options"
+msgstr "Варианты"
+
+msgid "No guess left to pay for a hint"
+msgstr "Нет предположения осталось заплатить за подсказку"
+
+msgid "All categories"
+msgstr "Все категории"
+
+msgid "%s words"
+msgstr "%s слов"
+
+msgid "Hangman"
+msgstr "Палач"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Two players"
+msgstr "Два игрока"
+
+msgid "Type a word for a friend to guess"
+msgstr "Введите слово, чтобы друг мог угадать"
+
+msgid "A word for your friend"
+msgstr "Слово для твоего друга"
+
+msgid "Letters and spaces"
+msgstr "Буквы и пробелы"
+
+msgid "Play"
+msgstr "Играть"
+
+msgid "At least two letters"
+msgstr "По крайней мере"
+
+msgid "Give up"
+msgstr "Сдавайтесь"

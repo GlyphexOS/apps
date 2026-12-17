@@ -1,0 +1,120 @@
+# reversi: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Beginner"
+msgstr "مبتدئ"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "يرى أحدهم يتحرك إلى الأمام ويرتكب أخطاء، ويلاحظ أن الآخر يخطئ"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "Expert"
+msgstr "خبير"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr "يفكر حتى ست ثوان، ويلعب النهاية بكل جودة"
+
+msgid "A draw"
+msgstr "تعادل"
+
+msgid "Black wins"
+msgstr "الأسود يفوز"
+
+msgid "White wins"
+msgstr "يفوز الأبيض"
+
+msgid "You win"
+msgstr "لقد فزت"
+
+msgid "The computer wins"
+msgstr "يفوز الحاسوب"
+
+msgid "Black %d, white %d"
+msgstr "الأسود %d، الأبيض %d"
+
+msgid "Black cannot move and passes"
+msgstr "لا يستطيع الأسود التحرك ويسلم"
+
+msgid "White cannot move and passes"
+msgstr "لا يستطيع الأبيض التحرك ويسلم"
+
+msgid "Reversi"
+msgstr "ريفرسي"
+
+msgid "New game"
+msgstr "لعبة جديدة"
+
+msgid "Thinking…"
+msgstr "يفكر…"
+
+msgid "The game is over"
+msgstr "انتهت اللعبة"
+
+msgid "Black to play"
+msgstr "الأسود يلعب"
+
+msgid "White to play"
+msgstr "الأبيض يلعب"
+
+msgid "Your turn"
+msgstr "دورك"
+
+msgid "Two players"
+msgstr "لاعبان"
+
+msgid "Play against"
+msgstr "اللعب ضد"
+
+msgid "The computer"
+msgstr "الحاسوب"
+
+msgid "A friend, on this reader"
+msgstr ""
+
+msgid "Strength"
+msgstr "القوة"
+
+msgid "You are"
+msgstr "أنت كذلك"
+
+msgid "Black (begins)"
+msgstr "الأسود (يبدأ)"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "Show where one can play"
+msgstr "أظهروا لي أين يمكنني اللعب"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Hint"
+msgstr "تلميح"
+
+msgid "Rules"
+msgstr "القواعد"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "ضع قرصاً بحيث يقع صف من اللون الآخر بينه وبين قرص آخر لك: فسوف تتحول جميعها إلى لونه. ومن لا يستطيع ذلك يرحل. وعندما لا يستطيع أحد التحرك، يفوز من لديه عدد أكبر من الأقراص. لا تعود الزاوية إلى الوراء أبدا."
+
+msgid "OK"
+msgstr "حسنا"

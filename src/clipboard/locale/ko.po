@@ -1,0 +1,108 @@
+# clipboard: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "그 항목은 사라졌습니다"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "복사: 붙여넣기 단추로 붙여넣습니다"
+
+msgid "Unpin"
+msgstr "핀을 풀어주세요"
+
+msgid "Pin"
+msgstr "핀"
+
+msgid "Pinned: it stays in the history"
+msgstr "핀: 기록에 남아 있습니다"
+
+msgid "Unpinned"
+msgstr "핀 해제"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Delete this entry?"
+msgstr "이 항목을 삭제하시겠습니까?"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Copied text"
+msgstr "텍스트를 복사했습니다"
+
+msgid "%s · %s characters"
+msgstr "%s · %s 문자"
+
+msgid "History"
+msgstr "기록"
+
+msgid "Keep a history: on"
+msgstr "기록 보관: 켜짐"
+
+msgid "Keep a history: off"
+msgstr "기록 보관: 꺼짐"
+
+msgid "Older entries stay to paste again"
+msgstr "이전 항목은 다시 붙여넣기를 유지합니다"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "마지막 복사본만, 재시작 시 잊어버렸습니다"
+
+msgid "Entries to keep: %s"
+msgstr "보관할 항목: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "탭하여 변경합니다(핀된 것들은 추가로 유지됩니다)"
+
+msgid "%s entries"
+msgstr "%s 항목"
+
+msgid "Entries to keep"
+msgstr "항목을 유지합니다"
+
+msgid "(only spaces)"
+msgstr "(공백만)"
+
+msgid "Paste inserts this · "
+msgstr "붙여넣기를 하면 다음이 삽입됩니다 "
+
+msgid "Copy again"
+msgstr "다시 복사해"
+
+msgid "Clipboard"
+msgstr "클립보드"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"아직 복사된 것은 없습니다.\n"
+"\n"
+"앱에서 텍스트를 복사하거나(텍스트 필드를 길게 누르거나, 책의 구절을 선택하고 복사 버튼을 누르기) KDE Connect 앱이 설치된 컴퓨터에서 복사합니다. 복사한 모든 내용이 여기에 나타납니다."
+
+msgid "New"
+msgstr "새로 만들기"
+
+msgid "New clipboard text"
+msgstr "새 클립보드 텍스트입니다"
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "Clear the history?"
+msgstr "기록을 지우시겠습니까?"
+
+msgid "Pinned entries stay."
+msgstr "핀된 항목은 남아 있습니다."

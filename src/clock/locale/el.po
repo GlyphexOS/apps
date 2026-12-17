@@ -1,0 +1,433 @@
+# clock: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "Κυρ"
+
+msgid "Mon"
+msgstr "Δευ"
+
+msgid "Tue"
+msgstr "Τρί"
+
+msgid "Wed"
+msgstr "Τετ"
+
+msgid "Thu"
+msgstr "Πέμ"
+
+msgid "Fri"
+msgstr "Παρ"
+
+msgid "Sat"
+msgstr "Σάβ"
+
+msgid "Sunday"
+msgstr "Κυριακή"
+
+msgid "Monday"
+msgstr "Δευτέρα"
+
+msgid "Tuesday"
+msgstr "Τρίτη"
+
+msgid "Wednesday"
+msgstr "Τετάρτη"
+
+msgid "Thursday"
+msgstr "Πέμπτη"
+
+msgid "Friday"
+msgstr "Παρασκευή"
+
+msgid "Saturday"
+msgstr "Σάββατο"
+
+msgid "January"
+msgstr "Ιανουάριος"
+
+msgid "February"
+msgstr "Φεβρουάριος"
+
+msgid "March"
+msgstr "Μάρτιος"
+
+msgid "April"
+msgstr "Απρίλιος"
+
+msgid "May"
+msgstr "Μάιος"
+
+msgid "June"
+msgstr "Ιούνιος"
+
+msgid "July"
+msgstr "Ιούλιος"
+
+msgid "August"
+msgstr "Αύγουστος"
+
+msgid "September"
+msgstr "Σεπτέμβριος"
+
+msgid "October"
+msgstr "Οκτώβριος"
+
+msgid "November"
+msgstr "Νοέμβριος"
+
+msgid "December"
+msgstr "Δεκέμβριος"
+
+msgid "Liberation Sans"
+msgstr "Απελευθέρωση Σανς"
+
+msgid "Noto Sans"
+msgstr "Νότο Σανς"
+
+msgid "less than a minute"
+msgstr "λιγότερο από ένα λεπτό"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s ημέρα"
+msgstr[1] "%s ημέρες"
+
+msgid "%s min"
+msgstr "%s λεπτά"
+
+msgid "Once"
+msgstr "Μία φορά"
+
+msgid "Every day"
+msgstr "Κάθε μέρα"
+
+msgid "Weekdays"
+msgstr "Τις καθημερινές"
+
+msgid "Weekends"
+msgstr "Τα Σαββατοκύριακα"
+
+msgid "Clock"
+msgstr "Ρολόι"
+
+msgid "Alarms"
+msgstr "Συναγερμός"
+
+msgid "Timer"
+msgstr "Χρονόμετρο"
+
+msgid "Stopwatch"
+msgstr "Χρονόμετρο"
+
+msgid "Reading"
+msgstr "Ανάγνωση"
+
+msgid "The clock is not set yet"
+msgstr "Το ρολόι δεν έχει ρυθμιστεί ακόμα"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr ""
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Δεν έχει οριστεί ξυπνητήρι"
+
+msgid "WORLD CLOCKS"
+msgstr "ΠΑΓΚΌΣΜΙΑ ΡΟΛΌΓΙΑ"
+
+msgid "+ Add city"
+msgstr "+ Προσθήκη πόλης"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Προσθέστε πόλεις για να δείτε τον χρόνο τους δίπλα στο δικό σας: φίλοι, οικογένεια, τα μέρη που ταξιδεύετε."
+
+msgid "Tomorrow"
+msgstr "Αύριο"
+
+msgid "Yesterday"
+msgstr "Χθες"
+
+msgid "Today"
+msgstr "Σήμερα"
+
+msgid "same time"
+msgstr "την ίδια στιγμή"
+
+msgid "Add a city"
+msgstr "Προσθέστε μια πόλη"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Έως και πέντε πόλεις: κρατήστε πατημένο ένα για να το αφαιρέσετε"
+
+msgid "World clock"
+msgstr "Παγκόσμιο ρολόι"
+
+msgid "Move up"
+msgstr "Κουνήσου"
+
+msgid "Remove"
+msgstr "Κατάργηση"
+
+msgid "No alarm is on"
+msgstr "Δεν έχει ανάψει συναγερμός"
+
+msgid "Next alarm in %s"
+msgstr "Επόμενη αφύπνιση στο %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Ο αναγνώστης ξυπνά για τους συναγερμούς του, ακόμα και από τον ύπνο. Το μπροστινό φως αναβοσβήνει."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Δεν υπάρχουν συναγερμοί ακόμα. Πατήστε \"Νέα αφύπνιση\" για να ξυπνήσετε με το αναβοσβήνει και εμφανίζει την αφύπνιση μέχρι να την απορρίψετε ή να την θέσετε σε αναβολή."
+
+msgid "+ New alarm"
+msgstr "+ Νέο ξυπνητήρι"
+
+msgid "Alarm in %s"
+msgstr "Συναγερμός στο %s"
+
+msgid "Alarm"
+msgstr "Ξυπνητήρι"
+
+msgid "Could not set the alarm: %s"
+msgstr "Δεν ήταν δυνατή η ρύθμιση του συναγερμού: %s"
+
+msgid "Edit alarm"
+msgstr "Επεξεργασία αφύπνισης"
+
+msgid "New alarm"
+msgstr "Νέος συναγερμός"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "−10 min"
+msgstr "−10 λεπτά"
+
+msgid "+10 min"
+msgstr "+10 λεπτά"
+
+msgid "REPEAT"
+msgstr "ΕΠΑΝΑΛΑΜΒΆΝΩ"
+
+msgid "Label"
+msgstr "Ετικέτα"
+
+msgid "Snooze"
+msgstr "Αναβολή"
+
+msgid "Flash the front light"
+msgstr "Αναβοσβήνει το μπροστινό φως"
+
+msgid "Delete this alarm"
+msgstr "Διαγραφή αυτής της αφύπνισης"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Delete this alarm?"
+msgstr "Διαγραφή αυτής της ειδοποίησης;"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "%s is done"
+msgstr "Το %s τελείωσε"
+
+msgid "%s timer"
+msgstr "%s χρονοδιακόπτης"
+
+msgid "Paused"
+msgstr "Σε παύση"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Συνέχισε"
+
+msgid "Pause"
+msgstr "Παύση"
+
+msgid "+1 min"
+msgstr "+1 λεπτό"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "−1 min"
+msgstr "−1 λεπτό"
+
+msgid "QUICK"
+msgstr "ΓΡΉΓΟΡΑ"
+
+msgid "Name: %s"
+msgstr "Όνομα: %s"
+
+msgid "none (tap to name it)"
+msgstr "κανένα (πατήστε για να το ονομάσετε)"
+
+msgid "Start"
+msgstr "Έναρξη"
+
+msgid "Name this timer"
+msgstr "Δώστε ένα όνομα σε αυτό το χρονόμετρο"
+
+msgid "Tea, laundry, nap…"
+msgstr "Τσάι, πλυντήριο, υπνάκος…"
+
+msgid "Lap %s  %s"
+msgstr "Γύρος %s  %s"
+
+msgid "Stop"
+msgstr "Διακοπή"
+
+msgid "Continue"
+msgstr "Συνέχεια"
+
+msgid "Lap"
+msgstr "Εφημερίδα"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Εδώ εμφανίζονται οι γύροι. Το χρονόμετρο συνεχίζει να τρέχει όταν κλείνετε την εφαρμογή ή το πρόγραμμα ανάγνωσης τίθεται σε κατάσταση αναμονής."
+
+msgid "LAP"
+msgstr "Η/Υ"
+
+msgid "LAP TIME"
+msgstr "ΧΡΌΝΟΣ ΓΎΡΟΥ"
+
+msgid "TOTAL"
+msgstr "ΣΎΝΟΛΟ"
+
+msgid " fastest"
+msgstr " ταχύτερη"
+
+msgid " slowest"
+msgstr " πιο αργή"
+
+msgid "Lap %s"
+msgstr "Γύρος %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Το ακαδημαϊκό προσωπικό δεν δέχτηκε αυτή τη ρύθμιση"
+
+msgid "time was up"
+msgstr "ο χρόνος είχε τελειώσει"
+
+msgid "the reader slept"
+msgstr "ο αναγνώστης κοιμήθηκε"
+
+msgid "book closed"
+msgstr "βιβλίο κλειστό"
+
+msgid "Sleepy cat"
+msgstr "Νυσταγμένη γάτα"
+
+msgid "Moon and stars"
+msgstr "Σελήνη και αστέρια"
+
+msgid "Cup of tea"
+msgstr "Φλιτζάνι τσάι"
+
+msgid "Bookworm"
+msgstr "Βιβλιοφάγος"
+
+msgid "Sunny day"
+msgstr "Ηλιόλουστη μέρα"
+
+msgid "Plain clock"
+msgstr "Απλό ρολόι"
+
+msgid "Lectern's reading timer"
+msgstr "Χρονόμετρο ανάγνωσης του αναγνωστηρίου"
+
+msgid "timer this week"
+msgstr "χρονόμετρο αυτή την εβδομάδα"
+
+msgid "timers this week"
+msgstr "χρονοδιακόπτες αυτή την εβδομάδα"
+
+msgid "read with a timer"
+msgstr "διαβάστε με ένα χρονόμετρο"
+
+msgid "average sitting"
+msgstr "μέσος όρος συνεδρίασης"
+
+msgid "read until the end"
+msgstr "διαβάστε μέχρι το τέλος"
+
+msgid "TIMER SETTINGS"
+msgstr "ΡΥΘΜΊΣΕΙΣ ΧΡΟΝΟΔΙΑΚΌΠΤΗ"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr ""
+
+msgid "Usual length"
+msgstr "Συνηθισμένο μήκος"
+
+msgid "Picture when the time is up"
+msgstr "Φαντάσου όταν τελειώσει ο χρόνος"
+
+msgid "Message"
+msgstr "Μήνυμα"
+
+msgid "Time for a break!"
+msgstr "Ώρα για ένα διάλειμμα!"
+
+msgid "Finish the page first"
+msgstr "Τελειώστε πρώτα τη σελίδα"
+
+msgid "On"
+msgstr "Ενεργό"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "HISTORY"
+msgstr "ΙΣΤΟΡΊΑ"
+
+msgid "Clear"
+msgstr "Εκκαθάριση"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Όταν χρησιμοποιείτε το χρονόμετρο στο Άλσος (Χρονόμετρο στο κάτω μέρος του μενού ανάγνωσης), κάθε συνεδρία εμφανίζεται εδώ."
+
+msgid "A book"
+msgstr "Ένα βιβλίο"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr ""
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s σελίδα"
+msgstr[1] "%s σελίδες"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›   (σαρώστε)"
+
+msgid "Clear the timer history?"
+msgstr "Διαγραφή του ιστορικού χρονοδιακόπτη;"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Τα στατιστικά στοιχεία ανάγνωσης στην αρχική οθόνη παραμένουν ανέπαφα."
+
+msgid "%s minutes"
+msgstr "%s λεπτά"
+
+msgid "Picture"
+msgstr "Εικόνα"
+
+msgid "Message when the time is up"
+msgstr "Μήνυμα όταν τελειώσει ο χρόνος"

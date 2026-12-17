@@ -1,0 +1,84 @@
+# hangman: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "やさしい"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Hard"
+msgstr "むずかしい"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Your friend's word"
+msgstr "友達の言葉だ"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d勝%d敗%d連勝（ベスト%d）"
+
+msgid "%s wrong %s left"
+msgstr "%s 間違い %s 残り"
+
+msgid "Not in the word: %s"
+msgstr "言葉ではなく: %s"
+
+msgid "No wrong guesses yet"
+msgstr "まだ間違った推測はありません"
+
+msgid "You got it!"
+msgstr "やったぞ！"
+
+msgid "The word was:"
+msgstr "言葉は「私たちのために」だった:"
+
+msgid "Next word"
+msgstr "次の言葉"
+
+msgid "Hint"
+msgstr "ヒント"
+
+msgid "Options"
+msgstr "選択肢"
+
+msgid "No guess left to pay for a hint"
+msgstr "ヒントに支払うのはもう推測しかない"
+
+msgid "All categories"
+msgstr "すべてのカテゴリ"
+
+msgid "%s words"
+msgstr "%s 語"
+
+msgid "Hangman"
+msgstr "ハンガーマン"
+
+msgid "Category"
+msgstr "カテゴリ"
+
+msgid "Two players"
+msgstr ""
+
+msgid "Type a word for a friend to guess"
+msgstr "友達に言葉を当ててもらう"
+
+msgid "A word for your friend"
+msgstr "友達に言っておきたい事があるんだ"
+
+msgid "Letters and spaces"
+msgstr "文字とスペース"
+
+msgid "Play"
+msgstr "プレイして"
+
+msgid "At least two letters"
+msgstr ""
+
+msgid "Give up"
+msgstr "諦めろ"

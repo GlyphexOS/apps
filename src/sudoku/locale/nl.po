@@ -1,0 +1,101 @@
+# sudoku: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Makkelijk"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Hard"
+msgstr "Moeilijk"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s hint"
+msgstr[1] "%s hints"
+
+msgid "  ·  best %s"
+msgstr "  ·  beste %s"
+
+msgid "Solved!"
+msgstr "Opgelost!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " met %s hints"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Een nieuwe beste tijd."
+
+msgid "Look"
+msgstr "Kijk"
+
+msgid "New puzzle"
+msgstr "Nieuwe puzzel"
+
+msgid "Notes: on"
+msgstr "Opmerkingen: aan"
+
+msgid "Notes: off"
+msgstr "Opmerkingen: off"
+
+msgid "Erase"
+msgstr "Wissen"
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Hint"
+msgstr "Hint"
+
+msgid "More"
+msgstr "Meer"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Fouten: worden meteen getoond"
+
+msgid "Mistakes: hidden"
+msgstr "Fouten: verborgen"
+
+msgid "Tap to change"
+msgstr "Tik op om te wijzigen"
+
+msgid "Check the board"
+msgstr "Kijk op het bord"
+
+msgid "No mistakes so far"
+msgstr "Tot nu toe geen fouten"
+
+msgid "%s wrong"
+msgstr "%s fout"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s vierkant is"
+msgstr[1] "%s vierkanten zijn"
+
+msgid "Start this puzzle again"
+msgstr "Begin deze puzzel opnieuw"
+
+msgid "Best times"
+msgstr "Beste tijden"
+
+msgid "None yet"
+msgstr "Nog geen"

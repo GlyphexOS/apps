@@ -1,0 +1,433 @@
+# clock: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "रवि"
+
+msgid "Mon"
+msgstr "सोम"
+
+msgid "Tue"
+msgstr "मंगल"
+
+msgid "Wed"
+msgstr "बुध"
+
+msgid "Thu"
+msgstr "गुरु"
+
+msgid "Fri"
+msgstr "शुक्र"
+
+msgid "Sat"
+msgstr "शनि"
+
+msgid "Sunday"
+msgstr "रविवार"
+
+msgid "Monday"
+msgstr "सोमवार"
+
+msgid "Tuesday"
+msgstr "मंगलवार"
+
+msgid "Wednesday"
+msgstr "बुधवार"
+
+msgid "Thursday"
+msgstr "गुरुवार"
+
+msgid "Friday"
+msgstr "शुक्रवार"
+
+msgid "Saturday"
+msgstr "शनिवार"
+
+msgid "January"
+msgstr "जनवरी"
+
+msgid "February"
+msgstr "फ़रवरी"
+
+msgid "March"
+msgstr "मार्च"
+
+msgid "April"
+msgstr "अप्रैल"
+
+msgid "May"
+msgstr "मई"
+
+msgid "June"
+msgstr "जून"
+
+msgid "July"
+msgstr "जुलाई"
+
+msgid "August"
+msgstr "अगस्त"
+
+msgid "September"
+msgstr "सितंबर"
+
+msgid "October"
+msgstr "अक्टूबर"
+
+msgid "November"
+msgstr "नवंबर"
+
+msgid "December"
+msgstr "दिसंबर"
+
+msgid "Liberation Sans"
+msgstr "लिबरेशन सेन"
+
+msgid "Noto Sans"
+msgstr "नोटो सेन"
+
+msgid "less than a minute"
+msgstr "एक मिनट से कम"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s दिन"
+msgstr[1] "%s दिन"
+
+msgid "%s min"
+msgstr "%s मिनट"
+
+msgid "Once"
+msgstr "एक बार"
+
+msgid "Every day"
+msgstr "हर दिन"
+
+msgid "Weekdays"
+msgstr "सप्ताह के दिन"
+
+msgid "Weekends"
+msgstr "सप्ताहांत"
+
+msgid "Clock"
+msgstr "घड़ी"
+
+msgid "Alarms"
+msgstr "अलार्म"
+
+msgid "Timer"
+msgstr "टाइमर"
+
+msgid "Stopwatch"
+msgstr "स्टॉपवॉच"
+
+msgid "Reading"
+msgstr "पढ़ना"
+
+msgid "The clock is not set yet"
+msgstr "घड़ी अभी तक सेट नहीं है"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "यह अगली बार जब वाई-फाई कनेक्ट होता है तो सेट किया जाता है।"
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "कोई अलार्म सेट नहीं है"
+
+msgid "WORLD CLOCKS"
+msgstr "विश्व घड़ी"
+
+msgid "+ Add city"
+msgstr "+ शहर जोड़ें"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "अपने समय के साथ उनके समय को देखने के लिए शहरों को जोड़ें: दोस्त, परिवार, वे जगहें जहां आप यात्रा करते हैं।"
+
+msgid "Tomorrow"
+msgstr "कल"
+
+msgid "Yesterday"
+msgstr "कल"
+
+msgid "Today"
+msgstr "आज"
+
+msgid "same time"
+msgstr "एक ही समय पर"
+
+msgid "Add a city"
+msgstr "एक शहर जोड़ें"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "पांच शहरों तक: किसी एक को हटाने के लिए इसे दबाए रखें"
+
+msgid "World clock"
+msgstr "विश्व घड़ी"
+
+msgid "Move up"
+msgstr "ऊपर चलो"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "No alarm is on"
+msgstr "कोई अलार्म नहीं है"
+
+msgid "Next alarm in %s"
+msgstr "%s में अगला अलार्म"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "पाठक अपने अलार्म के लिए जागता है, यहां तक कि नींद से भी। सामने की रोशनी चमकती है।"
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "अभी तक कोई अलार्म नहीं है। अपने कोबो से जागने के लिए “नई अलार्म” पर टैप करें: यह चमकता है और जब तक आप इसे नष्ट या निलंबित नहीं करते तब तक अलार्म दिखाता है।"
+
+msgid "+ New alarm"
+msgstr "+ नया अलार्म"
+
+msgid "Alarm in %s"
+msgstr "%s में अलार्म"
+
+msgid "Alarm"
+msgstr "अलार्म"
+
+msgid "Could not set the alarm: %s"
+msgstr "अलार्म सेट नहीं कर सका: %s"
+
+msgid "Edit alarm"
+msgstr "अलार्म संपादित करें"
+
+msgid "New alarm"
+msgstr "नया अलार्म"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "−10 min"
+msgstr "−10 मिनट"
+
+msgid "+10 min"
+msgstr "+10 मिनट"
+
+msgid "REPEAT"
+msgstr "दोहराओ"
+
+msgid "Label"
+msgstr "लेबल"
+
+msgid "Snooze"
+msgstr "नींद"
+
+msgid "Flash the front light"
+msgstr "सामने की रोशनी चमकती है"
+
+msgid "Delete this alarm"
+msgstr "इस अलार्म को मिटाएँ"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Delete this alarm?"
+msgstr "इस अलार्म को मिटाएं?"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "%s is done"
+msgstr "%s पूरा हो गया है"
+
+msgid "%s timer"
+msgstr "%s टाइमर"
+
+msgid "Paused"
+msgstr "ठहरा हुआ"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "फिर से शुरू करो"
+
+msgid "Pause"
+msgstr "रोकें"
+
+msgid "+1 min"
+msgstr "+1 मिनट"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "−1 min"
+msgstr "-1 मिनट"
+
+msgid "QUICK"
+msgstr "जल्दी से"
+
+msgid "Name: %s"
+msgstr "नाम: %s"
+
+msgid "none (tap to name it)"
+msgstr "कोई नहीं (इसका नाम रखने के लिए टैप करें)"
+
+msgid "Start"
+msgstr "शुरू करें"
+
+msgid "Name this timer"
+msgstr "इस टाइमर का नाम दें"
+
+msgid "Tea, laundry, nap…"
+msgstr "चाय, कपड़े धोना, नींद…"
+
+msgid "Lap %s  %s"
+msgstr "राउंड %s  %s"
+
+msgid "Stop"
+msgstr "बंद करें"
+
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgid "Lap"
+msgstr "लैपटॉप"
+
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "राउंड यहाँ दिखाई देते हैं। जब आप ऐप बंद करते हैं या रीडर सो जाता है तो स्टॉपवॉच चलती रहती है।"
+
+msgid "LAP"
+msgstr "आई"
+
+msgid "LAP TIME"
+msgstr "राउंड टाइम"
+
+msgid "TOTAL"
+msgstr "कुल"
+
+msgid " fastest"
+msgstr " सबसे तेज़"
+
+msgid " slowest"
+msgstr " सबसे धीमी"
+
+msgid "Lap %s"
+msgstr "राउंड %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "लेक्टर्न ने इस सेटिंग को स्वीकार नहीं किया"
+
+msgid "time was up"
+msgstr "समय समाप्त हो गया था"
+
+msgid "the reader slept"
+msgstr "पाठक सो रहा था"
+
+msgid "book closed"
+msgstr "पुस्तक बंद"
+
+msgid "Sleepy cat"
+msgstr "नींद की बिल्ली"
+
+msgid "Moon and stars"
+msgstr "चंद्रमा और तारे"
+
+msgid "Cup of tea"
+msgstr "एक कप चाय"
+
+msgid "Bookworm"
+msgstr "बुकवॉर्म"
+
+msgid "Sunny day"
+msgstr "धूप का दिन है"
+
+msgid "Plain clock"
+msgstr "सादा घड़ी"
+
+msgid "Lectern's reading timer"
+msgstr "लेक्चरर का पढ़ने का टाइमर"
+
+msgid "timer this week"
+msgstr "इस सप्ताह टाइमर"
+
+msgid "timers this week"
+msgstr "इस सप्ताह के टाइमर"
+
+msgid "read with a timer"
+msgstr "एक टाइमर के साथ पढ़ें"
+
+msgid "average sitting"
+msgstr "औसत बैठना"
+
+msgid "read until the end"
+msgstr "अंत तक पढ़ें"
+
+msgid "TIMER SETTINGS"
+msgstr "टाइमर सेटिंग्स"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "एक बार जब लेक्टर्न (ग्लाइफिक्सओएस 0.9 या नवीनतम) स्थापित हो जाता है, तो लेक्टर्न की टाइमर सेटिंग्स यहां दिखाई देती हैं।"
+
+msgid "Usual length"
+msgstr "सामान्य लंबाई"
+
+msgid "Picture when the time is up"
+msgstr "समय खत्म होने पर चित्र बनाओ"
+
+msgid "Message"
+msgstr "संदेश"
+
+msgid "Time for a break!"
+msgstr "ब्रेक लेने का समय है!"
+
+msgid "Finish the page first"
+msgstr "पहले पृष्ठ को पूरा करें"
+
+msgid "On"
+msgstr "चालू"
+
+msgid "Off"
+msgstr "बंद"
+
+msgid "HISTORY"
+msgstr "इतिहास"
+
+msgid "Clear"
+msgstr "साफ़ करें"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "जब आप लेक्चरर में टाइमर का उपयोग करते हैं (पढ़ने के मेन्यू के नीचे टाइमर), तो हर बैठक यहाँ सूचीबद्ध है।"
+
+msgid "A book"
+msgstr "एक किताब"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d मिनट योजनाबद्ध · पढ़ा %d मिनट%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s पृष्ठ"
+msgstr[1] "%sपृष्ठ"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›   (स्वीप)"
+
+msgid "Clear the timer history?"
+msgstr "टाइमर इतिहास साफ करें?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "होम स्क्रीन में आपके पढ़ने के आंकड़ों को छूया नहीं जाता है।"
+
+msgid "%s minutes"
+msgstr "%s मिनट"
+
+msgid "Picture"
+msgstr "चित्र"
+
+msgid "Message when the time is up"
+msgstr "समय समाप्त होने पर संदेश"

@@ -1,0 +1,560 @@
+# anilist: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList vous demande d'attendre une minute."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "La connexion a expiré. Connectez-vous à nouveau dans Paramètres."
+
+msgid "no such user"
+msgstr "aucun utilisateur n'est identifié"
+
+msgid "Reading"
+msgstr "Lecture"
+
+msgid "Plan to read"
+msgstr "Planifiez de lire"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "Paused"
+msgstr "En pause"
+
+msgid "Dropped"
+msgstr "Lancé"
+
+msgid "Rereading"
+msgstr "En relisant"
+
+msgid "Not signed in"
+msgstr "Vous n'êtes pas connecté"
+
+msgid "no connection"
+msgstr "pas de connexion"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d changement envoyé"
+msgstr[1] "%d modifications envoyées"
+
+msgid "chapter %d"
+msgstr "chapitre %d"
+
+msgid "volume %d"
+msgstr "volume %d"
+
+msgid "%s is %s"
+msgstr "%s est %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s n'a pas été trouvé sur AniList: choisissez-le sous Votre série"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Aventure"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drame"
+
+msgid "Fantasy"
+msgstr "Fantaisie"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Mystère"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Synchronisation…"
+
+msgid "Everything is up to date"
+msgstr "Tout est à jour"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Roman"
+
+msgid "One-shot"
+msgstr "Un seul coup"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Chargement…"
+
+msgid "Not loaded: %s"
+msgstr "Non chargé: %s"
+
+msgid "Nothing found"
+msgstr "Aucun résultat"
+
+msgid "Sign in first"
+msgstr "Connectez-vous d'abord"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Pour modifier vos listes, vous devez vous connecter à votre compte : Paramètres > Compte."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Saving…"
+msgstr "Sauvegarde…"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Not saved: %s"
+msgstr "Non enregistré: %s"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "A number, please"
+msgstr "Un numéro, s'il vous plaît"
+
+msgid "Status"
+msgstr "État"
+
+msgid "not in your lists"
+msgstr "pas dans vos listes"
+
+msgid "Chapters read"
+msgstr "Chapitres lus"
+
+msgid "Volumes read"
+msgstr "Les volumes sont lus"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "No score"
+msgstr "Pas de score"
+
+msgid "Times reread"
+msgstr "Le Times relire"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "Only you see it on AniList"
+msgstr "Vous seul pouvez le voir sur AniList"
+
+msgid "Remove from my lists"
+msgstr "Retirer de mes listes"
+
+msgid "Remove %s?"
+msgstr "Supprimer %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "La progression, le score et les notes sur AniList sont supprimés."
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Removed"
+msgstr "Supprimé"
+
+msgid "Adaptation"
+msgstr "Adaptation"
+
+msgid "Prequel"
+msgstr "Préquel"
+
+msgid "Sequel"
+msgstr "Succès"
+
+msgid "Side story"
+msgstr "Histoire secondaire"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternative"
+
+msgid "Main story"
+msgstr "Histoire principale"
+
+msgid "Same characters"
+msgstr "Mêmes personnages"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Related"
+msgstr "Liés"
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid "Compilation"
+msgstr "Compilation"
+
+msgid "Contains"
+msgstr "Contient"
+
+msgid "Finished"
+msgstr "Terminé"
+
+msgid "Still coming out"
+msgstr "Encore en cours"
+
+msgid "Not out yet"
+msgstr "Pas encore sorti"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "On hiatus"
+msgstr "Il y a une pause"
+
+msgid "Length"
+msgstr "Longueur"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d volume"
+msgstr[1] "%d volumes"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d chapitre"
+msgstr[1] "%d chapitres"
+
+msgid "By"
+msgstr "Par"
+
+msgid "Genres"
+msgstr "Genres"
+
+msgid "You"
+msgstr "Vous"
+
+msgid "Change"
+msgstr "Modifier"
+
+msgid "Add to a list"
+msgstr "Ajouter à une liste"
+
+msgid "Read ch. %d"
+msgstr "Lire le ch. %d"
+
+msgid "Download"
+msgstr "Télécharger"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Installez Manga Downloads depuis l'App Store pour charger les chapitres sur le lecteur."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Les lecteurs aiment aussi"
+
+msgid "Find it on AniList"
+msgstr "Retrouvez-le sur AniList"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Searching…"
+msgstr "Recherche…"
+
+msgid "read to chapter %d"
+msgstr "lire au chapitre %d"
+
+msgid "read to volume %d"
+msgstr "lire sur le volume %d"
+
+msgid "started"
+msgstr "commencé"
+
+msgid "not read yet"
+msgstr "pas encore lu"
+
+msgid "not found on AniList, tap to choose"
+msgstr "si vous ne trouvez pas l'animation sur AniList, appuyez pour choisir"
+
+msgid "not synced"
+msgstr "not synced"
+
+msgid "matched at the next sync"
+msgstr "correspondance lors de la prochaine synchronisation"
+
+msgid "Show on AniList"
+msgstr "Afficher sur AniList"
+
+msgid "Choose another…"
+msgstr "Choisissez un autre…"
+
+msgid "Choose the manga…"
+msgstr "Choisissez le manga…"
+
+msgid "Sync this series"
+msgstr "Synchroniser cette série"
+
+msgid "Never sync this series"
+msgstr "Ne jamais synchroniser cette série"
+
+msgid "Your series"
+msgstr "Vos séries"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Les bandes dessinées de votre bibliothèque et ce qu'elles sont sur AniList"
+
+msgid "No comic series in the library yet."
+msgstr "Aucune série de bande dessinée dans la bibliothèque pour le moment."
+
+msgid "Sync"
+msgstr "Sync"
+
+msgid "Signing in…"
+msgstr "En cours de connexion…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList répondu: %s\n"
+"\n"
+"Copiez le jeton entier."
+
+msgid "Signed in as %s"
+msgstr "Connecté en tant que %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "La connexion à AniList se fait sur un téléphone ou un ordinateur."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  Une fois: ouvrez anilist.co/settings/developer et créez un nouveau client. Tout nom; comme adresse de redirection écrivez https://anilist.co/api/v2/oauth/pin. Il affiche un ID, un petit numéro: tapez-le ci-dessous."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Le jeton est conservé sur ce lecteur uniquement et est valable pendant un an."
+
+msgid "Account"
+msgstr "Compte"
+
+msgid "Looking at the public lists of %s"
+msgstr "Recherche dans les listes publiques de %s"
+
+msgid "Type the client ID"
+msgstr "Tapez l'ID du client"
+
+msgid "Client ID"
+msgstr "ID client"
+
+msgid "Paste the token"
+msgstr "Collez le jeton"
+
+msgid "Which one is the token?"
+msgstr "Quel est le jeton?"
+
+msgid "Token from a file"
+msgstr "Jeton à partir d'un fichier"
+
+msgid "The file with the token"
+msgstr "Le fichier avec le jeton"
+
+msgid "Only a user name"
+msgstr "Un seul nom d'utilisateur"
+
+msgid "AniList user name"
+msgstr "Nom d'utilisateur AniList"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Not found: %s"
+msgstr "Introuvable: %s"
+
+msgid "Sign out"
+msgstr "Se déconnecter"
+
+msgid "Sign out?"
+msgstr "Vous déconnecter?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Le jeton et les listes sont supprimés du lecteur."
+
+msgid "As in my AniList settings"
+msgstr "Comme dans mes paramètres AniList"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Native"
+
+msgid "not signed in"
+msgstr "vous n'êtes pas connecté"
+
+msgid "Sync in the background"
+msgstr "Synchronisation en arrière-plan"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr ""
+
+msgid "How often"
+msgstr "Fréquence"
+
+msgid "every %s"
+msgstr "tous les %s"
+
+msgid "Match new series by themselves"
+msgstr "Correspondre à de nouvelles séries par eux-mêmes"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Seulement lorsque le nom correspond; sinon, choisissez sous Votre série"
+
+msgid "Add new entries as private"
+msgstr "Ajouter de nouvelles entrées en privé"
+
+msgid "Titles"
+msgstr "Titres"
+
+msgid "Show adult manga"
+msgstr "Afficher manga pour adultes"
+
+msgid "What was synced"
+msgstr "Ce qui a été synchronisé"
+
+msgid "Nothing yet."
+msgstr "Rien pour le moment."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Trending now"
+msgstr "Trending now"
+
+msgid "Most popular"
+msgstr "Les plus populaires"
+
+msgid "Top rated"
+msgstr "Top rated"
+
+msgid "New this year"
+msgstr "Nouveau cette année"
+
+msgid "Finished series"
+msgstr "Série terminée"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Corée)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Chine)"
+
+msgid "Light novels"
+msgstr "Light novels"
+
+msgid "By genre…"
+msgstr "Par genre…"
+
+msgid "Discover"
+msgstr "Découvrir"
+
+msgid "Search manga"
+msgstr "Recherche manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d manga"
+msgstr[1] "%d mangas"
+
+msgid "Mean score %s"
+msgstr "Note moyenne %s"
+
+msgid "Years"
+msgstr "Années"
+
+msgid "%s on AniList"
+msgstr "%s sur AniList"
+
+msgid "Loaded"
+msgstr "Chargement"
+
+msgid "This list is empty."
+msgstr "Cette liste est vide."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Se connecter ou afficher les listes publiques d'un nom d'utilisateur : Paramètres > Compte. Découvrez et recherchez des œuvres sans compte."
+
+msgid "Statistics"
+msgstr "Statistiques"
+
+msgid "synced %s"
+msgstr "%s synchronisé"
+
+msgid "only looking"
+msgstr "seulement regarder"

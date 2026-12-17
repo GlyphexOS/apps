@@ -1,0 +1,273 @@
+# files: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "เลือกแฟ้ม"
+
+msgid "could not delete %s"
+msgstr "ไม่สามารถลบ %s ได้ ลบไม่ได้"
+
+msgid "missing: %s"
+msgstr "หายไป: %s"
+
+msgid "folders nested too deeply"
+msgstr "โฟลเดอร์ที่ฝังอยู่ลึกเกินไป"
+
+msgid "cannot copy a folder into itself"
+msgstr "โฟลเดอร์ไม่สามารถคัดลอกเข้าไปในตัวมันเองได้"
+
+msgid "Cannot open %s: %s"
+msgstr "ไม่สามารถเปิด %s ได้: %s"
+
+msgid "Home"
+msgstr "หน้าแรก"
+
+msgid "SD card"
+msgstr "ใบรับรองสัญชาติ"
+
+msgid "Attach %s"
+msgstr "ติดไว้กับ %s"
+
+msgid "Attach"
+msgstr "ติดตั้ง"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "%s selected"
+msgstr "%s ถูกเลือกแล้ว เลือกได้แล้ว"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s คัดลอก: เปิดโฟลเดอร์และกดปักหมุด ปักหมุด"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s ที่จะย้าย: เปิดโฟลเดอร์และกดปักหมุด ปักหมุด"
+
+msgid "Delete %s item%s?"
+msgstr "ลบ %s รายการ%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "พวกเขาจะถูกลบออกจากแคดดิ้สบ์ SD และจะไม่สามารถเข้าถึงได้อีกต่อไป นี่เป็นสิ่งที่ไม่สามารถทำซ้ำได้ มันเป็นเรื่องที่ต้องทำ"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Deleted"
+msgstr "ลบแล้ว"
+
+msgid "%s could not be deleted"
+msgstr "ไม่สามารถลบ %s ได้ ทำให้ไม่สามารถเข้าถึงไฟล์ได้"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "Paste %s"
+msgstr "ติด %s"
+
+msgid "Copying %s: %d%%"
+msgstr "กำลังคัดลอก %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "หยุด: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "ย้ายแล้ว "
+
+msgid "Copied "
+msgstr "คัดลอกแล้ว "
+
+msgid "New folder"
+msgstr "โฟลเดอร์ใหม่"
+
+msgid "Folder name"
+msgstr "ชื่อโฟลเดอร์"
+
+msgid "Create"
+msgstr "สร้าง สร้างขึ้นมา"
+
+msgid "“%s” already exists"
+msgstr "มี “%s” อยู่แล้ว มีชื่อใหม่ให้แทน"
+
+msgid "Could not create the folder"
+msgstr "ไม่สามารถสร้างโฟลเดอร์ได้"
+
+msgid "Sort by…"
+msgstr "เรียงลำดับตาม…"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Newest first"
+msgstr "ใหม่ก่อน ใหม่สุดก่อน"
+
+msgid "Largest first"
+msgstr "ใหญ่ที่สุดก่อน ใหญ่สุดก่อน"
+
+msgid "Sort by"
+msgstr "เรียงลำดับตาม"
+
+msgid "Date (newest first)"
+msgstr "วันที่ (ใหม่สุดก่อน)"
+
+msgid "Size (largest first)"
+msgstr "ขนาด (ใหญ่ที่สุดก่อน)"
+
+msgid "Type"
+msgstr "ประเภท"
+
+msgid "Hide hidden files"
+msgstr "ซ่อนแฟ้มที่ซ่อนไว้ และซ่อนไฟล์ที่ซ่อนอยู่"
+
+msgid "Show hidden files"
+msgstr "แสดงแฟ้มที่ซ่อนไว้"
+
+msgid "Storage"
+msgstr "พื้นที่เก็บข้อมูล"
+
+msgid "%s free of %s"
+msgstr "%s ว่างจาก %s"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ ยังไม่รู้จัก"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Clear the clipboard"
+msgstr "คลิบบอร์ดว่างเปล่า คลิปบอร์ดว่างเปล่า"
+
+msgid "Not found: %s"
+msgstr "ไม่พบ: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "ไม่มีแอพพลิเคชั่นที่ติดตั้งไว้เปิดแฟ้มประเภทนี้"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "แอปอ่านหนังสือ"
+
+msgid "App"
+msgstr ""
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "เปิด “%s” ด้วย"
+
+msgid "Forget choice"
+msgstr "ลืมตัวเลือกซะ อย่าคิดถึงตัวเลือก"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "ไม่มีแอปพลิเคชันที่จะเปิดแฟ้มประเภทนี้ได้."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "ไม่สามารถเปิด “%s” ได้"
+
+msgid "Open with…"
+msgstr "เปิดด้วย…"
+
+msgid "Where: %s"
+msgstr "สถานที่: %s"
+
+msgid "Size: %s%s"
+msgstr "ขนาด: %s%s"
+
+msgid " in %d file%s"
+msgstr " ใน %d แฟ้ม%s"
+
+msgid "Changed: %s"
+msgstr "เปลี่ยนแปลง: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (เปิดด้วย %s เสมอ)"
+
+msgid "Opens with: %s"
+msgstr "เปิดด้วย: %s"
+
+msgid "Rename"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Could not rename: %s"
+msgstr "ไม่สามารถเปลี่ยนชื่อได้: %s"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "ถูกคัดลอก: เปิดโฟลเดอร์และกดปักหมุด"
+
+msgid "Move"
+msgstr "ย้าย"
+
+msgid "Open the new folder and tap Paste"
+msgstr "เปิดโฟลเดอร์ใหม่และกดปักหมุด วางลงในที่ว่าง"
+
+msgid "Delete “%s”?"
+msgstr "ลบ “%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "โฟลเดอร์และทุกอย่างในนั้นจะถูกลบออกจากแคชเอสดี ดังนั้น การ์ดเอสดีจึงไม่สามารถใช้ได้อีกต่อไป"
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "แฟ้มจะถูกลบออกจากแผ่น SD Card ของคุณ แผ่น SD Card จะถูกลบออกจากเครื่อง นี่เป็นสิ่งที่ไม่สามารถทำซ้ำได้ มันเป็นเรื่องที่ต้องทำ"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Books"
+msgstr "หนังสือ"
+
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+msgid "Notes"
+msgstr "บันทึกย่อ"
+
+msgid "Sketches"
+msgstr "ภาพวาด รูปร่าง ภาพสคริปต์"
+
+msgid "Apps"
+msgstr "แอป"
+
+msgid "Fonts"
+msgstr "แบบอักษร ตัวอักษร"
+
+msgid "SD card (everything)"
+msgstr "SD Card (ทุกอย่าง)"
+
+msgid "Places"
+msgstr "สถานที่ สถานที่ต่างๆ"
+
+msgid "Files"
+msgstr "ไฟล์"
+
+msgid "No matching files here."
+msgstr "ไม่มีแฟ้มที่ตรงกับตัวเลือกที่นี่."
+
+msgid "This folder is empty."
+msgstr "โฟลเดอร์นี้ว่างเปล่า ไม่มีอะไรอยู่ในนั้น"

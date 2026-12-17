@@ -1,0 +1,366 @@
+# downloads: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "剩下 %s 秒"
+
+msgid "%s min left"
+msgstr "剩下 %s 分钟"
+
+msgid "%d h %02d left"
+msgstr "%d小时%02d分钟左右"
+
+msgid "%s days left"
+msgstr "剩下 %s 天"
+
+msgid "in your library"
+msgstr "在您的图书馆"
+
+msgid "in %s"
+msgstr "在 %s 中"
+
+msgid "Downloads"
+msgstr "下载"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "完成  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "失败: %s"
+
+msgid "Paused%s"
+msgstr "暂停%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr ""
+
+msgid "Waiting: %s"
+msgstr "等待: %s"
+
+msgid "Waiting to start"
+msgstr "等待启动"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "Getting the file list from peers…%s"
+msgstr ""
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s 对等人"
+
+msgid "Checking the data on the card…"
+msgstr "正在检查卡上的数据…"
+
+msgid "%s of %s"
+msgstr "%2$s 中的 %1$s"
+
+msgid "%s peers%s"
+msgstr "%s 对等人%s"
+
+msgid " (%s seeds)"
+msgstr " (%s 种子 )"
+
+msgid "That did not work"
+msgstr "结果没用"
+
+msgid "Torrent added"
+msgstr "添加了Torrent"
+
+msgid "Magnet link added: finding peers"
+msgstr "磁铁链接添加:找到同行"
+
+msgid "Download added"
+msgstr "下载已添加"
+
+msgid "Try again"
+msgstr "重试"
+
+msgid "Resume"
+msgstr "简历"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Show in Files"
+msgstr "在文件中显示"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Remove from the list"
+msgstr "从列表中删除"
+
+msgid "Remove and delete the files"
+msgstr "移除并删除文件"
+
+msgid "Delete the files?"
+msgstr "删除文件？"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"下载的数据将从卡中删除。"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Nothing downloading"
+msgstr "无需下载"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  列表中没有 %s"
+
+msgid "%s active"
+msgstr "%s 处于活动状态"
+
+msgid "Nothing active"
+msgstr "没有活动的内容"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Active"
+msgstr "活跃"
+
+msgid "Finished"
+msgstr "已读完"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"点击 + 可从链接、磁力链接或.torrent文件下载文件。\n"
+"\n"
+"当您离开应用程序时,下载将继续进行;完成下载后,您会收到通知。 书籍直接进入您的图书馆。\n"
+"\n"
+"种子在这里只下载:没有上传或共享回来。"
+
+msgid "The copied link"
+msgstr "复制的链接"
+
+msgid "A link or magnet link…"
+msgstr "链接或磁铁链接…"
+
+msgid "Download a link"
+msgstr "下载链接"
+
+msgid "Download"
+msgstr "下载"
+
+msgid "A .torrent file…"
+msgstr "一个"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "从您的下载或卡上的任何地方"
+
+msgid "Choose a torrent"
+msgstr "选择种子"
+
+msgid "Add a download"
+msgstr "添加下载"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "not known yet"
+msgstr "尚不清楚"
+
+msgid "Downloaded"
+msgstr "已下载"
+
+msgid "Saved to"
+msgstr "保存到"
+
+msgid "From"
+msgstr "来自"
+
+msgid "Pieces"
+msgstr "件数"
+
+msgid "%d of %d  (%s each)"
+msgstr "%2$d 个中有 %1$d 个 (每个 %3$s )"
+
+msgid "Peers"
+msgstr "同行"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d 已连接  ·  %d 已知  ·  DHT %d 节点"
+
+msgid "Private"
+msgstr "私人"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "仅限跟踪器(不允许DHT或点对点交换 )"
+
+msgid "Hash"
+msgstr "哈希"
+
+msgid "Files"
+msgstr "文件"
+
+msgid "Trackers"
+msgstr "跟踪器"
+
+msgid "The file list comes from the peers first…"
+msgstr "文件列表首先来自同行…"
+
+msgid "  (seed)"
+msgstr "  (种子 )"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  拥有 %d %%  ·  %s 收到了%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  等待它的轮到"
+
+msgid "No peer connected right now"
+msgstr "目前没有对等机连接"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d个种子，%d个对手"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  %s 再次发生"
+
+msgid "%s min"
+msgstr "%s 分钟"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "没有跟踪器:对等来自DHT和其他对等"
+
+msgid "No limit"
+msgstr "无限制"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "保存下载到"
+
+msgid "Books/Downloads (the library)"
+msgstr "图书/下载(图书馆 )"
+
+msgid "Home"
+msgstr "主页"
+
+msgid "Documents"
+msgstr "文档"
+
+msgid "Put books in the library"
+msgstr "把书放在图书馆里"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB、PDF、MOBI、漫画"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "When a download is done or fails"
+msgstr "下载完成或失败时"
+
+msgid "Stay awake while downloading"
+msgstr "下载时请保持清醒"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "神户不会睡觉(Wi-Fi在它睡觉时停止 )"
+
+msgid "Files at the same time"
+msgstr "同时同步多个文件"
+
+msgid "Torrent connections"
+msgstr "种子连接"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "更多可以更快;Wi-Fi有大约12个房间"
+
+msgid "%s peers"
+msgstr "%s 对等人"
+
+msgid "Speed limit"
+msgstr "限速"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "二氢羟戊甲酸酯"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "找到没有跟踪器的对等机(许多磁力链接需要这种功能)"
+
+msgid "Peer exchange"
+msgstr "同行交流"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "从已连接的对等机器人中了解更多对等机器人的信息"
+
+msgid "Clear finished downloads"
+msgstr "清除已完成的下载"
+
+msgid "From the list (the files stay)"
+msgstr "从列表中(文件保留 )"
+
+msgid "%s removed from the list"
+msgstr "%s 已从列表中删除"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "仅限下载:种子永远不会上传或播种"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"一个GlyphexOS的下载管理器和BitTorrent客户端。\n"
+"\n"
+"链接:http和https,可恢复。 种子: .torrent文件和磁铁链接,HTTP和UDP跟踪器,DHT(只读)和对等交换。 每一块都与其哈希值进行核对。\n"
+"\n"
+"种子在这里只下载:没有提供给其他对等,当一个种子是完成其连接关闭。\n"
+"\n"
+"只下载你被允许的内容。"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Settings"
+msgstr "设置"

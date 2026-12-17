@@ -1,0 +1,186 @@
+# texteditor: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "نتوانست ذخیره شود: %s"
+
+msgid "Saved"
+msgstr "ذخیره شد"
+
+msgid "New text"
+msgstr "متن جدید"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · فایل باینری (فقط برای مشاهده)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "برای ویرایش یک خط به آن ضربه بزنید  ·  برای چرخاندن صفحات، به سمت چپ یا راست حرکت کنید"
+
+msgid "End of the file"
+msgstr "پایان پرونده"
+
+msgid "Line %s"
+msgstr "خط %s"
+
+msgid "Edit from here"
+msgstr "ویرایش از اینجا"
+
+msgid "Insert a line above"
+msgstr "یک خط در بالا درج کنید"
+
+msgid "Insert a line below"
+msgstr "یک خط در زیر وارد کنید"
+
+msgid "Duplicate line"
+msgstr "خط تکراری"
+
+msgid "Delete line"
+msgstr "حذف خط"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "این یک فایل باینری است: ویرایش آن باعث آسیب دیدن آن خواهد شد"
+
+msgid "Lines %d–%d"
+msgstr ""
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "فایل بزرگ است: آن را قسمت به قسمت ویرایش کنید (خطی را فشار دهید)"
+
+msgid "Continued from the top"
+msgstr "از بالا ادامه می دهیم"
+
+msgid "“%s” not found"
+msgstr "“%s” پیدا نشد"
+
+msgid "Find"
+msgstr "یافتن"
+
+msgid "Save as"
+msgstr "ذخیره به عنوان"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Replace %s?"
+msgstr "جایگزین %s شوید؟"
+
+msgid "A file with that name exists there."
+msgstr "یک پرونده با این نام در آنجا وجود دارد."
+
+msgid "Replace"
+msgstr "جایگزین کن"
+
+msgid "Save changes to %s?"
+msgstr "ذخیره تغییرات در %s؟"
+
+msgid "Your changes are lost otherwise."
+msgstr "در غیر این صورت تغییرات شما از بین خواهد رفت."
+
+msgid "Don't save"
+msgstr "پس انداز نکنید"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Save as…"
+msgstr "ذخیره به نام…"
+
+msgid "Edit the whole file"
+msgstr "ویرایش کل فایل"
+
+msgid "Go to line…"
+msgstr "بروید به خط…"
+
+msgid "Go to line (1–%s)"
+msgstr "بروید به خط (%s-1)"
+
+msgid "Go"
+msgstr "برو"
+
+msgid "Find next"
+msgstr "پیدا کردن بعدی"
+
+msgid "Don't wrap long lines"
+msgstr "خط‌های طولانی را نپوشانید"
+
+msgid "Wrap long lines"
+msgstr "خطوط بلند را بپیچید"
+
+msgid "Proportional font"
+msgstr "قلم متناسب"
+
+msgid "Monospace font"
+msgstr "قلم مونواسپاس"
+
+msgid "Text size…"
+msgstr "اندازه متن…"
+
+msgid "Text size"
+msgstr "اندازهٔ متن"
+
+msgid "Small"
+msgstr "کوچک"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Normal"
+msgstr "معمولی"
+
+msgid "Large"
+msgstr "بزرگ"
+
+msgid "Extra large"
+msgstr "خیلی بزرگ"
+
+msgid "Hide line numbers"
+msgstr "مخفی کردن شماره های خط"
+
+msgid "Show line numbers"
+msgstr "نمایش شماره های خط"
+
+msgid "Use Unix line endings (LF)"
+msgstr "از پایانه‌های خط یونیکس (LF) استفاده کنید"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "از پایانه‌های خط ویندوز (CRLF) استفاده کنید"
+
+msgid "Format JSON"
+msgstr "قالب JSON"
+
+msgid "Reload from the card"
+msgstr "کارت را دوباره پر کنيد"
+
+msgid "Text Editor"
+msgstr "ویرایشگر متن"
+
+msgid "Edit page"
+msgstr "ویرایش صفحه"
+
+msgid "Cannot open %s: %s"
+msgstr "نمی‌توان %s را باز کرد: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "این به نظر یک پرونده باینری می‌آید: نمایش داده شده فقط خواندنی است"
+
+msgid "Start an empty file"
+msgstr "یک پرونده خالی را شروع کنید"
+
+msgid "Open a file…"
+msgstr "باز کردن یک فایل…"
+
+msgid "Choose with the file manager"
+msgstr "با مدیر فایل انتخاب کنید"
+
+msgid "Open a text file"
+msgstr "باز کردن یک پرونده متنی"

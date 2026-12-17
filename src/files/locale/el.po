@@ -1,0 +1,273 @@
+# files: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Choose a file"
+msgstr "Επιλέξτε ένα αρχείο"
+
+msgid "could not delete %s"
+msgstr "δεν ήταν δυνατή η διαγραφή του %s"
+
+msgid "missing: %s"
+msgstr "λείπει: %s"
+
+msgid "folders nested too deeply"
+msgstr "φακέλους ένθετα πολύ βαθιά"
+
+msgid "cannot copy a folder into itself"
+msgstr "δεν είναι δυνατή η αντιγραφή ενός φακέλου στον εαυτό του"
+
+msgid "Cannot open %s: %s"
+msgstr "Αδυναμία ανοίγματος %s: %s"
+
+msgid "Home"
+msgstr "Αρχική"
+
+msgid "SD card"
+msgstr ""
+
+msgid "Attach %s"
+msgstr "Επισυνάψτε το %s"
+
+msgid "Attach"
+msgstr "Συνδέστε"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "%s selected"
+msgstr "Επιλέχθηκε το %s"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "Αντιγραφή του %s: ανοίξτε ένα φάκελο και πατήστε Επικόλληση"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s για μετακίνηση: ανοίξτε ένα φάκελο και πατήστε Επικόλληση"
+
+msgid "Delete %s item%s?"
+msgstr ""
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr ""
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Deleted"
+msgstr "Διαγράφηκε"
+
+msgid "%s could not be deleted"
+msgstr "Δεν ήταν δυνατή η διαγραφή του αρχείου %s"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Paste %s"
+msgstr "Επικόλληση %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Αντιγραφή %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Σταματημένο: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Μετακινηθήκαμε "
+
+msgid "Copied "
+msgstr "Αντιγράφηκε "
+
+msgid "New folder"
+msgstr "Νέος φάκελος"
+
+msgid "Folder name"
+msgstr "Όνομα φακέλου"
+
+msgid "Create"
+msgstr "Δημιουργία"
+
+msgid "“%s” already exists"
+msgstr "Το “%s” υπάρχει ήδη"
+
+msgid "Could not create the folder"
+msgstr "Δεν ήταν δυνατή η δημιουργία του φακέλου"
+
+msgid "Sort by…"
+msgstr "Ταξινόμηση κατά…"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Newest first"
+msgstr "Τα νεότερα πρώτα"
+
+msgid "Largest first"
+msgstr "Το μεγαλύτερο πρώτο"
+
+msgid "Sort by"
+msgstr "Ταξινόμηση κατά"
+
+msgid "Date (newest first)"
+msgstr "Ημερομηνία (πιο πρόσφατη πρώτα)"
+
+msgid "Size (largest first)"
+msgstr "Μέγεθος (μεγαλύτερο πρώτα)"
+
+msgid "Type"
+msgstr "Τύπος"
+
+msgid "Hide hidden files"
+msgstr "Απόκρυψη κρυφών αρχείων"
+
+msgid "Show hidden files"
+msgstr "Εμφάνιση κρυφών αρχείων"
+
+msgid "Storage"
+msgstr "Αποθηκευτικός χώρος"
+
+msgid "%s free of %s"
+msgstr "%s ελεύθερος από %s"
+
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Clear the clipboard"
+msgstr "Καθαρίστε το πρόχειρο"
+
+msgid "Not found: %s"
+msgstr "Δεν βρέθηκε: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Δεν υπάρχει εγκατεστημένη εφαρμογή που να ανοίγει αυτό το είδος αρχείου"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Εφαρμογή ανάγνωσης"
+
+msgid "App"
+msgstr "Παράρτημα"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr ""
+
+msgid "Forget choice"
+msgstr "Ξεχάστε τις επιλογές"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Καμία εφαρμογή δεν ανοίγει αυτό το είδος αρχείου."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Αδυναμία ανοίγματος του “%s”"
+
+msgid "Open with…"
+msgstr "Άνοιγμα με…"
+
+msgid "Where: %s"
+msgstr "Πού: %s"
+
+msgid "Size: %s%s"
+msgstr "Μέγεθος: %s%s"
+
+msgid " in %d file%s"
+msgstr ""
+
+msgid "Changed: %s"
+msgstr "Αλλαγή: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (ανοίγει πάντα με %s)"
+
+msgid "Opens with: %s"
+msgstr "Ανοίγει με: %s"
+
+msgid "Rename"
+msgstr "Μετονομασία"
+
+msgid "Could not rename: %s"
+msgstr "Αδυναμία μετονομασίας: %s"
+
+msgid "Open"
+msgstr "Άνοιγμα"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Αντιγραφή: ανοίξτε ένα φάκελο και πατήστε Επικόλληση"
+
+msgid "Move"
+msgstr "Μετακίνηση"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Ανοίξτε το νέο φάκελο και πατήστε Επικόλληση"
+
+msgid "Delete “%s”?"
+msgstr "Διαγραφή “%s”;"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr ""
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr ""
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "Books"
+msgstr "Βιβλία"
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgid "Notes"
+msgstr "Σημειώσεις"
+
+msgid "Sketches"
+msgstr "Σκίτσα"
+
+msgid "Apps"
+msgstr "Εφαρμογές"
+
+msgid "Fonts"
+msgstr "Γραμματοσειρές"
+
+msgid "SD card (everything)"
+msgstr "Κάρτα (όλα)"
+
+msgid "Places"
+msgstr "Μέρη"
+
+msgid "Files"
+msgstr "Αρχεία"
+
+msgid "No matching files here."
+msgstr "Δεν υπάρχουν αρχεία που να ταιριάζουν εδώ."
+
+msgid "This folder is empty."
+msgstr "Αυτός ο φάκελος είναι κενός."

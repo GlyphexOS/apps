@@ -1,0 +1,101 @@
+# sudoku: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "Expert"
+msgstr "Uzman"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s ipucu"
+msgstr[1] "%s ipucu"
+
+msgid "  ·  best %s"
+msgstr "  ·  en iyi %s"
+
+msgid "Solved!"
+msgstr "Çözümlendi!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " %s ipucu ile"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Yeni bir en iyi zaman."
+
+msgid "Look"
+msgstr "Bak"
+
+msgid "New puzzle"
+msgstr "Yeni puzzle"
+
+msgid "Notes: on"
+msgstr "Notlar: on"
+
+msgid "Notes: off"
+msgstr "Notlar: off"
+
+msgid "Erase"
+msgstr "Sil"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Hint"
+msgstr "İpucu"
+
+msgid "More"
+msgstr "Daha fazla"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Hatalar: bir anda gösterilir"
+
+msgid "Mistakes: hidden"
+msgstr "Hatalar: gizli"
+
+msgid "Tap to change"
+msgstr "Değiştirmek için dokun"
+
+msgid "Check the board"
+msgstr "Tahtaya bak"
+
+msgid "No mistakes so far"
+msgstr "Bugüne kadar hata yok"
+
+msgid "%s wrong"
+msgstr "%s yanlış"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s karedir"
+msgstr[1] "%s kare var"
+
+msgid "Start this puzzle again"
+msgstr "Bu puzzleyi tekrar başlat"
+
+msgid "Best times"
+msgstr "En iyi zamanlar"
+
+msgid "None yet"
+msgstr "Henüz yok"

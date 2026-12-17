@@ -1,0 +1,586 @@
+# browser: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "لا شيء هنا بعد."
+
+msgid "New tab"
+msgstr "علامة تبويب جديدة"
+
+msgid "Tabs (%s)"
+msgstr "علامات التبويب (%s)"
+
+msgid "Bookmarks"
+msgstr "الإشارات المرجعية"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Copy page address"
+msgstr "نسخ عنوان الصفحة"
+
+msgid "Address copied"
+msgstr "تم نسخ العنوان"
+
+msgid "Remove bookmark"
+msgstr "أزل علامة التبويب"
+
+msgid "Bookmark this page"
+msgstr "ضع علامة على هذه الصفحة"
+
+msgid "Bookmarked"
+msgstr "وضعت علامة في الكتب المفضلة"
+
+msgid "Bookmark removed"
+msgstr "تم إزالة العلامة المرجعية"
+
+msgid "Leave reader view"
+msgstr "ترك عرض القارئ"
+
+msgid "Reader view"
+msgstr "وجهة نظر القارئ"
+
+msgid "Full page (styles, pictures)"
+msgstr "صفحة كاملة (أساليب، صور)"
+
+msgid "Light mode (text only, faster)"
+msgstr "الوضع الخفيف (النص فقط، أسرع)"
+
+msgid "Text size…"
+msgstr "حجم النص…"
+
+msgid "Find in page…"
+msgstr "ابحث في الصفحة…"
+
+msgid "Allow ads on %s"
+msgstr "السماح بالإعلانات على %s"
+
+msgid "Block ads on %s"
+msgstr "حجب الإعلانات على %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "الإعلانات المسموح بها على هذا الموقع؛ إعادة التحميل"
+
+msgid "Blocking ads again; reloading"
+msgstr "حجب الإعلانات مرة أخرى؛ إعادة تحميل"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Close browser"
+msgstr "أغلق المتصفح"
+
+msgid "Search with %s or type an address"
+msgstr "ابحث باستخدام %s أو أدخل عنوانا"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "التصفح الخاص: لا يتم الاحتفاظ بالتاريخ ويتم نسيان ملفات تعريف الارتباط عندما تغلق المتصفح."
+
+msgid "Recently visited"
+msgstr "تمت زيارتها مؤخرا"
+
+msgid "Unknown error"
+msgstr "خطأ غير معروف"
+
+msgid "No internet connection"
+msgstr "لا اتصال بالإنترنت"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "الشبكة اللاسلكية هي %s. اتصال بشبكة في الإعدادات > الواي فاي و FTP، ثم انقر على محاولة مرة أخرى."
+
+msgid "on but not connected"
+msgstr "يعمل ولكنه غير موصول"
+
+msgid "This connection is not secure"
+msgstr "هذا الاتصال غير آمن"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"قد يتظاهر شخص ما بأنه هذا الموقع، فمن الممكن أن يكون هناك أشخاص يحاولون اختراقه. وإذا كنت تثق به (على سبيل المثال، جهاز على شبكتك الخاصة)، يمكنك الاستمرار على أي حال."
+
+msgid "Site not found"
+msgstr "لم يُعثر على الموقع"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"تحقق من العنوان للتأكد من عدم وجود أخطاء طباعة."
+
+msgid "Stopped"
+msgstr "توقفت"
+
+msgid "Loading was stopped."
+msgstr "توقف التحميل."
+
+msgid "This page could not be loaded"
+msgstr "لم يكن من الممكن تحميل هذه الصفحة"
+
+msgid "Try again"
+msgstr "حاول مجددًا"
+
+msgid "Continue anyway (not secure)"
+msgstr "استمر على أي حال (غير آمن)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr ""
+
+msgid "How to connect"
+msgstr "كيفية الاتصال"
+
+msgid "Turn Wi-Fi on"
+msgstr "قم بتشغيل شبكة الواي فاي"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "ضع أيقونة الواي فاي على الشاشة الرئيسية لاختيار شبكة"
+
+msgid "The site is checking for a full browser"
+msgstr "يقوم الموقع بالتحقق من وجود متصفح كامل"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "يتحقق هذا الموقع من المتصفح قبل أن يفتحه. يجري التحقق هنا وعادة ما يستغرق بضعة ثوان؛ إذا استمر في العودة، فإن الموقع لا يقبل هذا المتصفح."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "يتحقق هذا الموقع من المتصفح باستخدام جافا سكريبت، الذي تم تعطيله في إعدادات المتصفح."
+
+msgid "This page is still building itself"
+msgstr "لا تزال هذه الصفحة في طور البناء، ولا تزال قيد التطوير"
+
+msgid "This page may need JavaScript"
+msgstr "قد تتطلب هذه الصفحة جافا سكريبت"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "وبرامجه النصية قيد التشغيل. إذا لم يظهر شيء، حاول عرض قارئ أو نسخة محفوظة."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "لم يصل سوى القليل من المحتوى دون النصوص. شغل جافا سكريبت في إعدادات المتصفح، أو جرب عرض القارئ."
+
+msgid "Archived copy"
+msgstr ""
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Open in a new tab"
+msgstr "يفتح في علامة تبويب جديدة"
+
+msgid "Bookmark link"
+msgstr "إضافة رابط إلى المفضلات"
+
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+msgid "Link copied"
+msgstr "تم نسخ الرابط"
+
+msgid "Download with Downloads"
+msgstr "تنزيل مع التنزيلات"
+
+msgid "Open picture"
+msgstr "افتح الصورة"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "الكتب/الملفات المنقولة (يظهر في مكتبتك)"
+
+msgid "the Downloads folder"
+msgstr "مجلد التنزيلات"
+
+msgid "Save this file?"
+msgstr "هل تريد حفظ هذا الملف؟"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"\"التنزيل\" يأخذه في الخلفية ويمكن أن يستأنفه (الروابط التي تحتاج إلى أن تكون قد وقعت فقط تعمل مع حفظ)."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Download complete"
+msgstr "تم الانتهاء من التنزيل"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) في %s"
+
+msgid "Saved: %s"
+msgstr "محفوظ: %s"
+
+msgid "Could not save the file"
+msgstr "لم يكن من الممكن حفظ الملف"
+
+msgid "(empty)"
+msgstr "(فارغ)"
+
+msgid "Choose"
+msgstr "اختيار"
+
+msgid "Start page"
+msgstr "صفحة البداية"
+
+msgid "Tabs (hold one to close it)"
+msgstr "علامات التبويب (احفظ واحدة لإغلاقها)"
+
+msgid "Close all"
+msgstr "أغلق الجميع"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Open in new tab"
+msgstr "يفتح في علامة تبويب جديدة"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "علامات التبويب (احمل لإزالتها)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "لا توجد علامات بعد. افتح القائمة على صفحة واختر \"إضافة علامة إلى هذه الصفحة\"."
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Clear history?"
+msgstr "التاريخ واضح؟"
+
+msgid "Every visited page is forgotten."
+msgstr "كل صفحة تمت زيارتها تنسى."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "التصفح الخاص مشغل: لا يتم الاحتفاظ بالتاريخ."
+
+msgid "No pages visited yet."
+msgstr "لم تجر زيارة أي صفحات بعد."
+
+msgid "Back and forward"
+msgstr "ذهابا وإيابا"
+
+msgid "Smallest"
+msgstr "أصغرها حجما"
+
+msgid "Small"
+msgstr "صغير"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Large"
+msgstr "كبير"
+
+msgid "Larger"
+msgstr "أكبر حجما"
+
+msgid "Largest"
+msgstr "أكبر"
+
+msgid "Text size"
+msgstr "حجم النص"
+
+msgid "Find in page"
+msgstr "ابحث في الصفحة"
+
+msgid "Word or phrase"
+msgstr "كلمة أو جملة"
+
+msgid "Find"
+msgstr "بحث"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "عُثر على “%s”. استخدم خيار البحث مرة أخرى للبحث عن العنوان التالي."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” غير موجود في هذه الصفحة"
+
+msgid "On"
+msgstr "مفعّل"
+
+msgid "Off"
+msgstr "متوقف"
+
+msgid "The site's"
+msgstr "الموقع"
+
+msgid "Always sans-serif"
+msgstr "دائما"
+
+msgid "Always serif"
+msgstr "دائما خط شيريف"
+
+msgid "Search engine"
+msgstr "محرك بحث"
+
+msgid "Private browsing"
+msgstr "التصفح الخاص"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "لا يوجد تاريخ؛ يتم نسيان ملفات تعريف الارتباط عند إغلاق المتصفح"
+
+msgid "Block ads and trackers"
+msgstr "منع الإعلانات وبرامج التعقب"
+
+msgid "Turn off for one site from the page menu"
+msgstr "أطفئ لموقع واحد من قائمة الصفحة"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "إخفاء الشريط اللاصق وشعار البسكويت"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "عناوين ثابتة، ونافذات تنبثق، ولافتات الموافقة"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "طلب عدم تتبع المواقع (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "منع ملفات تعريف الارتباط من أطراف ثالثة"
+
+msgid "Stops most cross-site tracking"
+msgstr "يوقف معظم عمليات التتبع عبر المواقع"
+
+msgid "Accept cookies"
+msgstr "قبول ملفات تعريف الارتباط"
+
+msgid "Needed to stay logged in"
+msgstr "يلزم أن تبقى متصلاً"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "مطلوب من قبل العديد من المواقع وتحققات المتصفح؛ غير متوفر: صفحات أسرع وأكثر هدوءا"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "استخدم الاتصالات الآمنة أولا (HTTPS) - استخدم اتصالات آمنة أولاً (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "طريقة الضوء لكل موقع"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "النص فقط: لا توجد أساليب أو صور للصفحة، أسرع بكثير"
+
+msgid "Load pictures"
+msgstr "تحميل الصور"
+
+msgid "Font"
+msgstr "الخط"
+
+msgid "Identify as"
+msgstr "حدد بوصفه"
+
+msgid "Clear cookies"
+msgstr "مسح ملفات تعريف الارتباط"
+
+msgid "%s stored · logs you out of sites"
+msgstr "تخزين %s · يخرجك من المواقع"
+
+msgid "Clear cookies?"
+msgstr "هل تريد إزالة ملفات تعريف الارتباط؟"
+
+msgid "You will be logged out of every site."
+msgstr "سيتم تسجيل الخروج من كل موقع."
+
+msgid "Cookies cleared"
+msgstr "تم إزالة ملفات تعريف الارتباط"
+
+msgid "Clear history"
+msgstr "تاريخ واضح"
+
+msgid "History cleared"
+msgstr "التاريخ قد تم تطهيره"
+
+msgid "Reload blocking lists"
+msgstr "إعادة تحميل قوائم الحظر"
+
+msgid "Blocking lists reloaded"
+msgstr "أعيد تحميل قوائم الحظر"
+
+msgid "About this browser"
+msgstr "عن هذا المتصفح"
+
+msgid "What works and what does not"
+msgstr "ما هو الناجح وما هو غير ناجح"
+
+msgid "About the browser"
+msgstr "عن المتصفح"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"محرك الويب الخاص بنظام غليفكس أو إس: HTML، CSS (بما في ذلك المربع المرن، واستفسارات الوسائط والمتغيرات)، والصور (JPEG، PNG، GIF)، والاتصالات الآمنة (TLS 1.2)، وملفات تعريف الارتباط، والنماذج، وحظر الإعلانات، وعرض قارئ.\n"
+"\n"
+"وهو يقوم بتشغيل جافا سكريبت (QuickJS: جافا سكريبت الحديثة، وDOM، والحصول على، وصناديق الويب، والقماش، والتخزين)، وبالتالي فإن معظم المواقع ومراجعات المتصفح تعمل. ولا توجد تقنية WebGL أو فيديو أو صوت، وتعيد الصفحات رسمها مرتين في الثانية على الأكثر على E Ink. قم بإيقاف تشغيل JavaScript في هذه الإعدادات من أجل قراءة أسرع وأكثر هدوءا."
+
+msgid "Browser settings"
+msgstr "إعدادات المتصفح"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "يتطلب هذا الرابط تشغيل جافا سكريبت (مطفأ في إعدادات المتصفح)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "لا يمكن فتح الروابط الخاصة بالبريد الإلكتروني والهاتف هنا"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "قم بتثبيت تطبيق التنزيلات لفتح الروابط المغناطيسية"
+
+msgid "Close a tab first (8 at most)"
+msgstr "أغلق علامة تبويب أولا (8 كحد أقصى)"
+
+msgid "Search or enter an address"
+msgstr "البحث أو إدخال عنوان"
+
+msgid "Search with %s"
+msgstr "ابحث باستخدام %s"
+
+msgid "Go"
+msgstr "انتقال"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "اكتب الكلمات التي تريد البحث عنها باستخدام %s، أو عنوان مثل gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "البحث أو إدخال العنوان"
+
+msgid "Reader · %s"
+msgstr "قارئ · %s"
+
+msgid "This is the first page"
+msgstr "هذه هي الصفحة الأولى"
+
+msgid "Loading %s…"
+msgstr "أشحن %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"لمس ✕ في الأعلى للتوقف."
+
+msgid "Getting the page's styles"
+msgstr "الحصول على أساليب الصفحة"
+
+msgid "Waiting for the site"
+msgstr "في انتظار الموقع"
+
+msgid "File"
+msgstr "ملف"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "هذا ملف، وليس صفحة شبكية (%s, %s)."
+
+msgid "unknown type"
+msgstr "نوع غير معروف"
+
+msgid "Uploading files is not supported yet"
+msgstr "لا يدعم تحميل الملفات بعد"
+
+msgid "This button does nothing here"
+msgstr "لا يقوم هذا الزر بأي شيء هنا"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "يتطلب هذا الزر جافا سكريبت (مطفأ في إعدادات المتصفح)"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "End of the page"
+msgstr "نهاية الصفحة"
+
+msgid "Page %d of %d"
+msgstr "صفحة %d من %d"
+
+msgid "Pictures %d/%d"
+msgstr "الصور %d/%d"
+
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "لم يتم حجب أي إعلانات"
+msgstr[1] "تم حجب إعلان واحد"
+msgstr[2] "تم حجب إعلانين"
+msgstr[3] "تم حجب %s إعلانات"
+msgstr[4] "تم حجب %s إعلانا"
+msgstr[5] "تم حجب %s إعلان"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "البحث الشجاع"
+
+msgid "Google (basic)"
+msgstr "جوجل (أساسي)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "هاتف (كروم على أندرويد)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "صفحات بحجم الهاتف؛ أفضل تخطيط على هذه الشاشة"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "الكمبيوتر (كروم على ويندوز)"
+
+msgid "Full desktop pages (small text)"
+msgstr "صفحات كاملة على سطح المكتب (نص صغير)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "أمين (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "يخبرنا بما هو؛ بعض المواقع ترسل صفحات أبسط"
+
+msgid "Project Gutenberg (free books)"
+msgstr "مشروع غوتينبرغ (كتب مجانية)"
+
+msgid "Standard Ebooks"
+msgstr "الكتب الإلكترونية القياسية"
+
+msgid "NPR text-only news"
+msgstr "NPR news-text-only"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "هاكر نيوز"

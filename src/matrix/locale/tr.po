@@ -1,0 +1,720 @@
+# matrix: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "“%s” adresindeki bir Matrix sunucusuna ulaşılamadı. Adresi ve Wi-Fi'yi kontrol edin."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Bu sunucu sadece tek girişe izin veriyor. Başka bir cihazda giriş yapın, orada bir giriş işareti oluşturun (veya “Bir işaretle giriş” kullanın) ve burada giriniz."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "Kobo Clara HD'de GlyphexOS"
+
+msgid "Sign-in failed: %s"
+msgstr "Giriş başarısız oldu: %s"
+
+msgid "Cannot reach that server."
+msgstr "O sunucuya ulaşılamadı."
+
+msgid "The server signed this device out."
+msgstr "Sunucu bu aygıtı kayıt dışı bıraktı."
+
+msgid "Invitation"
+msgstr "Davetname"
+
+msgid "Empty room"
+msgstr "Boş oda"
+
+msgid " and %s others"
+msgstr " ve %s diğerleri"
+
+msgid "Message deleted"
+msgstr "Mesaj silinmiştir"
+
+msgid "Waiting for the key to this message…"
+msgstr "Bu mesajın anahtarı bekliyorum…"
+
+msgid "%s is now %s"
+msgstr "%s artık %s"
+
+msgid "%s changed their picture"
+msgstr "%s resmini değiştirdi"
+
+msgid " joined"
+msgstr " katıldım"
+
+msgid " left"
+msgstr " sol"
+
+msgid " was invited"
+msgstr " davet edildim"
+
+msgid " was banned"
+msgstr " yasaklandı"
+
+msgid " asked to join"
+msgstr " katılmak istedim"
+
+msgid "%s named the room “%s”"
+msgstr "%s odaya “%s” adını verdi"
+
+msgid "%s changed the topic"
+msgstr "%s konu değiştirdi"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Buradaki mesajlar sondan sona kadar şifrelenmiştir"
+
+msgid "%s created the room"
+msgstr "%s bu odayı yarattı"
+
+msgid "%s changed the room picture"
+msgstr "%s odanın resmini değiştirdi"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Bu cihaz anahtarı almadan önce gönderildi: diğer cihazlarınıza ve anahtar yedeklemeye soruyor…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Şifre çözülemedi (%s)"
+
+msgid "You"
+msgstr "Sen"
+
+msgid "sent a picture"
+msgstr "bir resim gönderdi"
+
+msgid "sent %s"
+msgstr "%s gönderildi"
+
+msgid "a file"
+msgstr "a dosya"
+
+msgid "New message"
+msgstr "Yeni mesaj"
+
+msgid "Sent a picture"
+msgstr "Bir resim gönderdim"
+
+msgid "Sent a file"
+msgstr "Dosya gönderildi"
+
+msgid "Encrypted message"
+msgstr "Şifrelenmiş mesaj"
+
+msgid "%s new messages · %s"
+msgstr "%s yeni mesaj · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s sizi %s'ye davet etti"
+
+msgid "no answer for 150 s"
+msgstr "150 saniye boyunca cevap yok"
+
+msgid "The file is gone."
+msgstr "Dosya yok."
+
+msgid "The file is larger than 50 MB."
+msgstr "Dosya 50 MB'den büyüktür."
+
+msgid "Cannot read the file."
+msgstr "Dosya okunamıyor."
+
+msgid "upload failed: %s"
+msgstr "yükleme başarısız oldu: %s"
+
+msgid "Cannot read the picture"
+msgstr "Resim okunamıyor"
+
+msgid "the file was changed"
+msgstr "dosya değiştirildi"
+
+msgid "no file"
+msgstr "dosya yok"
+
+msgid "cannot write %s"
+msgstr "%s yazılamaz"
+
+msgid "could not decrypt: %s"
+msgstr "şifre çözülemedi: %s"
+
+msgid "Matrix"
+msgstr "Matrix"
+
+msgid "Sign in to your account"
+msgstr "Hesabınıza giriş yapın"
+
+msgid "Homeserver"
+msgstr "Ev sunucusu"
+
+msgid "Login token"
+msgstr "Giriş şifresi"
+
+msgid "From another signed-in device"
+msgstr "Başka bir cihazdan"
+
+msgid "User name"
+msgstr "Kullanıcı adı"
+
+msgid "@name:matrix.org or name"
+msgstr "@ad:matrix"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Sign in with a password instead"
+msgstr "Bunun yerine bir parola ile giriş yapın"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Token ile giriş yapın (tek giriş sunucuları)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Bu cihazda mesajlar sondan sona kadar şifrelenir. Giriş yaptıktan sonra, telefonunuzla veya bilgisayarınızla doğrulayabilir ya da eski şifreli mesajları okumak için geri yükleme anahtarınızı kullanabilirsiniz."
+
+msgid "Fill in every field first"
+msgstr "Önce her alana birer tane doldurun"
+
+msgid "Signing in…"
+msgstr "Giriş yapılıyor…"
+
+msgid "Could not sign in"
+msgstr "Giriş yapılamadı"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "This device is verified"
+msgstr "Bu cihaz doğrulandı"
+
+msgid "Could not sign this device: %s"
+msgstr "Bu aygıt imzalanamadı: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Anahtarlar yedekten geri getiriliyor…"
+
+msgid "%s room keys restored"
+msgstr "%s oda anahtarları geri getirildi"
+
+msgid "Recovery key or security passphrase"
+msgstr "Geri yükleme anahtarı veya güvenlik şifresi"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Kilidi aç"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Güvenli yedeklemeyi ayarladıktan sonra kaydettiğiniz kurtarma anahtarı (4'er harf ve rakamdan oluşan 48 harfli gruplar halinde) veya güvenlik şifresi."
+
+msgid "Not unlocked"
+msgstr "Kilidi açılmamış"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Kilidi açıldı, ama orada hiçbir şey depolanmadı"
+
+msgid "Unlocked: %s secrets"
+msgstr "Kilit Açıldı: %s sırları"
+
+msgid "Waiting for your account data…"
+msgstr "Hesabınızdaki bilgileri bekliyorum…"
+
+msgid "Verify this device"
+msgstr "Bu aygıtı kontrol edin"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Şifrelenmiş mesajlarınızı burada okumak ve diğerlerinin bu cihaza güvenmesini sağlamak için, giriş yaptığınız başka bir cihazla veya geri yükleme anahtarınızla doğrulayın."
+
+msgid "Later"
+msgstr "Daha sonra"
+
+msgid "Recovery key"
+msgstr "Kurtarma anahtarı"
+
+msgid "Other device"
+msgstr "Diğer cihaz"
+
+msgid "Cancelled on the Kobo"
+msgstr "Kobo'da iptal edildi"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Telefonunuzda veya bilgisayarınızda Element (veya başka bir Matrix uygulaması) açın. Burada bu aygıt için doğrulama talebi görüntülenir: kabul et."
+
+msgid "Waiting for your other device…"
+msgstr "Diğer cihazınızı bekliyorum…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "“%s” cihazınız bu cihazı doğrulamak istiyor."
+
+msgid "Not now"
+msgstr "Şimdi değil"
+
+msgid "Declined"
+msgstr "Reddedildi"
+
+msgid "Verify"
+msgstr "Kontrol et"
+
+msgid "Connecting to your other device…"
+msgstr "Diğer cihazınıza bağlanıyor…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Diğer cihazınızın da aynı emojileri, aynı sırayla gösterdiğini kontrol edin:"
+
+msgid "Numbers: %s"
+msgstr "Sayılar: %s"
+
+msgid "They don't match"
+msgstr "Eşleşmediler"
+
+msgid "They match"
+msgstr "Birbirine uyuyor"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Diğer cihazınızın onayını bekliyorum…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Doğrulandı. Bu cihaz artık şifreli mesajlarınızı okuyabiliyor ve diğer cihazlarınız tarafından güvenilir kabul ediliyor."
+
+msgid "Verification stopped%s"
+msgstr "%s doğrulama durduruldu"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Bu cihazı, giriş yaptığınız başka bir cihazla (telefon veya bilgisayar) doğrulayın. Birkaç emoji karşılaştıracaksınız."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Start"
+msgstr "Başla"
+
+msgid "Verification request"
+msgstr "Doğrulama talebi"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Bir başka cihazınız bu Kobo'yu doğrulamak istiyor."
+
+msgid "Offline: %s"
+msgstr "Çevrimiçi: %s"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "This device is not verified yet"
+msgstr "Bu cihaz henüz onaylanmadı"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Arka planda çok fazla uygulama çalışıyor: Matrix kapanıyor"
+
+msgid "Chats"
+msgstr "Sohbetler"
+
+msgid "New chat with…"
+msgstr "Yeni sohbet… ile…"
+
+msgid "Start a chat with"
+msgstr "İle sohbet etmeye başla"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Matris ID'si @ad:sunucu gibi görünür"
+
+msgid "Creating the chat…"
+msgstr "Sohbet oluşturuluyor…"
+
+msgid "Join a room…"
+msgstr "Bir odaya katılın…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Oda adresi"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Katıl"
+
+msgid "Joining…"
+msgstr "Katılıyorum…"
+
+msgid "From %s"
+msgstr "%s tarafından"
+
+msgid "muted"
+msgstr "sessiz"
+
+msgid "%s invited you."
+msgstr "%s sizi davet etti."
+
+msgid "Decline"
+msgstr "Reddedildi"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Henüz sohbet yok. Yenisini başlatmak için + tuşuna dokunun."
+
+msgid "Loading your chats…"
+msgstr "Sohbetleriniz yükleniyor…"
+
+msgid "That chat is not available"
+msgstr "Bu sohbet mevcut değil"
+
+msgid "Encrypted · "
+msgstr "Şifrelenmiş · "
+
+msgid "%s members"
+msgstr "%s üyeleri"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Daha eski mesajlar için sağa kaydırın veya buraya dokunun"
+
+msgid "Beginning of the conversation"
+msgstr "Konuşmanın başlangıcı"
+
+msgid "a message"
+msgstr "bir mesaj"
+
+msgid "Sending…"
+msgstr "Gönderiliyor…"
+
+msgid "Loading the picture…"
+msgstr "Resim yükleniyor…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap indir"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Gönderilmedi: %s (yeniden denemek için tut)"
+
+msgid "(edited)"
+msgstr "(Düzenle)"
+
+msgid "Loading older messages…"
+msgstr "Daha eski mesajlar yükleniyor…"
+
+msgid "Opening the picture…"
+msgstr "Resim açılıyor…"
+
+msgid "Could not open: %s"
+msgstr "Açılamadı: %s"
+
+msgid "Picture from %s"
+msgstr "Resim %s'den"
+
+msgid "Downloading %s…"
+msgstr "%s indiriliyor…"
+
+msgid "the file"
+msgstr "dosya"
+
+msgid "Download failed: %s"
+msgstr "İndirim başarısız oldu: %s"
+
+msgid "Download complete"
+msgstr "İndirim tamamlandı"
+
+msgid "%s is in Downloads"
+msgstr "%s İndirmeler'de"
+
+msgid "Edit message"
+msgstr "Mesaj düzenleyebilirsiniz"
+
+msgid "Reply to %s"
+msgstr "%s'e cevap verin"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Send"
+msgstr "Gönder"
+
+msgid "Send again"
+msgstr "Tekrar gönder"
+
+msgid "Reply"
+msgstr "Cevap ver"
+
+msgid "React…"
+msgstr "Tepki ver…"
+
+msgid "React"
+msgstr "Tepki ver"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Parmak yukarı"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂  Gül"
+
+msgid "😮  Surprised"
+msgstr "😮  Sürpriz oldum"
+
+msgid "🎉  Party"
+msgstr "🎉  Parti"
+
+msgid "😢  Sad"
+msgstr "😢 Üzücü"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Parmak uçları aşağı"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete this message?"
+msgstr "Bu mesajı silmek ister misiniz?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Bu, sohbetteki herkes için kaldırılır."
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "From: %s"
+msgstr "Gönderici: %s"
+
+msgid "Sent: %s"
+msgstr "Gönder: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Şifrelenmiş: henüz şifre çözülmemiştir"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Şifrelenmiş (sondan sona)"
+
+msgid "Event: %s"
+msgstr "Olay: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Şifrelenmiş bir mesaj yazın…"
+
+msgid "Write a message…"
+msgstr "Mesaj yaz…"
+
+msgid "Send a file"
+msgstr "Dosya gönder"
+
+msgid "Topic"
+msgstr "Konu"
+
+msgid "End-to-end encrypted"
+msgstr "Sondan sona şifrelenmiş"
+
+msgid "Not encrypted"
+msgstr "Şifrelenmiş değil"
+
+msgid "Only the people here can read the messages"
+msgstr "Mesajları sadece buradaki insanlar okuyabiliyor"
+
+msgid "The server can read the messages"
+msgstr "Sunucu mesajları okuyabiliyor"
+
+msgid "Notifications: off"
+msgstr "İletişim: off"
+
+msgid "Notifications: on"
+msgstr "İletişim: açar"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Bu sohbet için onları %s'ye çevirmek için dokun"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Bu sohbeti bırakın"
+
+msgid "Leave “%s”?"
+msgstr "“%s”ü bırakacak mısınız?"
+
+msgid "You stop receiving its messages."
+msgstr "Mesajlarını almayı bırakırsınız."
+
+msgid "Leave"
+msgstr "Git"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  isminizi değiştirmek için dokun"
+
+msgid "Display name"
+msgstr "Gösterme adı"
+
+msgid "Name changed"
+msgstr "Ad değişti"
+
+msgid "Profile picture"
+msgstr "Profil resmi"
+
+msgid "Choose a picture with the file manager"
+msgstr "Dosya yöneticisi ile bir resim seçin"
+
+msgid "Your profile picture"
+msgstr "Profil fotoğrafınız"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "New messages in the system notifications"
+msgstr "Sistem bildirimlerinde yeni mesajlar"
+
+msgid "Show message text in notifications"
+msgstr "İletişimlerde mesaj metnini göster"
+
+msgid "Keep running in the background"
+msgstr "Arka planda çalışmaya devam et"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Uygulamayı kapatmak onu bağlantılı tutar (ihbarlar için). Kapalı: ayrıldığınızda kapatılıyor."
+
+msgid "Send read receipts"
+msgstr "Okunma onayları gönder"
+
+msgid "Others see when you read their messages"
+msgstr "Diğerleri ise mesajlarını okuduğunuz zaman görürler"
+
+msgid "This device: %s"
+msgstr "Bu cihaz: %s"
+
+msgid "not verified"
+msgstr "doğrulanmadı"
+
+msgid "Key %s…"
+msgstr "%s anahtarı…"
+
+msgid "Verify with another device"
+msgstr "Başka bir cihazla doğrulayın"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Emojileri telefonunuzla veya bilgisayarınızla karşılaştırın"
+
+msgid "Use recovery key or passphrase"
+msgstr "Kurtarma anahtarı veya şifre kullanın"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Bu aygıtı doğrular ve eski mesajları geri yükler"
+
+msgid "Restore messages from key backup"
+msgstr "Anahtar yedeklemesinden mesajları geri yükle"
+
+msgid "%s room keys on this device"
+msgstr "Bu cihazda %s oda anahtarı var"
+
+msgid "Sessions"
+msgstr "Seslendirmeler"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Giriş yapmış olduğunuz cihazlar: ismini değiştir, çıkın"
+
+msgid "Loading your sessions…"
+msgstr "Oturumlar yükleniyor…"
+
+msgid " (this device)"
+msgstr " (bu alet)"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Session name"
+msgstr "Oturma adı"
+
+msgid "Renamed"
+msgstr "Adını değiştirdi"
+
+msgid "Sign out this session"
+msgstr "Bu oturumdan çıkın"
+
+msgid "Your password (to confirm)"
+msgstr "Parolanızı (teyit etmek için)"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "Signed out"
+msgstr "Çıktım"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Şifrelenmiş mesajlar, tekrar doğrulamazsanız buradan sonra okunmaz hale gelir"
+
+msgid "Sign out of %s?"
+msgstr "%s'den Çıkmak İstiyorsunuz?"
+
+msgid "This device's keys are deleted."
+msgstr "Bu cihazın anahtarları silinmiştir."
+
+msgid "Signing out…"
+msgstr "Çıkış yapılıyor…"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "GlyphexOS için Matrix istemcisi · şifreleme: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "GlyphexOS için Matrix"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Sunucu: %s\n"
+"Cihazlar: %s\n"
+"Kimlik anahtarı: %s"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Uploading your picture…"
+msgstr "Resim yükleniyor…"
+
+msgid "Profile picture changed"
+msgstr "Profil resmi değiştirildi"
+
+msgid "Sending %s…"
+msgstr "%s gönderiliyor…"
+
+msgid "Not sent: %s"
+msgstr "Gönderilmedi: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi bağlandı"
+
+msgid "woke up"
+msgstr "uyandım"

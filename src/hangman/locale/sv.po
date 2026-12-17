@@ -1,0 +1,84 @@
+# hangman: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Lätt"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Hard"
+msgstr "Svår"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "Your friend's word"
+msgstr "Din väns ord"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d vunna · %d förlorade · serie %d (bästa %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s fel %s kvar"
+
+msgid "Not in the word: %s"
+msgstr "Inte i ordet: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Inga fel gissningar ännu"
+
+msgid "You got it!"
+msgstr "Du har det!"
+
+msgid "The word was:"
+msgstr "Ordet var:"
+
+msgid "Next word"
+msgstr "Nästa ord"
+
+msgid "Hint"
+msgstr "Tips"
+
+msgid "Options"
+msgstr "Alternativ"
+
+msgid "No guess left to pay for a hint"
+msgstr "Ingen gissning kvar att betala för en ledtråd"
+
+msgid "All categories"
+msgstr "Alla kategorier"
+
+msgid "%s words"
+msgstr "%s ord"
+
+msgid "Hangman"
+msgstr "Hängare"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Two players"
+msgstr "Två spelare"
+
+msgid "Type a word for a friend to guess"
+msgstr "Skriv ett ord som en vän kan gissa"
+
+msgid "A word for your friend"
+msgstr "Ett ord till din vän"
+
+msgid "Letters and spaces"
+msgstr "Bokstäver och mellanslag"
+
+msgid "Play"
+msgstr "Spela"
+
+msgid "At least two letters"
+msgstr "Minst två bokstäver"
+
+msgid "Give up"
+msgstr "Ge upp"

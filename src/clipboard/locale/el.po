@@ -1,0 +1,108 @@
+# clipboard: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "That entry is gone"
+msgstr "Η καταχώρηση αυτή έχει χαθεί"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Αντιγραφή: επικολλήστε το με το κουμπί Επικόλληση"
+
+msgid "Unpin"
+msgstr "Ξεκαρφιτσώστε"
+
+msgid "Pin"
+msgstr "Καρφίτσα"
+
+msgid "Pinned: it stays in the history"
+msgstr "Καρφιτσωμένη: παραμένει στο ιστορικό"
+
+msgid "Unpinned"
+msgstr "Δεν έχει καρφιτσωθεί"
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Delete this entry?"
+msgstr "Διαγραφή αυτής της καταχώρισης;"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Copied text"
+msgstr "Αντιγράψαμε το κείμενο"
+
+msgid "%s · %s characters"
+msgstr ""
+
+msgid "History"
+msgstr "Ιστορικό"
+
+msgid "Keep a history: on"
+msgstr "Διατήρηση ιστορικού: ενεργό"
+
+msgid "Keep a history: off"
+msgstr "Διατήρηση ιστορικού: απενεργοποιημένη"
+
+msgid "Older entries stay to paste again"
+msgstr "Οι παλαιότερες καταχωρήσεις παραμένουν για να επικολληθούν ξανά"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Μόνο το τελευταίο αντίγραφο, ξεχάστηκε κατά την επανεκκίνηση"
+
+msgid "Entries to keep: %s"
+msgstr "Καταχωρήσεις που πρέπει να κρατήσετε: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Πατήστε για να αλλάξετε (εκείνα που είναι καρφιτσωμένα διατηρούνται επιπλέον)"
+
+msgid "%s entries"
+msgstr "%s καταχωρήσεις"
+
+msgid "Entries to keep"
+msgstr "Καταχωρήσεις για να κρατήσετε"
+
+msgid "(only spaces)"
+msgstr "(μόνο κενά)"
+
+msgid "Paste inserts this · "
+msgstr "Η επικόλληση εισάγει αυτό · "
+
+msgid "Copy again"
+msgstr "Αντιγράψτε ξανά"
+
+msgid "Clipboard"
+msgstr "Πρόχειρο"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Δεν έχει αντιγραφεί τίποτα ακόμα.\n"
+"\n"
+"Αντιγράψτε κείμενο σε μια εφαρμογή (κρατήστε πατημένο ένα πεδίο κειμένου ή επιλέξτε ένα απόσπασμα σε ένα βιβλίο και πατήστε το κουμπί αντιγραφής) ή αντιγράψτε στον υπολογιστή σας με την εφαρμογή εγκατεστημένη. Όλα όσα αντιγράφετε εμφανίζονται εδώ."
+
+msgid "New"
+msgstr "Νέο"
+
+msgid "New clipboard text"
+msgstr "Νέο κείμενο στο πρόχειρο"
+
+msgid "Clear"
+msgstr "Εκκαθάριση"
+
+msgid "Clear the history?"
+msgstr "Διαγραφή του ιστορικού;"
+
+msgid "Pinned entries stay."
+msgstr "Οι καρφιτσωμένες καταχωρήσεις παραμένουν."

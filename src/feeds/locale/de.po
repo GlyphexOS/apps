@@ -38,7 +38,7 @@ msgid "Looking for news…"
 msgstr "Auf der Suche nach Neuigkeiten…"
 
 msgid "Nothing new"
-msgstr "Nichts Neues,"
+msgstr "Nichts Neues"
 
 msgid "%d feed did not answer"
 msgid_plural "%d feeds did not answer"
@@ -49,7 +49,7 @@ msgid "Open in the Browser"
 msgstr "Im Browser öffnen"
 
 msgid "Install the Browser from the App Store to open web pages. The address was copied."
-msgstr "Installieren Sie den Browser aus dem App Store, um Webseiten zu öffnen und die Inhalte der Websites anzuzeigen. Die Adresse wurde kopiert."
+msgstr "Installieren Sie den Browser aus dem App Store, um Webseiten zu öffnen, und starten Sie ihn. Die Adresse wurde kopiert."
 
 msgid "OK"
 msgstr "OK"
@@ -61,7 +61,7 @@ msgid "Loading the whole article…"
 msgstr "Der gesamte Artikel wird geladen…"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "No article text was found on the page. The Browser can show it."
 msgstr "Es wurde kein Artikeltext auf der Seite gefunden. Der Browser kann es anzeigen."
@@ -79,7 +79,7 @@ msgid "Copied"
 msgstr "Kopiert"
 
 msgid "Starred"
-msgstr ""
+msgstr "Starred"
 
 msgid "Star"
 msgstr "Stern"
@@ -127,7 +127,7 @@ msgid "Add a feed"
 msgstr "Fügen Sie einen Feed hinzu"
 
 msgid "The address of a feed or a website"
-msgstr "Die Adresse eines Feeds oder einer Website, die Sie aufrufen möchten"
+msgstr "Die Adresse eines Feeds oder einer Website"
 
 msgid "Add"
 msgstr "Hinzufügen"
@@ -186,7 +186,7 @@ msgid "Looking for news in the background is now on."
 msgstr "Die Suche nach Neuigkeiten im Hintergrund ist nun eingeschaltet."
 
 msgid "Show what the feed sends"
-msgstr "Zeigt an, was der Feed sendet"
+msgstr "Zeigt an"
 
 msgid "Always load the whole article"
 msgstr "Immer den ganzen Artikel laden"
@@ -273,7 +273,7 @@ msgid "Not loaded yet"
 msgstr "Noch nicht geladen"
 
 msgid "Last look: %s"
-msgstr "Letzter Blick: Der letzte Look: %s"
+msgstr "Letzter Blick: %s"
 
 msgid "%d feed added"
 msgid_plural "%d feeds added"

@@ -1,0 +1,168 @@
+# kdeconnect: it
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Vuole associarsi a questo lettore"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "In attesa: accetta la richiesta sul computer"
+
+msgid "Paired · connected%s"
+msgstr "Accoppiato · connesso a%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Associato · non raggiungibile ora (stessa rete Wi-Fi? KDE Connect in esecuzione?"
+
+msgid "Found in your network · not paired"
+msgstr "Trovato nella rete · non abbinato"
+
+msgid "Connecting…"
+msgstr "Connessione…"
+
+msgid "Seen in your network"
+msgstr "Visto nella tua rete"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Non in esecuzione: %s"
+
+msgid "unknown error"
+msgstr "errore sconosciuto"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Il Wi-Fi è disattivato o non connesso: i computer possono trovare il lettore solo in modalità Wi-Fi."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Visibile come “%s” in KDE Connect%s"
+
+msgid "Rename"
+msgstr "Rinomina"
+
+msgid "Search again"
+msgstr "Cerca di nuovo"
+
+msgid "Clipboard…"
+msgstr "Appunti…"
+
+msgid "Devices"
+msgstr "Dispositivi"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Nessun computer ancora trovato.\n"
+"\n"
+"Installare KDE Connect sul computer (Linux: il pacchetto kdeconnect; Windows e macOS: kdeconnect.kde.org; GNOME: l'estensione GSConnect) e tenerlo nella stessa rete Wi-Fi del lettore. Il lettore appare quindi nella lista dei dispositivi come “%s”: accoppialo da lì o da qui."
+
+msgid "Accept"
+msgstr "Accetto"
+
+msgid "Decline"
+msgstr "Rifiuto"
+
+msgid "Send file"
+msgstr "Invia file"
+
+msgid "More"
+msgstr "Altro"
+
+msgid "Pair"
+msgstr "Coppia"
+
+msgid "Files"
+msgstr "File"
+
+msgid "from %s"
+msgstr "da %s"
+
+msgid "to %s"
+msgstr "a %s"
+
+msgid "failed: %s"
+msgstr "fallito: %s"
+
+msgid "Pair with %s?"
+msgstr "Associare con %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Il computer può quindi inviare i file e gli appunti a questo lettore, e ottiene ciò che si copia qui. Accetta solo se l'hai chiesto tu su quel computer."
+
+msgid "Paired with %s"
+msgstr "Associato a %s"
+
+msgid "Send to %s"
+msgstr "Invia a %s"
+
+msgid "No file manager"
+msgstr "Nessun file manager"
+
+msgid "Send the clipboard"
+msgstr "Invia gli appunti"
+
+msgid "What you copied last on the reader"
+msgstr "Quello che hai copiato per ultimo sul lettore"
+
+msgid "Sent"
+msgstr "Sent"
+
+msgid "Ping"
+msgstr "Ping"
+
+msgid "A notification on the computer"
+msgstr "Una notifica sul computer"
+
+msgid "Pinged"
+msgstr "Pinged"
+
+msgid "Unpair"
+msgstr "Scoppia"
+
+msgid "Forget this computer"
+msgstr "Dimentica questo computer"
+
+msgid "Unpair %s?"
+msgstr "Sdoppiare %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Non è più in grado di inviare nulla fino a quando non si esegue nuovamente l'accoppiamento."
+
+msgid "Name of this reader"
+msgstr "Nome di questo lettore"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Come appare il lettore in KDE Connect sui tuoi computer."
+
+msgid "Looking for computers…"
+msgstr "Cerco computer…"
+
+msgid "Clipboard"
+msgstr "Appunti"
+
+msgid "Copied"
+msgstr "Copiato"
+
+msgid "Paired"
+msgstr "Accoppiato"
+
+msgid "Accept the request on the computer"
+msgstr "Accettare la richiesta sul computer"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "La richiesta di accoppiamento è scaduta: ripeti l'operazione dal computer"
+
+msgid "Sending…"
+msgstr "Invio in corso…"
+
+msgid "Sending %s files…"
+msgstr "Invio dei file %s in corso…"

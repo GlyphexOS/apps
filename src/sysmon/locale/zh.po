@@ -1,0 +1,81 @@
+# sysmon: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "USB power"
+msgstr "USB电源"
+
+msgid "on battery"
+msgstr "电池上"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "%d mV · %s%s"
+msgstr "%d mV · %s %s"
+
+msgid " · health %d%%"
+msgstr " · 健康 %d %%"
+
+msgid "Power draw"
+msgstr "电源抽取"
+
+msgid "%s mW"
+msgstr "%s 毫瓦"
+
+msgid "%+d mA · %s"
+msgstr ""
+
+msgid "%s left"
+msgstr "剩余 %s"
+
+msgid "time left: learning"
+msgstr "剩下的时间:学习"
+
+msgid "%d interrupts/s"
+msgstr "%d 中断/秒"
+
+msgid "Memory free"
+msgstr "内存免费"
+
+msgid "%d MB"
+msgstr "%d MB"
+
+msgid "of %d MB · this app %d KB"
+msgstr "%d MB · 这款应用程序%d KB"
+
+msgid "Storage free"
+msgstr "存储免费"
+
+msgid "%.1f GB"
+msgstr ""
+
+msgid "of %.1f GB"
+msgstr ""
+
+msgid "Running for"
+msgstr "跑去"
+
+msgid "Wi-Fi"
+msgstr "无线网络"
+
+msgid "FTP on"
+msgstr "FTP打开"
+
+msgid "Front light"
+msgstr "前光"
+
+msgid "colour %s%% warm"
+msgstr "颜色 %s%% 温暖"
+
+msgid "System Monitor"
+msgstr "系统监视器"
+
+msgid "Busiest tasks"
+msgstr "最忙碌的任务"
+
+msgid "Hardware"
+msgstr "硬件"

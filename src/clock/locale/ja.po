@@ -1,0 +1,431 @@
+# clock: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sun"
+msgstr "日"
+
+msgid "Mon"
+msgstr "月"
+
+msgid "Tue"
+msgstr "火"
+
+msgid "Wed"
+msgstr "水"
+
+msgid "Thu"
+msgstr "木"
+
+msgid "Fri"
+msgstr "金"
+
+msgid "Sat"
+msgstr "土"
+
+msgid "Sunday"
+msgstr "日曜日"
+
+msgid "Monday"
+msgstr "月曜日"
+
+msgid "Tuesday"
+msgstr "火曜日"
+
+msgid "Wednesday"
+msgstr "水曜日"
+
+msgid "Thursday"
+msgstr "木曜日"
+
+msgid "Friday"
+msgstr "金曜日"
+
+msgid "Saturday"
+msgstr "土曜日"
+
+msgid "January"
+msgstr "1月"
+
+msgid "February"
+msgstr "2月"
+
+msgid "March"
+msgstr "3月"
+
+msgid "April"
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
+
+msgid "June"
+msgstr "6月"
+
+msgid "July"
+msgstr "7月"
+
+msgid "August"
+msgstr "8月"
+
+msgid "September"
+msgstr "9月"
+
+msgid "October"
+msgstr "10月"
+
+msgid "November"
+msgstr "11月"
+
+msgid "December"
+msgstr "12月"
+
+msgid "Liberation Sans"
+msgstr "リバレーション・サンスクリット"
+
+msgid "Noto Sans"
+msgstr "ノート・サンス"
+
+msgid "less than a minute"
+msgstr ""
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s日間"
+
+msgid "%s min"
+msgstr "%s分"
+
+msgid "Once"
+msgstr "一度"
+
+msgid "Every day"
+msgstr "毎日"
+
+msgid "Weekdays"
+msgstr "平日"
+
+msgid "Weekends"
+msgstr "週末は"
+
+msgid "Clock"
+msgstr "時計"
+
+msgid "Alarms"
+msgstr "警報"
+
+msgid "Timer"
+msgstr "タイマー"
+
+msgid "Stopwatch"
+msgstr "ストップウォッチ"
+
+msgid "Reading"
+msgstr "読書"
+
+msgid "The clock is not set yet"
+msgstr "まだ時計は設定されていません"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "次回Wi-Fiに接続すると設定されます。"
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "アラームは設定されていません"
+
+msgid "WORLD CLOCKS"
+msgstr "世界時計"
+
+msgid "+ Add city"
+msgstr "+ 都市を追加"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "友達、家族、旅行先などの都市を追加して、あなたの近くで彼らが過ごす時間を見ることができます。"
+
+msgid "Tomorrow"
+msgstr "明日"
+
+msgid "Yesterday"
+msgstr "昨日"
+
+msgid "Today"
+msgstr "今日"
+
+msgid "same time"
+msgstr "同時に"
+
+msgid "Add a city"
+msgstr "都市を追加します"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr ""
+
+msgid "World clock"
+msgstr "世界時計"
+
+msgid "Move up"
+msgstr "上がれ"
+
+msgid "Remove"
+msgstr "取り除く"
+
+msgid "No alarm is on"
+msgstr "警報は鳴ってない"
+
+msgid "Next alarm in %s"
+msgstr "%s で次のアラームです"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "読者は睡眠からも覚めて、その警報に気づく。 フロントライトが点滅し."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "まだ警報はありません。 「新しいアラーム」をタップするとKoboに起き上がり、消すかスローモーションに入れるまでアラームが点灯して表示されます。"
+
+msgid "+ New alarm"
+msgstr "+ 新しいアラーム"
+
+msgid "Alarm in %s"
+msgstr "%s に警報"
+
+msgid "Alarm"
+msgstr "アラーム"
+
+msgid "Could not set the alarm: %s"
+msgstr "アラームを設定できませんでした: %s"
+
+msgid "Edit alarm"
+msgstr "アラームを編集します"
+
+msgid "New alarm"
+msgstr "新しいアラームです"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "−10 min"
+msgstr "−10分"
+
+msgid "+10 min"
+msgstr "+10分"
+
+msgid "REPEAT"
+msgstr "繰り返す"
+
+msgid "Label"
+msgstr "ラベル"
+
+msgid "Snooze"
+msgstr "睡眠"
+
+msgid "Flash the front light"
+msgstr "フロントライトを点灯させる"
+
+msgid "Delete this alarm"
+msgstr "このアラームを削除します"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Delete this alarm?"
+msgstr "このアラームを削除しますか？"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "%s is done"
+msgstr "%s が完了しました"
+
+msgid "%s timer"
+msgstr "%s タイマー"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "続けてくれ"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "+1 min"
+msgstr "+1分"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "−1 min"
+msgstr "−1分"
+
+msgid "QUICK"
+msgstr "急げ"
+
+msgid "Name: %s"
+msgstr "名前: %s"
+
+msgid "none (tap to name it)"
+msgstr "なし(タップして名前を付ける)"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "Name this timer"
+msgstr "このタイマーに名前を付けてください"
+
+msgid "Tea, laundry, nap…"
+msgstr "お茶、洗濯、昼寝…"
+
+msgid "Lap %s  %s"
+msgstr "ラップ %s  %s"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Continue"
+msgstr "続ける"
+
+msgid "Lap"
+msgstr "『ラプソディ』"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "ラップが表示されます。 アプリを閉じたり、リーダーがスリープ状態になったときもストップウォッチは動作し続けます。"
+
+msgid "LAP"
+msgstr "ラップトップPC"
+
+msgid "LAP TIME"
+msgstr "ラップタイム"
+
+msgid "TOTAL"
+msgstr "合計"
+
+msgid " fastest"
+msgstr " 最速"
+
+msgid " slowest"
+msgstr " 最も遅い"
+
+msgid "Lap %s"
+msgstr "%s 周"
+
+msgid "Lectern did not accept this setting"
+msgstr "レクターンはこの設定を受け入れませんでした"
+
+msgid "time was up"
+msgstr "時間切れだった"
+
+msgid "the reader slept"
+msgstr "読者は眠っていた"
+
+msgid "book closed"
+msgstr "書籍は閉鎖"
+
+msgid "Sleepy cat"
+msgstr "眠い猫"
+
+msgid "Moon and stars"
+msgstr "月と星々"
+
+msgid "Cup of tea"
+msgstr "お茶を"
+
+msgid "Bookworm"
+msgstr "ブックウォーム"
+
+msgid "Sunny day"
+msgstr "晴れの日"
+
+msgid "Plain clock"
+msgstr "普通の時計だ"
+
+msgid "Lectern's reading timer"
+msgstr "講義台の読書タイマー"
+
+msgid "timer this week"
+msgstr "今週のタイマーだ"
+
+msgid "timers this week"
+msgstr "タイマーが今週だ"
+
+msgid "read with a timer"
+msgstr "タイマーで読む"
+
+msgid "average sitting"
+msgstr "平均的な座り方"
+
+msgid "read until the end"
+msgstr "読んでください"
+
+msgid "TIMER SETTINGS"
+msgstr "タイマー設定"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Lectern (GlyphexOS 0.9以上)がインストールされたら、Lecternのタイマー設定がここに表示されます。"
+
+msgid "Usual length"
+msgstr "通常の長さ"
+
+msgid "Picture when the time is up"
+msgstr "時間が切れたら写真を撮れ"
+
+msgid "Message"
+msgstr "メッセージ"
+
+msgid "Time for a break!"
+msgstr "休憩の時間だ！"
+
+msgid "Finish the page first"
+msgstr "まずはページを終えて"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "HISTORY"
+msgstr "歴史"
+
+msgid "Clear"
+msgstr "消去"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "レッスン中にタイマーを使うと（読み物メニューの下部にあるタイマー）、すべての会議がここでリストされます。"
+
+msgid "A book"
+msgstr "本だよ"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "計画%d分 · 読み込み%d分%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%sページ"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›   (スワイプ)"
+
+msgid "Clear the timer history?"
+msgstr "タイマーの履歴をクリアしますか？"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "ホーム画面の読書統計は変更されません。"
+
+msgid "%s minutes"
+msgstr "%s分"
+
+msgid "Picture"
+msgstr "画像"
+
+msgid "Message when the time is up"
+msgstr "時間切れ時にメッセージを送る"

@@ -1,0 +1,186 @@
+# texteditor: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "저장할 수 없음: %s"
+
+msgid "Saved"
+msgstr "저장됨"
+
+msgid "New text"
+msgstr "새로운 텍스트"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · 바이너리 파일(보기 전용)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "선을 탭하여 편집합니다  ·  페이지를 넘기려면 양쪽을 쓸어넘기거나 누르십시오"
+
+msgid "End of the file"
+msgstr "파일의 끝"
+
+msgid "Line %s"
+msgstr "줄 %s"
+
+msgid "Edit from here"
+msgstr "여기서 편집하세요"
+
+msgid "Insert a line above"
+msgstr "위에 줄을 삽입합니다"
+
+msgid "Insert a line below"
+msgstr "아래에 줄을 삽입합니다"
+
+msgid "Duplicate line"
+msgstr "줄을 중복합니다"
+
+msgid "Delete line"
+msgstr "줄을 삭제합니다"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "이것은 바이너리 파일입니다"
+
+msgid "Lines %d–%d"
+msgstr "%d-%d행"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "파일이 크다"
+
+msgid "Continued from the top"
+msgstr "맨 위에서부터 계속합니다"
+
+msgid "“%s” not found"
+msgstr "“%s”를 찾을 수 없습니다"
+
+msgid "Find"
+msgstr "찾기"
+
+msgid "Save as"
+msgstr "다른 이름으로 저장하기"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Replace %s?"
+msgstr "%s를 바꾸시겠습니까?"
+
+msgid "A file with that name exists there."
+msgstr "그 이름의 파일이 거기에 존재합니다."
+
+msgid "Replace"
+msgstr "옮겨라"
+
+msgid "Save changes to %s?"
+msgstr "변경 사항을 %s로 저장하시겠습니까?"
+
+msgid "Your changes are lost otherwise."
+msgstr "그렇지 않으면 변경 내용이 손실됩니다."
+
+msgid "Don't save"
+msgstr "저축하지 마세요"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Save as…"
+msgstr "다른 이름으로 저장하기…"
+
+msgid "Edit the whole file"
+msgstr "전체 파일을 편집합니다"
+
+msgid "Go to line…"
+msgstr "줄로 이동…"
+
+msgid "Go to line (1–%s)"
+msgstr "(1–%s) 줄로 이동합니다"
+
+msgid "Go"
+msgstr "이동"
+
+msgid "Find next"
+msgstr "다음 찾기"
+
+msgid "Don't wrap long lines"
+msgstr "긴 줄을 둘러싸지 마세요"
+
+msgid "Wrap long lines"
+msgstr "긴 선을 감싸라"
+
+msgid "Proportional font"
+msgstr "비례 글꼴"
+
+msgid "Monospace font"
+msgstr "모노스페이스 글꼴입니다"
+
+msgid "Text size…"
+msgstr "텍스트 크기…"
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Small"
+msgstr "작게"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Large"
+msgstr "크게"
+
+msgid "Extra large"
+msgstr "크기가 너무 큽니다"
+
+msgid "Hide line numbers"
+msgstr "줄 번호를 숨기세요"
+
+msgid "Show line numbers"
+msgstr "줄 번호 보기"
+
+msgid "Use Unix line endings (LF)"
+msgstr "유닉스 줄끝(LF)을 사용하세요"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "윈도우 줄끝(CRLF)을 사용하세요"
+
+msgid "Format JSON"
+msgstr "JSON 형식"
+
+msgid "Reload from the card"
+msgstr "카드로 재장전하세요"
+
+msgid "Text Editor"
+msgstr "텍스트 편집기"
+
+msgid "Edit page"
+msgstr "페이지 편집"
+
+msgid "Cannot open %s: %s"
+msgstr "%s를 열 수 없습니다: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "이것은 바이너리 파일처럼 보입니다"
+
+msgid "Start an empty file"
+msgstr "빈 파일을 시작합니다"
+
+msgid "Open a file…"
+msgstr "파일 열기…"
+
+msgid "Choose with the file manager"
+msgstr "파일 관리자로 선택합니다"
+
+msgid "Open a text file"
+msgstr "텍스트 파일을 여십시오"

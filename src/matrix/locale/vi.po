@@ -1,0 +1,720 @@
+# matrix: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Không thể tiếp cận máy chủ Matrix tại “%s”. Kiểm tra địa chỉ và Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Máy chủ này chỉ cho phép đăng nhập đơn. Truy cập vào một thiết bị khác, tạo một mã đăng nhập ở đó (hoặc sử dụng “Truy cập với một mã”), và nhập nó vào đây."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS trên Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Đăng nhập thất bại: %s"
+
+msgid "Cannot reach that server."
+msgstr "Không thể kết nối với máy chủ đó."
+
+msgid "The server signed this device out."
+msgstr "Máy chủ đã ký ra thiết bị này."
+
+msgid "Invitation"
+msgstr "Mời"
+
+msgid "Empty room"
+msgstr "Phòng trống"
+
+msgid " and %s others"
+msgstr " và %s người khác"
+
+msgid "Message deleted"
+msgstr "Thông điệp đã bị xóa"
+
+msgid "Waiting for the key to this message…"
+msgstr "Đang chờ chìa khóa cho thông điệp này…"
+
+msgid "%s is now %s"
+msgstr "%s giờ là %s"
+
+msgid "%s changed their picture"
+msgstr "%s đã thay đổi hình họa của mình"
+
+msgid " joined"
+msgstr " tham gia"
+
+msgid " left"
+msgstr " trái"
+
+msgid " was invited"
+msgstr " được mời"
+
+msgid " was banned"
+msgstr " bị cấm"
+
+msgid " asked to join"
+msgstr " yêu cầu tham gia"
+
+msgid "%s named the room “%s”"
+msgstr "%s đã đặt tên phòng là “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s đã thay đổi chủ đề"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Thông điệp ở đây được mã hóa từ đầu đến cuối"
+
+msgid "%s created the room"
+msgstr "%s đã tạo một phòng"
+
+msgid "%s changed the room picture"
+msgstr "%s đã thay đổi hình ảnh phòng"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Gửi trước khi thiết bị này có chìa khóa: hỏi các thiết bị khác của bạn và bản sao lưu chìa khóa…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Không thể giải mã (%s)"
+
+msgid "You"
+msgstr "Bạn"
+
+msgid "sent a picture"
+msgstr "gửi hình ảnh"
+
+msgid "sent %s"
+msgstr "đã gửi %s"
+
+msgid "a file"
+msgstr "a file"
+
+msgid "New message"
+msgstr "Thông điệp mới"
+
+msgid "Sent a picture"
+msgstr "Gửi ảnh"
+
+msgid "Sent a file"
+msgstr "Gửi tập tin"
+
+msgid "Encrypted message"
+msgstr "Thông điệp đã được mã hóa"
+
+msgid "%s new messages · %s"
+msgstr "%s tin nhắn mới · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s đã mời bạn đến %s"
+
+msgid "no answer for 150 s"
+msgstr "không có câu trả lời trong 150 giây"
+
+msgid "The file is gone."
+msgstr "Tập tin đã biến mất."
+
+msgid "The file is larger than 50 MB."
+msgstr "Tập tin lớn hơn 50 MB."
+
+msgid "Cannot read the file."
+msgstr "Không thể đọc tập tin."
+
+msgid "upload failed: %s"
+msgstr "tải lên không thành công: %s"
+
+msgid "Cannot read the picture"
+msgstr "Không thể đọc hình ảnh"
+
+msgid "the file was changed"
+msgstr "tập tin đã được thay đổi"
+
+msgid "no file"
+msgstr "không có tập tin"
+
+msgid "cannot write %s"
+msgstr "không thể ghi %s"
+
+msgid "could not decrypt: %s"
+msgstr "không thể giải mã: %s"
+
+msgid "Matrix"
+msgstr "Ma trận"
+
+msgid "Sign in to your account"
+msgstr "Truy cập vào tài khoản của bạn"
+
+msgid "Homeserver"
+msgstr "Homeserver"
+
+msgid "Login token"
+msgstr "Mã đăng nhập"
+
+msgid "From another signed-in device"
+msgstr "Từ một thiết bị đăng nhập khác"
+
+msgid "User name"
+msgstr "Tên người dùng"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Sign in"
+msgstr "Đăng nhập"
+
+msgid "Sign in with a password instead"
+msgstr "Thay vào đó, hãy đăng nhập với mật khẩu"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Truy cập với một token (máy chủ đăng nhập đơn lẻ)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Thông điệp được mã hóa từ đầu đến cuối trên thiết bị này. Sau khi đăng nhập, bạn có thể xác nhận nó với điện thoại hoặc máy tính của mình, hoặc với chìa khóa khôi phục của bạn, để đọc các tin nhắn đã mã hóa cũ."
+
+msgid "Fill in every field first"
+msgstr "Đầu tiên điền đầy đủ các ô"
+
+msgid "Signing in…"
+msgstr "Đang đăng nhập…"
+
+msgid "Could not sign in"
+msgstr "Không thể đăng nhập"
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "This device is verified"
+msgstr "Thiết bị này đã được xác nhận"
+
+msgid "Could not sign this device: %s"
+msgstr "Không thể ký vào thiết bị này: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Đang khôi phục chìa khóa từ bản sao lưu…"
+
+msgid "%s room keys restored"
+msgstr "%s chìa khóa phòng đã được khôi phục"
+
+msgid "Recovery key or security passphrase"
+msgstr "Chìa khóa phục hồi hoặc mật khẩu bảo mật"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Mở khóa"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Chìa khóa khôi phục mà bạn đã lưu khi thiết lập sao lưu an toàn (48 chữ cái và số trong nhóm 4), hoặc mật khẩu bảo mật của bạn."
+
+msgid "Not unlocked"
+msgstr "Không mở khóa"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Mở khóa, nhưng không có gì được lưu trữ ở đó"
+
+msgid "Unlocked: %s secrets"
+msgstr "Mở khóa: %s secrets"
+
+msgid "Waiting for your account data…"
+msgstr "Đang chờ dữ liệu tài khoản của bạn…"
+
+msgid "Verify this device"
+msgstr "Kiểm tra thiết bị này"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Để đọc các tin nhắn mã hóa của bạn ở đây và để người khác tin tưởng thiết bị này, hãy xác thực nó với một thiết bị khác mà bạn đã đăng nhập hoặc với chìa khóa khôi phục."
+
+msgid "Later"
+msgstr "Để sau"
+
+msgid "Recovery key"
+msgstr "Chìa khóa khôi phục"
+
+msgid "Other device"
+msgstr "Thiết bị khác"
+
+msgid "Cancelled on the Kobo"
+msgstr "Hủy trên Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Mở Element (hoặc một ứng dụng Matrix khác) trên điện thoại hoặc máy tính. Một yêu cầu xác thực thiết bị này xuất hiện ở đó: chấp nhận nó."
+
+msgid "Waiting for your other device…"
+msgstr "Đang chờ thiết bị khác của bạn…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Thiết bị “%s” của bạn muốn xác nhận thiết bị này."
+
+msgid "Not now"
+msgstr "Không phải bây giờ"
+
+msgid "Declined"
+msgstr "Từ chối"
+
+msgid "Verify"
+msgstr "Kiểm tra lại"
+
+msgid "Connecting to your other device…"
+msgstr "Đang kết nối với thiết bị khác của bạn…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Kiểm tra xem thiết bị khác của bạn có hiển thị cùng một biểu tượng emoji, theo thứ tự tương tự:"
+
+msgid "Numbers: %s"
+msgstr "Số: %s"
+
+msgid "They don't match"
+msgstr "Chúng không giống nhau"
+
+msgid "They match"
+msgstr "Chúng trùng khớp"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Đang chờ thiết bị khác của bạn xác nhận…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Kiểm tra lại. Thiết bị này giờ đây có thể đọc các tin nhắn được mã hóa của bạn và được các thiết bị khác của bạn tin tưởng."
+
+msgid "Verification stopped%s"
+msgstr "Việc xác minh đã ngừng%s"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Try again"
+msgstr "Thử lại"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Xác nhận thiết bị này với một thiết bị khác mà bạn đã đăng nhập (điện thoại hoặc máy tính). Bạn sẽ so sánh một vài emoji."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "Verification request"
+msgstr "Yêu cầu xác minh"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Một thiết bị khác của bạn muốn xác thực Kobo này."
+
+msgid "Offline: %s"
+msgstr "Ra lưới: %s"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "This device is not verified yet"
+msgstr "Thiết bị này chưa được xác nhận"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Quá nhiều ứng dụng đang chạy nền: Matrix đóng"
+
+msgid "Chats"
+msgstr "Chat"
+
+msgid "New chat with…"
+msgstr "Trò chuyện mới với…"
+
+msgid "Start a chat with"
+msgstr "Bắt đầu trò chuyện với"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Một ID ma trận trông giống như @name:server"
+
+msgid "Creating the chat…"
+msgstr "Đang tạo cuộc trò chuyện…"
+
+msgid "Join a room…"
+msgstr "Đăng nhập vào một phòng…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Địa chỉ phòng"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Hãy tham gia"
+
+msgid "Joining…"
+msgstr "Đang tham gia…"
+
+msgid "From %s"
+msgstr "Từ %s"
+
+msgid "muted"
+msgstr "tắt âm thanh"
+
+msgid "%s invited you."
+msgstr "%s đã mời bạn."
+
+msgid "Decline"
+msgstr "Từ chối"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Vẫn chưa có cuộc trò chuyện. Nhấn + để bắt đầu một."
+
+msgid "Loading your chats…"
+msgstr "Đang tải cuộc trò chuyện của bạn…"
+
+msgid "That chat is not available"
+msgstr "Không có cuộc trò chuyện đó"
+
+msgid "Encrypted · "
+msgstr "Mật mã · "
+
+msgid "%s members"
+msgstr "%s thành viên"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Chuyển sang phải hoặc nhấn đây để xem các tin nhắn cũ hơn"
+
+msgid "Beginning of the conversation"
+msgstr "Bắt đầu cuộc trò chuyện"
+
+msgid "a message"
+msgstr "một thông điệp"
+
+msgid "Sending…"
+msgstr "Đang gửi…"
+
+msgid "Loading the picture…"
+msgstr "Đang tải ảnh…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap để tải về"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Không gửi: %s (nắm để thử lại)"
+
+msgid "(edited)"
+msgstr "(biên tập)"
+
+msgid "Loading older messages…"
+msgstr "Đang tải tin nhắn cũ…"
+
+msgid "Opening the picture…"
+msgstr "Đang mở hình ảnh…"
+
+msgid "Could not open: %s"
+msgstr "Không thể mở: %s"
+
+msgid "Picture from %s"
+msgstr "Bức ảnh từ %s"
+
+msgid "Downloading %s…"
+msgstr "Đang tải về %s…"
+
+msgid "the file"
+msgstr "file"
+
+msgid "Download failed: %s"
+msgstr "Tải về thất bại: %s"
+
+msgid "Download complete"
+msgstr "Tải về hoàn tất"
+
+msgid "%s is in Downloads"
+msgstr "%s đang trong Tải về"
+
+msgid "Edit message"
+msgstr "Sửa tin nhắn"
+
+msgid "Reply to %s"
+msgstr "Trả lời %s"
+
+msgid "Message"
+msgstr "Tin nhắn"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Send"
+msgstr "Gửi đi"
+
+msgid "Send again"
+msgstr "Gửi lại"
+
+msgid "Reply"
+msgstr "Trả lời"
+
+msgid "React…"
+msgstr "React…"
+
+msgid "React"
+msgstr "Phản ứng"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Đặt ngón cái lên"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂  Cười"
+
+msgid "😮  Surprised"
+msgstr "😮 Ngạc nhiên"
+
+msgid "🎉  Party"
+msgstr "🎉  Party"
+
+msgid "😢  Sad"
+msgstr "😢  Buồn"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Thumbs down"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Delete this message?"
+msgstr "Xóa tin nhắn này?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Nó sẽ được gỡ bỏ cho tất cả mọi người trong cuộc trò chuyện."
+
+msgid "Details"
+msgstr "Chi tiết"
+
+msgid "From: %s"
+msgstr "Từ: %s"
+
+msgid "Sent: %s"
+msgstr "Gửi: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Mã hóa: chưa giải"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Đã mã hóa (từ đầu đến cuối)"
+
+msgid "Event: %s"
+msgstr "Sự kiện: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Viết một thông điệp mã hóa…"
+
+msgid "Write a message…"
+msgstr "Viết một thông điệp…"
+
+msgid "Send a file"
+msgstr "Gửi tập tin"
+
+msgid "Topic"
+msgstr "Tiêu đề"
+
+msgid "End-to-end encrypted"
+msgstr "Đã được mã hóa từ đầu đến cuối"
+
+msgid "Not encrypted"
+msgstr "Không mã hóa"
+
+msgid "Only the people here can read the messages"
+msgstr "Chỉ có những người ở đây mới có thể đọc được tin nhắn"
+
+msgid "The server can read the messages"
+msgstr "Máy chủ có thể đọc tin nhắn"
+
+msgid "Notifications: off"
+msgstr "Thông báo: tắt"
+
+msgid "Notifications: on"
+msgstr "Thông báo: bật"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Nhấn để biến họ thành %s cho cuộc trò chuyện này"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Rời khỏi cuộc trò chuyện này đi"
+
+msgid "Leave “%s”?"
+msgstr "Rời “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Bạn ngừng nhận được những thông điệp của nó."
+
+msgid "Leave"
+msgstr "Biến đi"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  nhấn để thay đổi tên của bạn"
+
+msgid "Display name"
+msgstr "Tên hiển thị"
+
+msgid "Name changed"
+msgstr "Tên thay đổi"
+
+msgid "Profile picture"
+msgstr "Hình ảnh cá nhân"
+
+msgid "Choose a picture with the file manager"
+msgstr "Chọn một bức ảnh với trình quản lý tập tin"
+
+msgid "Your profile picture"
+msgstr "Hình ảnh cá nhân của bạn"
+
+msgid "Notifications"
+msgstr "Thông báo"
+
+msgid "New messages in the system notifications"
+msgstr "Thông điệp mới trong thông báo hệ thống"
+
+msgid "Show message text in notifications"
+msgstr "Hiện văn bản thông điệp trong các thông báo"
+
+msgid "Keep running in the background"
+msgstr "Tiếp tục chạy ở nền"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Rời ứng dụng sẽ giữ nó được kết nối (cho thông báo). Tắt: khi rời khỏi."
+
+msgid "Send read receipts"
+msgstr "Gửi xác nhận đọc"
+
+msgid "Others see when you read their messages"
+msgstr "Những người khác sẽ thấy khi bạn đọc tin nhắn của họ"
+
+msgid "This device: %s"
+msgstr "Thiết bị này: %s"
+
+msgid "not verified"
+msgstr "chưa xác nhận"
+
+msgid "Key %s…"
+msgstr "Chìa khóa %s…"
+
+msgid "Verify with another device"
+msgstr "Kiểm tra với một thiết bị khác"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "So sánh emoji với điện thoại hoặc máy tính của bạn"
+
+msgid "Use recovery key or passphrase"
+msgstr "Dùng chìa khóa khôi phục hoặc cụm từ mật khẩu"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Kiểm tra thiết bị này và khôi phục các tin nhắn cũ"
+
+msgid "Restore messages from key backup"
+msgstr "Phục hồi tin nhắn từ bản sao lưu khóa"
+
+msgid "%s room keys on this device"
+msgstr "%s chìa khóa phòng trên thiết bị này"
+
+msgid "Sessions"
+msgstr "Các phiên họp"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Thiết bị đã đăng nhập của bạn: đổi tên, thoát"
+
+msgid "Loading your sessions…"
+msgstr "Đang tải phiên họp của bạn…"
+
+msgid " (this device)"
+msgstr " (thiết bị này)"
+
+msgid "Rename"
+msgstr "Đổi tên"
+
+msgid "Session name"
+msgstr "Tên phiên chạy"
+
+msgid "Renamed"
+msgstr "Đổi tên"
+
+msgid "Sign out this session"
+msgstr "Rời khỏi phiên họp này"
+
+msgid "Your password (to confirm)"
+msgstr "Mật khẩu của bạn (để xác nhận)"
+
+msgid "Sign out"
+msgstr "Đăng xuất"
+
+msgid "Signed out"
+msgstr "Đã đăng xuất"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Thông điệp được mã hóa không thể đọc ở đây sau đó trừ khi bạn xác thực lại"
+
+msgid "Sign out of %s?"
+msgstr "Ra khỏi %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Chìa khóa của thiết bị này đã được xóa."
+
+msgid "Signing out…"
+msgstr "Đang thoát ra…"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Khách hàng Matrix cho GlyphexOS · mã hóa: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Ma trận cho GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Máy chủ: %s\n"
+"Device: %s\n"
+"Khóa nhận dạng: %s"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Uploading your picture…"
+msgstr "Đang tải ảnh của bạn…"
+
+msgid "Profile picture changed"
+msgstr "Hình ảnh tài khoản đã thay đổi"
+
+msgid "Sending %s…"
+msgstr "Đang gửi %s…"
+
+msgid "Not sent: %s"
+msgstr "Không gửi: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi đã kết nối"
+
+msgid "woke up"
+msgstr "dậy đi"

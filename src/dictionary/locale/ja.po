@@ -1,0 +1,311 @@
+# dictionary: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Also:"
+msgstr "また、「」は「」の略:"
+
+msgid "Did you mean?"
+msgstr "どういう意味だ？"
+
+msgid "Starts like it"
+msgstr "こういう感じで始まるんだ"
+
+msgid "“%s” is not in %s"
+msgstr "“%s”は %s にありません"
+
+msgid "any dictionary: none is switched on."
+msgstr "任意の辞書: オンではありません。"
+
+msgid "your dictionaries"
+msgstr "辞書を持ってきてくれ"
+
+msgid "Added to favourites"
+msgstr "お気に入りに追加しました"
+
+msgid "Removed from favourites"
+msgstr "ファミリーリストから削除しました"
+
+msgid "Random word"
+msgstr "ランダムな単語"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Reset flashcard progress"
+msgstr "フラッシュカードの進捗をリセット"
+
+msgid "Card reset"
+msgstr "カードリセット"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s” は “%s” の形式です"
+
+msgid "Type a word"
+msgstr "単語を入力してください"
+
+msgid "recent"
+msgstr "最近"
+
+msgid "did you mean?"
+msgstr "どういうこと？"
+
+msgid "No matches"
+msgstr "合わない"
+
+msgid "Look up"
+msgstr "辞書で調べる"
+
+msgid "box %s"
+msgstr "箱 %s"
+
+msgid "Remove from favourites"
+msgstr "ファミリーリストから削除します"
+
+msgid "in %s"
+msgstr "%s にある"
+
+msgid "Recent searches"
+msgstr "最近の検索"
+
+msgid "Favourites"
+msgstr "お気に入り"
+
+msgid "Words from your books"
+msgstr "あなたの本の中から"
+
+msgid "Words you look up appear here."
+msgstr "ここに検索した単語が表示されます。"
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "定義の星をタップすると、この場所に保存されます。 フラッシュカードもお気に入りに登録できます。"
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "レクターンで読んでいる間に見つけた単語は、その本の出典と共にここに表示されます。"
+
+msgid "Clear"
+msgstr "消去"
+
+msgid "Clear recent searches?"
+msgstr "最近の検索をクリアしますか？"
+
+msgid "Forget words from your books?"
+msgstr "読んだ本の言葉を忘れたら？"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "読みながら調べた単語のリストはクリアされます。"
+
+msgid "Flashcards"
+msgstr "フラッシュカード"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "あなたのフラッシュカードはお気に入りの単語%sです。 定義の上に星を付けて追加します。"
+
+msgid " and the words you looked up while reading"
+msgstr " 読んでいる間に見つけた単語も"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "All done"
+msgstr "もういいわ"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"次のものは %s 日 %s に戻ってくる。"
+
+msgid "Review all anyway"
+msgstr "とにかく全部チェックして"
+
+msgid "Done for today"
+msgstr "今日は終わりだ"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d回覚え、%d回練習"
+
+msgid "box %s of 5"
+msgstr "箱 %s of 5"
+
+msgid "new card"
+msgstr "新しいカードだ"
+
+msgid "(no definition found)"
+msgstr "(定義が見つかりません)"
+
+msgid "Do you know what it means?"
+msgstr "それが何を意味するか分かりますか？"
+
+msgid "Card %d of %d"
+msgstr "カード%d/%d"
+
+msgid "Finished"
+msgstr "読了"
+
+msgid "Show the meaning"
+msgstr "意味を示せ"
+
+msgid "Again"
+msgstr "もう一度"
+
+msgid "I knew it"
+msgstr "わかってたよ"
+
+msgid "No dictionary is switched on"
+msgstr "辞書がオンにされていません"
+
+msgid "Dictionary"
+msgstr "辞書"
+
+msgid "Browse which dictionary?"
+msgstr "どの辞書を閲覧しますか？"
+
+msgid "‹  Previous"
+msgstr "前へ"
+
+msgid "Next  ›"
+msgstr "次へ ›"
+
+msgid "%s words%s"
+msgstr "%s 語%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  辞書フォルダにある"
+
+msgid "  ·  included"
+msgstr "  ·  含まれています"
+
+msgid "Move up"
+msgstr "上がれ"
+
+msgid "About this dictionary"
+msgstr "この辞書について"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s エントリ\n"
+"%s"
+
+msgid "No description."
+msgstr "説明はありません。"
+
+msgid "Dictionaries"
+msgstr "辞書"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "辞書がインストールされていません。 USBまたはFTPを使ってStarDict辞書（.ifo、.idx、.dictまたは.dict.dzファイル）をDictionaryフォルダ（/home/reader/Dictionaries）にコピーします。"
+
+msgid "Help"
+msgstr "助けてくれ"
+
+msgid "Adding dictionaries"
+msgstr "辞書の追加"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+".ifo、.idx、.dict（または.dict.dz）ファイルをフォルダ内かローラでUSBまたはFTP上でカードのDictionaryにコピーし（/home/reader/Dictionary）、Rescanをタップします。\n"
+"\n"
+"辞書をタップしてオン/オフにする;タップし続けて上へ移動する(結果はこの順番で表示される)。 Lecternは同じ辞書を使っている。"
+
+msgid "Rescan"
+msgstr "再スキャン"
+
+msgid "%s dictionar%s found"
+msgstr "%s 辞書%sが見つかりました"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Text size"
+msgstr "文字サイズ"
+
+msgid "Word of the day"
+msgstr "今日の言葉"
+
+msgid "On the first screen"
+msgstr "最初の画面に戻ってください"
+
+msgid "Remember searches"
+msgstr "捜索を覚えておけ"
+
+msgid "Keep a list of the words you look up"
+msgstr "検索した単語のリストを作成しておくこと"
+
+msgid "Words from your books in flashcards"
+msgstr "フラッシュカードに書かれた本の単語"
+
+msgid "Not only favourites"
+msgstr "お気に入りだけでなく"
+
+msgid "Which to search, in which order"
+msgstr "どの項目を検索するか、どの順序で検索するか"
+
+msgid "Reset all flashcards?"
+msgstr "すべてのカードをリセットしますか？"
+
+msgid "Every card starts again from the first box."
+msgstr "カードは最初の箱から始める。"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Flashcards reset"
+msgstr "フラッシュカードをリセット"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Look up a word"
+msgstr "単語を見つけてみろ"
+
+msgid "WORD OF THE DAY"
+msgstr "今日の言葉"
+
+msgid "None yet"
+msgstr "まだありません"
+
+msgid "Star words to keep them"
+msgstr "言葉を守るための星"
+
+msgid "Looked up in Lectern"
+msgstr "レクターンを見たら"
+
+msgid "%s to review today"
+msgstr "今日は %s をレビューします"
+
+msgid "Nothing to review"
+msgstr "レビューするものはありません"
+
+msgid "Browse A–Z"
+msgstr "ブラウズ A-Z"
+
+msgid "Learn something new"
+msgstr "新しいことを学びましょう"
+
+msgid "No dictionary"
+msgstr "辞書はないし"

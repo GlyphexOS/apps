@@ -1,0 +1,171 @@
+# go: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Новачок"
+
+msgid "Easy"
+msgstr "Легкий"
+
+msgid "Medium"
+msgstr "Середній"
+
+msgid "Hard"
+msgstr "Складний"
+
+msgid "Expert"
+msgstr "Експерт"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Розуміє до дванадцяти секунд на хід"
+
+msgid "A draw"
+msgstr "Нічия"
+
+msgid "Black wins"
+msgstr "Виграють чорні"
+
+msgid "White wins"
+msgstr "Виграють білі"
+
+msgid "You win"
+msgstr "Ви перемогли"
+
+msgid "The computer wins"
+msgstr "Комп'ютер виграє"
+
+msgid "By %d points."
+msgstr "На %d балів."
+
+msgid "By %s points."
+msgstr ""
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Оцінка території: живі камені і місця, які вони оточують. Маленькі квадрати на дошці показують, хто що отримує; камені з квадратом іншого кольору вважаються мертвими."
+
+msgid "The computer passes"
+msgstr "Комп'ютер проходить"
+
+msgid "The computer gives up."
+msgstr "Комп'ютер здає."
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "New game"
+msgstr "Нова гра"
+
+msgid "Thinking…"
+msgstr "Думає…"
+
+msgid "The game is over"
+msgstr "Гра закінчена"
+
+msgid "Tap again to play there"
+msgstr "Натисніть ще раз"
+
+msgid "Black to play"
+msgstr "Грати чорним"
+
+msgid "White to play"
+msgstr "Білі йдуть"
+
+msgid "Your turn"
+msgstr "Ваш хід"
+
+msgid "took %d"
+msgstr "заняло %d"
+
+msgid "komi %s"
+msgstr "прийшов %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ко: спочатку грайте деінде"
+
+msgid "That stone would have no liberties"
+msgstr "Цей камінь не мав би ніяких свобод"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "%d stones for Black"
+msgstr "%d каменів за чорних"
+
+msgid "Board"
+msgstr "Дошка"
+
+msgid "A quarter of an hour"
+msgstr "За чверть години"
+
+msgid "Play against"
+msgstr "Грати проти"
+
+msgid "The computer"
+msgstr "Комп'ютер"
+
+msgid "A friend, on this reader"
+msgstr "Дружина, на цьому читачі"
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "You are"
+msgstr "Ти ж є"
+
+msgid "Black (begins)"
+msgstr "Чорний (починається)"
+
+msgid "White"
+msgstr "Білий"
+
+msgid "Handicap"
+msgstr "Гандбольний гандикап"
+
+msgid "Komi"
+msgstr "Комі"
+
+msgid "Points White gets for playing second"
+msgstr "Очки, які отримують білі за гру в другому таймі"
+
+msgid "Pass"
+msgstr "Пройшов"
+
+msgid "Pass?"
+msgstr "Пропуск?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Коли обидва проходять один за одним, гра закінчується і рахується."
+
+msgid "Undo"
+msgstr "Скасувати"
+
+msgid "Hint"
+msgstr "Підказка"
+
+msgid "Nothing left to gain: pass."
+msgstr "Не залишилося нічого."
+
+msgid "Count"
+msgstr "Граф"
+
+msgid "Even"
+msgstr "Парні"
+
+msgid "Black leads by %s"
+msgstr ""
+
+msgid "White leads by %s"
+msgstr ""
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Гравці по черзі ставлять камінь на точку. З'єднані камені без порожньої точки поряд з ними знімаються. Позиція не може бути повторена за раз (ko). Пас, коли не залишається нічого для здобуття; після двох пасів той, хто має більше дошки виграє, а білі отримують комі на вершині."
+
+msgid "OK"
+msgstr "Гаразд"

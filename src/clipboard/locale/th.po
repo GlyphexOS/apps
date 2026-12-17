@@ -1,0 +1,108 @@
+# clipboard: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "รายการนั้นหายไปแล้ว หายไปแล้ว"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "ถูกคัดลอก: ปะมันด้วยปุ่มปะ ใช้ปุ่มปะเพื่อปะ"
+
+msgid "Unpin"
+msgstr "ถอดกุญแจออก ปลดปุ่ม"
+
+msgid "Pin"
+msgstr "หมายเลข PIN"
+
+msgid "Pinned: it stays in the history"
+msgstr "ติดไว้: มันจะอยู่ในประวัติการใช้งาน"
+
+msgid "Unpinned"
+msgstr "ยกเลิกกำหนดไว้ ไม่ติด"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "Delete this entry?"
+msgstr "ลบรายการนี้หรือไม่?"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Copied text"
+msgstr "ข้อความถูกคัดลอก"
+
+msgid "%s · %s characters"
+msgstr "%s · %s ตัวอักษร"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Keep a history: on"
+msgstr "เก็บประวัติ: เปิด"
+
+msgid "Keep a history: off"
+msgstr "เก็บประวัติ: ปิด"
+
+msgid "Older entries stay to paste again"
+msgstr "รายการเก่าๆจะยังคงอยู่เพื่อปะติดปะต่อได้อีกครั้ง"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "เพียงแค่สำเนาสุดท้ายที่ลืมเมื่อเริ่มต้นใหม่"
+
+msgid "Entries to keep: %s"
+msgstr "รายการที่ควรเก็บ: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "คลิกเพื่อเปลี่ยน (ตัวที่กำหนดไว้จะถูกเก็บไว้เป็นส่วนหนึ่ง)"
+
+msgid "%s entries"
+msgstr "รายการ %s"
+
+msgid "Entries to keep"
+msgstr "รายการที่ต้องเก็บไว้"
+
+msgid "(only spaces)"
+msgstr "(ใช้เฉพาะช่องว่าง)"
+
+msgid "Paste inserts this · "
+msgstr "การปะจะแทรกสิ่งนี้ · "
+
+msgid "Copy again"
+msgstr "รับทราบอีกครั้ง ขอบคุณ"
+
+msgid "Clipboard"
+msgstr "คลิปบอร์ด"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"ยังไม่มีการคัดลอกอะไรเลย ยังไม่มีอะไรถูกคัดลอก\n"
+"\n"
+"คัดลอกข้อความในแอพพลิเคชั่น (กดและยึดช่องข้อความ หรือเลือกส่วนหนึ่งของหนังสือแล้วแตะปุ่มคัดลอก) หรือคัดลอกบนคอมพิวเตอร์ของคุณโดยติดตั้งแอพ KDE Connect ไว้ ทุกอย่างที่คุณคัดลอกจะปรากฏที่นี่."
+
+msgid "New"
+msgstr "ใหม่"
+
+msgid "New clipboard text"
+msgstr "ข้อความคลิปบอร์ดใหม่"
+
+msgid "Clear"
+msgstr "ล้าง"
+
+msgid "Clear the history?"
+msgstr "ลบประวัติการใช้งานหรือเปล่า?"
+
+msgid "Pinned entries stay."
+msgstr "รายการที่กำหนดไว้จะยังคงอยู่"

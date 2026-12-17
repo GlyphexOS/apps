@@ -1,0 +1,171 @@
+# go: es
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Principiante"
+
+msgid "Easy"
+msgstr "Fácil"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "Hard"
+msgstr "Difícil"
+
+msgid "Expert"
+msgstr "Experto"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Piensa hasta doce segundos por movimiento"
+
+msgid "A draw"
+msgstr "Empate"
+
+msgid "Black wins"
+msgstr "Las negras ganan"
+
+msgid "White wins"
+msgstr "Las blancas ganan"
+
+msgid "You win"
+msgstr "Has ganado"
+
+msgid "The computer wins"
+msgstr "Gana el ordenador"
+
+msgid "By %d points."
+msgstr "Por %d puntos."
+
+msgid "By %s points."
+msgstr "Por %s puntos."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Puntuación de área: piedras vivas y los lugares que las rodean. Las pequeñas casillas del tablero muestran quién obtiene qué; las piedras con la casilla del otro color se toman como muertas."
+
+msgid "The computer passes"
+msgstr "La computadora pasa"
+
+msgid "The computer gives up."
+msgstr "La computadora se rinde."
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "New game"
+msgstr "Nueva partida"
+
+msgid "Thinking…"
+msgstr "Pensando…"
+
+msgid "The game is over"
+msgstr "El juego ha terminado"
+
+msgid "Tap again to play there"
+msgstr "Toca de nuevo para reproducir allí"
+
+msgid "Black to play"
+msgstr "Negro para jugar"
+
+msgid "White to play"
+msgstr "Blancas para jugar"
+
+msgid "Your turn"
+msgstr "Tu turno"
+
+msgid "took %d"
+msgstr "tardó %d"
+
+msgid "komi %s"
+msgstr "comienza %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: primero toca en otro sitio"
+
+msgid "That stone would have no liberties"
+msgstr "Esa piedra no tendría libertades"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "%d stones for Black"
+msgstr "%d piedras para Negro"
+
+msgid "Board"
+msgstr "Tablero"
+
+msgid "A quarter of an hour"
+msgstr "Un cuarto de hora"
+
+msgid "Play against"
+msgstr "Juega contra"
+
+msgid "The computer"
+msgstr "El ordenador"
+
+msgid "A friend, on this reader"
+msgstr "Un amigo, en este lector"
+
+msgid "Strength"
+msgstr "Fuerza"
+
+msgid "You are"
+msgstr "Lo eres"
+
+msgid "Black (begins)"
+msgstr "Negro (comienza)"
+
+msgid "White"
+msgstr "Blanco"
+
+msgid "Handicap"
+msgstr "Handicap"
+
+msgid "Komi"
+msgstr "Komi"
+
+msgid "Points White gets for playing second"
+msgstr "Puntos que obtienen las blancas por jugar en segundo lugar"
+
+msgid "Pass"
+msgstr "Pase"
+
+msgid "Pass?"
+msgstr "¿Paso?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Cuando ambos pasan uno tras otro, el juego termina y se cuenta."
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Hint"
+msgstr "Pista"
+
+msgid "Nothing left to gain: pass."
+msgstr "No queda nada que ganar: pase."
+
+msgid "Count"
+msgstr "Conde"
+
+msgid "Even"
+msgstr "Par"
+
+msgid "Black leads by %s"
+msgstr "Las negras van por %s"
+
+msgid "White leads by %s"
+msgstr "Las blancas van por %s"
+
+msgid "Rules"
+msgstr "Reglas"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Los jugadores se turnan para colocar una piedra en un punto. Las fichas conectadas sin un punto vacío al lado se quitan y se colocan en el lugar correspondiente. Una posición no puede repetirse de una vez (ko) y no se puede hacer más de una vez. Pasa cuando no quede nada por ganar; después de dos pases, gana quien tenga más tablero, y las blancas ponen el komi en la parte superior."
+
+msgid "OK"
+msgstr "OK"

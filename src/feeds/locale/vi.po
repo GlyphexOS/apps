@@ -1,0 +1,286 @@
+# feeds: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "World news"
+msgstr "Tin tức thế giới"
+
+msgid "Technology"
+msgstr "Công nghệ"
+
+msgid "Science"
+msgstr "Khoa học"
+
+msgid "Books and culture"
+msgstr "Sách và văn hóa"
+
+msgid "E-readers and manga"
+msgstr "Máy đọc sách điện tử và manga"
+
+msgid "Comics"
+msgstr "Truyện tranh"
+
+msgid "Essays and long reads"
+msgstr "Tiểu luận và sách dài"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d bài viết mới"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi đã tắt. Bật nó lên ở thanh trên cùng để xem tin tức."
+
+msgid "Looking for news…"
+msgstr "Đang tìm tin tức…"
+
+msgid "Nothing new"
+msgstr "Không có gì mới cả"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d nguồn không trả lời"
+
+msgid "Open in the Browser"
+msgstr "Mở trong trình duyệt"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Cài đặt trình duyệt từ App Store để mở các trang web. Địa chỉ đã được sao chép."
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Số liệu này chỉ gửi tiêu đề. Nhấn vào giữa trang, sau đó nhấn Full text."
+
+msgid "Loading the whole article…"
+msgstr "Đang tải toàn bộ bài viết…"
+
+msgid "Not loaded: %s"
+msgstr "Không tải: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Không tìm thấy văn bản bài viết trên trang. Trình duyệt có thể hiển thị nó."
+
+msgid "The last article"
+msgstr "Bài viết cuối cùng"
+
+msgid "The first article"
+msgstr "Bài viết đầu tiên"
+
+msgid "Copy the address"
+msgstr "Sao chép địa chỉ"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Starred"
+msgstr "Được đánh giá"
+
+msgid "Star"
+msgstr "Sao"
+
+msgid "Kept under Starred"
+msgstr "Giữ dưới Starred"
+
+msgid "No longer starred"
+msgstr "Không còn đóng vai chính"
+
+msgid "Full text"
+msgstr "Văn bản đầy đủ"
+
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Unread"
+msgstr "Chưa đọc"
+
+msgid "Mark everything here as read?"
+msgstr "Ấn tất cả ở đây là đã đọc?"
+
+msgid "Mark as read"
+msgstr "Đánh dấu đã đọc"
+
+msgid "Nothing unread."
+msgstr "Không có gì chưa đọc cả."
+
+msgid "Nothing here yet."
+msgstr "Vẫn chưa có gì ở đây."
+
+msgid "Add a feed"
+msgstr "Thêm nguồn"
+
+msgid "The address of a feed or a website"
+msgstr "Địa chỉ của một nguồn tin hoặc trang web"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Looking for feeds…"
+msgstr "Đang tìm kiếm nguồn tin…"
+
+msgid "No feed was found there."
+msgstr "Không tìm thấy nguồn tin nào ở đó."
+
+msgid "%s added"
+msgstr "%s đã được thêm vào"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Đã thêm, nhưng chưa tải: %s"
+
+msgid "Which one?"
+msgstr "- Cái nào?"
+
+msgid "Tap to switch on or off"
+msgstr "Nhấn để bật hoặc tắt"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d nguồn"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "Một nguồn khác nữa…"
+
+msgid "By the address of the feed or the website"
+msgstr "Theo địa chỉ của nguồn tin hoặc trang web"
+
+msgid "Import an OPML file…"
+msgstr "Nhập tập tin OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "Danh sách các nguồn từ một trình đọc khác"
+
+msgid "Choose an OPML file"
+msgstr "Chọn một tập tin OPML"
+
+msgid "Add feeds"
+msgstr "Thêm nguồn"
+
+msgid "Don't notify about new articles"
+msgstr "Đừng thông báo về các bài viết mới"
+
+msgid "Notify about new articles"
+msgstr "Thông báo về các bài viết mới"
+
+msgid "Looking for news in the background is now on."
+msgstr "Tìm kiếm tin tức trong nền hiện đang được bật."
+
+msgid "Show what the feed sends"
+msgstr "Hiển thị những gì nguồn gốc gửi"
+
+msgid "Always load the whole article"
+msgstr "Luôn tải toàn bộ bài viết"
+
+msgid "Folder…"
+msgstr "Thư mục…"
+
+msgid "Folder"
+msgstr "Thư mục"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Rename…"
+msgstr "Đổi tên…"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Remove %s?"
+msgstr "Xoá %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Các bài viết của nó bị xóa, những bài có sao cũng vậy."
+
+msgid "Look for news in the background"
+msgstr "Kiểm tra tin tức ở nền"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Trong khi máy đọc đang thức và kết nối Wi-Fi. Sử dụng pin nhỏ."
+
+msgid "How often"
+msgstr "Bao lâu một lần"
+
+msgid "every %s"
+msgstr "mỗi %s"
+
+msgid "Notifications"
+msgstr "Thông báo"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Đối với các nguồn tin bạn đã chọn: giữ một nguồn tin trên màn hình đầu tiên"
+
+msgid "Pictures"
+msgstr "Hình ảnh"
+
+msgid "Export the list of feeds"
+msgstr "Xuất khẩu danh sách các nguồn"
+
+msgid "As an OPML file in Documents"
+msgstr "Là một tập tin OPML trong Documents"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Lưu dưới dạng Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Xoá ảnh đã tải"
+
+msgid "Deleted"
+msgstr "Đã xóa"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Feeds"
+msgstr "Sản phẩm"
+
+msgid "Choose feeds"
+msgstr "Chọn nguồn"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Tin tức, khoa học, sách vở, truyện tranh, bằng nhiều ngôn ngữ; hoặc bất kỳ trang web nào"
+
+msgid "All articles"
+msgstr "Tất cả các bài viết"
+
+msgid "Checked %s"
+msgstr "Kiểm tra %s"
+
+msgid "Not loaded yet"
+msgstr "Chưa tải"
+
+msgid "Last look: %s"
+msgstr "Lối nhìn cuối cùng: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d feed được thêm vào"
+
+msgid "not a feed"
+msgstr "không phải là nguồn"
+
+msgid "the server answered %d"
+msgstr "máy chủ trả lời %d"
+
+msgid "the feed could not be read"
+msgstr "không thể đọc được nguồn tin"

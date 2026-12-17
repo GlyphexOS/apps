@@ -1,0 +1,120 @@
+# reversi: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Acemi"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "Bir hareketi ileriye doğru görür ve hatalar yapar"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "Expert"
+msgstr "Uzman"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr "Altı saniye kadar düşünür, sonu mükemmel oynar"
+
+msgid "A draw"
+msgstr "Berabere"
+
+msgid "Black wins"
+msgstr "Siyah kazanır"
+
+msgid "White wins"
+msgstr "Beyaz kazanır"
+
+msgid "You win"
+msgstr "Kazandın"
+
+msgid "The computer wins"
+msgstr "Bilgisayar kazanır"
+
+msgid "Black %d, white %d"
+msgstr "Siyah %d, beyaz %d"
+
+msgid "Black cannot move and passes"
+msgstr "Siyah hareket edemez ve geçiyor"
+
+msgid "White cannot move and passes"
+msgstr "Beyaz hareket edemez ve pas verir"
+
+msgid "Reversi"
+msgstr "Reversi"
+
+msgid "New game"
+msgstr "Yeni oyun"
+
+msgid "Thinking…"
+msgstr "Düşünüyor…"
+
+msgid "The game is over"
+msgstr "Oyun bitti"
+
+msgid "Black to play"
+msgstr "Siyah oynar"
+
+msgid "White to play"
+msgstr "Beyaz oynar"
+
+msgid "Your turn"
+msgstr "Sıra sende"
+
+msgid "Two players"
+msgstr "İki oyuncu"
+
+msgid "Play against"
+msgstr "Karşısında oyna"
+
+msgid "The computer"
+msgstr "Bilgisayar"
+
+msgid "A friend, on this reader"
+msgstr "Bu okuyucu üzerinde bir arkadaşım var"
+
+msgid "Strength"
+msgstr "Güç"
+
+msgid "You are"
+msgstr "Sen öylesin"
+
+msgid "Black (begins)"
+msgstr "Siyah (başlar)"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "Show where one can play"
+msgstr "Nerede oynandığını göster"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Hint"
+msgstr "İpucu"
+
+msgid "Rules"
+msgstr "Kurallar"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "Bir disk koyun ve onunla sizinki arasında bir sıra diğer renk olsun. Bunu yapamayanlar geçiyor. Eğer kimse hareket edemezse, daha fazla disk sahibi olan kazanır. Köşeler asla geri çevrilmez."
+
+msgid "OK"
+msgstr "Tamam"

@@ -1,0 +1,336 @@
+# calendar: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(لا عنوان)"
+
+msgid "All day"
+msgstr "طوال اليوم"
+
+msgid "the server answered %d"
+msgstr "أجاب الخادم %d"
+
+msgid "not a calendar"
+msgstr "ليس تقويماً"
+
+msgid "Does not repeat"
+msgstr "لا يتكرر"
+
+msgid "Every day"
+msgstr "كل يوم"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "كل يوم من أيام الأسبوع (من الاثنين إلى الجمعة)"
+
+msgid "Every week"
+msgstr "كل أسبوع"
+
+msgid "Every two weeks"
+msgstr "كل أسبوعين"
+
+msgid "Every month, on this date"
+msgstr "كل شهر، في هذا التاريخ، في هذا اليوم من الشهر"
+
+msgid "Every month, on this weekday"
+msgstr "كل شهر، في هذا اليوم من أيام الأسبوع، يوم الجمعة"
+
+msgid "Every year"
+msgstr "كل سنة"
+
+msgid "until %s"
+msgstr "حتى %s"
+
+msgid "Repeats"
+msgstr "تكرار"
+
+msgid "None"
+msgstr "بلا"
+
+msgid "When it starts"
+msgstr "عندما تبدأ"
+
+msgid "5 minutes before"
+msgstr "قبل 5 دقائق"
+
+msgid "10 minutes before"
+msgstr "قبل 10 دقائق"
+
+msgid "30 minutes before"
+msgstr "قبل 30 دقيقة"
+
+msgid "1 hour before"
+msgstr "قبل ساعة واحدة"
+
+msgid "2 hours before"
+msgstr "قبل ساعتين"
+
+msgid "1 day before"
+msgstr "قبل يوم واحد"
+
+msgid "2 days before"
+msgstr "قبل يومين"
+
+msgid "%d minutes before"
+msgstr "%d دقائق قبل"
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Hour"
+msgstr "الساعة"
+
+msgid "Minutes"
+msgstr "المحضر"
+
+msgid "What is it?"
+msgstr "ماذا يحدث؟"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Starts"
+msgstr "هيا بنا"
+
+msgid "At"
+msgstr "ع"
+
+msgid "Ends"
+msgstr "تنتهي"
+
+msgid "Until and including"
+msgstr "حتى نهاية الفترة المشمولة بهذا التقرير"
+
+msgid "Repeat"
+msgstr "أكرر"
+
+msgid "Repeat until"
+msgstr "كرر العملية حتى"
+
+msgid "for ever"
+msgstr "إلى الأبد"
+
+msgid "For ever"
+msgstr "إلى الأبد"
+
+msgid "Choose a day…"
+msgstr "اختار يوما…"
+
+msgid "Reminder"
+msgstr "تذكير"
+
+msgid "Place"
+msgstr "المكان"
+
+msgid "Note"
+msgstr "ملاحظة"
+
+msgid "New event"
+msgstr "حدث جديد"
+
+msgid "Change the event"
+msgstr "تغير الحدث"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Reminder: %s"
+msgstr "تذكير: %s"
+
+msgid "From the calendar “%s”"
+msgstr "من التقويم “%s”"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Only this day"
+msgstr "هذا اليوم فقط"
+
+msgid "This and all later ones"
+msgstr "هذا وجميع ما يليه"
+
+msgid "The whole series"
+msgstr "السلسلة بأكملها"
+
+msgid "Delete “%s”?"
+msgstr "هل تحذف \"%s\"؟"
+
+msgid "Change"
+msgstr "تغيير"
+
+msgid "Copy to mine"
+msgstr "نسخة إلى بريدي"
+
+msgid "Copied to your own events"
+msgstr "نُسخت إلى أحداثك الخاصة"
+
+msgid "Event"
+msgstr "حدث"
+
+msgid "read %s"
+msgstr "اقرأ %s"
+
+msgid "finished %s"
+msgstr "انتهى %s"
+
+msgid "Nothing planned"
+msgstr "لا شيء مخطط"
+
+msgid "and %d more"
+msgstr "و %d أكثر"
+
+msgid "What comes next"
+msgstr "ماذا بعد ذلك"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "لا شيء مخطط له في العام القادم، ولا شيء مخطط له في السنة المقبلة. انقر فوق + لإضافة شيء ما."
+
+msgid "today"
+msgstr "اليوم"
+
+msgid "tomorrow"
+msgstr "غدًا"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "في صفر أيام"
+msgstr[1] "في يوم واحد"
+msgstr[2] "في يومين"
+msgstr[3] "في %s أيام"
+msgstr[4] "في %s يوما"
+msgstr[5] "في %s يوم"
+
+msgid "Address of the calendar"
+msgstr "عنوان التقويم"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Loading the calendar…"
+msgstr ""
+
+msgid "Not added"
+msgstr "لم يضاف"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"استخدم العنوان الذي ينتهي بـ.ics: في تقويم جوجل، هو \"العنوان السري في شكل iCal\" من إعدادات التقويم؛ وفي نيكس كلود، هو \"نسخ رابط الاشتراك\"."
+
+msgid "%s added"
+msgstr "أضيف %s"
+
+msgid "Jewish holidays"
+msgstr "العطلات اليهودية"
+
+msgid "Muslim holidays"
+msgstr "العطلات الإسلامية"
+
+msgid "Christian holidays"
+msgstr "العطلات المسيحية"
+
+msgid "Hindu holidays"
+msgstr "العطلات الهندوسية"
+
+msgid "Holidays"
+msgstr "العطلات"
+
+msgid "Not loaded: %s"
+msgstr "غير محملة: %s"
+
+msgid "Loaded %s"
+msgstr "تم تحميل %s"
+
+msgid "Rename…"
+msgstr "إعادة تسمية…"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Add a calendar by its address…"
+msgstr "أضف تقويماً بعنوانه…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "جوجل، نيكستكلاود، آي كلاود، أي عنوان .ics. يظهر هنا فقط، لم يتغير."
+
+msgid "Add holidays…"
+msgstr "أضف عطلات…"
+
+msgid "Of a country or a religion"
+msgstr "من بلد أو دين، أو من دولة أو دين"
+
+msgid "Load the calendars again"
+msgstr "حاول تحميل التقويمات مرة أخرى"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "يتم ذلك بنفسه عندما تفتح التطبيق ويمضي يوم"
+
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Show how much I read"
+msgstr "أظهر لي كم أقرأ"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "تناولت شريحة صغيرة في الشهر، وانتهى الكتاب في يوم واحد"
+
+msgid "Import an .ics file…"
+msgstr "استيراد ملف"
+
+msgid "Choose a calendar file"
+msgstr "اختار ملف تقويم"
+
+msgid "Export my events"
+msgstr "تصدير أحداثي"
+
+msgid "As Documents/Calendar.ics"
+msgstr "كما هو في Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "تم حفظها بوصفها Documents/Calendar"
+
+msgid "Calendars"
+msgstr "التقويمات"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "انقر لإظهار أو إخفاء، وإبقي لإعادة تسمية أو حذف"
+
+msgid "Week"
+msgstr "أسبوع"
+
+msgid "List"
+msgstr "قائمة"
+
+msgid "Month"
+msgstr "شهر"
+
+msgid "Calendar"
+msgstr "التقويم"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "No events in that file."
+msgstr "لا توجد أحداث في ذلك الملف."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "هل تريد إضافة %d أحداث؟"
+msgstr[1] "هل تريد إضافة حدث واحد؟"
+msgstr[2] "هل تريد إضافة حدثين؟"
+msgstr[3] "إضافة %d أحداث؟"
+msgstr[4] "أضيف %d حدثاً؟"
+msgstr[5] "هل تريد إضافة %d حدث؟"

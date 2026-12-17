@@ -1,0 +1,592 @@
+# mangadl: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "Not loaded: %s"
+msgstr "未装载: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi已关闭。"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d次下载新增"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "添加。 当Wi-Fi开启时,它就会开始。"
+
+msgid "in the library"
+msgstr "图书馆里"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d章"
+
+msgid "Choose chapters"
+msgstr "选择章节"
+
+msgid "Download"
+msgstr "下载"
+
+msgid "From chapter – to chapter"
+msgstr "从一章到下一章"
+
+msgid "For example 1-20"
+msgstr "例如1-20"
+
+msgid "No such chapters"
+msgstr "没有这样的章节"
+
+msgid "Still coming out"
+msgstr "还在出来"
+
+msgid "Finished"
+msgstr "已读完"
+
+msgid "On hiatus"
+msgstr "现在有间断"
+
+msgid "Cancelled"
+msgstr "取消"
+
+msgid "Download…"
+msgstr "下载…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "章节仅在出版商自己的网站上。"
+
+msgid "No chapters here."
+msgstr "这里没有章节。"
+
+msgid "The next one (%s)"
+msgstr "下一个 ( %s )"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "下一个%d"
+
+msgid "Everything not here yet (%d)"
+msgstr "还没有所有的东西在这里 ( %d )"
+
+msgid "Download %d chapters?"
+msgstr "下载 %d 章节？"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "这需要一段时间,一些卡。 它在后台运行，并且会继续。"
+
+msgid "From … to …"
+msgstr "从…"
+
+msgid "Choose…"
+msgstr "选择…"
+
+msgid "Don't download new chapters by itself"
+msgstr "不要自动下载新章节"
+
+msgid "Download new chapters by itself"
+msgstr "下载新章节本身"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "新章节一经发布即可下载。"
+
+msgid "Off"
+msgstr "关"
+
+msgid "Stop following"
+msgstr "别跟着我"
+
+msgid "Followed: you are told about new chapters."
+msgstr "随后:你被告知新的章节。"
+
+msgid "Order"
+msgstr "秩序"
+
+msgid "Read"
+msgstr "阅读"
+
+msgid "Download again"
+msgstr "再次下载"
+
+msgid "Delete the file"
+msgstr "删除文件"
+
+msgid "Already in the queue"
+msgstr "已经排队了"
+
+msgid "Following"
+msgstr "下面"
+
+msgid "Follow"
+msgstr "关注"
+
+msgid "Nothing found"
+msgstr "未找到任何内容"
+
+msgid "Popular"
+msgstr "热门"
+
+msgid "New chapters"
+msgstr "新的章节"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Search %s"
+msgstr "搜索 %s"
+
+msgid "Languages"
+msgstr "语言"
+
+msgid "Made with"
+msgstr "由"
+
+msgid "found out when first opened"
+msgstr "当我第一次打开时发现"
+
+msgid "It is found out again the next time."
+msgstr "下次再发现。"
+
+msgid "Several languages"
+msgstr "多种语言"
+
+msgid "Languages on MangaDex"
+msgstr "语言在MangaDex"
+
+msgid "Searching…"
+msgstr "正在搜索…"
+
+msgid "Search all sources"
+msgstr "搜索所有来源"
+
+msgid "Sources"
+msgstr "来源"
+
+msgid "Tap to switch a source on"
+msgstr "点击打开源"
+
+msgid "Nothing here for this language."
+msgstr "这里没有适用于此语言的内容。"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "All languages"
+msgstr "所有语言"
+
+msgid "Loading the list of sources…"
+msgstr "加载来源列表…"
+
+msgid "Extension repository"
+msgstr "扩展库"
+
+msgid "Address of the repository"
+msgstr "存储库的地址"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Switch this source off"
+msgstr "关闭此源"
+
+msgid "Sources of %s…"
+msgstr "%s 的源代码…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d个来源"
+
+msgid "Remove this repository"
+msgstr "删除此储存库"
+
+msgid "Add an extension repository…"
+msgstr "添加扩展库…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "您在Mihon或其分支中使用的地址"
+
+msgid "How sources work"
+msgstr "来源如何工作"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "按住一个键可关机"
+
+msgid "Stopped: %s"
+msgstr "停止: %s"
+
+msgid "making the comic"
+msgstr "制作漫画"
+
+msgid "page %d of %d"
+msgstr ""
+
+msgid "waiting"
+msgstr "等待"
+
+msgid "Try again"
+msgstr "重试"
+
+msgid "Do this one next"
+msgstr "下一步做这个"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Downloads"
+msgstr "下载"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d个档案"
+
+msgid "Nothing is being downloaded."
+msgstr "没有下载任何内容。"
+
+msgid "Go on"
+msgstr "继续"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Try all failed ones again"
+msgstr "重试所有失败的方法"
+
+msgid "Empty the queue"
+msgstr "清空队列"
+
+msgid "Empty the queue?"
+msgstr "清空队列？"
+
+msgid "Empty"
+msgstr "空，空了"
+
+msgid "Best on this reader"
+msgstr "这个读者最喜欢的"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "固定布局,对于其他阅读器和应用程序也一样"
+
+msgid "Nothing"
+msgstr "什么都没有"
+
+msgid "Margins"
+msgstr "页边距"
+
+msgid "Margins and page numbers"
+msgstr "页边空白和页码"
+
+msgid "Split"
+msgstr "分裂"
+
+msgid "Two pages, the right one first for manga"
+msgstr "两页，右边第一页是漫画"
+
+msgid "Turn"
+msgstr "转身"
+
+msgid "One page, the reader held sideways"
+msgstr "一页,读者侧着"
+
+msgid "Turn, then split"
+msgstr "转过来，然后分开"
+
+msgid "The whole picture first, then its halves"
+msgstr "先看整幅画，然后再看它的两半"
+
+msgid "Leave as they are"
+msgstr "让他们不要动"
+
+msgid "Enlarge to the screen"
+msgstr "放大到屏幕"
+
+msgid "Keeps the proportions"
+msgstr "保持比例"
+
+msgid "Fill the screen"
+msgstr "填满屏幕"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "拉伸一点,最多6 %"
+
+msgid "Never enlarge"
+msgstr "永远不要放大"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "小页面保持小；大页面总是缩小"
+
+msgid "Leave"
+msgstr "离开"
+
+msgid "Close wide gaps between rows"
+msgstr "行间间距要大"
+
+msgid "Close them both ways"
+msgstr "两边都关上"
+
+msgid "As the source says"
+msgstr "正如消息来源所说的那样"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "从右到左的日本漫画,当它是不为人知"
+
+msgid "Right to left"
+msgstr "从右到左"
+
+msgid "Left to right"
+msgstr "从左到右"
+
+msgid "None"
+msgstr "无"
+
+msgid "In the page's colour"
+msgstr "用页面的颜色"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "File"
+msgstr "档案"
+
+msgid "Crop"
+msgstr "剪切"
+
+msgid "How boldly to crop"
+msgstr "如何大胆地修剪"
+
+msgid "Only clean paper"
+msgstr "只用干净的纸张"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Also over dirty scans"
+msgstr "还有超过脏扫描"
+
+msgid "Double pages"
+msgstr "双页"
+
+msgid "Reading direction"
+msgstr "阅读方向"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Gaps between panels"
+msgstr "板之间的间隙"
+
+msgid "Cut long strips into screens"
+msgstr "将长条切成筛子"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "对于网络动画;剪切图片的平静部分"
+
+msgid "Gamma"
+msgstr "伽玛射线"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "黑白色调更深"
+
+msgid "Pale scans get real blacks"
+msgstr "浅色扫描得到真正的黑色"
+
+msgid "Smooth screentones"
+msgstr "平滑的屏幕音调"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "对于点状区域的波浪图案;稍微软一些"
+
+msgid "Sharpen"
+msgstr "锐化"
+
+msgid "Borders"
+msgstr "边界"
+
+msgid "To fill the screen around the page"
+msgstr "填充屏幕周围的页面"
+
+msgid "PNG with 16 grays"
+msgstr "PNG"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "屏幕上显示的正是这些;文件大于JPEG"
+
+msgid "JPEG quality"
+msgstr "JPEG质量"
+
+msgid "normal"
+msgstr "正常"
+
+msgid "Screen"
+msgstr "屏幕"
+
+msgid "For comics you want to take to another reader"
+msgstr "对于你想要带给另一个读者的漫画"
+
+msgid "Back to the usual settings"
+msgstr "回到通常的设置"
+
+msgid "How comics are made"
+msgstr "漫画是如何制作的"
+
+msgid "Each chapter"
+msgstr "每章"
+
+msgid "A whole volume"
+msgstr "一整卷"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "来源中提及的卷数；其他章节本身"
+
+msgid "Never"
+msgstr "从不"
+
+msgid "Every 6 hours"
+msgstr "每6小时服用一次"
+
+msgid "Every 12 hours"
+msgstr "每12小时一次"
+
+msgid "Once a day"
+msgstr "一天一次"
+
+msgid "Once a week"
+msgstr "每周一次"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "裁剪、双页、大小、灰度、文件格式"
+
+msgid "Sites and extension repositories"
+msgstr "站点和扩展库"
+
+msgid "A file is"
+msgstr "文件是"
+
+msgid "Go on in the background"
+msgstr "继续在后台工作"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "当您阅读或使用其他应用程序时,下载仍在运行"
+
+msgid "Keep the reader awake while downloading"
+msgstr "下载时请让读者保持清醒"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr ""
+
+msgid "Look for new chapters"
+msgstr "寻找新的章节"
+
+msgid "Delete chapters you have finished"
+msgstr "删除已读完的章节"
+
+msgid "Only files this app made"
+msgstr "仅此应用程序创建的文件"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "较小的图片来自MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "更快,而且对于这个屏幕来说还够好"
+
+msgid "Show adult sources and manga"
+msgstr "显示成人资源和漫画"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Manga Downloads"
+msgstr "漫画下载"
+
+msgid "Follow a series first."
+msgstr "先看一系列。"
+
+msgid "Looking for new chapters…"
+msgstr "寻找新的篇章…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d个新章节"
+
+msgid "No new chapters"
+msgstr "没有新章节"
+
+msgid "Its source is switched off."
+msgstr "电源关闭."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "在浏览或搜索下找到漫画,然后下载章节或关注它。 您关注的系列会在这里显示,并且有新章节数量。"
+
+msgid "Browse"
+msgstr "浏览"
+
+msgid "Downloads (%d)"
+msgstr "下载次数(%d )"
+
+msgid "Looked for new chapters %s"
+msgstr "查找新章节 %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "此网站检查是否有真正的浏览器,并且不会让读者进入"
+
+msgid "the site answered %d"
+msgstr "该网站回答 %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "许多语言，由志愿者团体翻译"
+
+msgid "Chapter %s"
+msgstr "%s章"
+
+msgid "One-shot"
+msgstr "一次性"
+
+msgid "this chapter is encrypted by the site"
+msgstr "本章由网站加密"
+
+msgid "no pages found"
+msgstr "没有找到页面"
+
+msgid "not an extension repository"
+msgstr "不是扩展库"
+
+msgid "no sources in it"
+msgstr "里面没有源"
+
+msgid "the server answered %d"
+msgstr "服务器回复了 %d"
+
+msgid "Manga downloaded"
+msgstr "漫画下载"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "库中有%d个文件"
+
+msgid "page %d: %s"
+msgstr "%d 页: %s"
+
+msgid "its source is gone"
+msgstr "它的来源已经不复存在"

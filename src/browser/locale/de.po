@@ -12,7 +12,7 @@ msgid "New tab"
 msgstr "Neuer Reiter"
 
 msgid "Tabs (%s)"
-msgstr "Tabs (%s"
+msgstr "Tabs (%s)"
 
 msgid "Bookmarks"
 msgstr "Lesezeichen"
@@ -45,10 +45,10 @@ msgid "Reader view"
 msgstr "Leseansicht"
 
 msgid "Full page (styles, pictures)"
-msgstr "Vollseite (Stile, Bilder"
+msgstr "Vollseite (Stile, Bilder)"
 
 msgid "Light mode (text only, faster)"
-msgstr "Leicht-Modus (nur Text, schneller"
+msgstr "Leicht-Modus (nur Text, schneller)"
 
 msgid "Text size…"
 msgstr "Textgröße…"
@@ -93,7 +93,7 @@ msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try
 msgstr "WLAN ist %s. Stellen Sie über Einstellungen > WLAN & FTP eine Verbindung zu einem Netzwerk her."
 
 msgid "on but not connected"
-msgstr "Eingeschaltet, aber nicht verbunden"
+msgstr "Eingeschaltet"
 
 msgid "This connection is not secure"
 msgstr "Diese Verbindung ist nicht sicher"
@@ -105,7 +105,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Jemand könnte sich als diese Seite ausgeben, also könnte es sein, dass jemand vorgibt, diese Seite zu sein. Wenn Sie dem Gerät vertrauen (z."
+"Jemand könnte vorgeben, diese Seite zu sein, oder sich als diese Seite ausgeben Wenn Sie dem Gerät vertrauen (zum Beispiel ein Gerät in Ihrem eigenen Netzwerk), können Sie trotzdem fortfahren."
 
 msgid "Site not found"
 msgstr "Die Seite wurde nicht gefunden"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Überprüfen Sie die Adresse auf Tippfehler und versuchen Sie es erneut."
+"Überprüfen Sie die Adresse auf Tippfehler und versuchen Sie es erneut"
 
 msgid "Stopped"
 msgstr "Gestoppt"
@@ -132,10 +132,10 @@ msgid "Try again"
 msgstr "Nochmal versuchen"
 
 msgid "Continue anyway (not secure)"
-msgstr "Trotzdem fortfahren (nicht sicher"
+msgstr "Trotzdem fortfahren (nicht sicher)"
 
 msgid "Open an archived copy (Wayback Machine)"
-msgstr "Eine archivierte Kopie öffnen (Wayback Machine"
+msgstr "Eine archivierte Kopie öffnen (Wayback Machine)"
 
 msgid "How to connect"
 msgstr "So stellen Sie eine Verbindung her"
@@ -180,7 +180,7 @@ msgid "Open in a new tab"
 msgstr "In einem neuen Tab öffnen"
 
 msgid "Bookmark link"
-msgstr "Setzen Sie den Link in Ihr Lesezeichen"
+msgstr "Link als Lesezeichen speichern"
 
 msgid "Copy link"
 msgstr "Link kopieren"
@@ -195,7 +195,7 @@ msgid "Open picture"
 msgstr "Öffne das Bild"
 
 msgid "Books/Downloads (it appears in your library)"
-msgstr "Bücher/Downloads (es erscheint in Ihrer Bibliothek"
+msgstr "Bücher/Downloads (es erscheint in Ihrer Bibliothek)"
 
 msgid "the Downloads folder"
 msgstr "Der Ordner Downloads"
@@ -217,7 +217,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"„Downloads“ holt sie im Hintergrund ab und kann sie fortsetzen (Links, die eine Anmeldung erfordern, funktionieren nur mit Speichern."
+"„Downloads“ holt sie im Hintergrund ab und kann sie fortsetzen (Links, die eine Anmeldung erfordern, funktionieren nur mit Speichern)."
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -235,13 +235,13 @@ msgid "%s (%s) is in %s"
 msgstr "%s (%s) ist in %s"
 
 msgid "Saved: %s"
-msgstr "Gespeichert: 10: %s"
+msgstr "Gespeichert: %s"
 
 msgid "Could not save the file"
 msgstr "Die Datei konnte nicht gespeichert werden"
 
 msgid "(empty)"
-msgstr "(leer"
+msgstr "(leer)"
 
 msgid "Choose"
 msgstr "Auswählen"
@@ -250,7 +250,7 @@ msgid "Start page"
 msgstr "Startseite"
 
 msgid "Tabs (hold one to close it)"
-msgstr "Tabs (halten Sie einen, um ihn zu schließen"
+msgstr "Tabs (halten Sie einen, um ihn zu schließen)"
 
 msgid "Close all"
 msgstr "Schließen Sie alle"
@@ -262,10 +262,10 @@ msgid "Open in new tab"
 msgstr "In neuem Tab öffnen"
 
 msgid "Bookmarks (hold to remove)"
-msgstr "Lesezeichen (zum Entfernen gedrückt halten"
+msgstr "Lesezeichen (zum Entfernen gedrückt halten)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Noch keine Lesezeichen. Öffnen Sie das Menü auf einer Seite und wählen Sie „Diese Seite als Lesezeichen hinzufügen."
+msgstr "Noch keine Lesezeichen. Öffnen Sie das Menü auf einer Seite und wählen Sie „Diese Seite als Lesezeichen hinzufügen“”."
 
 msgid "Clear"
 msgstr "Leeren"
@@ -316,7 +316,7 @@ msgid "Find"
 msgstr "Finden"
 
 msgid "Found “%s”. Use Find again for the next one."
-msgstr "„%s“ gefunden. Verwenden Sie für die nächste Datei erneut Suchen und dann noch einmal."
+msgstr "„%s“ gefunden”. Verwenden Sie zum nächsten Mal die Funktion „Suchen."
 
 msgid "“%s” is not on this page"
 msgstr "„%s“ ist nicht auf dieser Seite"
@@ -358,7 +358,7 @@ msgid "Fixed headers, pop-ups and consent banners"
 msgstr "Fixed Header, Pop-ups und Einwilligungsbanner"
 
 msgid "Ask sites not to track (DNT, GPC)"
-msgstr "Bitte Websites, nicht zu verfolgen (DNT, GPC"
+msgstr "Bitte Websites, nicht zu verfolgen (DNT, GPC)"
 
 msgid "Block third-party cookies"
 msgstr "Blockieren Sie Cookies von Drittanbietern"
@@ -376,7 +376,7 @@ msgid "Needed by many sites and browser checks; off: faster, quieter pages"
 msgstr "Von vielen Websites und Browser-Checks benötigt; aus: schnellere, leisere Seiten"
 
 msgid "Use secure connections first (HTTPS)"
-msgstr "Verwenden Sie zuerst sichere Verbindungen (HTTPS"
+msgstr "Verwenden Sie zuerst sichere Verbindungen (HTTPS)"
 
 msgid "Light mode for every site"
 msgstr "Lichtmodus für jeden Standort"
@@ -403,7 +403,7 @@ msgid "Clear cookies?"
 msgstr "Cookies löschen?"
 
 msgid "You will be logged out of every site."
-msgstr "Sie werden von allen Seiten abgemeldet und müssen sich neu anmelden."
+msgstr "Sie werden von allen Seiten abgemeldet."
 
 msgid "Cookies cleared"
 msgstr "Cookies gelöscht"
@@ -442,16 +442,16 @@ msgid "Browser settings"
 msgstr "Browsereinstellungen"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Dieser Link benötigt JavaScript (in den Browsereinstellungen deaktiviert"
+msgstr "Dieser Link benötigt JavaScript (in den Browsereinstellungen deaktiviert)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "E-Mail- und Telefonlinks können hier nicht geöffnet werden"
 
 msgid "Install the Downloads app to open magnet links"
-msgstr "Installieren Sie die Downloads-App, um Magnetlinks zu öffnen und die Downloads-App auf Ihrem Smartphone zu"
+msgstr "Installieren Sie die Downloads-App, um Magnet-Links zu öffnen"
 
 msgid "Close a tab first (8 at most)"
-msgstr "Schließen Sie zuerst einen Tab (maximal 8"
+msgstr "Schließen Sie zuerst einen Tab (maximal 8)"
 
 msgid "Search or enter an address"
 msgstr "Suchen oder Adresse eingeben"
@@ -496,7 +496,7 @@ msgid "File"
 msgstr "Datei"
 
 msgid "This is a file, not a web page (%s, %s)."
-msgstr "Dies ist eine Datei, keine Webseite (%s, %s) Das ist eine Datei, keine Webseite."
+msgstr "Dies ist eine Datei, keine Webseite (%s, %s)."
 
 msgid "unknown type"
 msgstr "Typ unbekannt"
@@ -508,7 +508,7 @@ msgid "This button does nothing here"
 msgstr "Diese Schaltfläche macht hier nichts"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Diese Schaltfläche benötigt JavaScript (in den Browsereinstellungen deaktiviert"
+msgstr "Diese Schaltfläche benötigt JavaScript (in den Browsereinstellungen deaktiviert)"
 
 msgid "Password"
 msgstr "Passwort"
@@ -546,28 +546,28 @@ msgid "Brave Search"
 msgstr "Brave Search"
 
 msgid "Google (basic)"
-msgstr "Google (einfach"
+msgstr "Google (einfach)"
 
 msgid "Phone (Chrome on Android)"
-msgstr "Telefon (Chrome auf Android"
+msgstr "Telefon (Chrome auf Android)"
 
 msgid "Phone-sized pages; best layout on this screen"
 msgstr "Seiten in Handygröße; bestes Layout auf diesem Bildschirm"
 
 msgid "Computer (Chrome on Windows)"
-msgstr "Computer (Chrome unter Windows"
+msgstr "Computer (Chrome unter Windows)"
 
 msgid "Full desktop pages (small text)"
-msgstr "Vollständige Desktop-Seiten (kleiner Text"
+msgstr "Vollständige Desktop-Seiten (kleiner Text)"
 
 msgid "Honest (GlyphexOS)"
-msgstr "Honest (GlyphexOS"
+msgstr "Honest (GlyphexOS)"
 
 msgid "Says what it is; some sites send simpler pages"
 msgstr "Sagt, was es ist; einige Seiten senden einfachere Seiten"
 
 msgid "Project Gutenberg (free books)"
-msgstr "Projekt Gutenberg (freie Bücher"
+msgstr "Projekt Gutenberg (freie Bücher)"
 
 msgid "Standard Ebooks"
 msgstr "Standard Ebooks"

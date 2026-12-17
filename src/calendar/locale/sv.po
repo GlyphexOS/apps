@@ -1,0 +1,328 @@
+# calendar: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(ingen titel)"
+
+msgid "All day"
+msgstr "Hela dagen"
+
+msgid "the server answered %d"
+msgstr "servern svarade %d"
+
+msgid "not a calendar"
+msgstr "inte en kalender"
+
+msgid "Does not repeat"
+msgstr "Upprepar sig inte"
+
+msgid "Every day"
+msgstr "Varje dag"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Varje vardag (måndag till fredag)"
+
+msgid "Every week"
+msgstr "Varje vecka"
+
+msgid "Every two weeks"
+msgstr "Varannan vecka"
+
+msgid "Every month, on this date"
+msgstr "Varje månad, på detta datum"
+
+msgid "Every month, on this weekday"
+msgstr "Varje månad, på denna vardag"
+
+msgid "Every year"
+msgstr "Varje år"
+
+msgid "until %s"
+msgstr "tills %s"
+
+msgid "Repeats"
+msgstr "Upprepar"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "When it starts"
+msgstr "När det börjar"
+
+msgid "5 minutes before"
+msgstr "5 minuter innan"
+
+msgid "10 minutes before"
+msgstr "10 minuter innan"
+
+msgid "30 minutes before"
+msgstr "30 minuter innan"
+
+msgid "1 hour before"
+msgstr "1 timme före"
+
+msgid "2 hours before"
+msgstr "2 timmar innan"
+
+msgid "1 day before"
+msgstr "1 dag innan"
+
+msgid "2 days before"
+msgstr "2 dagar innan"
+
+msgid "%d minutes before"
+msgstr "%d minuter sedan"
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "Hour"
+msgstr "Timme"
+
+msgid "Minutes"
+msgstr "Minuter"
+
+msgid "What is it?"
+msgstr "Vad är det?"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Starts"
+msgstr "Startar"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Slutar"
+
+msgid "Until and including"
+msgstr "Till och med"
+
+msgid "Repeat"
+msgstr "Upprepa"
+
+msgid "Repeat until"
+msgstr "Upprepa tills"
+
+msgid "for ever"
+msgstr "för evigt"
+
+msgid "For ever"
+msgstr "För evigt"
+
+msgid "Choose a day…"
+msgstr "Välj en dag…"
+
+msgid "Reminder"
+msgstr "Påminnelse"
+
+msgid "Place"
+msgstr "Plats"
+
+msgid "Note"
+msgstr "Anteckning"
+
+msgid "New event"
+msgstr "Ny händelse"
+
+msgid "Change the event"
+msgstr "Ändra händelsen"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Reminder: %s"
+msgstr "Påminnelse: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Från kalendern ”%s"
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "Only this day"
+msgstr "Bara denna dag"
+
+msgid "This and all later ones"
+msgstr "Detta och alla senare"
+
+msgid "The whole series"
+msgstr "Hela serien"
+
+msgid "Delete “%s”?"
+msgstr "Radera ”%s”?"
+
+msgid "Change"
+msgstr "Ändra"
+
+msgid "Copy to mine"
+msgstr "Kopia till min"
+
+msgid "Copied to your own events"
+msgstr "Kopieras till dina egna händelser"
+
+msgid "Event"
+msgstr "Event"
+
+msgid "read %s"
+msgstr "läs %s"
+
+msgid "finished %s"
+msgstr "%s slutfört"
+
+msgid "Nothing planned"
+msgstr "Inget planerat"
+
+msgid "and %d more"
+msgstr "och %d mer"
+
+msgid "What comes next"
+msgstr "Vad händer härnäst"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Inget planerat för nästa år. Tryck på + för att lägga till något."
+
+msgid "today"
+msgstr "idag"
+
+msgid "tomorrow"
+msgstr "imorgon"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "på %s dag"
+msgstr[1] "om %s dagar"
+
+msgid "Address of the calendar"
+msgstr "Adress till kalendern"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "Loading the calendar…"
+msgstr "Laddar kalendern…"
+
+msgid "Not added"
+msgstr "Inte tillagd"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Använd adressen som slutar på .ics: i Google Kalender är det ”Hemlig adress i iCal-format” i kalenderns inställningar; i Nextcloud är det ”Kopiera prenumerationslänk”."
+
+msgid "%s added"
+msgstr "%s tillagd"
+
+msgid "Jewish holidays"
+msgstr "Judiska helgdagar"
+
+msgid "Muslim holidays"
+msgstr "Muslimska helgdagar"
+
+msgid "Christian holidays"
+msgstr "Kristna helgdagar"
+
+msgid "Hindu holidays"
+msgstr "Hinduiska helgdagar"
+
+msgid "Holidays"
+msgstr "Helgdagar"
+
+msgid "Not loaded: %s"
+msgstr "Inte lastad: %s"
+
+msgid "Loaded %s"
+msgstr "Laddat %s"
+
+msgid "Rename…"
+msgstr "Byt namn…"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Add a calendar by its address…"
+msgstr "Lägg till en kalender med dess adress…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, valfri .ics-adress. Visas bara här, inte ändrad."
+
+msgid "Add holidays…"
+msgstr "Lägg till helgdagar…"
+
+msgid "Of a country or a religion"
+msgstr "Av ett land eller en religion"
+
+msgid "Load the calendars again"
+msgstr "Ladda kalendrarna igen"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Gjorde sig själv när du öppnar appen och en dag har gått"
+
+msgid "Loading…"
+msgstr "Laddar…"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "Show how much I read"
+msgstr "Visa hur mycket jag läser"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "En liten bar i månaden, och böckerna blev klara på en dag"
+
+msgid "Import an .ics file…"
+msgstr "Importera en"
+
+msgid "Choose a calendar file"
+msgstr "Välj en kalenderfil"
+
+msgid "Export my events"
+msgstr "Exportera mina händelser"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Som Dokument/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Sparas som Dokument/Calendar"
+
+msgid "Calendars"
+msgstr "Kalendrar"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Tryck för att visa eller dölja, håll ned för att byta namn på eller ta bort"
+
+msgid "Week"
+msgstr "Vecka"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Month"
+msgstr "Månad"
+
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "Today"
+msgstr "Idag"
+
+msgid "No events in that file."
+msgstr "Inga händelser i den filen."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Lägg till %d evenemang?"
+msgstr[1] "Vill du lägga till %d evenemang?"

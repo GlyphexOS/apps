@@ -1,0 +1,84 @@
+# hangman: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Normal"
+msgstr "ปกติ"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Your friend's word"
+msgstr "คำพูดของเพื่อนคุณ"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "ชนะ %d · แพ้ %d · สถิติรวม %d (ยอดเยี่ยม %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s ผิดพลาด %s เหลืออยู่"
+
+msgid "Not in the word: %s"
+msgstr "ไม่ใช่ในคำว่า: %s"
+
+msgid "No wrong guesses yet"
+msgstr "ยังไม่ได้เดาผิดเลย ยังไม่มีอะไรผิดพลาด"
+
+msgid "You got it!"
+msgstr "นายทำได้แล้ว!"
+
+msgid "The word was:"
+msgstr "คำพูดคือ:"
+
+msgid "Next word"
+msgstr "คำถัดไป"
+
+msgid "Hint"
+msgstr "คำใบ้"
+
+msgid "Options"
+msgstr "ตัวเลือก"
+
+msgid "No guess left to pay for a hint"
+msgstr "ไม่มีใครเดาได้อีกแล้วที่จะจ่ายเงินเพื่อขอคำแนะนำ"
+
+msgid "All categories"
+msgstr "ทุกหมวดหมู่ ทุกประเภท"
+
+msgid "%s words"
+msgstr "%s คำ"
+
+msgid "Hangman"
+msgstr "ผูกคอตาย"
+
+msgid "Category"
+msgstr "หมวดหมู่"
+
+msgid "Two players"
+msgstr "ผู้เล่นสองคน"
+
+msgid "Type a word for a friend to guess"
+msgstr "พิมพ์คำใดคำหนึ่งให้เพื่อนของคุณเดา"
+
+msgid "A word for your friend"
+msgstr "ขอบคุณเพื่อนของคุณนะคะ ขอบคุณมากๆเลยค่ะ"
+
+msgid "Letters and spaces"
+msgstr "ตัวอักษรและช่องว่าง"
+
+msgid "Play"
+msgstr "เล่าเรื่อง"
+
+msgid "At least two letters"
+msgstr "อย่างน้อยก็สองตัวอักษร"
+
+msgid "Give up"
+msgstr "ยอมแพ้ซะ อย่ายอมแพ้"

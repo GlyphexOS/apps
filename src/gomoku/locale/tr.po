@@ -1,0 +1,149 @@
+# gomoku: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Two players"
+msgstr "İki oyuncu"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Siz (%s) vs bilgisayar · %s"
+
+msgid "Thinking…"
+msgstr "Düşünüyor…"
+
+msgid "%s to play"
+msgstr "Oynamak için %s"
+
+msgid "Black"
+msgstr "Siyah"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "Your move"
+msgstr "Hareket senin"
+
+msgid "Five or more in a row wins"
+msgstr "Beş veya daha fazla sıralı kart kazanır"
+
+msgid "Exactly five in a row wins"
+msgstr "Tam olarak beş sıra kazanır"
+
+msgid "%s wins"
+msgstr "%s kazandı"
+
+msgid "You win!"
+msgstr "Kazandın!"
+
+msgid "The computer wins"
+msgstr "Bilgisayar kazanır"
+
+msgid "Look"
+msgstr "Bak"
+
+msgid "New game"
+msgstr "Yeni oyun"
+
+msgid "Draw: the board is full"
+msgstr "Çekim: Taht dolu"
+
+msgid "Look ahead (at most)"
+msgstr "Öne bak (en fazla)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s hamle"
+msgstr[1] "%s hamle"
+
+msgid "Thinking time"
+msgstr "Düşünme zamanı"
+
+msgid "%s s at most"
+msgstr "En fazla %s s"
+
+msgid "Moves considered"
+msgstr "Hareketler düşünülmüş"
+
+msgid "Randomness"
+msgstr "Rastgelelik"
+
+msgid "Attack or defence"
+msgstr "Saldırı ya da savunma"
+
+msgid "Custom computer"
+msgstr "Özel bilgisayar"
+
+msgid "Gomoku"
+msgstr "Gomoku"
+
+msgid "five or more"
+msgstr "beş veya daha fazla"
+
+msgid "exactly five"
+msgstr "tam beş"
+
+msgid "Level"
+msgstr "Seviye"
+
+msgid "Thinks a few seconds"
+msgstr "Birkaç saniye düşünür"
+
+msgid "Opponent"
+msgstr "Rakip"
+
+msgid "The computer"
+msgstr "Bilgisayar"
+
+msgid "A friend on this reader"
+msgstr "Bu okuyucu üzerinde bir arkadaşım var"
+
+msgid "Who starts"
+msgstr "Kim başlar"
+
+msgid "You (black)"
+msgstr "Sen (siyah)"
+
+msgid "Random"
+msgstr "Rastgele"
+
+msgid "Rules"
+msgstr "Kurallar"
+
+msgid "Five or more in a row"
+msgstr "Beş veya daha fazlası birbiri ardınca"
+
+msgid "Exactly five"
+msgstr "Tam beş"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Tam olarak beş (üst çizgiler kazanmaz)"
+
+msgid "Statistics"
+msgstr "İstatistikler"
+
+msgid "%s won, %s lost at %s"
+msgstr ""
+
+msgid "No games yet"
+msgstr "Henüz maç yok"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Options"
+msgstr "Seçenekleri"

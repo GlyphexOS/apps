@@ -1,0 +1,148 @@
+# gomoku: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "简单"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "困难"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Two players"
+msgstr "两个玩家"
+
+msgid "You (%s) vs computer · %s"
+msgstr ""
+
+msgid "Thinking…"
+msgstr "思考中…"
+
+msgid "%s to play"
+msgstr "%s 要玩"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Your move"
+msgstr "下一步是你的"
+
+msgid "Five or more in a row wins"
+msgstr "连续出现五个或五个以上的卡牌即可获胜"
+
+msgid "Exactly five in a row wins"
+msgstr "连续五个牌组合就能赢"
+
+msgid "%s wins"
+msgstr "%s 胜出"
+
+msgid "You win!"
+msgstr "你赢了！"
+
+msgid "The computer wins"
+msgstr "电脑赢了"
+
+msgid "Look"
+msgstr "听着"
+
+msgid "New game"
+msgstr "新游戏"
+
+msgid "Draw: the board is full"
+msgstr "平局:牌桌上牌满了"
+
+msgid "Look ahead (at most)"
+msgstr "向前看(最多)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s步"
+
+msgid "Thinking time"
+msgstr "思考的时间"
+
+msgid "%s s at most"
+msgstr "最多可达 %s s"
+
+msgid "Moves considered"
+msgstr "考虑过移动"
+
+msgid "Randomness"
+msgstr "随机性"
+
+msgid "Attack or defence"
+msgstr "攻击或防御"
+
+msgid "Custom computer"
+msgstr "定制电脑"
+
+msgid "Gomoku"
+msgstr "五目"
+
+msgid "five or more"
+msgstr "五个或更多"
+
+msgid "exactly five"
+msgstr "整整五个"
+
+msgid "Level"
+msgstr "级别"
+
+msgid "Thinks a few seconds"
+msgstr "想了几秒钟"
+
+msgid "Opponent"
+msgstr "对手"
+
+msgid "The computer"
+msgstr "电脑"
+
+msgid "A friend on this reader"
+msgstr "一个朋友在这个读者"
+
+msgid "Who starts"
+msgstr "谁先开场"
+
+msgid "You (black)"
+msgstr "你(黑人 )"
+
+msgid "Random"
+msgstr "随机"
+
+msgid "Rules"
+msgstr "规则"
+
+msgid "Five or more in a row"
+msgstr "连续五个或更多"
+
+msgid "Exactly five"
+msgstr "整整五个"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "准确地五个(上线不胜)"
+
+msgid "Statistics"
+msgstr "统计"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s 胜利, %s 在 %s 失败"
+
+msgid "No games yet"
+msgstr "还没有比赛"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Options"
+msgstr "选项"

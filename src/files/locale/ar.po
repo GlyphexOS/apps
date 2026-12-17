@@ -1,0 +1,273 @@
+# files: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "اختار ملفا"
+
+msgid "could not delete %s"
+msgstr "لم يكن من الممكن حذف %s"
+
+msgid "missing: %s"
+msgstr "المفقود: %s"
+
+msgid "folders nested too deeply"
+msgstr "المجلدات متداخلة في عمق كبير"
+
+msgid "cannot copy a folder into itself"
+msgstr "لا يمكن نسخ مجلد إلى نفسه"
+
+msgid "Cannot open %s: %s"
+msgstr "لا يمكن فتح %s: %s"
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "SD card"
+msgstr "بطاقة SD"
+
+msgid "Attach %s"
+msgstr "أرفق %s"
+
+msgid "Attach"
+msgstr "مرفق"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "%s selected"
+msgstr "تم اختيار %s"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "تم نسخ %s: افتح مجلدا واختر لصق"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s لنقلها: افتح مجلدا واختر لصق"
+
+msgid "Delete %s item%s?"
+msgstr "هل تريد حذف البند %s من %s؟"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "ويتم حذفها من بطاقة الذاكرة الثابتة SD. وهذا لا يمكن إلغاؤه."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Deleted"
+msgstr "تم الحذف"
+
+msgid "%s could not be deleted"
+msgstr "لم يكن من الممكن حذف %s"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Paste %s"
+msgstr "لصق %s"
+
+msgid "Copying %s: %d%%"
+msgstr "نسخ %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "توقفت: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "تم نقله "
+
+msgid "Copied "
+msgstr "تم النسخ "
+
+msgid "New folder"
+msgstr "مجلد جديد"
+
+msgid "Folder name"
+msgstr "اسم المجلد"
+
+msgid "Create"
+msgstr "ابتكار"
+
+msgid "“%s” already exists"
+msgstr "“%s” موجود بالفعل"
+
+msgid "Could not create the folder"
+msgstr "لم يكن من الممكن إنشاء المجلد"
+
+msgid "Sort by…"
+msgstr "الترتيب حسب…"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Newest first"
+msgstr "أحدث أولاً"
+
+msgid "Largest first"
+msgstr "الأكبر أولا"
+
+msgid "Sort by"
+msgstr "الترتيب حسب"
+
+msgid "Date (newest first)"
+msgstr "التاريخ (أحدث أولا)"
+
+msgid "Size (largest first)"
+msgstr "الحجم (أكبر أولا)"
+
+msgid "Type"
+msgstr "النوع"
+
+msgid "Hide hidden files"
+msgstr "إخفاء الملفات المخفية"
+
+msgid "Show hidden files"
+msgstr "أظهر الملفات المخفية"
+
+msgid "Storage"
+msgstr "التخزين"
+
+msgid "%s free of %s"
+msgstr "%s خالية من %s"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Clear the clipboard"
+msgstr "أزل بريدك الإلكتروني من قائمة البريد"
+
+msgid "Not found: %s"
+msgstr "لم يوجد: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "لا يوجد تطبيق مركب يفتح هذا النوع من الملفات"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "مدير القراءة"
+
+msgid "App"
+msgstr "التذييل"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "افتح “%s” بـ"
+
+msgid "Forget choice"
+msgstr "لا خيار"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "لا يوجد تطبيق يفتح هذا النوع من الملفات."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "لا يمكن فتح “%s”"
+
+msgid "Open with…"
+msgstr "فتح باستخدام…"
+
+msgid "Where: %s"
+msgstr "المكان: %s"
+
+msgid "Size: %s%s"
+msgstr "الحجم: %s%s"
+
+msgid " in %d file%s"
+msgstr " في %d ملف %s"
+
+msgid "Changed: %s"
+msgstr "تغير: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (يفتح دائما بـ %s)"
+
+msgid "Opens with: %s"
+msgstr "يبدأ ب: %s"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Could not rename: %s"
+msgstr "لم يكن من الممكن إعادة تسمية: %s"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "نسخ: افتح مجلدا واختر لصق"
+
+msgid "Move"
+msgstr "نقل"
+
+msgid "Open the new folder and tap Paste"
+msgstr "افتح المجلد الجديد واختر لصق"
+
+msgid "Delete “%s”?"
+msgstr "هل تحذف \"%s\"؟"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "ويتم حذف المجلد وكل ما يحتويه من بطاقة الذاكرة السحابية."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "ويتم حذف الملف من بطاقة الذاكرة الثابتة. وهذا لا يمكن إلغاؤه."
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Books"
+msgstr "الكتب"
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Pictures"
+msgstr "الصور"
+
+msgid "Notes"
+msgstr "الملاحظات"
+
+msgid "Sketches"
+msgstr "رسومات"
+
+msgid "Apps"
+msgstr "التطبيقات"
+
+msgid "Fonts"
+msgstr "الخطوط"
+
+msgid "SD card (everything)"
+msgstr "بطاقة SD (كل شيء)"
+
+msgid "Places"
+msgstr "الأماكن"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "No matching files here."
+msgstr "لا توجد ملفات متطابقة هنا."
+
+msgid "This folder is empty."
+msgstr "هذا المجلد فارغ."

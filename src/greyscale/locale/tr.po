@@ -1,0 +1,273 @@
+# greyscale: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%2$d'ten %1$d"
+
+msgid "One moment"
+msgstr "Bir dakika"
+
+msgid "Page or file %d of %d"
+msgstr "Sayfa veya dosya %d / %d"
+
+msgid "%s saved so far"
+msgstr "%s şimdiye kadar kaydedildi"
+
+msgid "Making it grey"
+msgstr "Gri hale getiriyor"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "Uzun bir çizgi roman birkaç dakika alır. Her an durdurabilirsiniz: tamamlanan şey kalır ve üzerinde çalışılan dosya renklerini koruyor."
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "not enough free space on the card"
+msgstr "kartta yeteri kadar boş alan yok"
+
+msgid "%s (grey)"
+msgstr "%s (gri)"
+
+msgid "%s grey now (%s)."
+msgstr "%s şimdi gri (%s)."
+
+msgid "file is"
+msgstr "dosya is"
+
+msgid "files are"
+msgstr "dosyaları"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s, %s oldu: %s %% az."
+
+msgid "%s grey already."
+msgstr "%s zaten gri."
+
+msgid "file was"
+msgstr "dosya was"
+
+msgid "files were"
+msgstr "dosyalar vardı"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s olduğu gibi bırakıldı (yazılamayan bir biçimde veya hasar görmüş)."
+
+msgid "picture was"
+msgstr "resim var"
+
+msgid "pictures were"
+msgstr "resimler vardı"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Durduruldu: gerisi değişmedi."
+
+msgid "… and %s more"
+msgstr "… ve %s daha fazlası"
+
+msgid "Nothing was changed."
+msgstr "Hiçbir şey değişmedi."
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Not converted"
+msgstr "Dönüşmüş değil"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Nothing to do"
+msgstr "Yapacak bir şey yok"
+
+msgid "%s selected"
+msgstr "%s seçildi"
+
+msgid "%s · tap to select"
+msgstr "%s · seçmek için dokun"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Orijinallerin yerini değiştirirler: renkler sonsuza dek kaybolur."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "Gri kopyalar Resimler/Grayscale'e gider; orijinaller kalır."
+
+msgid "Convert"
+msgstr "Dönüştür"
+
+msgid "Pictures"
+msgstr "Resimler"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Henüz resim yok. Bazılarını Tarayıcınız veya İndirmeler uygulaması ile indirebilirsiniz, ya da USB, FTP veya KDE Connect üzerinden kopyalayıp buraya geri dönebilirsiniz."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Sadece resimler değişir; metin, notlar ve kitaptaki yeriniz kalır.\n"
+"\n"
+"Değiştir: gri versiyon kitabın yerini alır. Her ikisini de koruyun: yanına “… (gri)” olarak eklenmiştir."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s yine 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBR dosyası CBZ dosyası haline gelir ve başlar"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBR dosyaları CBZ dosyası haline gelir ve başlar"
+
+msgid "book or comic"
+msgstr "kitap veya çizgi roman"
+
+msgid "books and comics"
+msgstr "kitaplar ve çizgi romanlar"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Keep both"
+msgstr "İkisini de tut"
+
+msgid "Replace"
+msgstr "Yer değiştir"
+
+msgid "Search: “%s”"
+msgstr "Ara: “%s”"
+
+msgid "Search…"
+msgstr "Ara…"
+
+msgid "Title, author or series"
+msgstr "Başlık, yazar veya seri"
+
+msgid "Search books"
+msgstr "Kitapları arayın"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Show everything"
+msgstr "Her şeyi göster"
+
+msgid "Show books only"
+msgstr "Sadece kitapları göster"
+
+msgid "Show comics only"
+msgstr "Sadece çizgi romanları göster"
+
+msgid "Select all shown"
+msgstr "Gösterilen her şeyi seçin"
+
+msgid "For a whole series: search for it first"
+msgstr "Tüm bir seri için: önce arayın"
+
+msgid "Select none"
+msgstr "Hiçbir şey seçme"
+
+msgid "Books & comics"
+msgstr "Kitaplar ve çizgi romanlar"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Kütüphanede henüz EPUB, CBZ veya CBR dosyaları yok. (PDF ve MOBI kitapları değiştirilemez"
+
+msgid "Nothing matches."
+msgstr "Hiçbir şey eşleşmedi."
+
+msgid "High"
+msgstr "Yüksek"
+
+msgid "Largest files"
+msgstr "En büyük dosyalar"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "No visible difference on this screen"
+msgstr "Bu ekranda görünen bir fark yok"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "En küçük dosyalar; ince desenler biraz kaybeder"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "İndirmeler, Resimler ve diğer dizinlerinizden"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "EPUB, CBZ ve CBR dosyalarının içindeki resimler"
+
+msgid "Keep the original pictures"
+msgstr "Orijinal fotoğrafları saklayın"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Kapalı: Gri resim orijinalin yerini alır"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "Aç: gri kopyalar Resimler/Grayscale'e gider"
+
+msgid "Shrink to the screen"
+msgstr "Ekrana küçült"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "%s × %s'den büyük: en hızlı açılır, ama yakınlaştırmak için daha az detay"
+
+msgid "Stronger contrast"
+msgstr "Daha güçlü kontrast"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "En koyu gri siyah, en açık beyaz olur"
+
+msgid "Quality of JPEG pictures"
+msgstr "JPEG resimlerin kalitesi"
+
+msgid "That file is gone"
+msgstr "Dosya yok"
+
+msgid "Make its pictures grey?"
+msgstr "Resimlerini gri mi yapsın?"
+
+msgid "Grey already"
+msgstr "Grey zaten"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s'de renk yok. Yapacak bir şey yok."
+
+msgid "Make this picture grey?"
+msgstr "Bu resmi gri mi yapıyorsun?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"Bu kopya, Resimler/Grayscale'e gidecekti."
+
+msgid "Make a copy"
+msgstr "Bir kopya yap"
+
+msgid "Greyscale"
+msgstr "Gri tonları"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Bu ekran gri tonları gösteriyor. Renk olmadan dosyalar daha küçük ve daha hızlı açılır."

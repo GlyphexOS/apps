@@ -1,0 +1,246 @@
+# chess: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Lätt"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Hard"
+msgstr "Svår"
+
+msgid "Custom"
+msgstr "Egen"
+
+msgid "%s wins by checkmate"
+msgstr "%s vinner med schackmatt"
+
+msgid "White"
+msgstr "Vit"
+
+msgid "Black"
+msgstr "Svart"
+
+msgid "Checkmate: you win!"
+msgstr "Schackmatt: du vinner!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Schackmatt: datorn vinner"
+
+msgid "Draw: stalemate"
+msgstr "Oavgjort: dödläge"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Oavgjort: 50 drag utan slag eller bondedrag, med undantag för ett slag eller en bonde"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Oavgjort: inte tillräckligt många pjäser för att ge mat"
+
+msgid "Draw: the same position three times"
+msgstr "Draw: samma position tre gånger"
+
+msgid "Two players"
+msgstr "Två spelare"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Du (%s) mot datorn · %s"
+
+msgid "Thinking…"
+msgstr "Tänker…"
+
+msgid "%s to move%s"
+msgstr "%s för att flytta%s"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "Ditt drag%s"
+
+msgid " · you are in check!"
+msgstr " · du är i schack!"
+
+msgid "No moves yet"
+msgstr "Inga drag ännu"
+
+msgid "Queen"
+msgstr "Drottning"
+
+msgid "Rook"
+msgstr "Rök"
+
+msgid "Bishop"
+msgstr "Biskop"
+
+msgid "Knight"
+msgstr "Riddare"
+
+msgid "Promote to"
+msgstr "Befordra till"
+
+msgid "Game over"
+msgstr "Game over"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d vunna, %d förlorade, %d oavgjorda."
+
+msgid "Look at the board"
+msgstr "Titta på tavlan"
+
+msgid "New game"
+msgstr "Nytt spel"
+
+msgid "Search depth"
+msgstr "Sökdjup"
+
+msgid "moves ahead it may look"
+msgstr "går framåt kan det se ut"
+
+msgid "%s plies"
+msgstr "%s lager"
+
+msgid "Thinking time"
+msgstr "Tid att tänka"
+
+msgid "the most it thinks per move"
+msgstr "det högsta den tänker per drag"
+
+msgid "Randomness"
+msgstr "Slumpmässighet"
+
+msgid "how loosely it picks among good moves"
+msgstr "hur löst den väljer bland bra drag"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Misstag"
+
+msgid "chance of a random move"
+msgstr "chans till ett slumpmässigt drag"
+
+msgid "Draws"
+msgstr "Oavgjort"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "under 0 är den glad att dra, över 0 spelar den vidare"
+
+msgid "avoids (%s)"
+msgstr "undviker (%s)"
+
+msgid "accepts (%s)"
+msgstr "accepterar (%s)"
+
+msgid "Piece activity"
+msgstr "Pjäsaktivitet"
+
+msgid "how much it values active pieces"
+msgstr "hur mycket den värderar aktiva pjäser"
+
+msgid "King safety"
+msgstr "Säkerhet är kung"
+
+msgid "how much it shelters its king"
+msgstr "hur mycket den skyddar sin konung"
+
+msgid "Pawn structure"
+msgstr "Bönestruktur"
+
+msgid "passed, isolated pawns"
+msgstr "passerade, isolerade bönder"
+
+msgid "Positional weight"
+msgstr "Positionell vikt"
+
+msgid "position against material"
+msgstr "position mot material"
+
+msgid "Custom computer"
+msgstr "Anpassad dator"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Opening book"
+msgstr "Öppningsbok"
+
+msgid "known first moves, for variety"
+msgstr "kända första drag, för variation"
+
+msgid "Computer"
+msgstr "Dator"
+
+msgid "A friend"
+msgstr "En vän"
+
+msgid "YOU PLAY"
+msgstr "DU SPELAR"
+
+msgid "Random"
+msgstr "Slumpvis"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d vunna · %d förlorade · %d oavgjorda på denna nivå"
+
+msgid "No games at this level yet"
+msgstr "Inga spel på denna nivå ännu"
+
+msgid "Adjust the custom computer…"
+msgstr "Justera den anpassade datorn…"
+
+msgid "Start"
+msgstr "Starta"
+
+msgid "New"
+msgstr "Ny"
+
+msgid "Undo"
+msgstr "Ångra"
+
+msgid "Hint"
+msgstr "Tips"
+
+msgid "Flip"
+msgstr "Vänd"
+
+msgid "More"
+msgstr "Mer"
+
+msgid "Thinking of a hint…"
+msgstr "Funderar på en antydan…"
+
+msgid "Hint: %s"
+msgstr "Tips: %s"
+
+msgid "Chess"
+msgstr "Schack"
+
+msgid " · two players"
+msgstr " · två spelare"
+
+msgid "Resign"
+msgstr "Avgå"
+
+msgid "You resigned"
+msgstr "Du avgick"
+
+msgid "Hide coordinates"
+msgstr "Dölj koordinater"
+
+msgid "Show coordinates"
+msgstr "Visa koordinater"
+
+msgid "Custom computer…"
+msgstr "Anpassad dator…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Kopiera position (FEN) till Anteckningar"
+
+msgid "Saved in Notes"
+msgstr "Sparas i Anteckningar"

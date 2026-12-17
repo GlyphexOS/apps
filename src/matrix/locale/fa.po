@@ -1,0 +1,720 @@
+# matrix: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "نمی‌توان به کارگزار ماتریکس در “%s” دسترسی پیدا کرد. آدرس و وای فای را چک کنید."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "این سرور فقط ورود تک‌نفره را اجازه می‌دهد. در دستگاه دیگری وارد شوید، یک نشانه ورود را در آنجا ایجاد کنید (یا از «با نشانه وارد شوید» استفاده کنید) و آن را اینجا وارد کنید."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS در Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "ورود به سیستم شکست خورد: %s"
+
+msgid "Cannot reach that server."
+msgstr "به آن کارگزار دسترسی ندارم."
+
+msgid "The server signed this device out."
+msgstr "سرور این دستگاه را امضا کرد."
+
+msgid "Invitation"
+msgstr "دعوتنامه"
+
+msgid "Empty room"
+msgstr "اتاق خالي"
+
+msgid " and %s others"
+msgstr " و %s دیگر"
+
+msgid "Message deleted"
+msgstr "پیام حذف شد"
+
+msgid "Waiting for the key to this message…"
+msgstr "در انتظار کلید این پیام…"
+
+msgid "%s is now %s"
+msgstr "%s حالا %s است"
+
+msgid "%s changed their picture"
+msgstr "%s تصویرش را تغییر داد"
+
+msgid " joined"
+msgstr " پیوسته"
+
+msgid " left"
+msgstr " چپ"
+
+msgid " was invited"
+msgstr " دعوت شدم"
+
+msgid " was banned"
+msgstr " ممنوع شد"
+
+msgid " asked to join"
+msgstr " از من خواستند که به آن بپیوندم"
+
+msgid "%s named the room “%s”"
+msgstr "%s اتاق را «%s» نامید"
+
+msgid "%s changed the topic"
+msgstr "%s موضوع را تغییر داد"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "پیام‌ها در اینجا از سر تا سر رمزگذاری شده‌اند"
+
+msgid "%s created the room"
+msgstr "%s اتاقی ایجاد کرد"
+
+msgid "%s changed the room picture"
+msgstr "%s تصویر اتاق را تغییر داد"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "قبل از اینکه این دستگاه کلید را دریافت کند فرستاده شد: پرسیدن دیگر دستگاه های شما و پشتیبان کلید…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "رمزگشایی (%s) غیرممکن است"
+
+msgid "You"
+msgstr "شما"
+
+msgid "sent a picture"
+msgstr "عکس فرستادم"
+
+msgid "sent %s"
+msgstr "%s فرستاده شد"
+
+msgid "a file"
+msgstr "یک فایل"
+
+msgid "New message"
+msgstr "پیام جدید"
+
+msgid "Sent a picture"
+msgstr "عکس فرستادم"
+
+msgid "Sent a file"
+msgstr "فایل فرستاده شده"
+
+msgid "Encrypted message"
+msgstr "پیام رمزگذاری شده"
+
+msgid "%s new messages · %s"
+msgstr "%s پیام جدید · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s شما را به %s دعوت کرده است"
+
+msgid "no answer for 150 s"
+msgstr "هیچ پاسخی برای ۱۵۰ ثانیه"
+
+msgid "The file is gone."
+msgstr "پرونده رفته."
+
+msgid "The file is larger than 50 MB."
+msgstr "این فایل بزرگتر از ۵۰ مگابایت است."
+
+msgid "Cannot read the file."
+msgstr "نمی‌توان پرونده را خواند."
+
+msgid "upload failed: %s"
+msgstr "بارگذاری شکست خورد: %s"
+
+msgid "Cannot read the picture"
+msgstr "نمی‌توان تصویر را خواند"
+
+msgid "the file was changed"
+msgstr "فایل تغییر داده شده است"
+
+msgid "no file"
+msgstr "هیچ پرونده ای وجود ندارد"
+
+msgid "cannot write %s"
+msgstr "نمی توان %s را نوشت"
+
+msgid "could not decrypt: %s"
+msgstr "نتوانست رمزگشایی کند: %s"
+
+msgid "Matrix"
+msgstr "ماتریکس"
+
+msgid "Sign in to your account"
+msgstr "به حساب کاربری خود وارد شوید"
+
+msgid "Homeserver"
+msgstr "سرور خانگی"
+
+msgid "Login token"
+msgstr "توکن ورود"
+
+msgid "From another signed-in device"
+msgstr "از یک دستگاه دیگر که وارد شده است"
+
+msgid "User name"
+msgstr "نام کاربری"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "گذرواژه"
+
+msgid "Sign in"
+msgstr "ورود"
+
+msgid "Sign in with a password instead"
+msgstr "در عوض با یک رمز عبور وارد شوید"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "با یک توکن وارد شوید (سرورهای ورود تک‌نفره)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "پیام‌ها در این دستگاه از سر تا سر رمزگذاری می‌شوند. پس از ورود می‌توانید آن را با تلفن یا کامپیوتر خود، یا با کلید بازیابی خود تأیید کنید تا پیام‌های رمزگذاری شده قدیمی‌تر را بخوانید."
+
+msgid "Fill in every field first"
+msgstr "ابتدا هر حیطه را پر کنید"
+
+msgid "Signing in…"
+msgstr "در حال ورود…"
+
+msgid "Could not sign in"
+msgstr "نتوانست وارد شود"
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "This device is verified"
+msgstr "این دستگاه تأیید شده است"
+
+msgid "Could not sign this device: %s"
+msgstr "نمی‌توان این دستگاه را امضا کرد: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "بازگرداندن کلیدها از پشتیبان…"
+
+msgid "%s room keys restored"
+msgstr "کلیدهای اتاق %s بازگردانده شدند"
+
+msgid "Recovery key or security passphrase"
+msgstr "کلید بازیابی یا عبارت عبور امنیتی"
+
+msgid "EsTc …"
+msgstr "EsTc … EsTc…"
+
+msgid "Unlock"
+msgstr "قفلشو باز کن"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "کلید بازیابی که هنگام تنظیم پشتیبان‌گیری امن (۴۸ حرف و رقم در گروه‌های ۴ تایی) ذخیره کردید، یا عبارت عبور امنیتی شما."
+
+msgid "Not unlocked"
+msgstr "قفل نشده"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "قفل آن باز شد، اما چیزی در آنجا ذخیره نشده بود"
+
+msgid "Unlocked: %s secrets"
+msgstr "رمزگشایی نشده: %s رازها"
+
+msgid "Waiting for your account data…"
+msgstr "در انتظار داده‌های حساب کاربری شما…"
+
+msgid "Verify this device"
+msgstr "این دستگاه را بررسی کنید"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "برای خواندن پیام‌های رمزگذاری شده خود در اینجا و اجازه دادن به دیگران برای اعتماد به این دستگاه، آن را با یک دستگاه دیگر که وارد حساب خود شده‌اید یا با کلید بازیابی تأیید کنید."
+
+msgid "Later"
+msgstr "بعداً"
+
+msgid "Recovery key"
+msgstr "کليدِ بازيابي"
+
+msgid "Other device"
+msgstr "دستگاه دیگر"
+
+msgid "Cancelled on the Kobo"
+msgstr "بر روی کوبو لغو شد"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "در تلفن یا کامپیوتر خود، عنصر (یا یک برنامه دیگر از ماتریکس) را باز کنید. درخواستی برای تأیید این دستگاه در آنجا ظاهر می‌شود: قبولش کنید."
+
+msgid "Waiting for your other device…"
+msgstr "در حال انتظار دستگاه دیگرتان…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "دستگاه شما «%s» می‌خواهد این را تأیید کند."
+
+msgid "Not now"
+msgstr "حالا نه"
+
+msgid "Declined"
+msgstr "رد شد"
+
+msgid "Verify"
+msgstr "تایید"
+
+msgid "Connecting to your other device…"
+msgstr "در حال اتصال به دستگاه دیگر شما…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "بررسی کنید که آیا دستگاه دیگر شما هم اموجی مشابهی را به همان ترتیب نشان می‌دهد:"
+
+msgid "Numbers: %s"
+msgstr "اعداد: %s"
+
+msgid "They don't match"
+msgstr "با هم جور نمیشند"
+
+msgid "They match"
+msgstr "با هم جور میشن"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "در حال انتظار تأیید دستگاه دیگرتان…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "تایید شده. این دستگاه می‌تواند پیام‌های رمزگذاری شده شما را بخواند و دیگر دستگاه‌ها به آن اعتماد می‌کنند."
+
+msgid "Verification stopped%s"
+msgstr "احراز هویت متوقف شد%s"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Try again"
+msgstr "دوباره امتحان کنید"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "این دستگاه را با یک دستگاه دیگر که وارد آن شده‌اید (موبایل یا کامپیوتر) تأیید کنید. شما چند تا از اموجی ها را مقایسه می کنید."
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Start"
+msgstr "شروع"
+
+msgid "Verification request"
+msgstr "درخواست تأیید"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "یکی دیگر از دستگاه‌های شما می‌خواهد این Kobo را تأیید کند."
+
+msgid "Offline: %s"
+msgstr "آفلاین: %s"
+
+msgid "Connecting…"
+msgstr "در حال اتصال…"
+
+msgid "This device is not verified yet"
+msgstr "این دستگاه هنوز تأیید نشده است"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "برنامه‌های زیادی در پس زمینه اجرا می‌شوند: ماتریکس بسته می‌شود"
+
+msgid "Chats"
+msgstr "چت ها"
+
+msgid "New chat with…"
+msgstr "گپ جدید با…"
+
+msgid "Start a chat with"
+msgstr "شروع به گفتگو با"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "یک شناسه ماتریس به شکل @name:server"
+
+msgid "Creating the chat…"
+msgstr "در حال ایجاد گپ…"
+
+msgid "Join a room…"
+msgstr "به یک اتاق بپیوندید…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "آدرس اتاق"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "به ما ملحق شو"
+
+msgid "Joining…"
+msgstr "در حال پیوستن…"
+
+msgid "From %s"
+msgstr "از %s"
+
+msgid "muted"
+msgstr "خاموش"
+
+msgid "%s invited you."
+msgstr "%s شما را دعوت کرد."
+
+msgid "Decline"
+msgstr "رد شد"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "هنوز هیچ چتی وجود ندارد. برای شروع یک مورد به + ضربه بزنید."
+
+msgid "Loading your chats…"
+msgstr "در حال بارگذاری گپ‌های شما…"
+
+msgid "That chat is not available"
+msgstr "این چت در دسترس نیست"
+
+msgid "Encrypted · "
+msgstr "رمزگذاری شده · "
+
+msgid "%s members"
+msgstr "%s اعضای گروه"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "برای پیام‌های قدیمی‌تر به سمت راست بکشید یا اینجا را بزنید"
+
+msgid "Beginning of the conversation"
+msgstr "شروع مکالمه"
+
+msgid "a message"
+msgstr "یک پیام"
+
+msgid "Sending…"
+msgstr "در حال ارسال…"
+
+msgid "Loading the picture…"
+msgstr "در حال بارگذاری تصویر…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap برای بارگیری"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "فرستاده نشد: %s (برای تلاش مجدد نگه دارید)"
+
+msgid "(edited)"
+msgstr "(تصحیح)"
+
+msgid "Loading older messages…"
+msgstr "در حال بارگذاری پیام‌های قدیمی‌تر…"
+
+msgid "Opening the picture…"
+msgstr "در حال باز کردن تصویر…"
+
+msgid "Could not open: %s"
+msgstr "نتوانست باز شود: %s"
+
+msgid "Picture from %s"
+msgstr "تصویر از %s"
+
+msgid "Downloading %s…"
+msgstr "در حال بارگیری %s…"
+
+msgid "the file"
+msgstr "فایل"
+
+msgid "Download failed: %s"
+msgstr "دانلود شکست خورد: %s"
+
+msgid "Download complete"
+msgstr "دانلود کامل شد"
+
+msgid "%s is in Downloads"
+msgstr "%s در دانلودها است"
+
+msgid "Edit message"
+msgstr "ویرایش پیام"
+
+msgid "Reply to %s"
+msgstr "به %s پاسخ دهید"
+
+msgid "Message"
+msgstr "پیام"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Send"
+msgstr "فرست"
+
+msgid "Send again"
+msgstr "دوباره بفرست"
+
+msgid "Reply"
+msgstr "پاسخ"
+
+msgid "React…"
+msgstr "واکنش…"
+
+msgid "React"
+msgstr "واکنش"
+
+msgid "👍  Thumbs up"
+msgstr "👍 شست بالا"
+
+msgid "❤  Heart"
+msgstr "❤  قلب"
+
+msgid "😂  Laugh"
+msgstr "😂  خنده"
+
+msgid "😮  Surprised"
+msgstr "😮  تعجب کردم"
+
+msgid "🎉  Party"
+msgstr "جشن"
+
+msgid "😢  Sad"
+msgstr "😢  غمگین"
+
+msgid "👎  Thumbs down"
+msgstr "👎 شست‌ها پایین"
+
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete this message?"
+msgstr "این پیام را حذف می‌کنید؟"
+
+msgid "It is removed for everyone in the chat."
+msgstr "این پیام برای همه افراد در چت حذف می‌شود."
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "From: %s"
+msgstr "از: %s"
+
+msgid "Sent: %s"
+msgstr "فرستاده شده: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "رمزگذاری شده: هنوز رمزگشایی نشده است"
+
+msgid "Encrypted (end-to-end)"
+msgstr "رمزگذاری شده (از سر تا سر)"
+
+msgid "Event: %s"
+msgstr "رویداد: %s"
+
+msgid "Write an encrypted message…"
+msgstr "نوشتن یک پیام رمزگذاری شده…"
+
+msgid "Write a message…"
+msgstr "بنویسید یک پیام…"
+
+msgid "Send a file"
+msgstr "فایل رو بفرست"
+
+msgid "Topic"
+msgstr "موضوع"
+
+msgid "End-to-end encrypted"
+msgstr "رمزگذاری از سر تا سر"
+
+msgid "Not encrypted"
+msgstr "رمزگذاری نشده"
+
+msgid "Only the people here can read the messages"
+msgstr "تنها افرادی که در اینجا هستند می‌توانند پیام‌ها را بخوانند"
+
+msgid "The server can read the messages"
+msgstr "کارگزار می‌تواند پیام‌ها را بخواند"
+
+msgid "Notifications: off"
+msgstr "اطلاعیه ها: غیرفعال"
+
+msgid "Notifications: on"
+msgstr "اطلاعیه ها: روشن"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "برای تبدیل کردن آنها به %s برای این گپ زدن، ضربه بزنید"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "این چت را ترک کنید"
+
+msgid "Leave “%s”?"
+msgstr "ترک “%s”؟"
+
+msgid "You stop receiving its messages."
+msgstr "شما دیگر پیام‌هایش را دریافت نمی‌کنید."
+
+msgid "Leave"
+msgstr "برو"
+
+msgid "Chat"
+msgstr "چت"
+
+msgid "On"
+msgstr "روشن"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  برای تغییر نام خود ضربه بزنید"
+
+msgid "Display name"
+msgstr "نام نمایشی"
+
+msgid "Name changed"
+msgstr "نام تغییر کرد"
+
+msgid "Profile picture"
+msgstr "عکس پروفایل"
+
+msgid "Choose a picture with the file manager"
+msgstr "با مدیر فایل یک تصویر را انتخاب کنید"
+
+msgid "Your profile picture"
+msgstr "عکس پروفایل شما"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "New messages in the system notifications"
+msgstr "پیام‌های جدید در اطلاعیه‌های سیستم"
+
+msgid "Show message text in notifications"
+msgstr "نمایش متن پیام در اطلاعیه ها"
+
+msgid "Keep running in the background"
+msgstr "در پس زمینه به کار خود ادامه بده"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "خروج از برنامه باعث می‌شود که آن را متصل نگه دارد (برای اطلاع‌رسانی). خاموش: با خروج از آن."
+
+msgid "Send read receipts"
+msgstr "ارسال تأیید خواندن"
+
+msgid "Others see when you read their messages"
+msgstr "دیگران می‌بینند که پیام‌هایشان را می‌خوانید"
+
+msgid "This device: %s"
+msgstr "این دستگاه: %s"
+
+msgid "not verified"
+msgstr "تأیید نشده"
+
+msgid "Key %s…"
+msgstr "کلید %s…"
+
+msgid "Verify with another device"
+msgstr "با یک دستگاه دیگر بررسی کنید"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "مقایسه اموجی با تلفن یا کامپیوتر خود"
+
+msgid "Use recovery key or passphrase"
+msgstr "از کلید یا عبارت عبور بازیابی استفاده کنید"
+
+msgid "Verifies this device and restores old messages"
+msgstr "این دستگاه را تأیید می‌کند و پیام‌های قدیمی را بازیابی می‌کند"
+
+msgid "Restore messages from key backup"
+msgstr "بازگرداندن پیام‌ها از پشتیبان کلید"
+
+msgid "%s room keys on this device"
+msgstr "%s کلیدهای اتاق در این دستگاه وجود دارد"
+
+msgid "Sessions"
+msgstr "جلسات"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "دستگاه‌های ثبت‌نام شده شما: تغییر نام، خروج"
+
+msgid "Loading your sessions…"
+msgstr "در حال بارگذاری نشست‌های شما…"
+
+msgid " (this device)"
+msgstr " (این دستگاه)"
+
+msgid "Rename"
+msgstr "تغییر نام"
+
+msgid "Session name"
+msgstr "نام نشست"
+
+msgid "Renamed"
+msgstr "نامگذاری شده"
+
+msgid "Sign out this session"
+msgstr "از این نشست خارج شوید"
+
+msgid "Your password (to confirm)"
+msgstr "رمز عبور شما (برای تأیید)"
+
+msgid "Sign out"
+msgstr "خروج"
+
+msgid "Signed out"
+msgstr "خارج شدم"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "پیام‌های رمزگذاری شده بعد از آن در اینجا غیرقابل خواندن هستند مگر اینکه دوباره تأیید کنید"
+
+msgid "Sign out of %s?"
+msgstr "از %s خارج شوید؟"
+
+msgid "This device's keys are deleted."
+msgstr "کلیدهای این دستگاه حذف شده‌اند."
+
+msgid "Signing out…"
+msgstr "در حال خروج…"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "مشتری ماتریکس برای GlyphexOS · رمزگذاری: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "ماتریکس برای GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"کارگزار: %s\n"
+"دستگاه: %s\n"
+"کلید هویت: %s"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Uploading your picture…"
+msgstr "در حال بارگذاری عکس شما…"
+
+msgid "Profile picture changed"
+msgstr "عکس پروفایل تغییر کرد"
+
+msgid "Sending %s…"
+msgstr "در حال ارسال %s…"
+
+msgid "Not sent: %s"
+msgstr "فرستاده نشد: %s"
+
+msgid "Wi-Fi connected"
+msgstr "وای-فای متصل شد"
+
+msgid "woke up"
+msgstr "بيدار شدم"

@@ -1,0 +1,168 @@
+# kdeconnect: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Muốn kết nối với trình đọc này"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Đang chờ: chấp nhận yêu cầu trên máy tính"
+
+msgid "Paired · connected%s"
+msgstr "Cặp · kết nối%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Cặp · không thể kết nối được (cùng Wi-Fi? KDE Connect đang chạy?"
+
+msgid "Found in your network · not paired"
+msgstr "Tìm thấy trong mạng của bạn · không được kết nối"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "Seen in your network"
+msgstr "Xem trong mạng lưới của bạn"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Không chạy: %s"
+
+msgid "unknown error"
+msgstr "lỗi không rõ"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi bị tắt hoặc không được kết nối: máy tính chỉ có thể tìm thấy thiết bị đọc thẻ trên."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Có thể thấy là “%s” trong KDE Connect%s"
+
+msgid "Rename"
+msgstr "Đổi tên"
+
+msgid "Search again"
+msgstr "Tìm lại"
+
+msgid "Clipboard…"
+msgstr "Bảng tạm…"
+
+msgid "Devices"
+msgstr "Thiết bị"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Vẫn chưa tìm thấy máy tính nào.\n"
+"\n"
+"Cài đặt KDE Connect trên máy tính của bạn (Linux: gói kdeconnect; Windows và macOS: kdeconnect.kde.org; GNOME: phần mở rộng GSConnect) và giữ nó trong cùng một Wi-Fi như máy đọc. Sau đó, thiết bị đọc sẽ xuất hiện trong danh sách các thiết bị như “%s”: kết nối nó từ đó hoặc từ đây."
+
+msgid "Accept"
+msgstr "Chấp nhận"
+
+msgid "Decline"
+msgstr "Từ chối"
+
+msgid "Send file"
+msgstr "Gửi tập tin"
+
+msgid "More"
+msgstr "Thêm nữa"
+
+msgid "Pair"
+msgstr "Cặp"
+
+msgid "Files"
+msgstr "Tệp"
+
+msgid "from %s"
+msgstr "từ %s"
+
+msgid "to %s"
+msgstr "gửi đến %s"
+
+msgid "failed: %s"
+msgstr "thất bại: %s"
+
+msgid "Pair with %s?"
+msgstr "Cặp với %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Máy tính sau đó có thể gửi các tập tin và bảng tạm thời của nó đến trình đọc này, và lấy những gì bạn sao chép ở đây. Chỉ chấp nhận nếu bạn yêu cầu nó trên máy tính đó."
+
+msgid "Paired with %s"
+msgstr "Cặp với %s"
+
+msgid "Send to %s"
+msgstr "Gửi đến %s"
+
+msgid "No file manager"
+msgstr "Không có trình quản lý tập tin"
+
+msgid "Send the clipboard"
+msgstr "Gửi bảng tạm"
+
+msgid "What you copied last on the reader"
+msgstr "Cái bạn sao chép cuối cùng trên đọc"
+
+msgid "Sent"
+msgstr "Đã gửi"
+
+msgid "Ping"
+msgstr "Ping"
+
+msgid "A notification on the computer"
+msgstr "Một thông báo trên máy tính"
+
+msgid "Pinged"
+msgstr "Pinged"
+
+msgid "Unpair"
+msgstr "Không cặp"
+
+msgid "Forget this computer"
+msgstr "Quên cái máy tính này đi"
+
+msgid "Unpair %s?"
+msgstr "Tắt %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Nó không thể gửi gì nữa cho đến khi bạn kết nối lại."
+
+msgid "Name of this reader"
+msgstr "Tên của trình đọc này"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Cách trình đọc xuất hiện trong KDE Connect trên máy tính của bạn."
+
+msgid "Looking for computers…"
+msgstr "Tìm máy tính…"
+
+msgid "Clipboard"
+msgstr "Bảng nhớ tạm"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Paired"
+msgstr "Cặp đôi"
+
+msgid "Accept the request on the computer"
+msgstr "Chấp nhận yêu cầu trên máy tính"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "Yêu cầu ghép nối đã hết hạn: ghép nối lại từ máy tính"
+
+msgid "Sending…"
+msgstr "Đang gửi…"
+
+msgid "Sending %s files…"
+msgstr "Đang gửi tập tin %s…"

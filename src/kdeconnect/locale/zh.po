@@ -1,0 +1,168 @@
+# kdeconnect: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "柯比克拉拉高清"
+
+msgid "Wants to pair with this reader"
+msgstr "想要与此读卡器配对"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "等待:在计算机上接受请求"
+
+msgid "Paired · connected%s"
+msgstr "配对 · 连接%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "已配对 · 现在无法接通(同一Wi-Fi？ KDE Connect 正在运行吗 ?"
+
+msgid "Found in your network · not paired"
+msgstr "在您的网络中找到 · 未配对"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "Seen in your network"
+msgstr "在你的网络中被发现"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "未运行: %s"
+
+msgid "unknown error"
+msgstr "未知错误"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi关闭或未连接:计算机只能在Wi-Fi上找到读卡器。"
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "在 KDE Connect%2$s 中可视为“%1$s ”"
+
+msgid "Rename"
+msgstr "重命名"
+
+msgid "Search again"
+msgstr "请再次搜索"
+
+msgid "Clipboard…"
+msgstr "剪贴板…"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"尚未找到任何电脑。\n"
+"\n"
+"在您的计算机上安装KDE Connect(Linux:kdeconnect软件包;Windows和MacOS:kdeconnect.kde.org;GNOME:GSConnect扩展程序)并将其与阅读器放在同一个Wi-Fi网络中。 读卡器随后会在其设备列表中显示为“%s ” : 从那里或从这里配对。"
+
+msgid "Accept"
+msgstr "接受"
+
+msgid "Decline"
+msgstr "拒绝"
+
+msgid "Send file"
+msgstr "发送文件"
+
+msgid "More"
+msgstr "更多"
+
+msgid "Pair"
+msgstr "对"
+
+msgid "Files"
+msgstr "文件"
+
+msgid "from %s"
+msgstr "来自 %s"
+
+msgid "to %s"
+msgstr "给 %s"
+
+msgid "failed: %s"
+msgstr "失败: %s"
+
+msgid "Pair with %s?"
+msgstr "与 %s 配对？"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "然后,计算机可以将文件和剪贴板发送到此读取器,并获得您在这里复制的内容。 只有在您要求该计算机接受时才能接受。"
+
+msgid "Paired with %s"
+msgstr "与 %s 配对"
+
+msgid "Send to %s"
+msgstr "发送到 %s"
+
+msgid "No file manager"
+msgstr "没有文件管理器"
+
+msgid "Send the clipboard"
+msgstr "发送剪贴板"
+
+msgid "What you copied last on the reader"
+msgstr "您最后在读卡器上复制的内容"
+
+msgid "Sent"
+msgstr "发送"
+
+msgid "Ping"
+msgstr "平，平"
+
+msgid "A notification on the computer"
+msgstr "计算机上的通知"
+
+msgid "Pinged"
+msgstr "被检测到"
+
+msgid "Unpair"
+msgstr "取消配对"
+
+msgid "Forget this computer"
+msgstr "忘掉这台电脑"
+
+msgid "Unpair %s?"
+msgstr "取消配对 %s？"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "在您再次配对之前,它将无法发送任何信息。"
+
+msgid "Name of this reader"
+msgstr "读者的名字"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "阅读器如何在计算机上的KDE Connect中显示。"
+
+msgid "Looking for computers…"
+msgstr "寻找电脑…"
+
+msgid "Clipboard"
+msgstr "剪贴板"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Paired"
+msgstr "配对"
+
+msgid "Accept the request on the computer"
+msgstr "在计算机上接受请求"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "配对请求已过期:请从计算机重新配对"
+
+msgid "Sending…"
+msgstr "正在发送…"
+
+msgid "Sending %s files…"
+msgstr "正在发送 %s 文件…"

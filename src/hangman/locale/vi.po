@@ -1,0 +1,84 @@
+# hangman: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "Dễ"
+
+msgid "Normal"
+msgstr "Bình thường"
+
+msgid "Hard"
+msgstr "Khó"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Your friend's word"
+msgstr "Lời của bạn anh"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d thắng · %d thua · chuỗi %d (tốt nhất %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s sai %s còn lại"
+
+msgid "Not in the word: %s"
+msgstr "Không phải trong từ: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Chưa có ai đoán sai"
+
+msgid "You got it!"
+msgstr "Được rồi!"
+
+msgid "The word was:"
+msgstr "Từ đó là:"
+
+msgid "Next word"
+msgstr "Từ tiếp theo"
+
+msgid "Hint"
+msgstr "Gợi ý"
+
+msgid "Options"
+msgstr "Các tùy chọn"
+
+msgid "No guess left to pay for a hint"
+msgstr "Không còn ai đoán được nữa để trả tiền cho một gợi ý"
+
+msgid "All categories"
+msgstr "Tất cả các loại"
+
+msgid "%s words"
+msgstr "%s từ"
+
+msgid "Hangman"
+msgstr "Đám treo cổ"
+
+msgid "Category"
+msgstr "Danh mục"
+
+msgid "Two players"
+msgstr "Hai người chơi"
+
+msgid "Type a word for a friend to guess"
+msgstr "Nhập một từ để bạn bè đoán"
+
+msgid "A word for your friend"
+msgstr "Một lời nói cho bạn của anh"
+
+msgid "Letters and spaces"
+msgstr "Chữ cái và khoảng trống"
+
+msgid "Play"
+msgstr "Chơi"
+
+msgid "At least two letters"
+msgstr "Ít nhất hai chữ cái"
+
+msgid "Give up"
+msgstr "Đầu hàng"

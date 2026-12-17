@@ -1,0 +1,69 @@
+# minesweeper: pl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Początkujący"
+
+msgid "Intermediate"
+msgstr "Poziom średniozaawansowany"
+
+msgid "Expert"
+msgstr "Ekspert"
+
+msgid "Custom"
+msgstr "Własne"
+
+msgid "Cleared!"
+msgstr "- Jasne!"
+
+msgid "Boom!"
+msgstr "Bum!"
+
+msgid "Time %s s%s"
+msgstr "Czas %s s%s"
+
+msgid " · a new best time"
+msgstr " · nowy najlepszy czas"
+
+msgid "You opened a mine."
+msgstr "Otworzyłeś kopalnię."
+
+msgid "Look"
+msgstr "Spójrz"
+
+msgid "New game"
+msgstr "Nowa gra"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s min pozostało"
+
+msgid "  ·  best %s s"
+msgstr "  ·  najlepszy %s s"
+
+msgid "Flag: on"
+msgstr "Flaga: włączona"
+
+msgid "Flag: off"
+msgstr "Flaga: wyłączona"
+
+msgid "Level"
+msgstr "Poziom"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s min%s"
+
+msgid " · best %s s"
+msgstr " · najlepsze %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s min (naciśnij, aby zmienić)"
+
+msgid "Columns, rows, mines"
+msgstr "Kolumny, rzędy, kopalnie"
+
+msgid "Play"
+msgstr "Zagraj"

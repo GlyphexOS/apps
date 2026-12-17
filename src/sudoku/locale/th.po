@@ -1,0 +1,99 @@
+# sudoku: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "Expert"
+msgstr "ผู้เชี่ยวชาญ"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s คำแนะนำ"
+
+msgid "  ·  best %s"
+msgstr "  ·  ดีที่สุด %s"
+
+msgid "Solved!"
+msgstr "แก้ไขแล้ว!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " ด้วยคำแนะนำ %s"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"ทำเวลาใหม่ได้ดีที่สุด."
+
+msgid "Look"
+msgstr ""
+
+msgid "New puzzle"
+msgstr "ปริศนาใหม่"
+
+msgid "Notes: on"
+msgstr "ข้อความ: เปิด"
+
+msgid "Notes: off"
+msgstr "ข้อความ: ปิด"
+
+msgid "Erase"
+msgstr "ลบทิ้ง"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Hint"
+msgstr "คำใบ้"
+
+msgid "More"
+msgstr "เพิ่มเติม"
+
+msgid "Sudoku"
+msgstr "ซูโดกุ"
+
+msgid "Mistakes: shown at once"
+msgstr "ข้อผิดพลาด: แสดงทันที"
+
+msgid "Mistakes: hidden"
+msgstr "ข้อผิดพลาด: ซ่อน"
+
+msgid "Tap to change"
+msgstr "แตะเพื่อเปลี่ยน กดเพื่อเปลี่ยน"
+
+msgid "Check the board"
+msgstr "ตรวจสอบบอร์ด ดูสิ"
+
+msgid "No mistakes so far"
+msgstr "ยังไม่ผิดพลาดเลย จนถึงตอนนี้"
+
+msgid "%s wrong"
+msgstr "%s ผิดพลาด"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s สีเขียวคือ"
+
+msgid "Start this puzzle again"
+msgstr "เริ่มปริศนานี้อีกครั้ง เริ่มใหม่"
+
+msgid "Best times"
+msgstr "ช่วงเวลาที่ยอดเยี่ยมที่สุด"
+
+msgid "None yet"
+msgstr "ยังไม่ได้ ยังไม่มีเลย"

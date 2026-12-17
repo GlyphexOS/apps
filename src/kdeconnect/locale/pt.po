@@ -1,0 +1,168 @@
+# kdeconnect: pt
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Quer emparelhar com este leitor"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Aguardando: aceitar a solicitação no computador"
+
+msgid "Paired · connected%s"
+msgstr "Emparelhado · conectado a%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Emparelhado · não acessível agora (mesmo Wi-Fi? KDE Connect em execução?"
+
+msgid "Found in your network · not paired"
+msgstr "Encontrado em sua rede · não emparelhado"
+
+msgid "Connecting…"
+msgstr "Conectando…"
+
+msgid "Seen in your network"
+msgstr "Visto em sua rede"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Não está em execução: %s"
+
+msgid "unknown error"
+msgstr "erro desconhecido"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "O Wi-Fi está desligado ou não conectado: os computadores só podem encontrar o leitor em uma conexão Wi-Fi."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Visível como “%s” no KDE Connect%s"
+
+msgid "Rename"
+msgstr "Renomear"
+
+msgid "Search again"
+msgstr "Tente novamente"
+
+msgid "Clipboard…"
+msgstr "Área de transferência…"
+
+msgid "Devices"
+msgstr "Dispositivos"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Nenhum computador encontrado ainda.\n"
+"\n"
+"Instale o KDE Connect no seu computador (Linux: o pacote kdeconnect; Windows e macOS: kdeconnect.kde.org; GNOME: a extensão GSConnect) e mantenha-o na mesma rede Wi-Fi que o leitor. O leitor aparece então na sua lista de dispositivos como “%s”: emparelhe-o a partir daí ou a partir daqui."
+
+msgid "Accept"
+msgstr "Aceitar"
+
+msgid "Decline"
+msgstr "Recusa"
+
+msgid "Send file"
+msgstr "Enviar arquivo"
+
+msgid "More"
+msgstr "Mais"
+
+msgid "Pair"
+msgstr "Par"
+
+msgid "Files"
+msgstr "Arquivos"
+
+msgid "from %s"
+msgstr "de %s"
+
+msgid "to %s"
+msgstr "para %s"
+
+msgid "failed: %s"
+msgstr "falhou: %s"
+
+msgid "Pair with %s?"
+msgstr "Emparelhar com %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "O computador pode então enviar arquivos e sua área de transferência para este leitor, e obtém o que você copia aqui. Aceitar apenas se você o tiver solicitado nesse computador."
+
+msgid "Paired with %s"
+msgstr "Emparelhado com %s"
+
+msgid "Send to %s"
+msgstr "Enviar para %s"
+
+msgid "No file manager"
+msgstr "Sem gerenciador de arquivos"
+
+msgid "Send the clipboard"
+msgstr "Enviar a área de transferência"
+
+msgid "What you copied last on the reader"
+msgstr "O que você copiou por último no leitor"
+
+msgid "Sent"
+msgstr "Sent"
+
+msgid "Ping"
+msgstr "Ping"
+
+msgid "A notification on the computer"
+msgstr "Uma notificação no computador"
+
+msgid "Pinged"
+msgstr "Pinged"
+
+msgid "Unpair"
+msgstr "Desemparelhado"
+
+msgid "Forget this computer"
+msgstr "Esqueça este computador"
+
+msgid "Unpair %s?"
+msgstr "Desemparelhar %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Ele não pode mais enviar nada até que você emparelhe novamente."
+
+msgid "Name of this reader"
+msgstr "Nome deste leitor"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Como o leitor aparece no KDE Connect em seus computadores."
+
+msgid "Looking for computers…"
+msgstr "À procura de computadores…"
+
+msgid "Clipboard"
+msgstr "Área de transferência"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Paired"
+msgstr "Emparelhados"
+
+msgid "Accept the request on the computer"
+msgstr "Aceite o pedido no computador"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "O pedido de emparelhamento expirou: faça o emparelhamento novamente a partir do computador"
+
+msgid "Sending…"
+msgstr "A enviar…"
+
+msgid "Sending %s files…"
+msgstr "A enviar os ficheiros %s…"

@@ -1,0 +1,273 @@
+# files: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "ファイルを選択してください"
+
+msgid "could not delete %s"
+msgstr "%sを削除できませんでした"
+
+msgid "missing: %s"
+msgstr "失踪: %s"
+
+msgid "folders nested too deeply"
+msgstr "深く埋め込まれたフォルダ"
+
+msgid "cannot copy a folder into itself"
+msgstr "フォルダを自分の中にコピーできません"
+
+msgid "Cannot open %s: %s"
+msgstr "%sを開けません: %s"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "SD card"
+msgstr "SDカード"
+
+msgid "Attach %s"
+msgstr "%sを添付します"
+
+msgid "Attach"
+msgstr "付けて"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "%s selected"
+msgstr "%s が選択されました"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s がコピーされました:フォルダを開き、貼り付けをタップします"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "移動する %s:フォルダを開き、貼り付けをタップします"
+
+msgid "Delete %s item%s?"
+msgstr "%s 項目%sを削除しますか？"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "SDカードから削除されます。 これは元に戻せない。"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Deleted"
+msgstr "削除しました"
+
+msgid "%s could not be deleted"
+msgstr "%sを削除できませんでした"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Paste %s"
+msgstr "%s を貼り付けます"
+
+msgid "Copying %s: %d%%"
+msgstr "%s をコピー中: %d%%"
+
+msgid "Stopped: %s"
+msgstr "停止: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "移動しました "
+
+msgid "Copied "
+msgstr "コピーしました "
+
+msgid "New folder"
+msgstr "新しいフォルダです"
+
+msgid "Folder name"
+msgstr "フォルダ名"
+
+msgid "Create"
+msgstr "作成"
+
+msgid "“%s” already exists"
+msgstr "“%s”は既に存在します"
+
+msgid "Could not create the folder"
+msgstr "フォルダを作成できませんでした"
+
+msgid "Sort by…"
+msgstr "ソートする…"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Newest first"
+msgstr "最新順"
+
+msgid "Largest first"
+msgstr "大きい方が先"
+
+msgid "Sort by"
+msgstr "ソートする"
+
+msgid "Date (newest first)"
+msgstr "日付（最新順）"
+
+msgid "Size (largest first)"
+msgstr "大きさ（最大から順に）"
+
+msgid "Type"
+msgstr "タイプ"
+
+msgid "Hide hidden files"
+msgstr "隠しファイルを隠す"
+
+msgid "Show hidden files"
+msgstr "隠しファイルを表示します"
+
+msgid "Storage"
+msgstr "ストレージ"
+
+msgid "%s free of %s"
+msgstr "%s は %s から自由です"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Clear the clipboard"
+msgstr "クリップボードをクリア"
+
+msgid "Not found: %s"
+msgstr "見つかりません: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "この種類のファイルを開くアプリがインストールされていません"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "読書アプリ"
+
+msgid "App"
+msgstr "応用"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "“%s”を開くには"
+
+msgid "Forget choice"
+msgstr "選択は忘れろ"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "この種類のファイルを開くアプリはありません。"
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "“%s”を開けません"
+
+msgid "Open with…"
+msgstr "アプリで開く…"
+
+msgid "Where: %s"
+msgstr "場所: %s"
+
+msgid "Size: %s%s"
+msgstr "寸法: %s%s"
+
+msgid " in %d file%s"
+msgstr " %d ファイル %s"
+
+msgid "Changed: %s"
+msgstr "変更点: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (常に %s で開く)"
+
+msgid "Opens with: %s"
+msgstr "開くには: %s"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Could not rename: %s"
+msgstr "名前を変更できませんでした: %s"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "コピー:フォルダを開き、貼り付けをタップします"
+
+msgid "Move"
+msgstr "移動"
+
+msgid "Open the new folder and tap Paste"
+msgstr "新しいフォルダを開き、貼り付けをタップします"
+
+msgid "Delete “%s”?"
+msgstr "“%s”を削除しますか？"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "フォルダとその中のすべてがSDカードから削除されます。"
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "ファイルはSDカードから削除されます。 これは元に戻せない。"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Books"
+msgstr "本"
+
+msgid "Downloads"
+msgstr "ダウンロード"
+
+msgid "Pictures"
+msgstr "画像"
+
+msgid "Notes"
+msgstr "メモ"
+
+msgid "Sketches"
+msgstr "スケッチ"
+
+msgid "Apps"
+msgstr "アプリ"
+
+msgid "Fonts"
+msgstr "フォント"
+
+msgid "SD card (everything)"
+msgstr "SDカード（全て）"
+
+msgid "Places"
+msgstr "場所"
+
+msgid "Files"
+msgstr "ファイル"
+
+msgid "No matching files here."
+msgstr "ここには一致するファイルがありません。"
+
+msgid "This folder is empty."
+msgstr "このフォルダは空です。"

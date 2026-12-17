@@ -1,0 +1,592 @@
+# mangadl: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Not loaded: %s"
+msgstr "未装載: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fiはオフです。"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d ダウンロード追加"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "追加。 Wi-Fiがオンになったときに始まります。"
+
+msgid "in the library"
+msgstr "図書館にある"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d章"
+
+msgid "Choose chapters"
+msgstr "章を選択し"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "From chapter – to chapter"
+msgstr "章から章へと"
+
+msgid "For example 1-20"
+msgstr "例えば1-20"
+
+msgid "No such chapters"
+msgstr "それはない"
+
+msgid "Still coming out"
+msgstr "まだ出てるよ"
+
+msgid "Finished"
+msgstr "読了"
+
+msgid "On hiatus"
+msgstr "休みだ"
+
+msgid "Cancelled"
+msgstr "キャンセルします"
+
+msgid "Download…"
+msgstr "ダウンロード…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "出版社のサイトにある章だけで、本書は出版社のサイトにある。"
+
+msgid "No chapters here."
+msgstr "ここには章はありません。"
+
+msgid "The next one (%s)"
+msgstr "次のもの (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "次の%d人は"
+
+msgid "Everything not here yet (%d)"
+msgstr "まだ全てがここにない (%d)"
+
+msgid "Download %d chapters?"
+msgstr "%d章をダウンロードできますか？"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "カードの一部が消耗する。 バックグラウンドで起きていることです。"
+
+msgid "From … to …"
+msgstr "から…まで…"
+
+msgid "Choose…"
+msgstr "選択…"
+
+msgid "Don't download new chapters by itself"
+msgstr "新しい章を自動的にダウンロードしないでください"
+
+msgid "Download new chapters by itself"
+msgstr "新しい章を自動的にダウンロードします"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "新しい章が出たらダウンロードされます。"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Stop following"
+msgstr "ついていくなよ"
+
+msgid "Followed: you are told about new chapters."
+msgstr "続いて、新しい章について話されます。"
+
+msgid "Order"
+msgstr "秩序だ"
+
+msgid "Read"
+msgstr "読む"
+
+msgid "Download again"
+msgstr "もう一度ダウンロードしてください"
+
+msgid "Delete the file"
+msgstr "ファイルを削除してください"
+
+msgid "Already in the queue"
+msgstr "もう待ち行列に並んでる"
+
+msgid "Following"
+msgstr "追ってくる"
+
+msgid "Follow"
+msgstr "フォロー"
+
+msgid "Nothing found"
+msgstr "見つかりませんでした"
+
+msgid "Popular"
+msgstr "人気"
+
+msgid "New chapters"
+msgstr "新しい章"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Search %s"
+msgstr "%s を検索します"
+
+msgid "Languages"
+msgstr "言語"
+
+msgid "Made with"
+msgstr "材質"
+
+msgid "found out when first opened"
+msgstr "開けた時に気づいたんだ"
+
+msgid "It is found out again the next time."
+msgstr "次回はまた発見される。"
+
+msgid "Several languages"
+msgstr "複数の言語を話せる"
+
+msgid "Languages on MangaDex"
+msgstr "MangaDexの言語一覧"
+
+msgid "Searching…"
+msgstr "検索中…"
+
+msgid "Search all sources"
+msgstr "すべてのソースを検索"
+
+msgid "Sources"
+msgstr "ソース"
+
+msgid "Tap to switch a source on"
+msgstr "ソースをオンにするにはタップします"
+
+msgid "Nothing here for this language."
+msgstr "この言語のものはありません。"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "All languages"
+msgstr "すべての言語"
+
+msgid "Loading the list of sources…"
+msgstr "ソースリストを読み込んでいます…"
+
+msgid "Extension repository"
+msgstr "拡張リポジトリ"
+
+msgid "Address of the repository"
+msgstr "リポジトリのアドレスです"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Switch this source off"
+msgstr "この電源をオフにしてください"
+
+msgid "Sources of %s…"
+msgstr "%s のソース…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%dつの情報源"
+
+msgid "Remove this repository"
+msgstr "このリポジトリを削除します"
+
+msgid "Add an extension repository…"
+msgstr "拡張リポジトリを追加…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "御本またはそのフォークの一つで使用するアドレス"
+
+msgid "How sources work"
+msgstr "情報源の仕組み"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr ""
+
+msgid "Stopped: %s"
+msgstr "停止: %s"
+
+msgid "making the comic"
+msgstr "漫画を作ってるんだよ"
+
+msgid "page %d of %d"
+msgstr "%dページ目 / %d件表示"
+
+msgid "waiting"
+msgstr "待って"
+
+msgid "Try again"
+msgstr "もう一度"
+
+msgid "Do this one next"
+msgstr "次はこれをやってみろ"
+
+msgid "Remove"
+msgstr "取り除く"
+
+msgid "Downloads"
+msgstr "ダウンロード"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%dファイル"
+
+msgid "Nothing is being downloaded."
+msgstr "何もダウンロードされていません。"
+
+msgid "Go on"
+msgstr "行け"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Try all failed ones again"
+msgstr "失敗した全ての方法を再度試してみる"
+
+msgid "Empty the queue"
+msgstr "キューを空にしてください"
+
+msgid "Empty the queue?"
+msgstr "キューを空にしますか？"
+
+msgid "Empty"
+msgstr "空だよ"
+
+msgid "Best on this reader"
+msgstr "これが一番いい"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "他のリーダーやアプリケーションでも固定レイアウト"
+
+msgid "Nothing"
+msgstr "何もない"
+
+msgid "Margins"
+msgstr "余白"
+
+msgid "Margins and page numbers"
+msgstr "余白とページ番号"
+
+msgid "Split"
+msgstr "スプリット"
+
+msgid "Two pages, the right one first for manga"
+msgstr ""
+
+msgid "Turn"
+msgstr "ターン"
+
+msgid "One page, the reader held sideways"
+msgstr ""
+
+msgid "Turn, then split"
+msgstr "回転して分裂し、そのまま左右に分かれて行く"
+
+msgid "The whole picture first, then its halves"
+msgstr "まず全体を、次に半分を"
+
+msgid "Leave as they are"
+msgstr "置いておけ"
+
+msgid "Enlarge to the screen"
+msgstr "画面に拡大"
+
+msgid "Keeps the proportions"
+msgstr "比率を保ちます"
+
+msgid "Fill the screen"
+msgstr "スクリーンを埋める"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "少し伸びるが、多くても6%"
+
+msgid "Never enlarge"
+msgstr "拡大しないでください"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "小さいページは小さく、大きいページは縮小される"
+
+msgid "Leave"
+msgstr "出て行け"
+
+msgid "Close wide gaps between rows"
+msgstr "行間の隙間を埋める"
+
+msgid "Close them both ways"
+msgstr "両方閉めて"
+
+msgid "As the source says"
+msgstr "情報源によれば"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "日本のマンガは右から左に、また知られていない場合も"
+
+msgid "Right to left"
+msgstr "右から左へ"
+
+msgid "Left to right"
+msgstr "左から右へ"
+
+msgid "None"
+msgstr "なし"
+
+msgid "In the page's colour"
+msgstr "ページの色で"
+
+msgid "White"
+msgstr "白"
+
+msgid "Black"
+msgstr "黒"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "Crop"
+msgstr "切り抜き"
+
+msgid "How boldly to crop"
+msgstr "どんなに大胆にもカットしてる"
+
+msgid "Only clean paper"
+msgstr "清潔な紙だけだ"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Also over dirty scans"
+msgstr "汚いスキャンも"
+
+msgid "Double pages"
+msgstr "二重ページ"
+
+msgid "Reading direction"
+msgstr "読み方"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "Gaps between panels"
+msgstr "パネル間の隙間"
+
+msgid "Cut long strips into screens"
+msgstr "ストリップをスクリーンに切り"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "ウェブトークの場合は、画像が静かなところをカット"
+
+msgid "Gamma"
+msgstr "ガンマ線"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "白黒を深める"
+
+msgid "Pale scans get real blacks"
+msgstr "薄いスキャンは真っ黒になる"
+
+msgid "Smooth screentones"
+msgstr "スムーズなスクリーントーン"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "点状領域の波状パターンに対しては、少し柔らかい"
+
+msgid "Sharpen"
+msgstr "鋭くしろ"
+
+msgid "Borders"
+msgstr "境界線"
+
+msgid "To fill the screen around the page"
+msgstr "ページの周りをスクリーンに埋める"
+
+msgid "PNG with 16 grays"
+msgstr "16グレーのPNG"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "画面上で表示されているものと同じです"
+
+msgid "JPEG quality"
+msgstr "JPEG品質"
+
+msgid "normal"
+msgstr "普通だよ"
+
+msgid "Screen"
+msgstr "画面"
+
+msgid "For comics you want to take to another reader"
+msgstr "漫画を他の読者に持って行きたい場合"
+
+msgid "Back to the usual settings"
+msgstr "通常の設定に戻ります"
+
+msgid "How comics are made"
+msgstr "漫画の作り方"
+
+msgid "Each chapter"
+msgstr "各章"
+
+msgid "A whole volume"
+msgstr "巻数は一冊で"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "出典が巻名を示す場合、他の章はそれぞれ別々に記載する"
+
+msgid "Never"
+msgstr "しない"
+
+msgid "Every 6 hours"
+msgstr "6時間ごとに"
+
+msgid "Every 12 hours"
+msgstr "12時間ごとに"
+
+msgid "Once a day"
+msgstr ""
+
+msgid "Once a week"
+msgstr "週に一度"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "切り取り、複数ページ、サイズ、グレースケール、ファイル形式"
+
+msgid "Sites and extension repositories"
+msgstr "サイトと拡張リポジトリ"
+
+msgid "A file is"
+msgstr "ファイルはある"
+
+msgid "Go on in the background"
+msgstr "後ろでやってくれ"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "読書や他のアプリを使っている間もダウンロードは続けられる"
+
+msgid "Keep the reader awake while downloading"
+msgstr "ダウンロード中はリーダーを起動させておく"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "ダウンロードが完了したとき、新しい章がある時に"
+
+msgid "Look for new chapters"
+msgstr "新しい章を探してください"
+
+msgid "Delete chapters you have finished"
+msgstr "読み終えた章を削除します"
+
+msgid "Only files this app made"
+msgstr "このアプリが作成したファイルのみ"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "マンガデックスより小さい画像"
+
+msgid "Faster, and good enough for this screen"
+msgstr "速くて、このスクリーンに十分良い"
+
+msgid "Show adult sources and manga"
+msgstr "成人向けの情報源やマンガを表示する"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Manga Downloads"
+msgstr "マンガダウンロード"
+
+msgid "Follow a series first."
+msgstr "まずシリーズを読んでみる。"
+
+msgid "Looking for new chapters…"
+msgstr "新しい章を探して…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "新章%d巻"
+
+msgid "No new chapters"
+msgstr "新しい章はない"
+
+msgid "Its source is switched off."
+msgstr "発生源は切断されており."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "ブラウズまたは検索でマンガを見つけ、その後チャプターをダウンロードしたりフォローしたりできます。 フォローしているシリーズが新しい章の数と共に表示されます。"
+
+msgid "Browse"
+msgstr "ブラウズしてください"
+
+msgid "Downloads (%d)"
+msgstr "ダウンロード数 (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "新しい章 %s を検索しました"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "このサイトは本物のブラウザをチェックし、リーダーを入れない"
+
+msgid "the site answered %d"
+msgstr "サイトは %d 回答しました"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "多くの言語で、ボランティアグループによって翻訳されている"
+
+msgid "Chapter %s"
+msgstr "章 %s"
+
+msgid "One-shot"
+msgstr "ワンショットだ"
+
+msgid "this chapter is encrypted by the site"
+msgstr "この章はサイトによって暗号化されています"
+
+msgid "no pages found"
+msgstr "ページが見つかりません"
+
+msgid "not an extension repository"
+msgstr "拡張リポジトリではありません"
+
+msgid "no sources in it"
+msgstr "出典はない"
+
+msgid "the server answered %d"
+msgstr "サーバは %d と返信しました"
+
+msgid "Manga downloaded"
+msgstr "マンガダウンロード"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "ライブラリには%dつのファイルがあります"
+
+msgid "page %d: %s"
+msgstr "%d ページ: %s"
+
+msgid "its source is gone"
+msgstr "源は消えた"

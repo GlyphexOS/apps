@@ -1,0 +1,560 @@
+# anilist: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList bir dakika beklemenizi istiyor; yakında tekrar deneyin."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Giriş süresi doldu. Ayarlar'da tekrar giriş yapın."
+
+msgid "no such user"
+msgstr "böyle bir kullanıcı yok"
+
+msgid "Reading"
+msgstr "Okuma"
+
+msgid "Plan to read"
+msgstr "Okumayı planla"
+
+msgid "Completed"
+msgstr "Bitti"
+
+msgid "Paused"
+msgstr "Durduruldu"
+
+msgid "Dropped"
+msgstr "Düştü"
+
+msgid "Rereading"
+msgstr "Tekrar okuyorum"
+
+msgid "Not signed in"
+msgstr "Giriş yapmadınız"
+
+msgid "no connection"
+msgstr "bağlantı yok"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d değişiklik gönderildi"
+msgstr[1] "%d değişiklik gönderildi"
+
+msgid "chapter %d"
+msgstr "%d"
+
+msgid "volume %d"
+msgstr "%d"
+
+msgid "%s is %s"
+msgstr "%s, %s'dir"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s AniList'te bulunamamıştır: Sizin dizileriniz altından seçiniz"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Macera"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Fantasy"
+msgstr "Fantezi"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Gizem"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Seçeneğiniz varsa…"
+
+msgid "Everything is up to date"
+msgstr "Her şey güncel"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Roman"
+
+msgid "One-shot"
+msgstr "Tek atış"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Not loaded: %s"
+msgstr "Yüklenmemiş: %s"
+
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+msgid "Sign in first"
+msgstr "Önce giriş yapın"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Listelerinizi değiştirmek için giriş yapmanız gerekiyor: Ayarlar > Hesap."
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Saving…"
+msgstr "Kaydediyor…"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Not saved: %s"
+msgstr "Kaydedilmedi: %s"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "A number, please"
+msgstr "Bir numara lütfen"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "not in your lists"
+msgstr "listelerinizde yok"
+
+msgid "Chapters read"
+msgstr "Bölümler okunur"
+
+msgid "Volumes read"
+msgstr "Kitaplar okunur"
+
+msgid "Score"
+msgstr "Puan"
+
+msgid "No score"
+msgstr "Notu yok"
+
+msgid "Times reread"
+msgstr "Times'ı tekrar oku"
+
+msgid "Notes"
+msgstr "Notlar"
+
+msgid "Private"
+msgstr "Özel"
+
+msgid "Only you see it on AniList"
+msgstr "Sadece AniList'te görürsün"
+
+msgid "Remove from my lists"
+msgstr "Listelerimden sil"
+
+msgid "Remove %s?"
+msgstr "%s'yi silmek mi?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "AniList'teki ilerleme, puan ve notlar silinir."
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Removed"
+msgstr "Kaldırıldı"
+
+msgid "Adaptation"
+msgstr "Uyum"
+
+msgid "Prequel"
+msgstr "Önsözü"
+
+msgid "Sequel"
+msgstr "İlerleyiş"
+
+msgid "Side story"
+msgstr "Bir yan öykü"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternatif"
+
+msgid "Main story"
+msgstr "Ana hikâye"
+
+msgid "Same characters"
+msgstr "Aynı karakterler"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Related"
+msgstr "İlgili"
+
+msgid "Summary"
+msgstr "Özet"
+
+msgid "Compilation"
+msgstr "Toplama"
+
+msgid "Contains"
+msgstr "İçerisinde"
+
+msgid "Finished"
+msgstr "Bitti"
+
+msgid "Still coming out"
+msgstr "Hala çıkıyor"
+
+msgid "Not out yet"
+msgstr "Henüz çıkmadı"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "On hiatus"
+msgstr "Bir ara var"
+
+msgid "Length"
+msgstr "Uzunluk"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d cilt"
+msgstr[1] "%d cilt"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d bölüm"
+msgstr[1] "%d bölüm"
+
+msgid "By"
+msgstr "Hoşça kalın"
+
+msgid "Genres"
+msgstr "Türler"
+
+msgid "You"
+msgstr "Sen"
+
+msgid "Change"
+msgstr "Değiştir"
+
+msgid "Add to a list"
+msgstr "Listeye ekle"
+
+msgid "Read ch. %d"
+msgstr "Oku. %d"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Okuyucuya bölümleri yüklemek için App Store'dan Manga Downloads'u yükleyin."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Okuyucular da beğeniyor"
+
+msgid "Find it on AniList"
+msgstr "AniList'te bulabilirsiniz"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+msgid "read to chapter %d"
+msgstr "%d"
+
+msgid "read to volume %d"
+msgstr "%d"
+
+msgid "started"
+msgstr "başladı"
+
+msgid "not read yet"
+msgstr "henüz okunmadı"
+
+msgid "not found on AniList, tap to choose"
+msgstr "aniList'te bulunmuyor, seçmek için dokunun"
+
+msgid "not synced"
+msgstr "senkronize edilmedi"
+
+msgid "matched at the next sync"
+msgstr "bir sonraki senkronizasyonda eşleştirildi"
+
+msgid "Show on AniList"
+msgstr "AniList'te göster"
+
+msgid "Choose another…"
+msgstr "Başka bir seçeneği seçin…"
+
+msgid "Choose the manga…"
+msgstr "Mangayı seçin…"
+
+msgid "Sync this series"
+msgstr "Bu seriyi senkronize et"
+
+msgid "Never sync this series"
+msgstr "Bu diziyi asla senkronize etme"
+
+msgid "Your series"
+msgstr "Seriniz"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Kütüphanenizdeki çizgi romanlar ve AniList'te neler oldukları"
+
+msgid "No comic series in the library yet."
+msgstr "Kütüphanede henüz hiçbir çizgi roman dizisi yok."
+
+msgid "Sync"
+msgstr "Senkronizasyon"
+
+msgid "Signing in…"
+msgstr "Giriş yapılıyor…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList cevapladı: %s\n"
+"\n"
+"Tokenin tamamını kopyalayın; yaklaşık bin karakter uzunluğundadır."
+
+msgid "Signed in as %s"
+msgstr "%s olarak giriş yapıldı"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "AniList'e telefon veya bilgisayar üzerinden giriş yapılır; sadece size verdiği token okuyucuya gelir."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. Bir kere: anilist.co/settings/developer'ı açın ve yeni bir istemci oluşturun. Herhangi bir isim; yönlendirme adresi olarak https://anilist.co/api/v2/oauth/pin. Kısa bir numara olan bir kimlik gösterir: aşağıya yazın."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Token sadece bu okuyucuda tutulur ve bir yıl boyunca geçerlidir."
+
+msgid "Account"
+msgstr "Hesap"
+
+msgid "Looking at the public lists of %s"
+msgstr "%s'nin kamusal listelerine bakılıyor"
+
+msgid "Type the client ID"
+msgstr "İstemci ID'sini girin"
+
+msgid "Client ID"
+msgstr "Müşteri ID"
+
+msgid "Paste the token"
+msgstr "Tokeni yapıştırın"
+
+msgid "Which one is the token?"
+msgstr "Hangi işaretleri var?"
+
+msgid "Token from a file"
+msgstr "Bir dosyadan gelen bir işaret"
+
+msgid "The file with the token"
+msgstr "Token ile birlikte dosya"
+
+msgid "Only a user name"
+msgstr "Sadece bir kullanıcı adı"
+
+msgid "AniList user name"
+msgstr "AniList kullanıcı adı"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Not found: %s"
+msgstr "Bulunamadı: %s"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "Sign out?"
+msgstr "Çıkmak mı?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Token ve listeler okuyucudan silinir; AniList her şeyi tutar."
+
+msgid "As in my AniList settings"
+msgstr "AniList ayarlarım gibi"
+
+msgid "English"
+msgstr "İngilizce"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Yerli"
+
+msgid "not signed in"
+msgstr "giriş yapmadınız"
+
+msgid "Sync in the background"
+msgstr "Arka planda senkronize"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Okuduğunuz şeyler AniList'teki ilerlemenizi kendiliğinden harekete geçirir"
+
+msgid "How often"
+msgstr "Ne sıklıkla"
+
+msgid "every %s"
+msgstr "her %s"
+
+msgid "Match new series by themselves"
+msgstr "Kendileri yeni serileri eşleştirirler"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Sadece isim uygunsa; aksi takdirde Sizin seriniz altından seçin"
+
+msgid "Add new entries as private"
+msgstr "Yeni girdileri özel olarak ekleyin"
+
+msgid "Titles"
+msgstr "Başlıklar"
+
+msgid "Show adult manga"
+msgstr "Erkek mangası gösterisi"
+
+msgid "What was synced"
+msgstr "Senkronize olan neydi"
+
+msgid "Nothing yet."
+msgstr "Henüz hiçbir şey yok."
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Trending now"
+msgstr "Şimdi trend"
+
+msgid "Most popular"
+msgstr "En popüler"
+
+msgid "Top rated"
+msgstr "En yüksek puanı alan"
+
+msgid "New this year"
+msgstr "Bu yıl yeni"
+
+msgid "Finished series"
+msgstr "Seri tamamlandı"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Korece)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Çin)"
+
+msgid "Light novels"
+msgstr "Yarı-romanlar"
+
+msgid "By genre…"
+msgstr "Türe göre…"
+
+msgid "Discover"
+msgstr "Keşfet"
+
+msgid "Search manga"
+msgstr "Manga arayışı"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d manga"
+msgstr[1] "%d manga"
+
+msgid "Mean score %s"
+msgstr "Ortalama puan %s"
+
+msgid "Years"
+msgstr "Yıllar"
+
+msgid "%s on AniList"
+msgstr "AniList üzerinde %s"
+
+msgid "Loaded"
+msgstr "Doldurulmuş"
+
+msgid "This list is empty."
+msgstr "Bu liste boştur."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Kullanıcı adı ile giriş yapın veya kullanıcı adının kamu listelerini gösterin: Seçenekler > Hesap. Hesap olmadan çalışmaları keşfedin ve arayın."
+
+msgid "Statistics"
+msgstr "İstatistikler"
+
+msgid "synced %s"
+msgstr "%s eşlenmiştir"
+
+msgid "only looking"
+msgstr "sadece bakıyor"

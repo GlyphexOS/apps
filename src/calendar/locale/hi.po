@@ -1,0 +1,328 @@
+# calendar: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(कोई शीर्षक नहीं)"
+
+msgid "All day"
+msgstr "पूरा दिन"
+
+msgid "the server answered %d"
+msgstr "सर्वर ने जवाब दिया %d"
+
+msgid "not a calendar"
+msgstr "एक कैलेंडर नहीं है"
+
+msgid "Does not repeat"
+msgstr "दोहराता नहीं है"
+
+msgid "Every day"
+msgstr "हर दिन"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "हर सप्ताह के दिन (सोमवार से शुक्रवार)"
+
+msgid "Every week"
+msgstr "हर सप्ताह"
+
+msgid "Every two weeks"
+msgstr "हर दो सप्ताह में एक बार"
+
+msgid "Every month, on this date"
+msgstr "हर महीने, इस तारीख को"
+
+msgid "Every month, on this weekday"
+msgstr "हर महीने, इस सप्ताह के दिन"
+
+msgid "Every year"
+msgstr "हर साल"
+
+msgid "until %s"
+msgstr "%s तक"
+
+msgid "Repeats"
+msgstr "दोहराता है"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "When it starts"
+msgstr "जब यह शुरू हो जाएगा"
+
+msgid "5 minutes before"
+msgstr "5मिनट पहले"
+
+msgid "10 minutes before"
+msgstr "10 मिनट पहले"
+
+msgid "30 minutes before"
+msgstr "30 मिनट पहले"
+
+msgid "1 hour before"
+msgstr "1 घंटे पहले"
+
+msgid "2 hours before"
+msgstr "2 घंटे पहले"
+
+msgid "1 day before"
+msgstr "1 दिन पहले"
+
+msgid "2 days before"
+msgstr "2 दिन पहले"
+
+msgid "%d minutes before"
+msgstr "%d मिनट पहले"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Hour"
+msgstr "घंटे"
+
+msgid "Minutes"
+msgstr "मिनट"
+
+msgid "What is it?"
+msgstr "क्या है?"
+
+msgid "Title"
+msgstr "शीर्षक"
+
+msgid "Starts"
+msgstr "शुरू होती है"
+
+msgid "At"
+msgstr "ए"
+
+msgid "Ends"
+msgstr "अंत"
+
+msgid "Until and including"
+msgstr "तक और शामिल है"
+
+msgid "Repeat"
+msgstr "दोहराओ"
+
+msgid "Repeat until"
+msgstr "तब तक दोहराएं जब तक कि"
+
+msgid "for ever"
+msgstr "हमेशा के लिए"
+
+msgid "For ever"
+msgstr "हमेशा के लिए"
+
+msgid "Choose a day…"
+msgstr "एक दिन चुनें…"
+
+msgid "Reminder"
+msgstr "याद दिलाना"
+
+msgid "Place"
+msgstr "स्थान"
+
+msgid "Note"
+msgstr "नोट"
+
+msgid "New event"
+msgstr "नई घटना"
+
+msgid "Change the event"
+msgstr "घटना बदलें"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Reminder: %s"
+msgstr "स्मरण: %s"
+
+msgid "From the calendar “%s”"
+msgstr "“%s” पंचांग से"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Only this day"
+msgstr "सिर्फ आज"
+
+msgid "This and all later ones"
+msgstr "यह और बाद में आने वाले सभी"
+
+msgid "The whole series"
+msgstr "पूरी श्रृंखला"
+
+msgid "Delete “%s”?"
+msgstr "“%s” मिटाएँ?"
+
+msgid "Change"
+msgstr "बदलें"
+
+msgid "Copy to mine"
+msgstr "मेरे पास नक़ल"
+
+msgid "Copied to your own events"
+msgstr "अपनी ही घटनाओं में नक़ल कर लिया गया है"
+
+msgid "Event"
+msgstr "घटना"
+
+msgid "read %s"
+msgstr "%s पढ़ा"
+
+msgid "finished %s"
+msgstr "%s समाप्त"
+
+msgid "Nothing planned"
+msgstr "कोई योजना नहीं"
+
+msgid "and %d more"
+msgstr "और %d अधिक"
+
+msgid "What comes next"
+msgstr "इसके बाद क्या होगा"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "अगले साल के लिए कुछ भी योजना नहीं है। कुछ जोड़ने के लिए + पर टैप करें।"
+
+msgid "today"
+msgstr "आज"
+
+msgid "tomorrow"
+msgstr "कल (आने वाला)"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "%s दिन में"
+msgstr[1] "%sदिनों में"
+
+msgid "Address of the calendar"
+msgstr "पंचांग का पता"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Loading the calendar…"
+msgstr "कैलेंडर लोड किया जा रहा है…"
+
+msgid "Not added"
+msgstr "जोड़ा नहीं गया"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+".ics में समाप्त होने वाला पता उपयोग करें: गूगल कैलेंडर में यह कैलेंडर की सेटिंग्स का \"आईकैल प्रारूप में गोपनीय पता\" है; नेक्सटक्लाउड में \"सदस्यता लिंक की नक़ल करें\"."
+
+msgid "%s added"
+msgstr "%s जोड़ा गया"
+
+msgid "Jewish holidays"
+msgstr "यहूदी छुट्टियां"
+
+msgid "Muslim holidays"
+msgstr "मुस्लिम छुट्टियां"
+
+msgid "Christian holidays"
+msgstr "ईसाई छुट्टियां"
+
+msgid "Hindu holidays"
+msgstr "हिंदू छुट्टियां"
+
+msgid "Holidays"
+msgstr "छुट्टियां"
+
+msgid "Not loaded: %s"
+msgstr "लोड नहीं: %s"
+
+msgid "Loaded %s"
+msgstr "लोड किया गया %s"
+
+msgid "Rename…"
+msgstr "नाम बदलें…"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "Add a calendar by its address…"
+msgstr "अपने पता से एक कैलेण्डर जोड़ें…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "गूगल, नेक्सटक्लाउड, आईक्लाउड, कोई भी .ics पता। सिर्फ यहाँ दिखाया गया है, नहीं बदला।"
+
+msgid "Add holidays…"
+msgstr "छुट्टियां जोड़ें…"
+
+msgid "Of a country or a religion"
+msgstr "किसी देश या धर्म का"
+
+msgid "Load the calendars again"
+msgstr "कैलेंडरों को फिर से लोड करें"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "जब आप ऐप खोलते हैं और एक दिन बीत चुका है तो यह स्वयं होता है"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Show how much I read"
+msgstr "दिखाओ कि मैंने कितना पढ़ा है"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "महीने में एक छोटी सी बार, और किताबें एक दिन में समाप्त हो गईं"
+
+msgid "Import an .ics file…"
+msgstr "एक"
+
+msgid "Choose a calendar file"
+msgstr "एक पंचांग फ़ाइल चुनें"
+
+msgid "Export my events"
+msgstr "मेरी घटनाओं का निर्यात करें"
+
+msgid "As Documents/Calendar.ics"
+msgstr "जैसे कि दस्तावेज़/कैलेंडर"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Documents/Calendar"
+
+msgid "Calendars"
+msgstr "कैलेंडर"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "दिखाने या छुपाने के लिए टैप करें, नाम बदलने या हटाने के लिए पकड़े रखें"
+
+msgid "Week"
+msgstr "सप्ताह"
+
+msgid "List"
+msgstr "सूची"
+
+msgid "Month"
+msgstr "महीना"
+
+msgid "Calendar"
+msgstr "कैलेंडर"
+
+msgid "Today"
+msgstr "आज"
+
+msgid "No events in that file."
+msgstr "उस फ़ाइल में कोई घटना नहीं है।"
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "%d घटना जोड़ें?"
+msgstr[1] "%d घटनाएँ जोड़ें?"

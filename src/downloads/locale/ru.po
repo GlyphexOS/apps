@@ -1,0 +1,366 @@
+# downloads: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d Кб/с"
+
+msgid "%s s left"
+msgstr "Осталось %s"
+
+msgid "%s min left"
+msgstr "Осталось %s мин"
+
+msgid "%d h %02d left"
+msgstr "%d ч %02d с"
+
+msgid "%s days left"
+msgstr "Осталось %s дней"
+
+msgid "in your library"
+msgstr "в вашей библиотеке"
+
+msgid "in %s"
+msgstr "в %s"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Готово  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Неудача: %s"
+
+msgid "Paused%s"
+msgstr "Приостановлено%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s из %s"
+
+msgid "Waiting: %s"
+msgstr "Ожидание: %s"
+
+msgid "Waiting to start"
+msgstr "Ожидание начала"
+
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Получение списка файлов от пользователей…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s пользователей"
+
+msgid "Checking the data on the card…"
+msgstr "Проверка данных на карте…"
+
+msgid "%s of %s"
+msgstr "%s из %s"
+
+msgid "%s peers%s"
+msgstr "%s пользователей%s"
+
+msgid " (%s seeds)"
+msgstr " (%s семян)"
+
+msgid "That did not work"
+msgstr "Но это не сработало"
+
+msgid "Torrent added"
+msgstr "Торрент добавлен"
+
+msgid "Magnet link added: finding peers"
+msgstr "Магнитная ссылка добавлена: поиск знакомых"
+
+msgid "Download added"
+msgstr "Добавлена загрузка"
+
+msgid "Try again"
+msgstr "Повторить"
+
+msgid "Resume"
+msgstr "Возобновить"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Show in Files"
+msgstr "Показать в файлах"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Remove from the list"
+msgstr "Удалить из списка"
+
+msgid "Remove and delete the files"
+msgstr "Удалите и удалите файлы"
+
+msgid "Delete the files?"
+msgstr "Удалить файлы?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Загруженные данные удалены с карты."
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Nothing downloading"
+msgstr "Ничего не загружается"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s в списке"
+
+msgid "%s active"
+msgstr "%s активен"
+
+msgid "Nothing active"
+msgstr "Ничего активного"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Active"
+msgstr "Активный"
+
+msgid "Finished"
+msgstr "Прочитано"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"Нажмите +, чтобы загрузить файл со ссылки, магнитной ссылки или из .torrent-файла.\n"
+"\n"
+"Загрузка продолжается, когда вы выходите из приложения; вы получаете уведомление, когда загрузка завершена. Книги поступают прямо в вашу библиотеку.\n"
+"\n"
+"Торренты здесь только скачивание: ничего не загружается или делится обратно."
+
+msgid "The copied link"
+msgstr "Скопированная ссылка"
+
+msgid "A link or magnet link…"
+msgstr "Ссылка или магнитная ссылка…"
+
+msgid "Download a link"
+msgstr "Загрузить ссылку"
+
+msgid "Download"
+msgstr "Скачать"
+
+msgid "A .torrent file…"
+msgstr ""
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Из ваших загрузок или в любом месте на карте"
+
+msgid "Choose a torrent"
+msgstr "Выберите торрент"
+
+msgid "Add a download"
+msgstr "Добавить загрузочный файл"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "not known yet"
+msgstr "еще неизвестно"
+
+msgid "Downloaded"
+msgstr "Загрузили"
+
+msgid "Saved to"
+msgstr "Сохранено в"
+
+msgid "From"
+msgstr "От"
+
+msgid "Pieces"
+msgstr "Кусков"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d из %d  (%s каждого)"
+
+msgid "Peers"
+msgstr "Одноклассники"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d подключено  ·  %d известны  ·  DHT %d узлов"
+
+msgid "Private"
+msgstr "Частный"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "только трекеры (нет DHT или обмена пользователей)"
+
+msgid "Hash"
+msgstr "Хеш"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "Trackers"
+msgstr "Трекеры"
+
+msgid "The file list comes from the peers first…"
+msgstr "Список файлов поступает от пользователей в первую очередь…"
+
+msgid "  (seed)"
+msgstr "  (сем)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  имеет %d%%  ·  %s получил%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  ждет своей очереди"
+
+msgid "No peer connected right now"
+msgstr "В настоящее время нет подключенных пользователей"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d семян, %d равных"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  снова в %s"
+
+msgid "%s min"
+msgstr "%s мин"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Нет трекеров: пользователи приходят из DHT и других сетей"
+
+msgid "No limit"
+msgstr "Без ограничений"
+
+msgid "100 KB/s"
+msgstr "100 КБ/с"
+
+msgid "250 KB/s"
+msgstr "250 КБ/с"
+
+msgid "500 KB/s"
+msgstr "500 КБ/с"
+
+msgid "1 MB/s"
+msgstr "1 МБ/с"
+
+msgid "2 MB/s"
+msgstr "2 МБ/с"
+
+msgid "Save downloads in"
+msgstr "Сохранить загрузки в"
+
+msgid "Books/Downloads (the library)"
+msgstr "Книги/Загрузки (библиотека)"
+
+msgid "Home"
+msgstr "Домой"
+
+msgid "Documents"
+msgstr "Документы"
+
+msgid "Put books in the library"
+msgstr "Положите книги в библиотеку"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, комиксы… перейдите в Книги/Загрузки"
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "When a download is done or fails"
+msgstr "Когда загрузка завершена или не удалась"
+
+msgid "Stay awake while downloading"
+msgstr "Не забывайте о том"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo не засыпает (Wi-Fi останавливается, когда он спит)"
+
+msgid "Files at the same time"
+msgstr "Файлы одновременно"
+
+msgid "Torrent connections"
+msgstr "Торрент-соединения"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Больше может быть быстрее; Wi-Fi имеет место для около 12"
+
+msgid "%s peers"
+msgstr "%s пользователей"
+
+msgid "Speed limit"
+msgstr "Ограничение скорости"
+
+msgid "%s KB/s"
+msgstr "%s КБ/с"
+
+msgid "DHT"
+msgstr "ДГТ"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Найти пользователей без трекеров (необходимо для многих магнитных ссылок)"
+
+msgid "Peer exchange"
+msgstr "Обмен опытом"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Узнайте больше о других пользователях из подключенных"
+
+msgid "Clear finished downloads"
+msgstr "Очистить завершенные загрузки"
+
+msgid "From the list (the files stay)"
+msgstr "Из списка (файлы остаются)"
+
+msgid "%s removed from the list"
+msgstr "%s удален из списка"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Только для загрузки: торренты никогда не загружаются или не распространяются"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Менеджер загрузки и BitTorrent-клиент для GlyphexOS.\n"
+"\n"
+"Ссылки: http и https, возобновляемые. Торренты: .torrent файлы и магнитные ссылки, HTTP и UDP трекеры, DHT (только для чтения) и обмен одноранговыми файлами. Каждая часть проверяется на соответствие своему хеш-функции.\n"
+"\n"
+"Торренты здесь только скачивается: ничего не предлагается другим участникам, и когда торрент завершен его соединения закрыты.\n"
+"\n"
+"Загрузите только то, что вам разрешено."
+
+msgid "OK"
+msgstr "Ладно"
+
+msgid "Settings"
+msgstr "Настройки"

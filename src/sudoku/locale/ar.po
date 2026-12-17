@@ -1,0 +1,109 @@
+# sudoku: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "Expert"
+msgstr "خبير"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "لا توجد إشارات"
+msgstr[1] "%s تلميح"
+msgstr[2] "%s تلميحان"
+msgstr[3] "%s إشارات"
+msgstr[4] "%s إشارة"
+msgstr[5] "%s إشارة"
+
+msgid "  ·  best %s"
+msgstr "  ·  أفضل %s"
+
+msgid "Solved!"
+msgstr "تم حل المشكلة!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " مع %s إشارات"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"أفضل وقت جديد."
+
+msgid "Look"
+msgstr "انظر"
+
+msgid "New puzzle"
+msgstr "لغز جديد"
+
+msgid "Notes: on"
+msgstr "ملاحظات: على"
+
+msgid "Notes: off"
+msgstr "ملاحظات: غير صحيح"
+
+msgid "Erase"
+msgstr "محو"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Hint"
+msgstr "تلميح"
+
+msgid "More"
+msgstr "المزيد"
+
+msgid "Sudoku"
+msgstr "سودوكو"
+
+msgid "Mistakes: shown at once"
+msgstr "الأخطاء: تظهر على الفور"
+
+msgid "Mistakes: hidden"
+msgstr "الأخطاء: مخفية"
+
+msgid "Tap to change"
+msgstr "لمس لتغيير"
+
+msgid "Check the board"
+msgstr "تحقق من اللوحة"
+
+msgid "No mistakes so far"
+msgstr "لا أخطاء حتى الآن"
+
+msgid "%s wrong"
+msgstr "%s خطأ"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s مربعات"
+msgstr[1] "%s مربع هو"
+msgstr[2] "%s مربعات"
+msgstr[3] "%s مربعات هي"
+msgstr[4] "%s مربعات"
+msgstr[5] "%s مربعات هي"
+
+msgid "Start this puzzle again"
+msgstr "حاول أن تبدأ هذا اللغز مرة أخرى"
+
+msgid "Best times"
+msgstr "أفضل الأوقات"
+
+msgid "None yet"
+msgstr "لا شيء بعد"

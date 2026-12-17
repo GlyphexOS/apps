@@ -1,0 +1,75 @@
+# sketchpad: es
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "No se pudo guardar: %s"
+
+msgid "Saved “%s”"
+msgstr "Se ha guardado “%s”"
+
+msgid "Sketch %04d-%02d-%02d %02d.%02d"
+msgstr ""
+
+msgid "Sketch"
+msgstr "Boceto"
+
+msgid "Name this sketch"
+msgstr "Ponle un nombre a este boceto"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Please type a name"
+msgstr "Por favor"
+
+msgid "A sketch with this name exists"
+msgstr "Existe un boceto con este nombre"
+
+msgid "Save your changes?"
+msgstr "¿Guardar los cambios?"
+
+msgid "“%s” was changed."
+msgstr "“%s” ha sido cambiado."
+
+msgid "This sketch has not been saved."
+msgstr "Este boceto no se ha guardado."
+
+msgid "Discard"
+msgstr "Descartar"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Clear the page?"
+msgstr "¿Quieres borrar la página?"
+
+msgid "Undo brings the drawing back."
+msgstr "Deshacer devuelve el dibujo."
+
+msgid "Clear"
+msgstr "Borrar"
+
+msgid "Sketchpad"
+msgstr "Bloc de bocetos"
+
+msgid "New sketch"
+msgstr "Nuevo boceto"
+
+msgid "Rename"
+msgstr "Cambiar nombre"
+
+msgid "Rename sketch"
+msgstr "Cambiar el nombre del boceto"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete “%s”?"
+msgstr "¿Eliminar “%s”?"
+
+msgid "Close"
+msgstr "Cerrar"

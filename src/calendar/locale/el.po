@@ -1,0 +1,328 @@
+# calendar: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(χωρίς τίτλο)"
+
+msgid "All day"
+msgstr "Όλη μέρα"
+
+msgid "the server answered %d"
+msgstr ""
+
+msgid "not a calendar"
+msgstr "δεν είναι ημερολόγιο"
+
+msgid "Does not repeat"
+msgstr "Δεν επαναλαμβάνεται"
+
+msgid "Every day"
+msgstr "Κάθε μέρα"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Κάθε ημέρα της εβδομάδας (Δευτέρα έως Παρασκευή)"
+
+msgid "Every week"
+msgstr "Κάθε εβδομάδα"
+
+msgid "Every two weeks"
+msgstr "Κάθε δύο εβδομάδες"
+
+msgid "Every month, on this date"
+msgstr "Κάθε μήνα, αυτή την ημερομηνία"
+
+msgid "Every month, on this weekday"
+msgstr "Κάθε μήνα, αυτή την ημέρα της εβδομάδας"
+
+msgid "Every year"
+msgstr "Κάθε χρόνο"
+
+msgid "until %s"
+msgstr "έως %s"
+
+msgid "Repeats"
+msgstr "Επαναλαμβάνεται"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "When it starts"
+msgstr "Όταν ξεκινήσει"
+
+msgid "5 minutes before"
+msgstr "5 λεπτά πριν"
+
+msgid "10 minutes before"
+msgstr "10 λεπτά πριν"
+
+msgid "30 minutes before"
+msgstr "30 λεπτά πριν"
+
+msgid "1 hour before"
+msgstr "1 ώρα πριν"
+
+msgid "2 hours before"
+msgstr "2 ώρες πριν"
+
+msgid "1 day before"
+msgstr "1 ημέρα πριν"
+
+msgid "2 days before"
+msgstr "2 ημέρες πριν"
+
+msgid "%d minutes before"
+msgstr ""
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Hour"
+msgstr "Ώρα"
+
+msgid "Minutes"
+msgstr "Λεπτά"
+
+msgid "What is it?"
+msgstr "Τι είναι;?"
+
+msgid "Title"
+msgstr "Τίτλος"
+
+msgid "Starts"
+msgstr "Έναρξη"
+
+msgid "At"
+msgstr "Ατ"
+
+msgid "Ends"
+msgstr "Τέλος"
+
+msgid "Until and including"
+msgstr "Μέχρι και συμπεριλαμβανομένου"
+
+msgid "Repeat"
+msgstr "Επαναλαμβάνω"
+
+msgid "Repeat until"
+msgstr "Επαναλάβετε μέχρι"
+
+msgid "for ever"
+msgstr "για πάντα"
+
+msgid "For ever"
+msgstr "Για πάντα"
+
+msgid "Choose a day…"
+msgstr "Διαλέξτε μια μέρα…"
+
+msgid "Reminder"
+msgstr "Υπενθύμιση"
+
+msgid "Place"
+msgstr "Τόπος"
+
+msgid "Note"
+msgstr "Σημείωση"
+
+msgid "New event"
+msgstr "Νέο γεγονός"
+
+msgid "Change the event"
+msgstr "Αλλάξτε το γεγονός"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Reminder: %s"
+msgstr "Υπενθύμιση: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Από το ημερολόγιο “%s”"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Only this day"
+msgstr "Μόνο αυτή τη μέρα"
+
+msgid "This and all later ones"
+msgstr "Αυτό και όλα τα μεταγενέστερα"
+
+msgid "The whole series"
+msgstr "Ολόκληρη η σειρά"
+
+msgid "Delete “%s”?"
+msgstr "Διαγραφή “%s”;"
+
+msgid "Change"
+msgstr "Αλλαγή"
+
+msgid "Copy to mine"
+msgstr "Αντιγραφή στα δικά μου"
+
+msgid "Copied to your own events"
+msgstr "Αντιγράφεται στις δικές σας εκδηλώσεις"
+
+msgid "Event"
+msgstr "Εκδήλωση"
+
+msgid "read %s"
+msgstr "ανάγνωση %s"
+
+msgid "finished %s"
+msgstr "το %s ολοκληρώθηκε"
+
+msgid "Nothing planned"
+msgstr "Τίποτα προγραμματισμένο"
+
+msgid "and %d more"
+msgstr "και %d ακόμη"
+
+msgid "What comes next"
+msgstr "Τι θα ακολουθήσει"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Τίποτα δεν έχει προγραμματιστεί για το επόμενο έτος. Πατήστε + για να προσθέσετε κάτι."
+
+msgid "today"
+msgstr "σήμερα"
+
+msgid "tomorrow"
+msgstr "αύριο"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "σε %s ημέρα"
+msgstr[1] "σε %s ημέρες"
+
+msgid "Address of the calendar"
+msgstr "Διεύθυνση του ημερολογίου"
+
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgid "Loading the calendar…"
+msgstr "Φόρτωση του ημερολογίου…"
+
+msgid "Not added"
+msgstr "Δεν προστέθηκε"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Χρησιμοποιήστε τη διεύθυνση που καταλήγει σε .στο Ημερολόγιο είναι η «Μυστική διεύθυνση σε μορφή των ρυθμίσεων του ημερολογίου."
+
+msgid "%s added"
+msgstr "Προστέθηκε το %s"
+
+msgid "Jewish holidays"
+msgstr "Εβραϊκές γιορτές"
+
+msgid "Muslim holidays"
+msgstr "Μουσουλμανικές αργίες"
+
+msgid "Christian holidays"
+msgstr "Χριστιανικές γιορτές"
+
+msgid "Hindu holidays"
+msgstr "Ινδουιστικές αργίες"
+
+msgid "Holidays"
+msgstr "Διακοπές"
+
+msgid "Not loaded: %s"
+msgstr "Χωρίς φορτίο: %s"
+
+msgid "Loaded %s"
+msgstr "Φόρτωση του %s"
+
+msgid "Rename…"
+msgstr "Μετονομασία…"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Remove"
+msgstr "Κατάργηση"
+
+msgid "Add a calendar by its address…"
+msgstr "Προσθέστε ένα ημερολόγιο με βάση τη διεύθυνσή του…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr ""
+
+msgid "Add holidays…"
+msgstr "Προσθέστε αργίες…"
+
+msgid "Of a country or a religion"
+msgstr "Μιας χώρας ή μιας θρησκείας"
+
+msgid "Load the calendars again"
+msgstr "Φορτώστε ξανά τα ημερολόγια"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Γίνεται από μόνη της όταν ανοίγετε την εφαρμογή και έχει περάσει μια ημέρα"
+
+msgid "Loading…"
+msgstr "Φόρτωση…"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Show how much I read"
+msgstr "Δείξε μου πόσο διάβασα"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Ένα μικρό μπαρ στο μήνα, και τα βιβλία τελείωσαν σε μια μέρα"
+
+msgid "Import an .ics file…"
+msgstr ""
+
+msgid "Choose a calendar file"
+msgstr "Επιλέξτε ένα αρχείο ημερολογίου"
+
+msgid "Export my events"
+msgstr "Εξαγωγή των εκδηλώσεών μου"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Ως Έγγραφα/Ημερολόγιο"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr ""
+
+msgid "Calendars"
+msgstr "Ημερολόγια"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Πατήστε για εμφάνιση ή απόκρυψη, κρατήστε πατημένο για μετονομασία ή κατάργηση"
+
+msgid "Week"
+msgstr "Εβδομάδα"
+
+msgid "List"
+msgstr "Λίστα"
+
+msgid "Month"
+msgstr "Μήνας"
+
+msgid "Calendar"
+msgstr "Ημερολόγιο"
+
+msgid "Today"
+msgstr "Σήμερα"
+
+msgid "No events in that file."
+msgstr "Δεν υπάρχουν γεγονότα σε αυτό το αρχείο."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Προσθέστε %d εκδήλωση;"
+msgstr[1] "Προσθέστε %d εκδηλώσεις;"

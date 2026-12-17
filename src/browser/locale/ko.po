@@ -1,0 +1,581 @@
+# browser: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "아직 아무것도 없습니다."
+
+msgid "New tab"
+msgstr "새 탭"
+
+msgid "Tabs (%s)"
+msgstr "탭 (%s)"
+
+msgid "Bookmarks"
+msgstr "북마크"
+
+msgid "History"
+msgstr "기록"
+
+msgid "Copy page address"
+msgstr "페이지 주소를 복사합니다"
+
+msgid "Address copied"
+msgstr "주소 복사됨"
+
+msgid "Remove bookmark"
+msgstr "북마크 제거"
+
+msgid "Bookmark this page"
+msgstr "이 페이지를 북마크하세요"
+
+msgid "Bookmarked"
+msgstr "북마크되었습니다"
+
+msgid "Bookmark removed"
+msgstr "북마크가 제거되었습니다"
+
+msgid "Leave reader view"
+msgstr "리더 보기를 떠나십시오"
+
+msgid "Reader view"
+msgstr "리더보기"
+
+msgid "Full page (styles, pictures)"
+msgstr "전체 페이지(스타일, 그림)"
+
+msgid "Light mode (text only, faster)"
+msgstr "가벼운 모드(텍스트만, 더 빠름)"
+
+msgid "Text size…"
+msgstr "텍스트 크기…"
+
+msgid "Find in page…"
+msgstr "페이지에서 찾기…"
+
+msgid "Allow ads on %s"
+msgstr "%s에서 광고를 허용합니다"
+
+msgid "Block ads on %s"
+msgstr "%s에서 광고를 차단합니다"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "이 사이트에서 허용되는 광고; 재로딩"
+
+msgid "Blocking ads again; reloading"
+msgstr "다시 광고 차단; 재로딩"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Close browser"
+msgstr "브라우저를 닫습니다"
+
+msgid "Search with %s or type an address"
+msgstr "%s로 검색하거나 주소를 입력합니다"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "비공개 브라우징: 기록이 보관되지 않으며 브라우저를 닫을 때 쿠키가 잊혀집니다."
+
+msgid "Recently visited"
+msgstr "최근 방문한 곳입니다"
+
+msgid "Unknown error"
+msgstr "알 수 없는 오류입니다"
+
+msgid "No internet connection"
+msgstr "인터넷 연결이 없습니다"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi는 %s입니다. 설정 > Wi-Fi 및 FTP에서 네트워크에 연결한 다음 다시 시도를 탭합니다."
+
+msgid "on but not connected"
+msgstr "켜져 있지만 연결되지 않습니다"
+
+msgid "This connection is not secure"
+msgstr "이 연결은 안전하지 않습니다"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"누군가 이 사이트를 속이고 있을 수도 있습니다. 신뢰할 수 있는 경우(예를 들어, 자신의 네트워크에 있는 장치)는 계속 진행할 수 있습니다."
+
+msgid "Site not found"
+msgstr "사이트를 찾을 수 없습니다"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"주소가 올바르게 입력되었는지 확인하십시오."
+
+msgid "Stopped"
+msgstr "멈췄습니다"
+
+msgid "Loading was stopped."
+msgstr "로딩이 중단되었습니다."
+
+msgid "This page could not be loaded"
+msgstr "이 페이지를 불러올 수 없습니다"
+
+msgid "Try again"
+msgstr "다시 시도"
+
+msgid "Continue anyway (not secure)"
+msgstr "그럼에도 불구하고 계속합니다(보안이 아닙니다)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "아카이브 사본을 엽니 다 (웨이백 머신)"
+
+msgid "How to connect"
+msgstr "연결 방법"
+
+msgid "Turn Wi-Fi on"
+msgstr "Wi-Fi를 켜십시오"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "홈 화면에서 Wi-Fi 아이콘을 길게 누르고 있으면 네트워크를 선택할 수 있습니다"
+
+msgid "The site is checking for a full browser"
+msgstr "사이트가 풀 브라우저를 확인하고 있습니다"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "이 사이트는 열리기 전에 브라우저를 확인합니다. 여기서 검사가 실행되며 보통 몇 초가 소요됩니다."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "이 사이트는 브라우저 설정에서 비활성화된 자바스크립트로 브라우저를 검사합니다."
+
+msgid "This page is still building itself"
+msgstr "이 페이지는 아직도 작성 중입니다"
+
+msgid "This page may need JavaScript"
+msgstr "이 페이지에는 자바스크립트가 필요할 수 있습니다"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "스크립트가 실행 중입니다. 아무것도 나타나지 않으면 리더 보기 또는 보관된 사본을 시도하십시오."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "스크립트 없이 도착한 콘텐츠는 거의 없었습니다. 브라우저 설정에서 자바스크립트를 켜거나 리더보기를 시도해 보십시오."
+
+msgid "Archived copy"
+msgstr "아카이브 복사본"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Open in a new tab"
+msgstr "새 탭에서 열기"
+
+msgid "Bookmark link"
+msgstr "링크를 북마크하세요"
+
+msgid "Copy link"
+msgstr "링크를 복사해"
+
+msgid "Link copied"
+msgstr "링크 복사됨"
+
+msgid "Download with Downloads"
+msgstr "다운로드를 통해 다운로드하세요"
+
+msgid "Open picture"
+msgstr "그림을 열어보세요"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "도서/다운로드(보관함에 표시됨)"
+
+msgid "the Downloads folder"
+msgstr "다운로드 폴더"
+
+msgid "Save this file?"
+msgstr "이 파일을 저장하시겠습니까?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“다운로드”는 백그라운드에서 다운로드를 가져와서 재개할 수 있습니다(사인을 해야 하는 링크는 저장으로만 작동)."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Downloads"
+msgstr "다운로드"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Download complete"
+msgstr "다운로드 완료"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s)이 %s에 있습니다"
+
+msgid "Saved: %s"
+msgstr "저장됨: %s"
+
+msgid "Could not save the file"
+msgstr "파일을 저장할 수 없습니다"
+
+msgid "(empty)"
+msgstr "(비어 있습니다)"
+
+msgid "Choose"
+msgstr "선택"
+
+msgid "Start page"
+msgstr "시작 페이지"
+
+msgid "Tabs (hold one to close it)"
+msgstr "탭 (닫으려면 하나를 누르고 있음)"
+
+msgid "Close all"
+msgstr "모두 닫아요"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Open in new tab"
+msgstr "새 탭에서 열기"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "북마크(길게 누르면 제거)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "아직 북마크가 없습니다. 페이지의 메뉴를 열고 \"이 페이지를 책갈피에 추가\"를 선택합니다."
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "Clear history?"
+msgstr "역사를 읽어내셨나요?"
+
+msgid "Every visited page is forgotten."
+msgstr "방문한 모든 페이지는 잊혀집니다."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "비공개 브라우징이 켜져 있습니다."
+
+msgid "No pages visited yet."
+msgstr "아직 방문한 페이지가 없습니다."
+
+msgid "Back and forward"
+msgstr "앞뒤로"
+
+msgid "Smallest"
+msgstr "가장 작은 크기입니다"
+
+msgid "Small"
+msgstr "작게"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Large"
+msgstr "크게"
+
+msgid "Larger"
+msgstr "더 크게요"
+
+msgid "Largest"
+msgstr "가장 크다"
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Find in page"
+msgstr "페이지에서 찾기"
+
+msgid "Word or phrase"
+msgstr "단어 또는 구문"
+
+msgid "Find"
+msgstr "찾기"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "“%s”를 찾았습니다. 다음 항목을 찾으려면 다시 찾기를 사용하세요."
+
+msgid "“%s” is not on this page"
+msgstr "“%s”가 이 페이지에 없습니다"
+
+msgid "On"
+msgstr "켬"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "The site's"
+msgstr "사이트의"
+
+msgid "Always sans-serif"
+msgstr "항상 산세리프"
+
+msgid "Always serif"
+msgstr "항상 세리프"
+
+msgid "Search engine"
+msgstr "검색엔진"
+
+msgid "Private browsing"
+msgstr "비공개 브라우징"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "기록 없음; 브라우저가 닫히면 쿠키가 잊혀집니다"
+
+msgid "Block ads and trackers"
+msgstr "광고와 추적자를 차단합니다"
+
+msgid "Turn off for one site from the page menu"
+msgstr "페이지 메뉴에서 한 사이트에 대해 비활성화합니다"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "스티커 바와 쿠키 배너를 숨깁니다"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "고정 헤더, 팝업 및 동의 배너"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "사이트에 추적하지 말라고 요청하십시오(DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "타사 쿠키 차단"
+
+msgid "Stops most cross-site tracking"
+msgstr "대부분의 사이트 간 추적을 중지합니다"
+
+msgid "Accept cookies"
+msgstr "쿠키를 수락합니다"
+
+msgid "Needed to stay logged in"
+msgstr "로그인 상태를 유지해야 합니다"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "많은 사이트와 브라우저 검사에 필요합니다"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "먼저 보안 연결(HTTPS)을 사용하십시오"
+
+msgid "Light mode for every site"
+msgstr "모든 사이트에 대한 라이트 모드"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "텍스트만: 페이지 스타일이나 그림 없음, 훨씬 빠르다"
+
+msgid "Load pictures"
+msgstr "사진 로드"
+
+msgid "Font"
+msgstr "글꼴"
+
+msgid "Identify as"
+msgstr "식별"
+
+msgid "Clear cookies"
+msgstr "쿠키 지우기"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s 저장됨 · 사이트에서 로그아웃합니다"
+
+msgid "Clear cookies?"
+msgstr "쿠키 지우기?"
+
+msgid "You will be logged out of every site."
+msgstr "모든 사이트에서 로그아웃됩니다."
+
+msgid "Cookies cleared"
+msgstr "쿠키 지웠습니다"
+
+msgid "Clear history"
+msgstr "역사를 청소하세요"
+
+msgid "History cleared"
+msgstr "히스토리 지우기"
+
+msgid "Reload blocking lists"
+msgstr "차단 목록 다시로드"
+
+msgid "Blocking lists reloaded"
+msgstr "차단 목록 재로드"
+
+msgid "About this browser"
+msgstr "이 브라우저 정보"
+
+msgid "What works and what does not"
+msgstr "무엇이 효과가 있고, 무엇이 없는지"
+
+msgid "About the browser"
+msgstr "브라우저 정보"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"GlyphexOS의 자체 웹 엔진: HTML, CSS(flexbox, 미디어 쿼리 및 변수 포함), 그림(JPEG, PNG, GIF), 보안 연결(TLS 1.2), 쿠키, 양식, 광고 차단 및 리더보기.\n"
+"\n"
+"자바스크립트(QuickJS: 현대적인 자바스크립트, DOM, fetch, WebSockets, canvas, storage)를 실행하므로 대부분의 사이트와 브라우저 검사가 작동합니다. WebGL, 비디오 또는 오디오가 없으며 E Ink에서는 페이지를 최대 초당 두 번 재그립니다. 빠르고 조용한 읽기를 위해 이 설정에서 자바스크립트를 비활성화하십시오."
+
+msgid "Browser settings"
+msgstr "브라우저 설정"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "이 링크는 자바스크립트가 필요합니다(브라우저 설정에서 비활성화)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "이메일과 전화 링크는 여기서 열 수 없습니다"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "다운로드 앱을 설치하여 마그넷 링크를 열 수 있습니다"
+
+msgid "Close a tab first (8 at most)"
+msgstr "먼저 한 개의 탭을 닫습니다(최대 8개)"
+
+msgid "Search or enter an address"
+msgstr "주소를 검색하거나 입력합니다"
+
+msgid "Search with %s"
+msgstr "%s로 검색합니다"
+
+msgid "Go"
+msgstr "이동"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "%s 또는 gutenberg.org와 같은 주소로 검색할 단어를 입력하십시오."
+
+msgid "Search or enter address"
+msgstr "주소를 검색하거나 입력합니다"
+
+msgid "Reader · %s"
+msgstr "리더 · %s"
+
+msgid "This is the first page"
+msgstr "이것은 첫 페이지입니다"
+
+msgid "Loading %s…"
+msgstr "%s 읽는 중…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"상단의 ✕를 눌러 중지합니다."
+
+msgid "Getting the page's styles"
+msgstr "페이지의 스타일 가져오기"
+
+msgid "Waiting for the site"
+msgstr "사이트를 기다리고 있습니다"
+
+msgid "File"
+msgstr "파일"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "이것은 웹 페이지가 아닌 파일입니다(%s, %s)."
+
+msgid "unknown type"
+msgstr "알 수 없는 유형"
+
+msgid "Uploading files is not supported yet"
+msgstr "파일 업로드는 아직 지원되지 않습니다"
+
+msgid "This button does nothing here"
+msgstr "이 버튼은 아무것도 하지 않습니다"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "이 버튼은 자바스크립트가 필요합니다(브라우저 설정에서 비활성화)"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Text"
+msgstr "텍스트"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "End of the page"
+msgstr "페이지의 끝"
+
+msgid "Page %d of %d"
+msgstr "%d / %d쪽"
+
+msgid "Pictures %d/%d"
+msgstr "사진 %d/%d"
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s개의 광고가 차단되었습니다"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "덕덕고 라이트"
+
+msgid "Brave Search"
+msgstr "브레이브 검색"
+
+msgid "Google (basic)"
+msgstr "구글 (기본)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "휴대폰(안드로이드용 Chrome)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "휴대폰 크기의 페이지; 이 화면에서 최고의 레이아웃"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "컴퓨터(Windows에서 Chrome)"
+
+msgid "Full desktop pages (small text)"
+msgstr "전체 데스크톱 페이지(작은 텍스트)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "온에이트 (글립헥스OS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "어떤 사이트는 더 간단한 페이지를 보냅니다"
+
+msgid "Project Gutenberg (free books)"
+msgstr "구텐베르크 프로젝트 (무료 도서)"
+
+msgid "Standard Ebooks"
+msgstr "표준 전자책"
+
+msgid "NPR text-only news"
+msgstr "NPR 텍스트 전용 뉴스"
+
+msgid "CNN lite"
+msgstr "CNN 라이트"
+
+msgid "Hacker News"
+msgstr "해커 뉴스"

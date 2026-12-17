@@ -1,0 +1,84 @@
+# hangman: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Makkelijk"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Hard"
+msgstr "Moeilijk"
+
+msgid "All"
+msgstr "Alles"
+
+msgid "Your friend's word"
+msgstr "Het woord van je vriend"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d gewonnen · %d verloren · streak %d (best %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s verkeerd %s over"
+
+msgid "Not in the word: %s"
+msgstr "Niet in het woord: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Nog geen verkeerde gokken"
+
+msgid "You got it!"
+msgstr "Je hebt het!"
+
+msgid "The word was:"
+msgstr "Het woord was:"
+
+msgid "Next word"
+msgstr "Volgend woord"
+
+msgid "Hint"
+msgstr "Hint"
+
+msgid "Options"
+msgstr "Opties"
+
+msgid "No guess left to pay for a hint"
+msgstr "Geen raadsel meer om te betalen voor een hint"
+
+msgid "All categories"
+msgstr "Alle categorieën"
+
+msgid "%s words"
+msgstr "%s woorden"
+
+msgid "Hangman"
+msgstr "De beul"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "Two players"
+msgstr "Twee spelers"
+
+msgid "Type a word for a friend to guess"
+msgstr "Typ een woord in en laat je vriend(in) het raden"
+
+msgid "A word for your friend"
+msgstr "Een woordje voor je vriend"
+
+msgid "Letters and spaces"
+msgstr "Letters en spaties"
+
+msgid "Play"
+msgstr "Speel"
+
+msgid "At least two letters"
+msgstr "Ten minste twee letters"
+
+msgid "Give up"
+msgstr "Geef op"

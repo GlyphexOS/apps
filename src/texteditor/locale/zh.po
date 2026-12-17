@@ -1,0 +1,186 @@
+# texteditor: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "无法保存: %s"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "New text"
+msgstr "新案文"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · 二进制文件(仅限查看 )"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "点击一行可进行编辑  ·  轻扫或点击两侧来翻页"
+
+msgid "End of the file"
+msgstr "文件结束"
+
+msgid "Line %s"
+msgstr "%s 行"
+
+msgid "Edit from here"
+msgstr "从这里编辑"
+
+msgid "Insert a line above"
+msgstr "插入一行"
+
+msgid "Insert a line below"
+msgstr "插入一行"
+
+msgid "Duplicate line"
+msgstr "重复行"
+
+msgid "Delete line"
+msgstr "删除行"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "这是一个二进制文件:编辑它会损坏它"
+
+msgid "Lines %d–%d"
+msgstr "第%d-%d行"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "文件很大:逐一编辑(点击某行 )"
+
+msgid "Continued from the top"
+msgstr "从顶部继续"
+
+msgid "“%s” not found"
+msgstr "未找到“%s ”"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Save as"
+msgstr "另存为"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Replace %s?"
+msgstr "替换 %s 吗？"
+
+msgid "A file with that name exists there."
+msgstr "这个名字的文件就存在那里。"
+
+msgid "Replace"
+msgstr "更换"
+
+msgid "Save changes to %s?"
+msgstr "将更改保存到 %s？"
+
+msgid "Your changes are lost otherwise."
+msgstr "否则."
+
+msgid "Don't save"
+msgstr "不要存钱"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Save as…"
+msgstr "另存为…"
+
+msgid "Edit the whole file"
+msgstr "编辑整个文件"
+
+msgid "Go to line…"
+msgstr "转到行…"
+
+msgid "Go to line (1–%s)"
+msgstr "转到行 (1–%s )"
+
+msgid "Go"
+msgstr "前往"
+
+msgid "Find next"
+msgstr "查找下一个"
+
+msgid "Don't wrap long lines"
+msgstr "不要绕过长线"
+
+msgid "Wrap long lines"
+msgstr "绕长线"
+
+msgid "Proportional font"
+msgstr "比例字体"
+
+msgid "Monospace font"
+msgstr "单宽字体"
+
+msgid "Text size…"
+msgstr "文本大小…"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Extra large"
+msgstr "超大"
+
+msgid "Hide line numbers"
+msgstr "隐藏行号"
+
+msgid "Show line numbers"
+msgstr "显示行号"
+
+msgid "Use Unix line endings (LF)"
+msgstr "使用Unix行尾(LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "使用Windows行尾(CRLF)"
+
+msgid "Format JSON"
+msgstr "JSON格式"
+
+msgid "Reload from the card"
+msgstr "从卡中充值"
+
+msgid "Text Editor"
+msgstr "文本编辑器"
+
+msgid "Edit page"
+msgstr "编辑页面"
+
+msgid "Cannot open %s: %s"
+msgstr "无法打开 %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "这看起来像一个二进制文件:显示为只读"
+
+msgid "Start an empty file"
+msgstr "启动一个空文件"
+
+msgid "Open a file…"
+msgstr "打开文件…"
+
+msgid "Choose with the file manager"
+msgstr "选择文件管理器"
+
+msgid "Open a text file"
+msgstr "打开一个文本文件"

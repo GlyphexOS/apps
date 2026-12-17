@@ -1,0 +1,553 @@
+# anilist: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList は、少し待ってくださいと言っています。"
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "ログイン期間が切れました。 設定で再度ログインしてください。"
+
+msgid "no such user"
+msgstr "そんなユーザーはいません"
+
+msgid "Reading"
+msgstr "読書"
+
+msgid "Plan to read"
+msgstr "読書を計画しよう"
+
+msgid "Completed"
+msgstr "完了しました"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Dropped"
+msgstr "落とした"
+
+msgid "Rereading"
+msgstr "読み直してる"
+
+msgid "Not signed in"
+msgstr "ログインしていません"
+
+msgid "no connection"
+msgstr "繋がらない"
+
+msgid "Not synced: %s"
+msgstr "非同期: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d件の変更が送られました"
+
+msgid "chapter %d"
+msgstr "%d章"
+
+msgid "volume %d"
+msgstr "ボリューム %d"
+
+msgid "%s is %s"
+msgstr "%sは %sです"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s がAniListに見つかりませんでした"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "冒険"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "ドラマ"
+
+msgid "Fantasy"
+msgstr "ファンタジー"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "謎、謎、謎"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "同期中…"
+
+msgid "Everything is up to date"
+msgstr "すべて最新です"
+
+msgid "Manga"
+msgstr "マンガ"
+
+msgid "Novel"
+msgstr "小説"
+
+msgid "One-shot"
+msgstr "ワンショットだ"
+
+msgid "Manhwa"
+msgstr "マンガ"
+
+msgid "Manhua"
+msgstr "マンガ"
+
+msgid "vol. %s"
+msgstr "vol。 %s"
+
+msgid "ch. %s"
+msgstr "ch。 %s"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Not loaded: %s"
+msgstr "未装載: %s"
+
+msgid "Nothing found"
+msgstr "見つかりませんでした"
+
+msgid "Sign in first"
+msgstr "まずログインしてください"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "リストを変更するにはログインが必要です。"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Saving…"
+msgstr "保存中…"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Not saved: %s"
+msgstr "保存されていない: %s"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "A number, please"
+msgstr "番号をお願いします"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "not in your lists"
+msgstr "リストにはないわ"
+
+msgid "Chapters read"
+msgstr "章を読み"
+
+msgid "Volumes read"
+msgstr "読み込んだボリューム"
+
+msgid "Score"
+msgstr "スコア"
+
+msgid "No score"
+msgstr "得点なし"
+
+msgid "Times reread"
+msgstr "タイムズを読み直し"
+
+msgid "Notes"
+msgstr "メモ"
+
+msgid "Private"
+msgstr "私的なものだ"
+
+msgid "Only you see it on AniList"
+msgstr "あなただけが見ることができます"
+
+msgid "Remove from my lists"
+msgstr "リストから削除する"
+
+msgid "Remove %s?"
+msgstr "%s を削除しますか？"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "AniList 上の進捗、スコア、ノートが削除されます。"
+
+msgid "Remove"
+msgstr "取り除く"
+
+msgid "Removed"
+msgstr "取り除いた"
+
+msgid "Adaptation"
+msgstr "適応"
+
+msgid "Prequel"
+msgstr "プリキュア"
+
+msgid "Sequel"
+msgstr "続編"
+
+msgid "Side story"
+msgstr "別の話だ"
+
+msgid "Spin-off"
+msgstr "スピンオフ"
+
+msgid "Alternative"
+msgstr "代替案"
+
+msgid "Main story"
+msgstr "メインストーリー"
+
+msgid "Same characters"
+msgstr "同じ人物で同じ性格"
+
+msgid "Source"
+msgstr "出典"
+
+msgid "Related"
+msgstr "関連する"
+
+msgid "Summary"
+msgstr "要約"
+
+msgid "Compilation"
+msgstr "コンピレーション"
+
+msgid "Contains"
+msgstr "含有量"
+
+msgid "Finished"
+msgstr "読了"
+
+msgid "Still coming out"
+msgstr "まだ出てるよ"
+
+msgid "Not out yet"
+msgstr "まだ出てないよ"
+
+msgid "Cancelled"
+msgstr "キャンセルします"
+
+msgid "On hiatus"
+msgstr "休みだ"
+
+msgid "Length"
+msgstr "身長"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d巻"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d章"
+
+msgid "By"
+msgstr "バイ"
+
+msgid "Genres"
+msgstr "ジャンル"
+
+msgid "You"
+msgstr "あなた"
+
+msgid "Change"
+msgstr "変更"
+
+msgid "Add to a list"
+msgstr "リストに追加します"
+
+msgid "Read ch. %d"
+msgstr "章を読む。 %d"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "チャプターを読み込むにはApp StoreからManga Downloadsをインストールしてください。"
+
+msgid "spoiler"
+msgstr "スポイラーだ"
+
+msgid "Readers also like"
+msgstr "読者も好きだし"
+
+msgid "Find it on AniList"
+msgstr "AniListで見つけることができます"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Searching…"
+msgstr "検索中…"
+
+msgid "read to chapter %d"
+msgstr "%d章に読み込む"
+
+msgid "read to volume %d"
+msgstr "ボリューム %d に読み込む"
+
+msgid "started"
+msgstr "始めた"
+
+msgid "not read yet"
+msgstr "まだ読んでない"
+
+msgid "not found on AniList, tap to choose"
+msgstr "aniListに見つからない場合はタップして選択します"
+
+msgid "not synced"
+msgstr "合わない"
+
+msgid "matched at the next sync"
+msgstr "次の同期で一致した"
+
+msgid "Show on AniList"
+msgstr "AniList で表示"
+
+msgid "Choose another…"
+msgstr "別のものを選択…"
+
+msgid "Choose the manga…"
+msgstr "漫画を選んで…"
+
+msgid "Sync this series"
+msgstr "このシリーズを同期"
+
+msgid "Never sync this series"
+msgstr "このシリーズを同期しない"
+
+msgid "Your series"
+msgstr "あなたのシリーズですね"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "あなたのライブラリの漫画とAniListでのそれらの内容"
+
+msgid "No comic series in the library yet."
+msgstr "図書館にはまだ漫画シリーズはありません。"
+
+msgid "Sync"
+msgstr "シンクロ"
+
+msgid "Signing in…"
+msgstr "ログイン中…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+
+msgid "Signed in as %s"
+msgstr "%sとしてログインしました"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "AniListにログインするには携帯電話やコンピュータを使う必要があり、リーダーに入力されるのはそれによって得られたトークンだけです。"
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  一度：anilist.co/settings/developerを開き、新しいクライアントを作成。 任意の名前;リダイレクトアドレスとしてhttps://anilist.co/api/v2/oauth/pin.を書く。 短い番号のIDが表示されます。"
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr "3. 承認し、ロングトークンをコピー。 ここに持って来て：KDE Connectがリンクされている間コピー（貼り付け）するか、テキストファイルとして保存してFTPまたはUSBを使ってドキュメントに入れる。"
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr ""
+
+msgid "Account"
+msgstr "口座"
+
+msgid "Looking at the public lists of %s"
+msgstr "%s の公開リストを見ています"
+
+msgid "Type the client ID"
+msgstr "クライアントIDを入力してください"
+
+msgid "Client ID"
+msgstr "クライアントID"
+
+msgid "Paste the token"
+msgstr "トークンを貼り付けて"
+
+msgid "Which one is the token?"
+msgstr "どちらがトークン？"
+
+msgid "Token from a file"
+msgstr "ファイルからのトークン"
+
+msgid "The file with the token"
+msgstr "トークンを含むファイル"
+
+msgid "Only a user name"
+msgstr "ユーザ名だけです"
+
+msgid "AniList user name"
+msgstr "AniList ユーザ名"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "Not found: %s"
+msgstr "見つかりません: %s"
+
+msgid "Sign out"
+msgstr "サインアウト"
+
+msgid "Sign out?"
+msgstr "ログアウトしますか？"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "トークンとリストはリーダから削除され、AniList はすべて保持する。"
+
+msgid "As in my AniList settings"
+msgstr "私のAniList設定と同じです"
+
+msgid "English"
+msgstr "英語"
+
+msgid "Romaji"
+msgstr "羅馬字"
+
+msgid "Native"
+msgstr "ネイティブ"
+
+msgid "not signed in"
+msgstr "ログインしていません"
+
+msgid "Sync in the background"
+msgstr "バックグラウンドで同期"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "読むことでAniListの進行が自動的に変化します"
+
+msgid "How often"
+msgstr "頻度"
+
+msgid "every %s"
+msgstr "%s ごとに"
+
+msgid "Match new series by themselves"
+msgstr "彼らは自分で新しいシリーズをマッチさせる"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "名前が合う場合のみ、そうでなければ あなたのシリーズの下から選択してください"
+
+msgid "Add new entries as private"
+msgstr "新しいエントリをプライベートとして追加します"
+
+msgid "Titles"
+msgstr "題名"
+
+msgid "Show adult manga"
+msgstr "アダルトマンガを見せる"
+
+msgid "What was synced"
+msgstr "何が同期されたのか"
+
+msgid "Nothing yet."
+msgstr "まだ何もない　まだ何も。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Trending now"
+msgstr "トレンドですよね"
+
+msgid "Most popular"
+msgstr "最も人気のある"
+
+msgid "Top rated"
+msgstr "最高評価"
+
+msgid "New this year"
+msgstr "今年は新しい"
+
+msgid "Finished series"
+msgstr "シリーズ完結"
+
+msgid "Manhwa (Korea)"
+msgstr "マンガ（韓国）"
+
+msgid "Manhua (China)"
+msgstr "万華（中国）"
+
+msgid "Light novels"
+msgstr "ライトノベル"
+
+msgid "By genre…"
+msgstr "ジャンル別に…"
+
+msgid "Discover"
+msgstr "見つける"
+
+msgid "Search manga"
+msgstr "マンガ検索"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d巻"
+
+msgid "Mean score %s"
+msgstr "平均スコア %s"
+
+msgid "Years"
+msgstr "何年も"
+
+msgid "%s on AniList"
+msgstr "AniList に %s があります"
+
+msgid "Loaded"
+msgstr "装填済み"
+
+msgid "This list is empty."
+msgstr "このリストは空です。"
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "ログインまたはユーザ名の公開リストを表示するには、設定 > アカウントを選択します。 アカウントなしで作品を発見・検索できます。"
+
+msgid "Statistics"
+msgstr "統計"
+
+msgid "synced %s"
+msgstr "%s を同期しました"
+
+msgid "only looking"
+msgstr "見てるだけだ"

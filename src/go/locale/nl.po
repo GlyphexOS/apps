@@ -1,0 +1,171 @@
+# go: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Beginner"
+
+msgid "Easy"
+msgstr "Makkelijk"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Hard"
+msgstr "Moeilijk"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Denkt tot twaalf seconden per zet"
+
+msgid "A draw"
+msgstr "Gelijkspel"
+
+msgid "Black wins"
+msgstr "Zwart wint"
+
+msgid "White wins"
+msgstr "Wit wint"
+
+msgid "You win"
+msgstr "Je wint"
+
+msgid "The computer wins"
+msgstr "De computer wint"
+
+msgid "By %d points."
+msgstr "Door %d punten."
+
+msgid "By %s points."
+msgstr "Door %s punten."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Gebiedsscoring: levende stenen en de plaatsen die ze omringen. De kleine vierkantjes op het bord laten zien wie wat krijgt; stenen met het vierkant van de andere kleur worden als dood beschouwd."
+
+msgid "The computer passes"
+msgstr "De computer gaat door"
+
+msgid "The computer gives up."
+msgstr "De computer geeft het op."
+
+msgid "Go"
+msgstr "Ga"
+
+msgid "New game"
+msgstr "Nieuw spel"
+
+msgid "Thinking…"
+msgstr "Denkt na…"
+
+msgid "The game is over"
+msgstr "Het spel is voorbij"
+
+msgid "Tap again to play there"
+msgstr "Tik nogmaals om daar af te spelen"
+
+msgid "Black to play"
+msgstr "Zwart om te spelen"
+
+msgid "White to play"
+msgstr "Wit om te spelen"
+
+msgid "Your turn"
+msgstr "Jouw beurt"
+
+msgid "took %d"
+msgstr "het duurde %d"
+
+msgid "komi %s"
+msgstr "kom naar %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: speel eerst ergens anders"
+
+msgid "That stone would have no liberties"
+msgstr "Die steen zou geen vrijheden hebben"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "%d stones for Black"
+msgstr "%d stenen voor zwart"
+
+msgid "Board"
+msgstr "Bord"
+
+msgid "A quarter of an hour"
+msgstr "Een kwartier"
+
+msgid "Play against"
+msgstr "Tegen spelen"
+
+msgid "The computer"
+msgstr "De computer"
+
+msgid "A friend, on this reader"
+msgstr "Een vriend, op deze lezer"
+
+msgid "Strength"
+msgstr "Kracht"
+
+msgid "You are"
+msgstr "Dat ben je wel"
+
+msgid "Black (begins)"
+msgstr "Zwart (begin)"
+
+msgid "White"
+msgstr "Wit"
+
+msgid "Handicap"
+msgstr "Handicap"
+
+msgid "Komi"
+msgstr "Komi"
+
+msgid "Points White gets for playing second"
+msgstr "Wit krijgt punten voor het tweede spel"
+
+msgid "Pass"
+msgstr "Pas"
+
+msgid "Pass?"
+msgstr "Pass?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Als beide de ene na de andere passeren, is het spel afgelopen en wordt geteld."
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Hint"
+msgstr "Hint"
+
+msgid "Nothing left to gain: pass."
+msgstr "Niets meer te winnen: doorgeven."
+
+msgid "Count"
+msgstr "Graaf"
+
+msgid "Even"
+msgstr "Even"
+
+msgid "Black leads by %s"
+msgstr "Zwart leidt met %s"
+
+msgid "White leads by %s"
+msgstr "Wit leidt met %s"
+
+msgid "Rules"
+msgstr "Regels"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Spelers plaatsen om beurten een steen op een punt en de speler die het hoogst scoort wint. Verbonden stenen zonder een leeg punt ernaast worden weggenomen en de volgende steen wordt verwijderd. Een positie mag niet in één keer worden herhaald (ko). Pas als er niets meer te winnen is."
+
+msgid "OK"
+msgstr "Oké"

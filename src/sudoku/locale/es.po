@@ -1,0 +1,101 @@
+# sudoku: es
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Fácil"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "Hard"
+msgstr "Difícil"
+
+msgid "Expert"
+msgstr "Experto"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s pista"
+msgstr[1] "%s pistas"
+
+msgid "  ·  best %s"
+msgstr "  ·  mejor %s"
+
+msgid "Solved!"
+msgstr "¡Resuelto!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " con %s pistas"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Un nuevo mejor tiempo."
+
+msgid "Look"
+msgstr "Mira"
+
+msgid "New puzzle"
+msgstr "Nuevo rompecabezas"
+
+msgid "Notes: on"
+msgstr "Notas: on"
+
+msgid "Notes: off"
+msgstr "Notas: off"
+
+msgid "Erase"
+msgstr "Borrar"
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Hint"
+msgstr "Pista"
+
+msgid "More"
+msgstr "Más"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Errores: se muestran a la vez"
+
+msgid "Mistakes: hidden"
+msgstr "Errores: ocultos"
+
+msgid "Tap to change"
+msgstr "Toque para cambiar"
+
+msgid "Check the board"
+msgstr "Revisa el tablero"
+
+msgid "No mistakes so far"
+msgstr "Hasta ahora no ha cometido errores"
+
+msgid "%s wrong"
+msgstr "%s incorrecto"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s cuadrado es"
+msgstr[1] "%s plazas son"
+
+msgid "Start this puzzle again"
+msgstr "Comienza este rompecabezas de nuevo"
+
+msgid "Best times"
+msgstr "Los mejores tiempos"
+
+msgid "None yet"
+msgstr "Todavía no"

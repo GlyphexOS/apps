@@ -1,0 +1,273 @@
+# greyscale: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%d sur %d"
+
+msgid "One moment"
+msgstr "Un instant"
+
+msgid "Page or file %d of %d"
+msgstr "Page ou dossier %d sur %d"
+
+msgid "%s saved so far"
+msgstr "%s enregistré jusqu'à présent"
+
+msgid "Making it grey"
+msgstr "Le rendant gris"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "Une longue bande dessinée prend quelques minutes. Vous pouvez arrêter à tout moment : ce qui est terminé reste, et le fichier sur lequel vous travaillez conserve ses couleurs."
+
+msgid "Stop"
+msgstr "Arrêter"
+
+msgid "not enough free space on the card"
+msgstr "il n'y a pas assez d'espace libre sur la carte"
+
+msgid "%s (grey)"
+msgstr "%s (gris)"
+
+msgid "%s grey now (%s)."
+msgstr "%s est maintenant gris (%s)."
+
+msgid "file is"
+msgstr "le fichier est"
+
+msgid "files are"
+msgstr "les fichiers sont"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s est devenu %s: %s %% moins."
+
+msgid "%s grey already."
+msgstr "%s est déjà gris."
+
+msgid "file was"
+msgstr "le fichier était"
+
+msgid "files were"
+msgstr "les fichiers étaient"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s sont restés tels quels (un format que ce n'est pas possible d'écrire, ou endommagé)."
+
+msgid "picture was"
+msgstr "l'image était"
+
+msgid "pictures were"
+msgstr "les photos étaient"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Arrêté: le reste n'a pas été modifié."
+
+msgid "… and %s more"
+msgstr "… et %s d'autres"
+
+msgid "Nothing was changed."
+msgstr "Rien n'a changé."
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Not converted"
+msgstr "Pas converti"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Nothing to do"
+msgstr "Rien à faire"
+
+msgid "%s selected"
+msgstr "%s sélectionné"
+
+msgid "%s · tap to select"
+msgstr "%s · appuyez pour sélectionner"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Les originaux sont remplacés : les couleurs ont disparu pour de bon."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "Les copies grises vont dans Images/Niveaux de gris, les originaux restent."
+
+msgid "Convert"
+msgstr "Convert"
+
+msgid "Pictures"
+msgstr "Images"
+
+msgid "All"
+msgstr "Tout"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Pas encore d'images. Téléchargez-en quelques-uns avec le navigateur ou l'application Téléchargements, ou copiez-les via USB, FTP ou KDE Connect, puis revenez ici."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Seules les images changent, le texte, les notes et votre place dans le livre restent.\n"
+"\n"
+"Remplacer : la version grise prend la place du livre. Gardez les deux : il est ajouté à côté de lui comme « … (gris) »."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s à nouveau à la page 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "Le fichier CBR devient un fichier CBZ et démarre"
+
+msgid "CBR files become CBZ files and start"
+msgstr "Les fichiers CBR deviennent des fichiers CBZ et commencent"
+
+msgid "book or comic"
+msgstr "livre ou bande dessinée"
+
+msgid "books and comics"
+msgstr "livres et bandes dessinées"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Keep both"
+msgstr "Gardez les deux"
+
+msgid "Replace"
+msgstr "Remplacer"
+
+msgid "Search: “%s”"
+msgstr "Recherche : « %s »"
+
+msgid "Search…"
+msgstr "Recherche…"
+
+msgid "Title, author or series"
+msgstr "Titre, auteur ou série"
+
+msgid "Search books"
+msgstr "Recherchez des livres"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Show everything"
+msgstr "Tout montrer"
+
+msgid "Show books only"
+msgstr "Afficher les livres uniquement"
+
+msgid "Show comics only"
+msgstr "Afficher les bandes dessinées uniquement"
+
+msgid "Select all shown"
+msgstr "Sélectionnez tout ce qui est montré"
+
+msgid "For a whole series: search for it first"
+msgstr "Pour toute une série : recherchez-la en premier"
+
+msgid "Select none"
+msgstr "Ne sélectionnez rien"
+
+msgid "Books & comics"
+msgstr "Livres et bandes dessinées"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Il n'y a pas encore de fichiers EPUB, CBZ ou CBR dans la bibliothèque. (Les livres PDF et MOBI ne peuvent pas être modifiés"
+
+msgid "Nothing matches."
+msgstr "Rien ne correspond."
+
+msgid "High"
+msgstr "Haut"
+
+msgid "Largest files"
+msgstr "Les plus gros fichiers"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "No visible difference on this screen"
+msgstr "Aucune différence visible sur cet écran"
+
+msgid "Small"
+msgstr "Petit"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "Les plus petits fichiers; les motifs fins perdent un peu"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "Dans les dossiers Téléchargements, Images et vos autres dossiers"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "Les images contenues dans les fichiers EPUB, CBZ et CBR"
+
+msgid "Keep the original pictures"
+msgstr "Gardez les photos originales"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Désactivé : l'image grise prend la place de l'original"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "Activé: les copies en gris vont dans Images/Niveaux de gris"
+
+msgid "Shrink to the screen"
+msgstr "Réduire à l'écran"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "Plus grand que %s × %s : ouvre plus rapidement, mais moins de détails à zoomer"
+
+msgid "Stronger contrast"
+msgstr "Contraste plus fort"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "Le gris le plus foncé devient noir, le blanc le plus clair"
+
+msgid "Quality of JPEG pictures"
+msgstr "Qualité des images JPEG"
+
+msgid "That file is gone"
+msgstr "Ce dossier a disparu"
+
+msgid "Make its pictures grey?"
+msgstr "Faire ses images grises?"
+
+msgid "Grey already"
+msgstr "Déjà gris"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s n'a pas de couleur. Rien à faire."
+
+msgid "Make this picture grey?"
+msgstr "Faire cette image grise?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"La copie irait dans Images/Niveaux de gris."
+
+msgid "Make a copy"
+msgstr "Faites une copie"
+
+msgid "Greyscale"
+msgstr "Niveaux de gris"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Cet écran affiche des gris. Sans couleur, les fichiers sont plus petits et s'ouvrent plus rapidement."

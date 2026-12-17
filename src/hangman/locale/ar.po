@@ -1,0 +1,84 @@
+# hangman: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Your friend's word"
+msgstr "كلمة صديقك"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d فوز · %d خسار · متتالية %d (أفضل %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s خطأ %s متبقية"
+
+msgid "Not in the word: %s"
+msgstr "ليس في الكلمة: %s"
+
+msgid "No wrong guesses yet"
+msgstr "لا تخمينات خاطئة بعد"
+
+msgid "You got it!"
+msgstr "لقد حصلت عليه!"
+
+msgid "The word was:"
+msgstr "وكانت الكلمة هي:"
+
+msgid "Next word"
+msgstr "الكلمة التالية"
+
+msgid "Hint"
+msgstr "تلميح"
+
+msgid "Options"
+msgstr "الخيارات"
+
+msgid "No guess left to pay for a hint"
+msgstr "لم يعد هناك من تخمينات لدفع ثمن التلميح"
+
+msgid "All categories"
+msgstr "جميع الفئات"
+
+msgid "%s words"
+msgstr "%s كلمات"
+
+msgid "Hangman"
+msgstr "شنق"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Two players"
+msgstr "لاعبان"
+
+msgid "Type a word for a friend to guess"
+msgstr "اكتب كلمة ليخمنها صديق لك"
+
+msgid "A word for your friend"
+msgstr "كلمة إلى صديقك"
+
+msgid "Letters and spaces"
+msgstr "الحروف والفراغات"
+
+msgid "Play"
+msgstr "اللعب"
+
+msgid "At least two letters"
+msgstr "على الأقل حرفين"
+
+msgid "Give up"
+msgstr "استسلم"

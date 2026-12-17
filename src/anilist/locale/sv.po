@@ -1,0 +1,560 @@
+# anilist: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList ber dig vänta en minut."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Inloggningen har gått ut. Logga in igen i Inställningar."
+
+msgid "no such user"
+msgstr "ingen sådan användare"
+
+msgid "Reading"
+msgstr "Läsning"
+
+msgid "Plan to read"
+msgstr "Planera att läsa"
+
+msgid "Completed"
+msgstr "Slutfört"
+
+msgid "Paused"
+msgstr "Pausad"
+
+msgid "Dropped"
+msgstr "Fallet"
+
+msgid "Rereading"
+msgstr "Läser om"
+
+msgid "Not signed in"
+msgstr "Inte inloggad"
+
+msgid "no connection"
+msgstr "ingen anslutning"
+
+msgid "Not synced: %s"
+msgstr "Inte synkad: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d ändring skickad"
+msgstr[1] "%d ändringar skickade"
+
+msgid "chapter %d"
+msgstr "kapitel %d"
+
+msgid "volume %d"
+msgstr "volym %d"
+
+msgid "%s is %s"
+msgstr "%s är %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s hittades inte på AniList: välj den under Din serie"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Äventyr"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Fantasy"
+msgstr "Fantasy"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Mysterium"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Synkroniserar…"
+
+msgid "Everything is up to date"
+msgstr "Allt är uppdaterat"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Roman"
+
+msgid "One-shot"
+msgstr "Ett skott"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Laddar…"
+
+msgid "Not loaded: %s"
+msgstr "Inte lastad: %s"
+
+msgid "Nothing found"
+msgstr "Inget hittades"
+
+msgid "Sign in first"
+msgstr "Logga in först"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "För att ändra dina listor krävs en inloggning: Inställningar > Konto."
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "Saving…"
+msgstr "Saving…"
+
+msgid "Saved"
+msgstr "Sparat"
+
+msgid "Not saved: %s"
+msgstr "Inte sparad: %s"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "A number, please"
+msgstr "Ett nummer, tack"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "not in your lists"
+msgstr "inte i dina listor"
+
+msgid "Chapters read"
+msgstr "Kapitel läses"
+
+msgid "Volumes read"
+msgstr "Volymerna läses"
+
+msgid "Score"
+msgstr "Poäng"
+
+msgid "No score"
+msgstr "Inget poäng"
+
+msgid "Times reread"
+msgstr "Times läst om"
+
+msgid "Notes"
+msgstr "Anteckningar"
+
+msgid "Private"
+msgstr "Privat"
+
+msgid "Only you see it on AniList"
+msgstr "Bara du ser den på AniList"
+
+msgid "Remove from my lists"
+msgstr "Ta bort från mina listor"
+
+msgid "Remove %s?"
+msgstr "Ta bort %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Framsteg, poäng och anteckningar på AniList raderas och du kan inte längre spela med dem."
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Removed"
+msgstr "Borttagen"
+
+msgid "Adaptation"
+msgstr "Anpassning"
+
+msgid "Prequel"
+msgstr "Förspel"
+
+msgid "Sequel"
+msgstr "Uppföljare"
+
+msgid "Side story"
+msgstr "Sidohistoria"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternativ"
+
+msgid "Main story"
+msgstr "Huvudartikel"
+
+msgid "Same characters"
+msgstr "Samma karaktärer"
+
+msgid "Source"
+msgstr "Källa"
+
+msgid "Related"
+msgstr "Relaterat"
+
+msgid "Summary"
+msgstr "Sammanfattning"
+
+msgid "Compilation"
+msgstr "Sammanställning"
+
+msgid "Contains"
+msgstr "Innehåller"
+
+msgid "Finished"
+msgstr "Utläst"
+
+msgid "Still coming out"
+msgstr "Det kommer fortfarande ut"
+
+msgid "Not out yet"
+msgstr "Inte ute ännu"
+
+msgid "Cancelled"
+msgstr "Inställd"
+
+msgid "On hiatus"
+msgstr "Det är en paus"
+
+msgid "Length"
+msgstr "Längd"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d volym"
+msgstr[1] "%d volymer"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d kap"
+msgstr[1] "%d kapitel"
+
+msgid "By"
+msgstr "Bye"
+
+msgid "Genres"
+msgstr "Genrer"
+
+msgid "You"
+msgstr "Du"
+
+msgid "Change"
+msgstr "Ändra"
+
+msgid "Add to a list"
+msgstr "Lägg till i en lista"
+
+msgid "Read ch. %d"
+msgstr "Läs kap. %d"
+
+msgid "Download"
+msgstr "Ladda ner"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Installera Manga Downloads från App Store för att läsa in kapitel på läsaren."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Läsarna gillar också"
+
+msgid "Find it on AniList"
+msgstr "Hitta den på AniList"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Searching…"
+msgstr "Söker…"
+
+msgid "read to chapter %d"
+msgstr "läs till kapitel %d"
+
+msgid "read to volume %d"
+msgstr "läs till volym %d"
+
+msgid "started"
+msgstr "startat"
+
+msgid "not read yet"
+msgstr "inte läst ännu"
+
+msgid "not found on AniList, tap to choose"
+msgstr "hittades inte på AniList, tryck för att välja"
+
+msgid "not synced"
+msgstr "inte synkad"
+
+msgid "matched at the next sync"
+msgstr "matchas vid nästa synkronisering"
+
+msgid "Show on AniList"
+msgstr "Visa på AniList"
+
+msgid "Choose another…"
+msgstr "Välj en annan…"
+
+msgid "Choose the manga…"
+msgstr "Välj manga…"
+
+msgid "Sync this series"
+msgstr "Synkronisera den här serien"
+
+msgid "Never sync this series"
+msgstr "Synkronisera aldrig denna serie"
+
+msgid "Your series"
+msgstr "Din serie"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Serierna i ditt bibliotek och vad de är på AniList"
+
+msgid "No comic series in the library yet."
+msgstr "Inga serietidningar i biblioteket än."
+
+msgid "Sync"
+msgstr "Synk"
+
+msgid "Signing in…"
+msgstr "Loggar in…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList svarade: %s\n"
+"\n"
+"Kopiera hela symbolen."
+
+msgid "Signed in as %s"
+msgstr "Inloggad som %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Inloggning på AniList sker på en telefon eller dator."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  En gång: öppna anilist.co/settings/developer och skapa en ny klient. Valfritt namn; som omdirigeringsadress skriv https://anilist.co/api/v2/oauth/pin. Det visar ett ID, ett kort nummer: skriv det nedan."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Tokenen lagras endast på denna läsare och är giltig i ett år."
+
+msgid "Account"
+msgstr "Konto"
+
+msgid "Looking at the public lists of %s"
+msgstr "Tittar på de publika listorna för %s"
+
+msgid "Type the client ID"
+msgstr "Ange klient-ID"
+
+msgid "Client ID"
+msgstr "Kund-ID"
+
+msgid "Paste the token"
+msgstr "Klistra in token"
+
+msgid "Which one is the token?"
+msgstr "Vilken är symbolen?"
+
+msgid "Token from a file"
+msgstr "Token från en fil"
+
+msgid "The file with the token"
+msgstr "Filen med token"
+
+msgid "Only a user name"
+msgstr "Bara ett användarnamn"
+
+msgid "AniList user name"
+msgstr "Användarnamn på AniList"
+
+msgid "Show"
+msgstr "Visa"
+
+msgid "Not found: %s"
+msgstr "Sidan hittades inte: %s"
+
+msgid "Sign out"
+msgstr "Logga ut"
+
+msgid "Sign out?"
+msgstr "Vill du logga ut?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Tokenen och listorna raderas från läsaren."
+
+msgid "As in my AniList settings"
+msgstr "Som i mina AniList-inställningar"
+
+msgid "English"
+msgstr "Engelska"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Infödd"
+
+msgid "not signed in"
+msgstr "inte inloggad"
+
+msgid "Sync in the background"
+msgstr "Synkronisering i bakgrunden"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Det du läser gör att du kommer längre på AniList, och det är bara att börja läsa"
+
+msgid "How often"
+msgstr "Hur ofta"
+
+msgid "every %s"
+msgstr "varje %s"
+
+msgid "Match new series by themselves"
+msgstr "Matcha nya serier själva"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Endast när namnet passar, annars välj under Din serie"
+
+msgid "Add new entries as private"
+msgstr "Lägg till nya poster som privata"
+
+msgid "Titles"
+msgstr "Titlar"
+
+msgid "Show adult manga"
+msgstr "Visa vuxen manga"
+
+msgid "What was synced"
+msgstr "Vad som synkroniserades"
+
+msgid "Nothing yet."
+msgstr "Ingenting ännu."
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Trending now"
+msgstr "Trendar nu"
+
+msgid "Most popular"
+msgstr "Mest populära"
+
+msgid "Top rated"
+msgstr "Topprankad"
+
+msgid "New this year"
+msgstr "Nytt i år"
+
+msgid "Finished series"
+msgstr "Färdig serie"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Korea)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Kina)"
+
+msgid "Light novels"
+msgstr "Lätta romaner"
+
+msgid "By genre…"
+msgstr "Efter genre…"
+
+msgid "Discover"
+msgstr "Upptäck"
+
+msgid "Search manga"
+msgstr "Sök manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d mango"
+msgstr[1] "%d manga"
+
+msgid "Mean score %s"
+msgstr "Medelpoäng %s"
+
+msgid "Years"
+msgstr "År"
+
+msgid "%s on AniList"
+msgstr "%s på AniList"
+
+msgid "Loaded"
+msgstr "Laddad"
+
+msgid "This list is empty."
+msgstr "Listan är tom."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Logga in eller visa de offentliga listorna för ett användarnamn: Inställningar > Konto. Upptäck och sök efter arbeten utan konto."
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "synced %s"
+msgstr "synkroniserade %s"
+
+msgid "only looking"
+msgstr "bara tittar"

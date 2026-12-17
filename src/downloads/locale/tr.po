@@ -1,0 +1,366 @@
+# downloads: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "Geride %s kaldı"
+
+msgid "%s min left"
+msgstr "Geride %s dakika kaldı"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "Geride %s gün kaldı"
+
+msgid "in your library"
+msgstr "kütüphanenizde"
+
+msgid "in %s"
+msgstr "%s'de"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Bitti  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Başarısız: %s"
+
+msgid "Paused%s"
+msgstr "%s durduruldu"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr ""
+
+msgid "Waiting: %s"
+msgstr "Bekleniyor: %s"
+
+msgid "Waiting to start"
+msgstr "Başlamayı bekliyorum"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Eşlerden dosya listesi alınıyor…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s eş"
+
+msgid "Checking the data on the card…"
+msgstr "Karttaki veriler kontrol ediliyor…"
+
+msgid "%s of %s"
+msgstr "%2$s'den %1$s"
+
+msgid "%s peers%s"
+msgstr "%s eş%s"
+
+msgid " (%s seeds)"
+msgstr " (%s tohum)"
+
+msgid "That did not work"
+msgstr "Bu işe yaramadı"
+
+msgid "Torrent added"
+msgstr "Torrent eklendi"
+
+msgid "Magnet link added: finding peers"
+msgstr "Magnet link eklendi: peers finding"
+
+msgid "Download added"
+msgstr "İndirme eklendi"
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Resume"
+msgstr "Devam et"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Show in Files"
+msgstr "Dosyalarda göster"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Remove from the list"
+msgstr "Listeden kaldır"
+
+msgid "Remove and delete the files"
+msgstr "Dosyaları çıkarıp sil"
+
+msgid "Delete the files?"
+msgstr "Dosyaları silmek ister misiniz?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"İndirilen veriler karttan silinir."
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Nothing downloading"
+msgstr "Hiçbir şey indirilmez"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  Listede %s var"
+
+msgid "%s active"
+msgstr "%s aktif"
+
+msgid "Nothing active"
+msgstr "Aktif bir şey yok"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Finished"
+msgstr "Bitti"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"Bir dosyayı bir linkten, mıknatıs bağlantısından veya .torrent dosyasından indirmek için + tuşuna basın.\n"
+"\n"
+"İndirimler uygulamadan çıktığında devam eder; bir tane tamamlandığında bir bildirim alırsınız. Kitaplar doğrudan kütüphanenize gider.\n"
+"\n"
+"Buradaki torrentler sadece indirilebilir: hiçbir şey yüklenmez veya paylaşılmaz."
+
+msgid "The copied link"
+msgstr "Kopyalanmış link"
+
+msgid "A link or magnet link…"
+msgstr "Bir bağlantı ya da mıknatıs bağlantısı…"
+
+msgid "Download a link"
+msgstr "Bir link indir"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "A .torrent file…"
+msgstr "Bir"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "İndirimler'den veya kart üzerindeki herhangi bir yerden"
+
+msgid "Choose a torrent"
+msgstr "Bir torrent seçin"
+
+msgid "Add a download"
+msgstr "Bir indirme ekle"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "not known yet"
+msgstr "henüz bilinmiyor"
+
+msgid "Downloaded"
+msgstr "İndirildi"
+
+msgid "Saved to"
+msgstr "Buraya sakladım"
+
+msgid "From"
+msgstr "Gönderici"
+
+msgid "Pieces"
+msgstr "Parçalar"
+
+msgid "%d of %d  (%s each)"
+msgstr "%2$d'ten %1$d (%3$s her biri)"
+
+msgid "Peers"
+msgstr "Akranlar"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d bağlandı  ·  %d bilinmektedir  ·  DHT %d düğüm"
+
+msgid "Private"
+msgstr "Özel"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "sadece takipçiler (DHT veya eş değişimi yok)"
+
+msgid "Hash"
+msgstr "Eşya"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Trackers"
+msgstr "İzleyici"
+
+msgid "The file list comes from the peers first…"
+msgstr "Dosya listesi öncelikle eşlerden gelir…"
+
+msgid "  (seed)"
+msgstr "  (tohum)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  %d%%'ye sahiptir  ·  %s,%s'yi aldı"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  sırasını bekliyor"
+
+msgid "No peer connected right now"
+msgstr "Şu anda bağlanmış bir eş yok"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d tohum, %d eş"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  %s'de tekrar"
+
+msgid "%s min"
+msgstr "%s dk"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "İzleyici yok: akranlar DHT ve diğer akranlardan geliyor"
+
+msgid "No limit"
+msgstr "Sınır yok"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "İndirmeleri kaydet"
+
+msgid "Books/Downloads (the library)"
+msgstr "Kitaplar/İndirimler (kütüphane)"
+
+msgid "Home"
+msgstr "Ana sayfa"
+
+msgid "Documents"
+msgstr "Belgeler"
+
+msgid "Put books in the library"
+msgstr "Kütüphaneye kitap koy"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, çizgi romanlar… Kitaplar/İndirimler'e gidin"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "When a download is done or fails"
+msgstr "Bir indirme tamamlandığında veya başarısız olduğunda"
+
+msgid "Stay awake while downloading"
+msgstr "İndirirken uyanık kalın"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo uykuya dalmıyor (Wi-Fi uyuduğunda kapanır)"
+
+msgid "Files at the same time"
+msgstr "Aynı anda dosyalar"
+
+msgid "Torrent connections"
+msgstr "Torrent bağlantıları"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Daha fazla daha hızlı olabilir; Wi-Fi yaklaşık 12 kişilik bir alana sahiptir"
+
+msgid "%s peers"
+msgstr "%s eş"
+
+msgid "Speed limit"
+msgstr "Hız sınırı"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Birçok manyetik bağlantı için gerekli olan takipçiler olmadan eşleri bul"
+
+msgid "Peer exchange"
+msgstr "Akran değişimi"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Bağlanmış olanlardan daha fazla akran hakkında bilgi edinin"
+
+msgid "Clear finished downloads"
+msgstr "Bittiğinde indirmeleri temizle"
+
+msgid "From the list (the files stay)"
+msgstr "Listeden (dosyalar kalır)"
+
+msgid "%s removed from the list"
+msgstr "%s listeden kaldırıldı"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Sadece indirme: torrentler asla yükleme veya tohumlama yapmazlar"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"GlyphexOS için bir indirme yöneticisi ve BitTorrent istemcisi.\n"
+"\n"
+"Bağlantılar: http ve https, devam edilebilir. Torrentler: .torrent dosyaları ve magnet bağlantıları, HTTP ve UDP takipçileri, DHT (yalnızca okunuşu) ve eş değişimi. Her parça kendi hash'ına karşı kontrol edilir.\n"
+"\n"
+"Buradaki torrentler sadece indirilir: diğer eşlere hiçbir şey sunulmaz ve bir torrent tamamlandığında bağlantıları kapanır.\n"
+"\n"
+"Sadece izin verdiğiniz şeyleri indirin."
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Settings"
+msgstr "Ayarlar"

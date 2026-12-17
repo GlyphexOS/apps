@@ -1,0 +1,311 @@
+# dictionary: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Also:"
+msgstr "Ayrıca:"
+
+msgid "Did you mean?"
+msgstr "Yani?"
+
+msgid "Starts like it"
+msgstr "İşte böyle başlar"
+
+msgid "“%s” is not in %s"
+msgstr "“%s” %s'de yok"
+
+msgid "any dictionary: none is switched on."
+msgstr "any dictionary: hiçbiri aktif değil."
+
+msgid "your dictionaries"
+msgstr "sözlüklerinizi"
+
+msgid "Added to favourites"
+msgstr "Favorilere eklendi"
+
+msgid "Removed from favourites"
+msgstr "Favorilerden kaldırıldı"
+
+msgid "Random word"
+msgstr "Rassal kelime"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Reset flashcard progress"
+msgstr "Flashcard ilerlemesini geri yükle"
+
+msgid "Card reset"
+msgstr "Kart yeniden başlatıldı"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s” “%s” nin bir şeklidir"
+
+msgid "Type a word"
+msgstr "Bir kelime yazın"
+
+msgid "recent"
+msgstr "son"
+
+msgid "did you mean?"
+msgstr "yani?"
+
+msgid "No matches"
+msgstr "Oyuncak yok"
+
+msgid "Look up"
+msgstr "Sözlükte ara"
+
+msgid "box %s"
+msgstr "%s kutusu"
+
+msgid "Remove from favourites"
+msgstr "Favorilerden kaldır"
+
+msgid "in %s"
+msgstr "%s'de"
+
+msgid "Recent searches"
+msgstr "Son aramalarınız"
+
+msgid "Favourites"
+msgstr "Favoriler"
+
+msgid "Words from your books"
+msgstr "Kitaplarından sözler"
+
+msgid "Words you look up appear here."
+msgstr "Aradığınız kelimeler burada görüntülenir."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Burada tutmak için bir tanım üzerindeki yıldıza dokunun. Favoriler aynı zamanda flashcards'ınızdır."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Lectern'de okurken aradığınız kelimeler burada, hangi kitaptan geldikleri ile birlikte görüntülenir."
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear recent searches?"
+msgstr "Son aramaları silmek ister misiniz?"
+
+msgid "Forget words from your books?"
+msgstr "Kitaplarınızdaki kelimeleri unuttuysanız?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "Okurken baktığınız kelimeler listesi temizlenir."
+
+msgid "Flashcards"
+msgstr "Flashcards"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "Kartlarınız en sevdiğiniz kelimeler%s. Tanımına bir yıldız ekleyerek kelimeyi ekleyebilirsiniz."
+
+msgid " and the words you looked up while reading"
+msgstr " okurken aradığınız kelimeler"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "All done"
+msgstr "Tamam"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"Bir sonrakiler %s gün%s'de geri gelir."
+
+msgid "Review all anyway"
+msgstr "Yine de hepsini gözden geçir"
+
+msgid "Done for today"
+msgstr "Bugün için bitti"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d hatırladı, %d tekrar uygulamak için"
+
+msgid "box %s of 5"
+msgstr "kutu %s of 5"
+
+msgid "new card"
+msgstr "yeni kart"
+
+msgid "(no definition found)"
+msgstr "(tanımı bulunmamıştır)"
+
+msgid "Do you know what it means?"
+msgstr "Ne anlama geldiğini biliyor musun?"
+
+msgid "Card %d of %d"
+msgstr "%2$d'ten %1$d"
+
+msgid "Finished"
+msgstr "Bitti"
+
+msgid "Show the meaning"
+msgstr "Anlamı göster"
+
+msgid "Again"
+msgstr "Tekrar"
+
+msgid "I knew it"
+msgstr "Biliyordum"
+
+msgid "No dictionary is switched on"
+msgstr "Sözlük aktif değil"
+
+msgid "Dictionary"
+msgstr "Sözlük"
+
+msgid "Browse which dictionary?"
+msgstr "Hangi sözlükte arama yapıyorsun?"
+
+msgid "‹  Previous"
+msgstr "‹  Önceki"
+
+msgid "Next  ›"
+msgstr "Sonraki ›"
+
+msgid "%s words%s"
+msgstr "%s kelime%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  sözlükler dizininize"
+
+msgid "  ·  included"
+msgstr "  ·  dahil"
+
+msgid "Move up"
+msgstr "Yukarıya çık"
+
+msgid "About this dictionary"
+msgstr "Bu sözlük hakkında"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s girdileri\n"
+"%s"
+
+msgid "No description."
+msgstr "Açıklama yok."
+
+msgid "Dictionaries"
+msgstr "Sözlükler"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Sözlük yüklenmedi. USB veya FTP üzerinden bir StarDict sözlüğünü (.ifo, .idx ve .dict ya da .dict.dz dosyaları) Sözlükler dizinine (/home/reader/Dictionaries) kopyalayın."
+
+msgid "Help"
+msgstr "İmdat"
+
+msgid "Adding dictionaries"
+msgstr "Sözlükler ekleniyor"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS StarDict sözlüklerini okur: .ifo, .idx ve .dict (veya .dict.dz) dosyalarını bir klasörde veya tek başlarına USB veya FTP üzerinden kartın Sözlükler'ine (/home/reader/Dictionary) kopyalayın, sonra Yeniden Tarama tuşuna basın.\n"
+"\n"
+"Bir sözlüğü açmak veya kapatmak için ona dokunun; yukarı taşımak için onu tutunuz (sonuçlar bu sırada gösterilir). Lectern de aynı sözlükleri kullanır."
+
+msgid "Rescan"
+msgstr "Rescan"
+
+msgid "%s dictionar%s found"
+msgstr "%s sözlük%s bulundu"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Word of the day"
+msgstr "Günün sözü"
+
+msgid "On the first screen"
+msgstr "İlk ekranda"
+
+msgid "Remember searches"
+msgstr "Aramaları hatırla"
+
+msgid "Keep a list of the words you look up"
+msgstr "Aradığınız kelimelerin bir listesini tut"
+
+msgid "Words from your books in flashcards"
+msgstr "Kitaplarından kelimeleri flashcards olarak"
+
+msgid "Not only favourites"
+msgstr "Sadece favoriler değil"
+
+msgid "Which to search, in which order"
+msgstr "Hangisini arayacağız, hangi sırayla"
+
+msgid "Reset all flashcards?"
+msgstr "Tüm flashcardları geri yükle?"
+
+msgid "Every card starts again from the first box."
+msgstr "Her kart ilk kutudan başlar."
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Flashcards reset"
+msgstr "Kartlar yeniden başlatıldı"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Look up a word"
+msgstr "Bir kelimeyi ara"
+
+msgid "WORD OF THE DAY"
+msgstr "GÜNÜN SÖZÜ"
+
+msgid "None yet"
+msgstr "Henüz yok"
+
+msgid "Star words to keep them"
+msgstr "Yıldız kelimeleri onları korumak için"
+
+msgid "Looked up in Lectern"
+msgstr "Lectern'e baktım"
+
+msgid "%s to review today"
+msgstr "Bugün incelemeniz gereken %s"
+
+msgid "Nothing to review"
+msgstr "İnceleyeceğim bir şey yok"
+
+msgid "Browse A–Z"
+msgstr "A–Z"
+
+msgid "Learn something new"
+msgstr "Yeni bir şey öğrenin"
+
+msgid "No dictionary"
+msgstr "Sözlük yok"

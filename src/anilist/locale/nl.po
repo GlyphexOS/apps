@@ -1,0 +1,560 @@
+# anilist: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "De pagina die u probeert te bereiken bestaat niet of er heeft zich een andere fout voorgedaan."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "De aanmeldingsperiode is verstreken. Meld u opnieuw aan in Instellingen."
+
+msgid "no such user"
+msgstr "zo'n gebruiker bestaat niet"
+
+msgid "Reading"
+msgstr "Lezen"
+
+msgid "Plan to read"
+msgstr "Plan om te lezen"
+
+msgid "Completed"
+msgstr "Voltooid"
+
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgid "Dropped"
+msgstr "Gedropt"
+
+msgid "Rereading"
+msgstr "Ik herlees het"
+
+msgid "Not signed in"
+msgstr "Niet ingelogd"
+
+msgid "no connection"
+msgstr "geen verbinding"
+
+msgid "Not synced: %s"
+msgstr "Niet gesynchroniseerd: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d wijziging verzonden"
+msgstr[1] "%d wijzigingen verzonden"
+
+msgid "chapter %d"
+msgstr "hoofdstuk %d"
+
+msgid "volume %d"
+msgstr "volume %d"
+
+msgid "%s is %s"
+msgstr "%s is %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s is niet gevonden op AniList: kies het onder Uw serie"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Avontuur"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Fantasy"
+msgstr "Fantasie"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Mysterie"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Synchroniseren…"
+
+msgid "Everything is up to date"
+msgstr "Alles is up-to-date"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Roman"
+
+msgid "One-shot"
+msgstr "One-shot"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Manhua"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Laden…"
+
+msgid "Not loaded: %s"
+msgstr "Niet geladen: %s"
+
+msgid "Nothing found"
+msgstr "Niets gevonden"
+
+msgid "Sign in first"
+msgstr "Meld je eerst aan"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Om uw lijsten te wijzigen moet u zich aanmelden: Instellingen > Account."
+
+msgid "OK"
+msgstr "Oké"
+
+msgid "Saving…"
+msgstr "Bezig met opslaan…"
+
+msgid "Saved"
+msgstr "Opgeslagen"
+
+msgid "Not saved: %s"
+msgstr "Niet opgeslagen: %s"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "A number, please"
+msgstr "Een nummer, alstublieft"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "not in your lists"
+msgstr "hotel La Pergola staat niet op je lijsten"
+
+msgid "Chapters read"
+msgstr "Hoofdstukken gelezen"
+
+msgid "Volumes read"
+msgstr "Volumen gelezen"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "No score"
+msgstr "Geen score"
+
+msgid "Times reread"
+msgstr "Times herlezen"
+
+msgid "Notes"
+msgstr "Notities"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "Only you see it on AniList"
+msgstr "Alleen jij ziet het op AniList"
+
+msgid "Remove from my lists"
+msgstr "Verwijder uit mijn lijsten"
+
+msgid "Remove %s?"
+msgstr "%s verwijderen?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Voortgang, score en aantekeningen op AniList worden verwijderd en de voortgang op AniList wordt verwijderd"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Removed"
+msgstr "Verwijderd"
+
+msgid "Adaptation"
+msgstr "Aanpassing"
+
+msgid "Prequel"
+msgstr "Prequel"
+
+msgid "Sequel"
+msgstr "Vervolg"
+
+msgid "Side story"
+msgstr "Bijgebouw"
+
+msgid "Spin-off"
+msgstr "Spin-off"
+
+msgid "Alternative"
+msgstr "Alternatief"
+
+msgid "Main story"
+msgstr "Hoofdverhaal"
+
+msgid "Same characters"
+msgstr "Dezelfde karakters"
+
+msgid "Source"
+msgstr "Bron"
+
+msgid "Related"
+msgstr "Gerelateerd"
+
+msgid "Summary"
+msgstr "Samenvatting"
+
+msgid "Compilation"
+msgstr "Compilatie"
+
+msgid "Contains"
+msgstr "Bevat"
+
+msgid "Finished"
+msgstr "Uit"
+
+msgid "Still coming out"
+msgstr "Nog steeds aan het komen"
+
+msgid "Not out yet"
+msgstr "Nog niet uit"
+
+msgid "Cancelled"
+msgstr "Geannuleerd"
+
+msgid "On hiatus"
+msgstr "Er is een pauze"
+
+msgid "Length"
+msgstr "Lengte"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d volume"
+msgstr[1] "%d delen"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d hoofdstuk"
+msgstr[1] "%d hoofdstukken"
+
+msgid "By"
+msgstr "Door"
+
+msgid "Genres"
+msgstr "Genres"
+
+msgid "You"
+msgstr "Jij"
+
+msgid "Change"
+msgstr "Wijzigen"
+
+msgid "Add to a list"
+msgstr "Voeg toe aan een lijst"
+
+msgid "Read ch. %d"
+msgstr "Lees ch. %d"
+
+msgid "Download"
+msgstr "Downloaden"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Installeer Manga Downloads uit de App Store om hoofdstukken op de reader te laden en download de manga-boeken vanuit de App Store."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Lezers vinden dit ook leuk"
+
+msgid "Find it on AniList"
+msgstr "Je kunt het vinden op AniList"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Searching…"
+msgstr "Zoeken…"
+
+msgid "read to chapter %d"
+msgstr "lees naar hoofdstuk %d"
+
+msgid "read to volume %d"
+msgstr "lees naar volume %d"
+
+msgid "started"
+msgstr "gestart"
+
+msgid "not read yet"
+msgstr "nog niet gelezen"
+
+msgid "not found on AniList, tap to choose"
+msgstr "niet gevonden op AniList, tik om te kiezen"
+
+msgid "not synced"
+msgstr "niet gesynchroniseerd"
+
+msgid "matched at the next sync"
+msgstr "de volgende keer dat je synchroniseert"
+
+msgid "Show on AniList"
+msgstr "Toon deze op AniList"
+
+msgid "Choose another…"
+msgstr "Kies een andere…"
+
+msgid "Choose the manga…"
+msgstr "Kies de manga…"
+
+msgid "Sync this series"
+msgstr "Deze serie synchroniseren"
+
+msgid "Never sync this series"
+msgstr "Synchroniseer deze serie nooit"
+
+msgid "Your series"
+msgstr "Jouw serie"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "De strips van je bibliotheek en wat ze zijn op AniList"
+
+msgid "No comic series in the library yet."
+msgstr "Nog geen stripreeks in de bibliotheek."
+
+msgid "Sync"
+msgstr "Sync"
+
+msgid "Signing in…"
+msgstr "Aanmelden…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList antwoordde: %s\n"
+"\n"
+"Kopieer het hele token; het is ongeveer duizend tekens lang."
+
+msgid "Signed in as %s"
+msgstr "Aangemeld als %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Inloggen op AniList gebeurt via een telefoon of computer."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. Eenmaal: open anilist.co/settings/developer en maak een nieuwe client aan. Elke naam; als omleidingsadres schrijf https://anilist.co/api/v2/oauth/pin. Het toont een ID, een kort nummer: typ het hieronder in."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Het token wordt alleen op deze lezer bewaard en is een jaar geldig."
+
+msgid "Account"
+msgstr "Account"
+
+msgid "Looking at the public lists of %s"
+msgstr "Kijken naar de publieke mailinglijsten van %s"
+
+msgid "Type the client ID"
+msgstr "Typ de klant-id"
+
+msgid "Client ID"
+msgstr "Klant-ID"
+
+msgid "Paste the token"
+msgstr "Plak het token"
+
+msgid "Which one is the token?"
+msgstr "Welke is het token?"
+
+msgid "Token from a file"
+msgstr "Token uit een bestand"
+
+msgid "The file with the token"
+msgstr "Het bestand met het token"
+
+msgid "Only a user name"
+msgstr "Alleen een gebruikersnaam"
+
+msgid "AniList user name"
+msgstr "Gebruikersnaam van AniList"
+
+msgid "Show"
+msgstr "Tonen"
+
+msgid "Not found: %s"
+msgstr "Niet gevonden: %s"
+
+msgid "Sign out"
+msgstr "Uitloggen"
+
+msgid "Sign out?"
+msgstr "Afmelden?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Het token en de lijsten worden verwijderd uit de reader; AniList houdt alles, dus het token en de lijsten blijven in de reader."
+
+msgid "As in my AniList settings"
+msgstr "Zoals in mijn AniList-instellingen"
+
+msgid "English"
+msgstr "Engels"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Inheems"
+
+msgid "not signed in"
+msgstr "u bent niet ingelogd"
+
+msgid "Sync in the background"
+msgstr "Synchroniseren op de achtergrond"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Wat je leest, beweegt je vooruitgang op AniList vanzelf"
+
+msgid "How often"
+msgstr "Hoe vaak"
+
+msgid "every %s"
+msgstr "elke %s"
+
+msgid "Match new series by themselves"
+msgstr "Ze kunnen zelf nieuwe series aan elkaar koppelen"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Alleen als de naam erbij past; anders kiest u onder Uw serie"
+
+msgid "Add new entries as private"
+msgstr "Voeg nieuwe vermeldingen als privé toe"
+
+msgid "Titles"
+msgstr "Titels"
+
+msgid "Show adult manga"
+msgstr "Toon volwassen manga"
+
+msgid "What was synced"
+msgstr "Wat werd gesynchroniseerd"
+
+msgid "Nothing yet."
+msgstr "Nog niets."
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Trending now"
+msgstr "Nu trending"
+
+msgid "Most popular"
+msgstr "Meest populair"
+
+msgid "Top rated"
+msgstr "Hoogst gewaardeerd"
+
+msgid "New this year"
+msgstr "Nieuw dit jaar"
+
+msgid "Finished series"
+msgstr "Afgewerkte serie"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Korea)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (China)"
+
+msgid "Light novels"
+msgstr "Lichte romans"
+
+msgid "By genre…"
+msgstr "Op genre…"
+
+msgid "Discover"
+msgstr "Ontdekken"
+
+msgid "Search manga"
+msgstr "Zoek manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d mango"
+msgstr[1] "%d manga"
+
+msgid "Mean score %s"
+msgstr "Gemiddelde score %s"
+
+msgid "Years"
+msgstr "Jaren"
+
+msgid "%s on AniList"
+msgstr "%s op AniList"
+
+msgid "Loaded"
+msgstr "Geladen"
+
+msgid "This list is empty."
+msgstr "Deze lijst is leeg."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Inloggen of de openbare lijsten van een gebruikersnaam weergeven: Instellingen > Account. Ontdek en zoek werk zonder account."
+
+msgid "Statistics"
+msgstr "Statistieken"
+
+msgid "synced %s"
+msgstr "%s gesynchroniseerd"
+
+msgid "only looking"
+msgstr "alleen maar kijken"

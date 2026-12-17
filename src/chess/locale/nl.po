@@ -1,0 +1,246 @@
+# chess: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Makkelijk"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Hard"
+msgstr "Moeilijk"
+
+msgid "Custom"
+msgstr "Aangepast"
+
+msgid "%s wins by checkmate"
+msgstr "%s wint met schaakmat"
+
+msgid "White"
+msgstr "Wit"
+
+msgid "Black"
+msgstr "Zwart"
+
+msgid "Checkmate: you win!"
+msgstr "Schaakmat: je wint!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Schaakmat: de computer wint"
+
+msgid "Draw: stalemate"
+msgstr "Onjuist: patstelling"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Remise: 50 zetten zonder een pion- of slagzet, zonder dat er een slachting plaatsvindt"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Remise: niet genoeg stukken om mat te leggen"
+
+msgid "Draw: the same position three times"
+msgstr "Draw: drie keer dezelfde positie"
+
+msgid "Two players"
+msgstr "Twee spelers"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Jij (%s) vs computer · %s"
+
+msgid "Thinking…"
+msgstr "Denkt na…"
+
+msgid "%s to move%s"
+msgstr "%s om%s te verplaatsen"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "Jouw zet%s"
+
+msgid " · you are in check!"
+msgstr " · je bent in schaak!"
+
+msgid "No moves yet"
+msgstr "Nog geen zetten"
+
+msgid "Queen"
+msgstr "Koningin"
+
+msgid "Rook"
+msgstr "Rook"
+
+msgid "Bishop"
+msgstr "Bisschop"
+
+msgid "Knight"
+msgstr "Ridder"
+
+msgid "Promote to"
+msgstr "Promoot naar"
+
+msgid "Game over"
+msgstr "Game over"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d gewonnen, %d verloren, %d gelijk."
+
+msgid "Look at the board"
+msgstr "Kijk naar het bord"
+
+msgid "New game"
+msgstr "Nieuw spel"
+
+msgid "Search depth"
+msgstr "Zoekdiepte"
+
+msgid "moves ahead it may look"
+msgstr "lijkt het"
+
+msgid "%s plies"
+msgstr "%s lagen"
+
+msgid "Thinking time"
+msgstr "Denktijd"
+
+msgid "the most it thinks per move"
+msgstr "het is het hoogst wat het denkt per zet"
+
+msgid "Randomness"
+msgstr "Willekeur"
+
+msgid "how loosely it picks among good moves"
+msgstr "hoe losjes het kiest tussen goede zetten"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Fouten"
+
+msgid "chance of a random move"
+msgstr "kans op een willekeurige zet"
+
+msgid "Draws"
+msgstr "Draws"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "onder 0 tekent hij graag, boven 0 speelt hij door"
+
+msgid "avoids (%s)"
+msgstr "vermijdt (%s)"
+
+msgid "accepts (%s)"
+msgstr "accepteert (%s)"
+
+msgid "Piece activity"
+msgstr "Stuk activiteit"
+
+msgid "how much it values active pieces"
+msgstr "hoeveel waarde het hecht aan actieve stukken"
+
+msgid "King safety"
+msgstr "Veiligheid is koning"
+
+msgid "how much it shelters its king"
+msgstr "hoeveel het zijn koning beschermt"
+
+msgid "Pawn structure"
+msgstr "Pionstructuur"
+
+msgid "passed, isolated pawns"
+msgstr "gepasseerde, geïsoleerde pionnen"
+
+msgid "Positional weight"
+msgstr "Positiegewicht"
+
+msgid "position against material"
+msgstr "positie tegen materiaal"
+
+msgid "Custom computer"
+msgstr "Computer op maat"
+
+msgid "Reset"
+msgstr "Herstellen"
+
+msgid "Opening book"
+msgstr "Openingsboek"
+
+msgid "known first moves, for variety"
+msgstr "bekende eerste zetten, voor de afwisseling"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "A friend"
+msgstr "Een vriend"
+
+msgid "YOU PLAY"
+msgstr "JIJ SPEELT"
+
+msgid "Random"
+msgstr "Willekeurig"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d gewonnen · %d verloren · %d remise op dit niveau"
+
+msgid "No games at this level yet"
+msgstr "Nog geen wedstrijden op dit niveau"
+
+msgid "Adjust the custom computer…"
+msgstr "De aangepaste computer aanpassen…"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Hint"
+msgstr "Hint"
+
+msgid "Flip"
+msgstr "Draai om"
+
+msgid "More"
+msgstr "Meer"
+
+msgid "Thinking of a hint…"
+msgstr "Denken aan een hint…"
+
+msgid "Hint: %s"
+msgstr "Hint: %s"
+
+msgid "Chess"
+msgstr "Schaken"
+
+msgid " · two players"
+msgstr " · twee spelers"
+
+msgid "Resign"
+msgstr "Neem ontslag"
+
+msgid "You resigned"
+msgstr "Je hebt ontslag genomen"
+
+msgid "Hide coordinates"
+msgstr "Coördinaten verbergen"
+
+msgid "Show coordinates"
+msgstr "Toon coördinaten"
+
+msgid "Custom computer…"
+msgstr "Aangepaste computer…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Kopieer positie (FEN) naar Notities"
+
+msgid "Saved in Notes"
+msgstr "Opgeslagen in Notities"

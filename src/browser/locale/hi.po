@@ -1,0 +1,582 @@
+# browser: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "अभी यहाँ कुछ नहीं है।"
+
+msgid "New tab"
+msgstr "नया टैब"
+
+msgid "Tabs (%s)"
+msgstr "टैब (%s)"
+
+msgid "Bookmarks"
+msgstr "बुकमार्क"
+
+msgid "History"
+msgstr "इतिहास"
+
+msgid "Copy page address"
+msgstr "पृष्ठ पता की नक़ल करें"
+
+msgid "Address copied"
+msgstr "पता नक़ल किया गया"
+
+msgid "Remove bookmark"
+msgstr "पसंदीदा हटाएँ"
+
+msgid "Bookmark this page"
+msgstr "इस पृष्ठ को पसंदीदा में जोड़ें"
+
+msgid "Bookmarked"
+msgstr "पसंदीदा"
+
+msgid "Bookmark removed"
+msgstr "पसंद हटाया गया"
+
+msgid "Leave reader view"
+msgstr "पाठक दृश्य छोड़ दें"
+
+msgid "Reader view"
+msgstr "पाठक दृश्य"
+
+msgid "Full page (styles, pictures)"
+msgstr "पूरा पृष्ठ (शैली, तस्वीरें)"
+
+msgid "Light mode (text only, faster)"
+msgstr "प्रकाश मोड (सिर्फ पाठ, तेज)"
+
+msgid "Text size…"
+msgstr "पाठ आकार…"
+
+msgid "Find in page…"
+msgstr "पृष्ठ में ढूंढें…"
+
+msgid "Allow ads on %s"
+msgstr "%s पर विज्ञापनों की अनुमति दें"
+
+msgid "Block ads on %s"
+msgstr "%s पर विज्ञापनों को ब्लॉक करें"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "इस साइट पर विज्ञापनों को अनुमति दी गई है; रीलोडिंग"
+
+msgid "Blocking ads again; reloading"
+msgstr "फिर से विज्ञापनों को ब्लॉक कर रहा है; रीलोड कर रहा है"
+
+msgid "Settings"
+msgstr "सेटिंग"
+
+msgid "Close browser"
+msgstr "ब्राउज़र बंद करें"
+
+msgid "Search with %s or type an address"
+msgstr "%s के साथ ढूंढें या एक पता टाइप करें"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "निजी ब्राउज़िंग: कोई इतिहास नहीं रखा जाता है और जब आप ब्राउज़र बंद करते हैं तो कुकीज़ भूल जाते हैं।"
+
+msgid "Recently visited"
+msgstr "हाल ही में देखा गया"
+
+msgid "Unknown error"
+msgstr "अज्ञात त्रुटि"
+
+msgid "No internet connection"
+msgstr "कोई इंटरनेट कनेक्शन नहीं"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr ""
+
+msgid "on but not connected"
+msgstr "चालू है लेकिन कनेक्ट नहीं है"
+
+msgid "This connection is not secure"
+msgstr "यह कनेक्शन सुरक्षित नहीं है"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"कोई इस साइट की तरह दिखाई दे रहा हो सकता है। यदि आप उस पर भरोसा करते हैं (उदाहरण के लिए अपने नेटवर्क पर एक उपकरण), तो आप किसी भी तरह से जारी रख सकते हैं।"
+
+msgid "Site not found"
+msgstr "साइट नहीं मिली"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"टाइप त्रुटियों के लिए पता जाँचें।"
+
+msgid "Stopped"
+msgstr "बंद"
+
+msgid "Loading was stopped."
+msgstr "लोड करना बंद कर दिया गया है।"
+
+msgid "This page could not be loaded"
+msgstr "यह पृष्ठ लोड नहीं किया जा सका"
+
+msgid "Try again"
+msgstr "फिर कोशिश करें"
+
+msgid "Continue anyway (not secure)"
+msgstr "जैसे भी हो जारी रखें (सुरक्षित नहीं)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "एक अभिलेखित प्रतिलिपि (वेबैक मशीन) खोलें"
+
+msgid "How to connect"
+msgstr "कैसे जुड़ें"
+
+msgid "Turn Wi-Fi on"
+msgstr "वाई-फाई चालू करें"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "नेटवर्क चुनने के लिए होम स्क्रीन पर वाई-फाई आइकन को दबाए रखें"
+
+msgid "The site is checking for a full browser"
+msgstr "साइट एक पूर्ण ब्राउज़र के लिए जांच कर रही है"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "यह साइट खोलने से पहले ब्राउज़र को जांचती है। यह जांच यहाँ चलती है और आमतौर पर कुछ सेकंड लगते हैं; यदि यह वापस आती रहती है, तो साइट इस ब्राउज़र को स्वीकार नहीं करती है।"
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "यह साइट जावास्क्रिप्ट के साथ ब्राउज़र को जांचती है, जो ब्राउज़र सेटिंग्स में बंद हो जाता है।"
+
+msgid "This page is still building itself"
+msgstr "यह पृष्ठ अभी भी खुद को बना रहा है"
+
+msgid "This page may need JavaScript"
+msgstr "इस पृष्ठ को जावास्क्रिप्ट की आवश्यकता हो सकती है"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "इसके स्क्रिप्ट चल रहे हैं। यदि कुछ भी नहीं दिखता है, तो रीडर दृश्य या एक अभिलेखित प्रतिलिपि की कोशिश करें।"
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "स्क्रिप्ट के बिना थोड़ी सी सामग्री आई। ब्राउज़र सेटिंग्स में जावास्क्रिप्ट चालू करें, या रीडर दृश्य का प्रयास करें।"
+
+msgid "Archived copy"
+msgstr "अभिलेखित प्रतिलिपि"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Open"
+msgstr "खोलें"
+
+msgid "Open in a new tab"
+msgstr "नए टैब में खोलें"
+
+msgid "Bookmark link"
+msgstr "लिंक पसंदीदा में जोड़ें"
+
+msgid "Copy link"
+msgstr "लिंक की नक़ल"
+
+msgid "Link copied"
+msgstr "लिंक की नक़ल कर ली गई है"
+
+msgid "Download with Downloads"
+msgstr "डाउनलोड के साथ डाउनलोड करें"
+
+msgid "Open picture"
+msgstr "तस्वीर खोलें"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "पुस्तकें/डाउनलोड्स (यह आपके लाइब्रेरी में दिखाई देता है)"
+
+msgid "the Downloads folder"
+msgstr "डाउनलोड्स फ़ोल्डर"
+
+msgid "Save this file?"
+msgstr "इस फ़ाइल को सहेजें?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“डाउनलोड्स” इसे पृष्ठभूमि में लाता है और फिर से शुरू कर सकता है (जो लिंक आपको सहेजें के साथ ही काम करने के लिए हस्ताक्षरित होने की आवश्यकता होती है)।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Download complete"
+msgstr "डाउनलोड पूरा"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) %s में है"
+
+msgid "Saved: %s"
+msgstr "सहेजा: %s"
+
+msgid "Could not save the file"
+msgstr "फ़ाइल को सहेजा नहीं जा सका"
+
+msgid "(empty)"
+msgstr "(खाली)"
+
+msgid "Choose"
+msgstr "चुनें"
+
+msgid "Start page"
+msgstr "पृष्ठ प्रारंभ करें"
+
+msgid "Tabs (hold one to close it)"
+msgstr "टैब (एक को बंद करने के लिए दबाए रखें)"
+
+msgid "Close all"
+msgstr "सब बंद कर दो"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "Open in new tab"
+msgstr "नए टैब में खोलें"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "पसंदीदा (मिटाने के लिए पकड़े रखें)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "अभी तक कोई पसंदीदा नहीं है। किसी पृष्ठ पर मेन्यू खोलें और “इस पृष्ठ को पसंदीदा बनाएं” चुनें।"
+
+msgid "Clear"
+msgstr "साफ़ करें"
+
+msgid "Clear history?"
+msgstr "इतिहास साफ करें?"
+
+msgid "Every visited page is forgotten."
+msgstr "हर देखा गया पृष्ठ भूल जाता है।"
+
+msgid "Private browsing is on: no history is kept."
+msgstr "निजी ब्राउज़िंग चालू है: कोई इतिहास नहीं रखा जाता है।"
+
+msgid "No pages visited yet."
+msgstr "अभी तक कोई पृष्ठ नहीं देखा गया है।"
+
+msgid "Back and forward"
+msgstr "आगे और पीछे"
+
+msgid "Smallest"
+msgstr "सबसे छोटा"
+
+msgid "Small"
+msgstr "छोटा"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Large"
+msgstr "बड़ा"
+
+msgid "Larger"
+msgstr "बड़ा"
+
+msgid "Largest"
+msgstr "सबसे बड़ा"
+
+msgid "Text size"
+msgstr "पाठ का आकार"
+
+msgid "Find in page"
+msgstr "पृष्ठ में ढूंढें"
+
+msgid "Word or phrase"
+msgstr "शब्द या वाक्यांश"
+
+msgid "Find"
+msgstr "ढूँढें"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "“%s” मिला। अगले के लिए फिर से ढूंढें का उपयोग करें।"
+
+msgid "“%s” is not on this page"
+msgstr "“%s” इस पृष्ठ पर नहीं है"
+
+msgid "On"
+msgstr "चालू"
+
+msgid "Off"
+msgstr "बंद"
+
+msgid "The site's"
+msgstr "साइट की"
+
+msgid "Always sans-serif"
+msgstr "हमेशा सैंस-सेरिफ"
+
+msgid "Always serif"
+msgstr "हमेशा सेरिफ"
+
+msgid "Search engine"
+msgstr "खोज इंजन"
+
+msgid "Private browsing"
+msgstr "निजी ब्राउज़िंग"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "कोई इतिहास नहीं; ब्राउज़र बंद होने पर कुकीज़ भुला दिए जाते हैं"
+
+msgid "Block ads and trackers"
+msgstr "विज्ञापन और ट्रैकर को ब्लॉक करें"
+
+msgid "Turn off for one site from the page menu"
+msgstr "पृष्ठ मेन्यू से एक साइट के लिए बंद करें"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "चिपकती पट्टी और कुकी बैनर छुपाएँ"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "तय हेडर, पॉप-अप और सहमति बैनर"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "ट्रैक न करने के लिए साइटों से पूछें (डीएनटी, जीपीसी)"
+
+msgid "Block third-party cookies"
+msgstr "तृतीय-पक्ष कुकीज़ को ब्लॉक करें"
+
+msgid "Stops most cross-site tracking"
+msgstr "अधिकांश क्रॉस-साइट ट्रैकिंग को रोकता है"
+
+msgid "Accept cookies"
+msgstr "कुकीज़ स्वीकार करें"
+
+msgid "Needed to stay logged in"
+msgstr "लॉग इन रहने की जरूरत है"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "कई साइटों और ब्राउज़र जांच द्वारा आवश्यक; बंद: तेज, शांत पृष्ठ"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "सबसे पहले सुरक्षित कनेक्शन (एचटीटीपीएस) का उपयोग करें"
+
+msgid "Light mode for every site"
+msgstr "हर साइट के लिए लाइट मोड"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "केवल पाठ: कोई पृष्ठ शैली या छवियां नहीं, बहुत तेज़"
+
+msgid "Load pictures"
+msgstr "तस्वीरें लोड करें"
+
+msgid "Font"
+msgstr "फ़ॉन्ट"
+
+msgid "Identify as"
+msgstr "इस रूप में पहचानें"
+
+msgid "Clear cookies"
+msgstr "कुकीज़ साफ करें"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s भंडारित · आपको साइटों से लॉग आउट करता है"
+
+msgid "Clear cookies?"
+msgstr "कुकीज़ साफ करें?"
+
+msgid "You will be logged out of every site."
+msgstr "आप सभी साइटों से लॉग आउट हो जाएंगे।"
+
+msgid "Cookies cleared"
+msgstr "कुकीज़ साफ"
+
+msgid "Clear history"
+msgstr "इतिहास साफ करें"
+
+msgid "History cleared"
+msgstr "इतिहास साफ"
+
+msgid "Reload blocking lists"
+msgstr "ब्लॉकिंग सूची फिर से लोड करें"
+
+msgid "Blocking lists reloaded"
+msgstr "ब्लॉकिंग सूची फिर से लोड की गई"
+
+msgid "About this browser"
+msgstr "इस ब्राउज़र के बारे में"
+
+msgid "What works and what does not"
+msgstr "क्या काम करता है और क्या नहीं"
+
+msgid "About the browser"
+msgstr "ब्राउज़र के बारे में"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"ग्लाइफक्सओएस का अपना वेब इंजन: एचटीएमएल, सीएसएस (फ्लेक्सबॉक्स, मीडिया क्वेरी और चर सहित), छवियां (जेपीईजी, पीएनजी, जीआईएफ), सुरक्षित कनेक्शन (टीएलएस 1.2), कुकीज़, फ़ॉर्म, विज्ञापन ब्लॉकिंग और एक पाठक दृश्य।\n"
+"\n"
+"यह जावास्क्रिप्ट (क्विकजेएस: आधुनिक जावास्क्रिप्ट, DOM, फेच, वेबसॉकेट, कैनवास, भंडारण) चलाता है, इसलिए अधिकांश साइट और ब्राउज़र जांच काम करते हैं। वहां कोई वेबजीएल, वीडियो या ऑडियो नहीं है और ई-इंक पर पृष्ठ अधिकतम दो बार प्रति सेकंड रीड्रॉप होते हैं। तेज, शांत पढ़ने के लिए इन सेटिंग्स में जावास्क्रिप्ट को बंद करें।"
+
+msgid "Browser settings"
+msgstr "ब्राउज़र सेटिंग्स"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "इस लिंक को जावास्क्रिप्ट की आवश्यकता है (ब्राउज़र सेटिंग्स में बंद कर दिया गया)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "ईमेल और फोन लिंक यहाँ खोले नहीं जा सकते हैं"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "मैग्नेट लिंक खोलने के लिए डाउनलोड्स ऐप स्थापित करें"
+
+msgid "Close a tab first (8 at most)"
+msgstr "पहले एक टैब बंद करें (अधिकतम 8)"
+
+msgid "Search or enter an address"
+msgstr "पता खोजें या भरें"
+
+msgid "Search with %s"
+msgstr "%s के साथ खोजें"
+
+msgid "Go"
+msgstr "जाएँ"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "%s के साथ खोजने के लिए शब्द टाइप करें, या एक पता जैसे gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "पता खोजें या भरें"
+
+msgid "Reader · %s"
+msgstr "रीडर · %s"
+
+msgid "This is the first page"
+msgstr "यह पहला पृष्ठ है"
+
+msgid "Loading %s…"
+msgstr "%s लोड किया जा रहा है…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"बंद करने के लिए शीर्ष पर ✕ दबाएं।"
+
+msgid "Getting the page's styles"
+msgstr "पृष्ठ की शैली प्राप्त कर रहा है"
+
+msgid "Waiting for the site"
+msgstr "साइट के लिए इंतज़ार कर रहा है"
+
+msgid "File"
+msgstr "फ़ाइल"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "यह एक फ़ाइल है, कोई वेब पृष्ठ नहीं (%s, %s)।"
+
+msgid "unknown type"
+msgstr "अज्ञात प्रकार"
+
+msgid "Uploading files is not supported yet"
+msgstr "फ़ाइलों को अपलोड करना अभी तक समर्थित नहीं है"
+
+msgid "This button does nothing here"
+msgstr "यह बटन यहाँ कुछ नहीं करता है"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "इस बटन को जावास्क्रिप्ट की आवश्यकता होती है (ब्राउज़र सेटिंग्स में बंद कर दिया गया)"
+
+msgid "Password"
+msgstr "पासवर्ड"
+
+msgid "Text"
+msgstr "पाठ"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "End of the page"
+msgstr "पृष्ठ का अंत"
+
+msgid "Page %d of %d"
+msgstr "पृष्ठ %d / %d"
+
+msgid "Pictures %d/%d"
+msgstr "तस्वीरें %d/%d"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s विज्ञापन ब्लॉक किया गया"
+msgstr[1] "%s विज्ञापनों को ब्लॉक किया गया"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "डैकडॉकगो लाइट"
+
+msgid "Brave Search"
+msgstr "बहादुर खोज"
+
+msgid "Google (basic)"
+msgstr "गूगल (मूल)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "फोन (एंड्रॉयड पर क्रोम)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "फोन-आकार के पृष्ठ; इस स्क्रीन पर सर्वश्रेष्ठ लेआउट"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "कंप्यूटर (विंडोज पर क्रोम)"
+
+msgid "Full desktop pages (small text)"
+msgstr "पूरा डेस्कटॉप पृष्ठ (छोटा पाठ)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "इमानदार (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "बताता है कि यह क्या है; कुछ साइट सरल पृष्ठ भेजती हैं"
+
+msgid "Project Gutenberg (free books)"
+msgstr "प्रोजेक्ट गुटेनबर्ग (मुफ्त पुस्तकें)"
+
+msgid "Standard Ebooks"
+msgstr "मानक ई-पुस्तकें"
+
+msgid "NPR text-only news"
+msgstr "एनपीआर केवल पाठ समाचार"
+
+msgid "CNN lite"
+msgstr "सीएनएन लाइट"
+
+msgid "Hacker News"
+msgstr "हैकर न्यूज"

@@ -1,0 +1,720 @@
+# matrix: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "“%s” の Matrix サーバに接続できません。 住所とWi-Fiを確認してください。"
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "このサーバはシングルサインオンのみを許可しています。 他のデバイスでログインし、そこでログイントークンを作成（または「トークンでログイン」を使用）して、ここに入力します。"
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "Kobo Clara HDにGlyphexOSを搭載"
+
+msgid "Sign-in failed: %s"
+msgstr "ログインに失敗しました: %s"
+
+msgid "Cannot reach that server."
+msgstr "サーバに接続できません。"
+
+msgid "The server signed this device out."
+msgstr "サーバはこのデバイスにサインアウトしました。"
+
+msgid "Invitation"
+msgstr "招待状です"
+
+msgid "Empty room"
+msgstr "部屋が空いている"
+
+msgid " and %s others"
+msgstr " 他にも %s 人がいます"
+
+msgid "Message deleted"
+msgstr "メッセージを削除しました"
+
+msgid "Waiting for the key to this message…"
+msgstr "このメッセージの鍵を待っています…"
+
+msgid "%s is now %s"
+msgstr "%sは現在 %sです"
+
+msgid "%s changed their picture"
+msgstr "%s が写真を更新しました"
+
+msgid " joined"
+msgstr " 加入しました"
+
+msgid " left"
+msgstr " 左"
+
+msgid " was invited"
+msgstr " 招待されたんです"
+
+msgid " was banned"
+msgstr " 禁止されたんです"
+
+msgid " asked to join"
+msgstr " 加入を申し出たんです"
+
+msgid "%s named the room “%s”"
+msgstr "%s が部屋の名前を “%s” にしました"
+
+msgid "%s changed the topic"
+msgstr "%s がトピックを変更しました"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "ここでのメッセージはエンドツーエンド暗号化されています"
+
+msgid "%s created the room"
+msgstr "%s がこのルームを作成しました"
+
+msgid "%s changed the room picture"
+msgstr "%sが部屋の画像を変更しました"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "このデバイスが鍵を受け取る前に送信: 他のデバイスとキーバックアップを確認する…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "復号できませんでした (%s)"
+
+msgid "You"
+msgstr "あなた"
+
+msgid "sent a picture"
+msgstr "写真送った"
+
+msgid "sent %s"
+msgstr "%sを送信しました"
+
+msgid "a file"
+msgstr "ファイル"
+
+msgid "New message"
+msgstr "新しいメッセージです"
+
+msgid "Sent a picture"
+msgstr "写真を送った"
+
+msgid "Sent a file"
+msgstr "ファイルを送信しました"
+
+msgid "Encrypted message"
+msgstr "暗号化されたメッセージです"
+
+msgid "%s new messages · %s"
+msgstr "%s 新しいメッセージ · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s から %s への招待が入りました"
+
+msgid "no answer for 150 s"
+msgstr "150秒間は応答がない"
+
+msgid "The file is gone."
+msgstr "ファイルは消えた。"
+
+msgid "The file is larger than 50 MB."
+msgstr "ファイルサイズが50MBを超えています。"
+
+msgid "Cannot read the file."
+msgstr "ファイルを読み込めません。"
+
+msgid "upload failed: %s"
+msgstr "アップロードに失敗しました: %s"
+
+msgid "Cannot read the picture"
+msgstr "画像を読み込めません"
+
+msgid "the file was changed"
+msgstr "ファイルが変更されました"
+
+msgid "no file"
+msgstr "ファイルはない"
+
+msgid "cannot write %s"
+msgstr "%sに書き込めません"
+
+msgid "could not decrypt: %s"
+msgstr "復号できませんでした: %s"
+
+msgid "Matrix"
+msgstr "マトリックス"
+
+msgid "Sign in to your account"
+msgstr "アカウントにログインしてください"
+
+msgid "Homeserver"
+msgstr "ホームサーバー"
+
+msgid "Login token"
+msgstr "ログイントークン"
+
+msgid "From another signed-in device"
+msgstr "別のログインデバイスから"
+
+msgid "User name"
+msgstr "ユーザー名"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Sign in"
+msgstr "サインイン"
+
+msgid "Sign in with a password instead"
+msgstr "パスワードでログインしてください"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "トークンでログイン（シングルサインオンサーバ）"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "このデバイスではメッセージはエンドツーエンド暗号化されています。 ログイン後は、携帯電話やコンピュータで確認したり、復旧キーを使って古い暗号化メッセージを読むことができます。"
+
+msgid "Fill in every field first"
+msgstr "まずはすべてのフィールドを入力してください"
+
+msgid "Signing in…"
+msgstr "ログイン中…"
+
+msgid "Could not sign in"
+msgstr "ログインできませんでした"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "This device is verified"
+msgstr "このデバイスは検証済みです"
+
+msgid "Could not sign this device: %s"
+msgstr "このデバイスに署名できませんでした: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "バックアップから鍵を復元中…"
+
+msgid "%s room keys restored"
+msgstr "%s ルームの鍵を復元しました"
+
+msgid "Recovery key or security passphrase"
+msgstr "復旧鍵またはセキュリティパスフレーズ"
+
+msgid "EsTc …"
+msgstr ""
+
+msgid "Unlock"
+msgstr "ロック解除して"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "セキュリティバックアップを設定したときに保存した復元鍵（48文字と数字の4つのグループ）またはセキュリティパスフレーズ。"
+
+msgid "Not unlocked"
+msgstr "ロック解除されていません"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "ロック解除されたが、何も保存されていなかった"
+
+msgid "Unlocked: %s secrets"
+msgstr "ロック解除: %s の秘密"
+
+msgid "Waiting for your account data…"
+msgstr "アカウントデータを待っています…"
+
+msgid "Verify this device"
+msgstr "このデバイスを確認してください"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "ここで暗号化されたメッセージを読み、他人がこのデバイスを信頼できるようにするには、ログインしている別のデバイスまたは復旧鍵で確認してください。"
+
+msgid "Later"
+msgstr "あとで"
+
+msgid "Recovery key"
+msgstr "復旧キーだ"
+
+msgid "Other device"
+msgstr "他のデバイス"
+
+msgid "Cancelled on the Kobo"
+msgstr "こぼのキャンセルです"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "携帯電話やコンピュータでElement（または他のMatrixアプリ）を開きます。 このデバイスを確認するよう要求されます。"
+
+msgid "Waiting for your other device…"
+msgstr "もう一台のデバイスを待っています…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "あなたのデバイス “%s” がこの一つを確認したいと言っています。"
+
+msgid "Not now"
+msgstr "今はしない"
+
+msgid "Declined"
+msgstr "拒否"
+
+msgid "Verify"
+msgstr "確認する"
+
+msgid "Connecting to your other device…"
+msgstr "他のデバイスに接続中…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "もう一方のデバイスが同じイメージを表示しているかどうか、また同じ順序で表示されているかどうかを確認してください:"
+
+msgid "Numbers: %s"
+msgstr "数字: %s"
+
+msgid "They don't match"
+msgstr "合わないよ"
+
+msgid "They match"
+msgstr "似ているわね"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "他のデバイスからの確認を待っています…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "確認済みです。 このデバイスは、暗号化されたメッセージを読み取ることができ、他のデバイスから信頼されています。"
+
+msgid "Verification stopped%s"
+msgstr ""
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Try again"
+msgstr "もう一度"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "ログインしている他のデバイス（携帯電話またはコンピュータ）でこのデバイスを確認してください。 いくつかのイメージを比較する。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "Verification request"
+msgstr "確認要求です"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "もう一台のデバイスがこのKoboを認証したいと言っています。"
+
+msgid "Offline: %s"
+msgstr "オフライン: %s"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "This device is not verified yet"
+msgstr "このデバイスはまだ確認されていません"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "バックグラウンドで実行されているアプリが多すぎると、Matrixは終了します"
+
+msgid "Chats"
+msgstr "チャット"
+
+msgid "New chat with…"
+msgstr "チャットの新しい相手…"
+
+msgid "Start a chat with"
+msgstr "チャットを始める"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "行列IDは、@name:serverのようなものです"
+
+msgid "Creating the chat…"
+msgstr "チャットを作成中…"
+
+msgid "Join a room…"
+msgstr "部屋に参加…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "部屋の住所"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "参加してくれ"
+
+msgid "Joining…"
+msgstr "参加中…"
+
+msgid "From %s"
+msgstr "%s からです"
+
+msgid "muted"
+msgstr "音が消えた"
+
+msgid "%s invited you."
+msgstr "%s から招待を受けました。"
+
+msgid "Decline"
+msgstr "断る"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "まだチャットはありません。 ＋をタップして始める。"
+
+msgid "Loading your chats…"
+msgstr "チャットを読み込んでいます…"
+
+msgid "That chat is not available"
+msgstr "チャットは利用できません"
+
+msgid "Encrypted · "
+msgstr "暗号化 · "
+
+msgid "%s members"
+msgstr "%sメンバー"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "古いメッセージは右にスワイプまたはここをタップしてください"
+
+msgid "Beginning of the conversation"
+msgstr "会話の始まり"
+
+msgid "a message"
+msgstr "メッセージです"
+
+msgid "Sending…"
+msgstr "送信中…"
+
+msgid "Loading the picture…"
+msgstr "画像を読み込んでいます…"
+
+msgid "file"
+msgstr "ファイル"
+
+msgid "%stap to download"
+msgstr "ダウンロードするには %stap を押します"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "送信されなかった: %s (再試行のために押してください)"
+
+msgid "(edited)"
+msgstr "(編集)"
+
+msgid "Loading older messages…"
+msgstr "古いメッセージを読み込んでいます…"
+
+msgid "Opening the picture…"
+msgstr "画像を開く…"
+
+msgid "Could not open: %s"
+msgstr "開けませんでした: %s"
+
+msgid "Picture from %s"
+msgstr "画像は %s から"
+
+msgid "Downloading %s…"
+msgstr "%s をダウンロード中…"
+
+msgid "the file"
+msgstr "ファイルだ"
+
+msgid "Download failed: %s"
+msgstr "ダウンロードに失敗しました: %s"
+
+msgid "Download complete"
+msgstr "ダウンロード完了"
+
+msgid "%s is in Downloads"
+msgstr "%s はダウンロード中です"
+
+msgid "Edit message"
+msgstr "メッセージを編集します"
+
+msgid "Reply to %s"
+msgstr "%s に返信します"
+
+msgid "Message"
+msgstr "メッセージ"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Send"
+msgstr "送る"
+
+msgid "Send again"
+msgstr "もう一度送ってみろ"
+
+msgid "Reply"
+msgstr "返信"
+
+msgid "React…"
+msgstr "反応…"
+
+msgid "React"
+msgstr "反応しろ"
+
+msgid "👍  Thumbs up"
+msgstr "👍  親指を上げて"
+
+msgid "❤  Heart"
+msgstr "❤  ハート"
+
+msgid "😂  Laugh"
+msgstr "笑って"
+
+msgid "😮  Surprised"
+msgstr "驚いた"
+
+msgid "🎉  Party"
+msgstr "🎉 パーティー"
+
+msgid "😢  Sad"
+msgstr "悲しい"
+
+msgid "👎  Thumbs down"
+msgstr "👎  親指を下げる"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete this message?"
+msgstr "このメッセージを削除しますか？"
+
+msgid "It is removed for everyone in the chat."
+msgstr "チャット中の全員に対して削除されます。"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "From: %s"
+msgstr "発信者: %s"
+
+msgid "Sent: %s"
+msgstr "送信日: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "暗号化: まだ復号されていません"
+
+msgid "Encrypted (end-to-end)"
+msgstr "暗号化（エンドツーエンド）"
+
+msgid "Event: %s"
+msgstr "イベント: %s"
+
+msgid "Write an encrypted message…"
+msgstr "暗号化されたメッセージを書く…"
+
+msgid "Write a message…"
+msgstr "メッセージを書く…"
+
+msgid "Send a file"
+msgstr "ファイルを送ってくれ"
+
+msgid "Topic"
+msgstr "話題"
+
+msgid "End-to-end encrypted"
+msgstr "エンドツーエンド暗号化"
+
+msgid "Not encrypted"
+msgstr "暗号化されていません"
+
+msgid "Only the people here can read the messages"
+msgstr "ここにいる人間だけがメッセージを読めるからだ"
+
+msgid "The server can read the messages"
+msgstr "サーバはメッセージを読むことができる"
+
+msgid "Notifications: off"
+msgstr "通知：オフ"
+
+msgid "Notifications: on"
+msgstr "通知:オン"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "彼らをタップすると、このチャットの %s に変更します"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "このチャットを終わらせて"
+
+msgid "Leave “%s”?"
+msgstr "“%s” を終了しますか？"
+
+msgid "You stop receiving its messages."
+msgstr "あなたはそのメッセージを受け取ることができなくなります。"
+
+msgid "Leave"
+msgstr "出て行け"
+
+msgid "Chat"
+msgstr "チャット"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  タップして名前を変更します"
+
+msgid "Display name"
+msgstr "表示名"
+
+msgid "Name changed"
+msgstr "名前変更"
+
+msgid "Profile picture"
+msgstr "プロフィール写真"
+
+msgid "Choose a picture with the file manager"
+msgstr "ファイルマネージャで画像を選択します"
+
+msgid "Your profile picture"
+msgstr "プロフィール画像です"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "New messages in the system notifications"
+msgstr "システム通知の新しいメッセージ"
+
+msgid "Show message text in notifications"
+msgstr "通知にメッセージテキストを表示する"
+
+msgid "Keep running in the background"
+msgstr "バックグラウンドで動作し続ける"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "アプリを終了すると、通知のために接続が維持されます。 オフ: 終了すると閉じる。"
+
+msgid "Send read receipts"
+msgstr "読み取りリクエストを送信します"
+
+msgid "Others see when you read their messages"
+msgstr "あなたがメッセージを読んだとき、他の人はそれを見る"
+
+msgid "This device: %s"
+msgstr "このデバイスは: %s"
+
+msgid "not verified"
+msgstr "確認されていません"
+
+msgid "Key %s…"
+msgstr "キー %s…"
+
+msgid "Verify with another device"
+msgstr "他のデバイスで確認してください"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "携帯電話やコンピュータのイメージと比較してみてください"
+
+msgid "Use recovery key or passphrase"
+msgstr "復旧鍵またはパスフレーズを使用してください"
+
+msgid "Verifies this device and restores old messages"
+msgstr "このデバイスを確認し、古いメッセージを復元します"
+
+msgid "Restore messages from key backup"
+msgstr "鍵バックアップからメッセージを復元します"
+
+msgid "%s room keys on this device"
+msgstr "このデバイスに %s のルームキーがある"
+
+msgid "Sessions"
+msgstr "セッションズ"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "ログインしたデバイス: 名前を変更、ログアウト"
+
+msgid "Loading your sessions…"
+msgstr "セッションを読み込んでいます…"
+
+msgid " (this device)"
+msgstr " （このデバイス）です"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Session name"
+msgstr "セッション名"
+
+msgid "Renamed"
+msgstr "名前を変更しました"
+
+msgid "Sign out this session"
+msgstr "このセッションからログアウトします"
+
+msgid "Your password (to confirm)"
+msgstr "あなたのパスワード（確認）です"
+
+msgid "Sign out"
+msgstr "サインアウト"
+
+msgid "Signed out"
+msgstr "ログアウトしました"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "暗号化されたメッセージは、もう一度確認しない限り読み取れません"
+
+msgid "Sign out of %s?"
+msgstr "%s からログアウトしますか？"
+
+msgid "This device's keys are deleted."
+msgstr "このデバイスの鍵は削除されます。"
+
+msgid "Signing out…"
+msgstr "出席を終了しています…"
+
+msgid "About"
+msgstr "情報"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "GlyphexOS用マトリックスクライアント · 暗号化: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "GlyphexOS用マトリックス"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"サーバ: %s\n"
+"デバイス: %s\n"
+"識別キー: %s"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Uploading your picture…"
+msgstr "写真をアップロード中…"
+
+msgid "Profile picture changed"
+msgstr "プロフィール画像が変更されました"
+
+msgid "Sending %s…"
+msgstr "%s を送信中…"
+
+msgid "Not sent: %s"
+msgstr "送信されなかった: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi接続済み"
+
+msgid "woke up"
+msgstr "起きたよ"

@@ -1,0 +1,285 @@
+# catalogs: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "75,000冊の無料本、主に英語の古典"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "古典、慎重に打ち込み・校正"
+
+msgid "Newest"
+msgstr "最新"
+
+msgid "Most popular"
+msgstr "最も人気のある"
+
+msgid "Fiction"
+msgstr "フィクション"
+
+msgid "Science Fiction"
+msgstr "サイエンス・フィクション"
+
+msgid "Fantasy"
+msgstr "ファンタジー"
+
+msgid "Mystery"
+msgstr "謎、謎、謎"
+
+msgid "Adventure"
+msgstr "冒険"
+
+msgid "Philosophy"
+msgstr "哲学"
+
+msgid "Poetry"
+msgstr "詩"
+
+msgid "Drama"
+msgstr "ドラマ"
+
+msgid "Short stories"
+msgstr "短編小説"
+
+msgid "Children's"
+msgstr "子供用"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "数百万冊のスキャン本、漫画や雑誌も含めて"
+
+msgid "Most downloaded"
+msgstr "多くのダウンロード数を誇る"
+
+msgid "History"
+msgstr "履歴"
+
+msgid "Comics"
+msgstr "コミック"
+
+msgid "Pulp magazines"
+msgstr "パルプ雑誌"
+
+msgid "Cookbooks"
+msgstr "料理本"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "ウィキメディア・ライブラリのテキスト、あなたの言語で"
+
+msgid "Books under Creative Commons licences"
+msgstr "クリエイティブ・コモンズのライセンスで利用可能"
+
+msgid "Research papers, as PDF"
+msgstr "研究論文、PDF形式"
+
+msgid "Computer science"
+msgstr "コンピュータサイエンス"
+
+msgid "Physics"
+msgstr "物理学"
+
+msgid "Mathematics"
+msgstr "数学"
+
+msgid "Biology"
+msgstr "生物学"
+
+msgid "Economics"
+msgstr "経済学"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "calibreでは、接続/共有 > コンテンツサーバを開始します"
+
+msgid "Your Calibre-Web address"
+msgstr "あなたのCalibre-Webアドレスです"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "Kavitaアカウントの設定からOPDSアドレスを入力します"
+
+msgid "Comics and manga server"
+msgstr "漫画・マンガサーバー"
+
+msgid "calibre OPDS PHP server"
+msgstr "calibre OPDS PHPサーバ"
+
+msgid "Another OPDS catalogue"
+msgstr "もう一つのOPDSカタログ"
+
+msgid "By its address"
+msgstr "住所で"
+
+msgid "In your library"
+msgstr "図書館にあるわ"
+
+msgid "“%s” is in your library"
+msgstr "“%s” がライブラリにあります"
+
+msgid "Download failed"
+msgstr "ダウンロードに失敗しました"
+
+msgid "Not loaded: %s"
+msgstr "未装載: %s"
+
+msgid "the server sent something else"
+msgstr "サーバが別のものを送ったんだ"
+
+msgid "Loading “%s”"
+msgstr "“%s”を読み込んでいます"
+
+msgid "Read"
+msgstr "読む"
+
+msgid "Looking…"
+msgstr "見てる…… 見てる…"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "Nothing to download"
+msgstr "ダウンロードするものはありません"
+
+msgid "Other formats"
+msgstr "他のフォーマット"
+
+msgid "Formats"
+msgstr "フォーマット"
+
+msgid "Search %s"
+msgstr "%s を検索します"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "ユーザ名とパスワードを設定するには、最初の画面でサーバを押し続けてください。"
+
+msgid "Nothing here"
+msgstr "何もない"
+
+msgid "Filter"
+msgstr "フィルター"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "Wi-Fiはオフです。 上のバーでオンにしてください。"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Search the free libraries"
+msgstr "フリーライブラリを検索してください"
+
+msgid "Searching…"
+msgstr "検索中…"
+
+msgid "Nothing found"
+msgstr "見つかりませんでした"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Address"
+msgstr "住所"
+
+msgid "User name"
+msgstr "ユーザー名"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Try it"
+msgstr "やってみて"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "It works"
+msgstr "効果があるわ"
+
+msgid "No connection"
+msgstr "接続できません"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"リーダーとコンピュータは同じWi-Fiに接続されている必要があります。 ブラウザで開きますか？"
+
+msgid "Remove this server"
+msgstr "このサーバを削除します"
+
+msgid "New server"
+msgstr "新しいサーバです"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Which kind of server?"
+msgstr "どんなサーバー？"
+
+msgid "Folder for books"
+msgstr "本の収納に"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "漫画はマンガに行き、そのシリーズのフォルダに入る"
+
+msgid "Folder inside Books"
+msgstr "フォルダ内のBooks"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "The libraries on the first screen"
+msgstr "最初の画面にあるライブラリ"
+
+msgid "Catalogs"
+msgstr "カタログ"
+
+msgid "Loading"
+msgstr "読み込み中です"
+
+msgid "Your servers"
+msgstr "あなたのサーバーです"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "口径、コムガ、カビタを追加してください"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "またはOPDSを備えた他のカタログでもOKです"
+
+msgid "Free libraries"
+msgstr "無料のライブラリ"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "サーバはユーザ名とパスワードを要求する（あるいは拒否）"
+
+msgid "the server answered %d"
+msgstr "サーバは %d と返信しました"
+
+msgid "not a catalogue"
+msgstr "カタログではなく"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "これはカタログではありません"
+
+msgid "this catalogue has no search"
+msgstr "このカタログには検索機能はありません"

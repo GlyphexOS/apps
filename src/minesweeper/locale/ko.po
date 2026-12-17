@@ -1,0 +1,69 @@
+# minesweeper: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "초보"
+
+msgid "Intermediate"
+msgstr "중간"
+
+msgid "Expert"
+msgstr "전문가"
+
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgid "Cleared!"
+msgstr "클리어!"
+
+msgid "Boom!"
+msgstr "붐!"
+
+msgid "Time %s s%s"
+msgstr "시간 %s s%s"
+
+msgid " · a new best time"
+msgstr " · 새로운 최고 기록"
+
+msgid "You opened a mine."
+msgstr "광산을 개장했잖아요."
+
+msgid "Look"
+msgstr "보세요"
+
+msgid "New game"
+msgstr "새 게임"
+
+msgid "%s · %s mines left"
+msgstr "%s · 남은 지뢰는 %s입니다"
+
+msgid "  ·  best %s s"
+msgstr "  ·  best %s s"
+
+msgid "Flag: on"
+msgstr "플래그: 켜짐"
+
+msgid "Flag: off"
+msgstr "플래그: 꺼짐"
+
+msgid "Level"
+msgstr "단계"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s 지뢰%s"
+
+msgid " · best %s s"
+msgstr " · 최고의 %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s 지뢰 (탭하여 변경)"
+
+msgid "Columns, rows, mines"
+msgstr "열, 행, 지뢰"
+
+msgid "Play"
+msgstr "플레이"

@@ -1,0 +1,328 @@
+# calendar: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(adsız)"
+
+msgid "All day"
+msgstr "Tüm gün"
+
+msgid "the server answered %d"
+msgstr "sunucu %d cevabı verdi"
+
+msgid "not a calendar"
+msgstr "bir takvim değil"
+
+msgid "Does not repeat"
+msgstr "Tekrar etmez"
+
+msgid "Every day"
+msgstr "Her gün"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Her hafta içi her gün (Pazartesi'den Cuma'ya)"
+
+msgid "Every week"
+msgstr "Her hafta"
+
+msgid "Every two weeks"
+msgstr "Her iki haftada bir"
+
+msgid "Every month, on this date"
+msgstr "Her ay, bu tarihte"
+
+msgid "Every month, on this weekday"
+msgstr "Her ay, haftanın bu gününde"
+
+msgid "Every year"
+msgstr "Her yıl"
+
+msgid "until %s"
+msgstr "%s'ye kadar"
+
+msgid "Repeats"
+msgstr "Tekrar ediyorum"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "When it starts"
+msgstr "Başladığında"
+
+msgid "5 minutes before"
+msgstr "5 dakika önce"
+
+msgid "10 minutes before"
+msgstr "10 dakika önce"
+
+msgid "30 minutes before"
+msgstr "30 dakika önce"
+
+msgid "1 hour before"
+msgstr "1 saat önce"
+
+msgid "2 hours before"
+msgstr "2 saat önce"
+
+msgid "1 day before"
+msgstr "1 gün önce"
+
+msgid "2 days before"
+msgstr "2 gün önce"
+
+msgid "%d minutes before"
+msgstr "%d dakika önce"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Hour"
+msgstr "Bir saat"
+
+msgid "Minutes"
+msgstr "Dakikalar"
+
+msgid "What is it?"
+msgstr "Nedir bu?"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Starts"
+msgstr "Başlıyor"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Sonuç"
+
+msgid "Until and including"
+msgstr "Sonuna kadar ve dahil olmak üzere"
+
+msgid "Repeat"
+msgstr "Tekrar ediyorum"
+
+msgid "Repeat until"
+msgstr "Ta ki"
+
+msgid "for ever"
+msgstr "sonsuza dek"
+
+msgid "For ever"
+msgstr "Sonsuza dek"
+
+msgid "Choose a day…"
+msgstr "Bir gün seçin…"
+
+msgid "Reminder"
+msgstr "Hatırlatma"
+
+msgid "Place"
+msgstr "Yer"
+
+msgid "Note"
+msgstr "Not"
+
+msgid "New event"
+msgstr "Yeni olay"
+
+msgid "Change the event"
+msgstr "Olay değiştir"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Reminder: %s"
+msgstr "Hatırlatma: %s"
+
+msgid "From the calendar “%s”"
+msgstr "“%s” takviminden"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Only this day"
+msgstr "Sadece bu gün"
+
+msgid "This and all later ones"
+msgstr "Bu ve ondan sonraki bütün kitaplar"
+
+msgid "The whole series"
+msgstr "Tüm seri"
+
+msgid "Delete “%s”?"
+msgstr "“%s”'i silmek ister misiniz?"
+
+msgid "Change"
+msgstr "Değiştir"
+
+msgid "Copy to mine"
+msgstr "Benimki de okunmuş"
+
+msgid "Copied to your own events"
+msgstr "Kendi etkinliklerinize kopyalandı"
+
+msgid "Event"
+msgstr "Etkinlik"
+
+msgid "read %s"
+msgstr "%s okunur"
+
+msgid "finished %s"
+msgstr "%s tamamlandı"
+
+msgid "Nothing planned"
+msgstr "Planlanmış bir şey yok"
+
+msgid "and %d more"
+msgstr "ve %d daha fazla"
+
+msgid "What comes next"
+msgstr "Sırada ne var"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Önümüzdeki yıl için hiçbir şey planlanmadı. Bir şey eklemek için + tuşuna dokunun."
+
+msgid "today"
+msgstr "bugün"
+
+msgid "tomorrow"
+msgstr "yarın"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "%s gün içinde"
+msgstr[1] "%s gün içinde"
+
+msgid "Address of the calendar"
+msgstr "Takvim adresi"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Loading the calendar…"
+msgstr "Takvim yükleniyor…"
+
+msgid "Not added"
+msgstr "Eklenmedi"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+".ics ile biten adresi kullanın: Google Takvim'de bu takvim ayarlarının \"iCal biçiminde gizli adres\" kısmıdır; Nextcloud'da ise \"Abonelik bağlantısını kopyala\"."
+
+msgid "%s added"
+msgstr "%s eklendi"
+
+msgid "Jewish holidays"
+msgstr "Yahudi bayramları"
+
+msgid "Muslim holidays"
+msgstr "Müslüman bayramları"
+
+msgid "Christian holidays"
+msgstr "Hristiyan bayramları"
+
+msgid "Hindu holidays"
+msgstr "Hindu bayramları"
+
+msgid "Holidays"
+msgstr "Tatiller"
+
+msgid "Not loaded: %s"
+msgstr "Yüklenmemiş: %s"
+
+msgid "Loaded %s"
+msgstr "%s yüklendi"
+
+msgid "Rename…"
+msgstr "Adı Değiştir…"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Add a calendar by its address…"
+msgstr "Adresi ile bir takvim ekle…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, herhangi bir .ics adresi. Sadece burada gösterilmiştir, değiştirilmemiştir."
+
+msgid "Add holidays…"
+msgstr "Bayramları ekle…"
+
+msgid "Of a country or a religion"
+msgstr "Bir ülkenin, bir dinin, bir milletin ya da bir dinin"
+
+msgid "Load the calendars again"
+msgstr "Takvimleri yeniden yükleyin"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Uygulamayı açtığınızda ve bir gün geçtiğinde kendiliğinden yapılır"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Show how much I read"
+msgstr "Ne kadar çok okuduğumu göster"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Bir ay içinde küçük bir bar, kitaplar bir gün içinde bitti"
+
+msgid "Import an .ics file…"
+msgstr "Bir"
+
+msgid "Choose a calendar file"
+msgstr "Bir takvim dosyası seçin"
+
+msgid "Export my events"
+msgstr "Etkinliklerimi ihraç et"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Dosyalar/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Dosyalar/Calendar"
+
+msgid "Calendars"
+msgstr "Takvimler"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Göstermek veya gizlemek için dokun, yeniden adlandırmak veya silmek için tut"
+
+msgid "Week"
+msgstr "Hafta"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Month"
+msgstr "Ay"
+
+msgid "Calendar"
+msgstr "Takvim"
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "No events in that file."
+msgstr "Bu dosyada olaylar yok."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "%d etkinlik eklemek mi istiyorsunuz?"
+msgstr[1] "%d etkinlik ekler misiniz?"

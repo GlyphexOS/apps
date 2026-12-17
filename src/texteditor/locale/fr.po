@@ -1,0 +1,186 @@
+# texteditor: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Impossible d'enregistrer: %s"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "New text"
+msgstr "Nouveau texte"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · fichier binaire (vue uniquement)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Appuyez sur une ligne pour la modifier  ·  pour tourner les pages, faites glisser ou appuyez sur les côtés"
+
+msgid "End of the file"
+msgstr "Fin du fichier"
+
+msgid "Line %s"
+msgstr "Ligne %s"
+
+msgid "Edit from here"
+msgstr "Modifier à partir d'ici"
+
+msgid "Insert a line above"
+msgstr "Insérer une ligne au-dessus"
+
+msgid "Insert a line below"
+msgstr "Insérer une ligne ci-dessous"
+
+msgid "Duplicate line"
+msgstr "Dupliquer la ligne"
+
+msgid "Delete line"
+msgstr "Supprimer la ligne"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Il s'agit d'un fichier binaire : le modifier l'endommagerait"
+
+msgid "Lines %d–%d"
+msgstr "Lignes %d à %d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Le fichier est volumineux : modifiez-le partie par partie (appuyez sur une ligne)"
+
+msgid "Continued from the top"
+msgstr "Continuer par le haut"
+
+msgid "“%s” not found"
+msgstr "« %s » introuvable"
+
+msgid "Find"
+msgstr "Trouver"
+
+msgid "Save as"
+msgstr "Enregistrer sous"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Replace %s?"
+msgstr "Remplacer %s?"
+
+msgid "A file with that name exists there."
+msgstr "Un fichier de ce nom y existe."
+
+msgid "Replace"
+msgstr "Remplacer"
+
+msgid "Save changes to %s?"
+msgstr "Enregistrer les modifications dans %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Vos modifications seront perdues sinon."
+
+msgid "Don't save"
+msgstr "Ne pas économiser"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Save as…"
+msgstr "Enregistrer sous…"
+
+msgid "Edit the whole file"
+msgstr "Modifier l'ensemble du fichier"
+
+msgid "Go to line…"
+msgstr "Aller à la ligne…"
+
+msgid "Go to line (1–%s)"
+msgstr "Aller à la ligne (1–%s)"
+
+msgid "Go"
+msgstr "Aller"
+
+msgid "Find next"
+msgstr "Trouver le prochain"
+
+msgid "Don't wrap long lines"
+msgstr "Ne pas enrouler de longues lignes"
+
+msgid "Wrap long lines"
+msgstr "Enroulez les longues lignes"
+
+msgid "Proportional font"
+msgstr "Police proportionnelle"
+
+msgid "Monospace font"
+msgstr "Monospace font"
+
+msgid "Text size…"
+msgstr "Taille du texte…"
+
+msgid "Text size"
+msgstr "Taille du texte"
+
+msgid "Small"
+msgstr "Petit"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Grand"
+
+msgid "Extra large"
+msgstr "Extra large"
+
+msgid "Hide line numbers"
+msgstr "Masquer les numéros de ligne"
+
+msgid "Show line numbers"
+msgstr "Afficher les numéros de ligne"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Utilisez les fins de lignes Unix (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Utilisez les fins de ligne Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Format JSON"
+
+msgid "Reload from the card"
+msgstr "Rechargez à partir de la carte"
+
+msgid "Text Editor"
+msgstr "Éditeur de texte"
+
+msgid "Edit page"
+msgstr "Modifier la page"
+
+msgid "Cannot open %s: %s"
+msgstr "Impossible d'ouvrir %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Cela ressemble à un fichier binaire: affiché en lecture seule"
+
+msgid "Start an empty file"
+msgstr "Démarrez un fichier vide"
+
+msgid "Open a file…"
+msgstr "Ouvrir un fichier…"
+
+msgid "Choose with the file manager"
+msgstr "Choisissez avec le gestionnaire de fichiers"
+
+msgid "Open a text file"
+msgstr "Ouvrez un fichier texte"

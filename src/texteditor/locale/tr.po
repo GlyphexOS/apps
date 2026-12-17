@@ -1,0 +1,186 @@
+# texteditor: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Kaydedilemedi: %s"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "New text"
+msgstr "Yeni metin"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · ikili dosya (sadece görüntüleme)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Düzenlemek için bir satırı seçin  ·  sayfaları çevirmek için kenarları kaydırın veya dokunun"
+
+msgid "End of the file"
+msgstr "Dosya sonu"
+
+msgid "Line %s"
+msgstr "Satır %s"
+
+msgid "Edit from here"
+msgstr "Buradan düzenle"
+
+msgid "Insert a line above"
+msgstr "Yukarıya bir satır ekler"
+
+msgid "Insert a line below"
+msgstr "Aşağıya bir satır ekle"
+
+msgid "Duplicate line"
+msgstr "Satır kopyalandı"
+
+msgid "Delete line"
+msgstr "Satır sil"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Bu bir ikili dosyadır: düzenlemesi onu bozacaktır"
+
+msgid "Lines %d–%d"
+msgstr "%d-%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr ""
+
+msgid "Continued from the top"
+msgstr "Tepeden devam ettik"
+
+msgid "“%s” not found"
+msgstr "“%s” bulunamamıştır"
+
+msgid "Find"
+msgstr "Bul"
+
+msgid "Save as"
+msgstr "Adı olarak kaydet"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Replace %s?"
+msgstr "%s'yi değiştirmek ister misiniz?"
+
+msgid "A file with that name exists there."
+msgstr "Aynı isimde bir dosya orada mevcuttur."
+
+msgid "Replace"
+msgstr "Yer değiştir"
+
+msgid "Save changes to %s?"
+msgstr "Değişiklikleri %s'ye kaydedecek misiniz?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Değişiklikleriniz kaybolur."
+
+msgid "Don't save"
+msgstr "Tasarruf etme"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Save as…"
+msgstr "Fırsatı Kaçırma…"
+
+msgid "Edit the whole file"
+msgstr "Tüm dosyayı düzenleyebilirsiniz"
+
+msgid "Go to line…"
+msgstr "Satıra git…"
+
+msgid "Go to line (1–%s)"
+msgstr "(1–%s) satırına git"
+
+msgid "Go"
+msgstr "Git"
+
+msgid "Find next"
+msgstr "Bir sonrakini bul"
+
+msgid "Don't wrap long lines"
+msgstr "Uzun hatları sarkma"
+
+msgid "Wrap long lines"
+msgstr "Uzun çizgileri sarma"
+
+msgid "Proportional font"
+msgstr "Oraniyel yazı tipi"
+
+msgid "Monospace font"
+msgstr "Monospace yazı tipi"
+
+msgid "Text size…"
+msgstr "Metin büyüklüğü…"
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Extra large"
+msgstr "Çok büyük"
+
+msgid "Hide line numbers"
+msgstr "Satır numaralarını gizle"
+
+msgid "Show line numbers"
+msgstr "Satır numaralarını göster"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Unix satır sonlarını (LF) kullanın"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Windows satır sonlarını (CRLF) kullanın"
+
+msgid "Format JSON"
+msgstr "JSON biçimi"
+
+msgid "Reload from the card"
+msgstr "Karttan yükle"
+
+msgid "Text Editor"
+msgstr "Metin Düzenleyici"
+
+msgid "Edit page"
+msgstr "Sayfayı düzenleyebilirsiniz"
+
+msgid "Cannot open %s: %s"
+msgstr "%s açılamadı: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Bu bir ikili dosya gibi görünüyor: sadece okunuşu gösterilmiştir"
+
+msgid "Start an empty file"
+msgstr "Boş bir dosya başlat"
+
+msgid "Open a file…"
+msgstr "Bir dosya açın…"
+
+msgid "Choose with the file manager"
+msgstr "Dosya yöneticisiyle seçin"
+
+msgid "Open a text file"
+msgstr "Bir metin dosyası açın"

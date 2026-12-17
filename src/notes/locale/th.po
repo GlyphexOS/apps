@@ -1,0 +1,150 @@
+# notes: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "ข้อความไร้ชื่อ ไม่มีหัวเรื่อง"
+
+msgid "Could not save: %s"
+msgstr "ไม่สามารถบันทึกได้: %s"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "Today %s"
+msgstr "วันนี้ %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "หน้า %d จาก %d  ·  "
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Delete “%s”?"
+msgstr "ลบ “%s”?"
+
+msgid "The note is deleted from the SD card."
+msgstr "ข้อความจะถูกลบออกจากแคชเอสดี และจะไม่สามารถเข้าถึงได้อีกต่อไป"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Note deleted"
+msgstr "ข้อความถูกลบออกแล้ว ขอบคุณ"
+
+msgid "New note"
+msgstr "ใบแจ้งความใหม่"
+
+msgid "The first line is the title…"
+msgstr "บรรทัดแรกคือหัวข้อ…"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "The book is no longer in the library"
+msgstr "หนังสือเล่มนี้หายไปจากหอสมุดแล้ว"
+
+msgid "Cannot open the book"
+msgstr "เปิดหนังสือไม่ได้ สามารถเปิดได้"
+
+msgid "Bookmark: %s"
+msgstr "เครื่องหมาย: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "บทโปรด: %s"
+
+msgid "%s note%s"
+msgstr "%s ข้อความ%s"
+
+msgid "Open book"
+msgstr "เปิดหนังสือ หนังสือเปิด"
+
+msgid "Edit note"
+msgstr "แก้ไขโน้ต แก้ไขข้อความ"
+
+msgid "Add note"
+msgstr "เพิ่มโน้ต"
+
+msgid "Note"
+msgstr "บันทึก"
+
+msgid "Delete this %s?"
+msgstr "ลบ %s นี้หรือไม่?"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Book"
+msgstr "หนังสือ"
+
+msgid "note"
+msgstr "ข้อควรจำ"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Highlights"
+msgstr "ไฮไลต์"
+
+msgid "Notes"
+msgstr "บันทึกย่อ"
+
+msgid "Bookmarks"
+msgstr "ที่คั่นหนังสือ"
+
+msgid "Favourites"
+msgstr "รายการโปรด"
+
+msgid "Nothing here."
+msgstr "ไม่มีอะไรเลย ที่นี่"
+
+msgid "Add a note about this book"
+msgstr "เพิ่มข้อความเกี่ยวกับหนังสือเล่มนี้"
+
+msgid "Note on %s"
+msgstr "ข้อความเกี่ยวกับ %s"
+
+msgid "the book"
+msgstr "หนังสือ"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "ยังไม่มีบันทึกในหนังสือ ยังไม่มี บันทึกในหนังสือ ขณะอ่าน, กดและจับคำเพื่อเน้นมันหรือเพิ่มโน้ต; กดมุมขวาบนของหน้าเพื่อทำคั่นหน้ามัน"
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "ยังไม่ได้เลือกโปรดๆ เลยค่ะ เลือกข้อความในหนังสือและแตะดาว หรือกดบทหนึ่งไว้ในตารางเนื้อหา เลือกข้อความในหนังสือ และแตะดาว หรือกดบทหนึ่งไว้ในตารางเนื้อหา"
+
+msgid "My notes"
+msgstr "สมุดบันทึกของฉัน"
+
+msgid "Book notes"
+msgstr ""
+
+msgid "(empty)"
+msgstr "(ว่าง)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s จุดเด่น"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s นิตยสาร"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s คั่นหน้า"
+
+msgid "%s favourite%s"
+msgstr "%s โปรด%s"
+
+msgid "Rename"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Rename note"
+msgstr "เปลี่ยนชื่อโน้ต"

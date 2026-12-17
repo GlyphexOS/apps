@@ -1,0 +1,69 @@
+# minesweeper: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Začátečník"
+
+msgid "Intermediate"
+msgstr "Středně pokročilý"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Custom"
+msgstr "Vlastní"
+
+msgid "Cleared!"
+msgstr "Vyčištěno!"
+
+msgid "Boom!"
+msgstr "Bum!"
+
+msgid "Time %s s%s"
+msgstr "Čas %s s%s"
+
+msgid " · a new best time"
+msgstr " · nový nejlepší čas"
+
+msgid "You opened a mine."
+msgstr "Otevřel jsi důl."
+
+msgid "Look"
+msgstr "Podívejte"
+
+msgid "New game"
+msgstr "Nová hra"
+
+msgid "%s · %s mines left"
+msgstr "%s · Zbývá %s min"
+
+msgid "  ·  best %s s"
+msgstr "  ·  nejlepší %s s"
+
+msgid "Flag: on"
+msgstr "Vlajka: zapnuto"
+
+msgid "Flag: off"
+msgstr "Vlajka: vypnuto"
+
+msgid "Level"
+msgstr "Úroveň"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s min%s"
+
+msgid " · best %s s"
+msgstr " · nejlepší %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s min (klepnutím změníte)"
+
+msgid "Columns, rows, mines"
+msgstr "Sloupce, řádky, doly"
+
+msgid "Play"
+msgstr "Hrát"

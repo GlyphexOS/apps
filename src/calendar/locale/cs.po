@@ -1,0 +1,330 @@
+# calendar: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(bez názvu)"
+
+msgid "All day"
+msgstr "Celý den"
+
+msgid "the server answered %d"
+msgstr "server odpověděl %d"
+
+msgid "not a calendar"
+msgstr "není kalendář"
+
+msgid "Does not repeat"
+msgstr "Neopakuje se"
+
+msgid "Every day"
+msgstr "Každý den"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Každý den v týdnu (pondělí až pátek)"
+
+msgid "Every week"
+msgstr "Každý týden"
+
+msgid "Every two weeks"
+msgstr "Každé dva týdny"
+
+msgid "Every month, on this date"
+msgstr "Každý měsíc, v tento den"
+
+msgid "Every month, on this weekday"
+msgstr "Každý měsíc, tento den v týdnu"
+
+msgid "Every year"
+msgstr "Každý rok"
+
+msgid "until %s"
+msgstr "až do %s"
+
+msgid "Repeats"
+msgstr "Opakování"
+
+msgid "None"
+msgstr "Žádné"
+
+msgid "When it starts"
+msgstr "Když to začne"
+
+msgid "5 minutes before"
+msgstr "5 minut před"
+
+msgid "10 minutes before"
+msgstr "10 minut před"
+
+msgid "30 minutes before"
+msgstr "30 minut před"
+
+msgid "1 hour before"
+msgstr "1 hodinu předem"
+
+msgid "2 hours before"
+msgstr "2 hodiny předem"
+
+msgid "1 day before"
+msgstr "1 den předem"
+
+msgid "2 days before"
+msgstr "2 dny předem"
+
+msgid "%d minutes before"
+msgstr "%d minut před"
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "Hour"
+msgstr "Hodina"
+
+msgid "Minutes"
+msgstr "Minuty"
+
+msgid "What is it?"
+msgstr "Co je to?"
+
+msgid "Title"
+msgstr "Název"
+
+msgid "Starts"
+msgstr "Začíná"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Končí"
+
+msgid "Until and including"
+msgstr "Do a včetně"
+
+msgid "Repeat"
+msgstr "Opakujte"
+
+msgid "Repeat until"
+msgstr "Opakujte dokud"
+
+msgid "for ever"
+msgstr "navždy"
+
+msgid "For ever"
+msgstr "Navždy"
+
+msgid "Choose a day…"
+msgstr "Vyberte si den…"
+
+msgid "Reminder"
+msgstr "Připomínka"
+
+msgid "Place"
+msgstr "Místo"
+
+msgid "Note"
+msgstr "Poznámka"
+
+msgid "New event"
+msgstr "Nová událost"
+
+msgid "Change the event"
+msgstr "Změňte událost"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Reminder: %s"
+msgstr "Připomenutí: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Z kalendáře „%s“”"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Only this day"
+msgstr "Jen dnes"
+
+msgid "This and all later ones"
+msgstr "Tato a všechny další"
+
+msgid "The whole series"
+msgstr "Celá série"
+
+msgid "Delete “%s”?"
+msgstr "Smazat „%s“?"
+
+msgid "Change"
+msgstr "Změnit"
+
+msgid "Copy to mine"
+msgstr "- Kopírováno na mé"
+
+msgid "Copied to your own events"
+msgstr "Zkopírováno do vašich vlastních událostí"
+
+msgid "Event"
+msgstr "Událost"
+
+msgid "read %s"
+msgstr "číst %s"
+
+msgid "finished %s"
+msgstr "dokončeno %s"
+
+msgid "Nothing planned"
+msgstr "Nic v plánu"
+
+msgid "and %d more"
+msgstr "a %d další"
+
+msgid "What comes next"
+msgstr "Co bude dál"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Do příštího roku nic neplánujeme. Klepnutím na + něco přidáte."
+
+msgid "today"
+msgstr "dnes"
+
+msgid "tomorrow"
+msgstr "zítra"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "za %s den"
+msgstr[1] "za %s dny"
+msgstr[2] "za %s dnů"
+
+msgid "Address of the calendar"
+msgstr "Adresa kalendáře"
+
+msgid "Add"
+msgstr "Přidat"
+
+msgid "Loading the calendar…"
+msgstr "Načítám kalendář…"
+
+msgid "Not added"
+msgstr "Nebylo přidáno"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Použijte adresu, která končí na .ics: v Kalendáři Google je to „Tajná adresa ve formátu iCal“ v nastavení kalendáře; v Nextcloudu „Kopírovat odkaz na přihlášení“."
+
+msgid "%s added"
+msgstr "Přidáno %s"
+
+msgid "Jewish holidays"
+msgstr "Židovské svátky"
+
+msgid "Muslim holidays"
+msgstr "Muslimské svátky"
+
+msgid "Christian holidays"
+msgstr "Křesťanské svátky"
+
+msgid "Hindu holidays"
+msgstr "Hinduistické svátky"
+
+msgid "Holidays"
+msgstr "Dovolená"
+
+msgid "Not loaded: %s"
+msgstr "Nenaloženo: %s"
+
+msgid "Loaded %s"
+msgstr "Načteno %s"
+
+msgid "Rename…"
+msgstr "Přejmenovat…"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Add a calendar by its address…"
+msgstr "Přidat kalendář podle jeho adresy…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, libovolná adresa .ics. Pouze zde zobrazeno, nikoli změněno."
+
+msgid "Add holidays…"
+msgstr "Přidat svátky…"
+
+msgid "Of a country or a religion"
+msgstr "Země nebo náboženství, země či náboženství"
+
+msgid "Load the calendars again"
+msgstr "Načtěte kalendáře znovu"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "To se děje samo od sebe, když otevřete aplikaci a uplyne den"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Show how much I read"
+msgstr "Ukažte"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Malý bar v měsíci a knihy dokončené za jeden den"
+
+msgid "Import an .ics file…"
+msgstr "Importovat soubor"
+
+msgid "Choose a calendar file"
+msgstr "Vyberte soubor kalendáře"
+
+msgid "Export my events"
+msgstr "Exportovat mé události"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Jako Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Uloženo jako Documents/Calendar"
+
+msgid "Calendars"
+msgstr "Kalendáře"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Klepnutím zobrazíte nebo skryjete, podržením přejmenujete nebo odstraníte"
+
+msgid "Week"
+msgstr "Týden"
+
+msgid "List"
+msgstr "Seznam"
+
+msgid "Month"
+msgstr "Měsíc"
+
+msgid "Calendar"
+msgstr "Kalendář"
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "No events in that file."
+msgstr "V tomto souboru nejsou žádné události."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Přidat %d akci?"
+msgstr[1] "Přidat %d akce?"
+msgstr[2] "Přidat %d událostí?"

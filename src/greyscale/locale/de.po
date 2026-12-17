@@ -9,7 +9,7 @@ msgid "%d of %d"
 msgstr "%d von %d"
 
 msgid "One moment"
-msgstr "Einen Moment, bitte"
+msgstr "Einen Moment"
 
 msgid "Page or file %d of %d"
 msgstr "Seite oder Datei %d von %d"
@@ -21,19 +21,19 @@ msgid "Making it grey"
 msgstr "Grau machen"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Ein langer Comic dauert einige Minuten, ein kleiner Comic etwa 10 Minuten. Sie können jederzeit aufhören: Was fertig ist, bleibt und die Datei, an der gearbeitet wird, behält ihre Farben."
+msgstr "Ein langer Comic dauert ein paar Minuten. Sie können jederzeit aufhören: Was fertig ist, bleibt und die Datei, an der gearbeitet wird, behält ihre Farben."
 
 msgid "Stop"
 msgstr "Stopp"
 
 msgid "not enough free space on the card"
-msgstr "Es ist nicht genug freier Speicherplatz auf der Karte vorhanden"
+msgstr "Nicht genug freier Speicherplatz auf der Karte"
 
 msgid "%s (grey)"
-msgstr "%s (grau"
+msgstr "%s (grau)"
 
 msgid "%s grey now (%s)."
-msgstr "%s ist jetzt grau (%s."
+msgstr "%s ist jetzt grau (%s)."
 
 msgid "file is"
 msgstr "Datei ist"
@@ -42,7 +42,7 @@ msgid "files are"
 msgstr "Dateien sind"
 
 msgid "%s became %s: %s %% less."
-msgstr ""
+msgstr "%s wurde zu %s: %s %% weniger."
 
 msgid "%s grey already."
 msgstr "%s ist bereits grau."
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "Dateien waren"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s bleiben so, wie sie sind (ein Format, das nicht geschrieben werden kann oder beschädigt ist."
+msgstr "%s bleiben so, wie sie sind (ein Format, das nicht geschrieben werden kann oder beschädigt ist)."
 
 msgid "picture was"
 msgstr "Bild war"
@@ -69,7 +69,7 @@ msgid "… and %s more"
 msgstr "… und %s mehr"
 
 msgid "Nothing was changed."
-msgstr "Nichts hat sich geändert, nichts ist verändert worden."
+msgstr "Es hat sich nichts geändert."
 
 msgid "Show"
 msgstr "Anzeigen"
@@ -84,7 +84,7 @@ msgid "Done"
 msgstr "Fertig"
 
 msgid "Nothing to do"
-msgstr "Nichts zu tun,"
+msgstr "Nichts zu tun"
 
 msgid "%s selected"
 msgstr "%s ausgewählt"
@@ -108,7 +108,7 @@ msgid "All"
 msgstr "Alle"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Noch keine Bilder. Laden Sie einige mit dem Browser oder der Downloads-App herunter, oder kopieren Sie sie über USB, FTP oder KDE Connect."
+msgstr "Noch keine Bilder. Laden Sie einige mit dem Browser oder der Downloads-App herunter."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "Nur die Bilder ändern sich, Texte, Notizen und Ihr Platz im Buch bleiben.\n"
 "\n"
-"Ersetzen: Die graue Version nimmt den Platz des Buches ein. Behalten Sie beides: Es wird als „… (grau)“ daneben hinzugefügt."
+"Ersetzen: Die graue Version nimmt den Platz des Buches ein. Behalten Sie beides: Es wird als „… (grau)“ daneben hinzugefügt”."
 
 msgid ""
 "%s\n"
@@ -150,7 +150,7 @@ msgid "Replace"
 msgstr "Ersetzen"
 
 msgid "Search: “%s”"
-msgstr "Suche: „%s"
+msgstr "Suche: „%s“”"
 
 msgid "Search…"
 msgstr "Suche…"
@@ -213,7 +213,7 @@ msgid "From Downloads, Pictures and your other folders"
 msgstr "Aus den Ordnern Downloads, Bilder und Ihren anderen Ordnern"
 
 msgid "The pictures inside EPUB, CBZ and CBR files"
-msgstr "Die Bilder in EPUB-, CBZ- und CBR-Dateien sind die Bilder der einzelnen Seiten"
+msgstr "Die Bilder in den EPUB-, CBZ- und CBR-Dateien"
 
 msgid "Keep the original pictures"
 msgstr "Behalten Sie die Originalbilder bei"
@@ -249,7 +249,7 @@ msgid "Grey already"
 msgstr "Grau schon"
 
 msgid "%s has no colour in it. Nothing to do."
-msgstr "%s hat keine Farbe. Nichts zu tun,."
+msgstr "%s hat keine Farbe. Nichts zu tun."
 
 msgid "Make this picture grey?"
 msgstr "Dieses Bild grau machen?"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Graustufen"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Dieser Bildschirm zeigt Graustufen. Ohne Farbe sind Dateien kleiner und öffnen sich schneller, ohne Farbe sind sie kleiner und öffnen sich schneller."
+msgstr "Dieser Bildschirm zeigt Graustufen. Ohne Farbe sind Dateien kleiner und öffnen sich schneller."

@@ -1,0 +1,168 @@
+# kdeconnect: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Vill para ihop med den här läsaren"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Väntar: acceptera begäran på datorn"
+
+msgid "Paired · connected%s"
+msgstr "Parad · ansluten%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Parkopplad · inte nåbar just nu (samma Wi-Fi? KDE Connect körs?"
+
+msgid "Found in your network · not paired"
+msgstr "Hittades i ditt nätverk · ej ihopparad"
+
+msgid "Connecting…"
+msgstr "Ansluter…"
+
+msgid "Seen in your network"
+msgstr "Sett i ditt nätverk"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Inte igång: %s"
+
+msgid "unknown error"
+msgstr "okänt fel"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi är avstängt eller inte anslutet: datorer kan bara hitta läsaren via Wi-Fi."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Synlig som ”%s” i KDE Connect%s"
+
+msgid "Rename"
+msgstr "Byt namn"
+
+msgid "Search again"
+msgstr "Gör en ny sökning"
+
+msgid "Clipboard…"
+msgstr "Urklipp…"
+
+msgid "Devices"
+msgstr "Enheter"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Ingen dator hittades ännu.\n"
+"\n"
+"Installera KDE Connect på din dator (Linux: kdeconnect-paketet; Windows och macOS: kdeconnect.kde.org; GNOME: GSConnect-tillägget) och förvara den i samma Wi-Fi som läsaren. Läsaren visas då i sin lista över enheter som ”%s”: para ihop den därifrån eller härifrån."
+
+msgid "Accept"
+msgstr "Jag accepterar"
+
+msgid "Decline"
+msgstr "Avslag"
+
+msgid "Send file"
+msgstr "Skicka fil"
+
+msgid "More"
+msgstr "Mer"
+
+msgid "Pair"
+msgstr "Par"
+
+msgid "Files"
+msgstr "Filer"
+
+msgid "from %s"
+msgstr "från %s"
+
+msgid "to %s"
+msgstr "till %s"
+
+msgid "failed: %s"
+msgstr "misslyckades: %s"
+
+msgid "Pair with %s?"
+msgstr "Para ihop med %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Datorn kan sedan skicka filer och sitt urklipp till den här läsaren, och får det du kopierar hit. Acceptera bara om du har begärt det på den datorn."
+
+msgid "Paired with %s"
+msgstr "Parad med %s"
+
+msgid "Send to %s"
+msgstr "Skicka till %s"
+
+msgid "No file manager"
+msgstr "Ingen filhanterare"
+
+msgid "Send the clipboard"
+msgstr "Skicka urklippet"
+
+msgid "What you copied last on the reader"
+msgstr "Det du kopierade senast på läsaren"
+
+msgid "Sent"
+msgstr "Avsl"
+
+msgid "Ping"
+msgstr "Ping"
+
+msgid "A notification on the computer"
+msgstr "En avisering på datorn"
+
+msgid "Pinged"
+msgstr "Spänning"
+
+msgid "Unpair"
+msgstr "Ta bort paret"
+
+msgid "Forget this computer"
+msgstr "Glöm den här datorn"
+
+msgid "Unpair %s?"
+msgstr "Ta bort %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Den kan inte längre skicka något förrän du kopplar ihop den igen."
+
+msgid "Name of this reader"
+msgstr "Namnet på denna läsare"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Hur läsaren visas i KDE Connect på dina datorer."
+
+msgid "Looking for computers…"
+msgstr "Letar efter datorer…"
+
+msgid "Clipboard"
+msgstr "Urklipp"
+
+msgid "Copied"
+msgstr "Kopierat"
+
+msgid "Paired"
+msgstr "Parade"
+
+msgid "Accept the request on the computer"
+msgstr "Acceptera begäran på datorn"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "Ihopkopplingsbegäran har gått ut: para ihop igen från datorn"
+
+msgid "Sending…"
+msgstr "Skickar…"
+
+msgid "Sending %s files…"
+msgstr "Skickar %s-filer…"

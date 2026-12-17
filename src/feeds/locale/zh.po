@@ -1,0 +1,286 @@
+# feeds: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "World news"
+msgstr "世界新闻"
+
+msgid "Technology"
+msgstr "技术"
+
+msgid "Science"
+msgstr "科学"
+
+msgid "Books and culture"
+msgstr "书籍与文化"
+
+msgid "E-readers and manga"
+msgstr "电子阅读器和漫画"
+
+msgid "Comics"
+msgstr "漫画"
+
+msgid "Essays and long reads"
+msgstr "散文和长篇小说"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d篇新文章"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi已关闭。 打开顶部栏中的它来获得新闻。"
+
+msgid "Looking for news…"
+msgstr "寻找新闻…"
+
+msgid "Nothing new"
+msgstr "没什么新鲜的"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d个源没有回复"
+
+msgid "Open in the Browser"
+msgstr "在浏览器中打开"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "从App Store安装浏览器以打开网页。 地址已复制。"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "此提要仅发送标题。 点击页面中央,然后点击全文。"
+
+msgid "Loading the whole article…"
+msgstr "加载整篇文章…"
+
+msgid "Not loaded: %s"
+msgstr "未装载: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "页面没有找到。 浏览器可以显示它。"
+
+msgid "The last article"
+msgstr "最后一篇文章"
+
+msgid "The first article"
+msgstr "第一篇文章"
+
+msgid "Copy the address"
+msgstr "复制地址"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Starred"
+msgstr "明星"
+
+msgid "Star"
+msgstr "星"
+
+msgid "Kept under Starred"
+msgstr "保存在星级"
+
+msgid "No longer starred"
+msgstr "不再主演"
+
+msgid "Full text"
+msgstr "全文"
+
+msgid "Browser"
+msgstr "浏览器"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Next"
+msgstr "下一步"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Unread"
+msgstr "未读"
+
+msgid "Mark everything here as read?"
+msgstr "将这里的所有内容标记为已读？"
+
+msgid "Mark as read"
+msgstr "标记为已读"
+
+msgid "Nothing unread."
+msgstr "没有未读内容。"
+
+msgid "Nothing here yet."
+msgstr "这里还没有任何内容。"
+
+msgid "Add a feed"
+msgstr "添加一个源"
+
+msgid "The address of a feed or a website"
+msgstr "一个源或网站的地址"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Looking for feeds…"
+msgstr "寻找源…"
+
+msgid "No feed was found there."
+msgstr "没有找到该页面。"
+
+msgid "%s added"
+msgstr "%s 已添加"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "已添加,但尚未加载: %s"
+
+msgid "Which one?"
+msgstr "哪一个？"
+
+msgid "Tap to switch on or off"
+msgstr "点击以打开或关闭"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d个饲料"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "另一个饲料…"
+
+msgid "By the address of the feed or the website"
+msgstr "通过提要或网站的地址"
+
+msgid "Import an OPML file…"
+msgstr "导入OPML文件…"
+
+msgid "The list of feeds from another reader"
+msgstr "来自另一个读者的源列表"
+
+msgid "Choose an OPML file"
+msgstr "选择一个OPML文件"
+
+msgid "Add feeds"
+msgstr "添加源"
+
+msgid "Don't notify about new articles"
+msgstr "不通知新文章"
+
+msgid "Notify about new articles"
+msgstr "通知新文章"
+
+msgid "Looking for news in the background is now on."
+msgstr "现在在后台查找新闻已打开。"
+
+msgid "Show what the feed sends"
+msgstr "显示源发送的内容"
+
+msgid "Always load the whole article"
+msgstr "总是加载整篇文章"
+
+msgid "Folder…"
+msgstr "文件夹…"
+
+msgid "Folder"
+msgstr "文件夹"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Rename…"
+msgstr "重命名…"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Remove %s?"
+msgstr "删除 %s？"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "删除了它的文章，也删除了那些有星号的。"
+
+msgid "Look for news in the background"
+msgstr "在后台查看新闻"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "当读卡器处于醒状态并连接到Wi-Fi时。 使用小电池。"
+
+msgid "How often"
+msgstr "频率"
+
+msgid "every %s"
+msgstr "每 %s 个"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "对于您选择的源:在第一个屏幕上按住一个源"
+
+msgid "Pictures"
+msgstr "图片"
+
+msgid "Export the list of feeds"
+msgstr "导出源列表"
+
+msgid "As an OPML file in Documents"
+msgstr "作为文档中的OPML文件"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "保存为 Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "删除加载的图片"
+
+msgid "Deleted"
+msgstr "已删除"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Feeds"
+msgstr "饲料"
+
+msgid "Choose feeds"
+msgstr "选择源"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "新闻、科学、书籍、漫画，以多种语言；或任何网站"
+
+msgid "All articles"
+msgstr "所有文章"
+
+msgid "Checked %s"
+msgstr "已检查 %s"
+
+msgid "Not loaded yet"
+msgstr "尚未加载"
+
+msgid "Last look: %s"
+msgstr "最后一瞥: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "添加了%d个源"
+
+msgid "not a feed"
+msgstr "不是饲料"
+
+msgid "the server answered %d"
+msgstr "服务器回复了 %d"
+
+msgid "the feed could not be read"
+msgstr "无法找到请求的页面 \" / feed/feed"

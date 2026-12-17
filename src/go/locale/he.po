@@ -1,0 +1,171 @@
+# go: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "מתחיל"
+
+msgid "Easy"
+msgstr "קל"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Hard"
+msgstr "קשה"
+
+msgid "Expert"
+msgstr "מומחה"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "תיקו"
+
+msgid "Black wins"
+msgstr "שחור מנצח"
+
+msgid "White wins"
+msgstr "הלבן מנצח"
+
+msgid "You win"
+msgstr "ניצחת"
+
+msgid "The computer wins"
+msgstr "המחשב מנצח"
+
+msgid "By %d points."
+msgstr "ב %d נקודות."
+
+msgid "By %s points."
+msgstr "על ידי %s נקודות."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "ציון שטח: אבנים חיות והמקומות שהן מקיפות. הריבועים הקטנים על הלוח מראים מי מקבל מה; אבני עם ריבוע של הצבע השני נחשבות למוות."
+
+msgid "The computer passes"
+msgstr "המחשב עובר"
+
+msgid "The computer gives up."
+msgstr "המחשב נכנע."
+
+msgid "Go"
+msgstr "מעבר"
+
+msgid "New game"
+msgstr "משחק חדש"
+
+msgid "Thinking…"
+msgstr "חושב…"
+
+msgid "The game is over"
+msgstr "המשחק נגמר"
+
+msgid "Tap again to play there"
+msgstr "לחץ שוב כדי לנגן שם"
+
+msgid "Black to play"
+msgstr "שחור לשחק"
+
+msgid "White to play"
+msgstr "הלבן לשחק"
+
+msgid "Your turn"
+msgstr "תורך"
+
+msgid "took %d"
+msgstr "לקח %d"
+
+msgid "komi %s"
+msgstr "ראה %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "קו: תנגני במקום אחר קודם"
+
+msgid "That stone would have no liberties"
+msgstr "לאבן הזאת לא היו חופשים, לא היה לה שום חירות"
+
+msgid "None"
+msgstr "ללא"
+
+msgid "%d stones for Black"
+msgstr "%d אבני משחק לשחור"
+
+msgid "Board"
+msgstr "לוח"
+
+msgid "A quarter of an hour"
+msgstr "רבע שעה"
+
+msgid "Play against"
+msgstr "משחקים נגד"
+
+msgid "The computer"
+msgstr "המחשב"
+
+msgid "A friend, on this reader"
+msgstr "חבר, על הקריאה הזו"
+
+msgid "Strength"
+msgstr "כוח"
+
+msgid "You are"
+msgstr "אתה כן"
+
+msgid "Black (begins)"
+msgstr "שחור (מתחיל)"
+
+msgid "White"
+msgstr "לבן"
+
+msgid "Handicap"
+msgstr "הנדבק"
+
+msgid "Komi"
+msgstr "קומי"
+
+msgid "Points White gets for playing second"
+msgstr "נקודות הלבן מקבל על משחק שני"
+
+msgid "Pass"
+msgstr "עברתי"
+
+msgid "Pass?"
+msgstr "כרטיס?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "כאשר שניהם עוברים אחד אחרי השני, המשחק מסתיים ונספר."
+
+msgid "Undo"
+msgstr "ביטול פעולה"
+
+msgid "Hint"
+msgstr "רמז"
+
+msgid "Nothing left to gain: pass."
+msgstr "לא נותר שום דבר להרוויח: עובר."
+
+msgid "Count"
+msgstr "רוזן"
+
+msgid "Even"
+msgstr "שוויון"
+
+msgid "Black leads by %s"
+msgstr "השחור מוביל ב-%s"
+
+msgid "White leads by %s"
+msgstr "הלבן מובילה ב-%s"
+
+msgid "Rules"
+msgstr "חוקים"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "השחקנים מתחלפים בכך שהם שמים אבן על נקודה. אבני חיבור ללא נקודה ריקה לידהן נלקחות. מצב לא יכול להיות חוזר על עצמו (קו). ניתן להעביר כשאין עוד מה להשיג; לאחר שני העברים מי שיש לו יותר מלוח מנצח, הלבן מקבל את הקומי מעל."
+
+msgid "OK"
+msgstr "בסדר"

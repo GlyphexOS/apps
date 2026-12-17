@@ -1,0 +1,720 @@
+# matrix: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Не удается связаться с сервером Matrix на “%s”. Проверьте адрес и Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Этот сервер поддерживает только единый вход. Войдите в систему на другом устройстве, создайте там токен для входа (или используйте «Вход с помощью токена») и введите его здесь."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS на Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Не удалось войти в систему: %s"
+
+msgid "Cannot reach that server."
+msgstr "Не удается подключиться к этому серверу."
+
+msgid "The server signed this device out."
+msgstr "Сервер отписал это устройство."
+
+msgid "Invitation"
+msgstr "Приглашение"
+
+msgid "Empty room"
+msgstr "Пустая комната"
+
+msgid " and %s others"
+msgstr " и %s других"
+
+msgid "Message deleted"
+msgstr "Сообщение удалено"
+
+msgid "Waiting for the key to this message…"
+msgstr "Ожидание ключа к этому сообщению…"
+
+msgid "%s is now %s"
+msgstr "%s теперь является %s"
+
+msgid "%s changed their picture"
+msgstr "%s изменил"
+
+msgid " joined"
+msgstr " присоединился"
+
+msgid " left"
+msgstr " левый"
+
+msgid " was invited"
+msgstr " был приглашен"
+
+msgid " was banned"
+msgstr " был запрещен"
+
+msgid " asked to join"
+msgstr " попросил присоединиться"
+
+msgid "%s named the room “%s”"
+msgstr "%s назвал комнату «%s»"
+
+msgid "%s changed the topic"
+msgstr "%s изменил тему"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Сообщения здесь зашифрованы по всему каналу"
+
+msgid "%s created the room"
+msgstr "%s создал комнату"
+
+msgid "%s changed the room picture"
+msgstr "%s изменил"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Отправлено до того, как это устройство получило ключ: запрос других устройств и резервного копирования ключа…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Не удалось расшифровать (%s)"
+
+msgid "You"
+msgstr "Вы"
+
+msgid "sent a picture"
+msgstr "прислал фото"
+
+msgid "sent %s"
+msgstr "отправлено %s"
+
+msgid "a file"
+msgstr "файл"
+
+msgid "New message"
+msgstr "Новое сообщение"
+
+msgid "Sent a picture"
+msgstr "Отправил фотографию"
+
+msgid "Sent a file"
+msgstr "Отправлен файл"
+
+msgid "Encrypted message"
+msgstr "Зашифрованное сообщение"
+
+msgid "%s new messages · %s"
+msgstr "%s новых сообщений · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s пригласил вас в %s"
+
+msgid "no answer for 150 s"
+msgstr "ответа на 150 с"
+
+msgid "The file is gone."
+msgstr "Файл исчез."
+
+msgid "The file is larger than 50 MB."
+msgstr "Размер файла превышает 50 МБ."
+
+msgid "Cannot read the file."
+msgstr "Не удается прочитать файл."
+
+msgid "upload failed: %s"
+msgstr "загрузка не удалась: %s"
+
+msgid "Cannot read the picture"
+msgstr "Не удается прочитать изображение"
+
+msgid "the file was changed"
+msgstr "файл был изменен"
+
+msgid "no file"
+msgstr "нет файла"
+
+msgid "cannot write %s"
+msgstr "невозможно записать %s"
+
+msgid "could not decrypt: %s"
+msgstr "не удалось расшифровать: %s"
+
+msgid "Matrix"
+msgstr "Матрица"
+
+msgid "Sign in to your account"
+msgstr "Войдите в свою учетную запись"
+
+msgid "Homeserver"
+msgstr "Домашний сервер"
+
+msgid "Login token"
+msgstr "Токен входа"
+
+msgid "From another signed-in device"
+msgstr "С другого устройства"
+
+msgid "User name"
+msgstr "Имя пользователя"
+
+msgid "@name:matrix.org or name"
+msgstr "@имя:matrix"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Sign in with a password instead"
+msgstr "Вместо этого войдите в систему с помощью пароля"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Вход с помощью токена (серверы единого входа)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Сообщения шифруются на этом устройстве. После входа в систему вы можете проверить его с помощью телефона или компьютера, либо с помощью ключа восстановления, чтобы прочитать более старые зашифрованные сообщения."
+
+msgid "Fill in every field first"
+msgstr "Сначала заполните все поля"
+
+msgid "Signing in…"
+msgstr "Вход в систему…"
+
+msgid "Could not sign in"
+msgstr "Не удалось войти в систему"
+
+msgid "OK"
+msgstr "Ладно"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "This device is verified"
+msgstr "Это устройство проверено"
+
+msgid "Could not sign this device: %s"
+msgstr "Не удалось подписать это устройство: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Восстановление ключей из резервной копии…"
+
+msgid "%s room keys restored"
+msgstr "Ключи от комнаты %s восстановлены"
+
+msgid "Recovery key or security passphrase"
+msgstr "Ключ восстановления или пароль безопасности"
+
+msgid "EsTc …"
+msgstr "EsTc … EsTc…"
+
+msgid "Unlock"
+msgstr "Разблокировка"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Ключ восстановления, который вы сохранили при настройке безопасного резервного копирования (48 букв и цифр в группах по 4), или пароль безопасности."
+
+msgid "Not unlocked"
+msgstr "Не разблокирован"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Разблокирован, но там ничего не было"
+
+msgid "Unlocked: %s secrets"
+msgstr "Разблокировано: %s секретов"
+
+msgid "Waiting for your account data…"
+msgstr "Ожидание данных вашего аккаунта…"
+
+msgid "Verify this device"
+msgstr "Проверьте это устройство"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Чтобы прочитать свои зашифрованные сообщения здесь и позволить другим доверять этому устройству, проверьте его с помощью другого устройства, на котором вы вошли в систему, или с помощью вашего ключа восстановления."
+
+msgid "Later"
+msgstr "Позже"
+
+msgid "Recovery key"
+msgstr "Ключ восстановления"
+
+msgid "Other device"
+msgstr "Другое устройство"
+
+msgid "Cancelled on the Kobo"
+msgstr "Отменено на Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Откройте Element (или другое приложение Matrix) на телефоне или компьютере. Там появляется запрос на проверку этого устройства: принять его."
+
+msgid "Waiting for your other device…"
+msgstr "Ожидание другого устройства…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Ваше устройство “%s” хочет проверить это."
+
+msgid "Not now"
+msgstr "Не сейчас"
+
+msgid "Declined"
+msgstr "Отказано"
+
+msgid "Verify"
+msgstr "Проверить"
+
+msgid "Connecting to your other device…"
+msgstr "Подключение к другому устройству…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Проверьте, отображаются ли на другом устройстве те же эмодзи в том же порядке:"
+
+msgid "Numbers: %s"
+msgstr "Числа: %s"
+
+msgid "They don't match"
+msgstr "Они не совпадают"
+
+msgid "They match"
+msgstr "Они совпадают"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Ожидание подтверждения от другого устройства…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Проверено. Это устройство теперь может читать ваши зашифрованные сообщения и пользуется доверием других устройств."
+
+msgid "Verification stopped%s"
+msgstr "Проверка остановлена%s"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Try again"
+msgstr "Повторить"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Проверьте это устройство с помощью другого устройства, на котором вы вошли в систему (телефон или компьютер). Вы сравните несколько эмоджи."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Start"
+msgstr "Начать"
+
+msgid "Verification request"
+msgstr "Запрос на проверку"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Другое из ваших устройств хочет проверить это Kobo."
+
+msgid "Offline: %s"
+msgstr "В сети: %s"
+
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgid "This device is not verified yet"
+msgstr "Это устройство еще не проверено"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Слишком много приложений работает в фоновом режиме: Matrix закрывается"
+
+msgid "Chats"
+msgstr "Чаты"
+
+msgid "New chat with…"
+msgstr "Новый чат с…"
+
+msgid "Start a chat with"
+msgstr "Начать чат с"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Идентификатор матрицы выглядит как @имя:сервер"
+
+msgid "Creating the chat…"
+msgstr "Создание чата…"
+
+msgid "Join a room…"
+msgstr "Присоединяйтесь к комнате…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Адрес номера"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Присоединяйтесь"
+
+msgid "Joining…"
+msgstr "Присоединение…"
+
+msgid "From %s"
+msgstr "От %s"
+
+msgid "muted"
+msgstr "выключен"
+
+msgid "%s invited you."
+msgstr "Вас пригласил %s."
+
+msgid "Decline"
+msgstr "Снижение"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Еще нет чатов. Нажмите +."
+
+msgid "Loading your chats…"
+msgstr "Загрузить ваши чаты…"
+
+msgid "That chat is not available"
+msgstr "Этот чат недоступен"
+
+msgid "Encrypted · "
+msgstr "Шифрование · "
+
+msgid "%s members"
+msgstr "%s членов"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Проведите пальцем вправо или нажмите здесь для старых сообщений"
+
+msgid "Beginning of the conversation"
+msgstr "Начало разговора"
+
+msgid "a message"
+msgstr "сообщение"
+
+msgid "Sending…"
+msgstr "Отправка…"
+
+msgid "Loading the picture…"
+msgstr "Загрузить изображение…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap для загрузки"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Не отправлен: %s (подержите)"
+
+msgid "(edited)"
+msgstr "(отредактировано)"
+
+msgid "Loading older messages…"
+msgstr "Загрузить более старые сообщения…"
+
+msgid "Opening the picture…"
+msgstr "Открываю картинку…"
+
+msgid "Could not open: %s"
+msgstr "Не удалось открыть: %s"
+
+msgid "Picture from %s"
+msgstr "Изображение из %s"
+
+msgid "Downloading %s…"
+msgstr "Загрузить %s…"
+
+msgid "the file"
+msgstr "файл"
+
+msgid "Download failed: %s"
+msgstr "Загрузка не удалась: %s"
+
+msgid "Download complete"
+msgstr "Загрузка завершена"
+
+msgid "%s is in Downloads"
+msgstr "%s находится в разделе Загрузки"
+
+msgid "Edit message"
+msgstr "Отредактировать сообщение"
+
+msgid "Reply to %s"
+msgstr "Ответить %s"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Send again"
+msgstr "Отправить еще раз"
+
+msgid "Reply"
+msgstr "Ответ"
+
+msgid "React…"
+msgstr "Реагировать…"
+
+msgid "React"
+msgstr "Реагировать"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Большие пальцы вверх"
+
+msgid "❤  Heart"
+msgstr "❤  Сердце"
+
+msgid "😂  Laugh"
+msgstr "😂  Смеяться"
+
+msgid "😮  Surprised"
+msgstr "😮  Удивлен"
+
+msgid "🎉  Party"
+msgstr "🎉  Вечеринка"
+
+msgid "😢  Sad"
+msgstr "😢  Печально"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Большие пальцы вниз"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete this message?"
+msgstr "Удалить это сообщение?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Он удаляется для всех участников чата."
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "From: %s"
+msgstr "От: %s"
+
+msgid "Sent: %s"
+msgstr "Отправлено: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Зашифрован: еще не расшифрован"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Шифрование (с конца к концу)"
+
+msgid "Event: %s"
+msgstr "Событие: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Написать зашифрованное сообщение…"
+
+msgid "Write a message…"
+msgstr "Напишите сообщение…"
+
+msgid "Send a file"
+msgstr "Отправить файл"
+
+msgid "Topic"
+msgstr "Тема"
+
+msgid "End-to-end encrypted"
+msgstr "Сквозное шифрование"
+
+msgid "Not encrypted"
+msgstr "Не зашифрован"
+
+msgid "Only the people here can read the messages"
+msgstr "Только люди здесь могут читать сообщения"
+
+msgid "The server can read the messages"
+msgstr "Сервер может читать сообщения"
+
+msgid "Notifications: off"
+msgstr "Уведомления: отсутствуют"
+
+msgid "Notifications: on"
+msgstr "Уведомления: включено"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Нажмите, чтобы превратить их в %s для этого чата"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Покинуть этот чат"
+
+msgid "Leave “%s”?"
+msgstr "Покинуть “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Вы перестаете получать его сообщения."
+
+msgid "Leave"
+msgstr "Уходи"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  нажмите"
+
+msgid "Display name"
+msgstr "Имя"
+
+msgid "Name changed"
+msgstr "Изменено имя"
+
+msgid "Profile picture"
+msgstr "Фото профиля"
+
+msgid "Choose a picture with the file manager"
+msgstr "Выберите изображение с помощью файлового менеджера"
+
+msgid "Your profile picture"
+msgstr "Ваша фотография в профиле"
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "New messages in the system notifications"
+msgstr "Новые сообщения в системных уведомлениях"
+
+msgid "Show message text in notifications"
+msgstr "Показывать текст сообщения в уведомлениях"
+
+msgid "Keep running in the background"
+msgstr "Продолжать работать в фоновом режиме"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Завершение работы с приложением не отключает его (для уведомлений). Выкл: выход закрывает его."
+
+msgid "Send read receipts"
+msgstr "Отправка подтверждений о просмотре"
+
+msgid "Others see when you read their messages"
+msgstr "Другие видят, когда вы читаете их сообщения"
+
+msgid "This device: %s"
+msgstr "Это устройство: %s"
+
+msgid "not verified"
+msgstr "не проверено"
+
+msgid "Key %s…"
+msgstr "Ключ %s…"
+
+msgid "Verify with another device"
+msgstr "Проверьте с другим устройством"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Сравните эмодзи с вашим телефоном или компьютером"
+
+msgid "Use recovery key or passphrase"
+msgstr "Используйте ключ восстановления или пароль"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Проверяет это устройство и восстанавливает старые сообщения"
+
+msgid "Restore messages from key backup"
+msgstr "Восстановление сообщений из резервной копии ключа"
+
+msgid "%s room keys on this device"
+msgstr "%s ключей комнаты на этом устройстве"
+
+msgid "Sessions"
+msgstr "Сеансы"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Ваши устройства, на которых вы вошли в систему: переименование, выход"
+
+msgid "Loading your sessions…"
+msgstr "Загрузить ваши сессии…"
+
+msgid " (this device)"
+msgstr " (это устройство)"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Session name"
+msgstr "Имя сеанса"
+
+msgid "Renamed"
+msgstr "Переименовано"
+
+msgid "Sign out this session"
+msgstr "Выйти из этой сессии"
+
+msgid "Your password (to confirm)"
+msgstr "Ваш пароль (для подтверждения)"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Signed out"
+msgstr "Вышел из системы"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Зашифрованные сообщения не читаются здесь после, если вы не проверите снова"
+
+msgid "Sign out of %s?"
+msgstr "Выйти из %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Ключи этого устройства удалены."
+
+msgid "Signing out…"
+msgstr "Выход из системы…"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Клиент Matrix для GlyphexOS · шифрование: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Матрица для GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Сервер: %s\n"
+"Устройство: %s\n"
+"Идентификационный ключ: %s"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Uploading your picture…"
+msgstr "Загружаю ваше фото…"
+
+msgid "Profile picture changed"
+msgstr "Изменено фото в профиле"
+
+msgid "Sending %s…"
+msgstr "Отправка %s…"
+
+msgid "Not sent: %s"
+msgstr "Не отправлен: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi подключен"
+
+msgid "woke up"
+msgstr "проснулся"

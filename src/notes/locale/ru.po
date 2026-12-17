@@ -1,0 +1,156 @@
+# notes: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "Без названия"
+
+msgid "Could not save: %s"
+msgstr "Не удалось сохранить: %s"
+
+msgid "Saved"
+msgstr "Сохранено"
+
+msgid "Today %s"
+msgstr "Сегодня %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Страница %d из %d  ·  "
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete “%s”?"
+msgstr "Удалить «%s»?"
+
+msgid "The note is deleted from the SD card."
+msgstr "Записка удаляется с SD-карты."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Note deleted"
+msgstr "Примечание исключено"
+
+msgid "New note"
+msgstr "Новая записка"
+
+msgid "The first line is the title…"
+msgstr "Первая строка — это заголовок…"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "The book is no longer in the library"
+msgstr "Книга больше не находится в библиотеке"
+
+msgid "Cannot open the book"
+msgstr "Не удается открыть книгу"
+
+msgid "Bookmark: %s"
+msgstr "Закладка: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "Любимая глава: %s"
+
+msgid "%s note%s"
+msgstr "%s примечание%s"
+
+msgid "Open book"
+msgstr "Открытая книга"
+
+msgid "Edit note"
+msgstr "Отредактируйте примечание"
+
+msgid "Add note"
+msgstr "Добавить заметку"
+
+msgid "Note"
+msgstr "Заметка"
+
+msgid "Delete this %s?"
+msgstr "Удалить этот %s?"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Book"
+msgstr "Книга"
+
+msgid "note"
+msgstr "примечание"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Highlights"
+msgstr "Выделения"
+
+msgid "Notes"
+msgstr "Заметки"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "Favourites"
+msgstr "Избранное"
+
+msgid "Nothing here."
+msgstr "Здесь ничего нет."
+
+msgid "Add a note about this book"
+msgstr "Добавить примечание об этой книге"
+
+msgid "Note on %s"
+msgstr "Примечание по %s"
+
+msgid "the book"
+msgstr "книга"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Пока нет заметок к книге. Во время чтения удерживайте слово, чтобы выделить его или добавить заметку; удерживайте правый верхний угол страницы, чтобы сделать закладку."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Еще нет избранных. Выберите текст в книге и нажмите звездочку, или удерживайте главу в содержании."
+
+msgid "My notes"
+msgstr "Мои заметки"
+
+msgid "Book notes"
+msgstr "Заметки"
+
+msgid "(empty)"
+msgstr "(пустое)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s"
+msgstr[1] "%s основных момента"
+msgstr[2] "%s основных моментов"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s примечание"
+msgstr[1] "%s примечания"
+msgstr[2] "%s примечаний"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s закладка"
+msgstr[1] "%s закладки"
+msgstr[2] "%s закладок"
+
+msgid "%s favourite%s"
+msgstr "%s из любимых%s"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Rename note"
+msgstr "Переименовать заметку"

@@ -1,0 +1,433 @@
+# clock: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "یکشنبه"
+
+msgid "Mon"
+msgstr "دوشنبه"
+
+msgid "Tue"
+msgstr "سه‌شنبه"
+
+msgid "Wed"
+msgstr "چهارشنبه"
+
+msgid "Thu"
+msgstr "پنجشنبه"
+
+msgid "Fri"
+msgstr "جمعه"
+
+msgid "Sat"
+msgstr "شنبه"
+
+msgid "Sunday"
+msgstr "یکشنبه"
+
+msgid "Monday"
+msgstr "دوشنبه"
+
+msgid "Tuesday"
+msgstr "سه‌شنبه"
+
+msgid "Wednesday"
+msgstr "چهارشنبه"
+
+msgid "Thursday"
+msgstr "پنجشنبه"
+
+msgid "Friday"
+msgstr "جمعه"
+
+msgid "Saturday"
+msgstr "شنبه"
+
+msgid "January"
+msgstr "ژانویه"
+
+msgid "February"
+msgstr "فوریه"
+
+msgid "March"
+msgstr "مارس"
+
+msgid "April"
+msgstr "آوریل"
+
+msgid "May"
+msgstr "مه"
+
+msgid "June"
+msgstr "ژوئن"
+
+msgid "July"
+msgstr "ژوئیه"
+
+msgid "August"
+msgstr "اوت"
+
+msgid "September"
+msgstr "سپتامبر"
+
+msgid "October"
+msgstr "اکتبر"
+
+msgid "November"
+msgstr "نوامبر"
+
+msgid "December"
+msgstr "دسامبر"
+
+msgid "Liberation Sans"
+msgstr "آزادی بدون قید و شرط"
+
+msgid "Noto Sans"
+msgstr "نوتو سانس"
+
+msgid "less than a minute"
+msgstr "کمتر از یک دقیقه"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s روز"
+msgstr[1] "%s روز"
+
+msgid "%s min"
+msgstr "%s دقیقه"
+
+msgid "Once"
+msgstr "یک بار"
+
+msgid "Every day"
+msgstr "هر روز"
+
+msgid "Weekdays"
+msgstr "روزهای هفته"
+
+msgid "Weekends"
+msgstr "آخر هفته ها"
+
+msgid "Clock"
+msgstr "ساعت"
+
+msgid "Alarms"
+msgstr "زنگ هشدار"
+
+msgid "Timer"
+msgstr "زمان‌سنج"
+
+msgid "Stopwatch"
+msgstr "ساعت"
+
+msgid "Reading"
+msgstr "مطالعه"
+
+msgid "The clock is not set yet"
+msgstr "ساعت هنوز تنظیم نشده است"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "این گزینه برای اتصال بعدی وای‌فای تنظیم می‌شود."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "زنگ هشدار تنظیم نشده است"
+
+msgid "WORLD CLOCKS"
+msgstr "ساعت‌های جهانی"
+
+msgid "+ Add city"
+msgstr "+ اضافه کردن شهر"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "شهرهایی را اضافه کنید تا زمان آنها را در کنار شما ببینید: دوستان، خانواده، مکان‌هایی که به آنجا سفر می‌کنید."
+
+msgid "Tomorrow"
+msgstr "فردا"
+
+msgid "Yesterday"
+msgstr "دیروز"
+
+msgid "Today"
+msgstr "امروز"
+
+msgid "same time"
+msgstr "همزمان"
+
+msgid "Add a city"
+msgstr "شهر را اضافه کنید"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "تا پنج شهر: یکی را نگه دارید تا آن را حذف کنید"
+
+msgid "World clock"
+msgstr "ساعت جهانی"
+
+msgid "Move up"
+msgstr "بالا برو"
+
+msgid "Remove"
+msgstr "برداشتن"
+
+msgid "No alarm is on"
+msgstr "زنگ هشدار روشن نشده است"
+
+msgid "Next alarm in %s"
+msgstr "هشدار بعدی در %s است"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "خواننده برای آژیرهای آن، حتی از خواب بیدار می‌شود. چراغ جلویی چشمک می‌زند."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "هنوز زنگ هشدار نیست. برای بیدار شدن با کوبو خود به “آواتار جدید” ضربه بزنید: این روشن می‌شود و آواتار را نشان می‌دهد تا زمانی که آن را لغو یا تعلیق کنید."
+
+msgid "+ New alarm"
+msgstr "+ هشدار جدید"
+
+msgid "Alarm in %s"
+msgstr "هشدار در %s"
+
+msgid "Alarm"
+msgstr "زنگ هشدار"
+
+msgid "Could not set the alarm: %s"
+msgstr "هشدار را نمی‌توان تنظیم کرد: %s"
+
+msgid "Edit alarm"
+msgstr "ویرایش هشدار"
+
+msgid "New alarm"
+msgstr "زنگ هشدار جدید"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "−10 min"
+msgstr "-۱۰ دقیقه"
+
+msgid "+10 min"
+msgstr "+۱۰ دقیقه"
+
+msgid "REPEAT"
+msgstr "تکرار ميکنم"
+
+msgid "Label"
+msgstr "برچسب"
+
+msgid "Snooze"
+msgstr "استراحت کن"
+
+msgid "Flash the front light"
+msgstr "چراغ جلوی خودرو به صورت فلاش می زند"
+
+msgid "Delete this alarm"
+msgstr "این هشدار حذف شده است"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "Delete this alarm?"
+msgstr "حذف این هشدار؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "%s is done"
+msgstr "%s انجام شد"
+
+msgid "%s timer"
+msgstr "%s زمان‌سنج"
+
+msgid "Paused"
+msgstr "متوقف شده"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "ادامه بده"
+
+msgid "Pause"
+msgstr "مکث"
+
+msgid "+1 min"
+msgstr "+۱ دقیقه"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "−1 min"
+msgstr "-۱ دقیقه"
+
+msgid "QUICK"
+msgstr "سريع"
+
+msgid "Name: %s"
+msgstr "نام: %s"
+
+msgid "none (tap to name it)"
+msgstr "هیچ‌کدام (بر روی نام آن ضربه بزنید)"
+
+msgid "Start"
+msgstr "شروع"
+
+msgid "Name this timer"
+msgstr "به این زمان‌سنج نام بگذارید"
+
+msgid "Tea, laundry, nap…"
+msgstr "چای، لباس شویی، خوابیدن…"
+
+msgid "Lap %s  %s"
+msgstr "دور %s  %s"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Continue"
+msgstr "ادامه"
+
+msgid "Lap"
+msgstr ""
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "دورها در اینجا ظاهر می‌شوند. ساعت زمانی وقتی که شما برنامه را ببندید یا خواننده به خواب برود، همچنان کار می‌کند."
+
+msgid "LAP"
+msgstr "لپ تاپ"
+
+msgid "LAP TIME"
+msgstr "زمان دور"
+
+msgid "TOTAL"
+msgstr "کلاً"
+
+msgid " fastest"
+msgstr " سریعترین"
+
+msgid " slowest"
+msgstr " آهسته ترین"
+
+msgid "Lap %s"
+msgstr "دور %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "لکترن این تنظیم را قبول نکرد"
+
+msgid "time was up"
+msgstr "وقت تمام شده بود"
+
+msgid "the reader slept"
+msgstr "خواننده خواب بود"
+
+msgid "book closed"
+msgstr "کتاب بسته شد"
+
+msgid "Sleepy cat"
+msgstr "گربه خواب آلود"
+
+msgid "Moon and stars"
+msgstr "ماه و ستارگان"
+
+msgid "Cup of tea"
+msgstr "یک فنجان چای"
+
+msgid "Bookworm"
+msgstr "حشره کتاب"
+
+msgid "Sunny day"
+msgstr "روز آفتابی"
+
+msgid "Plain clock"
+msgstr "ساعت ساده"
+
+msgid "Lectern's reading timer"
+msgstr "ساعت خواندنی خواننده"
+
+msgid "timer this week"
+msgstr "ساعت این هفته"
+
+msgid "timers this week"
+msgstr "این هفته"
+
+msgid "read with a timer"
+msgstr "با یک ساعت خواندن"
+
+msgid "average sitting"
+msgstr "نشستن متوسط"
+
+msgid "read until the end"
+msgstr "تا آخر بخوانید"
+
+msgid "TIMER SETTINGS"
+msgstr "تنظیمات زمان‌سنج"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "تنظیمات تایمر لسترن در اینجا ظاهر می‌شود وقتی که لسترن (GlyphexOS 0.9 یا جدیدتر) نصب شده باشد."
+
+msgid "Usual length"
+msgstr "طول معمول"
+
+msgid "Picture when the time is up"
+msgstr "وقتی زمان تمام شد، تصویر را ببینید"
+
+msgid "Message"
+msgstr "پیام"
+
+msgid "Time for a break!"
+msgstr "وقت استراحته!"
+
+msgid "Finish the page first"
+msgstr "اول صفحه را تموم کن"
+
+msgid "On"
+msgstr "روشن"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "HISTORY"
+msgstr "تاریخ"
+
+msgid "Clear"
+msgstr "پاک کردن"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "هنگامی که از تایمر در لیسترن استفاده می‌کنید (تایمر در پایین منوی خواندن)، هر جلسه در اینجا فهرست می‌شود."
+
+msgid "A book"
+msgstr "یک کتاب"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr ""
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s صفحه"
+msgstr[1] "%s صفحه"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "%d/%d (swipe)"
+
+msgid "Clear the timer history?"
+msgstr "تاریخچه زمان‌سنج را پاک می‌کنید؟"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "آمار خواندن شما در صفحه اصلی دستکاری نمی‌شود."
+
+msgid "%s minutes"
+msgstr "%s دقیقه"
+
+msgid "Picture"
+msgstr "تصویر"
+
+msgid "Message when the time is up"
+msgstr "پیام زمانی که زمان تمام شد"

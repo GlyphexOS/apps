@@ -1,0 +1,720 @@
+# matrix: pt
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Não é possível alcançar um servidor Matrix em “%s”. Verifique o endereço e a rede Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Este servidor só permite o single sign-on. Faça login em outro dispositivo, crie um token de login lá (ou use “Entrar com um token”) e insira-o aqui."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS no Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Falha no login: %s"
+
+msgid "Cannot reach that server."
+msgstr "Não é possível acessar esse servidor."
+
+msgid "The server signed this device out."
+msgstr "O servidor assinou este dispositivo."
+
+msgid "Invitation"
+msgstr "Convite"
+
+msgid "Empty room"
+msgstr "Sala vazia"
+
+msgid " and %s others"
+msgstr " e %s outros"
+
+msgid "Message deleted"
+msgstr "Mensagem excluída"
+
+msgid "Waiting for the key to this message…"
+msgstr "À espera da chave para esta mensagem…"
+
+msgid "%s is now %s"
+msgstr "%s é agora %s"
+
+msgid "%s changed their picture"
+msgstr "%s alterou a sua fotografia"
+
+msgid " joined"
+msgstr " juntado"
+
+msgid " left"
+msgstr " esquerda"
+
+msgid " was invited"
+msgstr " foi convidado"
+
+msgid " was banned"
+msgstr " foi banido"
+
+msgid " asked to join"
+msgstr " pediu para se juntar"
+
+msgid "%s named the room “%s”"
+msgstr "%s nomeou a sala “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s mudou o tópico"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "As mensagens aqui são criptografadas de ponta a ponta"
+
+msgid "%s created the room"
+msgstr "%s criou a sala"
+
+msgid "%s changed the room picture"
+msgstr "%s mudou a imagem da sala"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Enviado antes que este dispositivo recebeu a chave: perguntando seus outros dispositivos e o backup da chave…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Não foi possível descriptografar (%s)"
+
+msgid "You"
+msgstr "Você"
+
+msgid "sent a picture"
+msgstr "enviou uma foto"
+
+msgid "sent %s"
+msgstr "enviou %s"
+
+msgid "a file"
+msgstr "um arquivo"
+
+msgid "New message"
+msgstr "Nova mensagem"
+
+msgid "Sent a picture"
+msgstr "Enviei uma foto"
+
+msgid "Sent a file"
+msgstr "Enviou um arquivo"
+
+msgid "Encrypted message"
+msgstr "Mensagem criptografada"
+
+msgid "%s new messages · %s"
+msgstr "%s novas mensagens · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s convidou-o para %s"
+
+msgid "no answer for 150 s"
+msgstr "nenhuma resposta por 150 s"
+
+msgid "The file is gone."
+msgstr "O arquivo desapareceu."
+
+msgid "The file is larger than 50 MB."
+msgstr "O ficheiro é maior do que 50 MB."
+
+msgid "Cannot read the file."
+msgstr "Não é possível ler o arquivo."
+
+msgid "upload failed: %s"
+msgstr "upload failed: %s"
+
+msgid "Cannot read the picture"
+msgstr "Não é possível ler a imagem"
+
+msgid "the file was changed"
+msgstr "o arquivo foi alterado"
+
+msgid "no file"
+msgstr "nenhum arquivo"
+
+msgid "cannot write %s"
+msgstr "não é possível gravar %s"
+
+msgid "could not decrypt: %s"
+msgstr "não foi possível descriptografar: %s"
+
+msgid "Matrix"
+msgstr "Matrix"
+
+msgid "Sign in to your account"
+msgstr "Faça login na sua conta"
+
+msgid "Homeserver"
+msgstr "Servidor doméstico"
+
+msgid "Login token"
+msgstr "Token de login"
+
+msgid "From another signed-in device"
+msgstr "De outro dispositivo com sessão iniciada"
+
+msgid "User name"
+msgstr "Nome de usuário"
+
+msgid "@name:matrix.org or name"
+msgstr "@nome:matrix"
+
+msgid "Password"
+msgstr "Senha"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Sign in with a password instead"
+msgstr "Em vez disso, faça login com uma senha"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Faça login com um token (servidores de logon único)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "As mensagens são criptografadas de ponta a ponta neste dispositivo. Depois de fazer login, você pode verificá-lo com seu telefone ou computador, ou com sua chave de recuperação, para ler mensagens criptografadas mais antigas."
+
+msgid "Fill in every field first"
+msgstr "Preencha todos os campos primeiro"
+
+msgid "Signing in…"
+msgstr "A fazer o login…"
+
+msgid "Could not sign in"
+msgstr "Não foi possível fazer login"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "This device is verified"
+msgstr "Este dispositivo está verificado"
+
+msgid "Could not sign this device: %s"
+msgstr "Não foi possível assinar este dispositivo: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Restaurando chaves do backup…"
+
+msgid "%s room keys restored"
+msgstr "Chaves da sala %s restauradas"
+
+msgid "Recovery key or security passphrase"
+msgstr "Chave de recuperação ou senha de segurança"
+
+msgid "EsTc …"
+msgstr "EsTc … EsTc…"
+
+msgid "Unlock"
+msgstr "Desbloquear"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "A chave de recuperação que você salvou quando configurou o backup seguro (48 letras e dígitos em grupos de 4) ou sua senha de segurança."
+
+msgid "Not unlocked"
+msgstr "Não desbloqueado"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Desbloqueado, mas nada estava armazenado lá"
+
+msgid "Unlocked: %s secrets"
+msgstr "Desbloqueado: %s secrets"
+
+msgid "Waiting for your account data…"
+msgstr "À espera dos dados da sua conta…"
+
+msgid "Verify this device"
+msgstr "Verifique este dispositivo"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Para ler suas mensagens criptografadas aqui e permitir que outras pessoas confiem neste dispositivo, verifique-o com outro dispositivo no qual você está conectado ou com sua chave de recuperação."
+
+msgid "Later"
+msgstr "Mais tarde"
+
+msgid "Recovery key"
+msgstr "Chave de recuperação"
+
+msgid "Other device"
+msgstr "Outro dispositivo"
+
+msgid "Cancelled on the Kobo"
+msgstr "Cancelado no Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Abra o Element (ou outro aplicativo Matrix) no seu telefone ou computador. Um pedido para verificar este dispositivo aparece lá: aceite-o."
+
+msgid "Waiting for your other device…"
+msgstr "À espera do seu outro dispositivo…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "O seu dispositivo “%s” quer verificar este."
+
+msgid "Not now"
+msgstr "Agora não"
+
+msgid "Declined"
+msgstr "Recusa"
+
+msgid "Verify"
+msgstr "Verifique"
+
+msgid "Connecting to your other device…"
+msgstr "A conectar ao seu outro dispositivo…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Verifique se o outro dispositivo mostra os mesmos emojis, na mesma ordem:"
+
+msgid "Numbers: %s"
+msgstr "Números: %s"
+
+msgid "They don't match"
+msgstr "Eles não combinam"
+
+msgid "They match"
+msgstr "Eles combinam"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Aguardando a confirmação do outro dispositivo…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Verificado. Este dispositivo pode agora ler suas mensagens criptografadas e é confiável por seus outros dispositivos."
+
+msgid "Verification stopped%s"
+msgstr "A verificação foi interrompida%s"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Try again"
+msgstr "Tentar de novo"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Verifique este dispositivo com outro dispositivo em que você está conectado (telefone ou computador). Você vai comparar alguns emoji."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Start"
+msgstr "Começar"
+
+msgid "Verification request"
+msgstr "Pedido de verificação"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Outro dos seus dispositivos quer verificar este Kobo."
+
+msgid "Offline: %s"
+msgstr "Offline: %s"
+
+msgid "Connecting…"
+msgstr "Conectando…"
+
+msgid "This device is not verified yet"
+msgstr "Este dispositivo ainda não está verificado"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Muitos aplicativos estão sendo executados em segundo plano: o Matrix fecha"
+
+msgid "Chats"
+msgstr "Chats"
+
+msgid "New chat with…"
+msgstr "Novo chat com…"
+
+msgid "Start a chat with"
+msgstr "Inicie uma conversa com"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Um ID de matriz se parece com @nome:servidor"
+
+msgid "Creating the chat…"
+msgstr "Criando o chat…"
+
+msgid "Join a room…"
+msgstr "Junte-se a uma sala…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Endereço do quarto"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Junte-se a nós"
+
+msgid "Joining…"
+msgstr "Juntando-se…"
+
+msgid "From %s"
+msgstr "De %s"
+
+msgid "muted"
+msgstr "mudo"
+
+msgid "%s invited you."
+msgstr "%s convidou você."
+
+msgid "Decline"
+msgstr "Recusa"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Ainda não há bate-papos. Toque em + para iniciar um."
+
+msgid "Loading your chats…"
+msgstr "A carregar os seus chats…"
+
+msgid "That chat is not available"
+msgstr "Esse chat não está disponível"
+
+msgid "Encrypted · "
+msgstr "Criptografado · "
+
+msgid "%s members"
+msgstr "%s membros"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Deslize o dedo para a direita ou toque aqui para mensagens mais antigas"
+
+msgid "Beginning of the conversation"
+msgstr "Início da conversa"
+
+msgid "a message"
+msgstr "uma mensagem"
+
+msgid "Sending…"
+msgstr "A enviar…"
+
+msgid "Loading the picture…"
+msgstr "Carregando a imagem…"
+
+msgid "file"
+msgstr "arquivo"
+
+msgid "%stap to download"
+msgstr "%stap para baixar"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Não enviado: %s (segure para tentar novamente)"
+
+msgid "(edited)"
+msgstr "(editado)"
+
+msgid "Loading older messages…"
+msgstr "Carregando mensagens mais antigas…"
+
+msgid "Opening the picture…"
+msgstr "Abrindo a imagem…"
+
+msgid "Could not open: %s"
+msgstr "Não foi possível abrir: %s"
+
+msgid "Picture from %s"
+msgstr "Imagem de %s"
+
+msgid "Downloading %s…"
+msgstr "A baixar %s…"
+
+msgid "the file"
+msgstr "o arquivo"
+
+msgid "Download failed: %s"
+msgstr "Falha no download: %s"
+
+msgid "Download complete"
+msgstr "Download completo"
+
+msgid "%s is in Downloads"
+msgstr "%s está em Transferências"
+
+msgid "Edit message"
+msgstr "Editar mensagem"
+
+msgid "Reply to %s"
+msgstr "Responder a %s"
+
+msgid "Message"
+msgstr "Mensagem"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Send again"
+msgstr "Envie novamente"
+
+msgid "Reply"
+msgstr "Responda"
+
+msgid "React…"
+msgstr "Reagir…"
+
+msgid "React"
+msgstr "Reagir"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Polegares para cima"
+
+msgid "❤  Heart"
+msgstr "❤  Coração"
+
+msgid "😂  Laugh"
+msgstr "😂  Rir"
+
+msgid "😮  Surprised"
+msgstr "😮  Surpresa"
+
+msgid "🎉  Party"
+msgstr "🎉  Festa"
+
+msgid "😢  Sad"
+msgstr "😢 Triste"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Polegares para baixo"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Delete this message?"
+msgstr "Excluir esta mensagem?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Ele é removido para todos no bate-papo."
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "From: %s"
+msgstr "De: %s"
+
+msgid "Sent: %s"
+msgstr "Enviado: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Criptografado: ainda não descriptografado"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Criptografado (ponto a ponto)"
+
+msgid "Event: %s"
+msgstr "Evento: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Escreva uma mensagem criptografada…"
+
+msgid "Write a message…"
+msgstr "Escreva uma mensagem…"
+
+msgid "Send a file"
+msgstr "Enviar um arquivo"
+
+msgid "Topic"
+msgstr "Tópico"
+
+msgid "End-to-end encrypted"
+msgstr "Criptografia de ponta a ponta"
+
+msgid "Not encrypted"
+msgstr "Não criptografado"
+
+msgid "Only the people here can read the messages"
+msgstr "Só as pessoas aqui podem ler as mensagens, só elas podem responder"
+
+msgid "The server can read the messages"
+msgstr "O servidor pode ler as mensagens"
+
+msgid "Notifications: off"
+msgstr "Notificações: desligado"
+
+msgid "Notifications: on"
+msgstr "Notificações: ligado"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Toque para torná-los %s para este chat"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Saia deste chat"
+
+msgid "Leave “%s”?"
+msgstr "Sair de “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Você pára de receber suas mensagens."
+
+msgid "Leave"
+msgstr "Saia"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Ligado"
+
+msgid "Off"
+msgstr "Desligado"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  toque para alterar o seu nome"
+
+msgid "Display name"
+msgstr "Nome de exibição"
+
+msgid "Name changed"
+msgstr "Nome alterado"
+
+msgid "Profile picture"
+msgstr "Foto de perfil"
+
+msgid "Choose a picture with the file manager"
+msgstr "Escolha uma imagem com o gerenciador de arquivos"
+
+msgid "Your profile picture"
+msgstr "Sua foto de perfil"
+
+msgid "Notifications"
+msgstr "Notificações"
+
+msgid "New messages in the system notifications"
+msgstr "Novas mensagens nas notificações do sistema"
+
+msgid "Show message text in notifications"
+msgstr "Mostrar o texto da mensagem nas notificações"
+
+msgid "Keep running in the background"
+msgstr "Continue em execução em segundo plano"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Sair do aplicativo mantém-no conectado (para notificações). Desligado: ao sair."
+
+msgid "Send read receipts"
+msgstr "Enviar recibos de leitura"
+
+msgid "Others see when you read their messages"
+msgstr "Outros veem quando você lê as mensagens deles, e você vê quando você lê as mensagens deles"
+
+msgid "This device: %s"
+msgstr "Este dispositivo: %s"
+
+msgid "not verified"
+msgstr "não verificado"
+
+msgid "Key %s…"
+msgstr "Chave %s…"
+
+msgid "Verify with another device"
+msgstr "Verifique com outro dispositivo"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Compare emoji com o seu telefone ou computador"
+
+msgid "Use recovery key or passphrase"
+msgstr "Use a chave de recuperação ou frase-chave"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Verifica este dispositivo e restaura mensagens antigas"
+
+msgid "Restore messages from key backup"
+msgstr "Restaurar mensagens a partir de backup de chave"
+
+msgid "%s room keys on this device"
+msgstr "%s chaves de sala neste dispositivo"
+
+msgid "Sessions"
+msgstr "Sessões"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Seus dispositivos conectados: renomear, sair"
+
+msgid "Loading your sessions…"
+msgstr "A carregar as suas sessões…"
+
+msgid " (this device)"
+msgstr " (este dispositivo)"
+
+msgid "Rename"
+msgstr "Renomear"
+
+msgid "Session name"
+msgstr "Nome da sessão"
+
+msgid "Renamed"
+msgstr "Renomeado"
+
+msgid "Sign out this session"
+msgstr "Sair desta sessão"
+
+msgid "Your password (to confirm)"
+msgstr "Sua senha (para confirmar)"
+
+msgid "Sign out"
+msgstr "Sair"
+
+msgid "Signed out"
+msgstr "Saiu"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "As mensagens criptografadas são ilegíveis aqui depois, a menos que você verifique novamente"
+
+msgid "Sign out of %s?"
+msgstr "Sair de %s?"
+
+msgid "This device's keys are deleted."
+msgstr "As chaves deste dispositivo são apagadas."
+
+msgid "Signing out…"
+msgstr "A sair…"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Cliente Matrix para GlyphexOS · criptografia: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Matriz para GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Servidor: %s\n"
+"Dispositivo: %s\n"
+"Chave de identidade: %s"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Uploading your picture…"
+msgstr "A carregar a sua imagem…"
+
+msgid "Profile picture changed"
+msgstr "A imagem do perfil mudou"
+
+msgid "Sending %s…"
+msgstr "A enviar %s…"
+
+msgid "Not sent: %s"
+msgstr "Não enviado: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi conectado"
+
+msgid "woke up"
+msgstr "acordei"

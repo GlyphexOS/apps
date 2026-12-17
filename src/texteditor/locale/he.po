@@ -1,0 +1,186 @@
+# texteditor: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "לא ניתן לשמור: %s"
+
+msgid "Saved"
+msgstr "נשמר"
+
+msgid "New text"
+msgstr "טקסט חדש"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · קובץ בינארי (לצפייה בלבד)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "לחץ על שורה כדי לערוך אותה  ·  הסר או לחץ על הצדדים כדי להעביר דפים"
+
+msgid "End of the file"
+msgstr "סוף התיקון"
+
+msgid "Line %s"
+msgstr "שורה %s"
+
+msgid "Edit from here"
+msgstr "ערוך מפה"
+
+msgid "Insert a line above"
+msgstr "הוספת שורה מעלה"
+
+msgid "Insert a line below"
+msgstr "הוספת שורה מתחת"
+
+msgid "Duplicate line"
+msgstr "שורה כפולה"
+
+msgid "Delete line"
+msgstr "מחיקת שורה"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "זהו קובץ בינארי: עריכת אותו תזיק לו"
+
+msgid "Lines %d–%d"
+msgstr "עמודים %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "הקובץ גדול: ערוך אותו חלק אחר חלק (לחץ על שורה)"
+
+msgid "Continued from the top"
+msgstr "ממשיכים מהפסגה"
+
+msgid "“%s” not found"
+msgstr "“%s” לא נמצא"
+
+msgid "Find"
+msgstr "מציאה"
+
+msgid "Save as"
+msgstr "שמור כ"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "Replace %s?"
+msgstr "להחליף את %s?"
+
+msgid "A file with that name exists there."
+msgstr "שם קיים קובץ בשם זה, אבל הוא לא נמצא ב-\"התקן."
+
+msgid "Replace"
+msgstr "תחליף"
+
+msgid "Save changes to %s?"
+msgstr "האם לשמור את השינויים ל-%s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "השינויים שלך אבדו אחרת."
+
+msgid "Don't save"
+msgstr "אל תחסכו"
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Save as…"
+msgstr "שמור כ…"
+
+msgid "Edit the whole file"
+msgstr "ערוך את כל הקובץ"
+
+msgid "Go to line…"
+msgstr "לעבור לשורה…"
+
+msgid "Go to line (1–%s)"
+msgstr "לעבור לשורה (1–%s)"
+
+msgid "Go"
+msgstr "מעבר"
+
+msgid "Find next"
+msgstr "חפש הבא"
+
+msgid "Don't wrap long lines"
+msgstr "אל תעטפו קווים ארוכים"
+
+msgid "Wrap long lines"
+msgstr "לולאת שורות ארוכות"
+
+msgid "Proportional font"
+msgstr "פונט יחסית"
+
+msgid "Monospace font"
+msgstr "פונט מונופייס"
+
+msgid "Text size…"
+msgstr "גודל הטקסט…"
+
+msgid "Text size"
+msgstr "גודל הטקסט"
+
+msgid "Small"
+msgstr "קטן"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Large"
+msgstr "גדול"
+
+msgid "Extra large"
+msgstr "גדול מדי"
+
+msgid "Hide line numbers"
+msgstr "מסתיר מספרי שורות"
+
+msgid "Show line numbers"
+msgstr "להראות מספרי שורות"
+
+msgid "Use Unix line endings (LF)"
+msgstr "השתמש בסופי שורות של יוניקס (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "השתמש בסוף שורות של Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "פורמט JSON"
+
+msgid "Reload from the card"
+msgstr "תטעין מחדש מהכרטיס"
+
+msgid "Text Editor"
+msgstr "עורך טקסט"
+
+msgid "Edit page"
+msgstr "עריכה דף"
+
+msgid "Cannot open %s: %s"
+msgstr "אי אפשר לפתוח %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "זה נראה כמו קובץ בינארי: מופיע כקרא רק"
+
+msgid "Start an empty file"
+msgstr "התחל קובץ ריק"
+
+msgid "Open a file…"
+msgstr "פתיחת קובץ…"
+
+msgid "Choose with the file manager"
+msgstr "בחר עם מנהל הקבצים"
+
+msgid "Open a text file"
+msgstr "פתיחת קובץ טקסט"

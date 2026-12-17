@@ -1,0 +1,246 @@
+# chess: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "%s wins by checkmate"
+msgstr "%s mat ile kazandı"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "Black"
+msgstr "Siyah"
+
+msgid "Checkmate: you win!"
+msgstr "Şah mat: kazandın!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Şah mat: Bilgisayar kazanır"
+
+msgid "Draw: stalemate"
+msgstr "Beraberlik: çıkmaz"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Tahmin: 50 hamle, yakalama veya piyon hareketi olmadan"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Tahmin: Mat için yeterli taş yok"
+
+msgid "Draw: the same position three times"
+msgstr "Çekim: Aynı pozisyonda üç kez"
+
+msgid "Two players"
+msgstr "İki oyuncu"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Siz (%s) vs bilgisayar · %s"
+
+msgid "Thinking…"
+msgstr "Düşünüyor…"
+
+msgid "%s to move%s"
+msgstr "%s hareket için%s"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "Sizin hamleniz%s"
+
+msgid " · you are in check!"
+msgstr " · Şimdi kontrol altındasın!"
+
+msgid "No moves yet"
+msgstr "Henüz hareket yok"
+
+msgid "Queen"
+msgstr "Kraliçe"
+
+msgid "Rook"
+msgstr "- Tepe"
+
+msgid "Bishop"
+msgstr "Bishop"
+
+msgid "Knight"
+msgstr "Şövalye"
+
+msgid "Promote to"
+msgstr "Teşvik et"
+
+msgid "Game over"
+msgstr "Oyun bitti"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d galibiyet, %d mağlubiyet, %d beraberlik."
+
+msgid "Look at the board"
+msgstr "Tahtaya bak"
+
+msgid "New game"
+msgstr "Yeni oyun"
+
+msgid "Search depth"
+msgstr "Arama derinliği"
+
+msgid "moves ahead it may look"
+msgstr "ileriye doğru hareket ediyor gibi görünebilir"
+
+msgid "%s plies"
+msgstr "%s katman"
+
+msgid "Thinking time"
+msgstr "Düşünme zamanı"
+
+msgid "the most it thinks per move"
+msgstr "her hamlede en fazla düşündüğü kadar"
+
+msgid "Randomness"
+msgstr "Rastgelelik"
+
+msgid "how loosely it picks among good moves"
+msgstr "iyi hamleler arasından ne kadar gevşek bir şekilde seçtiğini"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Hatalar"
+
+msgid "chance of a random move"
+msgstr "rastgele bir hareket şansı"
+
+msgid "Draws"
+msgstr "Beraber"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "0'ın altında kazanmaktan mutludur, 0'ın üzerinde oynamaya devam eder"
+
+msgid "avoids (%s)"
+msgstr "(%s)'den kaçınır"
+
+msgid "accepts (%s)"
+msgstr "kabul edilir (%s)"
+
+msgid "Piece activity"
+msgstr "Taş aktivitesi"
+
+msgid "how much it values active pieces"
+msgstr "aktif taşları ne kadar değerlendiriyor"
+
+msgid "King safety"
+msgstr "Kral güvenlik"
+
+msgid "how much it shelters its king"
+msgstr "kralını ne kadar çok koruyor"
+
+msgid "Pawn structure"
+msgstr "Piyon yapısı"
+
+msgid "passed, isolated pawns"
+msgstr "geçen, izole piyonlar"
+
+msgid "Positional weight"
+msgstr "Pozisyon ağırlığı"
+
+msgid "position against material"
+msgstr "maddeye karşı pozisyon"
+
+msgid "Custom computer"
+msgstr "Özel bilgisayar"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Opening book"
+msgstr "Açılış kitabı"
+
+msgid "known first moves, for variety"
+msgstr "çeşitlilik için bilinen ilk hamleler"
+
+msgid "Computer"
+msgstr "Bilgisayar"
+
+msgid "A friend"
+msgstr "Bir arkadaşım"
+
+msgid "YOU PLAY"
+msgstr "SEN OYNA"
+
+msgid "Random"
+msgstr "Rastgele"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d galibiyet · %d mağlubiyet · %d beraberlik bu seviye"
+
+msgid "No games at this level yet"
+msgstr "Bu seviyedeki oyunlar henüz yok"
+
+msgid "Adjust the custom computer…"
+msgstr "Özel bilgisayarı ayarla…"
+
+msgid "Start"
+msgstr "Başla"
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Hint"
+msgstr "İpucu"
+
+msgid "Flip"
+msgstr "Dönüştür"
+
+msgid "More"
+msgstr "Daha fazla"
+
+msgid "Thinking of a hint…"
+msgstr "Bir ipucu düşünüyorum…"
+
+msgid "Hint: %s"
+msgstr "İpucu: %s"
+
+msgid "Chess"
+msgstr "Satranç"
+
+msgid " · two players"
+msgstr " · iki oyuncu"
+
+msgid "Resign"
+msgstr "İstifa et"
+
+msgid "You resigned"
+msgstr "İstifa ettin"
+
+msgid "Hide coordinates"
+msgstr "Koordinatları gizle"
+
+msgid "Show coordinates"
+msgstr "Koordinatları göster"
+
+msgid "Custom computer…"
+msgstr "Özel bilgisayar…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Konum (FEN)'yi Notlar"
+
+msgid "Saved in Notes"
+msgstr "Notlar'da kaydedildi"

@@ -1,0 +1,246 @@
+# chess: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "简单"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "困难"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "%s wins by checkmate"
+msgstr "%s 将棋落下"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Checkmate: you win!"
+msgstr "将棋:你赢了！"
+
+msgid "Checkmate: the computer wins"
+msgstr "计算机胜利"
+
+msgid "Draw: stalemate"
+msgstr "平局：僵局"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "平局:50步,不包括俘虏或兵移动"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "平局:没有足够的棋子可以进行质子"
+
+msgid "Draw: the same position three times"
+msgstr "抽牌:同一位置三次"
+
+msgid "Two players"
+msgstr "两个玩家"
+
+msgid "You (%s) vs computer · %s"
+msgstr ""
+
+msgid "Thinking…"
+msgstr "思考中…"
+
+msgid "%s to move%s"
+msgstr "%s 要移动%s"
+
+msgid " · check!"
+msgstr " · 检查！"
+
+msgid "Your move%s"
+msgstr "你的移动%s"
+
+msgid " · you are in check!"
+msgstr " · 你是检查！"
+
+msgid "No moves yet"
+msgstr "还没有移动"
+
+msgid "Queen"
+msgstr "女王"
+
+msgid "Rook"
+msgstr "塔楼"
+
+msgid "Bishop"
+msgstr "主教"
+
+msgid "Knight"
+msgstr "骑士"
+
+msgid "Promote to"
+msgstr "晋升到"
+
+msgid "Game over"
+msgstr "游戏结束"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d胜，%d负，%d平。"
+
+msgid "Look at the board"
+msgstr "看看这个板子"
+
+msgid "New game"
+msgstr "新游戏"
+
+msgid "Search depth"
+msgstr "搜索深度"
+
+msgid "moves ahead it may look"
+msgstr "向前推进"
+
+msgid "%s plies"
+msgstr "%s 层"
+
+msgid "Thinking time"
+msgstr "思考的时间"
+
+msgid "the most it thinks per move"
+msgstr "最大它认为每次移动"
+
+msgid "Randomness"
+msgstr "随机性"
+
+msgid "how loosely it picks among good moves"
+msgstr "它在好动作中选择的多么松散"
+
+msgid "%s cp"
+msgstr "%s 参见"
+
+msgid "Mistakes"
+msgstr "错误"
+
+msgid "chance of a random move"
+msgstr "随机移动的机会"
+
+msgid "Draws"
+msgstr "平局"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "低于0它很乐意抽奖,高于0它继续玩"
+
+msgid "avoids (%s)"
+msgstr "避免 ( %s )"
+
+msgid "accepts (%s)"
+msgstr "接受 ( %s )"
+
+msgid "Piece activity"
+msgstr "活动"
+
+msgid "how much it values active pieces"
+msgstr "多少它重视有效的棋子"
+
+msgid "King safety"
+msgstr "国王安全"
+
+msgid "how much it shelters its king"
+msgstr "如何庇护它的国王"
+
+msgid "Pawn structure"
+msgstr "兵结构"
+
+msgid "passed, isolated pawns"
+msgstr "通过,孤立的兵"
+
+msgid "Positional weight"
+msgstr "位置权重"
+
+msgid "position against material"
+msgstr "对物质的立场"
+
+msgid "Custom computer"
+msgstr "定制电脑"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Opening book"
+msgstr "开本"
+
+msgid "known first moves, for variety"
+msgstr "已知的第一步,为了多样性"
+
+msgid "Computer"
+msgstr "电脑"
+
+msgid "A friend"
+msgstr "一个朋友"
+
+msgid "YOU PLAY"
+msgstr "你来演奏"
+
+msgid "Random"
+msgstr "随机"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d胜 · %d负 · %d平"
+
+msgid "No games at this level yet"
+msgstr "尚无此级别的比赛"
+
+msgid "Adjust the custom computer…"
+msgstr "调整自定义计算机…"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "New"
+msgstr "新建"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Hint"
+msgstr "提示"
+
+msgid "Flip"
+msgstr "翻开"
+
+msgid "More"
+msgstr "更多"
+
+msgid "Thinking of a hint…"
+msgstr "想到一个提示…"
+
+msgid "Hint: %s"
+msgstr "提示: %s"
+
+msgid "Chess"
+msgstr "国际象棋"
+
+msgid " · two players"
+msgstr " · 两个玩家"
+
+msgid "Resign"
+msgstr "辞职"
+
+msgid "You resigned"
+msgstr "你辞职了"
+
+msgid "Hide coordinates"
+msgstr "隐藏坐标"
+
+msgid "Show coordinates"
+msgstr "显示坐标"
+
+msgid "Custom computer…"
+msgstr "自定义计算机…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "将位置(FEN)复制到注释中"
+
+msgid "Saved in Notes"
+msgstr "已保存在笔记中"

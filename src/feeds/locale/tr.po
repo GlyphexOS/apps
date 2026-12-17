@@ -1,0 +1,290 @@
+# feeds: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "Dünya haberleri"
+
+msgid "Technology"
+msgstr "Teknoloji"
+
+msgid "Science"
+msgstr "Bilim"
+
+msgid "Books and culture"
+msgstr "Kitaplar ve kültür"
+
+msgid "E-readers and manga"
+msgstr "E-kitap okuyucuları ve manga"
+
+msgid "Comics"
+msgstr "Çizgi romanlar"
+
+msgid "Essays and long reads"
+msgstr "Denemeler ve uzun okuma"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d yeni makale"
+msgstr[1] "%d yeni makale"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi kapalı. Haberleri almak için üst çubuğunda aç."
+
+msgid "Looking for news…"
+msgstr "Haberler arıyorum…"
+
+msgid "Nothing new"
+msgstr "Yeni bir şey yok"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d feed cevap vermedi"
+msgstr[1] "%d feed cevap vermedi"
+
+msgid "Open in the Browser"
+msgstr "Tarayıcında Aç"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Web sayfalarını açmak için App Store'dan Tarayıcıyı yükleyin. Adres kopyalandı."
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Bu feed sadece manşetleri gönderir. Sayfanın ortasına dokunun, sonra Tam metin'e dokunun."
+
+msgid "Loading the whole article…"
+msgstr "Tüm makale yükleniyor…"
+
+msgid "Not loaded: %s"
+msgstr "Yüklenmemiş: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Bu sayfada makale metni bulunmamıştır. Tarayıcınız bunu gösterebilir."
+
+msgid "The last article"
+msgstr "Son makale"
+
+msgid "The first article"
+msgstr "İlk makale"
+
+msgid "Copy the address"
+msgstr "Adresi kopyala"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Starred"
+msgstr "Yıldızlı"
+
+msgid "Star"
+msgstr "Yıldız"
+
+msgid "Kept under Starred"
+msgstr "Starred altında tutuldu"
+
+msgid "No longer starred"
+msgstr "Artık başrolde değil"
+
+msgid "Full text"
+msgstr "Tam metin"
+
+msgid "Browser"
+msgstr "Tarayıcınız"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Unread"
+msgstr "Okunmamış"
+
+msgid "Mark everything here as read?"
+msgstr "Buradaki her şeyi okunmuş olarak işaretleyin mi?"
+
+msgid "Mark as read"
+msgstr "Okunmuş olarak işaretle"
+
+msgid "Nothing unread."
+msgstr "Okunmamış hiçbir şey yok."
+
+msgid "Nothing here yet."
+msgstr "Burada henüz bir şey yok."
+
+msgid "Add a feed"
+msgstr "Bir feed ekle"
+
+msgid "The address of a feed or a website"
+msgstr "Bir feed veya web sitesinin adresi"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Looking for feeds…"
+msgstr "Feedler aranıyor…"
+
+msgid "No feed was found there."
+msgstr "Orada hiçbir yem bulunmadı."
+
+msgid "%s added"
+msgstr "%s eklendi"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Eklendi ama henüz yüklenmedi: %s"
+
+msgid "Which one?"
+msgstr "- Hangisi?"
+
+msgid "Tap to switch on or off"
+msgstr "Açmak veya kapatmak için dokun"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d yem"
+msgstr[1] "%d besleme"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "Bir başka feed…"
+
+msgid "By the address of the feed or the website"
+msgstr "Feed veya web sitesinin adresi ile"
+
+msgid "Import an OPML file…"
+msgstr "Bir OPML dosyası ithal et…"
+
+msgid "The list of feeds from another reader"
+msgstr "Başka bir okuyucudan gelen feedlerin listesi"
+
+msgid "Choose an OPML file"
+msgstr "Bir OPML dosyası seçin"
+
+msgid "Add feeds"
+msgstr "Feedler ekle"
+
+msgid "Don't notify about new articles"
+msgstr "Yeni makaleler hakkında bildirim verme"
+
+msgid "Notify about new articles"
+msgstr "Yeni makaleler hakkında bilgilendirir"
+
+msgid "Looking for news in the background is now on."
+msgstr "Arka planda haber araması artık başlamıştır."
+
+msgid "Show what the feed sends"
+msgstr "Feedin ne gönderdiğini gösterir"
+
+msgid "Always load the whole article"
+msgstr "Her zaman tüm makaleyi yükle"
+
+msgid "Folder…"
+msgstr "Dizin…"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Rename…"
+msgstr "Adı Değiştir…"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove %s?"
+msgstr "%s'yi silmek mi?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Makaleleri silinir, yıldızlı olanlar da."
+
+msgid "Look for news in the background"
+msgstr "Arka planda haberlere bak"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Okuyucu uyanık ve Wi-Fi'de olduğu sürece. Küçük bir pil kullanır."
+
+msgid "How often"
+msgstr "Ne sıklıkla"
+
+msgid "every %s"
+msgstr "her %s"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Seçtiğiniz feedler için: ilk ekranda bir feede dokunun ve tutun"
+
+msgid "Pictures"
+msgstr "Resimler"
+
+msgid "Export the list of feeds"
+msgstr "Feed listesini ihraç et"
+
+msgid "As an OPML file in Documents"
+msgstr "Docs"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Dosyalar/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Yüklenen resimleri sil"
+
+msgid "Deleted"
+msgstr "Silindi"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Feeds"
+msgstr "Feedler"
+
+msgid "Choose feeds"
+msgstr "Feedleri seç"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Birçok dilde haberler, bilim, kitaplar, çizgi romanlar; veya herhangi bir web sitesi"
+
+msgid "All articles"
+msgstr "Tüm makaleler"
+
+msgid "Checked %s"
+msgstr "%s kontrol edildi"
+
+msgid "Not loaded yet"
+msgstr "Henüz yüklenmedi"
+
+msgid "Last look: %s"
+msgstr "Son görüntü: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d feed eklendi"
+msgstr[1] "%d feed eklendi"
+
+msgid "not a feed"
+msgstr "bir feed değil"
+
+msgid "the server answered %d"
+msgstr "sunucu %d cevabı verdi"
+
+msgid "the feed could not be read"
+msgstr "feed okunamamıştır"

@@ -1,0 +1,69 @@
+# minesweeper: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "มือใหม่"
+
+msgid "Intermediate"
+msgstr "ระดับกลาง"
+
+msgid "Expert"
+msgstr "ผู้เชี่ยวชาญ"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "Cleared!"
+msgstr "คลี่คลาย!"
+
+msgid "Boom!"
+msgstr "บูม!"
+
+msgid "Time %s s%s"
+msgstr "เวลา %s s%s"
+
+msgid " · a new best time"
+msgstr " · ทำเวลาใหม่ที่เร็วที่สุด"
+
+msgid "You opened a mine."
+msgstr "นายเปิดเหมือง."
+
+msgid "Look"
+msgstr ""
+
+msgid "New game"
+msgstr "เกมใหม่"
+
+msgid "%s · %s mines left"
+msgstr "%s · เหลือระเบิด %s เหลืออยู่"
+
+msgid "  ·  best %s s"
+msgstr "  ·  ดีที่สุด %s s"
+
+msgid "Flag: on"
+msgstr "ธง: เปิด"
+
+msgid "Flag: off"
+msgstr "แฟล็ก: ปิด"
+
+msgid "Level"
+msgstr "ระดับ"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s ระเบิด%s"
+
+msgid " · best %s s"
+msgstr " · ดีที่สุด %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, ระเบิด %s (คลิกเพื่อเปลี่ยน)"
+
+msgid "Columns, rows, mines"
+msgstr "คอลัมน์ แถว เหมือง ขุดเจาะ"
+
+msgid "Play"
+msgstr "เล่าเรื่อง"

@@ -1,0 +1,246 @@
+# chess: it
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Facile"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "Hard"
+msgstr "Difficile"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid "%s wins by checkmate"
+msgstr "%s vince per scacco matto"
+
+msgid "White"
+msgstr "Bianco"
+
+msgid "Black"
+msgstr "Nero"
+
+msgid "Checkmate: you win!"
+msgstr "Scacco matto: vinci!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Scacco matto: il computer vince"
+
+msgid "Draw: stalemate"
+msgstr "Pareggio: stasi"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Pareggio: 50 mosse senza cattura o mossa di pedone"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Pugno: non ci sono abbastanza pezzi per dare matto"
+
+msgid "Draw: the same position three times"
+msgstr "Draw: la stessa posizione tre volte"
+
+msgid "Two players"
+msgstr "Due giocatori"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Tu (%s) contro il computer · %s"
+
+msgid "Thinking…"
+msgstr "Sto pensando…"
+
+msgid "%s to move%s"
+msgstr "%s per spostare%s"
+
+msgid " · check!"
+msgstr " · check!"
+
+msgid "Your move%s"
+msgstr "La tua mossa%s"
+
+msgid " · you are in check!"
+msgstr " · sei in scacco!"
+
+msgid "No moves yet"
+msgstr "Nessuna mossa ancora"
+
+msgid "Queen"
+msgstr "Regina"
+
+msgid "Rook"
+msgstr "Torre"
+
+msgid "Bishop"
+msgstr "Vescovo"
+
+msgid "Knight"
+msgstr "Cavaliere"
+
+msgid "Promote to"
+msgstr "Promuovi a"
+
+msgid "Game over"
+msgstr "Game over"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d vittorie, %d sconfitte, %d pareggi."
+
+msgid "Look at the board"
+msgstr "Guarda la lavagna"
+
+msgid "New game"
+msgstr "Nuova partita"
+
+msgid "Search depth"
+msgstr "Profondità di ricerca"
+
+msgid "moves ahead it may look"
+msgstr "si muove in avanti"
+
+msgid "%s plies"
+msgstr "%s strati"
+
+msgid "Thinking time"
+msgstr "Tempo di riflessione"
+
+msgid "the most it thinks per move"
+msgstr "il massimo che pensa per mossa"
+
+msgid "Randomness"
+msgstr "Casualità"
+
+msgid "how loosely it picks among good moves"
+msgstr "quanto vagamente sceglie tra le buone mosse"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Errori"
+
+msgid "chance of a random move"
+msgstr "probabilità di una mossa casuale"
+
+msgid "Draws"
+msgstr "Parità"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "sotto 0 è felice di disegnare, sopra 0 gioca"
+
+msgid "avoids (%s)"
+msgstr "evita (%s)"
+
+msgid "accepts (%s)"
+msgstr "accetta (%s)"
+
+msgid "Piece activity"
+msgstr "Attività del pezzo"
+
+msgid "how much it values active pieces"
+msgstr "quanto apprezza i pezzi attivi"
+
+msgid "King safety"
+msgstr "Sicurezza al massimo"
+
+msgid "how much it shelters its king"
+msgstr "quanto protegge il suo re"
+
+msgid "Pawn structure"
+msgstr "Struttura a pedine"
+
+msgid "passed, isolated pawns"
+msgstr "pedine passate, isolate"
+
+msgid "Positional weight"
+msgstr "Peso posizionale"
+
+msgid "position against material"
+msgstr "posizione contro il materiale"
+
+msgid "Custom computer"
+msgstr "Computer personalizzato"
+
+msgid "Reset"
+msgstr "Ripristina"
+
+msgid "Opening book"
+msgstr "Libro di apertura"
+
+msgid "known first moves, for variety"
+msgstr "prime mosse conosciute, per varietà"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "A friend"
+msgstr "Un amico"
+
+msgid "YOU PLAY"
+msgstr "TU SUONI"
+
+msgid "Random"
+msgstr "Casuale"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d vittorie · %d sconfitte · %d pareggi a questo livello"
+
+msgid "No games at this level yet"
+msgstr "Ancora nessuna partita a questo livello"
+
+msgid "Adjust the custom computer…"
+msgstr "Regola il computer personalizzato…"
+
+msgid "Start"
+msgstr "Inizia"
+
+msgid "New"
+msgstr "Nuovo"
+
+msgid "Undo"
+msgstr "Annulla"
+
+msgid "Hint"
+msgstr "Suggerimento"
+
+msgid "Flip"
+msgstr "Capovolgi"
+
+msgid "More"
+msgstr "Altro"
+
+msgid "Thinking of a hint…"
+msgstr "Pensando ad un suggerimento…"
+
+msgid "Hint: %s"
+msgstr "Suggerimento: %s"
+
+msgid "Chess"
+msgstr "Scacchi"
+
+msgid " · two players"
+msgstr " · due giocatori"
+
+msgid "Resign"
+msgstr "Dimettetevi"
+
+msgid "You resigned"
+msgstr "Hai dato le dimissioni"
+
+msgid "Hide coordinates"
+msgstr "Nascondi le coordinate"
+
+msgid "Show coordinates"
+msgstr "Mostra le coordinate"
+
+msgid "Custom computer…"
+msgstr "Personalizzato computer…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Copia posizione (FEN) in Note"
+
+msgid "Saved in Notes"
+msgstr "Salvato in Note"

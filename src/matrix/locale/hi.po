@@ -1,0 +1,720 @@
+# matrix: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "“%s” पर मैट्रिक्स सर्वर तक नहीं पहुंच सका। पता और वाई-फाई जाँचें।"
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "यह सर्वर केवल एकल साइन-इन की अनुमति देता है। दूसरे उपकरण पर लॉग इन करें, वहां एक लॉगिन टोकन बनाएं (या “टोकन के साथ लॉग इन” का उपयोग करें), और इसे यहाँ प्रविष्ट करें।"
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "कोबो क्लारा एचडी पर ग्लिफ़ेक्सओएस"
+
+msgid "Sign-in failed: %s"
+msgstr "साइन-इन असफल: %s"
+
+msgid "Cannot reach that server."
+msgstr "उस सर्वर तक पहुंच नहीं सका।"
+
+msgid "The server signed this device out."
+msgstr "सर्वर ने इस उपकरण पर हस्ताक्षर किए हैं।"
+
+msgid "Invitation"
+msgstr "निमंत्रण"
+
+msgid "Empty room"
+msgstr "खाली कमरा है"
+
+msgid " and %s others"
+msgstr " और %s अन्य"
+
+msgid "Message deleted"
+msgstr "संदेश मिटाया गया"
+
+msgid "Waiting for the key to this message…"
+msgstr "इस संदेश के लिए कुंजी की प्रतीक्षा कर रहा है…"
+
+msgid "%s is now %s"
+msgstr "%s अब %s है"
+
+msgid "%s changed their picture"
+msgstr "%s ने अपनी तस्वीर बदली है"
+
+msgid " joined"
+msgstr " शामिल हो गया"
+
+msgid " left"
+msgstr " बाएं"
+
+msgid " was invited"
+msgstr " मुझे आमंत्रित किया गया था"
+
+msgid " was banned"
+msgstr " पर प्रतिबंध लगा दिया गया था"
+
+msgid " asked to join"
+msgstr " शामिल होने के लिए कहा गया"
+
+msgid "%s named the room “%s”"
+msgstr "%s ने कमरे का नाम “%s” रखा है"
+
+msgid "%s changed the topic"
+msgstr "%s ने विषय बदल दिया है"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "यहाँ संदेश अंत-से-अंत एन्क्रिप्टेड हैं"
+
+msgid "%s created the room"
+msgstr "%s ने यह कक्ष बनाया है"
+
+msgid "%s changed the room picture"
+msgstr "%s ने कमरे की तस्वीर बदल दी है"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "इस उपकरण को कुंजी मिलने से पहले भेजा गया: अपने अन्य उपकरणों और कुंजी बैकअप के बारे में पूछ रहा है…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "(%s) को डिक्रिप्ट करने में अक्षम"
+
+msgid "You"
+msgstr "आप"
+
+msgid "sent a picture"
+msgstr "एक तस्वीर भेजी"
+
+msgid "sent %s"
+msgstr "%s भेजा गया"
+
+msgid "a file"
+msgstr "एक फ़ाइल"
+
+msgid "New message"
+msgstr "नया संदेश"
+
+msgid "Sent a picture"
+msgstr "एक तस्वीर भेजी"
+
+msgid "Sent a file"
+msgstr "एक फ़ाइल भेजी गई है"
+
+msgid "Encrypted message"
+msgstr "एनक्रिप्टेड संदेश"
+
+msgid "%s new messages · %s"
+msgstr "%s नए संदेश · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s ने आपको %s में आमंत्रित किया है"
+
+msgid "no answer for 150 s"
+msgstr "150 सेकंड के लिए कोई जवाब नहीं"
+
+msgid "The file is gone."
+msgstr "फ़ाइल गायब हो गई है।"
+
+msgid "The file is larger than 50 MB."
+msgstr "फ़ाइल 50 मेगाबाइट से बड़ी है।"
+
+msgid "Cannot read the file."
+msgstr "फ़ाइल पढ़ नहीं सका।"
+
+msgid "upload failed: %s"
+msgstr "अपलोड असफल: %s"
+
+msgid "Cannot read the picture"
+msgstr "छवि को पढ़ नहीं सका"
+
+msgid "the file was changed"
+msgstr "फ़ाइल बदली गई थी"
+
+msgid "no file"
+msgstr "कोई फ़ाइल नहीं"
+
+msgid "cannot write %s"
+msgstr "%s लिख नहीं सकता"
+
+msgid "could not decrypt: %s"
+msgstr "डिक्रिप्ट नहीं कर सका: %s"
+
+msgid "Matrix"
+msgstr "मैट्रिक्स"
+
+msgid "Sign in to your account"
+msgstr "अपने खाते में लॉग इन करें"
+
+msgid "Homeserver"
+msgstr "होमसर्वर"
+
+msgid "Login token"
+msgstr "लॉगिन टोकन"
+
+msgid "From another signed-in device"
+msgstr "एक अन्य साइन इन किए गए उपकरण से"
+
+msgid "User name"
+msgstr "उपयोगकर्ता नाम"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "पासवर्ड"
+
+msgid "Sign in"
+msgstr "साइन इन करें"
+
+msgid "Sign in with a password instead"
+msgstr "इसके बजाय पासवर्ड के साथ लॉग इन करें"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "टोकन के साथ लॉग इन करें (एकल साइन-इन सर्वर)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "इस उपकरण पर संदेश अंत-से-अंत एन्क्रिप्टेड होते हैं। लॉगइन करने के बाद आप इसे अपने फोन या कंप्यूटर से, या अपनी रिकवरी कुंजी के साथ सत्यापित कर सकते हैं, पुराने एनक्रिप्टेड संदेशों को पढ़ने के लिए।"
+
+msgid "Fill in every field first"
+msgstr "पहले हर क्षेत्र को भरें"
+
+msgid "Signing in…"
+msgstr "लॉगइन कर रहा है…"
+
+msgid "Could not sign in"
+msgstr "लॉगइन नहीं कर सका"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "This device is verified"
+msgstr "यह उपकरण सत्यापित है"
+
+msgid "Could not sign this device: %s"
+msgstr "इस उपकरण पर हस्ताक्षर नहीं कर सका: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "बैकअप से कुंजियों को बहाल किया जा रहा है…"
+
+msgid "%s room keys restored"
+msgstr "%s रूम कुंजियाँ बहाल की गईं"
+
+msgid "Recovery key or security passphrase"
+msgstr "रिकवरी कुंजी या सुरक्षा पासफ्रेज"
+
+msgid "EsTc …"
+msgstr "EsTc … EsTc…"
+
+msgid "Unlock"
+msgstr "ताला खोलो"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "रिकवरी कुंजी जिसे आपने सुरक्षित बैकअप सेटअप करने के दौरान सहेजा था (48 अक्षर और अंकों को4के समूह में), या आपका सुरक्षा पासफ्रेज।"
+
+msgid "Not unlocked"
+msgstr "ताला नहीं लगा है"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "ताला खोल दिया गया, लेकिन वहां कुछ भी भंडारित नहीं था"
+
+msgid "Unlocked: %s secrets"
+msgstr "अनलॉक: %s secrets"
+
+msgid "Waiting for your account data…"
+msgstr "आपके खाता डेटा के लिए इंतज़ार कर रहा है…"
+
+msgid "Verify this device"
+msgstr "इस उपकरण की सत्यापित करें"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "अपने एनक्रिप्टेड संदेशों को यहाँ पढ़ने और अन्य लोगों को इस उपकरण पर भरोसा करने के लिए, इसे किसी दूसरे उपकरण से सत्यापित करें जिसमें आप लॉग इन हैं या अपनी रिकवरी कुंजी के साथ।"
+
+msgid "Later"
+msgstr "बाद में"
+
+msgid "Recovery key"
+msgstr "रिकवरी कुंजी"
+
+msgid "Other device"
+msgstr "अन्य उपकरण"
+
+msgid "Cancelled on the Kobo"
+msgstr "कोबो पर रद्द"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "अपने फोन या कंप्यूटर पर एलिमेंट (या कोई और मैट्रिक्स ऐप) खोलें। इस उपकरण की पुष्टि करने के लिए एक अनुरोध वहां दिखाई देता है: इसे स्वीकार करें।"
+
+msgid "Waiting for your other device…"
+msgstr "अपने अन्य उपकरण के लिए इंतज़ार कर रहा है…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "आपका उपकरण “%s” इसकी सत्यापित करना चाहता है।"
+
+msgid "Not now"
+msgstr "अभी नहीं"
+
+msgid "Declined"
+msgstr "अस्वीकृत"
+
+msgid "Verify"
+msgstr "सत्यापित करें"
+
+msgid "Connecting to your other device…"
+msgstr "अपने अन्य उपकरण से जुड़ रहा है…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "जाँचें कि क्या आपके दूसरे उपकरण में भी वही इमोजीज दिखाई दे रहे हैं, उसी क्रम में:"
+
+msgid "Numbers: %s"
+msgstr "संख्याएँ: %s"
+
+msgid "They don't match"
+msgstr "ये मेल नहीं खाते हैं"
+
+msgid "They match"
+msgstr "वे मेल खाते हैं"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "अपने अन्य उपकरण की पुष्टि के लिए इंतज़ार कर रहा है…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "सत्यापित। यह उपकरण अब आपके एनक्रिप्टेड संदेशों को पढ़ सकता है और आपके अन्य उपकरणों द्वारा भरोसा किया जाता है।"
+
+msgid "Verification stopped%s"
+msgstr "सत्यापन रोक दिया गया%s"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Try again"
+msgstr "फिर कोशिश करें"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "इस उपकरण की सत्यापन के लिए किसी अन्य उपकरण का उपयोग करें जिसमें आप लॉग इन हैं (फोन या कंप्यूटर)। आप कुछ इमॉजि की तुलना करेंगे।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Start"
+msgstr "शुरू करें"
+
+msgid "Verification request"
+msgstr "सत्यापन अनुरोध"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "आपके अन्य उपकरणों में से एक इस कोबो की सत्यापन करना चाहता है।"
+
+msgid "Offline: %s"
+msgstr "ऑफ़लाइन: %s"
+
+msgid "Connecting…"
+msgstr "कनेक्ट हो रहा है…"
+
+msgid "This device is not verified yet"
+msgstr "यह उपकरण अभी तक सत्यापित नहीं है"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "बहुत से ऐप्स पृष्ठभूमि में चल रहे हैं: मैट्रिक्स बंद हो जाता है"
+
+msgid "Chats"
+msgstr "चैट्स"
+
+msgid "New chat with…"
+msgstr "साथ नई चैट…"
+
+msgid "Start a chat with"
+msgstr "के साथ एक चैट शुरू करें"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "मैट्रिक्स आईडी @name:server की तरह दिखता है"
+
+msgid "Creating the chat…"
+msgstr "चैट बनाया जा रहा है…"
+
+msgid "Join a room…"
+msgstr "एक कमरे में शामिल हों…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "कमरे का पता"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "शामिल हो जाओ"
+
+msgid "Joining…"
+msgstr "शामिल हो रहा है…"
+
+msgid "From %s"
+msgstr "%s से"
+
+msgid "muted"
+msgstr "म्यूट"
+
+msgid "%s invited you."
+msgstr "%s ने आपको आमंत्रित किया है।"
+
+msgid "Decline"
+msgstr "अस्वीकार"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "अभी तक कोई चैट नहीं है। एक शुरू करने के लिए + पर टैप करें।"
+
+msgid "Loading your chats…"
+msgstr "आपके चैट्स लोड हो रहे हैं…"
+
+msgid "That chat is not available"
+msgstr "वह चैट उपलब्ध नहीं है"
+
+msgid "Encrypted · "
+msgstr "· "
+
+msgid "%s members"
+msgstr "%s सदस्य"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "पुराने संदेशों के लिए दाएं स्विच करें या यहां टैप करें"
+
+msgid "Beginning of the conversation"
+msgstr "बातचीत की शुरुआत"
+
+msgid "a message"
+msgstr "एक संदेश"
+
+msgid "Sending…"
+msgstr "भेज रहा है…"
+
+msgid "Loading the picture…"
+msgstr "तस्वीर लोड हो रही है…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "डाउनलोड करने के लिए %stap"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "भेजा नहीं गया: %s (दोबारा कोशिश करने के लिए पकड़े रखें)"
+
+msgid "(edited)"
+msgstr "(संपादित)"
+
+msgid "Loading older messages…"
+msgstr "पुराने संदेश लोड हो रहे हैं…"
+
+msgid "Opening the picture…"
+msgstr "तस्वीर खोल रहा है…"
+
+msgid "Could not open: %s"
+msgstr "खोल नहीं सका: %s"
+
+msgid "Picture from %s"
+msgstr "%s से छवि"
+
+msgid "Downloading %s…"
+msgstr "%s डाउनलोड कर रहा है…"
+
+msgid "the file"
+msgstr "फ़ाइल"
+
+msgid "Download failed: %s"
+msgstr "डाउनलोड असफल: %s"
+
+msgid "Download complete"
+msgstr "डाउनलोड पूरा"
+
+msgid "%s is in Downloads"
+msgstr "%s डाउनलोड्स में है"
+
+msgid "Edit message"
+msgstr "संदेश संपादित करें"
+
+msgid "Reply to %s"
+msgstr "%s को जवाब दें"
+
+msgid "Message"
+msgstr "संदेश"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Send"
+msgstr "भेजें"
+
+msgid "Send again"
+msgstr "फिर से भेजें"
+
+msgid "Reply"
+msgstr "जवाब"
+
+msgid "React…"
+msgstr "प्रतिक्रिया करें…"
+
+msgid "React"
+msgstr "रिएक्ट"
+
+msgid "👍  Thumbs up"
+msgstr "👍  अंगूठे ऊपर"
+
+msgid "❤  Heart"
+msgstr "❤  दिल"
+
+msgid "😂  Laugh"
+msgstr "😂  हंसो"
+
+msgid "😮  Surprised"
+msgstr "😮  आश्चर्य हुआ"
+
+msgid "🎉  Party"
+msgstr "🎉 पार्टी"
+
+msgid "😢  Sad"
+msgstr "😢  दुखी"
+
+msgid "👎  Thumbs down"
+msgstr "👎  अंगूठे नीचे"
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Delete this message?"
+msgstr "इस संदेश को मिटाएं?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "यह चैट में सभी के लिए हटा दिया जाता है।"
+
+msgid "Details"
+msgstr "विवरण"
+
+msgid "From: %s"
+msgstr "से: %s"
+
+msgid "Sent: %s"
+msgstr "भेजा: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "एनक्रिप्टेड: अभी तक डिक्रिप्ट नहीं किया गया है"
+
+msgid "Encrypted (end-to-end)"
+msgstr "एनक्रिप्टेड (एंड-टू-एंड)"
+
+msgid "Event: %s"
+msgstr "घटना: %s"
+
+msgid "Write an encrypted message…"
+msgstr "एक एनक्रिप्टेड संदेश लिखें…"
+
+msgid "Write a message…"
+msgstr "एक संदेश लिखें…"
+
+msgid "Send a file"
+msgstr "एक फ़ाइल भेजें"
+
+msgid "Topic"
+msgstr "विषय"
+
+msgid "End-to-end encrypted"
+msgstr "अंत-से-अंत एन्क्रिप्टेड"
+
+msgid "Not encrypted"
+msgstr "एनक्रिप्टेड नहीं"
+
+msgid "Only the people here can read the messages"
+msgstr "केवल यहाँ के लोग ही संदेश पढ़ सकते हैं"
+
+msgid "The server can read the messages"
+msgstr "सर्वर संदेश पढ़ सकता है"
+
+msgid "Notifications: off"
+msgstr "अधिसूचनाएं: बंद"
+
+msgid "Notifications: on"
+msgstr "अधिसूचनाएं: चालू"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "इस चैट के लिए उन्हें %s में बदलने के लिए टैप करें"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "इस चैट को छोड़ दें"
+
+msgid "Leave “%s”?"
+msgstr "“%s” छोड़ें?"
+
+msgid "You stop receiving its messages."
+msgstr "आप उसके संदेश प्राप्त करना बंद कर देते हैं।"
+
+msgid "Leave"
+msgstr "चले जाओ"
+
+msgid "Chat"
+msgstr "चैट"
+
+msgid "On"
+msgstr "चालू"
+
+msgid "Off"
+msgstr "बंद"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  अपना नाम बदलने के लिए टैप करें"
+
+msgid "Display name"
+msgstr "प्रदर्शित नाम"
+
+msgid "Name changed"
+msgstr "नाम बदल गया"
+
+msgid "Profile picture"
+msgstr "प्रोफाइल फोटो"
+
+msgid "Choose a picture with the file manager"
+msgstr "फ़ाइल प्रबंधक के साथ एक छवि चुनें"
+
+msgid "Your profile picture"
+msgstr "आपकी प्रोफ़ाइल तस्वीर"
+
+msgid "Notifications"
+msgstr "सूचनाएँ"
+
+msgid "New messages in the system notifications"
+msgstr "सिस्टम अधिसूचनाओं में नए संदेश"
+
+msgid "Show message text in notifications"
+msgstr "अधिसूचनाओं में संदेश पाठ दिखाएँ"
+
+msgid "Keep running in the background"
+msgstr "पृष्ठभूमि में चलना जारी रखें"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "ऐप को छोड़ने से यह (सूचनाओं के लिए) जुड़ा रहता है। बंद: बाहर निकलने पर इसे बंद कर देता है।"
+
+msgid "Send read receipts"
+msgstr "पढ़ने की पुष्टि भेजें"
+
+msgid "Others see when you read their messages"
+msgstr "जब आप उनके संदेश पढ़ते हैं तो अन्य लोग देखते हैं"
+
+msgid "This device: %s"
+msgstr "यह उपकरण: %s"
+
+msgid "not verified"
+msgstr "सत्यापित नहीं"
+
+msgid "Key %s…"
+msgstr "कुंजी %s…"
+
+msgid "Verify with another device"
+msgstr "अन्य उपकरण के साथ जांच लें"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "अपने फोन या कंप्यूटर के साथ इमोजियों की तुलना करें"
+
+msgid "Use recovery key or passphrase"
+msgstr "रिकवरी कुंजी या पासफ्रेज का उपयोग करें"
+
+msgid "Verifies this device and restores old messages"
+msgstr "इस उपकरण की सत्यापन करता है और पुराने संदेशों को बहाल करता है"
+
+msgid "Restore messages from key backup"
+msgstr "कुंजी बैकअप से संदेशों को बहाल करें"
+
+msgid "%s room keys on this device"
+msgstr "इस उपकरण पर %s रूम कुंजियाँ हैं"
+
+msgid "Sessions"
+msgstr "सत्र"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "आपके साइन इन किए गए उपकरण: नाम बदलें, साइन आउट करें"
+
+msgid "Loading your sessions…"
+msgstr "अपने सत्र लोड कर रहा है…"
+
+msgid " (this device)"
+msgstr " (यह उपकरण)"
+
+msgid "Rename"
+msgstr "नाम बदलें"
+
+msgid "Session name"
+msgstr "सत्र नाम"
+
+msgid "Renamed"
+msgstr "नाम बदल दिया गया"
+
+msgid "Sign out this session"
+msgstr "इस सत्र से लॉग आउट करें"
+
+msgid "Your password (to confirm)"
+msgstr "आपका पासवर्ड (पुष्टि के लिए)"
+
+msgid "Sign out"
+msgstr "साइन आउट करें"
+
+msgid "Signed out"
+msgstr "साइन आउट"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "जब तक आप फिर से सत्यापित नहीं करते, तब तक यहाँ गुप्त संदेश पढ़ने योग्य नहीं होते हैं"
+
+msgid "Sign out of %s?"
+msgstr "%s से लॉग आउट करें?"
+
+msgid "This device's keys are deleted."
+msgstr "इस उपकरण की कुंजियाँ मिटाई गई हैं।"
+
+msgid "Signing out…"
+msgstr "लॉगआउट कर रहा है…"
+
+msgid "About"
+msgstr "परिचय"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "ग्लाइफेक्सओएस के लिए मैट्रिक्स क्लाइंट · एनक्रिप्शन: लिबोल्म 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "ग्लाइफेक्सओएस के लिए मैट्रिक्स"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"सर्वर: %s\n"
+"डिवाइस: %s\n"
+"पहचान कुंजी: %s"
+
+msgid "Settings"
+msgstr "सेटिंग"
+
+msgid "Uploading your picture…"
+msgstr "अपनी तस्वीर अपलोड कर रहा है…"
+
+msgid "Profile picture changed"
+msgstr "प्रोफ़ाइल तस्वीर बदली है"
+
+msgid "Sending %s…"
+msgstr "%s भेजा जा रहा है…"
+
+msgid "Not sent: %s"
+msgstr "भेजा नहीं गया: %s"
+
+msgid "Wi-Fi connected"
+msgstr "वाई-फाई कनेक्टेड"
+
+msgid "woke up"
+msgstr "जाग गया"

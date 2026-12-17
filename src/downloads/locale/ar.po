@@ -1,0 +1,366 @@
+# downloads: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d كيلوبايت/ثانية"
+
+msgid "%s s left"
+msgstr "تبقى %s"
+
+msgid "%s min left"
+msgstr "تبقى %s دقيقة"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "تبقى %s يوما"
+
+msgid "in your library"
+msgstr "في مكتبتك"
+
+msgid "in %s"
+msgstr "في %s"
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "تم  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "فشل: %s"
+
+msgid "Paused%s"
+msgstr "تم إيقاف %s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s من %s"
+
+msgid "Waiting: %s"
+msgstr "في انتظار: %s"
+
+msgid "Waiting to start"
+msgstr "في انتظار البدء"
+
+msgid "Connecting…"
+msgstr "جارٍ الاتصال…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "يجري الحصول على قائمة الملفات من الأقران…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s من الأقران"
+
+msgid "Checking the data on the card…"
+msgstr "أتحقق من البيانات الموجودة على البطاقة…"
+
+msgid "%s of %s"
+msgstr "%s من %s"
+
+msgid "%s peers%s"
+msgstr "%s من الأقران%s"
+
+msgid " (%s seeds)"
+msgstr " (%s بذور)"
+
+msgid "That did not work"
+msgstr "لم ينجح ذلك"
+
+msgid "Torrent added"
+msgstr "أضيف تورنت"
+
+msgid "Magnet link added: finding peers"
+msgstr "أضيفت رابطة مغناطيسية: إيجاد الأقران"
+
+msgid "Download added"
+msgstr "تم إضافة تنزيل"
+
+msgid "Try again"
+msgstr "حاول مجددًا"
+
+msgid "Resume"
+msgstr "سيرتك الذاتية"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Show in Files"
+msgstr "أظهر في الملفات"
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Remove from the list"
+msgstr "حذف من القائمة"
+
+msgid "Remove and delete the files"
+msgstr "أزل الملفات وحذفها"
+
+msgid "Delete the files?"
+msgstr "هل تحذف الملفات؟"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"ويتم حذف البيانات المنقولة من البطاقة."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Nothing downloading"
+msgstr "لا شيء يتم تنزيله"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s في القائمة"
+
+msgid "%s active"
+msgstr "%s نشط"
+
+msgid "Nothing active"
+msgstr "لا شيء نشط"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Finished"
+msgstr "مكتمل"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"انقر فوق + لتحميل ملف من رابط، أو وصلة مغناطيسية، أو ملف .torrent.\n"
+"\n"
+"وتستمر عمليات التنزيل عندما تغادر التطبيق؛ وتتلقى إشعارا عند الانتهاء من عملية تنزيل. تذهب الكتب مباشرة إلى مكتبتك، فهي تدخلها مباشرة.\n"
+"\n"
+"التورنت هنا تنزيل فقط: لا شيء يتم تحميلها أو تقاسمها."
+
+msgid "The copied link"
+msgstr "الرابط المنسوخ"
+
+msgid "A link or magnet link…"
+msgstr "رابط أو وصلة مغناطيسية…"
+
+msgid "Download a link"
+msgstr "تنزيل رابط"
+
+msgid "Download"
+msgstr "تنزيل"
+
+msgid "A .torrent file…"
+msgstr "ملف"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "من ملفاتك المنسدلة أو أي مكان على البطاقة"
+
+msgid "Choose a torrent"
+msgstr "اختار تورنت"
+
+msgid "Add a download"
+msgstr "إضافة تنزيل"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "not known yet"
+msgstr "غير معروف بعد"
+
+msgid "Downloaded"
+msgstr "تم تنزيله"
+
+msgid "Saved to"
+msgstr "لقد تم حفظه إلى"
+
+msgid "From"
+msgstr "من"
+
+msgid "Pieces"
+msgstr "قطع"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d من %d  (%s لكل)"
+
+msgid "Peers"
+msgstr "الأقران"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "تم الاتصال بـ %d  ·  %d معروف  ·  DHT %d عقد"
+
+msgid "Private"
+msgstr "خصوصي"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "أجهزة التتبع فقط (لا DHT أو تبادل الأقران)"
+
+msgid "Hash"
+msgstr "حشيش"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "Trackers"
+msgstr "أجهزة التتبع"
+
+msgid "The file list comes from the peers first…"
+msgstr "تأتي قائمة الملفات من الأقران أولا…"
+
+msgid "  (seed)"
+msgstr "  (بذور)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr ""
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  في انتظار دورها"
+
+msgid "No peer connected right now"
+msgstr "لا يوجد نظير متصل حاليا"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d بذرة، %d نظيراً"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  مرة أخرى في %s"
+
+msgid "%s min"
+msgstr "%s دقيقة"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "لا توجد أجهزة تعقب: يأتي الأقران من DHT ونظراء آخرين"
+
+msgid "No limit"
+msgstr "لا حدود"
+
+msgid "100 KB/s"
+msgstr "100 كيلوبايت/ثانية"
+
+msgid "250 KB/s"
+msgstr "250 كيلوبايت/ثانية"
+
+msgid "500 KB/s"
+msgstr "500 كيلوبايت/ثانية"
+
+msgid "1 MB/s"
+msgstr "1 ميغابايت/ثانية"
+
+msgid "2 MB/s"
+msgstr "2 ميغابايت/ثانية"
+
+msgid "Save downloads in"
+msgstr "حفظ الملفات المنقولة في"
+
+msgid "Books/Downloads (the library)"
+msgstr "الكتب/التنزيل (المكتبة)"
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "Documents"
+msgstr "المستندات"
+
+msgid "Put books in the library"
+msgstr "ضع الكتب في المكتبة"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, comics"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "When a download is done or fails"
+msgstr "عندما يتم تنزيل أو يفشل"
+
+msgid "Stay awake while downloading"
+msgstr "كن مستيقظاً أثناء التنزيل"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "لا ينمى جهاز كوبو (يتوقف الاتصال اللاسلكي عندما يكون نائما)"
+
+msgid "Files at the same time"
+msgstr "الملفات في نفس الوقت"
+
+msgid "Torrent connections"
+msgstr "اتصالات التورنت"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "ويمكن أن يكون العدد أكبر من ذلك أسرع؛ ويتوفر في شبكة Wi-Fi مساحة لحوالي 12"
+
+msgid "%s peers"
+msgstr "%s من الأقران"
+
+msgid "Speed limit"
+msgstr "الحد الأقصى للسرعة"
+
+msgid "%s KB/s"
+msgstr "%s كيلوبايت/ثانية"
+
+msgid "DHT"
+msgstr "د"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "العثور على الأقران بدون أجهزة تعقب (مطلوبة من قبل العديد من الروابط المغناطيسية)"
+
+msgid "Peer exchange"
+msgstr "تبادل الأقران"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "اعرف المزيد عن الأقران من الأقران المتصلين"
+
+msgid "Clear finished downloads"
+msgstr "إزالة الملفات المنقولة التي تم تنزيلها"
+
+msgid "From the list (the files stay)"
+msgstr "من القائمة (تبقى الملفات)"
+
+msgid "%s removed from the list"
+msgstr "أزيل %s من القائمة"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "تنزيل فقط: لا تقوم التورنت أبدا بتحميل الملفات أو نشرها"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"مدير تنزيل وعميل BitTorrent لنظام التشغيل GlyphexOS.\n"
+"\n"
+"الروابط: http و https، قابلة للاستئناف. التورنت: ملفات .torrent والروابط المغناطيسية، وأجهزة تعقب HTTP و UDP، و DHT (القراءة فقط) وتبادل الأقران. يتم التحقق من كل قطعة مقابل رمزها المشتق.\n"
+"\n"
+"التورنت هنا تنزيل فقط: لا شيء يقدم إلى الأقران الآخرين، وعندما يكتمل تورنت تغلق وصلاته.\n"
+"\n"
+"لا تنزل إلا ما هو مسموح لك به، ولا تنزيل إلا ما هو مسموح لك به."
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Settings"
+msgstr "الإعدادات"

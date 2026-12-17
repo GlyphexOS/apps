@@ -1,0 +1,720 @@
+# matrix: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Tidak dapat mencapai server Matrix di “%s”. Periksa alamat dan Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Server ini hanya mengizinkan single sign-on. Log masuk pada perangkat lain, buat token login di sana (atau gunakan “Log in dengan token”), dan masukkan di sini."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS pada Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Gagal masuk: %s"
+
+msgid "Cannot reach that server."
+msgstr "Tidak dapat menjangkau server itu."
+
+msgid "The server signed this device out."
+msgstr "Server telah menandatangani perangkat ini."
+
+msgid "Invitation"
+msgstr "Undangan"
+
+msgid "Empty room"
+msgstr "Ruang kosong"
+
+msgid " and %s others"
+msgstr " dan %s lainnya"
+
+msgid "Message deleted"
+msgstr "Pesan dihapus"
+
+msgid "Waiting for the key to this message…"
+msgstr "Menanti kunci untuk pesan ini…"
+
+msgid "%s is now %s"
+msgstr "%s sekarang menjadi %s"
+
+msgid "%s changed their picture"
+msgstr "%s mengubah gambarnya"
+
+msgid " joined"
+msgstr " bergabung"
+
+msgid " left"
+msgstr " kiri"
+
+msgid " was invited"
+msgstr " diundang"
+
+msgid " was banned"
+msgstr " dilarang"
+
+msgid " asked to join"
+msgstr " diminta bergabung"
+
+msgid "%s named the room “%s”"
+msgstr "%s menamai ruangan “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s mengubah topik"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Pesan di sini terenkripsi dari ujung ke ujung"
+
+msgid "%s created the room"
+msgstr "%s menciptakan ruangan ini"
+
+msgid "%s changed the room picture"
+msgstr "%s mengubah gambar ruangan"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Diantar sebelum perangkat ini mendapatkan kunci: bertanya pada perangkat lain dan cadangan kunci Anda…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Tidak dapat mendekripsi (%s)"
+
+msgid "You"
+msgstr "Anda"
+
+msgid "sent a picture"
+msgstr "mengirimkan gambar"
+
+msgid "sent %s"
+msgstr "%s dikirim"
+
+msgid "a file"
+msgstr "a file"
+
+msgid "New message"
+msgstr "Pesan baru"
+
+msgid "Sent a picture"
+msgstr "Mengirimkan foto"
+
+msgid "Sent a file"
+msgstr "Berkas dikirim"
+
+msgid "Encrypted message"
+msgstr "Pesan terenkripsi"
+
+msgid "%s new messages · %s"
+msgstr "%s pesan baru · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s mengundang Anda ke %s"
+
+msgid "no answer for 150 s"
+msgstr "tidak ada jawaban selama 150 detik"
+
+msgid "The file is gone."
+msgstr "Berkasnya hilang."
+
+msgid "The file is larger than 50 MB."
+msgstr "Berkasnya lebih besar dari 50 MB."
+
+msgid "Cannot read the file."
+msgstr "Tidak dapat membaca berkas."
+
+msgid "upload failed: %s"
+msgstr "gagal mengunggah: %s"
+
+msgid "Cannot read the picture"
+msgstr "Tidak bisa membaca gambar"
+
+msgid "the file was changed"
+msgstr "berkas telah berubah"
+
+msgid "no file"
+msgstr "tidak ada berkas"
+
+msgid "cannot write %s"
+msgstr "tidak dapat menulis %s"
+
+msgid "could not decrypt: %s"
+msgstr "tidak dapat mendekripsi: %s"
+
+msgid "Matrix"
+msgstr "Matrix"
+
+msgid "Sign in to your account"
+msgstr "Log masuk ke akun Anda"
+
+msgid "Homeserver"
+msgstr "Homeserver"
+
+msgid "Login token"
+msgstr "Token login"
+
+msgid "From another signed-in device"
+msgstr "Dari perangkat lain yang telah terdaftar masuk"
+
+msgid "User name"
+msgstr "Nama pengguna"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "Kata sandi"
+
+msgid "Sign in"
+msgstr "Masuk"
+
+msgid "Sign in with a password instead"
+msgstr "Sebaliknya, masuk dengan menggunakan sandi"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Log masuk dengan token (server single sign-on)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Pesan dienkripsi dari ujung ke ujung pada perangkat ini. Setelah masuk, Anda dapat memverifikasinya dengan ponsel atau komputer Anda, atau dengan kunci pemulihan Anda, untuk membaca pesan terenkripsi yang lebih tua."
+
+msgid "Fill in every field first"
+msgstr "Isi setiap bidang terlebih dahulu"
+
+msgid "Signing in…"
+msgstr "Memasuki…"
+
+msgid "Could not sign in"
+msgstr "Tidak dapat masuk"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "This device is verified"
+msgstr "Perangkat ini telah diverifikasi"
+
+msgid "Could not sign this device: %s"
+msgstr "Tidak dapat menandatangani perangkat ini: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Memulihkan kunci dari salinan cadangan…"
+
+msgid "%s room keys restored"
+msgstr "%s kunci kamar telah dipulihkan"
+
+msgid "Recovery key or security passphrase"
+msgstr "Kunci pemulihan atau frasa sandi keamanan"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Buka"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Kunci pemulihan yang Anda simpan saat Anda mengatur cadangan aman (48 huruf dan angka dalam kelompok 4), atau frasa sandi keamanan Anda."
+
+msgid "Not unlocked"
+msgstr "Tidak terkunci"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Terkunci, tapi tidak ada yang tersimpan di sana"
+
+msgid "Unlocked: %s secrets"
+msgstr "Dibuka: %s rahasia"
+
+msgid "Waiting for your account data…"
+msgstr "Menanti data akun Anda…"
+
+msgid "Verify this device"
+msgstr "Verifikasi perangkat ini"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Untuk membaca pesan terenkripsi Anda di sini dan membiarkan orang lain mempercayai perangkat ini, verifikasi dengan perangkat lain di mana Anda telah terdaftar masuk, atau dengan kunci pemulihan Anda."
+
+msgid "Later"
+msgstr "Nanti"
+
+msgid "Recovery key"
+msgstr "Kunci pemulihan"
+
+msgid "Other device"
+msgstr "Perangkat lain"
+
+msgid "Cancelled on the Kobo"
+msgstr "Dibatalkan di Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Buka Element (atau aplikasi Matrix lainnya) di ponsel atau komputer Anda. Sebuah permintaan untuk memverifikasi perangkat ini muncul di sana: terimalah."
+
+msgid "Waiting for your other device…"
+msgstr "Menanti perangkat lain Anda…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Perangkat Anda “%s” ingin memverifikasi yang satu ini."
+
+msgid "Not now"
+msgstr "Jangan sekarang"
+
+msgid "Declined"
+msgstr "Ditolak"
+
+msgid "Verify"
+msgstr "Verifikasi"
+
+msgid "Connecting to your other device…"
+msgstr "Menghubungkan ke perangkat lain Anda…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Periksa apakah perangkat lain Anda menunjukkan emoji yang sama, dalam urutan yang sama:"
+
+msgid "Numbers: %s"
+msgstr "Numbers: %s"
+
+msgid "They don't match"
+msgstr "Mereka tidak cocok"
+
+msgid "They match"
+msgstr "Mereka cocok"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Menanti perangkat lain untuk mengkonfirmasi…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Verifikasi. Perangkat ini sekarang dapat membaca pesan terenkripsi Anda dan dipercaya oleh perangkat lain."
+
+msgid "Verification stopped%s"
+msgstr "Verifikasi dihentikan%s"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Try again"
+msgstr "Coba lagi"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Verifikasi perangkat ini dengan perangkat lain di mana Anda telah terdaftar masuk (telefon atau komputer). Anda akan membandingkan beberapa emoji."
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Start"
+msgstr "Mulai"
+
+msgid "Verification request"
+msgstr "Permintaan verifikasi"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Perangkat lain dari perangkat Anda ingin memverifikasi Kobo ini."
+
+msgid "Offline: %s"
+msgstr "Offline: %s"
+
+msgid "Connecting…"
+msgstr "Menghubungkan…"
+
+msgid "This device is not verified yet"
+msgstr "Perangkat ini belum diverifikasi"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Terlalu banyak aplikasi yang berjalan di latar belakang: Matrix ditutup"
+
+msgid "Chats"
+msgstr "Chats"
+
+msgid "New chat with…"
+msgstr "Chat baru dengan…"
+
+msgid "Start a chat with"
+msgstr "Mulai berbicara dengan"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Sebuah ID Matrix terlihat seperti @name:server"
+
+msgid "Creating the chat…"
+msgstr "Membuat obrolan…"
+
+msgid "Join a room…"
+msgstr "Bergabunglah dengan sebuah ruangan…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Alamat kamar"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Bergabunglah"
+
+msgid "Joining…"
+msgstr "Bergabung…"
+
+msgid "From %s"
+msgstr "Dari %s"
+
+msgid "muted"
+msgstr "muted"
+
+msgid "%s invited you."
+msgstr "%s mengundangmu."
+
+msgid "Decline"
+msgstr "Ditolak"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Belum ada obrolan. Tekan + untuk memulainya."
+
+msgid "Loading your chats…"
+msgstr "Memuat obrolan Anda…"
+
+msgid "That chat is not available"
+msgstr "Percakapan itu tidak tersedia"
+
+msgid "Encrypted · "
+msgstr "Dienkripsi · "
+
+msgid "%s members"
+msgstr "%s anggota"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Seret ke kanan atau tekan di sini untuk pesan yang lebih tua"
+
+msgid "Beginning of the conversation"
+msgstr "Percakapan dimulai"
+
+msgid "a message"
+msgstr "pesan"
+
+msgid "Sending…"
+msgstr "Mengirim…"
+
+msgid "Loading the picture…"
+msgstr "Memuat gambar…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap untuk diunduh"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Tidak dikirim: %s (pegang untuk mencoba lagi)"
+
+msgid "(edited)"
+msgstr "(disunting)"
+
+msgid "Loading older messages…"
+msgstr "Memuat pesan-pesan lama…"
+
+msgid "Opening the picture…"
+msgstr "Membuka gambar…"
+
+msgid "Could not open: %s"
+msgstr "Tidak bisa dibuka: %s"
+
+msgid "Picture from %s"
+msgstr "Gambar dari %s"
+
+msgid "Downloading %s…"
+msgstr "Mengunduh %s…"
+
+msgid "the file"
+msgstr "berkas"
+
+msgid "Download failed: %s"
+msgstr "Gagal mengunduh: %s"
+
+msgid "Download complete"
+msgstr "Unduh selesai"
+
+msgid "%s is in Downloads"
+msgstr "%s ada di Unduh"
+
+msgid "Edit message"
+msgstr "Sunting pesan"
+
+msgid "Reply to %s"
+msgstr "Balas ke %s"
+
+msgid "Message"
+msgstr "Pesan"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Send"
+msgstr "Kirim"
+
+msgid "Send again"
+msgstr "Kirim lagi"
+
+msgid "Reply"
+msgstr "Balas"
+
+msgid "React…"
+msgstr "Reaksikan…"
+
+msgid "React"
+msgstr "Reaksi"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Jempol ke atas"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂  Tertawa"
+
+msgid "😮  Surprised"
+msgstr "😮 Terkejut"
+
+msgid "🎉  Party"
+msgstr "🎉  Party"
+
+msgid "😢  Sad"
+msgstr "😢 Sedih"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Jempol ke bawah"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Delete this message?"
+msgstr "Hapus pesan ini?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Ini akan dihapus untuk semua orang di obrolan."
+
+msgid "Details"
+msgstr "Detail"
+
+msgid "From: %s"
+msgstr "Dari: %s"
+
+msgid "Sent: %s"
+msgstr "Sent: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Dienkripsi: belum dienkripsi"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Dienkripsi (akhir-ke-akhir)"
+
+msgid "Event: %s"
+msgstr "Event: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Tulis pesan terenkripsi…"
+
+msgid "Write a message…"
+msgstr "Tulis pesan…"
+
+msgid "Send a file"
+msgstr "Kirimkan berkas"
+
+msgid "Topic"
+msgstr "Topik"
+
+msgid "End-to-end encrypted"
+msgstr "Enkripsi dari ujung ke ujung"
+
+msgid "Not encrypted"
+msgstr "Tidak terenkripsi"
+
+msgid "Only the people here can read the messages"
+msgstr "Hanya orang-orang di sini yang bisa membaca pesan-pesan itu"
+
+msgid "The server can read the messages"
+msgstr "Server dapat membaca pesan"
+
+msgid "Notifications: off"
+msgstr "Notifikasi: off"
+
+msgid "Notifications: on"
+msgstr "Notifikasi: on"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Tekan untuk mengubah mereka menjadi %s untuk obrolan ini"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Tinggalkan obrolan ini"
+
+msgid "Leave “%s”?"
+msgstr "Tinggalkan “%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Anda berhenti menerima pesannya."
+
+msgid "Leave"
+msgstr "Pergilah"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Nyala"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  tekan untuk mengubah nama Anda"
+
+msgid "Display name"
+msgstr "Nama layar"
+
+msgid "Name changed"
+msgstr "Nama berubah"
+
+msgid "Profile picture"
+msgstr "Gambar profil"
+
+msgid "Choose a picture with the file manager"
+msgstr "Pilih gambar dengan manajer berkas"
+
+msgid "Your profile picture"
+msgstr "Gambar profil Anda"
+
+msgid "Notifications"
+msgstr "Notifikasi"
+
+msgid "New messages in the system notifications"
+msgstr "Pesan baru dalam notifikasi sistem"
+
+msgid "Show message text in notifications"
+msgstr "Tampilkan teks pesan dalam notifikasi"
+
+msgid "Keep running in the background"
+msgstr "Terus berjalan di latar belakang"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Keluar dari aplikasi akan membuatnya tetap terhubung (untuk notifikasi). Mati: meninggalkan menutupnya."
+
+msgid "Send read receipts"
+msgstr "Kirim konfirmasi baca"
+
+msgid "Others see when you read their messages"
+msgstr "Orang lain melihat ketika Anda membaca pesan mereka"
+
+msgid "This device: %s"
+msgstr "Perangkat ini: %s"
+
+msgid "not verified"
+msgstr "belum diverifikasi"
+
+msgid "Key %s…"
+msgstr "Kunci %s…"
+
+msgid "Verify with another device"
+msgstr "Verifikasi dengan perangkat lain"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Bandingkan emoji dengan ponsel atau komputer Anda"
+
+msgid "Use recovery key or passphrase"
+msgstr "Gunakan kunci pemulihan atau frasa sandi"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Verifikasi perangkat ini dan memulihkan pesan lama"
+
+msgid "Restore messages from key backup"
+msgstr "Memulihkan pesan dari salinan kunci"
+
+msgid "%s room keys on this device"
+msgstr "%s kunci kamar pada perangkat ini"
+
+msgid "Sessions"
+msgstr "Sesi"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Perangkat yang telah terdaftar: beri nama baru, keluar"
+
+msgid "Loading your sessions…"
+msgstr "Memuat sesi Anda…"
+
+msgid " (this device)"
+msgstr " (peranti ini)"
+
+msgid "Rename"
+msgstr "Ganti nama"
+
+msgid "Session name"
+msgstr "Nama sesi"
+
+msgid "Renamed"
+msgstr "Diubah nama"
+
+msgid "Sign out this session"
+msgstr "Keluar dari sesi ini"
+
+msgid "Your password (to confirm)"
+msgstr "Kata sandi Anda (untuk mengkonfirmasi)"
+
+msgid "Sign out"
+msgstr "Keluar"
+
+msgid "Signed out"
+msgstr "Aku keluar"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Pesan yang terenkripsi tidak dapat dibaca di sini setelahnya kecuali Anda memverifikasinya lagi"
+
+msgid "Sign out of %s?"
+msgstr "Keluar dari %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Kunci perangkat ini telah dihapus."
+
+msgid "Signing out…"
+msgstr "Menyambung keluar…"
+
+msgid "About"
+msgstr "Tentang"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Klien Matrix untuk GlyphexOS · enkripsi: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Matrix for GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Server: %s\n"
+"Perangkat: %s\n"
+"Kunci identitas: %s"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Uploading your picture…"
+msgstr "Memuat gambar Anda…"
+
+msgid "Profile picture changed"
+msgstr "Gambar profil berubah"
+
+msgid "Sending %s…"
+msgstr "Mengirim %s…"
+
+msgid "Not sent: %s"
+msgstr "Tidak dikirim: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi terhubung"
+
+msgid "woke up"
+msgstr "bangun"

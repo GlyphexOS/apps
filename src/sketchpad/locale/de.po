@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Could not save: %s"
-msgstr "Speichern nicht möglich: Fehler beim Speichern: %s"
+msgstr "Speichern nicht möglich: %s"
 
 msgid "Saved “%s”"
-msgstr "„%s“ wurde gespeichert"
+msgstr "„%s“ wurde gespeichert”"
 
 msgid "Sketch %04d-%02d-%02d %02d.%02d"
 msgstr ""
@@ -39,7 +39,7 @@ msgid "This sketch has not been saved."
 msgstr "Diese Skizze wurde nicht gespeichert."
 
 msgid "Discard"
-msgstr ""
+msgstr "Abwerfen"
 
 msgid "Cancel"
 msgstr "Abbrechen"

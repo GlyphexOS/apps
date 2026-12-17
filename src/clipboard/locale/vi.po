@@ -1,0 +1,108 @@
+# clipboard: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "Điều đó đã biến mất"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Sao chép: dán nó bằng nút Dán"
+
+msgid "Unpin"
+msgstr "Cởi nó ra"
+
+msgid "Pin"
+msgstr "Pin"
+
+msgid "Pinned: it stays in the history"
+msgstr "Gắn: nó sẽ ở lại trong lịch sử"
+
+msgid "Unpinned"
+msgstr "Không ghim"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Delete this entry?"
+msgstr "Xoá mục này?"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Copied text"
+msgstr "Văn bản đã sao chép"
+
+msgid "%s · %s characters"
+msgstr "%s · %s ký tự"
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Keep a history: on"
+msgstr "Giữ lịch sử: bật"
+
+msgid "Keep a history: off"
+msgstr "Giữ lịch sử: tắt"
+
+msgid "Older entries stay to paste again"
+msgstr "Các mục cũ vẫn còn để dán lại"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Chỉ có bản sao cuối cùng, bị quên khi khởi động lại"
+
+msgid "Entries to keep: %s"
+msgstr "Danh mục cần giữ: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Nhấn để thay đổi (những cái được dán lại sẽ được giữ thêm)"
+
+msgid "%s entries"
+msgstr "%s mục"
+
+msgid "Entries to keep"
+msgstr "Để lại"
+
+msgid "(only spaces)"
+msgstr "(chỉ dấu cách)"
+
+msgid "Paste inserts this · "
+msgstr "Paste in this · "
+
+msgid "Copy again"
+msgstr "Rõ"
+
+msgid "Clipboard"
+msgstr "Bảng nhớ tạm"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Chưa sao chép gì hết.\n"
+"\n"
+"Sao chép văn bản trong một ứng dụng (giữ giữ một trường văn bản, hoặc chọn một đoạn trong một cuốn sách và nhấn nút sao chép), hoặc sao chép trên máy tính của bạn với ứng dụng KDE Connect được cài đặt. Tất cả những gì bạn sao chép sẽ xuất hiện ở đây."
+
+msgid "New"
+msgstr "Mới"
+
+msgid "New clipboard text"
+msgstr "Văn bản mới trên bảng tạm"
+
+msgid "Clear"
+msgstr "Xóa sạch"
+
+msgid "Clear the history?"
+msgstr "Xoá lịch sử?"
+
+msgid "Pinned entries stay."
+msgstr "Các mục ghim vẫn còn."

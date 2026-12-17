@@ -1,0 +1,270 @@
+# greyscale: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%d από %d"
+
+msgid "One moment"
+msgstr "Μια στιγμή"
+
+msgid "Page or file %d of %d"
+msgstr "Σελίδα ή αρχείο %d από %d"
+
+msgid "%s saved so far"
+msgstr "%s αποθηκεύτηκε μέχρι στιγμής"
+
+msgid "Making it grey"
+msgstr "Κάνοντάς το γκρι"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "Ένα μακρύ κόμικ διαρκεί μερικά λεπτά. Μπορείτε να σταματήσετε ανά πάσα στιγμή: ό,τι έχει τελειώσει παραμένει και το αρχείο στο οποίο εργάζεστε διατηρεί τα χρώματά του."
+
+msgid "Stop"
+msgstr "Διακοπή"
+
+msgid "not enough free space on the card"
+msgstr "δεν υπάρχει αρκετός ελεύθερος χώρος στην κάρτα"
+
+msgid "%s (grey)"
+msgstr "%s (γκρι)"
+
+msgid "%s grey now (%s)."
+msgstr ""
+
+msgid "file is"
+msgstr "το αρχείο είναι"
+
+msgid "files are"
+msgstr "τα αρχεία είναι"
+
+msgid "%s became %s: %s %% less."
+msgstr ""
+
+msgid "%s grey already."
+msgstr "%s είναι ήδη γκρι."
+
+msgid "file was"
+msgstr "το αρχείο ήταν"
+
+msgid "files were"
+msgstr "τα αρχεία ήταν"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "Τα %s αφέθηκαν ως έχουν (μια μορφή που δεν μπορεί να εγγραφεί ή είναι κατεστραμμένη)."
+
+msgid "picture was"
+msgstr "η εικόνα ήταν"
+
+msgid "pictures were"
+msgstr "οι εικόνες ήταν"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Σταμάτησε: τα υπόλοιπα δεν άλλαξαν."
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "Τίποτα δεν άλλαξε."
+
+msgid "Show"
+msgstr "Εμφάνιση"
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Not converted"
+msgstr "Δεν μετατράπηκε"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Nothing to do"
+msgstr "Δεν υπάρχει τίποτα να κάνουμε"
+
+msgid "%s selected"
+msgstr "Επιλέχθηκε το %s"
+
+msgid "%s · tap to select"
+msgstr ""
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Τα πρωτότυπα αντικαθίστανται: τα χρώματα έχουν χαθεί για πάντα."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "Τα γκρίζα αντίγραφα πηγαίνουν στην κατηγορία Εικόνες/Κλίμακες του γκρι."
+
+msgid "Convert"
+msgstr "Μετατροπή"
+
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Δεν υπάρχουν φωτογραφίες ακόμα. Κατεβάστε μερικά με το πρόγραμμα περιήγησης ή την εφαρμογή Λήψεις, ή αντιγράψτε τα μέσω ή και μετά επιστρέψτε εδώ."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Μόνο οι εικόνες αλλάζουν.\n"
+"\n"
+"Αντικατάσταση: η γκρίζα έκδοση παίρνει τη θέση του βιβλίου. Διατηρήστε και τα δύο: προστίθεται δίπλα του ως «… (γκρι)»."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "Το αρχείο μετατρέπεται σε αρχείο και ξεκινά"
+
+msgid "CBR files become CBZ files and start"
+msgstr "Τα αρχεία γίνονται αρχεία και ξεκινούν"
+
+msgid "book or comic"
+msgstr "βιβλίο ή κόμικς"
+
+msgid "books and comics"
+msgstr "βιβλία και κόμικς"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Keep both"
+msgstr "Κράτα και τα δύο"
+
+msgid "Replace"
+msgstr "Αντικαταστήστε"
+
+msgid "Search: “%s”"
+msgstr "Αναζήτηση: “%s”"
+
+msgid "Search…"
+msgstr "Αναζήτηση…"
+
+msgid "Title, author or series"
+msgstr "Τίτλος, συγγραφέας ή σειρά"
+
+msgid "Search books"
+msgstr "Αναζήτηση βιβλίων"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Show everything"
+msgstr "Δείξε τα πάντα"
+
+msgid "Show books only"
+msgstr "Εμφάνιση μόνο βιβλίων"
+
+msgid "Show comics only"
+msgstr "Εμφάνιση μόνο κόμικς"
+
+msgid "Select all shown"
+msgstr "Επιλέξτε όλα τα στοιχεία που εμφανίζονται"
+
+msgid "For a whole series: search for it first"
+msgstr "Για μια ολόκληρη σειρά: αναζητήστε την πρώτα"
+
+msgid "Select none"
+msgstr "Επιλέξτε κανένα"
+
+msgid "Books & comics"
+msgstr "Βιβλία & κόμικς"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Δεν υπάρχουν αρχεία ή στη βιβλιοθήκη ακόμα. (Τα βιβλία και δεν μπορούν να αλλαχτούν"
+
+msgid "Nothing matches."
+msgstr "Δεν υπάρχει τίποτα που να ταιριάζει."
+
+msgid "High"
+msgstr "Ψηλά"
+
+msgid "Largest files"
+msgstr "Τα μεγαλύτερα αρχεία"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "No visible difference on this screen"
+msgstr "Δεν υπάρχει ορατή διαφορά σε αυτή την οθόνη"
+
+msgid "Small"
+msgstr "Μικρό"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "Τα μικρότερα αρχεία"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "Από τους φακέλους Λήψεις, Εικόνες και άλλους φακέλους σας"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr ""
+
+msgid "Keep the original pictures"
+msgstr "Διατηρήστε τις αρχικές φωτογραφίες"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Ανενεργό: η γκρι εικόνα παίρνει τη θέση της αρχικής εικόνας"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "Ενεργό: τα γκρι αντίγραφα πηγαίνουν στην επιλογή Εικόνες/Κλίμακες του γκρι"
+
+msgid "Shrink to the screen"
+msgstr "Σμίκρυνση στην οθόνη"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr ""
+
+msgid "Stronger contrast"
+msgstr "Ισχυρότερη αντίθεση"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "Το πιο σκούρο γκρι γίνεται μαύρο, το πιο ανοιχτό λευκό"
+
+msgid "Quality of JPEG pictures"
+msgstr ""
+
+msgid "That file is gone"
+msgstr "Αυτός ο φάκελος έχει χαθεί"
+
+msgid "Make its pictures grey?"
+msgstr "Κάντε τις εικόνες του γκρι;"
+
+msgid "Grey already"
+msgstr "Γκρι ήδη"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "Το %s δεν έχει χρώμα. Δεν υπάρχει τίποτα να κάνουμε."
+
+msgid "Make this picture grey?"
+msgstr "Να κάνετε αυτή την εικόνα γκρι;"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"Το αντίγραφο θα πήγαινε στη θέση Εικόνες/Διαστάσεις γκρι."
+
+msgid "Make a copy"
+msgstr "Κάντε ένα αντίγραφο"
+
+msgid "Greyscale"
+msgstr "Κλίμακα του γκρι"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Αυτή η οθόνη εμφανίζει αποχρώσεις του γκρι. Χωρίς χρώμα, τα αρχεία είναι μικρότερα και ανοίγουν πιο γρήγορα."

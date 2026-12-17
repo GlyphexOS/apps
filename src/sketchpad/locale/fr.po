@@ -1,0 +1,75 @@
+# sketchpad: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Impossible d'enregistrer: %s"
+
+msgid "Saved “%s”"
+msgstr "« %s » a été enregistré"
+
+msgid "Sketch %04d-%02d-%02d %02d.%02d"
+msgstr ""
+
+msgid "Sketch"
+msgstr "Croquis"
+
+msgid "Name this sketch"
+msgstr "Donnez un nom à ce croquis"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Please type a name"
+msgstr "Veuillez saisir un nom"
+
+msgid "A sketch with this name exists"
+msgstr "Un croquis de ce nom existe"
+
+msgid "Save your changes?"
+msgstr "Sauvegarder vos modifications?"
+
+msgid "“%s” was changed."
+msgstr "« %s » a été modifié."
+
+msgid "This sketch has not been saved."
+msgstr "Ce croquis n'a pas été enregistré."
+
+msgid "Discard"
+msgstr "Jeter"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Clear the page?"
+msgstr "Effacer la page?"
+
+msgid "Undo brings the drawing back."
+msgstr "Annuler ramène le dessin."
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Sketchpad"
+msgstr "Bloc-notes"
+
+msgid "New sketch"
+msgstr "Nouveau croquis"
+
+msgid "Rename"
+msgstr "Renommer"
+
+msgid "Rename sketch"
+msgstr "Renommer l'esquisse"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Delete “%s”?"
+msgstr "Supprimer « %s »?"
+
+msgid "Close"
+msgstr "Fermer"

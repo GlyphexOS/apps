@@ -1,0 +1,366 @@
+# downloads: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "เหลือ %s"
+
+msgid "%s min left"
+msgstr "เหลือ %s นาที"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "เหลือ %s วัน"
+
+msgid "in your library"
+msgstr "ในห้องสมุดของคุณ"
+
+msgid "in %s"
+msgstr "ใน %s"
+
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "เสร็จ  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "ล้มเหลว: %s"
+
+msgid "Paused%s"
+msgstr "หยุดชั่วคราว%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s จาก %s"
+
+msgid "Waiting: %s"
+msgstr "รอ: %s"
+
+msgid "Waiting to start"
+msgstr "รอเริ่มต้น กำลังรอเริ่มต้น"
+
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "Getting the file list from peers…%s"
+msgstr ""
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s เพียร์"
+
+msgid "Checking the data on the card…"
+msgstr "กำลังตรวจสอบข้อมูลบนบัตร…"
+
+msgid "%s of %s"
+msgstr "%s จาก %s"
+
+msgid "%s peers%s"
+msgstr "%s พีอาร์%s"
+
+msgid " (%s seeds)"
+msgstr " (%s ซีด)"
+
+msgid "That did not work"
+msgstr "มันไม่ได้ผล มันไม่สามารถทำได้"
+
+msgid "Torrent added"
+msgstr "เพิ่มไทเรน"
+
+msgid "Magnet link added: finding peers"
+msgstr "เพิ่มลิงก์แมกนีต: ค้นหาเพียร์"
+
+msgid "Download added"
+msgstr "เพิ่มการดาวน์โหลดแล้ว"
+
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+msgid "Resume"
+msgstr "กลับไปทำงานต่อเลย"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Show in Files"
+msgstr "แสดงในแฟ้ม"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Remove from the list"
+msgstr "ลบออกจากรายการ เอาออกจากรายการ"
+
+msgid "Remove and delete the files"
+msgstr "เอาออกและลบแฟ้ม"
+
+msgid "Delete the files?"
+msgstr "ลบแฟ้มหรือไม่?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"ข้อมูลที่ดาวน์โหลดจะถูกลบออกจากบัตร."
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Nothing downloading"
+msgstr "ไม่มีอะไรดาวนโหลด ไม่ต้องรอให้มันดาวน์โหลด"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s ในรายการ มี"
+
+msgid "%s active"
+msgstr "%s กำลังทำงานอยู่ ใช้ได้"
+
+msgid "Nothing active"
+msgstr "ไม่มีอะไรที่กำลังทำงานอยู่ ไม่มีอะไรเลย"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Active"
+msgstr "ทำงาน กระตือรือร้น"
+
+msgid "Finished"
+msgstr "อ่านจบ"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"คลิก + เพื่อดาวน์โหลดแฟ้มจากลิงก์, แมกนีตลิงค์ หรือ แฟ้ม .torrent.\n"
+"\n"
+"การดาวน์โหลดจะยังคงดำเนินต่อไปเมื่อคุณออกจากแอปพลิเคชัน คุณจะได้รับแจ้งเมื่อการดาวโหลดเสร็จสมบูรณ์ หนังสือจะไปยังห้องสมุดของคุณโดยตรง หนังสือจะไปยังห้องสมุดของคุณ\n"
+"\n"
+"Torrents ที่นี่เพียงแค่ดาวน์โหลด: ไม่มีอะไรถูกอัปโหลดหรือแบ่งปันกลับไป"
+
+msgid "The copied link"
+msgstr "ลิงค์ที่คัดลอกมา"
+
+msgid "A link or magnet link…"
+msgstr "ลิงค์หรือแมกนีตอลลิงค์…"
+
+msgid "Download a link"
+msgstr "ดาวน์โหลดลิงก์ ดาวน์โหลดลิงค์"
+
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgid "A .torrent file…"
+msgstr "แฟ้ม"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "จากรายการดาวนโหลดของคุณ หรือที่ไหนก็ได้บนบัตร"
+
+msgid "Choose a torrent"
+msgstr "เลือกไทเรน"
+
+msgid "Add a download"
+msgstr "เพิ่มการดาวน์โหลด"
+
+msgid "Size"
+msgstr "ขนาด"
+
+msgid "not known yet"
+msgstr "ยังไม่รู้ ยังไม่มีข้อมูล"
+
+msgid "Downloaded"
+msgstr "ดาวโหลดแล้ว ดาวน์โหลดแล้ว"
+
+msgid "Saved to"
+msgstr "เก็บไว้แล้ว เอาไว้ใช้"
+
+msgid "From"
+msgstr "จาก"
+
+msgid "Pieces"
+msgstr "ชิ้นเล็กๆ ชิ้นน้อยๆ"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d จาก %d (%s ต่อหน้า)"
+
+msgid "Peers"
+msgstr ""
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "เชื่อมต่อแล้ว %d  ·  รู้จัก %d คน  ·  DHT %d nodes"
+
+msgid "Private"
+msgstr "ส่วนตัว"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "ใช้กับเครื่องติดตามเท่านั้น (ไม่มี DHT หรือการแลกเปลี่ยนระหว่างเพียร์)"
+
+msgid "Hash"
+msgstr "ฮาช"
+
+msgid "Files"
+msgstr "ไฟล์"
+
+msgid "Trackers"
+msgstr ""
+
+msgid "The file list comes from the peers first…"
+msgstr "รายการแฟ้มมาจากพีอาร์ก่อน…"
+
+msgid "  (seed)"
+msgstr "  (เมล็ด)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  มี %d%%  ·  %s รับ%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  รอตามันอยู่"
+
+msgid "No peer connected right now"
+msgstr "ไม่มีพีอาร์ที่เชื่อมต่ออยู่ตอนนี้ ตอนนี้ไม่มี"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d เมล็ด, %d เพียร์"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  อีกครั้งใน %s"
+
+msgid "%s min"
+msgstr "%s นาที"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "ไม่มีเครื่องติดตาม: เพียร์มาจาก DHT และเพียร์อื่น ๆ เพียร์ที่ไม่ถูกติดตามจะถูกลบออกจากระบบ"
+
+msgid "No limit"
+msgstr "ไม่มีขีดจำกัด ไม่จำกัด"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 เมกะไบต์/วินาที"
+
+msgid "2 MB/s"
+msgstr "2 เมกะไบต์/วินาที"
+
+msgid "Save downloads in"
+msgstr "บันทึกการดาวน์โหลดไว้ใน"
+
+msgid "Books/Downloads (the library)"
+msgstr "หนังสือ/ดาวน์โหลด (ห้องสมุด)"
+
+msgid "Home"
+msgstr "หน้าแรก"
+
+msgid "Documents"
+msgstr "เอกสาร"
+
+msgid "Put books in the library"
+msgstr "เอาหนังสือไปไว้ในห้องสมุด เอาหนังสือไปไว้ที่ห้องสมุด"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, comics"
+
+msgid "Notifications"
+msgstr "การแจ้งเตือน"
+
+msgid "When a download is done or fails"
+msgstr "เมื่อการดาวน์โหลดเสร็จสมบูรณ์หรือล้มเหลว"
+
+msgid "Stay awake while downloading"
+msgstr ""
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "โคโบไม่หลับ (Wi-Fi หยุดทำงานเมื่อมันหลับ) โคโบไม่สามารถเข้าสู่โหมดนอนได้"
+
+msgid "Files at the same time"
+msgstr "แฟ้มในเวลาเดียวกัน เช่นเดียวกับที่คุณทำกับไฟล์อื่นๆ"
+
+msgid "Torrent connections"
+msgstr "การเชื่อมต่อโทเรนต์"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "มากขึ้นก็สามารถทำได้เร็วขึ้น; Wi-Fi มีพื้นที่สำหรับประมาณ 12"
+
+msgid "%s peers"
+msgstr "%s เพียร์"
+
+msgid "Speed limit"
+msgstr "ความเร็วจำกัด ขอบเขตความเร็ว"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "ค้นหาพีอาร์โดยไม่ต้องใช้เครื่องติดตาม (จำเป็นสำหรับลิงก์แมกนีตหลายตัว)"
+
+msgid "Peer exchange"
+msgstr "การแลกเปลี่ยนระหว่างเพศเดียวกัน"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "เรียนรู้เกี่ยวกับพีอาร์เพิ่มเติมจากพีอาร์ที่เชื่อมต่อกันแล้ว"
+
+msgid "Clear finished downloads"
+msgstr "ลบการดาวน์โหลดที่เสร็จสมบูรณ์"
+
+msgid "From the list (the files stay)"
+msgstr "จากรายการ (แฟ้มจะยังคงอยู่)"
+
+msgid "%s removed from the list"
+msgstr "%s ถูกเอาออกจากรายการแล้ว ลบออกจากรายการ"
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "ดาวน์โหลดเท่านั้น: Torrents ไม่เคยอัปโหลดหรือเพาะพันธุ์"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"ตัวจัดการดาวน์โหลดและไคลเอนต์ BitTorrent สำหรับ GlyphexOS\n"
+"\n"
+"ลิงค์: http และ https, สามารถทำต่อได้ Torrents: แฟ้ม .torrent และลิงก์แมกนีต, เครื่องติดตาม HTTP และ UDP, DHT (อ่านได้เฉพาะ) และการแลกเปลี่ยนระหว่างเพียร์ ทุกชิ้นส่วนจะถูกตรวจสอบกับแฮชของมัน\n"
+"\n"
+"Torrents ที่นี่เพียงแค่ดาวน์โหลด: ไม่มีอะไรจะถูกเสนอให้พีร์อื่น ๆ และเมื่อ torrent เสร็จสิ้นการเชื่อมต่อของมันปิด\n"
+"\n"
+"ดาวน์โหลดเฉพาะสิ่งที่คุณได้รับอนุญาตให้ทำเท่านั้น คุณสามารถดาวน์โหลดได้ทุกอย่างที่คุณต้องการ"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Settings"
+msgstr "การตั้งค่า"

@@ -1,0 +1,168 @@
+# kdeconnect: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Хочет сопрячь с этим считывателем"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Ожидание: принять запрос на компьютере"
+
+msgid "Paired · connected%s"
+msgstr "Парный · подключено%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Спарировано · сейчас недоступно (та же сеть Wi-Fi? KDE Connect работает?"
+
+msgid "Found in your network · not paired"
+msgstr "Найдено в вашей сети · не сопряжено"
+
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgid "Seen in your network"
+msgstr "Видно в вашей сети"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Не работает: %s"
+
+msgid "unknown error"
+msgstr "неизвестная ошибка"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi отключен или не подключен: компьютеры могут найти считыватель только в Wi-Fi."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Видимо как «%s» в KDE Connect%s"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Search again"
+msgstr "Поиск снова"
+
+msgid "Clipboard…"
+msgstr "Буфер обмена…"
+
+msgid "Devices"
+msgstr "Устройства"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Компьютер пока не найден.\n"
+"\n"
+"Установите KDE Connect на свой компьютер (Linux: пакет kdeconnect; Windows и macOS: kdeconnect.kde.org; GNOME: расширение GSConnect) и держите его в той же сети Wi-Fi, что и считывающее устройство. Затем считывающее устройство появится в списке устройств как «%s»: подключите его оттуда или отсюда."
+
+msgid "Accept"
+msgstr "Принять"
+
+msgid "Decline"
+msgstr "Снижение"
+
+msgid "Send file"
+msgstr "Отправить файл"
+
+msgid "More"
+msgstr "Ещё"
+
+msgid "Pair"
+msgstr "Пара"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "from %s"
+msgstr "от %s"
+
+msgid "to %s"
+msgstr "к %s"
+
+msgid "failed: %s"
+msgstr "не удалось: %s"
+
+msgid "Pair with %s?"
+msgstr "Спарить с %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Затем компьютер может отправить файлы и буфер обмена в этот просмотрщик, и получает то, что вы скопируете сюда. Принять только если вы запрашивали это на этом компьютере."
+
+msgid "Paired with %s"
+msgstr "Парный с %s"
+
+msgid "Send to %s"
+msgstr "Отправить на %s"
+
+msgid "No file manager"
+msgstr "Нет файлового менеджера"
+
+msgid "Send the clipboard"
+msgstr "Отправить буфер обмена"
+
+msgid "What you copied last on the reader"
+msgstr "Что вы скопировали в последний раз на считывающем устройстве"
+
+msgid "Sent"
+msgstr "Сент"
+
+msgid "Ping"
+msgstr "Пинг"
+
+msgid "A notification on the computer"
+msgstr "Уведомление на компьютере"
+
+msgid "Pinged"
+msgstr "Пинг"
+
+msgid "Unpair"
+msgstr "Разделение"
+
+msgid "Forget this computer"
+msgstr "Забудьте об этом компьютере"
+
+msgid "Unpair %s?"
+msgstr "Разъединить %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Он больше не может ничего отправлять, пока вы снова не соединитесь."
+
+msgid "Name of this reader"
+msgstr "Имя этого считывателя"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Как читатель появляется в KDE Connect на ваших компьютерах."
+
+msgid "Looking for computers…"
+msgstr "Ищу компьютеры…"
+
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Paired"
+msgstr "В паре"
+
+msgid "Accept the request on the computer"
+msgstr "Принять запрос на компьютере"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "Срок действия запроса на соединение в пару истек: снова выполните соединение в пару с компьютера"
+
+msgid "Sending…"
+msgstr "Отправка…"
+
+msgid "Sending %s files…"
+msgstr "Отправка файлов %s…"

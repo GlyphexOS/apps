@@ -1,0 +1,560 @@
+# anilist: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList از شما می‌خواهد که یک دقیقه صبر کنید؛ به زودی دوباره سعی کنید."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "زمان ورود به سیستم گذشته است. دوباره وارد تنظیمات شوید."
+
+msgid "no such user"
+msgstr "چنین کاربری وجود ندارد"
+
+msgid "Reading"
+msgstr "مطالعه"
+
+msgid "Plan to read"
+msgstr "برنامه‌ریزی برای خواندن"
+
+msgid "Completed"
+msgstr "تمام شد"
+
+msgid "Paused"
+msgstr "متوقف شده"
+
+msgid "Dropped"
+msgstr "افتاد"
+
+msgid "Rereading"
+msgstr "دوباره می خوانم"
+
+msgid "Not signed in"
+msgstr "وارد نشده‌اید"
+
+msgid "no connection"
+msgstr "هیچ اتصالی وجود ندارد"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "chapter %d"
+msgstr "فصل %d"
+
+msgid "volume %d"
+msgstr "جلد %d"
+
+msgid "%s is %s"
+msgstr "%s برابر با %s است"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s در AniList پیدا نشد: آن را در زیر سریال خود انتخاب کنید"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "ماجراجویی"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "درام"
+
+msgid "Fantasy"
+msgstr "تخیل"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "راز"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "در حال همگام‌سازی…"
+
+msgid "Everything is up to date"
+msgstr "همه چیز به روز است"
+
+msgid "Manga"
+msgstr "مانگا"
+
+msgid "Novel"
+msgstr "رمان"
+
+msgid "One-shot"
+msgstr "یک شلیک"
+
+msgid "Manhwa"
+msgstr "مانوا"
+
+msgid "Manhua"
+msgstr "مانوا"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ش. %s"
+
+msgid "Loading…"
+msgstr "در حال بارگیری…"
+
+msgid "Not loaded: %s"
+msgstr "بار نشده: %s"
+
+msgid "Nothing found"
+msgstr "چیزی پیدا نشد"
+
+msgid "Sign in first"
+msgstr "اول وارد شوید"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "تغییر لیست‌ها نیاز به ورود دارد: تنظیمات > حساب."
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Saving…"
+msgstr "در حال ذخیره…"
+
+msgid "Saved"
+msgstr "ذخیره شد"
+
+msgid "Not saved: %s"
+msgstr "نگه‌داشته نشده: %s"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "A number, please"
+msgstr "لطفا یک شماره بدید،"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "not in your lists"
+msgstr "توی لیست شما نیست"
+
+msgid "Chapters read"
+msgstr "فصل‌ها خوانده می‌شوند"
+
+msgid "Volumes read"
+msgstr "جلدها خوانده می‌شوند"
+
+msgid "Score"
+msgstr "امتیاز"
+
+msgid "No score"
+msgstr "بدون امتیاز"
+
+msgid "Times reread"
+msgstr "تایمز را دوباره بخونید"
+
+msgid "Notes"
+msgstr "یادداشت‌ها"
+
+msgid "Private"
+msgstr "خصوصي"
+
+msgid "Only you see it on AniList"
+msgstr "فقط شما می توانید آن را در AniList ببینید"
+
+msgid "Remove from my lists"
+msgstr "از لیست‌های من حذف کن"
+
+msgid "Remove %s?"
+msgstr "حذف %s؟"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "پیشرفت، امتیاز و یادداشت‌ها در AniList حذف می‌شوند."
+
+msgid "Remove"
+msgstr "برداشتن"
+
+msgid "Removed"
+msgstr "حذف شد"
+
+msgid "Adaptation"
+msgstr "سازگاری"
+
+msgid "Prequel"
+msgstr "پیش‌درآمد"
+
+msgid "Sequel"
+msgstr "دنباله"
+
+msgid "Side story"
+msgstr "داستان جانبی"
+
+msgid "Spin-off"
+msgstr "اسپین‌آف"
+
+msgid "Alternative"
+msgstr "جایگزین"
+
+msgid "Main story"
+msgstr "داستان اصلی"
+
+msgid "Same characters"
+msgstr "همان شخصیت‌ها"
+
+msgid "Source"
+msgstr "منبع"
+
+msgid "Related"
+msgstr "مرتبط"
+
+msgid "Summary"
+msgstr "خلاصه"
+
+msgid "Compilation"
+msgstr "گردآوری"
+
+msgid "Contains"
+msgstr "شامل"
+
+msgid "Finished"
+msgstr "تمام‌شده"
+
+msgid "Still coming out"
+msgstr "هنوز دارم میام بیرون"
+
+msgid "Not out yet"
+msgstr "هنوز نگذاشته اند"
+
+msgid "Cancelled"
+msgstr "لغو شد"
+
+msgid "On hiatus"
+msgstr "يه وقفه اي هست"
+
+msgid "Length"
+msgstr "طول"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "By"
+msgstr "سلام"
+
+msgid "Genres"
+msgstr "ژانرها"
+
+msgid "You"
+msgstr "شما"
+
+msgid "Change"
+msgstr "تغییر"
+
+msgid "Add to a list"
+msgstr "اضافه کردن به لیست"
+
+msgid "Read ch. %d"
+msgstr "فصل را بخوانید. %d"
+
+msgid "Download"
+msgstr "دانلود"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "برای بارگذاری فصل‌ها روی خواننده، Manga Downloads را از App Store نصب کنید."
+
+msgid "spoiler"
+msgstr "اسپویلر"
+
+msgid "Readers also like"
+msgstr "خوانندگان هم این کار را دوست دارند"
+
+msgid "Find it on AniList"
+msgstr "در AniList پیداش کنید"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Searching…"
+msgstr "در حال جستجو…"
+
+msgid "read to chapter %d"
+msgstr "به فصل %d بروید"
+
+msgid "read to volume %d"
+msgstr "به جلد %d خوانده شد"
+
+msgid "started"
+msgstr "شروع شد"
+
+msgid "not read yet"
+msgstr "هنوز نخوانده ام"
+
+msgid "not found on AniList, tap to choose"
+msgstr "در AniList پیدا نشد، برای انتخاب ضربه بزنید"
+
+msgid "not synced"
+msgstr "همگام نشده است"
+
+msgid "matched at the next sync"
+msgstr "در همگام‌سازی بعدی تطابق پیدا می‌کنند"
+
+msgid "Show on AniList"
+msgstr "نمایش در AniList"
+
+msgid "Choose another…"
+msgstr "انتخاب دیگری…"
+
+msgid "Choose the manga…"
+msgstr "انتخاب مانگا…"
+
+msgid "Sync this series"
+msgstr "این سریال را همگام سازی کنید"
+
+msgid "Never sync this series"
+msgstr "این سریال را هرگز همگام سازی نکنید"
+
+msgid "Your series"
+msgstr "سریال شما"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "کتاب‌های کمیک در کتابخانه شما و آنچه که آنها در AniList"
+
+msgid "No comic series in the library yet."
+msgstr "هنوز هیچ مجموعه کمیک در کتابخانه وجود ندارد."
+
+msgid "Sync"
+msgstr "همگام سازی"
+
+msgid "Signing in…"
+msgstr "در حال ورود…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"آنی‌لیست پاسخ داد: %s\n"
+"\n"
+"کل نشانه را کپی کنید؛ طول آن حدود هزار کاراکتر است."
+
+msgid "Signed in as %s"
+msgstr "با نام %s وارد شده‌اید"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "ورود به AniList از طریق تلفن یا کامپیوتر انجام می‌شود؛ تنها توکن که آن را به شما می‌دهد بر روی خواننده قرار می‌گیرد."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  یکبار: anilist.co/settings/developer را باز کنید و یک مشتری جدید ایجاد کنید. هر نامی؛ به عنوان آدرس بازگردانی https://anilist.co/api/v2/oauth/pin. این یک شناسه، یک عدد کوتاه را نشان می‌دهد: آن را در زیر تایپ کنید."
+
+msgid "2.  On the phone or computer open:"
+msgstr "۲"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr "3.  تأیید و کپی کردن نشانه طولانی. آن را به اینجا بیاورید: هنگامی که KDE Connect پیوند داده شده است، رونوشت کنید (سپس چسباندن)، یا به عنوان یک پرونده متنی ذخیره کنید و با FTP یا USB در سندها قرار دهید."
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "این توکن تنها در این خواننده نگهداری می‌شود و برای یک سال معتبر است."
+
+msgid "Account"
+msgstr "حساب"
+
+msgid "Looking at the public lists of %s"
+msgstr "در حال نگاه کردن به فهرست‌های عمومی %s"
+
+msgid "Type the client ID"
+msgstr "شناسه مشتری را تایپ کنید"
+
+msgid "Client ID"
+msgstr "شناسه مشتری"
+
+msgid "Paste the token"
+msgstr "علامت را بچسبانید"
+
+msgid "Which one is the token?"
+msgstr "نشانه چیست؟"
+
+msgid "Token from a file"
+msgstr "توکن از یک پرونده"
+
+msgid "The file with the token"
+msgstr "پرونده با نشانه"
+
+msgid "Only a user name"
+msgstr "فقط نام کاربری"
+
+msgid "AniList user name"
+msgstr "AniList نام کاربری"
+
+msgid "Show"
+msgstr "نمایش"
+
+msgid "Not found: %s"
+msgstr ": %s"
+
+msgid "Sign out"
+msgstr "خروج"
+
+msgid "Sign out?"
+msgstr "خارج شدن؟"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "توکن و لیست‌ها از خواننده حذف می‌شوند؛ AniList همه چیز را نگه می‌دارد."
+
+msgid "As in my AniList settings"
+msgstr "همانند تنظیمات AniList من"
+
+msgid "English"
+msgstr "انگلیسی"
+
+msgid "Romaji"
+msgstr "روماجی"
+
+msgid "Native"
+msgstr "بومی"
+
+msgid "not signed in"
+msgstr "وارد نشده‌اید"
+
+msgid "Sync in the background"
+msgstr "همگام‌سازی در پس زمینه"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "آنچه را که می‌خوانید پیشرفت شما در AniList را به خودی خود حرکت می‌دهد"
+
+msgid "How often"
+msgstr "هر چند وقت"
+
+msgid "every %s"
+msgstr "هر %s"
+
+msgid "Match new series by themselves"
+msgstr "خودشان سری جدید را مطابقت می‌دهند"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "فقط زمانی که نام با آن سازگار باشد؛ در غیر این صورت زیر سری خود انتخاب کنید"
+
+msgid "Add new entries as private"
+msgstr "به عنوان خصوصی مدخل‌های جدید را اضافه کنید"
+
+msgid "Titles"
+msgstr "عنوان‌ها"
+
+msgid "Show adult manga"
+msgstr "نمایش مانگا برای بزرگسالان"
+
+msgid "What was synced"
+msgstr "آنچه که همگام‌سازی شده بود"
+
+msgid "Nothing yet."
+msgstr "هنوز هيچي."
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Trending now"
+msgstr "اکنون در حال محبوبیت است"
+
+msgid "Most popular"
+msgstr "محبوب ترین"
+
+msgid "Top rated"
+msgstr "بالاترین امتیاز"
+
+msgid "New this year"
+msgstr "سال جدید"
+
+msgid "Finished series"
+msgstr "سریال تمام شد"
+
+msgid "Manhwa (Korea)"
+msgstr "مانهوا (کره)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (China)"
+
+msgid "Light novels"
+msgstr "رمان‌های سبک"
+
+msgid "By genre…"
+msgstr "بر اساس سبک…"
+
+msgid "Discover"
+msgstr "کشف"
+
+msgid "Search manga"
+msgstr "جستجوی مانگا"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Mean score %s"
+msgstr "میانگین نمره %s"
+
+msgid "Years"
+msgstr "سالها"
+
+msgid "%s on AniList"
+msgstr "%s در AniList"
+
+msgid "Loaded"
+msgstr "پر شده"
+
+msgid "This list is empty."
+msgstr "این فهرست خالی است."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "وارد شوید، یا لیست‌های عمومی نام کاربر را نشان دهید: تنظیمات > حساب. کارها را بدون داشتن حساب جست‌وجو و کشف کنید."
+
+msgid "Statistics"
+msgstr "آمار"
+
+msgid "synced %s"
+msgstr "%s همگام‌سازی شد"
+
+msgid "only looking"
+msgstr "فقط نگاه مي کنم"

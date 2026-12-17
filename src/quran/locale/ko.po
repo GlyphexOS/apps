@@ -1,0 +1,590 @@
+# quran: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Mecca"
+msgstr ""
+
+msgid "Madina"
+msgstr ""
+
+msgid "Fajr"
+msgstr "화재"
+
+msgid "Sunrise"
+msgstr "일출"
+
+msgid "Dhuhr"
+msgstr "투르"
+
+msgid "Asr"
+msgstr "에스라"
+
+msgid "Maghrib"
+msgstr "마그리브"
+
+msgid "Isha"
+msgstr "난 이사야"
+
+msgid "Prayer time"
+msgstr "기도 시간입니다"
+
+msgid "Where are you?"
+msgstr "어디에 있니?"
+
+msgid "Cities in your time zone; it stays on this reader"
+msgstr "귀하의 시간대에 있는 도시; 그것은이 리더에 남아있다"
+
+msgid "No city found. Search, or enter the coordinates."
+msgstr "도시를 찾을 수 없습니다. 좌표를 검색하거나 입력합니다."
+
+msgid "City"
+msgstr "시티"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Coordinates"
+msgstr "좌표"
+
+msgid "Latitude, longitude"
+msgstr "위도, 경도"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Two numbers, for example 51.5, -0.12"
+msgstr "예를 들어 51.5, -0.12의 두 개의 숫자입니다"
+
+msgid "Reminder on (tap to turn off)"
+msgstr "알림 켜짐(탭하면 꺼짐)"
+
+msgid "Tap for a reminder"
+msgstr "미리 알림을 받으려면 을 살짝 누르십시오"
+
+msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
+msgstr "독자가 자는 동안에도 그 시간에 울린다. 몇 일마다 앱을 열어보세요."
+
+msgid "Place"
+msgstr "장소"
+
+msgid "Method"
+msgstr "방법"
+
+msgid "Fajr %s°"
+msgstr "불 %s°"
+
+msgid "Isha %d min after Maghrib"
+msgstr "이샤는 마그리브 후 %d 분입니다"
+
+msgid "Isha %s°"
+msgstr "나는 %s°였다"
+
+msgid "How Fajr and Isha are worked out"
+msgstr "파즈르와 이샤가 어떻게 작동하는지"
+
+msgid "Hanafi (later)"
+msgstr "한나피 (후기)"
+
+msgid "Shafi, Maliki, Hanbali"
+msgstr "샤피, 말리키, 한발리"
+
+msgid "Adjust by minutes"
+msgstr "분 단위로 조정합니다"
+
+msgid "To match your mosque"
+msgstr "너희 모스크와 잘 어울려"
+
+msgid "%+d minutes"
+msgstr "%+d분"
+
+msgid "Today"
+msgstr "오늘"
+
+msgid "Prayer times"
+msgstr "기도 시간"
+
+msgid "Qibla"
+msgstr "키블라"
+
+msgid "N"
+msgstr "N"
+
+msgid "E"
+msgstr "E"
+
+msgid "S"
+msgstr "S"
+
+msgid "W"
+msgstr "W"
+
+msgid "%d° from north"
+msgstr "북쪽에서 %d°"
+
+msgid "%d km to Makkah"
+msgstr "메카까지 %d km"
+
+msgid "Face the sun, then turn %d° to the right."
+msgstr "태양을 바라보고 %d° 오른쪽으로 돌아가세요."
+
+msgid "Face the sun, then turn %d° to the left."
+msgstr "태양을 바라보고, %d° 좌회전."
+
+msgid "The sun is down: use a compass and turn from north to the arrow."
+msgstr "태양이 지고 있습니다."
+
+msgid "Adjust"
+msgstr "조정"
+
+msgid "The month began"
+msgstr "한 달이 시작되었다"
+
+msgid "2 days later"
+msgstr "2일 후"
+
+msgid "1 day later"
+msgstr "하루 후에요"
+
+msgid "As calculated"
+msgstr "계산대로요"
+
+msgid "1 day earlier"
+msgstr "1일 전"
+
+msgid "2 days earlier"
+msgstr "2일 전"
+
+msgid "%d times"
+msgstr "%d 번"
+
+msgid "Once"
+msgstr "한 번"
+
+msgid "Morning adhkar"
+msgstr "아침 adhkar"
+
+msgid "Evening adhkar"
+msgstr "저녁 adhkar"
+
+msgid "Duas of the Quran"
+msgstr "꾸란의 두아스"
+
+msgid "Tasbih"
+msgstr "찬양"
+
+msgid "Phrase"
+msgstr "문장"
+
+msgid "Tap anywhere to count  ·  %d in all"
+msgstr "셀 때는 아무데나 탭합니다  ·  전체의 %d"
+
+msgid "33 + 33 + 34: done"
+msgstr "33 + 33 + 34: 끝났습니다"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d장"
+
+msgid "Hadith %d–%d"
+msgstr "하디스 %d-%d"
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "Not loaded: %s"
+msgstr "로드되지 않음: %s"
+
+msgid "The last chapter"
+msgstr "마지막 장"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Hadith"
+msgstr "하디스"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Al-Kahf 10, 2:255, or words"
+msgstr "알카흐프 10, 2:255 또는 단어"
+
+msgid "Searching…"
+msgstr "검색 중…"
+
+msgid "Nothing found. Load a translation to search in your language."
+msgstr "아무것도 찾을 수 없습니다. 번역을 로드하여 원하는 언어로 검색하십시오."
+
+msgid "Nothing found."
+msgstr "아무것도 찾을 수 없습니다."
+
+msgid "Bookmarks and notes"
+msgstr "북마크와 노트"
+
+msgid "Hold a verse while reading to bookmark it or write a note."
+msgstr "책갈피에 추가하거나 메모를 작성하기 위해 읽는 동안 구절을 길게 누르십시오."
+
+msgid "Finish the Quran in…"
+msgstr "꾸란을 마치라…"
+
+msgid "30 days"
+msgstr "30일"
+
+msgid "a juz a day"
+msgstr "하루에 한 잔"
+
+msgid "7 days"
+msgstr "7일"
+
+msgid "a manzil a day"
+msgstr "하루에 한 번씩"
+
+msgid "60 days"
+msgstr "60일"
+
+msgid "90 days"
+msgstr "90일"
+
+msgid "6 months"
+msgstr "6개월"
+
+msgid "a year"
+msgstr "일년"
+
+msgid "Day %d of %d"
+msgstr "%2$d일 중 %1$d일째"
+
+msgid "You have finished the Quran. May it be accepted."
+msgstr "꾸란을 읽으면서 끝내라. 받아들여지기를 바랍니다."
+
+msgid "Read so far: %d%%"
+msgstr "지금까지 읽은 내용: %d%%"
+
+msgid "Today's part is done."
+msgstr "오늘의 부분은 끝났습니다."
+
+msgid "Today: from %s to %s"
+msgstr "오늘: %s부터 %s까지"
+
+msgid "Verses count when you turn past them, in order."
+msgstr "꾸란 구절은 그것들을 지나갈 때, 순서대로 계산됩니다."
+
+msgid "Stop the plan"
+msgstr "계획을 중단하라"
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Read"
+msgstr "읽기"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Text"
+msgstr "텍스트"
+
+msgid "Layout, size, translations, tafsir"
+msgstr "레이아웃, 크기, 번역, tafsir"
+
+msgid "Place, method, reminders"
+msgstr "장소, 방법, 알림"
+
+msgid "Delete loaded tafsirs and hadith"
+msgstr "로드된 tafsirs와 하디스를 삭제합니다"
+
+msgid "They are loaded again when you open them"
+msgstr "열면 다시 로드됩니다"
+
+msgid "Delete them?"
+msgstr "삭제하시겠습니까?"
+
+msgid "Translations, bookmarks and notes stay."
+msgstr "번역, 북마크 및 노트가 남아 있습니다."
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Deleted"
+msgstr "삭제됨"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Quran"
+msgstr "꾸란"
+
+msgid ""
+"Arabic text: Tanzil Project (tanzil.net), Uthmani, unchanged. Translations, tafsirs and hadith: the open collections quran-api and hadith-api by fawazahmed0 and tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (CC BY). Font: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
+msgstr ""
+"아랍어 본문: Tanzil Project (tanzil.net), Uthmani, 변경되지 않음. 번역, tafsirs 및 하디스: fawazahmed0 의 quran-api 및 hadith-api 및 spa5k. Adhkar: Seen-Arabic (MIT). 도시: 지리명 (CC BY). 글꼴: Amiri Quran (SIL 오픈 글꼴 라이센스).\n"
+"\n"
+"기도 시간과 히즈라 달력은 계산되므로, 그것들이 다를 때는 당신의 사원을 따르십시오."
+
+msgid "CONTINUE READING"
+msgstr "계속 읽어보세요"
+
+msgid "START READING"
+msgstr "읽기 시작해"
+
+msgid "%s in %s"
+msgstr "%2$s의 %1$s"
+
+msgid "Tap to choose your city and see the prayer times."
+msgstr "탭하여 도시를 선택하고 기도 시간을 확인하세요."
+
+msgid "VERSE OF THE DAY"
+msgstr "오늘의 말씀"
+
+msgid "Surahs"
+msgstr "수라"
+
+msgid "Plan"
+msgstr "계획"
+
+msgid "Bookmarks"
+msgstr "북마크"
+
+msgid "Duas"
+msgstr "둘, 셋"
+
+msgid "Adhkar"
+msgstr "아드카르"
+
+msgid "Hijri calendar"
+msgstr "히즈리 달력"
+
+msgid "Revealed in %s  ·  %d verses"
+msgstr "%s에서 밝혀졌습니다  ·  %d절"
+
+msgid "prostration"
+msgstr "엎드려"
+
+msgid "Explained together with verse %d"
+msgstr "%d절과 함께 설명합니다"
+
+msgid "This tafsir says nothing about this verse."
+msgstr "이 타프시르는 이 구절에 대해 아무 말도 하지 않습니다."
+
+msgid "Other tafsir"
+msgstr "다른 번역"
+
+msgid "Choose a tafsir"
+msgstr "번역서를 선택하세요"
+
+msgid "In every translation you have"
+msgstr "번역된 모든 책들을 보세요"
+
+msgid "Tafsir"
+msgstr "번역"
+
+msgid "Remove bookmark"
+msgstr "북마크 제거"
+
+msgid "Bookmark"
+msgstr "북마크"
+
+msgid "Edit note"
+msgstr "노트 편집"
+
+msgid "Add a note"
+msgstr "메모를 추가합니다"
+
+msgid "Every translation"
+msgstr "모든 번역"
+
+msgid "academic, by a non-Muslim"
+msgstr "학문적이고, 비무슬림에 의해"
+
+msgid "get"
+msgstr "얻다"
+
+msgid "Loading %s…"
+msgstr "%s 읽는 중…"
+
+msgid "%s is ready"
+msgstr "%s가 준비되었습니다"
+
+msgid "Remove %s"
+msgstr "%s를 제거합니다"
+
+msgid "Another language…"
+msgstr "다른 언어…"
+
+msgid "Get a translation…"
+msgstr "번역 가져오기…"
+
+msgid "290 translations in 97 languages"
+msgstr "97개 언어로 290개의 번역"
+
+msgid "Translations"
+msgstr "번역"
+
+msgid "Up to three under each verse; hold one to remove it"
+msgstr "각 구절 아래에 최대 세 개까지; 하나를 누르면 제거합니다"
+
+msgid "Verse by verse with translation"
+msgstr "번역된 구절별로 구절을 나열합니다"
+
+msgid "Verse by verse, Arabic only"
+msgstr "단어마다 글자가 나와 있으며 아랍어로만 되어 있습니다"
+
+msgid "Flowing, like the mushaf"
+msgstr "무샤프처럼 흐르는 것 같아요"
+
+msgid "Layout"
+msgstr "레이아웃"
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Translations and transliteration"
+msgstr "번역 및 철자"
+
+msgid "none"
+msgstr "없음"
+
+msgid "Choose a translation?"
+msgstr "번역을 선택하시겠습니까?"
+
+msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
+msgstr "아랍어 텍스트가 리더에 있습니다. 97개의 언어로 된 번역은 Wi-Fi를 통해 로드되고 여기에 남아있을 수 있습니다."
+
+msgid "Choose"
+msgstr "선택"
+
+msgid "This is the beginning"
+msgstr "이것이 시작입니다"
+
+msgid "The end of the Quran"
+msgstr "꾸란의 마지막이니라"
+
+msgid "Juz %d  ·  page %d"
+msgstr "이미 %d  ·  페이지 %d"
+
+msgid "Show all"
+msgstr "모두 보기"
+
+msgid "Memorise"
+msgstr "외우세요"
+
+msgid "Recite, then tap a verse to check it."
+msgstr "암송한 다음 구절을 탭하여 확인하세요."
+
+msgid "Marked"
+msgstr "표시되어 있습니다"
+
+msgid "Mark"
+msgstr "마크"
+
+msgid "%d verse"
+msgid_plural "%d verses"
+msgstr[0] "%d절"
+
+msgid "Juz %d"
+msgstr "이미 %d"
+
+msgid "Page %d"
+msgstr "페이지 %d"
+
+msgid "Juz"
+msgstr "박지원"
+
+msgid "Page"
+msgstr "페이지"
+
+msgid "Page of the mushaf (1–604)"
+msgstr "무샤프 페이지 (1–604)"
+
+msgid "Go"
+msgstr "이동"
+
+msgid "There are 604 pages."
+msgstr "604페이지가 있다."
+
+msgid "No longer memorised"
+msgstr "더 이상 기억되지 않습니다"
+
+msgid "I know it by heart"
+msgstr "난 그걸 외우고 있어요"
+
+msgid "the download is damaged"
+msgstr "다운로드가 손상되었습니다"
+
+msgid "Muharram"
+msgstr "무하람"
+
+msgid "Safar"
+msgstr "사파르"
+
+msgid "Rabi al-Awwal"
+msgstr "라비 알아울"
+
+msgid "Rabi al-Thani"
+msgstr "라비 알타니"
+
+msgid "Jumada al-Ula"
+msgstr "훌라"
+
+msgid "Jumada al-Akhirah"
+msgstr "주마다 알아키라"
+
+msgid "Rajab"
+msgstr "라자브"
+
+msgid "Shaban"
+msgstr "샤반"
+
+msgid "Ramadan"
+msgstr "라마단"
+
+msgid "Shawwal"
+msgstr "샤울"
+
+msgid "Dhu al-Qadah"
+msgstr "즈우 알카다"
+
+msgid "Dhu al-Hijjah"
+msgstr "순례의 달"
+
+msgid "Islamic New Year"
+msgstr "이슬람 새해"
+
+msgid "Day of Ashura"
+msgstr "아슈라의 날입니다"
+
+msgid "Mawlid an-Nabi"
+msgstr "몰리드 안나비"
+
+msgid "Isra and Miraj"
+msgstr "이스라와 미라지"
+
+msgid "Mid-Shaban"
+msgstr "샤반 중순"
+
+msgid "First day of Ramadan"
+msgstr "라마단의 첫날입니다"
+
+msgid "Laylat al-Qadr (27th night)"
+msgstr "라일라트 알카드르(27번째 밤)"
+
+msgid "Eid al-Fitr"
+msgstr "이드 알 피트르"
+
+msgid "The Hajj begins"
+msgstr "순례가 시작되었다"
+
+msgid "Day of Arafah"
+msgstr "아라파 하자 날"
+
+msgid "Eid al-Adha"
+msgstr "이드 알 아다"

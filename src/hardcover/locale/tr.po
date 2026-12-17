@@ -1,0 +1,613 @@
+# hardcover: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "hedefiniz Hardcover: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "Ana dizininizde “Hardcover client id.txt” yok."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Hardcover uygulamanızın İhtiyaç sahibi ID'sini girin."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "Bu bir Müşteri ID'sine benzemiyor: hardcover.app/account/developer-apps.com adresindeki uygulamanızın altındaki numarayı kopyalayın."
+
+msgid "no connection"
+msgstr "bağlantı yok"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Hardcover bu Müşteri ID'sini bilmiyor. hardcover.app/account/developer-apps adresindeki uygulamanız altında kontrol edin, sonra tekrar yazmak için \"Değiştir\" e basın."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Hardcover uygulamanız kod ile giriş yapmaya izin vermiyor. Hardcover.app/account/developer-apps adresinde düzenleyip “Aygıt Yetkilendirmesi Ver”i etkinleştirin."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Hardcover uygulamanızda izin eksik. Hardcover %s."
+
+msgid "no answer"
+msgstr "cevap yok"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "Önce Hardcover uygulamanızın İhtiyaç sahibi ID'sini girin."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "Ana dizininizde “Hardcover token.txt” yok."
+
+msgid "Type the token."
+msgstr "Tokeni girin."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Hardcover bu token'ı kabul etmedi. %s'de yeni bir tane oluşturun."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover %s'e cevap verdi"
+
+msgid "not signed in"
+msgstr "giriş yapmadınız"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "hardcover'ın bu ay izin verdiği %d talep tükendi"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Hardcover bu okuyucuyu sildi: tekrar giriş yapın"
+
+msgid "signed out by Hardcover"
+msgstr "hardcover tarafından imzalanmış"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "Token kabul edilmedi (sözleşmesi sona ermiş veya iptal edilmiştir)"
+
+msgid "no user"
+msgstr "kullanıcı yok"
+
+msgid "Want to read"
+msgstr "Okumak istiyorum"
+
+msgid "Currently reading"
+msgstr "Şu anda okuyorum"
+
+msgid "Read"
+msgstr "Oku"
+
+msgid "Paused"
+msgstr "Durduruldu"
+
+msgid "Did not finish"
+msgstr "Bitirmedim"
+
+msgid "Ignored"
+msgstr "Göz ardı edildi"
+
+msgid "no results"
+msgstr "sonuç yok"
+
+msgid "just now"
+msgstr "az önce"
+
+msgid "%s min ago"
+msgstr "%s dakika önce"
+
+msgid "%s h ago"
+msgstr "%s saat önce"
+
+msgid "%s d ago"
+msgstr "%s d önce"
+
+msgid "Library"
+msgstr "Kitaplık"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Lists"
+msgstr "Listeler"
+
+msgid "Goals"
+msgstr "Hedefler"
+
+msgid "Sync"
+msgstr "Senkronizasyon"
+
+msgid "Sign in to Hardcover"
+msgstr "Hardcover'a giriş yapın"
+
+msgid "On your phone or computer, open"
+msgstr "Telefonunuzda veya bilgisayarınızda, açın"
+
+msgid "and enter this code:"
+msgstr "ve bu kodu girin:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "Hardcover uygulamanızı onaylamanızı bekliyorum…"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Personal token"
+msgstr "Kişisel işaret"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "Telefon veya bilgisayarda Hardcover'a giriş yapın ve bir token oluşturmak için %s'i açın. Bu izinleri verin: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "Tokeni buraya yazın veya bu okuyucunun ana dizininde “Hardcover token.txt” olarak kaydedin (USB ya da FTP üzerinden) ve dosyadan okuyun. Token işe yaradığında dosya silinir."
+
+msgid "Type the token"
+msgstr "Tokeni girin"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "“Hardcover token"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Hardcover"
+msgstr "Kağıt"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "Okuduğunuz kitapları takip edin, kitapları değerlendirin ve inceleyin, okuma hedeflerinize devam edin. Bu Kobo'da okurken, ilerlemeniz kendiliğinden Hardcover'a geçer."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "Kendi Hardcover uygulamanızı (bir kez) bağlayın"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "Telefon veya bilgisayarda, Hardcover'a giriş yapın ve %s'i açın."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "“Mobil, masaüstü veya CLI”yi seçin, herhangi bir isim (örneğin. “Kobo’m”), “Aygıt Yetkilendirmesi Verme”yi açık tutun ve işaretleyin: %s. Kaydet."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "Burada uygulamanın İstemci ID'sini girin. Sadece size aittir: ne yaptığınız kendi sınırlarınız içinde kalır."
+
+msgid "Type the Client ID"
+msgstr "Müşteri ID'sini girin"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "“Hardcover client id"
+
+msgid "Sign in with a code"
+msgstr "Bir kodla giriş yapın"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "Telefonunuzda veya bilgisayarınızda onaylıyorsunuz: Kobo'ya hiçbir şifre yazılmadı."
+
+msgid "Your Hardcover app: %s"
+msgstr "Kağıt uygulamanız: %s"
+
+msgid "Change"
+msgstr "Değiştir"
+
+msgid "Use a personal token instead"
+msgstr "Bunun yerine kişisel bir işaret kullanın"
+
+msgid "Signed in as %s"
+msgstr "%s olarak giriş yapıldı"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "Giriş yaptınız, fakat profiliniz okunmadı: %s"
+
+msgid "The code expired. Try again."
+msgstr "Kodun geçerlilik süresi doldu. Tekrar deneyelim."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "Kağıt üzerindeki giriş reddedildi."
+
+msgid "Sign-in failed: %s"
+msgstr "Giriş başarısız oldu: %s"
+
+msgid "Signed in"
+msgstr "Giriş yaptım"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Önce Wi-Fi'ye bağlanın"
+
+msgid "Checking the token…"
+msgstr "Token kontrol ediliyor…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "İmzalı istemci kimliği kaydedildi: şimdi bir kodla giriş yapın"
+
+msgid "Asking Hardcover for a code…"
+msgstr "Hardcover'dan bir kod istiyorum…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "Hardcover uygulamanızın İmza ID'si"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "hardcover"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Your Hardcover token"
+msgstr "Kağıt kapaklı jetonunuz"
+
+msgid "Paste or type the whole token"
+msgstr "Tüm işareti yapıştırın veya yazın"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Reading"
+msgstr "Okuma"
+
+msgid "Reading all your shelves…"
+msgstr "Bütün raflarını okuyorum…"
+
+msgid "Looking for changes…"
+msgstr "Değişimler arıyorum…"
+
+msgid "Could not load: %s"
+msgstr "Yüklenemedi: %s"
+
+msgid "Loading your books…"
+msgstr "Kitaplarınız yükleniyor…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Kitaplarınızı görmek için Wi-Fi'ye bağlanın."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "Bu rafta henüz hiçbir şey yok. Ara'da kitaplar bul, ya da bu Kobo'da bir kitap okumaya başla."
+
+msgid "%s pages%s"
+msgstr "%s sayfalar%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr ""
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Title, author, series or ISBN"
+msgstr "Başlık, yazar, seri veya ISBN"
+
+msgid "Search failed: %s"
+msgstr "Arama başarısız oldu: %s"
+
+msgid "Searching Hardcover…"
+msgstr "Kağıt üzerinde arama yapılıyor…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Hardcover üzerinde herhangi bir kitap bul, sonra durumunu seçin, değerlendirin veya listeye ekleyin."
+
+msgid "No books found."
+msgstr "Kitap bulunamamıştır."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s kitap"
+msgstr[1] "%s kitap"
+
+msgid "%s pages"
+msgstr "%s sayfa"
+
+msgid "%s readers"
+msgstr "%s okuyucuları"
+
+msgid "Search Hardcover"
+msgstr "Hardcover"
+
+msgid "Everyone"
+msgstr "Herkes"
+
+msgid "Followers"
+msgstr "Takipçiler"
+
+msgid "Only me"
+msgstr "Sadece ben"
+
+msgid "Book"
+msgstr "Kitap"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "Kağıt: ★ %.2f (%s ratings)"
+
+msgid "YOUR SHELF"
+msgstr "RAFINA"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "YOUR RATING"
+msgstr "SENIN PUANIN"
+
+msgid "PROGRESS"
+msgstr "İLERLEME"
+
+msgid "page %d of %d"
+msgstr ""
+
+msgid "page %s"
+msgstr "%s sayfası"
+
+msgid "Update"
+msgstr "Güncelle"
+
+msgid "Journal"
+msgstr "Günlük"
+
+msgid "Add to list"
+msgstr "Listeye ekle"
+
+msgid "Review"
+msgstr "İnceleme"
+
+msgid "On this Kobo: %s · synced"
+msgstr "Bu Kobo: %s · senkronize edildi"
+
+msgid "Put it on a shelf first"
+msgstr "Önce bir raf üzerine koy"
+
+msgid "Not changed: %s"
+msgstr "Değişmedi: %s"
+
+msgid "Remove from your shelves?"
+msgstr "Raflarınızdan çıkarın?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "Bu kitap için verdiğiniz puan, inceleme ve okuduğunuz kitaplar silinmiştir."
+
+msgid "Page you are on"
+msgstr "Şu anda bulunduğunuz sayfa"
+
+msgid "Page"
+msgstr "Sayfa"
+
+msgid "A page number, please"
+msgstr "Sayfa numarası lütfen"
+
+msgid "+ Add a note"
+msgstr "+ Not ekle"
+
+msgid "Note about %s"
+msgstr "%s ile ilgili not"
+
+msgid "this book"
+msgstr "bu kitap"
+
+msgid "Your thoughts…"
+msgstr "Düşünceleriniz…"
+
+msgid "Who can see it?"
+msgstr "Kim görebilir?"
+
+msgid "Note saved"
+msgstr "Not kaydedildi"
+
+msgid "+ Add a quote"
+msgstr "+ Bir alıntı ekle"
+
+msgid "Quote from %s"
+msgstr "%s'den alıntı"
+
+msgid "The line you want to remember"
+msgstr "Hatırlamak istediğiniz satır"
+
+msgid "Quote saved"
+msgstr "Alıntı kaydedildi"
+
+msgid "Could not load the journal"
+msgstr "Günlük yüklenemedi"
+
+msgid "Reading journal"
+msgstr "Okuma dergisi"
+
+msgid "%s books"
+msgstr "%s kitapları"
+
+msgid "Added to %s"
+msgstr "%s'e eklendi"
+
+msgid "Add to a list"
+msgstr "Listeye ekle"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "Henüz bir listeniz yoksa: hardcover.app.com'da bir liste oluşturun."
+
+msgid "Your review"
+msgstr "Yorumunuz"
+
+msgid "What did you think?"
+msgstr "Ne düşünüyorsun?"
+
+msgid "Publish"
+msgstr "Yayınla"
+
+msgid "Spoilers?"
+msgstr "Spoiler mi?"
+
+msgid "Does your review reveal the plot?"
+msgstr "Eleştiriniz hikâyeyi ortaya koyuyor mu?"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Review saved"
+msgstr "İnceleme kaydedildi"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "Your lists"
+msgstr "Listeleriniz"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "Henüz liste yok. hardcover.app üzerinde oluşturduğunuz listeler burada görüntülenir."
+
+msgid "This list is empty."
+msgstr "Bu liste boştur."
+
+msgid "Refreshing…"
+msgstr "Tertemiz…"
+
+msgid "You"
+msgstr "Sen"
+
+msgid " · %s books"
+msgstr " · %s kitaplar"
+
+msgid "READING GOALS"
+msgstr "GOL OKUMA"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "Henüz okuma hedefi yok. hardcover.app'de bir tane ayarlayın (örneğin: bu yıl 24 kitap) ve burada takip edin."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%d / %d %s · %s ile %s"
+
+msgid "while you read, every 15 minutes"
+msgstr "okurken, her 15 dakikada bir"
+
+msgid "while you read, every half hour"
+msgstr "okurken, yarım saatte bir"
+
+msgid "while you read, every hour"
+msgstr "okurken, her saat"
+
+msgid "while you read, every 3 hours"
+msgstr "okurken, her 3 saatte bir"
+
+msgid "Sync from this Kobo"
+msgstr "Bu Kobo'dan senkronize et"
+
+msgid "Syncing now…"
+msgstr "Şimdi senkronize ediliyor…"
+
+msgid "Last sync %s"
+msgstr "Son senkronizasyon %s"
+
+msgid "Not synced yet"
+msgstr "Henüz senkronize edilmedi"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s kitap bağlandı"
+msgstr[1] "%s kitap bağlandı"
+
+msgid "Sync now"
+msgstr "Şimdi senkronize et"
+
+msgid "Sync in the background"
+msgstr "Arka planda senkronize"
+
+msgid "Link books by themselves"
+msgstr "Kitapları kendileri bağlarlar"
+
+msgid "when the title and an author clearly match"
+msgstr "başlık ve yazar açıkça aynı olduğunda"
+
+msgid "Mark books as read"
+msgstr "Kitapları okunuşu olarak işaretle"
+
+msgid "when you finish them on this Kobo"
+msgstr "bu Kobo'da bitirdiğinizde"
+
+msgid "Share reading goals"
+msgstr "Okuma hedeflerini paylaşın"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "yıllık hedefler burada ve Hardcover'da aynı tutulur"
+
+msgid "Share highlights as quotes"
+msgstr "Önemli noktaları alıntı olarak paylaşın"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "yeni işaretlemeler okuduğunuz günlüğünüz (%s)'e gider"
+
+msgid "%d of %d requests used this month"
+msgstr "Bu ay %2$d talepten %1$d'si kullanıldı"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "BİR EŞLEŞMEYE İHTİYAÇ VAR (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "Kağıt kapak kitabı seçmek için dokun"
+
+msgid "WHAT WAS SENT"
+msgstr "NE GÖNDERILDI"
+
+msgid "Nothing yet."
+msgstr "Henüz hiçbir şey yok."
+
+msgid "Sign out%s"
+msgstr "%s"
+
+msgid " · %s pages"
+msgstr " · %s sayfa"
+
+msgid "Linked"
+msgstr "Bağlantı"
+
+msgid "Search Hardcover…"
+msgstr "Hardcover… Search Hardcover…"
+
+msgid "Search for %s"
+msgstr "%s için arayınız"
+
+msgid "It is not on Hardcover"
+msgstr "Kağıt üzerinde değil"
+
+msgid "Never sync this book"
+msgstr "Bu kitabı asla senkronize etme"
+
+msgid "Which book is “%s”?"
+msgstr "“%s” hangi kitaptır?"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "İstekler"
+
+msgid "Free member: 5,000 a month"
+msgstr "Ücretsiz üye: ayda 5"
+
+msgid "Supporter: 50,000 a month"
+msgstr "Destekçi: Ayda 50"
+
+msgid "Who can see the quotes?"
+msgstr "Alıntıları kim görebilir?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Hardcover'dan çıkın mı?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "Bu okuyucu senkronizasyonu durduruyor. Hardcover'daki verileriniz kalacaktır."
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "not sent: %s"
+msgstr "gönderilmedi: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "Kağıt kapak bir değişikliği reddetti: %s"
+
+msgid "already syncing"
+msgstr "senkronize ediliyor bile"
+
+msgid "waiting for Wi-Fi"
+msgstr "wi-Fi'yi bekliyorum"
+
+msgid "saving requests for later this month"
+msgstr "bu ayın ilerleyen zamanları için istekleri kaydediyor"
+
+msgid "could not read your shelves: %s"
+msgstr "raflarınızı okuyamadım: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "“%s” ile Hardcover"
+
+msgid "search for “%s” failed: %s"
+msgstr "“%s” için arama başarısız oldu: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: lütfen Kağıt Kitap seçiniz"

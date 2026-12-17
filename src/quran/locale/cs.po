@@ -1,0 +1,594 @@
+# quran: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Mecca"
+msgstr ""
+
+msgid "Madina"
+msgstr ""
+
+msgid "Fajr"
+msgstr "Oheň"
+
+msgid "Sunrise"
+msgstr "Východ slunce"
+
+msgid "Dhuhr"
+msgstr "Dhuhr"
+
+msgid "Asr"
+msgstr "Asr"
+
+msgid "Maghrib"
+msgstr "Maghreb"
+
+msgid "Isha"
+msgstr "Iša"
+
+msgid "Prayer time"
+msgstr "Čas modlitby"
+
+msgid "Where are you?"
+msgstr "Kde jsi?"
+
+msgid "Cities in your time zone; it stays on this reader"
+msgstr "Města ve vašem časovém pásmu; zůstává v této čtečce"
+
+msgid "No city found. Search, or enter the coordinates."
+msgstr "Nebylo nalezeno žádné město. Vyhledejte nebo zadejte souřadnice."
+
+msgid "City"
+msgstr "Město"
+
+msgid "Search"
+msgstr "Hledat"
+
+msgid "Coordinates"
+msgstr "Souřadnice"
+
+msgid "Latitude, longitude"
+msgstr "Zeměpisná šířka, zeměpisná délka"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Two numbers, for example 51.5, -0.12"
+msgstr "Dvě čísla, například 51.5, -0.12"
+
+msgid "Reminder on (tap to turn off)"
+msgstr "Připomenutí zapnuto (klepnutím vypnete)"
+
+msgid "Tap for a reminder"
+msgstr "Klepnutím na tlačítko vytvoříte připomenutí"
+
+msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
+msgstr "V tuto dobu zvoní, i když čtenář spí. Otevírejte aplikaci každých pár dní: časy se mění s ročním obdobím."
+
+msgid "Place"
+msgstr "Místo"
+
+msgid "Method"
+msgstr "Metoda"
+
+msgid "Fajr %s°"
+msgstr "Oheň %s°"
+
+msgid "Isha %d min after Maghrib"
+msgstr "Isha %d min po Maghrib"
+
+msgid "Isha %s°"
+msgstr "Bylo %s°"
+
+msgid "How Fajr and Isha are worked out"
+msgstr "Jak se vypracovává Fadžr a Iša"
+
+msgid "Hanafi (later)"
+msgstr "Hanafi (později)"
+
+msgid "Shafi, Maliki, Hanbali"
+msgstr "Šafíjové, Málikíové, Hanbálíové"
+
+msgid "Adjust by minutes"
+msgstr "Nastavte po minutách"
+
+msgid "To match your mosque"
+msgstr "Aby odpovídal vaší mešitě"
+
+msgid "%+d minutes"
+msgstr "%+d minut"
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "Prayer times"
+msgstr "Modlitební časy"
+
+msgid "Qibla"
+msgstr "Qibla"
+
+msgid "N"
+msgstr "N"
+
+msgid "E"
+msgstr "E"
+
+msgid "S"
+msgstr "S"
+
+msgid "W"
+msgstr "W"
+
+msgid "%d° from north"
+msgstr "%d° od severu"
+
+msgid "%d km to Makkah"
+msgstr "%d km do Mekka"
+
+msgid "Face the sun, then turn %d° to the right."
+msgstr "Postavte se tváří ke slunci, poté otočte o %d° doprava."
+
+msgid "Face the sun, then turn %d° to the left."
+msgstr "Postavte se tváří ke slunci, pak odbočte %d° doleva."
+
+msgid "The sun is down: use a compass and turn from north to the arrow."
+msgstr "Slunce zapadlo: použijte kompas a otočte se od severu k šipce, která ukazuje směr."
+
+msgid "Adjust"
+msgstr "Nastavit"
+
+msgid "The month began"
+msgstr "Měsíc začal"
+
+msgid "2 days later"
+msgstr "O 2 dny později"
+
+msgid "1 day later"
+msgstr "O 1 den později"
+
+msgid "As calculated"
+msgstr "Jak bylo vypočítáno"
+
+msgid "1 day earlier"
+msgstr "1 den dříve"
+
+msgid "2 days earlier"
+msgstr "2 dny dříve"
+
+msgid "%d times"
+msgstr "%d krát"
+
+msgid "Once"
+msgstr "Jednou"
+
+msgid "Morning adhkar"
+msgstr "Ráno adhkar"
+
+msgid "Evening adhkar"
+msgstr "Večerní adhkar"
+
+msgid "Duas of the Quran"
+msgstr "Duas z Koránu"
+
+msgid "Tasbih"
+msgstr "Tasbih"
+
+msgid "Phrase"
+msgstr "Fráze"
+
+msgid "Tap anywhere to count  ·  %d in all"
+msgstr "Klepnutím na libovolné místo můžete začít počítat  ·  %d ze všech"
+
+msgid "33 + 33 + 34: done"
+msgstr "33 + 33 + 34: hotovo"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d kapitola"
+msgstr[1] "%d kapitoly"
+msgstr[2] "%d kapitol"
+
+msgid "Hadith %d–%d"
+msgstr "Hadísy %d–%d"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "Not loaded: %s"
+msgstr "Nenaloženo: %s"
+
+msgid "The last chapter"
+msgstr "Poslední kapitola"
+
+msgid "Copy"
+msgstr "Kopírovat"
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Hadith"
+msgstr "Hadís"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Al-Kahf 10, 2:255, or words"
+msgstr "Al-Kahf 10, 2:255, nebo slova"
+
+msgid "Searching…"
+msgstr "Hledání…"
+
+msgid "Nothing found. Load a translation to search in your language."
+msgstr "Nic nenalezeno. Nahrajte překlad pro vyhledávání ve vašem jazyce."
+
+msgid "Nothing found."
+msgstr "Nic nenalezeno."
+
+msgid "Bookmarks and notes"
+msgstr "Záložky a poznámky"
+
+msgid "Hold a verse while reading to bookmark it or write a note."
+msgstr "Při čtení podržte verš, abyste si jej mohli přidat do záložek nebo napsat poznámku."
+
+msgid "Finish the Quran in…"
+msgstr "Dokončete Korán v…"
+
+msgid "30 days"
+msgstr "30 dnů"
+
+msgid "a juz a day"
+msgstr "a juz den"
+
+msgid "7 days"
+msgstr "7 dnů"
+
+msgid "a manzil a day"
+msgstr "manzil za den"
+
+msgid "60 days"
+msgstr "60 dnů"
+
+msgid "90 days"
+msgstr "90 dnů"
+
+msgid "6 months"
+msgstr "6 měsíců"
+
+msgid "a year"
+msgstr "rok"
+
+msgid "Day %d of %d"
+msgstr "Den %d z %d"
+
+msgid "You have finished the Quran. May it be accepted."
+msgstr "Dovršil jsi Korán a dokončil jsi i čtení jeho. Ať je přijata."
+
+msgid "Read so far: %d%%"
+msgstr "Doposud přečtené: %d%%"
+
+msgid "Today's part is done."
+msgstr "Dnešní část je hotová."
+
+msgid "Today: from %s to %s"
+msgstr "Dnes: od %s do %s"
+
+msgid "Verses count when you turn past them, in order."
+msgstr "Verše se počítají, když je v pořadí obcházíte."
+
+msgid "Stop the plan"
+msgstr "Zastavte plán"
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "Read"
+msgstr "Číst"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Layout, size, translations, tafsir"
+msgstr "Uspořádání, velikost, překlady, tafsir"
+
+msgid "Place, method, reminders"
+msgstr "Místo, způsob, připomínky"
+
+msgid "Delete loaded tafsirs and hadith"
+msgstr "Odstraňte načtené tafsíry a hadísy"
+
+msgid "They are loaded again when you open them"
+msgstr "Při otevření se znovu načtou a poté je můžete použít"
+
+msgid "Delete them?"
+msgstr "Chcete je smazat?"
+
+msgid "Translations, bookmarks and notes stay."
+msgstr "Překlady, záložky a poznámky zůstanou."
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Deleted"
+msgstr "Smazáno"
+
+msgid "About"
+msgstr "O aplikaci"
+
+msgid "Quran"
+msgstr "Korán"
+
+msgid ""
+"Arabic text: Tanzil Project (tanzil.net), Uthmani, unchanged. Translations, tafsirs and hadith: the open collections quran-api and hadith-api by fawazahmed0 and tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (CC BY). Font: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
+msgstr ""
+"Arabský text: Tanzil Project (tanzil.net), Uthmani, beze změny. Překlady, tafsíry a hadísy: otevřené sbírky quran-api a hadith-api od autora fawazahmed0 a tafsir_api od autora spa5k. Adhkar: Seen-Arabic (MIT). Města: GeoNames (CC BY). Písmo: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Časy modliteb a hidžrový kalendář jsou vypočítány."
+
+msgid "CONTINUE READING"
+msgstr "POKRAČUJTE VE ČTENÍ"
+
+msgid "START READING"
+msgstr "ZAČNĚTE ČÍST"
+
+msgid "%s in %s"
+msgstr "%s v %s"
+
+msgid "Tap to choose your city and see the prayer times."
+msgstr "Klepnutím vyberte své město a zobrazí se časy modliteb."
+
+msgid "VERSE OF THE DAY"
+msgstr "VERŠ DNE"
+
+msgid "Surahs"
+msgstr "Súry"
+
+msgid "Plan"
+msgstr "Plán"
+
+msgid "Bookmarks"
+msgstr "Záložky"
+
+msgid "Duas"
+msgstr "Dva"
+
+msgid "Adhkar"
+msgstr "Adhkar"
+
+msgid "Hijri calendar"
+msgstr "Hidžra kalendář"
+
+msgid "Revealed in %s  ·  %d verses"
+msgstr "Odhaleno v %s  ·  %d veršů"
+
+msgid "prostration"
+msgstr "prostration"
+
+msgid "Explained together with verse %d"
+msgstr "Vysvětleno společně s veršem %d"
+
+msgid "This tafsir says nothing about this verse."
+msgstr "Tento tafsír o tomto verši nic neříká."
+
+msgid "Other tafsir"
+msgstr "Jiné tafsir"
+
+msgid "Choose a tafsir"
+msgstr "Vyberte si výklad"
+
+msgid "In every translation you have"
+msgstr "V každém překladu"
+
+msgid "Tafsir"
+msgstr "Tafsir"
+
+msgid "Remove bookmark"
+msgstr "Odebrat záložku"
+
+msgid "Bookmark"
+msgstr "Záložka"
+
+msgid "Edit note"
+msgstr "Upravte poznámku"
+
+msgid "Add a note"
+msgstr "Přidejte poznámku"
+
+msgid "Every translation"
+msgstr "Každý překlad"
+
+msgid "academic, by a non-Muslim"
+msgstr "akademický, od nemuslima"
+
+msgid "get"
+msgstr "get"
+
+msgid "Loading %s…"
+msgstr "Načítám %s…"
+
+msgid "%s is ready"
+msgstr "%s je připraven"
+
+msgid "Remove %s"
+msgstr "Odebrat %s"
+
+msgid "Another language…"
+msgstr "Jiný jazyk…"
+
+msgid "Get a translation…"
+msgstr "Získat překlad…"
+
+msgid "290 translations in 97 languages"
+msgstr "290 překladů v 97 jazycích"
+
+msgid "Translations"
+msgstr "Překlady"
+
+msgid "Up to three under each verse; hold one to remove it"
+msgstr "Až tři pod každým veršem; podržením jednoho jej odstraníte"
+
+msgid "Verse by verse with translation"
+msgstr "Verš po verši s překladem"
+
+msgid "Verse by verse, Arabic only"
+msgstr "Verš za veršem, pouze v arabštině"
+
+msgid "Flowing, like the mushaf"
+msgstr "Plynulé, jako mušáf"
+
+msgid "Layout"
+msgstr "Rozvržení"
+
+msgid "Text size"
+msgstr "Velikost textu"
+
+msgid "Translations and transliteration"
+msgstr "Překlady a transliterace"
+
+msgid "none"
+msgstr "žádný"
+
+msgid "Choose a translation?"
+msgstr "Chcete zvolit překlad?"
+
+msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
+msgstr "Arabský text je na čtečce. Překlady v 97 jazycích lze načíst přes Wi-Fi a zůstat zde."
+
+msgid "Choose"
+msgstr "Vybrat"
+
+msgid "This is the beginning"
+msgstr "Tohle je začátek"
+
+msgid "The end of the Quran"
+msgstr "Konec Koránu"
+
+msgid "Juz %d  ·  page %d"
+msgstr "Již %d  ·  strana %d"
+
+msgid "Show all"
+msgstr "Zobrazit vše"
+
+msgid "Memorise"
+msgstr "Pamatuj si"
+
+msgid "Recite, then tap a verse to check it."
+msgstr "Přednášejte a poté klepnutím na verš zkontrolujte, zda je správný."
+
+msgid "Marked"
+msgstr "Označeno"
+
+msgid "Mark"
+msgstr "Mark"
+
+msgid "%d verse"
+msgid_plural "%d verses"
+msgstr[0] "%d verš"
+msgstr[1] "%d verše"
+msgstr[2] "%d veršů"
+
+msgid "Juz %d"
+msgstr "Již %d"
+
+msgid "Page %d"
+msgstr "Stránka %d"
+
+msgid "Juz"
+msgstr "Juz"
+
+msgid "Page"
+msgstr "Stránka"
+
+msgid "Page of the mushaf (1–604)"
+msgstr "Stránka mušáfu (1–604)"
+
+msgid "Go"
+msgstr "Přejít"
+
+msgid "There are 604 pages."
+msgstr "Obsahuje 604 stran."
+
+msgid "No longer memorised"
+msgstr "Již není uloženo v paměti"
+
+msgid "I know it by heart"
+msgstr "Znám to nazpaměť"
+
+msgid "the download is damaged"
+msgstr "stahování je poškozené"
+
+msgid "Muharram"
+msgstr "Muharram"
+
+msgid "Safar"
+msgstr "Safar"
+
+msgid "Rabi al-Awwal"
+msgstr "Rábí al-Awwal"
+
+msgid "Rabi al-Thani"
+msgstr "Rabi al-Thani"
+
+msgid "Jumada al-Ula"
+msgstr "Allah al-Ula"
+
+msgid "Jumada al-Akhirah"
+msgstr "Jumada al-Akhirah"
+
+msgid "Rajab"
+msgstr "Rádžab"
+
+msgid "Shaban"
+msgstr "Šaban"
+
+msgid "Ramadan"
+msgstr "Ramadán"
+
+msgid "Shawwal"
+msgstr "Šával"
+
+msgid "Dhu al-Qadah"
+msgstr "Dhú al-kádah"
+
+msgid "Dhu al-Hijjah"
+msgstr "Dhu al-Hijjah"
+
+msgid "Islamic New Year"
+msgstr "Islámský Nový rok"
+
+msgid "Day of Ashura"
+msgstr "Den Ašury"
+
+msgid "Mawlid an-Nabi"
+msgstr "Maulidu an-Nabi"
+
+msgid "Isra and Miraj"
+msgstr "Isra a Miraj"
+
+msgid "Mid-Shaban"
+msgstr "Mid-Shaban"
+
+msgid "First day of Ramadan"
+msgstr "První den ramadánu"
+
+msgid "Laylat al-Qadr (27th night)"
+msgstr "Lailatu al-Kadr (27)"
+
+msgid "Eid al-Fitr"
+msgstr "Eid al-Fitr"
+
+msgid "The Hajj begins"
+msgstr "Hadždž začíná"
+
+msgid "Day of Arafah"
+msgstr "Den Aráfá"
+
+msgid "Eid al-Adha"
+msgstr "Eid al-Adha"

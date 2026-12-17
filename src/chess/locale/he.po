@@ -1,0 +1,246 @@
+# chess: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "קל"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Hard"
+msgstr "קשה"
+
+msgid "Custom"
+msgstr "מותאם אישית"
+
+msgid "%s wins by checkmate"
+msgstr "%s מנצח על ידי שח-מט"
+
+msgid "White"
+msgstr "לבן"
+
+msgid "Black"
+msgstr "שחור"
+
+msgid "Checkmate: you win!"
+msgstr "שח-מט: ניצחת!"
+
+msgid "Checkmate: the computer wins"
+msgstr "שח-מט: המחשב מנצח"
+
+msgid "Draw: stalemate"
+msgstr "תיקו: מצב של חסימה"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "תיקו: 50 מסעים ללא כיבוש או מסע רגלי"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "תיקו: אין מספיק חפצים כדי להביא למאט"
+
+msgid "Draw: the same position three times"
+msgstr "תרגיל: אותו המצב שלוש פעמים"
+
+msgid "Two players"
+msgstr "שני שחקנים"
+
+msgid "You (%s) vs computer · %s"
+msgstr "אתה (%s) מול המחשב · %s"
+
+msgid "Thinking…"
+msgstr "חושב…"
+
+msgid "%s to move%s"
+msgstr "%s להזיז%s"
+
+msgid " · check!"
+msgstr " · וודאו!"
+
+msgid "Your move%s"
+msgstr "המסע שלך%s"
+
+msgid " · you are in check!"
+msgstr " · אתה בשקט!"
+
+msgid "No moves yet"
+msgstr "עדיין אין מסעים"
+
+msgid "Queen"
+msgstr "מלכה"
+
+msgid "Rook"
+msgstr "צריח"
+
+msgid "Bishop"
+msgstr "בישוף"
+
+msgid "Knight"
+msgstr "אביר"
+
+msgid "Promote to"
+msgstr "קידם את זה"
+
+msgid "Game over"
+msgstr "המשחק נגמר"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d ניצחונות, %d הפסדים, %d תיקו."
+
+msgid "Look at the board"
+msgstr "תסתכל על הלוח"
+
+msgid "New game"
+msgstr "משחק חדש"
+
+msgid "Search depth"
+msgstr "עומק החיפוש"
+
+msgid "moves ahead it may look"
+msgstr "עולה קדימה"
+
+msgid "%s plies"
+msgstr "%s שכבות"
+
+msgid "Thinking time"
+msgstr "זמן לחשוב"
+
+msgid "the most it thinks per move"
+msgstr "היותר שהוא חושב על כל מסע"
+
+msgid "Randomness"
+msgstr "אקראיות"
+
+msgid "how loosely it picks among good moves"
+msgstr "כמה רוויה היא בוחר בין מהלכים טובים"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "טעויות"
+
+msgid "chance of a random move"
+msgstr "סיכוי של צעד אקראי"
+
+msgid "Draws"
+msgstr "תיקו"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "מתחת לאפס הוא שמח לשחק, מעל לאפס הוא ממשיך"
+
+msgid "avoids (%s)"
+msgstr "נמנע (%s)"
+
+msgid "accepts (%s)"
+msgstr "מקבל (%s)"
+
+msgid "Piece activity"
+msgstr "פעילות של חפצים"
+
+msgid "how much it values active pieces"
+msgstr "כמה הוא מעריך חתיכות פעילים"
+
+msgid "King safety"
+msgstr "בטיחות המלך"
+
+msgid "how much it shelters its king"
+msgstr "כמה היא מחזיקה את מלך שלה"
+
+msgid "Pawn structure"
+msgstr "מבנה של רגלי רגלים"
+
+msgid "passed, isolated pawns"
+msgstr "רגילים מבודדים, עבר"
+
+msgid "Positional weight"
+msgstr "משקל תפיסתי"
+
+msgid "position against material"
+msgstr "עמדתי כנגד החומר"
+
+msgid "Custom computer"
+msgstr "מחשב אישי"
+
+msgid "Reset"
+msgstr "איפוס"
+
+msgid "Opening book"
+msgstr "ספר פתיחה"
+
+msgid "known first moves, for variety"
+msgstr "ידוע מהלכים ראשונים, למגוון"
+
+msgid "Computer"
+msgstr "מחשב"
+
+msgid "A friend"
+msgstr "חבר"
+
+msgid "YOU PLAY"
+msgstr "אתה משחק"
+
+msgid "Random"
+msgstr "אקראי"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d ניצחונות · %d הפסדים · %d תיקו ברמה זו"
+
+msgid "No games at this level yet"
+msgstr "עדיין אין משחקים ברמה זו"
+
+msgid "Adjust the custom computer…"
+msgstr "התאמה אישית של המחשב…"
+
+msgid "Start"
+msgstr "התחלה"
+
+msgid "New"
+msgstr "חדש"
+
+msgid "Undo"
+msgstr "ביטול פעולה"
+
+msgid "Hint"
+msgstr "רמז"
+
+msgid "Flip"
+msgstr "הפוך"
+
+msgid "More"
+msgstr "עוד"
+
+msgid "Thinking of a hint…"
+msgstr "חושב על רמז…"
+
+msgid "Hint: %s"
+msgstr "רמז: %s"
+
+msgid "Chess"
+msgstr "שחמט"
+
+msgid " · two players"
+msgstr " · שני שחקנים"
+
+msgid "Resign"
+msgstr "התפטר"
+
+msgid "You resigned"
+msgstr "התפטרת"
+
+msgid "Hide coordinates"
+msgstr "להסתיר קואורדינטות"
+
+msgid "Show coordinates"
+msgstr "הראה קואורדינטות"
+
+msgid "Custom computer…"
+msgstr "מחשב אישי…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "העתק את המיקום (FEN) לרשימות"
+
+msgid "Saved in Notes"
+msgstr "נשמר בפתקים"

@@ -1,0 +1,581 @@
+# browser: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "Vẫn chưa có gì ở đây."
+
+msgid "New tab"
+msgstr "Thẻ mới"
+
+msgid "Tabs (%s)"
+msgstr "Tab (%s)"
+
+msgid "Bookmarks"
+msgstr "Dấu trang"
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Copy page address"
+msgstr "Sao chép địa chỉ trang"
+
+msgid "Address copied"
+msgstr "Địa chỉ sao chép"
+
+msgid "Remove bookmark"
+msgstr "Xoá trang nhớ"
+
+msgid "Bookmark this page"
+msgstr "Đánh dấu trang này"
+
+msgid "Bookmarked"
+msgstr "Đã lưu vào sách chú thích"
+
+msgid "Bookmark removed"
+msgstr "Đánh dấu đã được gỡ bỏ"
+
+msgid "Leave reader view"
+msgstr "Rời chế độ xem"
+
+msgid "Reader view"
+msgstr "Xem từ góc nhìn người đọc"
+
+msgid "Full page (styles, pictures)"
+msgstr "Toàn trang (kiểu dáng, hình ảnh)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Chế độ nhẹ (chỉ văn bản, nhanh hơn)"
+
+msgid "Text size…"
+msgstr "Cỡ chữ…"
+
+msgid "Find in page…"
+msgstr "Tìm trong trang…"
+
+msgid "Allow ads on %s"
+msgstr "Cho phép quảng cáo trên %s"
+
+msgid "Block ads on %s"
+msgstr "Chặn quảng cáo trên %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Quảng cáo được phép trên trang này; reloading"
+
+msgid "Blocking ads again; reloading"
+msgstr "Chặn quảng cáo một lần nữa; tải lại"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Close browser"
+msgstr "Đóng trình duyệt"
+
+msgid "Search with %s or type an address"
+msgstr "Tìm kiếm với %s hoặc gõ địa chỉ"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Trình duyệt riêng tư: không lưu lịch sử và cookie sẽ bị quên khi bạn đóng."
+
+msgid "Recently visited"
+msgstr "Đã truy cập gần đây"
+
+msgid "Unknown error"
+msgstr "Lỗi không rõ"
+
+msgid "No internet connection"
+msgstr "Không có kết nối Internet"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi là %s. Kết nối với một mạng trong Thiết lập > Wi-Fi & FTP, sau đó nhấn Thử lại."
+
+msgid "on but not connected"
+msgstr "bật nhưng không kết nối"
+
+msgid "This connection is not secure"
+msgstr "Kết nối này không an toàn"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Có thể có ai đó giả vờ là trang web này. Nếu bạn tin tưởng nó (ví dụ như một thiết bị trên mạng của riêng mình), bạn vẫn có thể tiếp tục."
+
+msgid "Site not found"
+msgstr "Không tìm thấy trang web"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Kiểm tra địa chỉ có sai lầm gõ không."
+
+msgid "Stopped"
+msgstr "Dừng lại"
+
+msgid "Loading was stopped."
+msgstr "Tải đã bị dừng."
+
+msgid "This page could not be loaded"
+msgstr "Không thể tải trang này"
+
+msgid "Try again"
+msgstr "Thử lại"
+
+msgid "Continue anyway (not secure)"
+msgstr "Tiếp tục dù sao đi nữa (không an toàn)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Mở một bản lưu trữ (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Cách kết nối"
+
+msgid "Turn Wi-Fi on"
+msgstr "Bật Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Nhấn và giữ biểu tượng Wi-Fi trên màn hình chính để chọn một mạng"
+
+msgid "The site is checking for a full browser"
+msgstr "Trang web đang kiểm tra xem có trình duyệt đầy đủ không"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Trang web này kiểm tra trình duyệt trước khi mở. Việc kiểm tra chạy ở đây và thường mất vài giây; nếu nó liên tục quay lại, trang web không chấp nhận trình duyệt này."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Trang web này kiểm tra trình duyệt với JavaScript, được tắt trong cài đặt trình duyệt."
+
+msgid "This page is still building itself"
+msgstr "Trang này vẫn đang được xây dựng"
+
+msgid "This page may need JavaScript"
+msgstr "Trang này có thể cần JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Các script của nó đang chạy. Nếu không có gì xuất hiện, hãy thử xem trong View Reader hoặc một bản lưu."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Có ít nội dung đến mà không có văn bản. Bật JavaScript trong cài đặt trình duyệt, hoặc thử xem Reader."
+
+msgid "Archived copy"
+msgstr "Bản gốc lưu trữ"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Open in a new tab"
+msgstr "Mở trong một thẻ mới"
+
+msgid "Bookmark link"
+msgstr "Đánh dấu liên kết"
+
+msgid "Copy link"
+msgstr "Copy link"
+
+msgid "Link copied"
+msgstr "Liên kết đã sao chép"
+
+msgid "Download with Downloads"
+msgstr "Tải về với Downloads"
+
+msgid "Open picture"
+msgstr "Mở hình ảnh"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Sách/Tải về (bộ sách xuất hiện trong thư viện của bạn)"
+
+msgid "the Downloads folder"
+msgstr "thư mục Downloads"
+
+msgid "Save this file?"
+msgstr "Lưu tập tin này?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“Downloads” lấy nó trong nền và có thể tiếp tục (các liên kết cần bạn đăng nhập chỉ hoạt động với Save)."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Download complete"
+msgstr "Tải về hoàn tất"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) nằm trong %s"
+
+msgid "Saved: %s"
+msgstr "Lưu: %s"
+
+msgid "Could not save the file"
+msgstr "Không thể lưu tập tin"
+
+msgid "(empty)"
+msgstr "(trống)"
+
+msgid "Choose"
+msgstr "Chọn"
+
+msgid "Start page"
+msgstr "Trang bắt đầu"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Thẻ (nắm giữ một để đóng nó)"
+
+msgid "Close all"
+msgstr "Đóng tất cả"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Open in new tab"
+msgstr "Mở trong thẻ mới"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Đánh dấu (nắm để gỡ bỏ)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Vẫn chưa có sách lưu. Mở menu trên một trang và chọn “Đánh dấu trang này”."
+
+msgid "Clear"
+msgstr "Xóa sạch"
+
+msgid "Clear history?"
+msgstr "Lịch sử rõ ràng?"
+
+msgid "Every visited page is forgotten."
+msgstr "Mỗi trang được truy cập đều bị quên lãng."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Tính năng duyệt web riêng tư được bật: không lưu lịch sử."
+
+msgid "No pages visited yet."
+msgstr "Chưa có trang nào được truy cập."
+
+msgid "Back and forward"
+msgstr "Đi trước"
+
+msgid "Smallest"
+msgstr "Tiểu nhất"
+
+msgid "Small"
+msgstr "Nhỏ"
+
+msgid "Normal"
+msgstr "Bình thường"
+
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Larger"
+msgstr "Nhiều hơn"
+
+msgid "Largest"
+msgstr "Lớn nhất"
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "Find in page"
+msgstr "Tìm trên trang"
+
+msgid "Word or phrase"
+msgstr "Từ hoặc cụm"
+
+msgid "Find"
+msgstr "Tìm"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "Tìm thấy “%s”. Lặp lại tìm kiếm cho mục tiếp theo."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” không nằm trên trang này"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "The site's"
+msgstr "Trang web của"
+
+msgid "Always sans-serif"
+msgstr "Luôn là sans-serif"
+
+msgid "Always serif"
+msgstr ""
+
+msgid "Search engine"
+msgstr "Công cụ tìm kiếm"
+
+msgid "Private browsing"
+msgstr "Tìm kiếm riêng tư"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Không có lịch sử; cookie bị quên khi trình duyệt đóng"
+
+msgid "Block ads and trackers"
+msgstr "Chặn quảng cáo và các phần mềm theo dõi"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Tắt cho một trang trong thực đơn trang"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Ẩn thanh dính và cờ cookie"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Đặt lại các tiêu đề, pop-up và cờ đồng ý"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Hỏi các trang web không theo dõi (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Chặn cookie của bên thứ ba"
+
+msgid "Stops most cross-site tracking"
+msgstr "Dừng hầu hết việc theo dõi giữa các trang web"
+
+msgid "Accept cookies"
+msgstr "Chấp nhận cookie"
+
+msgid "Needed to stay logged in"
+msgstr "Cần phải đăng nhập"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Nhiều trang web và trình duyệt cần kiểm tra; tắt: các trang nhanh hơn, yên tĩnh hơn"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Dùng kết nối an toàn trước (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Chế độ ánh sáng cho mỗi trang"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Chỉ văn bản: không có phong cách trang hay hình ảnh, nhanh hơn nhiều"
+
+msgid "Load pictures"
+msgstr "Tải ảnh"
+
+msgid "Font"
+msgstr "Phông chữ"
+
+msgid "Identify as"
+msgstr "Xác định như"
+
+msgid "Clear cookies"
+msgstr "Xoá cookie"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s stored · đăng xuất bạn khỏi các trang web"
+
+msgid "Clear cookies?"
+msgstr "Xoá cookie?"
+
+msgid "You will be logged out of every site."
+msgstr "Bạn sẽ bị đăng xuất khỏi mọi trang web."
+
+msgid "Cookies cleared"
+msgstr "Cookie đã được xóa"
+
+msgid "Clear history"
+msgstr "Xem lịch sử"
+
+msgid "History cleared"
+msgstr "Xoá lịch sử"
+
+msgid "Reload blocking lists"
+msgstr "Tải lại danh sách chặn"
+
+msgid "Blocking lists reloaded"
+msgstr "Danh sách chặn đã được tải lại"
+
+msgid "About this browser"
+msgstr "Về trình duyệt này"
+
+msgid "What works and what does not"
+msgstr "Điều gì có hiệu quả và điều gì không"
+
+msgid "About the browser"
+msgstr "Về trình duyệt"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"Công cụ web của GlyphexOS: HTML, CSS (bao gồm flexbox, yêu cầu và biến truyền thông), hình ảnh (JPEG, PNG, GIF), kết nối an toàn (TLS 1.2), cookie, mẫu, chặn quảng cáo và một trình xem.\n"
+"\n"
+"Nó chạy JavaScript (QuickJS: JavaScript hiện đại, DOM, fetch, WebSockets, canvas, lưu trữ), vì vậy hầu hết các trang web và kiểm tra trình duyệt đều hoạt động. Không có WebGL, video hay âm thanh, và các trang được vẽ lại nhiều nhất hai lần một giây trên E Ink. Tắt JavaScript trong các cài đặt này để đọc nhanh hơn, yên tĩnh hơn."
+
+msgid "Browser settings"
+msgstr "Thiết lập trình duyệt"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Link này cần JavaScript (bật trong cài đặt trình duyệt)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "Các liên kết email và điện thoại không thể mở ở đây"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Cài đặt ứng dụng Downloads để mở các liên kết magnet"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Đóng một tab trước (tối đa 8)"
+
+msgid "Search or enter an address"
+msgstr "Tìm kiếm hoặc nhập địa chỉ"
+
+msgid "Search with %s"
+msgstr "Tìm kiếm với %s"
+
+msgid "Go"
+msgstr "Đi"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Nhập từ để tìm kiếm với %s, hoặc địa chỉ như gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Tìm kiếm hoặc nhập địa chỉ"
+
+msgid "Reader · %s"
+msgstr "Reader · %s"
+
+msgid "This is the first page"
+msgstr "Đây là trang đầu tiên"
+
+msgid "Loading %s…"
+msgstr "Đang tải %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Nhấn ✕ ở trên cùng để dừng."
+
+msgid "Getting the page's styles"
+msgstr "Đang lấy kiểu dáng trang"
+
+msgid "Waiting for the site"
+msgstr "Đang chờ địa điểm"
+
+msgid "File"
+msgstr "Tập tin"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Đây là một tập tin, không phải là trang web (%s, %s)."
+
+msgid "unknown type"
+msgstr "kiểu không rõ"
+
+msgid "Uploading files is not supported yet"
+msgstr "Việc tải lên tập tin vẫn chưa được hỗ trợ"
+
+msgid "This button does nothing here"
+msgstr "Nút này không làm gì ở đây cả"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Nút này cần JavaScript (bật tắt trong cài đặt trình duyệt)"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "End of the page"
+msgstr "Cuối trang"
+
+msgid "Page %d of %d"
+msgstr "Trang %d / %d"
+
+msgid "Pictures %d/%d"
+msgstr "Pictures %d/%d"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s quảng cáo bị chặn"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (cơ bản)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Điện thoại (Chrome trên Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Các trang có kích thước điện thoại; bố cục tốt nhất trên màn hình này"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Máy tính (Chrome trên Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Toàn bộ các trang màn hình (text nhỏ)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Honest (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Nói nó là gì; một số trang web gửi các trang đơn giản hơn"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Dự án Gutenberg (sách miễn phí)"
+
+msgid "Standard Ebooks"
+msgstr "Standard Ebooks"
+
+msgid "NPR text-only news"
+msgstr "NPR text-only news"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

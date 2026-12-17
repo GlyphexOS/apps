@@ -1,0 +1,108 @@
+# clipboard: es
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "That entry is gone"
+msgstr "Esa entrada ya no existe"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Copiado: pégalo con el botón Pegar"
+
+msgid "Unpin"
+msgstr "Desconectar"
+
+msgid "Pin"
+msgstr "Pin"
+
+msgid "Pinned: it stays in the history"
+msgstr "Anclado: se queda en el historial"
+
+msgid "Unpinned"
+msgstr "No fijado"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Delete this entry?"
+msgstr "¿Quieres borrar esta entrada?"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Copied text"
+msgstr "Texto copiado"
+
+msgid "%s · %s characters"
+msgstr "%s · %s caracteres"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Keep a history: on"
+msgstr "Mantener un historial: activado"
+
+msgid "Keep a history: off"
+msgstr "Mantener un historial: desactivado"
+
+msgid "Older entries stay to paste again"
+msgstr "Las entradas más antiguas se quedan para pegarlas de nuevo"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Solo la última copia, olvidada al reiniciar"
+
+msgid "Entries to keep: %s"
+msgstr "Entradas a conservar: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Toque para cambiar (los anclajes se mantienen además)"
+
+msgid "%s entries"
+msgstr "%s entradas"
+
+msgid "Entries to keep"
+msgstr "Entradas para guardar"
+
+msgid "(only spaces)"
+msgstr "(solo espacios)"
+
+msgid "Paste inserts this · "
+msgstr "Pegar inserta este · "
+
+msgid "Copy again"
+msgstr "Copia de nuevo"
+
+msgid "Clipboard"
+msgstr "Portapapeles"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Todavía no se ha copiado nada.\n"
+"\n"
+"Copie texto en una aplicación (mantenga pulsado un campo de texto, o seleccione un pasaje en un libro y pulse el botón copiar), o copie en su computadora con la aplicación KDE Connect instalada. Todo lo que copies aparecerá aquí."
+
+msgid "New"
+msgstr "Nuevo"
+
+msgid "New clipboard text"
+msgstr "Nuevo texto del portapapeles"
+
+msgid "Clear"
+msgstr "Borrar"
+
+msgid "Clear the history?"
+msgstr "¿Cómo borrar el historial?"
+
+msgid "Pinned entries stay."
+msgstr "Las entradas anclada permanecen."

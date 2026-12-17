@@ -1,0 +1,433 @@
+# clock: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "Paz"
+
+msgid "Mon"
+msgstr "Pzt"
+
+msgid "Tue"
+msgstr "Sal"
+
+msgid "Wed"
+msgstr "Çar"
+
+msgid "Thu"
+msgstr "Per"
+
+msgid "Fri"
+msgstr "Cum"
+
+msgid "Sat"
+msgstr "Cmt"
+
+msgid "Sunday"
+msgstr "Pazar"
+
+msgid "Monday"
+msgstr "Pazartesi"
+
+msgid "Tuesday"
+msgstr "Salı"
+
+msgid "Wednesday"
+msgstr "Çarşamba"
+
+msgid "Thursday"
+msgstr "Perşembe"
+
+msgid "Friday"
+msgstr "Cuma"
+
+msgid "Saturday"
+msgstr "Cumartesi"
+
+msgid "January"
+msgstr "Ocak"
+
+msgid "February"
+msgstr "Şubat"
+
+msgid "March"
+msgstr "Mart"
+
+msgid "April"
+msgstr "Nisan"
+
+msgid "May"
+msgstr "Mayıs"
+
+msgid "June"
+msgstr "Haziran"
+
+msgid "July"
+msgstr "Temmuz"
+
+msgid "August"
+msgstr "Ağustos"
+
+msgid "September"
+msgstr "Eylül"
+
+msgid "October"
+msgstr "Ekim"
+
+msgid "November"
+msgstr "Kasım"
+
+msgid "December"
+msgstr "Aralık"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "bir dakikadan kısa"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s gün"
+msgstr[1] "%s gün"
+
+msgid "%s min"
+msgstr "%s dk"
+
+msgid "Once"
+msgstr "Bir kez"
+
+msgid "Every day"
+msgstr "Her gün"
+
+msgid "Weekdays"
+msgstr "Hafta içi"
+
+msgid "Weekends"
+msgstr "Hafta sonları"
+
+msgid "Clock"
+msgstr "Saat"
+
+msgid "Alarms"
+msgstr "Alarm"
+
+msgid "Timer"
+msgstr "Zamanlayıcı"
+
+msgid "Stopwatch"
+msgstr "Stopwatch"
+
+msgid "Reading"
+msgstr "Okuma"
+
+msgid "The clock is not set yet"
+msgstr "Saat henüz ayarlanmadı"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "Bir sonraki Wi-Fi bağlantısında ayarlanır."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Alarm ayarlanmadı"
+
+msgid "WORLD CLOCKS"
+msgstr "DÜNYA SAATLERI"
+
+msgid "+ Add city"
+msgstr "+ Şehir ekle"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Sizin zamanınızın yanındaki zamanlarını görmek için şehirleri ekleyin: arkadaşlar, aile, seyahat ettiğiniz yerler."
+
+msgid "Tomorrow"
+msgstr "Yarın"
+
+msgid "Yesterday"
+msgstr "Dün"
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "same time"
+msgstr "aynı zamanda"
+
+msgid "Add a city"
+msgstr "Şehir ekle"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Beş şehre kadar: birini tutarak kaldırın"
+
+msgid "World clock"
+msgstr "Dünya saati"
+
+msgid "Move up"
+msgstr "Yukarıya çık"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "No alarm is on"
+msgstr "Alarm yok"
+
+msgid "Next alarm in %s"
+msgstr "Bir sonraki alarm %s'de"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Okuyucu, uykudan bile uyanır. Ön ışık parlıyor."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Henüz alarm yok. Kobo'nuza uyanmak için “Yeni alarm”a dokun: aydınlanır ve alarmı kaldırıncaya veya geciktirinceye kadar gösterir."
+
+msgid "+ New alarm"
+msgstr "+ Yeni alarm"
+
+msgid "Alarm in %s"
+msgstr "%s'de alarm"
+
+msgid "Alarm"
+msgstr "Alarm"
+
+msgid "Could not set the alarm: %s"
+msgstr "Alarm ayarlanamadı: %s"
+
+msgid "Edit alarm"
+msgstr "Alarm düzenleyebilirsiniz"
+
+msgid "New alarm"
+msgstr "Yeni alarm"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "−10 min"
+msgstr "-10 dk"
+
+msgid "+10 min"
+msgstr "+10 dk"
+
+msgid "REPEAT"
+msgstr "TEKRAR EDIYORUM"
+
+msgid "Label"
+msgstr "Etiket"
+
+msgid "Snooze"
+msgstr "Uyandır"
+
+msgid "Flash the front light"
+msgstr "Ön ışık parlıyor"
+
+msgid "Delete this alarm"
+msgstr "Bu alarmı sil"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Delete this alarm?"
+msgstr "Bu alarmı silmek ister misiniz?"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "%s is done"
+msgstr "%s tamamlandı"
+
+msgid "%s timer"
+msgstr "%s zamanlayıcı"
+
+msgid "Paused"
+msgstr "Durduruldu"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Devam et"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "+1 min"
+msgstr "+1 dk"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "−1 min"
+msgstr "-1 dk"
+
+msgid "QUICK"
+msgstr "ÇABUK"
+
+msgid "Name: %s"
+msgstr "Adı: %s"
+
+msgid "none (tap to name it)"
+msgstr "hiç (adını seçin)"
+
+msgid "Start"
+msgstr "Başla"
+
+msgid "Name this timer"
+msgstr "Bu zamanlayıcıya bir isim ver"
+
+msgid "Tea, laundry, nap…"
+msgstr "Çay, çamaşır, uyku…"
+
+msgid "Lap %s  %s"
+msgstr "%s  %s"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Continue"
+msgstr "Devam et"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Turlar burada görüntülenir. Uygulamayı kapatınca veya okuyucu uykuya daldığında, kronometre çalışmaya devam eder."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "TUR ZAMANI"
+
+msgid "TOTAL"
+msgstr "TOPLAM"
+
+msgid " fastest"
+msgstr " en hızlı"
+
+msgid " slowest"
+msgstr " en yavaş"
+
+msgid "Lap %s"
+msgstr "%s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Lectern bu ayarlamayı kabul etmedi"
+
+msgid "time was up"
+msgstr "zaman doldu"
+
+msgid "the reader slept"
+msgstr "okuyucu uyuyordu"
+
+msgid "book closed"
+msgstr "kitap kapatıldı"
+
+msgid "Sleepy cat"
+msgstr "Uykusuz kedi"
+
+msgid "Moon and stars"
+msgstr "Ay ve yıldızlar"
+
+msgid "Cup of tea"
+msgstr "Bir fincan çay"
+
+msgid "Bookworm"
+msgstr "Kitap kurtları"
+
+msgid "Sunny day"
+msgstr "Güneşli bir gün"
+
+msgid "Plain clock"
+msgstr "Sadece saat"
+
+msgid "Lectern's reading timer"
+msgstr "Lectern'ın okuma zamanlayıcı"
+
+msgid "timer this week"
+msgstr "bu haftaki zamanlayıcı"
+
+msgid "timers this week"
+msgstr "bu hafta"
+
+msgid "read with a timer"
+msgstr "bir zamanlayıcı ile okuyun"
+
+msgid "average sitting"
+msgstr "ortalama oturur"
+
+msgid "read until the end"
+msgstr "sonuna kadar okuyun"
+
+msgid "TIMER SETTINGS"
+msgstr "ZAMANLAYICI AYARLARI"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Lectern (GlyphexOS 0.9 veya daha yeni) yüklendikten sonra burada Lectern'ın zamanlayıcı ayarları görüntülenir."
+
+msgid "Usual length"
+msgstr "Normal uzunlukta"
+
+msgid "Picture when the time is up"
+msgstr "Zaman dolduğunda hayal et"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "Time for a break!"
+msgstr "Bir mola zamanı!"
+
+msgid "Finish the page first"
+msgstr "Önce sayfayı bitir"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "HISTORY"
+msgstr "TARIH"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Lectern'de saat kullandığınızda (Okuma menüsünün alt kısmındaki Saat), her oturum burada listelenir."
+
+msgid "A book"
+msgstr "Bir kitap"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d min planlandı · okunma süresi %d min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s sayfa"
+msgstr[1] "%s sayfa"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›   (swipe)"
+
+msgid "Clear the timer history?"
+msgstr "Zamanlayıcı geçmişini silmek ister misiniz?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Ana ekrandaki okuma istatistiklerinize dokunmuyor."
+
+msgid "%s minutes"
+msgstr "%s dakika"
+
+msgid "Picture"
+msgstr "Resim"
+
+msgid "Message when the time is up"
+msgstr "Zaman dolduğunda mesaj gönder"

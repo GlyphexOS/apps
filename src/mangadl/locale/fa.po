@@ -1,0 +1,599 @@
+# mangadl: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "در حال بارگیری…"
+
+msgid "Not loaded: %s"
+msgstr "بار نشده: %s"
+
+msgid "Wi-Fi is off."
+msgstr "وای‌فای خاموش است."
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d دانلود اضافه شد"
+msgstr[1] "%d دانلود اضافه شد"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "اضافه شد. وقتی وای-فای فعال است، شروع به کار می‌کند."
+
+msgid "in the library"
+msgstr "در کتابخانه"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Choose chapters"
+msgstr "فصل‌ها را انتخاب کنيد"
+
+msgid "Download"
+msgstr "دانلود"
+
+msgid "From chapter – to chapter"
+msgstr "از فصل به فصل"
+
+msgid "For example 1-20"
+msgstr "برای مثال ۱-۲۰"
+
+msgid "No such chapters"
+msgstr "چنین فصلی وجود ندارد"
+
+msgid "Still coming out"
+msgstr "هنوز دارم میام بیرون"
+
+msgid "Finished"
+msgstr "تمام‌شده"
+
+msgid "On hiatus"
+msgstr "يه وقفه اي هست"
+
+msgid "Cancelled"
+msgstr "لغو شد"
+
+msgid "Download…"
+msgstr "دانلود…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "این فصل‌ها تنها در سایت خود ناشر هستند."
+
+msgid "No chapters here."
+msgstr "اینجا هیچ فصلی وجود ندارد."
+
+msgid "The next one (%s)"
+msgstr "بعدی (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Everything not here yet (%d)"
+msgstr "هیچ چیز هنوز اینجا نیست (%d)"
+
+msgid "Download %d chapters?"
+msgstr "%d فصل را دانلود کنید؟"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "این کار زمان زیادی می برد و مقداری از کارت را هم می گیرد. این کار در پس زمینه انجام می شود."
+
+msgid "From … to …"
+msgstr "از … تا…"
+
+msgid "Choose…"
+msgstr "انتخاب کنید…"
+
+msgid "Don't download new chapters by itself"
+msgstr "فصل‌های جدید را به تنهایی دانلود نکنید"
+
+msgid "Download new chapters by itself"
+msgstr "فصل‌های جدید را خودکار دانلود کنید"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "فصل‌های جدید هنگامی که منتشر می‌شوند دانلود می‌شوند."
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "Stop following"
+msgstr "دنبال کردن رو متوقف کن"
+
+msgid "Followed: you are told about new chapters."
+msgstr "دنبال شده: به شما در مورد فصل‌های جدید گفته می‌شود."
+
+msgid "Order"
+msgstr "نظم"
+
+msgid "Read"
+msgstr "خواندن"
+
+msgid "Download again"
+msgstr "دوباره دانلود کنيد"
+
+msgid "Delete the file"
+msgstr "حذف پرونده"
+
+msgid "Already in the queue"
+msgstr "از قبل تو صف هستم"
+
+msgid "Following"
+msgstr "دنبال کردن"
+
+msgid "Follow"
+msgstr "دنبال کردن"
+
+msgid "Nothing found"
+msgstr "چیزی پیدا نشد"
+
+msgid "Popular"
+msgstr "محبوب"
+
+msgid "New chapters"
+msgstr "فصل‌های جدید"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Search %s"
+msgstr "جستجو %s"
+
+msgid "Languages"
+msgstr "زبان‌ها"
+
+msgid "Made with"
+msgstr "ساخته شده با"
+
+msgid "found out when first opened"
+msgstr "وقتی برای اولین بار باز شدم فهمیدم"
+
+msgid "It is found out again the next time."
+msgstr "بار دیگر این موضوع کشف می‌شود."
+
+msgid "Several languages"
+msgstr "به چند زبان"
+
+msgid "Languages on MangaDex"
+msgstr "زبان‌ها در MangaDex"
+
+msgid "Searching…"
+msgstr "در حال جستجو…"
+
+msgid "Search all sources"
+msgstr "در تمام منابع جستجو کنید"
+
+msgid "Sources"
+msgstr "منابع"
+
+msgid "Tap to switch a source on"
+msgstr "برای روشن کردن منبع، آن را فشار دهید"
+
+msgid "Nothing here for this language."
+msgstr "در اینجا برای این زبان چیزی وجود ندارد."
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "All languages"
+msgstr "تمام زبانها"
+
+msgid "Loading the list of sources…"
+msgstr "در حال بارگذاری فهرست منابع…"
+
+msgid "Extension repository"
+msgstr "مخزن افزونه"
+
+msgid "Address of the repository"
+msgstr "آدرس مخزن"
+
+msgid "Add"
+msgstr "افزودن"
+
+msgid "Switch this source off"
+msgstr "این منبع را خاموش کنید"
+
+msgid "Sources of %s…"
+msgstr "منابع %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Remove this repository"
+msgstr "حذف این مخزن"
+
+msgid "Add an extension repository…"
+msgstr "اضافه کردن یک مخزن افزونه…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "آدرسی که در میهون یا یکی از شاخه‌های آن استفاده می‌کنید"
+
+msgid "How sources work"
+msgstr "چگونه منابع کار می‌کنند"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "برای خاموش کردن آن، یکی از آنها را نگه دارید"
+
+msgid "Stopped: %s"
+msgstr "متوقف شده: %s"
+
+msgid "making the comic"
+msgstr "ساخت کمیک"
+
+msgid "page %d of %d"
+msgstr ""
+
+msgid "waiting"
+msgstr "صبر کن"
+
+msgid "Try again"
+msgstr "دوباره امتحان کنید"
+
+msgid "Do this one next"
+msgstr "بعدش اینو انجام بده"
+
+msgid "Remove"
+msgstr "برداشتن"
+
+msgid "Downloads"
+msgstr "دانلودها"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Nothing is being downloaded."
+msgstr "هیچ چیز در حال دانلود نیست."
+
+msgid "Go on"
+msgstr "ادامه بده"
+
+msgid "Pause"
+msgstr "مکث"
+
+msgid "Try all failed ones again"
+msgstr "تمام اشتباهات را دوباره امتحان کنید"
+
+msgid "Empty the queue"
+msgstr "صف رو خالی کنيد"
+
+msgid "Empty the queue?"
+msgstr "صف خالی شود؟"
+
+msgid "Empty"
+msgstr "خالي"
+
+msgid "Best on this reader"
+msgstr "بهترین خواننده برای این دستگاه"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "طرح بندی ثابت، برای دیگر خوانندگان و برنامه ها نیز"
+
+msgid "Nothing"
+msgstr "هيچي"
+
+msgid "Margins"
+msgstr "حاشیه‌ها"
+
+msgid "Margins and page numbers"
+msgstr "حاشیه ها و شماره های صفحه"
+
+msgid "Split"
+msgstr "جدا"
+
+msgid "Two pages, the right one first for manga"
+msgstr "دو صفحه، اول سمت راست برای مانگا"
+
+msgid "Turn"
+msgstr "بچرخ"
+
+msgid "One page, the reader held sideways"
+msgstr "یک صفحه، خواننده به طرف چپ نگاه می‌کرد"
+
+msgid "Turn, then split"
+msgstr "بچرخ، سپس تقسیم شو"
+
+msgid "The whole picture first, then its halves"
+msgstr "اول تمام تصویر، بعد نیمه هاش"
+
+msgid "Leave as they are"
+msgstr "بگذارید آنطور که هستند"
+
+msgid "Enlarge to the screen"
+msgstr "بزرگنمایی به صفحه"
+
+msgid "Keeps the proportions"
+msgstr "نسبت ها را حفظ می کند"
+
+msgid "Fill the screen"
+msgstr "پر کردن صفحه"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "کمی کشیده می‌شود، حداکثر ۶ درصد"
+
+msgid "Never enlarge"
+msgstr "هرگز بزرگ نکنید"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr ""
+
+msgid "Leave"
+msgstr "برو"
+
+msgid "Close wide gaps between rows"
+msgstr "فاصله‌های وسیع بین ردیف‌ها را ببندید"
+
+msgid "Close them both ways"
+msgstr "از هر دو طرف ببنديد"
+
+msgid "As the source says"
+msgstr "همانطور که منبع می گوید"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "از راست به چپ برای مانگاهای ژاپنی، و زمانی که شناخته نشده باشد"
+
+msgid "Right to left"
+msgstr "از راست به چپ"
+
+msgid "Left to right"
+msgstr "از چپ به راست"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "In the page's colour"
+msgstr "به رنگ صفحه"
+
+msgid "White"
+msgstr "سفید"
+
+msgid "Black"
+msgstr "سیاه"
+
+msgid "File"
+msgstr "پرونده"
+
+msgid "Crop"
+msgstr "برش"
+
+msgid "How boldly to crop"
+msgstr "چقدر جسورانه باید کشت کرد"
+
+msgid "Only clean paper"
+msgstr "فقط کاغذ تمیز"
+
+msgid "Normal"
+msgstr "معمولی"
+
+msgid "Also over dirty scans"
+msgstr "همچنین در اسکن‌های کثیف"
+
+msgid "Double pages"
+msgstr "صفحه‌های دوگانه"
+
+msgid "Reading direction"
+msgstr "جهت خواندن"
+
+msgid "Size"
+msgstr "اندازه"
+
+msgid "Gaps between panels"
+msgstr "شکاف بین پنل ها"
+
+msgid "Cut long strips into screens"
+msgstr "نوارهای بلند را به صورت پرده ببرید"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "برای وب‌تون؛ جایی که تصویر آرام است را ببرید"
+
+msgid "Gamma"
+msgstr "گاما"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "۱٫۰ فقط رنگ خاکستری را باقی می‌گذارد؛ بیشتر از آن تیره‌تر است"
+
+msgid "Deepen black and white"
+msgstr "سیاه و سفید را عمیق تر کنید"
+
+msgid "Pale scans get real blacks"
+msgstr "اسکن‌های کم‌رنگ سیاهی واقعی به دست می‌آورند"
+
+msgid "Smooth screentones"
+msgstr "رنگ‌های صفحه‌نمایش صاف"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "در مقابل الگوهای موج دار در مناطق نقطه ای؛ کمی نرم تر"
+
+msgid "Sharpen"
+msgstr "تیزتر"
+
+msgid "Borders"
+msgstr "مرزها"
+
+msgid "To fill the screen around the page"
+msgstr "برای پر کردن صفحه در اطراف صفحه"
+
+msgid "PNG with 16 grays"
+msgstr "PNG با ۱۶ رنگ خاکستری"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "دقیقا همان چیزی که صفحه نمایش نشان می‌دهد؛ فایل‌های بزرگتر از JPEG"
+
+msgid "JPEG quality"
+msgstr "کیفیت JPEG"
+
+msgid "normal"
+msgstr "عادی"
+
+msgid "Screen"
+msgstr "صفحه نمایش"
+
+msgid "For comics you want to take to another reader"
+msgstr "برای کمیک‌هایی که می‌خواهید به خواننده دیگری ببرید"
+
+msgid "Back to the usual settings"
+msgstr "برگردیم به تنظیمات معمول"
+
+msgid "How comics are made"
+msgstr "چگونه کمیک‌ها ساخته می‌شوند"
+
+msgid "Each chapter"
+msgstr "هر فصل"
+
+msgid "A whole volume"
+msgstr "یک جلد کامل"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "در مواردی که منبع نام‌های جلدها را ذکر می‌کند، سایر فصل‌ها به تنهایی"
+
+msgid "Never"
+msgstr "هرگز"
+
+msgid "Every 6 hours"
+msgstr "هر 6 ساعت"
+
+msgid "Every 12 hours"
+msgstr "هر ۱۲ ساعت"
+
+msgid "Once a day"
+msgstr "یک بار در روز"
+
+msgid "Once a week"
+msgstr "یک بار در هفته"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "برش، صفحات دوگانه، اندازه، رنگ خاکستری، قالب فایل"
+
+msgid "Sites and extension repositories"
+msgstr "سایت‌ها و مخزن‌های افزونه"
+
+msgid "A file is"
+msgstr "يه پرونده هستش"
+
+msgid "Go on in the background"
+msgstr "در پس زمینه ادامه بده"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "هنگامی که شما کتاب می خوانید یا از برنامه های دیگر استفاده می کنید، بارگیری ها همچنان در حال اجرا هستند"
+
+msgid "Keep the reader awake while downloading"
+msgstr "خواننده را در حین دانلود بیدار نگه دارید"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "وقتی دانلودها انجام شده و فصل‌های جدیدی وجود دارد"
+
+msgid "Look for new chapters"
+msgstr "به دنبال فصل‌های جدید بگردید"
+
+msgid "Delete chapters you have finished"
+msgstr "فصل‌هایی را که تمام کرده‌اید حذف کنید"
+
+msgid "Only files this app made"
+msgstr "تنها فایل‌هایی که این برنامه ایجاد کرده است"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "تصاویر کوچکتر از MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "سریعتر و به اندازه کافی خوب برای این صفحه"
+
+msgid "Show adult sources and manga"
+msgstr "نمایش منابع بزرگسالان و مانگا"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Manga Downloads"
+msgstr "Manga Downloads"
+
+msgid "Follow a series first."
+msgstr "ابتدا یک سریال را دنبال کنید."
+
+msgid "Looking for new chapters…"
+msgstr "به دنبال فصل‌های جدید…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "No new chapters"
+msgstr "فصل جدیدی نیست"
+
+msgid "Its source is switched off."
+msgstr "منبع آن خاموش است."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "یک مانگا را در بخش مرور یا با جستجو پیدا کنید، سپس فصل‌ها را دانلود کنید یا دنبالش کنید. سریال‌هایی که دنبال می‌کنید در اینجا با تعداد فصل‌های جدید نمایش داده می‌شوند."
+
+msgid "Browse"
+msgstr "مرور کنيد"
+
+msgid "Downloads (%d)"
+msgstr "بارگیری‌ها (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "به دنبال فصل‌های جدید %s بودم"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "این سایت برای یک مرورگر واقعی بررسی می‌کند و اجازه نمی‌دهد که خواننده وارد شود"
+
+msgid "the site answered %d"
+msgstr "سایت پاسخ داد %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "به چندین زبان، توسط گروه‌های داوطلب ترجمه شده است"
+
+msgid "Chapter %s"
+msgstr "فصل %s"
+
+msgid "One-shot"
+msgstr "یک شلیک"
+
+msgid "this chapter is encrypted by the site"
+msgstr "این فصل توسط سایت رمزگذاری شده است"
+
+msgid "no pages found"
+msgstr "هیچ صفحه ای پیدا نشد"
+
+msgid "not an extension repository"
+msgstr "یک مخزن افزونه نیست"
+
+msgid "no sources in it"
+msgstr "در آنجا نه چشمه ای است و نه جویبار"
+
+msgid "the server answered %d"
+msgstr "سرور %d را پاسخ داد"
+
+msgid "Manga downloaded"
+msgstr "مانگا دانلود شده"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "page %d: %s"
+msgstr "صفحه %d: %s"
+
+msgid "its source is gone"
+msgstr "منبع آن رفته است"

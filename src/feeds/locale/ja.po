@@ -1,0 +1,286 @@
+# feeds: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "World news"
+msgstr "世界ニュース"
+
+msgid "Technology"
+msgstr "テクノロジー"
+
+msgid "Science"
+msgstr "科学"
+
+msgid "Books and culture"
+msgstr "書と文化"
+
+msgid "E-readers and manga"
+msgstr "電子書籍リーダーとマンガ"
+
+msgid "Comics"
+msgstr "コミック"
+
+msgid "Essays and long reads"
+msgstr "随筆や長編小説"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "新記事%d件"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fiはオフです。 上のバーでオンにして、ニュースを受け取ることができます。"
+
+msgid "Looking for news…"
+msgstr "ニュースを探していたら…"
+
+msgid "Nothing new"
+msgstr "何も新しいことはない"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%dつのフィードが応答しなかった"
+
+msgid "Open in the Browser"
+msgstr "ブラウザで開く"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "ウェブページを開くにはApp Storeからブラウザをインストールしてください。 アドレスをコピーしました。"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "このフィードはヘッダのみを送信します。 ページの真ん中をタップし、次に全文をタップします。"
+
+msgid "Loading the whole article…"
+msgstr "記事全体を読み込んでいます…"
+
+msgid "Not loaded: %s"
+msgstr "未装載: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "記事のテキストがこのページに見つかりませんでした。 ブラウザで表示できる。"
+
+msgid "The last article"
+msgstr "最後の記事です"
+
+msgid "The first article"
+msgstr "最初の記事"
+
+msgid "Copy the address"
+msgstr "住所をコピーしてください"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Starred"
+msgstr "スターリング"
+
+msgid "Star"
+msgstr "星"
+
+msgid "Kept under Starred"
+msgstr "スターレッドに保管されていた"
+
+msgid "No longer starred"
+msgstr "もはや主演ではない"
+
+msgid "Full text"
+msgstr "完全なテキスト"
+
+msgid "Browser"
+msgstr "ブラウザ"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Text size"
+msgstr "文字サイズ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Unread"
+msgstr "未読"
+
+msgid "Mark everything here as read?"
+msgstr "すべてを既読としてマークしますか？"
+
+msgid "Mark as read"
+msgstr "既読としてマーク"
+
+msgid "Nothing unread."
+msgstr "未読はありません。"
+
+msgid "Nothing here yet."
+msgstr "まだ何もない。"
+
+msgid "Add a feed"
+msgstr "フィードを追加します"
+
+msgid "The address of a feed or a website"
+msgstr "フィードまたはウェブサイトのアドレスです"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Looking for feeds…"
+msgstr "フィードを探しています…"
+
+msgid "No feed was found there."
+msgstr "フィードが見つかりませんでした。"
+
+msgid "%s added"
+msgstr "%s が追加されました"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "追加されたが、まだロードされていない: %s"
+
+msgid "Which one?"
+msgstr "どっち？"
+
+msgid "Tap to switch on or off"
+msgstr "オン/オフはタップで切り替えます"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d回"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "もう一つのフィード…"
+
+msgid "By the address of the feed or the website"
+msgstr "フィードのアドレスまたはウェブサイトで検索できます"
+
+msgid "Import an OPML file…"
+msgstr "OPMLファイルをインポート…"
+
+msgid "The list of feeds from another reader"
+msgstr "他のリーダーからのフィードのリストです"
+
+msgid "Choose an OPML file"
+msgstr "OPMLファイルを選択します"
+
+msgid "Add feeds"
+msgstr "フィードを追加"
+
+msgid "Don't notify about new articles"
+msgstr "新しい記事についての通知はしない"
+
+msgid "Notify about new articles"
+msgstr "新しい記事を通知します"
+
+msgid "Looking for news in the background is now on."
+msgstr "バックグラウンドでニュースを探す機能がオンになりました。"
+
+msgid "Show what the feed sends"
+msgstr "フィードが送信するものを表示します"
+
+msgid "Always load the whole article"
+msgstr "記事全体をロードする"
+
+msgid "Folder…"
+msgstr "フォルダ…"
+
+msgid "Folder"
+msgstr "フォルダー"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Rename…"
+msgstr "名前を変更…"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Remove"
+msgstr "取り除く"
+
+msgid "Remove %s?"
+msgstr "%s を削除しますか？"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "記事は削除され、星付けされたものも削除される。"
+
+msgid "Look for news in the background"
+msgstr "バックグラウンドでニュースをチェックしてください"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "リーダーが起動し、Wi-Fiに接続されている間は。 電池が小さいので."
+
+msgid "How often"
+msgstr "頻度"
+
+msgid "every %s"
+msgstr "%s ごとに"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "選択したフィードの場合は、最初のスクリーンにあるフィードを長押ししておく"
+
+msgid "Pictures"
+msgstr "画像"
+
+msgid "Export the list of feeds"
+msgstr "フィードのリストをエクスポートします"
+
+msgid "As an OPML file in Documents"
+msgstr "文書のOPMLファイルとして"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "読み込まれた画像を削除します"
+
+msgid "Deleted"
+msgstr "削除しました"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Feeds"
+msgstr "フィード"
+
+msgid "Choose feeds"
+msgstr "フィードを選択します"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "ニュース、科学、本、漫画、多言語での情報、またはウェブサイト"
+
+msgid "All articles"
+msgstr "すべての記事"
+
+msgid "Checked %s"
+msgstr "%s をチェックしました"
+
+msgid "Not loaded yet"
+msgstr "まだロードされていません"
+
+msgid "Last look: %s"
+msgstr "最後の一目: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%dつのフィードが追加されました"
+
+msgid "not a feed"
+msgstr "フィードじゃない"
+
+msgid "the server answered %d"
+msgstr "サーバは %d と返信しました"
+
+msgid "the feed could not be read"
+msgstr "フィードを読めませんでした"

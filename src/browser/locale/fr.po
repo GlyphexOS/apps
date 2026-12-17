@@ -1,0 +1,582 @@
+# browser: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "Rien ici pour le moment."
+
+msgid "New tab"
+msgstr "Nouvel onglet"
+
+msgid "Tabs (%s)"
+msgstr "Onglets (%s)"
+
+msgid "Bookmarks"
+msgstr "Signets"
+
+msgid "History"
+msgstr "Historique"
+
+msgid "Copy page address"
+msgstr "Copier l'adresse de la page"
+
+msgid "Address copied"
+msgstr "Adresse copiée"
+
+msgid "Remove bookmark"
+msgstr "Supprimer le signet"
+
+msgid "Bookmark this page"
+msgstr "Ajoutez cette page à vos favoris"
+
+msgid "Bookmarked"
+msgstr "Ajouté aux favoris"
+
+msgid "Bookmark removed"
+msgstr "Signet supprimé"
+
+msgid "Leave reader view"
+msgstr "Quitter la vue de lecteur"
+
+msgid "Reader view"
+msgstr "Vue du lecteur"
+
+msgid "Full page (styles, pictures)"
+msgstr "Page complète (styles, images)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Mode léger (texte uniquement, plus rapide)"
+
+msgid "Text size…"
+msgstr "Taille du texte…"
+
+msgid "Find in page…"
+msgstr "Trouver dans la page…"
+
+msgid "Allow ads on %s"
+msgstr "Autoriser les publicités sur %s"
+
+msgid "Block ads on %s"
+msgstr "Bloquer les publicités sur %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Les publicités sont autorisées sur ce site; rechargement"
+
+msgid "Blocking ads again; reloading"
+msgstr "Bloquer les publicités à nouveau; rechargement"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Close browser"
+msgstr "Fermez le navigateur"
+
+msgid "Search with %s or type an address"
+msgstr "Recherchez avec %s ou saisissez une adresse"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Navigation privée : aucun historique n'est conservé et les cookies sont oubliés lorsque vous fermez le navigateur."
+
+msgid "Recently visited"
+msgstr "Récemment visité"
+
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+msgid "No internet connection"
+msgstr "Pas de connexion internet"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Le Wi-Fi est %s. Connectez-vous à un réseau dans Paramètres > Wi-Fi et FTP, puis appuyez sur Réessayer."
+
+msgid "on but not connected"
+msgstr "allumé mais pas connecté"
+
+msgid "This connection is not secure"
+msgstr "Cette connexion n'est pas sécurisée"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Quelqu'un pourrait prétendre être ce site, et vous pourriez être victime d'une fraude. Si vous lui faites confiance (par exemple un appareil sur votre propre réseau), vous pouvez continuer quand même."
+
+msgid "Site not found"
+msgstr "Site introuvable"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Vérifiez l'adresse de la page et essayez de la rétablir."
+
+msgid "Stopped"
+msgstr "Arrêté"
+
+msgid "Loading was stopped."
+msgstr "Le chargement a été arrêté."
+
+msgid "This page could not be loaded"
+msgstr "Cette page n'a pas pu être trouvée"
+
+msgid "Try again"
+msgstr "Réessayer"
+
+msgid "Continue anyway (not secure)"
+msgstr "Continuer quand même (pas sécurisé)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Ouvrir une copie archivée (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Comment se connecter"
+
+msgid "Turn Wi-Fi on"
+msgstr "Activez le Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Appuyez et maintenez l'icône Wi-Fi sur l'écran d'accueil pour choisir un réseau"
+
+msgid "The site is checking for a full browser"
+msgstr "Le site est en cours de vérification pour un navigateur complet"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Ce site vérifie le navigateur avant de s'ouvrir. La vérification s'exécute ici et prend généralement quelques secondes."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Ce site vérifie le navigateur avec JavaScript, qui est désactivé dans les paramètres du navigateur."
+
+msgid "This page is still building itself"
+msgstr "Cette page est encore en construction"
+
+msgid "This page may need JavaScript"
+msgstr "Cette page peut nécessiter JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Ses scripts sont en cours d'exécution. Si rien n'apparaît, essayez le mode Lecteur ou une copie archivée."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Peu de contenu est arrivé sans scripts. Activez JavaScript dans les paramètres de votre navigateur, ou essayez la vue Lecteur."
+
+msgid "Archived copy"
+msgstr "Copie archivée"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Open in a new tab"
+msgstr "Ouvrir dans un nouvel onglet"
+
+msgid "Bookmark link"
+msgstr "Ajouter le lien à vos favoris"
+
+msgid "Copy link"
+msgstr "Copier le lien"
+
+msgid "Link copied"
+msgstr "Lien copié"
+
+msgid "Download with Downloads"
+msgstr "Télécharger avec Téléchargements"
+
+msgid "Open picture"
+msgstr "Ouvrir l'image"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Livres/Téléchargements (il apparaît dans votre bibliothèque)"
+
+msgid "the Downloads folder"
+msgstr "dans le dossier Téléchargements"
+
+msgid "Save this file?"
+msgstr "Enregistrer ce fichier?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"« Téléchargements » le récupère en arrière-plan et peut le reprendre (les liens qui nécessitent que vous soyez connecté ne fonctionnent qu'avec Enregistrer)."
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Downloads"
+msgstr "Téléchargements"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Download complete"
+msgstr "Téléchargement terminé"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) est dans %s"
+
+msgid "Saved: %s"
+msgstr "Sauvegardé: %s"
+
+msgid "Could not save the file"
+msgstr "Impossible d'enregistrer le fichier"
+
+msgid "(empty)"
+msgstr "(vide)"
+
+msgid "Choose"
+msgstr "Choisir"
+
+msgid "Start page"
+msgstr "Page de démarrage"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Onglets (maintenez-en un pour le fermer)"
+
+msgid "Close all"
+msgstr "Fermez tout"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Open in new tab"
+msgstr "Ouvrir dans un nouvel onglet"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Signets (maintenez pour supprimer)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Pas encore de signets. Ouvrez le menu sur une page et choisissez « Ajouter cette page aux favoris »."
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Clear history?"
+msgstr "Effacer l'histoire?"
+
+msgid "Every visited page is forgotten."
+msgstr "Chaque page visitée est oubliée."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "La navigation privée est activée : aucun historique n'est conservé."
+
+msgid "No pages visited yet."
+msgstr "Aucune page visitée pour le moment."
+
+msgid "Back and forward"
+msgstr "Avant et arrière"
+
+msgid "Smallest"
+msgstr "Le plus petit"
+
+msgid "Small"
+msgstr "Petit"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Grand"
+
+msgid "Larger"
+msgstr "Plus grand"
+
+msgid "Largest"
+msgstr "Le plus grand"
+
+msgid "Text size"
+msgstr "Taille du texte"
+
+msgid "Find in page"
+msgstr "Trouver dans la page"
+
+msgid "Word or phrase"
+msgstr "Mot ou phrase"
+
+msgid "Find"
+msgstr "Trouver"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "« %s » trouvé. Utilisez à nouveau la fonction Rechercher pour le prochain."
+
+msgid "“%s” is not on this page"
+msgstr "« %s » n'est pas sur cette page"
+
+msgid "On"
+msgstr "Activé"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "The site's"
+msgstr "Le site"
+
+msgid "Always sans-serif"
+msgstr "Toujours sans-serif"
+
+msgid "Always serif"
+msgstr "Toujours serif"
+
+msgid "Search engine"
+msgstr "Moteur de recherche"
+
+msgid "Private browsing"
+msgstr "Navigation privée"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Pas d'historique ; les cookies sont oubliés lorsque le navigateur se ferme"
+
+msgid "Block ads and trackers"
+msgstr "Bloquez les publicités et les trackers"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Désactivez-le pour un site dans le menu de page"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Masquer les barres adhésives et les bannières de cookies"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Correction des en-têtes, fenêtres contextuelles et bannières de consentement"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Demander aux sites de ne pas suivre (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Bloquer les cookies tiers"
+
+msgid "Stops most cross-site tracking"
+msgstr "Arrête la plupart des suivis intersites"
+
+msgid "Accept cookies"
+msgstr "Accepter les cookies"
+
+msgid "Needed to stay logged in"
+msgstr "Nécessaire pour rester connecté"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Nécessaire pour de nombreux sites et vérifications du navigateur; désactivé: pages plus rapides et silencieuses"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Utilisez d'abord des connexions sécurisées (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Mode lumière pour chaque site"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Texte uniquement : pas de styles de page ni d'images, beaucoup plus rapide"
+
+msgid "Load pictures"
+msgstr "Charger des images"
+
+msgid "Font"
+msgstr "Police"
+
+msgid "Identify as"
+msgstr "Identifier comme"
+
+msgid "Clear cookies"
+msgstr "Effacer les cookies"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s stocké · vous déconnecte des sites"
+
+msgid "Clear cookies?"
+msgstr "Effacer les cookies?"
+
+msgid "You will be logged out of every site."
+msgstr "Vous serez déconnecté de tous les sites, y compris celui de l'entreprise."
+
+msgid "Cookies cleared"
+msgstr "Les cookies ont été effacés"
+
+msgid "Clear history"
+msgstr "Histoire claire"
+
+msgid "History cleared"
+msgstr "Historique effacé"
+
+msgid "Reload blocking lists"
+msgstr "Recharger les listes de blocage"
+
+msgid "Blocking lists reloaded"
+msgstr "Listes de blocage rechargeées"
+
+msgid "About this browser"
+msgstr "À propos de ce navigateur"
+
+msgid "What works and what does not"
+msgstr "Ce qui fonctionne et ce qui ne fonctionne pas"
+
+msgid "About the browser"
+msgstr "À propos du navigateur"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"Le moteur web de GlyphexOS: HTML, CSS (y compris les flexbox, les requêtes multimédias et les variables), images (JPEG, PNG, GIF), connexions sécurisées (TLS 1.2), cookies, formulaires, blocage des publicités et une vue lecteur.\n"
+"\n"
+"Il exécute JavaScript (QuickJS: JavaScript moderne, le DOM, fetch, WebSockets, canvas, stockage), donc la plupart des sites et les vérifications du navigateur fonctionnent. Il n'y a pas de WebGL, ni de vidéo ou d'audio. Désactivez JavaScript dans ces paramètres pour une lecture plus rapide et silencieuse."
+
+msgid "Browser settings"
+msgstr "Paramètres du navigateur"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Ce lien nécessite JavaScript (désactivé dans les paramètres du navigateur) pour fonctionner correctement"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "Les liens de courriel et de téléphone ne peuvent pas être ouverts ici"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Installez l'application Téléchargements pour ouvrir les liens magnétiques"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Fermez un onglet d'abord (8 au maximum)"
+
+msgid "Search or enter an address"
+msgstr "Recherchez ou saisissez une adresse"
+
+msgid "Search with %s"
+msgstr "Rechercher avec %s"
+
+msgid "Go"
+msgstr "Aller"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Saisissez les mots à rechercher avec %s, ou une adresse telle que gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Recherchez ou saisissez l'adresse"
+
+msgid "Reader · %s"
+msgstr "Lecteur · %s"
+
+msgid "This is the first page"
+msgstr "Ceci est la première page"
+
+msgid "Loading %s…"
+msgstr "Chargement de %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Appuyez sur ✕ en haut de l'écran pour arrêter."
+
+msgid "Getting the page's styles"
+msgstr "Obtenir les styles de la page"
+
+msgid "Waiting for the site"
+msgstr "En attente du site"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Ceci est un fichier, pas une page web (%s, %s) Il s'agit d'un fichier."
+
+msgid "unknown type"
+msgstr "type inconnu"
+
+msgid "Uploading files is not supported yet"
+msgstr "Le téléchargement de fichiers n'est pas encore pris en charge"
+
+msgid "This button does nothing here"
+msgstr "Ce bouton ne fait rien ici"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Ce bouton nécessite JavaScript (désactivé dans les paramètres du navigateur)"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "End of the page"
+msgstr "Fin de la page"
+
+msgid "Page %d of %d"
+msgstr "Page %d sur %d"
+
+msgid "Pictures %d/%d"
+msgstr "Photos %d/%d"
+
+msgid "Loading…"
+msgstr "Chargement…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s pub bloquée"
+msgstr[1] "%s annonces bloquées"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (de base)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Téléphone (Chrome sur Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Pages au format téléphone; meilleure mise en page sur cet écran"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Ordinateur (Chrome sous Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Pages de bureau complètes (petit texte)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Honest (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Dites ce que c'est; certains sites envoient des pages plus simples"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Projet Gutenberg (livres gratuits)"
+
+msgid "Standard Ebooks"
+msgstr "Ebooks standard"
+
+msgid "NPR text-only news"
+msgstr "NPR news en texte uniquement"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

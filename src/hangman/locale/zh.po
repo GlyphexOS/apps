@@ -1,0 +1,84 @@
+# hangman: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "简单"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Hard"
+msgstr "困难"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Your friend's word"
+msgstr "你的朋友说的话"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d胜 · %d负 · 连胜%d(最佳%d)"
+
+msgid "%s wrong %s left"
+msgstr "%s 错误 %s 左"
+
+msgid "Not in the word: %s"
+msgstr "不是在字里行间: %s"
+
+msgid "No wrong guesses yet"
+msgstr "还没有错误的猜测"
+
+msgid "You got it!"
+msgstr "明白了吗！"
+
+msgid "The word was:"
+msgstr "这个词是:"
+
+msgid "Next word"
+msgstr "下一个词"
+
+msgid "Hint"
+msgstr "提示"
+
+msgid "Options"
+msgstr "选项"
+
+msgid "No guess left to pay for a hint"
+msgstr "没有猜测留下来支付提示"
+
+msgid "All categories"
+msgstr "所有类别"
+
+msgid "%s words"
+msgstr "%s 字"
+
+msgid "Hangman"
+msgstr "绞刑人"
+
+msgid "Category"
+msgstr "分类"
+
+msgid "Two players"
+msgstr "两个玩家"
+
+msgid "Type a word for a friend to guess"
+msgstr "键入一个单词,让朋友猜"
+
+msgid "A word for your friend"
+msgstr "给你的朋友说句话"
+
+msgid "Letters and spaces"
+msgstr "字母和空格"
+
+msgid "Play"
+msgstr "播放"
+
+msgid "At least two letters"
+msgstr "至少两个字母"
+
+msgid "Give up"
+msgstr "放弃"

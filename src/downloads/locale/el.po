@@ -1,0 +1,354 @@
+# downloads: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr ""
+
+msgid "%s s left"
+msgstr "Απομένουν %s"
+
+msgid "%s min left"
+msgstr "%s λεπτά απομένουν"
+
+msgid "%d h %02d left"
+msgstr "%d ώρες και %02d λεπτά απομένουν"
+
+msgid "%s days left"
+msgstr "%s ημέρες απομένουν"
+
+msgid "in your library"
+msgstr "στη βιβλιοθήκη σας"
+
+msgid "in %s"
+msgstr "στο %s"
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Τέλος  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Αποτυχία: %s"
+
+msgid "Paused%s"
+msgstr "Σε παύση το %s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr ""
+
+msgid "Waiting: %s"
+msgstr "Αναμονή: %s"
+
+msgid "Waiting to start"
+msgstr "Περιμένω να ξεκινήσω"
+
+msgid "Connecting…"
+msgstr "Σύνδεση…"
+
+msgid "Getting the file list from peers…%s"
+msgstr ""
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s ομότιμους"
+
+msgid "Checking the data on the card…"
+msgstr "Έλεγχος των στοιχείων της κάρτας…"
+
+msgid "%s of %s"
+msgstr "%s από %s"
+
+msgid "%s peers%s"
+msgstr ""
+
+msgid " (%s seeds)"
+msgstr ""
+
+msgid "That did not work"
+msgstr "Αυτό δεν λειτούργησε"
+
+msgid "Torrent added"
+msgstr "Προστέθηκε"
+
+msgid "Magnet link added: finding peers"
+msgstr "Προστέθηκε σύνδεσμος μαγνήτη: εύρεση συνομηλίκων"
+
+msgid "Download added"
+msgstr "Η λήψη προστέθηκε"
+
+msgid "Try again"
+msgstr "Δοκιμάστε ξανά"
+
+msgid "Resume"
+msgstr "Συνέχισε"
+
+msgid "Pause"
+msgstr "Παύση"
+
+msgid "Open"
+msgstr "Άνοιγμα"
+
+msgid "Show in Files"
+msgstr "Εμφάνιση στα Αρχεία"
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "Remove from the list"
+msgstr "Κατάργηση από τη λίστα"
+
+msgid "Remove and delete the files"
+msgstr "Αφαιρέστε και διαγράψτε τα αρχεία"
+
+msgid "Delete the files?"
+msgstr "Διαγραφή των αρχείων;"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Τα δεδομένα που έχουν ληφθεί διαγράφονται από την κάρτα."
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Nothing downloading"
+msgstr "Δεν χρειάζεται να κάνετε λήψη"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s στη λίστα"
+
+msgid "%s active"
+msgstr "%s ενεργό"
+
+msgid "Nothing active"
+msgstr "Τίποτα ενεργό"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "Active"
+msgstr "Ενεργός"
+
+msgid "Finished"
+msgstr "Ολοκληρωμένα"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+
+msgid "The copied link"
+msgstr "Ο αντιγραμμένος σύνδεσμος"
+
+msgid "A link or magnet link…"
+msgstr "Ένας σύνδεσμος ή ένας μαγνήτης…"
+
+msgid "Download a link"
+msgstr "Κατεβάστε ένα σύνδεσμο"
+
+msgid "Download"
+msgstr "Λήψη"
+
+msgid "A .torrent file…"
+msgstr "Ένα"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Από τις Λήψεις σας ή οπουδήποτε στην κάρτα"
+
+msgid "Choose a torrent"
+msgstr ""
+
+msgid "Add a download"
+msgstr "Προσθέστε μια λήψη"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "not known yet"
+msgstr "δεν είναι γνωστό ακόμα"
+
+msgid "Downloaded"
+msgstr "Έγινε λήψη"
+
+msgid "Saved to"
+msgstr "Αποθηκεύτηκε"
+
+msgid "From"
+msgstr "Από"
+
+msgid "Pieces"
+msgstr "Κομμάτια"
+
+msgid "%d of %d  (%s each)"
+msgstr ""
+
+msgid "Peers"
+msgstr "Ομότιμους"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr ""
+
+msgid "Private"
+msgstr "Ιδιωτικό"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "μόνο ιχνηλάτες (όχι ή ανταλλαγή ομότιμων)"
+
+msgid "Hash"
+msgstr "Χασίς"
+
+msgid "Files"
+msgstr "Αρχεία"
+
+msgid "Trackers"
+msgstr "Εντοπιστές"
+
+msgid "The file list comes from the peers first…"
+msgstr "Η λίστα αρχείων προέρχεται από τους ομότιμους πρώτα…"
+
+msgid "  (seed)"
+msgstr "  (σπόρος)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr ""
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  περιμένοντας τη σειρά του"
+
+msgid "No peer connected right now"
+msgstr "Δεν υπάρχει ομότιμος συνδεδεμένος αυτή τη στιγμή"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d σπόροι, %d ομότιμους"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  ξανά στο %s"
+
+msgid "%s min"
+msgstr "%s λεπτά"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Δεν υπάρχουν ιχνηλάτες: οι συνομηλίκοι προέρχονται από το και άλλους ομότιμους"
+
+msgid "No limit"
+msgstr "Δεν υπάρχει όριο"
+
+msgid "100 KB/s"
+msgstr "100 ΚΒ/δευτ"
+
+msgid "250 KB/s"
+msgstr "250 ΚΒ/δευτ"
+
+msgid "500 KB/s"
+msgstr "500 ΚΒ/δευτ"
+
+msgid "1 MB/s"
+msgstr "1 ΜΒ/δευτ"
+
+msgid "2 MB/s"
+msgstr "2 ΜΒ/δευτ"
+
+msgid "Save downloads in"
+msgstr "Αποθηκεύστε τις λήψεις σε"
+
+msgid "Books/Downloads (the library)"
+msgstr "Βιβλία/Λήψεις (η βιβλιοθήκη)"
+
+msgid "Home"
+msgstr "Αρχική"
+
+msgid "Documents"
+msgstr "Έγγραφα"
+
+msgid "Put books in the library"
+msgstr "Βάλτε βιβλία στη βιβλιοθήκη"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "κόμικς… πηγαίνετε στα Βιβλία/Λήψεις"
+
+msgid "Notifications"
+msgstr "Ειδοποιήσεις"
+
+msgid "When a download is done or fails"
+msgstr "Όταν μια λήψη έχει γίνει ή αποτύχει"
+
+msgid "Stay awake while downloading"
+msgstr "Μείνετε ξύπνιοι κατά τη διάρκεια της λήψης"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Το δεν κοιμάται (η σύνδεση διακόπτεται όταν κοιμάται) Το διακόπτεται όταν κοιμάται"
+
+msgid "Files at the same time"
+msgstr "Αρχεία ταυτόχρονα"
+
+msgid "Torrent connections"
+msgstr ""
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Τα περισσότερα μπορούν να είναι πιο γρήγορα"
+
+msgid "%s peers"
+msgstr "%s ομότιμους"
+
+msgid "Speed limit"
+msgstr "Όριο ταχύτητας"
+
+msgid "%s KB/s"
+msgstr "%s ΚΒ/δευτ"
+
+msgid "DHT"
+msgstr "ΔΗΤ"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Βρείτε ομότιμους χωρίς ιχνηλάτες (απαιτείται από πολλούς συνδέσμους μαγνήτη)"
+
+msgid "Peer exchange"
+msgstr "Ανταλλαγή από ομοτίμους"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Μάθετε περισσότερα για τους ομότιμους από αυτούς που είναι συνδεδεμένοι"
+
+msgid "Clear finished downloads"
+msgstr "Καθαρισμός ολοκληρωμένων λήψεων"
+
+msgid "From the list (the files stay)"
+msgstr "Από τη λίστα (τα αρχεία παραμένουν)"
+
+msgid "%s removed from the list"
+msgstr "Το %s αφαιρέθηκε από τη λίστα"
+
+msgid "About"
+msgstr "Σχετικά"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Μόνο λήψη: τα δεν μεταφορτώνουν ποτέ ή δεν σπείρουν"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"

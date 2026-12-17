@@ -1,0 +1,592 @@
+# quran: pt
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Mecca"
+msgstr ""
+
+msgid "Madina"
+msgstr ""
+
+msgid "Fajr"
+msgstr "Fogo"
+
+msgid "Sunrise"
+msgstr "Nascer do sol"
+
+msgid "Dhuhr"
+msgstr "Dhuhr"
+
+msgid "Asr"
+msgstr "Asr"
+
+msgid "Maghrib"
+msgstr "Maghreb"
+
+msgid "Isha"
+msgstr "Isha"
+
+msgid "Prayer time"
+msgstr "Hora de oração"
+
+msgid "Where are you?"
+msgstr "Onde estás?"
+
+msgid "Cities in your time zone; it stays on this reader"
+msgstr "Cidades no seu fuso horário; ele permanece neste leitor"
+
+msgid "No city found. Search, or enter the coordinates."
+msgstr "Nenhuma cidade encontrada. Pesquise ou digite as coordenadas."
+
+msgid "City"
+msgstr "Cidade"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Coordinates"
+msgstr "Coordenadas"
+
+msgid "Latitude, longitude"
+msgstr "Latitude, longitude"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Two numbers, for example 51.5, -0.12"
+msgstr "Dois números, por exemplo 51.5, -0.12"
+
+msgid "Reminder on (tap to turn off)"
+msgstr "Lembrete ligado (toque para desligar)"
+
+msgid "Tap for a reminder"
+msgstr "Toque para receber um lembrete"
+
+msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
+msgstr "Ele toca naquele momento, também quando o leitor dorme. Abra o aplicativo a cada poucos dias: os horários mudam com a estação."
+
+msgid "Place"
+msgstr "Lugar"
+
+msgid "Method"
+msgstr "Método"
+
+msgid "Fajr %s°"
+msgstr "Fogo %s°"
+
+msgid "Isha %d min after Maghrib"
+msgstr "Isha %d min após Maghrib"
+
+msgid "Isha %s°"
+msgstr "Era %s°"
+
+msgid "How Fajr and Isha are worked out"
+msgstr "Como Fajr e Isha são trabalhados"
+
+msgid "Hanafi (later)"
+msgstr "Hanafi (mais tarde)"
+
+msgid "Shafi, Maliki, Hanbali"
+msgstr "Shafi, Maliki, Hanbali"
+
+msgid "Adjust by minutes"
+msgstr "Ajuste por minutos"
+
+msgid "To match your mosque"
+msgstr "Para combinar com a sua mesquita"
+
+msgid "%+d minutes"
+msgstr "%+d minutos"
+
+msgid "Today"
+msgstr "Hoje"
+
+msgid "Prayer times"
+msgstr "Tempos de oração"
+
+msgid "Qibla"
+msgstr "Qibla"
+
+msgid "N"
+msgstr "N"
+
+msgid "E"
+msgstr "E"
+
+msgid "S"
+msgstr "S"
+
+msgid "W"
+msgstr "W"
+
+msgid "%d° from north"
+msgstr "%d° de norte"
+
+msgid "%d km to Makkah"
+msgstr "%d km até Meca"
+
+msgid "Face the sun, then turn %d° to the right."
+msgstr "Encare o sol, depois vire %d° para a direita."
+
+msgid "Face the sun, then turn %d° to the left."
+msgstr "Encare o sol, depois vire %d° para a esquerda."
+
+msgid "The sun is down: use a compass and turn from north to the arrow."
+msgstr "O sol está posto: use uma bússola e vire-se do norte para a seta."
+
+msgid "Adjust"
+msgstr "Ajuste"
+
+msgid "The month began"
+msgstr "O mês começou"
+
+msgid "2 days later"
+msgstr "2 dias depois"
+
+msgid "1 day later"
+msgstr "1 dia depois"
+
+msgid "As calculated"
+msgstr "Como calculado"
+
+msgid "1 day earlier"
+msgstr "1 dia antes"
+
+msgid "2 days earlier"
+msgstr "2 dias antes"
+
+msgid "%d times"
+msgstr "%d vezes"
+
+msgid "Once"
+msgstr "Uma vez"
+
+msgid "Morning adhkar"
+msgstr "Manhã adhkar"
+
+msgid "Evening adhkar"
+msgstr "Adhkar da noite"
+
+msgid "Duas of the Quran"
+msgstr "Duas do Alcorão"
+
+msgid "Tasbih"
+msgstr "Tasbih"
+
+msgid "Phrase"
+msgstr "Frase"
+
+msgid "Tap anywhere to count  ·  %d in all"
+msgstr "Toque em qualquer lugar para contar  ·  %d em todos"
+
+msgid "33 + 33 + 34: done"
+msgstr "33 + 33 + 34: feito"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d capítulo"
+msgstr[1] "%d capítulos"
+
+msgid "Hadith %d–%d"
+msgstr "Hadith %d–%d"
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Not loaded: %s"
+msgstr "Não carregado: %s"
+
+msgid "The last chapter"
+msgstr "O último capítulo"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Hadith"
+msgstr "Hadith"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Al-Kahf 10, 2:255, or words"
+msgstr "Al-Kahf 10, 2:255, ou palavras"
+
+msgid "Searching…"
+msgstr "Buscando…"
+
+msgid "Nothing found. Load a translation to search in your language."
+msgstr "Nada encontrado. Carregue uma tradução para pesquisar no seu idioma."
+
+msgid "Nothing found."
+msgstr "Nada encontrado."
+
+msgid "Bookmarks and notes"
+msgstr "Marcadores e notas"
+
+msgid "Hold a verse while reading to bookmark it or write a note."
+msgstr "Segure um versículo enquanto lê para marcá-lo como favorito ou escrever uma nota."
+
+msgid "Finish the Quran in…"
+msgstr "Termine o Alcorão em…"
+
+msgid "30 days"
+msgstr "30 dias"
+
+msgid "a juz a day"
+msgstr "um juz por dia"
+
+msgid "7 days"
+msgstr "7 dias"
+
+msgid "a manzil a day"
+msgstr "um manzil por dia"
+
+msgid "60 days"
+msgstr "60 dias"
+
+msgid "90 days"
+msgstr "90 dias"
+
+msgid "6 months"
+msgstr "6 meses"
+
+msgid "a year"
+msgstr "um ano"
+
+msgid "Day %d of %d"
+msgstr "Dia %d de %d"
+
+msgid "You have finished the Quran. May it be accepted."
+msgstr "Você completou o Alcorão. Que seja aceite."
+
+msgid "Read so far: %d%%"
+msgstr "Leia até agora: %d%%"
+
+msgid "Today's part is done."
+msgstr "A parte de hoje está feita."
+
+msgid "Today: from %s to %s"
+msgstr "Hoje: de %s a %s"
+
+msgid "Verses count when you turn past them, in order."
+msgstr "Os versículos contam quando você os passa, por ordem."
+
+msgid "Stop the plan"
+msgstr "Pare o plano"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Read"
+msgstr "Ler"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Text"
+msgstr "Texto"
+
+msgid "Layout, size, translations, tafsir"
+msgstr "Layout, tamanho, traduções, tafsir"
+
+msgid "Place, method, reminders"
+msgstr "Lugar, método, lembretes"
+
+msgid "Delete loaded tafsirs and hadith"
+msgstr "Excluir tafsirs e hadith carregados"
+
+msgid "They are loaded again when you open them"
+msgstr ""
+
+msgid "Delete them?"
+msgstr "Excluí-los?"
+
+msgid "Translations, bookmarks and notes stay."
+msgstr "Traduções, marcadores e notas permanecem."
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Deleted"
+msgstr "Excluído"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Quran"
+msgstr "Alcorão"
+
+msgid ""
+"Arabic text: Tanzil Project (tanzil.net), Uthmani, unchanged. Translations, tafsirs and hadith: the open collections quran-api and hadith-api by fawazahmed0 and tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (CC BY). Font: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
+msgstr ""
+"Texto em árabe: Tanzil Project (tanzil.net), Uthmani, inalterado. Translations, tafsirs and hadith: the open collections quran-api e hadith-api by fawazahmed0 e tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cidades: GeoNames (CC BY). Fonte: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Os horários de oração e o calendário Hijri são calculados; siga a sua mesquita onde eles diferem."
+
+msgid "CONTINUE READING"
+msgstr "CONTINUE LENDO"
+
+msgid "START READING"
+msgstr "COMECE A LER"
+
+msgid "%s in %s"
+msgstr "%s em %s"
+
+msgid "Tap to choose your city and see the prayer times."
+msgstr "Toque para escolher a sua cidade e ver os horários de oração."
+
+msgid "VERSE OF THE DAY"
+msgstr "VERSÍCULO DO DIA"
+
+msgid "Surahs"
+msgstr "Suras"
+
+msgid "Plan"
+msgstr "Plano"
+
+msgid "Bookmarks"
+msgstr "Marcadores"
+
+msgid "Duas"
+msgstr "Dois"
+
+msgid "Adhkar"
+msgstr "Adhkar"
+
+msgid "Hijri calendar"
+msgstr "Calendário Hijri"
+
+msgid "Revealed in %s  ·  %d verses"
+msgstr "Revelado em %s  ·  %d versículos"
+
+msgid "prostration"
+msgstr "prostration"
+
+msgid "Explained together with verse %d"
+msgstr "Explicado em conjunto com o versículo %d"
+
+msgid "This tafsir says nothing about this verse."
+msgstr "Este tafsir não diz nada sobre este versículo."
+
+msgid "Other tafsir"
+msgstr "Outros tafsir"
+
+msgid "Choose a tafsir"
+msgstr "Escolha um tafsir"
+
+msgid "In every translation you have"
+msgstr "Em todas as traduções que você tem"
+
+msgid "Tafsir"
+msgstr "Tafsir"
+
+msgid "Remove bookmark"
+msgstr "Remover marcador"
+
+msgid "Bookmark"
+msgstr "Marcador"
+
+msgid "Edit note"
+msgstr "Edite a nota"
+
+msgid "Add a note"
+msgstr "Adicione uma nota"
+
+msgid "Every translation"
+msgstr "Toda tradução"
+
+msgid "academic, by a non-Muslim"
+msgstr "acadêmico, por um não-muçulmano"
+
+msgid "get"
+msgstr "get"
+
+msgid "Loading %s…"
+msgstr "Carregando %s…"
+
+msgid "%s is ready"
+msgstr "%s está pronto"
+
+msgid "Remove %s"
+msgstr "Remover %s"
+
+msgid "Another language…"
+msgstr "Outra língua…"
+
+msgid "Get a translation…"
+msgstr "Obter uma tradução…"
+
+msgid "290 translations in 97 languages"
+msgstr "290 traduções em 97 línguas"
+
+msgid "Translations"
+msgstr "Traduções"
+
+msgid "Up to three under each verse; hold one to remove it"
+msgstr "Até três sob cada verso; segure um para removê-lo"
+
+msgid "Verse by verse with translation"
+msgstr "Versículo a versículo com tradução"
+
+msgid "Verse by verse, Arabic only"
+msgstr "Versículo por versículo, apenas em árabe"
+
+msgid "Flowing, like the mushaf"
+msgstr "Fluente, como o mushaf"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Text size"
+msgstr "Tamanho do texto"
+
+msgid "Translations and transliteration"
+msgstr "Traduções e transliteração"
+
+msgid "none"
+msgstr "nenhum"
+
+msgid "Choose a translation?"
+msgstr "Quer uma tradução?"
+
+msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
+msgstr "O texto em árabe está no leitor. Traduções em 97 idiomas podem ser carregadas via Wi-Fi e ficar aqui."
+
+msgid "Choose"
+msgstr "Escolher"
+
+msgid "This is the beginning"
+msgstr "Este é o começo"
+
+msgid "The end of the Quran"
+msgstr "O fim do Alcorão"
+
+msgid "Juz %d  ·  page %d"
+msgstr "Já %d  ·  página %d"
+
+msgid "Show all"
+msgstr "Mostrar tudo"
+
+msgid "Memorise"
+msgstr "Memorize"
+
+msgid "Recite, then tap a verse to check it."
+msgstr "Recite e, em seguida, toque num versículo para verificá-lo."
+
+msgid "Marked"
+msgstr "Marcado"
+
+msgid "Mark"
+msgstr "Marcos"
+
+msgid "%d verse"
+msgid_plural "%d verses"
+msgstr[0] "%d versículo"
+msgstr[1] "%d versículos"
+
+msgid "Juz %d"
+msgstr "Já %d"
+
+msgid "Page %d"
+msgstr "Página %d"
+
+msgid "Juz"
+msgstr "Juiz"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "Page of the mushaf (1–604)"
+msgstr "Página do mushaf (1–604)"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "There are 604 pages."
+msgstr "São 604 páginas."
+
+msgid "No longer memorised"
+msgstr "Não mais memorizado"
+
+msgid "I know it by heart"
+msgstr "Eu sei de cor"
+
+msgid "the download is damaged"
+msgstr "o download está corrompido"
+
+msgid "Muharram"
+msgstr "Muharram"
+
+msgid "Safar"
+msgstr "Safar"
+
+msgid "Rabi al-Awwal"
+msgstr "Rabi al-Awwal"
+
+msgid "Rabi al-Thani"
+msgstr "Rabi al-Thani"
+
+msgid "Jumada al-Ula"
+msgstr "Allah al-Ula"
+
+msgid "Jumada al-Akhirah"
+msgstr "Jumada al-Akhirah"
+
+msgid "Rajab"
+msgstr "Rajab"
+
+msgid "Shaban"
+msgstr "Shaban"
+
+msgid "Ramadan"
+msgstr "Ramadão"
+
+msgid "Shawwal"
+msgstr "Shawwal"
+
+msgid "Dhu al-Qadah"
+msgstr "Dhu al-Qadah"
+
+msgid "Dhu al-Hijjah"
+msgstr "Dhu al-Hijjah"
+
+msgid "Islamic New Year"
+msgstr "Ano Novo Islâmico"
+
+msgid "Day of Ashura"
+msgstr "Dia de Ashura"
+
+msgid "Mawlid an-Nabi"
+msgstr "Mawlid an-Nabi"
+
+msgid "Isra and Miraj"
+msgstr "Isra e Miraj"
+
+msgid "Mid-Shaban"
+msgstr "Meio-Shaban"
+
+msgid "First day of Ramadan"
+msgstr "Primeiro dia do Ramadão"
+
+msgid "Laylat al-Qadr (27th night)"
+msgstr "Laylat al-Qadr (27ª noite)"
+
+msgid "Eid al-Fitr"
+msgstr "Eid al-Fitr"
+
+msgid "The Hajj begins"
+msgstr "O Hajj começa"
+
+msgid "Day of Arafah"
+msgstr "Dia de Arafah"
+
+msgid "Eid al-Adha"
+msgstr "Eid al-Adha"

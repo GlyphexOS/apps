@@ -1,0 +1,560 @@
+# anilist: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "एनीलिस्ट एक मिनट इंतजार करने को कह रहा है; जल्द ही फिर से कोशिश करें।"
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "लॉगइन का समय समाप्त हो गया है। सेटिंग्स में फिर से लॉग इन करें।"
+
+msgid "no such user"
+msgstr "ऐसा कोई उपयोक्ता नहीं है"
+
+msgid "Reading"
+msgstr "पढ़ना"
+
+msgid "Plan to read"
+msgstr "पढ़ने की योजना बनाएं"
+
+msgid "Completed"
+msgstr "पूरा हुआ"
+
+msgid "Paused"
+msgstr "ठहरा हुआ"
+
+msgid "Dropped"
+msgstr "गिरा"
+
+msgid "Rereading"
+msgstr "फिर से पढ़ रहा हूँ"
+
+msgid "Not signed in"
+msgstr "लॉगइन नहीं है"
+
+msgid "no connection"
+msgstr "कोई कनेक्शन नहीं"
+
+msgid "Not synced: %s"
+msgstr "सिंक नहीं: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d परिवर्तन भेजा गया"
+msgstr[1] "%d परिवर्तन भेजे गए"
+
+msgid "chapter %d"
+msgstr "अध्याय %d"
+
+msgid "volume %d"
+msgstr "मात्रा %d"
+
+msgid "%s is %s"
+msgstr "%s है %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s AniList पर नहीं मिला: इसे अपनी श्रृंखला के तहत चुनें"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "साहसिक"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "नाटक"
+
+msgid "Fantasy"
+msgstr "कल्पना"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "रहस्य"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "सिंक कर रहा है…"
+
+msgid "Everything is up to date"
+msgstr "सब कुछ अद्यतन है"
+
+msgid "Manga"
+msgstr "मंगा"
+
+msgid "Novel"
+msgstr "उपन्यास"
+
+msgid "One-shot"
+msgstr "एक शॉट"
+
+msgid "Manhwa"
+msgstr "मंह्वा"
+
+msgid "Manhua"
+msgstr "मेनहुआ"
+
+msgid "vol. %s"
+msgstr "vol। %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "Not loaded: %s"
+msgstr "लोड नहीं: %s"
+
+msgid "Nothing found"
+msgstr "कुछ नहीं मिला"
+
+msgid "Sign in first"
+msgstr "पहले लॉग इन करें"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "अपनी सूची को बदलने के लिए साइन इन की आवश्यकता होती है: सेटिंग्स > खाता।"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Saving…"
+msgstr "सहेजा जा रहा है…"
+
+msgid "Saved"
+msgstr "सहेजा गया"
+
+msgid "Not saved: %s"
+msgstr "नहीं सहेजा गया: %s"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "A number, please"
+msgstr "एक नंबर, कृपया"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "not in your lists"
+msgstr "आपकी सूची में नहीं है"
+
+msgid "Chapters read"
+msgstr "अध्याय पढ़ा"
+
+msgid "Volumes read"
+msgstr "मात्राएँ पढ़ी गईं"
+
+msgid "Score"
+msgstr "अंक"
+
+msgid "No score"
+msgstr "कोई स्कोर नहीं"
+
+msgid "Times reread"
+msgstr "टाइम्स फिर से पढ़ें"
+
+msgid "Notes"
+msgstr "नोट्स"
+
+msgid "Private"
+msgstr "निजी"
+
+msgid "Only you see it on AniList"
+msgstr "केवल आप ही इसे AniList पर देखते हैं"
+
+msgid "Remove from my lists"
+msgstr "मेरी सूची से हटाएँ"
+
+msgid "Remove %s?"
+msgstr "%s को हटाएँ?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "AniList पर प्रगति, स्कोर और नोट्स मिटाए जाते हैं।"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "Removed"
+msgstr "हटा दिया गया"
+
+msgid "Adaptation"
+msgstr "अनुकूलन"
+
+msgid "Prequel"
+msgstr "प्रीक्वेल"
+
+msgid "Sequel"
+msgstr "आगे की कड़ी"
+
+msgid "Side story"
+msgstr "साइड स्टोरी"
+
+msgid "Spin-off"
+msgstr "स्पिन-ऑफ"
+
+msgid "Alternative"
+msgstr "वैकल्पिक"
+
+msgid "Main story"
+msgstr "मुख्य कहानी"
+
+msgid "Same characters"
+msgstr "वही अक्षर"
+
+msgid "Source"
+msgstr "स्रोत"
+
+msgid "Related"
+msgstr "संबंधित"
+
+msgid "Summary"
+msgstr "सारांश"
+
+msgid "Compilation"
+msgstr "संकलन"
+
+msgid "Contains"
+msgstr "शामिल है"
+
+msgid "Finished"
+msgstr "पूरी हुई"
+
+msgid "Still coming out"
+msgstr "अभी भी निकल रहा है"
+
+msgid "Not out yet"
+msgstr "अभी नहीं निकला है"
+
+msgid "Cancelled"
+msgstr "रद्द"
+
+msgid "On hiatus"
+msgstr "एक अंतराल है"
+
+msgid "Length"
+msgstr "लंबाई"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d वॉल्यूम"
+msgstr[1] "%dवॉल्यूम"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d अध्याय"
+msgstr[1] "%d अध्याय"
+
+msgid "By"
+msgstr "बाई"
+
+msgid "Genres"
+msgstr "विधाएँ"
+
+msgid "You"
+msgstr "आप"
+
+msgid "Change"
+msgstr "बदलें"
+
+msgid "Add to a list"
+msgstr "सूची में जोड़ें"
+
+msgid "Read ch. %d"
+msgstr "अध्याय पढ़ें। %d"
+
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "रीडर पर अध्यायों को लोड करने के लिए एप्पल स्टोर से मंगा डाउनलोड्स इंस्टॉल करें।"
+
+msgid "spoiler"
+msgstr "स्पॉइलर"
+
+msgid "Readers also like"
+msgstr "पाठकों को भी पसंद है"
+
+msgid "Find it on AniList"
+msgstr "इसे AniList पर ढूंढें"
+
+msgid "Search"
+msgstr "खोजें"
+
+msgid "Searching…"
+msgstr "खोज रहे हैं…"
+
+msgid "read to chapter %d"
+msgstr "अध्याय %d तक पढ़ें"
+
+msgid "read to volume %d"
+msgstr "%d"
+
+msgid "started"
+msgstr "शुरू किया"
+
+msgid "not read yet"
+msgstr "अभी नहीं पढ़ा"
+
+msgid "not found on AniList, tap to choose"
+msgstr "aniList पर नहीं मिला, चुनने के लिए टैप करें"
+
+msgid "not synced"
+msgstr "सिंक नहीं है"
+
+msgid "matched at the next sync"
+msgstr "अगले सिंक पर मेल खाते हैं"
+
+msgid "Show on AniList"
+msgstr "AniList पर दिखाएँ"
+
+msgid "Choose another…"
+msgstr "अन्य चुनें…"
+
+msgid "Choose the manga…"
+msgstr "चुनें मंगा…"
+
+msgid "Sync this series"
+msgstr "इस श्रृंखला को सिंक करें"
+
+msgid "Never sync this series"
+msgstr "इस श्रृंखला को कभी सिंक न करें"
+
+msgid "Your series"
+msgstr "आपकी श्रृंखला"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "अपने लाइब्रेरी के कॉमिक और वे AniList पर क्या हैं"
+
+msgid "No comic series in the library yet."
+msgstr "अभी तक लाइब्रेरी में कोई कॉमिक श्रृंखला नहीं है।"
+
+msgid "Sync"
+msgstr "सिंक"
+
+msgid "Signing in…"
+msgstr "लॉगइन कर रहा है…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList जवाब दिया: %s\n"
+"\n"
+"पूरे टोकन की नक़ल लें; यह लगभग एक हजार अक्षर लंबा है।"
+
+msgid "Signed in as %s"
+msgstr "%s के रूप में साइन इन किया गया"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "एनीलिस्ट पर लॉगइन फोन या कंप्यूटर पर होता है; केवल वह टोकन जो यह आपको देता है, रीडर पर आता है।"
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. एक बार: anilist.co/settings/developer खोलें और एक नया क्लाइंट बनाएं। कोई भी नाम; रीडायरेक्ट पता के रूप में लिखें https://anilist.co/api/v2/oauth/pin. यह एक आईडी, एक छोटी संख्या दिखाता है: इसे नीचे टाइप करें।"
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr "3.  अनुमोदित करें और लंबे टोकन की नक़ल करें। इसे यहाँ लाएँ: जब केडीई कनेक्ट लिंक किया हुआ हो तो इसकी नक़ल करें (फिर चिपकाएँ), या इसे पाठ फ़ाइल के रूप में सहेजें और एफटीपी या यूएसबी के साथ दस्तावेज़ों में रखें।"
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "टोकन केवल इस रीडर पर रखा जाता है और एक साल के लिए वैध होता है।"
+
+msgid "Account"
+msgstr "खाता"
+
+msgid "Looking at the public lists of %s"
+msgstr "%s की सार्वजनिक सूची को देखा जा रहा है"
+
+msgid "Type the client ID"
+msgstr "क्लाइंट आईडी टाइप करें"
+
+msgid "Client ID"
+msgstr "क्लाइंट आईडी"
+
+msgid "Paste the token"
+msgstr "टोकन चिपकाएँ"
+
+msgid "Which one is the token?"
+msgstr "कौन सा चिह्न है?"
+
+msgid "Token from a file"
+msgstr "फ़ाइल से टोकन"
+
+msgid "The file with the token"
+msgstr "टोकन के साथ फ़ाइल"
+
+msgid "Only a user name"
+msgstr "सिर्फ एक उपयोक्ता नाम"
+
+msgid "AniList user name"
+msgstr "AniList उपयोक्ता नाम"
+
+msgid "Show"
+msgstr "दिखाएँ"
+
+msgid "Not found: %s"
+msgstr "नहीं मिला: %s"
+
+msgid "Sign out"
+msgstr "साइन आउट करें"
+
+msgid "Sign out?"
+msgstr "लॉग आउट करें?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "टोकन और सूची रीडर से मिटाई जाती है; AniList सब कुछ रखता है।"
+
+msgid "As in my AniList settings"
+msgstr "जैसे कि मेरी AniList सेटिंग्स में है"
+
+msgid "English"
+msgstr "अंग्रेजी"
+
+msgid "Romaji"
+msgstr "रोमाजी"
+
+msgid "Native"
+msgstr "मूल"
+
+msgid "not signed in"
+msgstr "आप लॉग इन नहीं हैं"
+
+msgid "Sync in the background"
+msgstr "बैकग्राउंड में सिंक्रोनाइज"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "आप जो पढ़ते हैं, वह स्वयं ही AniList पर आपकी प्रगति को आगे बढ़ाता है"
+
+msgid "How often"
+msgstr "कितनी बार"
+
+msgid "every %s"
+msgstr "हर %s"
+
+msgid "Match new series by themselves"
+msgstr "नए श्रृंखला को खुद से मिलाएं"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "केवल तब जब नाम फिट हो; अन्यथा अपनी श्रृंखला के तहत चुनें"
+
+msgid "Add new entries as private"
+msgstr "निजी रूप से नई प्रविष्टि जोड़ें"
+
+msgid "Titles"
+msgstr "शीर्षक"
+
+msgid "Show adult manga"
+msgstr "वयस्क मंगा दिखाएं"
+
+msgid "What was synced"
+msgstr "क्या सिंक किया गया था"
+
+msgid "Nothing yet."
+msgstr "अभी तक कुछ नहीं."
+
+msgid "Settings"
+msgstr "सेटिंग"
+
+msgid "Trending now"
+msgstr "अब ट्रेंड में है"
+
+msgid "Most popular"
+msgstr "सबसे लोकप्रिय"
+
+msgid "Top rated"
+msgstr "शीर्ष रेटिंग"
+
+msgid "New this year"
+msgstr "इस साल नया है"
+
+msgid "Finished series"
+msgstr "समाप्त श्रृंखला"
+
+msgid "Manhwa (Korea)"
+msgstr "मंह्वा (कोरिया)"
+
+msgid "Manhua (China)"
+msgstr "मेनहुआ (चीन)"
+
+msgid "Light novels"
+msgstr "लाइट उपन्यास"
+
+msgid "By genre…"
+msgstr "विधा के अनुसार…"
+
+msgid "Discover"
+msgstr "खोजें"
+
+msgid "Search manga"
+msgstr "खोजें मंगा"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d मंगोलियाई"
+msgstr[1] "%dमंगा"
+
+msgid "Mean score %s"
+msgstr "औसत स्कोर %s"
+
+msgid "Years"
+msgstr "साल"
+
+msgid "%s on AniList"
+msgstr "%s AniList पर"
+
+msgid "Loaded"
+msgstr "लोड किया गया"
+
+msgid "This list is empty."
+msgstr "यह सूची खाली है।"
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "लॉग इन करें, या किसी उपयोक्ता नाम की सार्वजनिक सूची दिखाएँ: सेटिंग्स > खाता। खाता बनाए बिना काम की खोज और खोज करें।"
+
+msgid "Statistics"
+msgstr "आँकड़े"
+
+msgid "synced %s"
+msgstr "%s सिंक किया गया"
+
+msgid "only looking"
+msgstr "सिर्फ देख रहा है"

@@ -1,0 +1,366 @@
+# downloads: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "%s s over"
+
+msgid "%s min left"
+msgstr "%s min over"
+
+msgid "%d h %02d left"
+msgstr "%d uur %02d over"
+
+msgid "%s days left"
+msgstr "%s dagen over"
+
+msgid "in your library"
+msgstr "in je bibliotheek"
+
+msgid "in %s"
+msgstr "in %s"
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Klaar  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Mislukt: %s"
+
+msgid "Paused%s"
+msgstr "%s gepauzeerd"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s van %s"
+
+msgid "Waiting: %s"
+msgstr "Wachten: %s"
+
+msgid "Waiting to start"
+msgstr "Wachten om te starten"
+
+msgid "Connecting…"
+msgstr "Verbinden…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "De bestandslijst wordt opgehaald van peers…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s peers"
+
+msgid "Checking the data on the card…"
+msgstr "De gegevens op de kaart worden gecontroleerd…"
+
+msgid "%s of %s"
+msgstr "%s van %s"
+
+msgid "%s peers%s"
+msgstr "%s peers%s"
+
+msgid " (%s seeds)"
+msgstr " (%s seeds)"
+
+msgid "That did not work"
+msgstr "Dat werkte niet"
+
+msgid "Torrent added"
+msgstr "Torrent toegevoegd"
+
+msgid "Magnet link added: finding peers"
+msgstr "Magneetlink toegevoegd: peers vinden"
+
+msgid "Download added"
+msgstr "Download toegevoegd"
+
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+msgid "Resume"
+msgstr "Ga verder"
+
+msgid "Pause"
+msgstr "Pauze"
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Show in Files"
+msgstr "Tonen in Bestanden"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Remove from the list"
+msgstr "Verwijderen uit de lijst"
+
+msgid "Remove and delete the files"
+msgstr "Verwijder de bestanden"
+
+msgid "Delete the files?"
+msgstr "De bestanden verwijderen?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"De gedownloade gegevens worden van de kaart verwijderd en de kaart wordt weer opgestart."
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Nothing downloading"
+msgstr "Niets downloaden"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s in de lijst"
+
+msgid "%s active"
+msgstr "%s actief"
+
+msgid "Nothing active"
+msgstr "Niets actief"
+
+msgid "All"
+msgstr "Alles"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Finished"
+msgstr "Uit"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"Tik op + om een bestand te downloaden van een link, een magneetlink of een .torrent-bestand.\n"
+"\n"
+"Downloads gaan door wanneer je de app afsluit. Boeken gaan rechtstreeks naar uw bibliotheek.\n"
+"\n"
+"Torrents hier alleen downloaden: er wordt niets geüpload of gedeeld terug."
+
+msgid "The copied link"
+msgstr "De gekopieerde link"
+
+msgid "A link or magnet link…"
+msgstr "Een link of magneetlink…"
+
+msgid "Download a link"
+msgstr "Een link downloaden"
+
+msgid "Download"
+msgstr "Downloaden"
+
+msgid "A .torrent file…"
+msgstr "Een"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Vanuit je Downloads of ergens anders op de kaart"
+
+msgid "Choose a torrent"
+msgstr "Kies een torrent"
+
+msgid "Add a download"
+msgstr "Een download toevoegen"
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "not known yet"
+msgstr "nog niet bekend"
+
+msgid "Downloaded"
+msgstr "Gedownload"
+
+msgid "Saved to"
+msgstr "Opgeslagen naar"
+
+msgid "From"
+msgstr "Van"
+
+msgid "Pieces"
+msgstr "Stuks"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d van %d  (%s elk)"
+
+msgid "Peers"
+msgstr "Peers"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d verbonden  ·  %d bekend  ·  DHT %d nodes"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "alleen trackers (geen DHT of peer exchange)"
+
+msgid "Hash"
+msgstr "Hasj"
+
+msgid "Files"
+msgstr "Bestanden"
+
+msgid "Trackers"
+msgstr "Trackers"
+
+msgid "The file list comes from the peers first…"
+msgstr "De bestandslijst komt eerst van de peers…"
+
+msgid "  (seed)"
+msgstr "  (zaad)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  heeft %d%%  ·  %s ontving%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  wachten op zijn beurt"
+
+msgid "No peer connected right now"
+msgstr "Er is momenteel geen peer verbonden"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d zaden, %d peers"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  opnieuw in %s"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Geen trackers: peers komen van de DHT en andere peers, dus geen trackers"
+
+msgid "No limit"
+msgstr "Geen limiet"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "Downloads opslaan in"
+
+msgid "Books/Downloads (the library)"
+msgstr "Boeken/Downloads (de bibliotheek)"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "Documents"
+msgstr "Documenten"
+
+msgid "Put books in the library"
+msgstr "Zet boeken in de bibliotheek"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, strips… ga naar Boeken/Downloads"
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "When a download is done or fails"
+msgstr "Wanneer een download is voltooid of mislukt"
+
+msgid "Stay awake while downloading"
+msgstr "Blijf wakker tijdens het downloaden"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "De Kobo valt niet in slaap (Wi-Fi stopt wanneer hij in slaap staat)"
+
+msgid "Files at the same time"
+msgstr "Bestanden tegelijk"
+
+msgid "Torrent connections"
+msgstr "Torrent-verbindingen"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Meer kan sneller; Wi-Fi heeft ruimte voor ongeveer 12"
+
+msgid "%s peers"
+msgstr "%s peers"
+
+msgid "Speed limit"
+msgstr "Snelheidslimiet"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Zoek peers zonder trackers (veel magnet links hebben dat nodig) en vind peers zonder trackers"
+
+msgid "Peer exchange"
+msgstr "Peer exchange"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Leer meer over peers van de verbonden peers"
+
+msgid "Clear finished downloads"
+msgstr "Voltooide downloads wissen"
+
+msgid "From the list (the files stay)"
+msgstr "Vanuit de lijst (de bestanden blijven)"
+
+msgid "%s removed from the list"
+msgstr "%s verwijderd uit de lijst"
+
+msgid "About"
+msgstr "Over"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Alleen downloaden: torrents worden nooit geüpload of geseed"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Een downloadmanager en BitTorrent-client voor GlyphexOS, met ondersteuning voor Torrents.\n"
+"\n"
+"Links: http en https, hervatbaar. Torrents: .torrent-bestanden en magnetlinks, HTTP- en UDP-trackers, de DHT (alleen-lezen) en peer exchange. Elk stuk wordt gecontroleerd op zijn hash.\n"
+"\n"
+"Torrents hier alleen downloaden: niets wordt aangeboden aan andere peers, en wanneer een torrent is voltooid zijn de verbindingen gesloten.\n"
+"\n"
+"Download alleen wat je mag downloaden, dus alleen wat je mag downloaden."
+
+msgid "OK"
+msgstr "Oké"
+
+msgid "Settings"
+msgstr "Instellingen"

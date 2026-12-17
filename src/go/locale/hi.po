@@ -1,0 +1,171 @@
+# go: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "शुरुआती"
+
+msgid "Easy"
+msgstr "आसान"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Hard"
+msgstr "कठिन"
+
+msgid "Expert"
+msgstr "विशेषज्ञ"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "एक चाल के लिए बारह सेकंड तक सोचता है"
+
+msgid "A draw"
+msgstr "बराबरी"
+
+msgid "Black wins"
+msgstr "काला जीतता है"
+
+msgid "White wins"
+msgstr "सफेद जीतता है"
+
+msgid "You win"
+msgstr "आप जीते"
+
+msgid "The computer wins"
+msgstr "कंप्यूटर जीतता है"
+
+msgid "By %d points."
+msgstr "%d अंकों से।"
+
+msgid "By %s points."
+msgstr "%s अंकों से।"
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "क्षेत्र स्कोर: जीवित पत्थर और उन जगहों को वे घेरते हैं। बोर्ड पर छोटे वर्ग दिखाते हैं कि कौन क्या पाता है; दूसरे रंग के वर्ग वाले पत्थरों को मृत माना जाता है।"
+
+msgid "The computer passes"
+msgstr "कंप्यूटर पास हो जाता है"
+
+msgid "The computer gives up."
+msgstr "कंप्यूटर हार जाता है।"
+
+msgid "Go"
+msgstr "जाएँ"
+
+msgid "New game"
+msgstr "नया खेल"
+
+msgid "Thinking…"
+msgstr "सोच रहा है…"
+
+msgid "The game is over"
+msgstr "खेल खत्म हो गया है"
+
+msgid "Tap again to play there"
+msgstr "वहां खेलने के लिए फिर से टैप करें"
+
+msgid "Black to play"
+msgstr "खेलने के लिए काला"
+
+msgid "White to play"
+msgstr "सफेद खेलने के लिए"
+
+msgid "Your turn"
+msgstr "आपकी बारी"
+
+msgid "took %d"
+msgstr "%d"
+
+msgid "komi %s"
+msgstr "%s के रूप में"
+
+msgid "Ko: play somewhere else first"
+msgstr "को: पहले कहीं और खेलो"
+
+msgid "That stone would have no liberties"
+msgstr "उस पत्थर को कोई स्वतंत्रता नहीं होगी"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "%d stones for Black"
+msgstr "%d पत्थर काला के लिए"
+
+msgid "Board"
+msgstr "बोर्ड"
+
+msgid "A quarter of an hour"
+msgstr "एक घंटे का एक चौथाई"
+
+msgid "Play against"
+msgstr "इसके खिलाफ खेलें"
+
+msgid "The computer"
+msgstr "कंप्यूटर"
+
+msgid "A friend, on this reader"
+msgstr "एक दोस्त, इस रीडर पर"
+
+msgid "Strength"
+msgstr "शक्ति"
+
+msgid "You are"
+msgstr "आप हैं"
+
+msgid "Black (begins)"
+msgstr "काला (शुरूआत)"
+
+msgid "White"
+msgstr "सफ़ेद"
+
+msgid "Handicap"
+msgstr "हैण्डीकैप"
+
+msgid "Komi"
+msgstr "कोमी"
+
+msgid "Points White gets for playing second"
+msgstr "दूसरा खेलने के लिए श्वेत को अंक मिलते हैं"
+
+msgid "Pass"
+msgstr "पास"
+
+msgid "Pass?"
+msgstr "पास?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "जब दोनों एक दूसरे के बाद पास हो जाते हैं, तो खेल समाप्त हो जाता है और गिनती की जाती है।"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Hint"
+msgstr "संकेत"
+
+msgid "Nothing left to gain: pass."
+msgstr "कुछ भी नहीं बचा है जो प्राप्त किया जा सके: पास।"
+
+msgid "Count"
+msgstr "गिनती"
+
+msgid "Even"
+msgstr "भी"
+
+msgid "Black leads by %s"
+msgstr "काला %s से आगे है"
+
+msgid "White leads by %s"
+msgstr "सफेद %s से आगे है"
+
+msgid "Rules"
+msgstr "नियम"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "खिलाड़ी एक बिंदु पर पत्थर रखने के लिए बारी-बारी से लेते हैं। उनके पास एक खाली बिंदु के बिना जुड़े पत्थरों को हटा दिया जाता है। एक स्थिति को एक साथ दोहराया नहीं जा सकता है (को)। पास तब करें जब कुछ भी नहीं बचा हो; दो पास के बाद जो बोर्ड पर अधिक समय तक रहेगा वह जीतता है, श्वेत कोमी शीर्ष पर आ जाता है।"
+
+msgid "OK"
+msgstr "ठीक है"

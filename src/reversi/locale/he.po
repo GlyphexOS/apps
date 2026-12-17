@@ -1,0 +1,120 @@
+# reversi: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "מתחיל"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "רואה צעד אחד קדימה ועושה טעויות, רואה את המשחק מכל הכיוונים ומבצע טעויות"
+
+msgid "Easy"
+msgstr "קל"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Hard"
+msgstr "קשה"
+
+msgid "Expert"
+msgstr "מומחה"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr "חושב עד שש שניות, מנגן את הסוף בצורה מושלמת"
+
+msgid "A draw"
+msgstr "תיקו"
+
+msgid "Black wins"
+msgstr "שחור מנצח"
+
+msgid "White wins"
+msgstr "הלבן מנצח"
+
+msgid "You win"
+msgstr "ניצחת"
+
+msgid "The computer wins"
+msgstr "המחשב מנצח"
+
+msgid "Black %d, white %d"
+msgstr "שחור %d, לבן %d"
+
+msgid "Black cannot move and passes"
+msgstr "השחור לא יכול להזיז ולעבור"
+
+msgid "White cannot move and passes"
+msgstr "הלבן לא יכול לזוז ולכן הוא עובר"
+
+msgid "Reversi"
+msgstr "רוורס"
+
+msgid "New game"
+msgstr "משחק חדש"
+
+msgid "Thinking…"
+msgstr "חושב…"
+
+msgid "The game is over"
+msgstr "המשחק נגמר"
+
+msgid "Black to play"
+msgstr "שחור לשחק"
+
+msgid "White to play"
+msgstr "הלבן לשחק"
+
+msgid "Your turn"
+msgstr "תורך"
+
+msgid "Two players"
+msgstr "שני שחקנים"
+
+msgid "Play against"
+msgstr "משחקים נגד"
+
+msgid "The computer"
+msgstr "המחשב"
+
+msgid "A friend, on this reader"
+msgstr "חבר, על הקריאה הזו"
+
+msgid "Strength"
+msgstr "כוח"
+
+msgid "You are"
+msgstr "אתה כן"
+
+msgid "Black (begins)"
+msgstr "שחור (מתחיל)"
+
+msgid "White"
+msgstr "לבן"
+
+msgid "Show where one can play"
+msgstr "תראה איפה אפשר לשחק"
+
+msgid "Yes"
+msgstr "כן"
+
+msgid "No"
+msgstr "לא"
+
+msgid "Undo"
+msgstr "ביטול פעולה"
+
+msgid "Hint"
+msgstr "רמז"
+
+msgid "Rules"
+msgstr "חוקים"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "שים דיסק כך ששורה של הצבע השני תהיה בין הדיסק לבין דיסק אחר שלך: כולם יהפכו לצבע שלך. מי שלא יכול לעשות זאת עובר. כאשר אף אחד לא יכול להזיז, המנצח הוא זה שיש לו יותר דיסקים. פינות לעולם לא נסובבות אחורה."
+
+msgid "OK"
+msgstr "בסדר"

@@ -1,0 +1,168 @@
+# kdeconnect: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "코보 클라라 HD"
+
+msgid "Wants to pair with this reader"
+msgstr "이 리더와 페어링하고 싶습니다"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "대기 중: 컴퓨터에서 요청을 수락합니다"
+
+msgid "Paired · connected%s"
+msgstr "페어링 · 연결됨%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "페어링되었습니다 · 지금 연결할 수 없음 (같은 Wi-Fi? KDE Connect가 실행 중인가요?"
+
+msgid "Found in your network · not paired"
+msgstr "네트워크에서 발견됨 · 페어링되지 않음"
+
+msgid "Connecting…"
+msgstr "연결 중…"
+
+msgid "Seen in your network"
+msgstr "네트워크에서 발견되었습니다"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "실행되지 않음: %s"
+
+msgid "unknown error"
+msgstr "알 수 없는 오류입니다"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi가 꺼져 있거나 연결되지 않음: 컴퓨터는 Wi-Fi 상에서만 리더를 찾을 수 있습니다."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "KDE Connect%2$s에서 “%1$s”로 표시됩니다"
+
+msgid "Rename"
+msgstr "이름 바꾸기"
+
+msgid "Search again"
+msgstr "다시 검색하세요"
+
+msgid "Clipboard…"
+msgstr "클립보드…"
+
+msgid "Devices"
+msgstr "장치"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"아직 컴퓨터를 찾을 수 없습니다.\n"
+"\n"
+"컴퓨터에 KDE Connect를 설치하십시오(리눅스: kdeconnect 패키지; Windows 및 macOS: kdeconnect.kde.org; GNOME: GSConnect 확장) 그리고 리더와 동일한 Wi-Fi 연결 상태로 유지하십시오. 그런 다음 리더는 장치 목록에 “%s”로 나타납니다."
+
+msgid "Accept"
+msgstr "받아들여요"
+
+msgid "Decline"
+msgstr "거절합니다"
+
+msgid "Send file"
+msgstr "파일 보내기"
+
+msgid "More"
+msgstr "더 보기"
+
+msgid "Pair"
+msgstr "쌍이야"
+
+msgid "Files"
+msgstr "파일"
+
+msgid "from %s"
+msgstr "%s 로부터"
+
+msgid "to %s"
+msgstr "%s 로 전송합니다"
+
+msgid "failed: %s"
+msgstr "실패: %s"
+
+msgid "Pair with %s?"
+msgstr "%s와 페어링하시겠습니까?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "컴퓨터는 이 리더에 파일과 클립보드를 보낼 수 있으며, 여기에 복사한 내용을 가져올 수 있습니다. 해당 컴퓨터에서 요청한 경우에만 수락합니다."
+
+msgid "Paired with %s"
+msgstr "%s와 페어링되었습니다"
+
+msgid "Send to %s"
+msgstr "%s로 보내기"
+
+msgid "No file manager"
+msgstr "파일 관리자가 없습니다"
+
+msgid "Send the clipboard"
+msgstr "클립보드를 보내"
+
+msgid "What you copied last on the reader"
+msgstr "마지막으로 리더에 복사한 내용입니다"
+
+msgid "Sent"
+msgstr "보낸 사람"
+
+msgid "Ping"
+msgstr "핑"
+
+msgid "A notification on the computer"
+msgstr "컴퓨터에 알림이 나타납니다"
+
+msgid "Pinged"
+msgstr "핑이 왔습니다"
+
+msgid "Unpair"
+msgstr "페어링 해제"
+
+msgid "Forget this computer"
+msgstr "이 컴퓨터는 잊어버려요"
+
+msgid "Unpair %s?"
+msgstr "%s 페어링 해제하시겠습니까?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "다시 페어링할 때까지는 더 이상 아무것도 보낼 수 없습니다."
+
+msgid "Name of this reader"
+msgstr "이 리더의 이름입니다"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "컴퓨터의 KDE Connect에 리더가 나타나는 방법."
+
+msgid "Looking for computers…"
+msgstr "컴퓨터를 찾고 있습니다…"
+
+msgid "Clipboard"
+msgstr "클립보드"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Paired"
+msgstr "쌍이죠"
+
+msgid "Accept the request on the computer"
+msgstr "컴퓨터에서 요청을 수락합니다"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "페어링 요청이 만료되었습니다"
+
+msgid "Sending…"
+msgstr "보내는 중…"
+
+msgid "Sending %s files…"
+msgstr "%s 파일 보내는 중…"

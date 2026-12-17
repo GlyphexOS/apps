@@ -1,0 +1,273 @@
+# greyscale: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d of %d"
+msgstr "%d trong số %d"
+
+msgid "One moment"
+msgstr "Chờ chút"
+
+msgid "Page or file %d of %d"
+msgstr "Trang hoặc tập tin %d trong %d"
+
+msgid "%s saved so far"
+msgstr "%s đã được lưu"
+
+msgid "Making it grey"
+msgstr "Làm nó xám"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "Một truyện tranh dài chỉ mất vài phút. Bạn có thể dừng lại bất cứ lúc nào: những gì đã hoàn thành sẽ được giữ lại, và tập tin đang được sử dụng sẽ giữ màu sắc của nó."
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "not enough free space on the card"
+msgstr "không đủ không gian sẵn có trên thẻ nhớ"
+
+msgid "%s (grey)"
+msgstr "%s (xám)"
+
+msgid "%s grey now (%s)."
+msgstr "%s giờ màu xám (%s)."
+
+msgid "file is"
+msgstr "file is"
+
+msgid "files are"
+msgstr "các tập tin là"
+
+msgid "%s became %s: %s %% less."
+msgstr ""
+
+msgid "%s grey already."
+msgstr "%s đã xám."
+
+msgid "file was"
+msgstr "tập tin was"
+
+msgid "files were"
+msgstr "tập tin đã"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s được để nguyên như cũ (một định dạng không thể ghi hoặc bị hư hại)."
+
+msgid "picture was"
+msgstr "bức ảnh là"
+
+msgid "pictures were"
+msgstr "những bức ảnh là"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Dừng: phần còn lại không thay đổi."
+
+msgid "… and %s more"
+msgstr "…và %s nữa"
+
+msgid "Nothing was changed."
+msgstr "Không có gì thay đổi cả."
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Not converted"
+msgstr "Không được chuyển đổi"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Nothing to do"
+msgstr "Không có gì để làm cả"
+
+msgid "%s selected"
+msgstr "%s đã được chọn"
+
+msgid "%s · tap to select"
+msgstr "%s · nhấn để chọn"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Những bản gốc được thay thế: màu sắc đã biến mất vĩnh viễn."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "Các bản sao xám được chuyển đến Pictures/Greyscale; các bản gốc vẫn còn."
+
+msgid "Convert"
+msgstr "Chuyển đổi"
+
+msgid "Pictures"
+msgstr "Hình ảnh"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Vẫn chưa có hình ảnh. Tải xuống một số với trình duyệt hoặc ứng dụng Downloads, hoặc sao chép chúng qua USB, FTP hoặc KDE Connect, sau đó quay lại đây."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Chỉ có hình ảnh thay đổi; văn bản, ghi chú và vị trí của bạn trong cuốn sách vẫn như cũ.\n"
+"\n"
+"Thay thế: phiên bản màu xám thay thế cho cuốn sách. Giữ cả hai: nó được thêm bên cạnh như là “… (xám)”."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s lại xuất hiện trên trang 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "Tập tin CBR trở thành tập tin CBZ và bắt đầu"
+
+msgid "CBR files become CBZ files and start"
+msgstr "Tập tin CBR trở thành tập tin CBZ và bắt đầu"
+
+msgid "book or comic"
+msgstr "sách hay truyện tranh"
+
+msgid "books and comics"
+msgstr "sách và truyện tranh"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Keep both"
+msgstr "Cả hai đều giữ lại"
+
+msgid "Replace"
+msgstr "Thay thế"
+
+msgid "Search: “%s”"
+msgstr "Tìm kiếm: “%s”"
+
+msgid "Search…"
+msgstr "Tìm kiếm…"
+
+msgid "Title, author or series"
+msgstr "Tựa đề, tác giả hoặc loạt"
+
+msgid "Search books"
+msgstr "Tìm kiếm sách"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Show everything"
+msgstr "Cho xem mọi thứ"
+
+msgid "Show books only"
+msgstr "Chỉ hiển thị sách"
+
+msgid "Show comics only"
+msgstr "Chỉ hiển thị truyện tranh"
+
+msgid "Select all shown"
+msgstr "Chọn tất cả những gì được hiển thị"
+
+msgid "For a whole series: search for it first"
+msgstr "Đối với toàn bộ loạt: tìm kiếm nó trước"
+
+msgid "Select none"
+msgstr "Không chọn gì cả"
+
+msgid "Books & comics"
+msgstr "Sách và truyện tranh"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Vẫn chưa có tập tin EPUB, CBZ hay CBR trong thư viện. (Trang sách PDF và MOBI không thể thay đổi"
+
+msgid "Nothing matches."
+msgstr "Không có gì trùng khớp."
+
+msgid "High"
+msgstr "Cao"
+
+msgid "Largest files"
+msgstr "Tập tin lớn nhất"
+
+msgid "Normal"
+msgstr "Bình thường"
+
+msgid "No visible difference on this screen"
+msgstr "Không có sự khác biệt rõ rệt trên màn hình này"
+
+msgid "Small"
+msgstr "Nhỏ"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "Các tập tin nhỏ nhất; các mẫu mực tinh xảo mất đi một chút"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "Từ Downloads, Pictures và các thư mục khác của bạn"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "Các hình ảnh bên trong các tập tin EPUB, CBZ và CBR"
+
+msgid "Keep the original pictures"
+msgstr "Giữ lại những bức ảnh gốc"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Tắt: hình ảnh màu xám thay thế cho hình gốc"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "Bật: bản sao xám đi đến Pictures/Greyscale"
+
+msgid "Shrink to the screen"
+msgstr "Thu nhỏ lại màn hình"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "Lớn hơn %s × %s: mở nhanh nhất, nhưng ít chi tiết để phóng to"
+
+msgid "Stronger contrast"
+msgstr "Đối lập mạnh mẽ"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "Màu xám tối nhất trở thành màu đen, sáng nhất là trắng"
+
+msgid "Quality of JPEG pictures"
+msgstr "Chất lượng ảnh JPEG"
+
+msgid "That file is gone"
+msgstr "Tập tin đó đã biến mất"
+
+msgid "Make its pictures grey?"
+msgstr "Làm ảnh của nó xám?"
+
+msgid "Grey already"
+msgstr "Màu xám rồi"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s không có màu nào trong đó. Không có gì để làm cả."
+
+msgid "Make this picture grey?"
+msgstr "Làm cho bức ảnh này xám à?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"Bản sao sẽ được chuyển đến thư mục Pictures/Grayscale."
+
+msgid "Make a copy"
+msgstr "Sao chép lại"
+
+msgid "Greyscale"
+msgstr "Độ xám"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Màn hình này hiển thị màu xám. Không có màu, các tập tin sẽ nhỏ hơn và mở nhanh hơn."

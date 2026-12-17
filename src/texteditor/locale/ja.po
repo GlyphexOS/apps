@@ -1,0 +1,186 @@
+# texteditor: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "保存できませんでした: %s"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "New text"
+msgstr "新しいテキスト"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " クリフ・ロス"
+
+msgid " · binary file (view only)"
+msgstr " ·バイナリファイル（ビューのみ）"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "行をタップして編集します  ·  ページをめくるには、スワイプまたはタップしてください"
+
+msgid "End of the file"
+msgstr "ファイルの終わりです"
+
+msgid "Line %s"
+msgstr "%s行"
+
+msgid "Edit from here"
+msgstr "ここから編集できます"
+
+msgid "Insert a line above"
+msgstr "上に行を挿入します"
+
+msgid "Insert a line below"
+msgstr "下に行を挿入します"
+
+msgid "Duplicate line"
+msgstr "行が重複しています"
+
+msgid "Delete line"
+msgstr "行を削除します"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "これはバイナリファイルであり、編集すると損傷します"
+
+msgid "Lines %d–%d"
+msgstr "%d-%d行"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "ファイルが大きいので、部分ごとに編集してください（行をタップ）"
+
+msgid "Continued from the top"
+msgstr "上から続けた"
+
+msgid "“%s” not found"
+msgstr "“%s”が見つかりません"
+
+msgid "Find"
+msgstr "探す"
+
+msgid "Save as"
+msgstr "名前を付けて保存"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Replace %s?"
+msgstr "%s を置き換えますか？"
+
+msgid "A file with that name exists there."
+msgstr "その名前のファイルが存在します。"
+
+msgid "Replace"
+msgstr "置き換えて"
+
+msgid "Save changes to %s?"
+msgstr "変更を %s に保存しますか？"
+
+msgid "Your changes are lost otherwise."
+msgstr "変更は失われます。"
+
+msgid "Don't save"
+msgstr "貯めないで"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Save as…"
+msgstr "名前を付けて保存…"
+
+msgid "Edit the whole file"
+msgstr "ファイル全体を編集します"
+
+msgid "Go to line…"
+msgstr "行に移動…"
+
+msgid "Go to line (1–%s)"
+msgstr "(1–%s) 行に移動します"
+
+msgid "Go"
+msgstr "移動"
+
+msgid "Find next"
+msgstr "次を探す"
+
+msgid "Don't wrap long lines"
+msgstr "長い線を巻き込むな"
+
+msgid "Wrap long lines"
+msgstr "長い線を巻き上げる"
+
+msgid "Proportional font"
+msgstr "比例フォント"
+
+msgid "Monospace font"
+msgstr "モノスペースフォント"
+
+msgid "Text size…"
+msgstr "テキストサイズ…"
+
+msgid "Text size"
+msgstr "文字サイズ"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Extra large"
+msgstr "超大型"
+
+msgid "Hide line numbers"
+msgstr "行番号を隠す"
+
+msgid "Show line numbers"
+msgstr "行番号を表示します"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Unixの行末を使う"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Windows行末を使う (CRLF)"
+
+msgid "Format JSON"
+msgstr "JSONフォーマット"
+
+msgid "Reload from the card"
+msgstr "カードから再装填"
+
+msgid "Text Editor"
+msgstr "テキストエディタ"
+
+msgid "Edit page"
+msgstr "ページを編集します"
+
+msgid "Cannot open %s: %s"
+msgstr "%sを開けません: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "これはバイナリファイルのように見えます"
+
+msgid "Start an empty file"
+msgstr "空のファイルを開始します"
+
+msgid "Open a file…"
+msgstr "ファイルを開く…"
+
+msgid "Choose with the file manager"
+msgstr "ファイルマネージャで選択します"
+
+msgid "Open a text file"
+msgstr "テキストファイルを開く"

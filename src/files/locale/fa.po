@@ -1,0 +1,273 @@
+# files: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Choose a file"
+msgstr "یک پرونده انتخاب کنید"
+
+msgid "could not delete %s"
+msgstr "نتوانست %s را حذف کند"
+
+msgid "missing: %s"
+msgstr "گم شده: %s"
+
+msgid "folders nested too deeply"
+msgstr "پوشه‌ها بسیار عمیق تودرتو شده‌اند"
+
+msgid "cannot copy a folder into itself"
+msgstr "نمی‌توان پوشه را به خود رونوشت کرد"
+
+msgid "Cannot open %s: %s"
+msgstr "نمی‌توان %s را باز کرد: %s"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "SD card"
+msgstr "کارت SD"
+
+msgid "Attach %s"
+msgstr "%s را پیوست کنید"
+
+msgid "Attach"
+msgstr "ببنديد"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "%s selected"
+msgstr "%s انتخاب شد"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s رونوشت شد: پوشه را باز کنید و روی چسباندن ضربه بزنید"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s برای حرکت: پوشه را باز کنید و روی چسباندن ضربه بزنید"
+
+msgid "Delete %s item%s?"
+msgstr "حذف %s مورد%s؟"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "آنها از کارت SD حذف می‌شوند. این کار را نمی‌توان برگرداند."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Deleted"
+msgstr "حذف شد"
+
+msgid "%s could not be deleted"
+msgstr "%s را نمی‌توان حذف کرد"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "Paste %s"
+msgstr "%s را بچسبانید"
+
+msgid "Copying %s: %d%%"
+msgstr "در حال رونوشت از %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "متوقف شده: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "حرکت کردم "
+
+msgid "Copied "
+msgstr "کپی شد "
+
+msgid "New folder"
+msgstr "پوشه جدید"
+
+msgid "Folder name"
+msgstr "نام پوشه"
+
+msgid "Create"
+msgstr "خلق"
+
+msgid "“%s” already exists"
+msgstr "«%s» از قبل وجود دارد"
+
+msgid "Could not create the folder"
+msgstr "نمی‌توان پوشه را ایجاد کرد"
+
+msgid "Sort by…"
+msgstr "مرتب کردن بر اساس…"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Newest first"
+msgstr "اول جدیدترین"
+
+msgid "Largest first"
+msgstr "اول بزرگتر"
+
+msgid "Sort by"
+msgstr "مرتب کردن بر اساس"
+
+msgid "Date (newest first)"
+msgstr "تاریخ (اول جدیدترین)"
+
+msgid "Size (largest first)"
+msgstr "اندازه (اول بزرگتر)"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Hide hidden files"
+msgstr "مخفی کردن پرونده های پنهان"
+
+msgid "Show hidden files"
+msgstr "نمایش پرونده های مخفی"
+
+msgid "Storage"
+msgstr "فضای ذخیره‌سازی"
+
+msgid "%s free of %s"
+msgstr "%s از %s خالی است"
+
+msgid "Unknown"
+msgstr "ناشناخته"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Clear the clipboard"
+msgstr "کلیپ بورد خالی کنید"
+
+msgid "Not found: %s"
+msgstr ": %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "هیچ برنامه نصب شده ای این نوع فایل را باز نمی کند"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "برنامهٔ مطالعه"
+
+msgid "App"
+msgstr "اپلیکیشن"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "باز کردن “%s” با"
+
+msgid "Forget choice"
+msgstr "انتخاب رو فراموش کنيد"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "هیچ برنامه‌ای این نوع فایل را باز نمی‌کند."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "“%s” را نمی‌توان باز کرد"
+
+msgid "Open with…"
+msgstr "باز کردن با…"
+
+msgid "Where: %s"
+msgstr "کجا: %s"
+
+msgid "Size: %s%s"
+msgstr "اندازه: %s%s"
+
+msgid " in %d file%s"
+msgstr ""
+
+msgid "Changed: %s"
+msgstr "تغییر یافته: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (همیشه با %s باز می‌شود)"
+
+msgid "Opens with: %s"
+msgstr "با این حرف شروع می‌شود: %s"
+
+msgid "Rename"
+msgstr "تغییر نام"
+
+msgid "Could not rename: %s"
+msgstr "نامگذاری نشد: %s"
+
+msgid "Open"
+msgstr "باز کردن"
+
+msgid "Copy"
+msgstr "کپی"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "رونوشت: پوشه را باز کنید و روی چسباندن ضربه بزنید"
+
+msgid "Move"
+msgstr "جابه‌جایی"
+
+msgid "Open the new folder and tap Paste"
+msgstr "پوشه جدید را باز کنید و روی چسباندن ضربه بزنید"
+
+msgid "Delete “%s”?"
+msgstr "حذف “%s”؟"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "پوشه و همه چیز در آن از کارت SD حذف می‌شود."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "فایل از کارت SD حذف می‌شود. این کار را نمی‌توان برگرداند."
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Books"
+msgstr "کتاب‌ها"
+
+msgid "Downloads"
+msgstr "دانلودها"
+
+msgid "Pictures"
+msgstr "تصاویر"
+
+msgid "Notes"
+msgstr "یادداشت‌ها"
+
+msgid "Sketches"
+msgstr "طرح‌ها"
+
+msgid "Apps"
+msgstr "برنامه‌ها"
+
+msgid "Fonts"
+msgstr "قلم"
+
+msgid "SD card (everything)"
+msgstr "کارت SD (همه چیز)"
+
+msgid "Places"
+msgstr "مکان‌ها"
+
+msgid "Files"
+msgstr "پرونده‌ها"
+
+msgid "No matching files here."
+msgstr "در اینجا هیچ پرونده تطابقی وجود ندارد."
+
+msgid "This folder is empty."
+msgstr "این پوشه خالی است."

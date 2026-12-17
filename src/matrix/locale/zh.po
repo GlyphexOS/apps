@@ -1,0 +1,720 @@
+# matrix: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "无法在 “ %s” 上访问 Matrix 服务器。 检查地址和Wi-Fi。"
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "此服务器仅允许单点登录。 登录另一台设备,在那里创建一个登录令牌(或使用“使用令牌登录 ” ) ,然后在这里输入。"
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "Kobo Clara HD上的GlyphexOS"
+
+msgid "Sign-in failed: %s"
+msgstr "登录失败: %s"
+
+msgid "Cannot reach that server."
+msgstr "无法连接到该服务器。"
+
+msgid "The server signed this device out."
+msgstr "服务器已将此设备签出。"
+
+msgid "Invitation"
+msgstr "邀请函"
+
+msgid "Empty room"
+msgstr "空房间"
+
+msgid " and %s others"
+msgstr " 和 %s 其他人"
+
+msgid "Message deleted"
+msgstr "消息已删除"
+
+msgid "Waiting for the key to this message…"
+msgstr "等待此消息的密钥…"
+
+msgid "%s is now %s"
+msgstr "%s 现在是 %s"
+
+msgid "%s changed their picture"
+msgstr "%s 更改了他们的照片"
+
+msgid " joined"
+msgstr " 加入"
+
+msgid " left"
+msgstr " 左"
+
+msgid " was invited"
+msgstr " 被邀请"
+
+msgid " was banned"
+msgstr " 被禁止"
+
+msgid " asked to join"
+msgstr " 请求加入"
+
+msgid "%s named the room “%s”"
+msgstr "%s 给房间命名为 “ %s ”"
+
+msgid "%s changed the topic"
+msgstr "%s 更改了主题"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "这里的消息是端到端加密"
+
+msgid "%s created the room"
+msgstr "%s 创建了这个聊天室"
+
+msgid "%s changed the room picture"
+msgstr "%s 更改了房间图片"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "在该设备获得密钥之前发送:询问您的其他设备和密钥备份…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "无法解密 ( %s )"
+
+msgid "You"
+msgstr "你"
+
+msgid "sent a picture"
+msgstr "发了一张图片"
+
+msgid "sent %s"
+msgstr "发送了 %s"
+
+msgid "a file"
+msgstr "一个文件"
+
+msgid "New message"
+msgstr "新消息"
+
+msgid "Sent a picture"
+msgstr "发了一张照片"
+
+msgid "Sent a file"
+msgstr "发送了一个文件"
+
+msgid "Encrypted message"
+msgstr "加密消息"
+
+msgid "%s new messages · %s"
+msgstr "%s 新邮件 · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s 邀请您加入 %s"
+
+msgid "no answer for 150 s"
+msgstr "没有回答150秒"
+
+msgid "The file is gone."
+msgstr "文件不见了."
+
+msgid "The file is larger than 50 MB."
+msgstr "文件大于50 MB。"
+
+msgid "Cannot read the file."
+msgstr "无法读取文件。"
+
+msgid "upload failed: %s"
+msgstr "上传失败: %s"
+
+msgid "Cannot read the picture"
+msgstr "无法读取图片"
+
+msgid "the file was changed"
+msgstr "该文件已更改"
+
+msgid "no file"
+msgstr "没有文件"
+
+msgid "cannot write %s"
+msgstr "无法写入 %s"
+
+msgid "could not decrypt: %s"
+msgstr "无法解密: %s"
+
+msgid "Matrix"
+msgstr "黑客帝国"
+
+msgid "Sign in to your account"
+msgstr "登录您的帐户"
+
+msgid "Homeserver"
+msgstr "主机"
+
+msgid "Login token"
+msgstr "登录令牌"
+
+msgid "From another signed-in device"
+msgstr "从另一台登录的设备"
+
+msgid "User name"
+msgstr "用户名"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Sign in"
+msgstr "登录"
+
+msgid "Sign in with a password instead"
+msgstr "请使用密码登录"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "使用令牌登录(单点登录服务器 )"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "消息在此设备上进行端到端加密。 登录后,您可以使用手机或计算机或者恢复密钥验证它,以阅读旧的加密消息。"
+
+msgid "Fill in every field first"
+msgstr "首先填写每个字段"
+
+msgid "Signing in…"
+msgstr "登录中…"
+
+msgid "Could not sign in"
+msgstr "无法登录"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "This device is verified"
+msgstr "此设备已验证"
+
+msgid "Could not sign this device: %s"
+msgstr "无法签署此设备: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "从备份恢复密钥…"
+
+msgid "%s room keys restored"
+msgstr "%s 房间钥匙已恢复"
+
+msgid "Recovery key or security passphrase"
+msgstr "恢复密钥或安全密码短语"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "解锁"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "您在设置安全备份时保存的恢复密钥(48个字母和数字,每组4个)或您的安全密码。"
+
+msgid "Not unlocked"
+msgstr "未解锁"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "解锁,但没有存储任何东西"
+
+msgid "Unlocked: %s secrets"
+msgstr "解锁: %s 秘密"
+
+msgid "Waiting for your account data…"
+msgstr "正在等待您的帐户数据…"
+
+msgid "Verify this device"
+msgstr "验证此设备"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "要在此读取您的加密消息并让他人信任该设备,请使用您登录的另一台设备或恢复密钥对其进行验证。"
+
+msgid "Later"
+msgstr "稍后"
+
+msgid "Recovery key"
+msgstr "恢复密钥"
+
+msgid "Other device"
+msgstr "其他设备"
+
+msgid "Cancelled on the Kobo"
+msgstr "取消在Kobo上"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "在手机或电脑上打开Element(或其他Matrix应用程序 )。 会出现验证此设备的请求:接受。"
+
+msgid "Waiting for your other device…"
+msgstr "正在等待您的其他设备…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "您的设备 “ %s” 想要验证这个。"
+
+msgid "Not now"
+msgstr "以后再说"
+
+msgid "Declined"
+msgstr "拒绝"
+
+msgid "Verify"
+msgstr "验证"
+
+msgid "Connecting to your other device…"
+msgstr "正在连接到您的其他设备…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "检查您的另一台设备是否按相同顺序显示相同的表情符号:"
+
+msgid "Numbers: %s"
+msgstr "数字: %s"
+
+msgid "They don't match"
+msgstr "他们不匹配"
+
+msgid "They match"
+msgstr "他们相符"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "正在等待您的其他设备确认…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "已核实。 此设备现在可以读取您的加密消息,并且被其他设备信任。"
+
+msgid "Verification stopped%s"
+msgstr "验证停止了 %s"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Try again"
+msgstr "重试"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "使用您登录的另一台设备(手机或计算机)验证此设备。 您将比较几个表情符号。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Verification request"
+msgstr "核实请求"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "您的另一台设备想要验证此Kobo。"
+
+msgid "Offline: %s"
+msgstr "离线: %s"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "This device is not verified yet"
+msgstr "此设备尚未验证"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "后台运行的应用太多:Matrix会关闭"
+
+msgid "Chats"
+msgstr "聊天"
+
+msgid "New chat with…"
+msgstr "新聊天与…"
+
+msgid "Start a chat with"
+msgstr "开始聊天"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "矩阵 ID 看起来像 @name:server"
+
+msgid "Creating the chat…"
+msgstr "创建聊天…"
+
+msgid "Join a room…"
+msgstr "加入一个聊天室…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "房间地址"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "加入我们"
+
+msgid "Joining…"
+msgstr "加入…"
+
+msgid "From %s"
+msgstr "来自 %s"
+
+msgid "muted"
+msgstr "静音"
+
+msgid "%s invited you."
+msgstr "%s 邀请了你。"
+
+msgid "Decline"
+msgstr "拒绝"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "还没有聊天。 点击+开始一个新的。"
+
+msgid "Loading your chats…"
+msgstr "加载您的聊天…"
+
+msgid "That chat is not available"
+msgstr "该聊天不可用"
+
+msgid "Encrypted · "
+msgstr "加密 · "
+
+msgid "%s members"
+msgstr "%s 成员"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "向右滑动或点击此处查看较旧的消息"
+
+msgid "Beginning of the conversation"
+msgstr "谈话的开始"
+
+msgid "a message"
+msgstr "发送消息"
+
+msgid "Sending…"
+msgstr "正在发送…"
+
+msgid "Loading the picture…"
+msgstr "加载图片…"
+
+msgid "file"
+msgstr "文件"
+
+msgid "%stap to download"
+msgstr "%stap 下载"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "未发送: %s (按住重试 )"
+
+msgid "(edited)"
+msgstr "(编辑 )"
+
+msgid "Loading older messages…"
+msgstr "加载较旧的邮件…"
+
+msgid "Opening the picture…"
+msgstr "打开图片…"
+
+msgid "Could not open: %s"
+msgstr "无法打开: %s"
+
+msgid "Picture from %s"
+msgstr "图片来自 %s"
+
+msgid "Downloading %s…"
+msgstr "正在下载 %s…"
+
+msgid "the file"
+msgstr "文件"
+
+msgid "Download failed: %s"
+msgstr "下载失败: %s"
+
+msgid "Download complete"
+msgstr "下载完成"
+
+msgid "%s is in Downloads"
+msgstr "%s 位于下载中"
+
+msgid "Edit message"
+msgstr "编辑消息"
+
+msgid "Reply to %s"
+msgstr "回复 %s"
+
+msgid "Message"
+msgstr "消息"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Send"
+msgstr "发送"
+
+msgid "Send again"
+msgstr "再发送一次"
+
+msgid "Reply"
+msgstr "答复"
+
+msgid "React…"
+msgstr "反应…"
+
+msgid "React"
+msgstr "反应"
+
+msgid "👍  Thumbs up"
+msgstr "👍  拇指向上"
+
+msgid "❤  Heart"
+msgstr "❤ 心"
+
+msgid "😂  Laugh"
+msgstr "笑"
+
+msgid "😮  Surprised"
+msgstr "😮 惊讶"
+
+msgid "🎉  Party"
+msgstr "🎉 派对"
+
+msgid "😢  Sad"
+msgstr "😢 伤心"
+
+msgid "👎  Thumbs down"
+msgstr "👎  拇指下降"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete this message?"
+msgstr "删除此消息？"
+
+msgid "It is removed for everyone in the chat."
+msgstr "对于聊天中的每个人来说,它都会被移除。"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "From: %s"
+msgstr "发件人: %s"
+
+msgid "Sent: %s"
+msgstr "发送日期: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "加密:尚未解密"
+
+msgid "Encrypted (end-to-end)"
+msgstr "加密(端到端) 加密"
+
+msgid "Event: %s"
+msgstr "事件: %s"
+
+msgid "Write an encrypted message…"
+msgstr "写一条加密消息…"
+
+msgid "Write a message…"
+msgstr "写一条消息…"
+
+msgid "Send a file"
+msgstr "发送文件"
+
+msgid "Topic"
+msgstr "主题"
+
+msgid "End-to-end encrypted"
+msgstr "端到端加密"
+
+msgid "Not encrypted"
+msgstr "未加密"
+
+msgid "Only the people here can read the messages"
+msgstr "只有这里的人才能读到信息,只有他们才能看见"
+
+msgid "The server can read the messages"
+msgstr "服务器可以读取消息"
+
+msgid "Notifications: off"
+msgstr "通知:关闭"
+
+msgid "Notifications: on"
+msgstr "通知:开启"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "点击将他们变成此聊天的 %s"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "离开这个聊天室"
+
+msgid "Leave “%s”?"
+msgstr "离开 “ %s ”？"
+
+msgid "You stop receiving its messages."
+msgstr "你不再接收它的信息了。"
+
+msgid "Leave"
+msgstr "离开"
+
+msgid "Chat"
+msgstr "聊天"
+
+msgid "On"
+msgstr "开"
+
+msgid "Off"
+msgstr "关"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  点按"
+
+msgid "Display name"
+msgstr "显示名称"
+
+msgid "Name changed"
+msgstr "姓名改变"
+
+msgid "Profile picture"
+msgstr "个人资料图片"
+
+msgid "Choose a picture with the file manager"
+msgstr "使用文件管理器选择图片"
+
+msgid "Your profile picture"
+msgstr "你的个人资料图片"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "New messages in the system notifications"
+msgstr "系统通知中的新消息"
+
+msgid "Show message text in notifications"
+msgstr "在通知中显示消息文本"
+
+msgid "Keep running in the background"
+msgstr "继续在后台运行"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "离开应用程序将使其保持连接(用于通知 )。 关闭:离开将关闭它。"
+
+msgid "Send read receipts"
+msgstr "发送阅读回执"
+
+msgid "Others see when you read their messages"
+msgstr "当你阅读他们的消息时,其他人会看到"
+
+msgid "This device: %s"
+msgstr "该设备: %s"
+
+msgid "not verified"
+msgstr "未经核实"
+
+msgid "Key %s…"
+msgstr "密钥 %s…"
+
+msgid "Verify with another device"
+msgstr "请使用另一台设备进行验证"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "将表情符号与您的手机或电脑进行比较"
+
+msgid "Use recovery key or passphrase"
+msgstr "使用恢复密钥或通行密语"
+
+msgid "Verifies this device and restores old messages"
+msgstr "验证此设备并恢复旧信息"
+
+msgid "Restore messages from key backup"
+msgstr "从密钥备份恢复消息"
+
+msgid "%s room keys on this device"
+msgstr "此设备上有 %s 个房间密钥"
+
+msgid "Sessions"
+msgstr "会议"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "您登录的设备:重命名、注销"
+
+msgid "Loading your sessions…"
+msgstr "正在加载您的会话…"
+
+msgid " (this device)"
+msgstr " (此设备 )"
+
+msgid "Rename"
+msgstr "重命名"
+
+msgid "Session name"
+msgstr "会话名称"
+
+msgid "Renamed"
+msgstr "重命名"
+
+msgid "Sign out this session"
+msgstr "退出此会话"
+
+msgid "Your password (to confirm)"
+msgstr "您的密码(以确认)"
+
+msgid "Sign out"
+msgstr "退出登录"
+
+msgid "Signed out"
+msgstr "已退出"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "加密的消息在此之后无法读取,除非您再次验证"
+
+msgid "Sign out of %s?"
+msgstr "注销 %s？"
+
+msgid "This device's keys are deleted."
+msgstr "此设备的密钥已删除。"
+
+msgid "Signing out…"
+msgstr "正在注销…"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "用于GlyphexOS的Matrix客户端 · 加密:libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "GlyphexOS的矩阵"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"服务器: %s\n"
+"设备: %s\n"
+"身份密钥: %s"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Uploading your picture…"
+msgstr "上传您的照片…"
+
+msgid "Profile picture changed"
+msgstr "个人资料图片更改"
+
+msgid "Sending %s…"
+msgstr "正在发送 %s…"
+
+msgid "Not sent: %s"
+msgstr "未发送: %s"
+
+msgid "Wi-Fi connected"
+msgstr "已连接Wi-Fi"
+
+msgid "woke up"
+msgstr "醒来"

@@ -1,0 +1,153 @@
+# gomoku: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Two players"
+msgstr "لاعبان"
+
+msgid "You (%s) vs computer · %s"
+msgstr "أنت (%s) ضد الحاسوب · %s"
+
+msgid "Thinking…"
+msgstr "يفكر…"
+
+msgid "%s to play"
+msgstr "%s لللعب"
+
+msgid "Black"
+msgstr "أسود"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "Your move"
+msgstr "أنت تحرك"
+
+msgid "Five or more in a row wins"
+msgstr "خمسة أو أكثر في صف واحد هو الفوز"
+
+msgid "Exactly five in a row wins"
+msgstr "خمسة على التوالي بالضبط هي الربح"
+
+msgid "%s wins"
+msgstr "يفوز %s"
+
+msgid "You win!"
+msgstr "لقد ربحت!"
+
+msgid "The computer wins"
+msgstr "يفوز الحاسوب"
+
+msgid "Look"
+msgstr "انظر"
+
+msgid "New game"
+msgstr "لعبة جديدة"
+
+msgid "Draw: the board is full"
+msgstr "التعادل: اللعبة ممتلئة"
+
+msgid "Look ahead (at most)"
+msgstr "انظر إلى الأمام (على الأكثر)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "صفر من التحركات"
+msgstr[1] "حركة واحدة"
+msgstr[2] "حركتان"
+msgstr[3] "%s حركات"
+msgstr[4] "%s خطوة"
+msgstr[5] "%s خطوة"
+
+msgid "Thinking time"
+msgstr "وقت للتفكير"
+
+msgid "%s s at most"
+msgstr "%s ثانية على الأكثر"
+
+msgid "Moves considered"
+msgstr "تم النظر في التحركات"
+
+msgid "Randomness"
+msgstr "العشوائية"
+
+msgid "Attack or defence"
+msgstr "الهجوم أو الدفاع"
+
+msgid "Custom computer"
+msgstr "حاسوب مصنوع حسب الطلب"
+
+msgid "Gomoku"
+msgstr "غوموكو"
+
+msgid "five or more"
+msgstr "خمسة أو أكثر"
+
+msgid "exactly five"
+msgstr "خمسة بالضبط"
+
+msgid "Level"
+msgstr "المستوى"
+
+msgid "Thinks a few seconds"
+msgstr "يفكر لثواني قليلة"
+
+msgid "Opponent"
+msgstr "المعارض"
+
+msgid "The computer"
+msgstr "الحاسوب"
+
+msgid "A friend on this reader"
+msgstr "صديق على هذا القارئ"
+
+msgid "Who starts"
+msgstr "من يبدأ"
+
+msgid "You (black)"
+msgstr "أنت (أسود)"
+
+msgid "Random"
+msgstr "عشوائي"
+
+msgid "Rules"
+msgstr "القواعد"
+
+msgid "Five or more in a row"
+msgstr "خمسة أو أكثر على التوالي، وخمسة أو أكثر في صف واحد"
+
+msgid "Exactly five"
+msgstr "خمسة بالضبط"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "خمسة بالضبط (الخطوط العليا لا تفوز)"
+
+msgid "Statistics"
+msgstr "الإحصاءات"
+
+msgid "%s won, %s lost at %s"
+msgstr "فاز %s، وخسر %s عند %s"
+
+msgid "No games yet"
+msgstr "لا توجد مباريات بعد"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Options"
+msgstr "الخيارات"

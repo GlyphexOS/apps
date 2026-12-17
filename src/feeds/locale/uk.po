@@ -1,0 +1,294 @@
+# feeds: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "World news"
+msgstr "Новини світу"
+
+msgid "Technology"
+msgstr "Технології"
+
+msgid "Science"
+msgstr "Наука"
+
+msgid "Books and culture"
+msgstr "Книги і культура"
+
+msgid "E-readers and manga"
+msgstr "Електронні книги та манґа"
+
+msgid "Comics"
+msgstr "Комікси"
+
+msgid "Essays and long reads"
+msgstr "Есеї та довгі твори"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d нова стаття"
+msgstr[1] "%d нові статті"
+msgstr[2] "%d нових статей"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi вимкнено. Ввімкніть його у верхній панелі, щоб отримувати новини."
+
+msgid "Looking for news…"
+msgstr "Пошук новин…"
+
+msgid "Nothing new"
+msgstr "Нічого нового"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d подача не відповіла"
+msgstr[1] "%d подачі не відповіли"
+msgstr[2] "%d каналів не відповіли"
+
+msgid "Open in the Browser"
+msgstr "Відкрити в переглядачі"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Встановіть браузер з App Store, щоб відкривати веб-сторінки. Адресу скопійовано."
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Ця подача посилає тільки заголовок. Натисніть посередині сторінки, а потім натисніть Повний текст."
+
+msgid "Loading the whole article…"
+msgstr "Завантаження всієї статті…"
+
+msgid "Not loaded: %s"
+msgstr "Не завантажено: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "На цій сторінці не знайдено тексту статті. Переглядач може показати його."
+
+msgid "The last article"
+msgstr "Остання стаття"
+
+msgid "The first article"
+msgstr "Перша стаття"
+
+msgid "Copy the address"
+msgstr "Скопіюйте адресу"
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Starred"
+msgstr "Зі зірками"
+
+msgid "Star"
+msgstr "Зірка"
+
+msgid "Kept under Starred"
+msgstr "Зберігається під Starred"
+
+msgid "No longer starred"
+msgstr "Більше не з'являється в фільмах"
+
+msgid "Full text"
+msgstr "Повний текст"
+
+msgid "Browser"
+msgstr "Браузер"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Text size"
+msgstr "Розмір тексту"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Unread"
+msgstr "Непрочитане"
+
+msgid "Mark everything here as read?"
+msgstr "Позначити все тут як прочитане?"
+
+msgid "Mark as read"
+msgstr "Позначити як прочитане"
+
+msgid "Nothing unread."
+msgstr "Немає нічого непрочитаного."
+
+msgid "Nothing here yet."
+msgstr "Тут ще нічого немає."
+
+msgid "Add a feed"
+msgstr "Додати подачу"
+
+msgid "The address of a feed or a website"
+msgstr "Адреса подачі або веб-сайту"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Looking for feeds…"
+msgstr "Пошук подач…"
+
+msgid "No feed was found there."
+msgstr "Там не знайдено подачу."
+
+msgid "%s added"
+msgstr "Додано %s"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Додано, але ще не завантажено: %s"
+
+msgid "Which one?"
+msgstr "Який?"
+
+msgid "Tap to switch on or off"
+msgstr "Натисніть, щоб ввімкнути або вимкнути"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d подача"
+msgstr[1] "%d подачі"
+msgstr[2] "%d каналів"
+
+msgid "%d on"
+msgstr "%d на"
+
+msgid "Another feed…"
+msgstr "Ще одна подача…"
+
+msgid "By the address of the feed or the website"
+msgstr "За адресою каналу або веб-сайту"
+
+msgid "Import an OPML file…"
+msgstr "Імпорт файлу OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "Список подач з іншого читача"
+
+msgid "Choose an OPML file"
+msgstr "Виберіть файл OPML"
+
+msgid "Add feeds"
+msgstr "Додати подачі"
+
+msgid "Don't notify about new articles"
+msgstr "Не сповіщати про нові статті"
+
+msgid "Notify about new articles"
+msgstr "Повідомлення про нові статті"
+
+msgid "Looking for news in the background is now on."
+msgstr "Пошук новин у фоновому режимі тепер ввімкнено."
+
+msgid "Show what the feed sends"
+msgstr "Показати"
+
+msgid "Always load the whole article"
+msgstr "Завжди завантажуйте всю статтю"
+
+msgid "Folder…"
+msgstr "Тека…"
+
+msgid "Folder"
+msgstr "Тека"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Rename…"
+msgstr "Перейменувати…"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Remove %s?"
+msgstr "Вилучити %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Його статті вилучаються, а також ті, що мають зірочки."
+
+msgid "Look for news in the background"
+msgstr "Пошук новин у фоновому режимі"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Поки пристрій активне і підключене до Wi-Fi. Використовує невелику батарею."
+
+msgid "How often"
+msgstr "Як часто"
+
+msgid "every %s"
+msgstr "кожні %s"
+
+msgid "Notifications"
+msgstr "Сповіщення"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Для каналів, які ви обрали: тримайте канал на першому екрані"
+
+msgid "Pictures"
+msgstr "Зображення"
+
+msgid "Export the list of feeds"
+msgstr "Експортувати список подач"
+
+msgid "As an OPML file in Documents"
+msgstr "Як файл OPML в Documents"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Збережено як Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Вилучити завантажені зображення"
+
+msgid "Deleted"
+msgstr "Видалено"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Feeds"
+msgstr "Подачі"
+
+msgid "Choose feeds"
+msgstr "Виберіть подачі"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Новини, наука, книги, комікси, багатьма мовами; або будь-який веб-сайт"
+
+msgid "All articles"
+msgstr "Всі статті"
+
+msgid "Checked %s"
+msgstr "Перевірено %s"
+
+msgid "Not loaded yet"
+msgstr "Ще не завантажено"
+
+msgid "Last look: %s"
+msgstr "Останнє враження: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "Додано %d подачу"
+msgstr[1] "Додано %d подачі"
+msgstr[2] "Додано %d подач"
+
+msgid "not a feed"
+msgstr "не подача"
+
+msgid "the server answered %d"
+msgstr "сервер відповів %d"
+
+msgid "the feed could not be read"
+msgstr "подачу не вдалося прочитати"

@@ -1,0 +1,285 @@
+# catalogs: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "หนังสือฟรี 75,000 เล่ม ส วนมากเป็นหนังสือคลาสสิคภาษาอังกฤษ"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "หนังสือคลาสสิค, พิมพ์และตรวจสอบอย่างระมัดระวัง"
+
+msgid "Newest"
+msgstr "ใหม่ล่าสุด"
+
+msgid "Most popular"
+msgstr "ยอดนิยมที่สุด ยอดนิยมมากที่สุด"
+
+msgid "Fiction"
+msgstr "นิยาย นวนิยาย"
+
+msgid "Science Fiction"
+msgstr "นิยายวิทยาศาสตร์ นวนิยายวิทยาศาสตร์"
+
+msgid "Fantasy"
+msgstr "แฟนตาซี ความฝัน"
+
+msgid "Mystery"
+msgstr "ปริศนา ความลึกลับ"
+
+msgid "Adventure"
+msgstr "การผจญภัย ความเสี่ยงโชค"
+
+msgid "Philosophy"
+msgstr ""
+
+msgid "Poetry"
+msgstr "บทกวี บทกลอน"
+
+msgid "Drama"
+msgstr "ละคร ดราม่า"
+
+msgid "Short stories"
+msgstr "เรื่องสั้น นิยาย เรื่องราวสัตว์"
+
+msgid "Children's"
+msgstr "เด็กๆ หนังสือของเด็ก"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "หนังสือหลายล้านเล่มที่ถูกสแกน รวมถึงหนังสือการ์ตูนและนิตยสาร"
+
+msgid "Most downloaded"
+msgstr "ดาวน์โหลดมากที่สุด"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Comics"
+msgstr "การ์ตูน"
+
+msgid "Pulp magazines"
+msgstr "นิตยสารพับ หนังสือพิมพ์กระดาษ"
+
+msgid "Cookbooks"
+msgstr "หนังสือทำอาหาร"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "ข้อความของห้องสมุดวิกิมีเดียในภาษาของคุณ"
+
+msgid "Books under Creative Commons licences"
+msgstr "หนังสือที่ออกใต้ลิขสิทธิ์ Creative Commons License"
+
+msgid "Research papers, as PDF"
+msgstr "บทความวิจัย, ในรูปแบบ PDF"
+
+msgid "Computer science"
+msgstr "คอมพิวเตอร์วิทยาศาสตร์"
+
+msgid "Physics"
+msgstr "ฟิสิกส์ วิชาฟิสิกส์"
+
+msgid "Mathematics"
+msgstr "คณิตศาสตร์"
+
+msgid "Biology"
+msgstr "ชีววิทยา"
+
+msgid "Economics"
+msgstr "เศรษฐศาสตร์ วิชาเศรษฐศาสตร์"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "ใน calibre: เชื่อมต่อ/แบ่งปัน > เริ่มต้นเซิร์ฟเวอร์เนื้อหา"
+
+msgid "Your Calibre-Web address"
+msgstr "ที่อยู่เว็บของคาลิเบอร์ของคุณ"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "ที่อยู่ OPDS จากการตั้งค่าบัญชี Kavita ของคุณ"
+
+msgid "Comics and manga server"
+msgstr "เซิร์ฟเวอร์คอมเมดี้และมังงะ"
+
+msgid "calibre OPDS PHP server"
+msgstr "เซิร์ฟเวอร์ PHP OPDS ของ calibre"
+
+msgid "Another OPDS catalogue"
+msgstr "อีกแคตตาล็อก OPDS หนึ่ง แคตตาล็อก OPDS อีกอันนึง"
+
+msgid "By its address"
+msgstr "ตามที่อยู่ของมัน"
+
+msgid "In your library"
+msgstr "ในห้องสมุดของคุณ หนังสือที่คุณอ่าน"
+
+msgid "“%s” is in your library"
+msgstr "“%s” อยู่ในไลบรารีของคุณ มีอยู่แล้ว"
+
+msgid "Download failed"
+msgstr "การดาวน์โหลดล้มเหลว ขออภัยครับ"
+
+msgid "Not loaded: %s"
+msgstr "ยังไม่ได้โหลด: %s"
+
+msgid "the server sent something else"
+msgstr "เซิร์ฟเวอร์ส่งบางอย่างมาให้ มันไม่ได้ส่งอะไรมาให้"
+
+msgid "Loading “%s”"
+msgstr "กำลังโหลด “%s”"
+
+msgid "Read"
+msgstr "อ่าน"
+
+msgid "Looking…"
+msgstr "ดู…"
+
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgid "Nothing to download"
+msgstr "ไม่มีอะไรให้ดาวน์โลดเลย ไม่ต้องโหลดอะไรทั้งนั้น"
+
+msgid "Other formats"
+msgstr "รูปแบบอื่นๆ"
+
+msgid "Formats"
+msgstr "รูปแบบ"
+
+msgid "Search %s"
+msgstr "ค้นหา %s"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "ตั้งชื่อผู้ใช้และรหัสผ่าน: กดเซิร์ฟเวอร์บนหน้าจอแรก"
+
+msgid "Nothing here"
+msgstr "ไม่มีอะไรเลย ที่นี่"
+
+msgid "Filter"
+msgstr "ตัวกรอง กรอง"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "ไวไฟปิดแล้ว ปิด Wi-Fi เปิดมันในแถบด้านบน คลิกที่นี่"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Search the free libraries"
+msgstr "ค้นหาในหอสมุดอิสระ คลิกที่นี่"
+
+msgid "Searching…"
+msgstr "กำลังค้นหา…"
+
+msgid "Nothing found"
+msgstr "ไม่พบอะไร"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Address"
+msgstr "ที่อยู่"
+
+msgid "User name"
+msgstr "ชื่อผู้ใช้"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Try it"
+msgstr "ลองดูสิ"
+
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "It works"
+msgstr "มันได้ผล"
+
+msgid "No connection"
+msgstr "ไม่มีการเชื่อมต่อ"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"เครื่องอ่านและคอมพิวเตอร์ต้องอยู่ในเครือข่าย Wi-Fi เดียวกัน ที่อยู่นี้เปิดในเบราว์เซอร์หรือไม่?"
+
+msgid "Remove this server"
+msgstr "ลบเซิร์ฟเวอร์นี้ออกไป เอามันออกไป"
+
+msgid "New server"
+msgstr "เซิร์ฟเวอร์ใหม่"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "Next"
+msgstr "ถัดไป"
+
+msgid "Which kind of server?"
+msgstr "เซิร์ฟเวอร์ประเภทไหน?"
+
+msgid "Folder for books"
+msgstr "โฟลเดอร์สำหรับหนังสือ กระดาษอัด"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "หนังสือการ์ตูนจะไปที่มังงะ ในโฟลเดอร์ของซีรีส์ของพวกเขา"
+
+msgid "Folder inside Books"
+msgstr "โฟลเดอร์ภายในหนังสือ หนังสือ"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "The libraries on the first screen"
+msgstr "ไลบรารีบนหน้าจอแรก หน้าจอนี้จะแสดงไบร์ทรีย์ทั้งหมดที่คุณมีอยู่"
+
+msgid "Catalogs"
+msgstr "แคตตาล็อก"
+
+msgid "Loading"
+msgstr "กำลังโหลด"
+
+msgid "Your servers"
+msgstr "เซิร์ฟเวอร์ของคุณ"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "เพิ่มขนาดของคุณ โกม่า หรือ คาวิต้า เพิ่มขนาดของเครื่องปืน"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "หรือคอลัมน์อื่นๆ ที่มี OPDS ด้วย โปรดดูที่นี่"
+
+msgid "Free libraries"
+msgstr "ห้องสมุดฟรี หอสมุดฟรี"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "เซิร์ฟเวอร์ต้องการชื่อผู้ใช้และรหัสผ่าน (หรือปฏิเสธ) เซิร์ฟเวอร์จะไม่ยอมรับ"
+
+msgid "the server answered %d"
+msgstr "เซิร์ฟเวอร์ตอบกลับ %d"
+
+msgid "not a catalogue"
+msgstr "ไม่ใช่แคตตาล็อกนะครับ ไม่ใช่แค่หนังสือ"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "นี่ไม่ใช่แคตาล๊อก (OPDS)"
+
+msgid "this catalogue has no search"
+msgstr "แคตตาล็อกนี้ไม่มีการค้นหา ไม่มีการค้นหาในแคตตาล็อกนี้"

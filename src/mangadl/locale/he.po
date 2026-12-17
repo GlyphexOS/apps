@@ -1,0 +1,599 @@
+# mangadl: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "טוען…"
+
+msgid "Not loaded: %s"
+msgstr "לא עמוס: %s"
+
+msgid "Wi-Fi is off."
+msgstr "ה-Wi-Fi כבוי."
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "הוסף הורדה אחת"
+msgstr[1] "הוסף %d הורדות"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "הוסף. הוא מתחיל כאשר ה-Wi-Fi פעיל."
+
+msgid "in the library"
+msgstr "בספרייה"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "פרק %d"
+msgstr[1] "%d פרקים"
+
+msgid "Choose chapters"
+msgstr "בחר פרקים"
+
+msgid "Download"
+msgstr "הורדה"
+
+msgid "From chapter – to chapter"
+msgstr "מפרק לפרק"
+
+msgid "For example 1-20"
+msgstr "לדוגמה 1-20"
+
+msgid "No such chapters"
+msgstr "אין פרקים כאלה"
+
+msgid "Still coming out"
+msgstr "עדיין יוצאת"
+
+msgid "Finished"
+msgstr "הסתיים"
+
+msgid "On hiatus"
+msgstr "יש הפסקה"
+
+msgid "Cancelled"
+msgstr "בוטלה"
+
+msgid "Download…"
+msgstr "הורדה…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "הפרקים נמצאים באתר המוציא לאור בלבד."
+
+msgid "No chapters here."
+msgstr "אין פרקים כאן."
+
+msgid "The next one (%s)"
+msgstr "הבא בתור (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "הבא %d"
+msgstr[1] "ב-%d הבאים"
+
+msgid "Everything not here yet (%d)"
+msgstr "הכל עדיין לא כאן (%d)"
+
+msgid "Download %d chapters?"
+msgstr "להוריד %d פרקים?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr ""
+
+msgid "From … to …"
+msgstr "מ"
+
+msgid "Choose…"
+msgstr "בחר…"
+
+msgid "Don't download new chapters by itself"
+msgstr "אל תעלה פרקים חדשים בעצמה"
+
+msgid "Download new chapters by itself"
+msgstr "פרקים חדשים מוריד עצמו"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "פרקים חדשים מוורדים ברגע שהם יוצאים."
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "Stop following"
+msgstr "תפסיקו לעקוב אחריי"
+
+msgid "Followed: you are told about new chapters."
+msgstr "לאחר מכן: אתה אומר על פרקים חדשים."
+
+msgid "Order"
+msgstr "סדר"
+
+msgid "Read"
+msgstr "לקרוא"
+
+msgid "Download again"
+msgstr "הורד שוב"
+
+msgid "Delete the file"
+msgstr "מחק את הקובץ"
+
+msgid "Already in the queue"
+msgstr "כבר בתור"
+
+msgid "Following"
+msgstr "אחריך"
+
+msgid "Follow"
+msgstr "מעקב"
+
+msgid "Nothing found"
+msgstr "לא נמצא דבר"
+
+msgid "Popular"
+msgstr "פופולרי"
+
+msgid "New chapters"
+msgstr "פרקים חדשים"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Search %s"
+msgstr "חיפוש %s"
+
+msgid "Languages"
+msgstr "שפות"
+
+msgid "Made with"
+msgstr "עשוי מ"
+
+msgid "found out when first opened"
+msgstr "גיליתי כשפתחתי לראשונה"
+
+msgid "It is found out again the next time."
+msgstr "זה נגלה שוב בפעם הבאה."
+
+msgid "Several languages"
+msgstr "מספר שפות"
+
+msgid "Languages on MangaDex"
+msgstr "שפות באתר MangaDex"
+
+msgid "Searching…"
+msgstr "מחפש…"
+
+msgid "Search all sources"
+msgstr "חיפוש בכל המקורות"
+
+msgid "Sources"
+msgstr "מקורות"
+
+msgid "Tap to switch a source on"
+msgstr "לוחץ כדי להפעיל מקור"
+
+msgid "Nothing here for this language."
+msgstr "אין כאן כלום בשפה זו."
+
+msgid "Name"
+msgstr "שם"
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "All languages"
+msgstr "כל השפות"
+
+msgid "Loading the list of sources…"
+msgstr "אני טוען את רשימת המקורות…"
+
+msgid "Extension repository"
+msgstr "מאגר הרחבות"
+
+msgid "Address of the repository"
+msgstr "כתובת המאגר"
+
+msgid "Add"
+msgstr "הוספה"
+
+msgid "Switch this source off"
+msgstr "כבה את המקור הזה"
+
+msgid "Sources of %s…"
+msgstr "מקורות של %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "מקור %d"
+msgstr[1] "%d מקורות"
+
+msgid "Remove this repository"
+msgstr "הסר את המאגר הזה"
+
+msgid "Add an extension repository…"
+msgstr "הוסף מאגר הרחבות…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "הכתובת בה משתמשים ב-Mihon או באחד מהזרעים שלה"
+
+msgid "How sources work"
+msgstr "איך עובדים המקורות"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "החזיקו אחד כדי לכבות אותו, והשני כדי להפעיל אותו מחדש"
+
+msgid "Stopped: %s"
+msgstr "עצרה: %s"
+
+msgid "making the comic"
+msgstr "כתיבה של קומיקס"
+
+msgid "page %d of %d"
+msgstr "עמוד %d מתוך %d"
+
+msgid "waiting"
+msgstr "מחכה"
+
+msgid "Try again"
+msgstr "נסו שוב"
+
+msgid "Do this one next"
+msgstr "תעשה את זה בפעם הבאה"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "תיקיה אחת"
+msgstr[1] "%d קבצים"
+
+msgid "Nothing is being downloaded."
+msgstr "שום דבר לא מוריד."
+
+msgid "Go on"
+msgstr "קדימה"
+
+msgid "Pause"
+msgstr "השהיה"
+
+msgid "Try all failed ones again"
+msgstr "נסה את כל הניסיונות שנכשלו שוב"
+
+msgid "Empty the queue"
+msgstr "רוקנו את התור"
+
+msgid "Empty the queue?"
+msgstr "רוקן את התור?"
+
+msgid "Empty"
+msgstr "ריק"
+
+msgid "Best on this reader"
+msgstr "הכי טוב על הקריאה הזו"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "תכנון קבוע, גם עבור קוראים יישומים אחרים"
+
+msgid "Nothing"
+msgstr "כלום"
+
+msgid "Margins"
+msgstr "שוליים"
+
+msgid "Margins and page numbers"
+msgstr "שולי דף ומספרי עמודים"
+
+msgid "Split"
+msgstr "התפצלות"
+
+msgid "Two pages, the right one first for manga"
+msgstr "שני דפים, הראשון הימני למאנגה"
+
+msgid "Turn"
+msgstr "פנה"
+
+msgid "One page, the reader held sideways"
+msgstr "דף אחד, הקוראים מחזיקים אותו בצד"
+
+msgid "Turn, then split"
+msgstr "הסתובב, ואז התפצל"
+
+msgid "The whole picture first, then its halves"
+msgstr "קודם כל התמונה כולה, אחר כך החציים שלה"
+
+msgid "Leave as they are"
+msgstr "תשאירו אותם כפי שהם"
+
+msgid "Enlarge to the screen"
+msgstr "הגדלה למסך"
+
+msgid "Keeps the proportions"
+msgstr "שומר על הפרופורציות"
+
+msgid "Fill the screen"
+msgstr "מלא את המסך"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "מתפשט קצת, לכל היותר 6%"
+
+msgid "Never enlarge"
+msgstr "לעולם אל תגדילו"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "דפים קטנים נשארים קטנים; גדולים תמיד מתכווצים"
+
+msgid "Leave"
+msgstr "עזוב"
+
+msgid "Close wide gaps between rows"
+msgstr "סגירת הפערים הרחבים בין השורות"
+
+msgid "Close them both ways"
+msgstr "סגרו אותם בשתי הדרך"
+
+msgid "As the source says"
+msgstr "כפי שאמר המקור"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "מימין לשמאל במאנגה היפנית, וכאשר זה לא ידוע, אזי אין צורך להזכיר את המילה"
+
+msgid "Right to left"
+msgstr "מימין לשמאל"
+
+msgid "Left to right"
+msgstr "משמאל לימין"
+
+msgid "None"
+msgstr "ללא"
+
+msgid "In the page's colour"
+msgstr "בצבע הדף"
+
+msgid "White"
+msgstr "לבן"
+
+msgid "Black"
+msgstr "שחור"
+
+msgid "File"
+msgstr "תיק"
+
+msgid "Crop"
+msgstr "צל"
+
+msgid "How boldly to crop"
+msgstr "כמה נועז לגדל"
+
+msgid "Only clean paper"
+msgstr "רק נייר נקי"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Also over dirty scans"
+msgstr "גם על סריקות מלוכלכות"
+
+msgid "Double pages"
+msgstr "דפים כפולים"
+
+msgid "Reading direction"
+msgstr "כיוון קריאה"
+
+msgid "Size"
+msgstr "גודל"
+
+msgid "Gaps between panels"
+msgstr "פער בין הלוחות"
+
+msgid "Cut long strips into screens"
+msgstr "חותכים רצועות ארוכות למסכי מחשב"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "עבור סרטוני וידאו; חתוך היכן שהתמונה רגועה"
+
+msgid "Gamma"
+msgstr "גאמה"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "גרסה 1"
+
+msgid "Deepen black and white"
+msgstr "תעמיק בשחור-לבן"
+
+msgid "Pale scans get real blacks"
+msgstr "סריקות חיוורות מקבלות שחור אמיתי"
+
+msgid "Smooth screentones"
+msgstr "צלילי מסך חלקים"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "נגד דפוסים גלויים באזורים מנקודות; מעט רכה יותר"
+
+msgid "Sharpen"
+msgstr "חדיר"
+
+msgid "Borders"
+msgstr "גבולות"
+
+msgid "To fill the screen around the page"
+msgstr "כדי למלא את המסך סביב הדף"
+
+msgid "PNG with 16 grays"
+msgstr "PNG עם 16 רמות אפור"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "בדיוק מה שהמסך מראה; קבצים גדולים יותר מ-JPEG"
+
+msgid "JPEG quality"
+msgstr "איכות JPEG"
+
+msgid "normal"
+msgstr "נורמלי"
+
+msgid "Screen"
+msgstr "מסך"
+
+msgid "For comics you want to take to another reader"
+msgstr "עבור קומיקסים שאתה רוצה לקחת לקוראים אחרים, ניתן להשתמש בספריית הקומיקס של האתר"
+
+msgid "Back to the usual settings"
+msgstr "בחזרה להגדרות הרגילות"
+
+msgid "How comics are made"
+msgstr "איך נוצרים קומיקסים"
+
+msgid "Each chapter"
+msgstr "כל פרק"
+
+msgid "A whole volume"
+msgstr "ספר שלם"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "שם המקור נותן שמות לכרכים; פרקים אחרים בנפרד"
+
+msgid "Never"
+msgstr "אף פעם"
+
+msgid "Every 6 hours"
+msgstr "כל 6 שעות"
+
+msgid "Every 12 hours"
+msgstr "כל 12 שעות"
+
+msgid "Once a day"
+msgstr "פעם ביום"
+
+msgid "Once a week"
+msgstr "פעם בשבוע"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "חתך, דפים כפולים, גודל, טונים של אפור, פורמט קובץ"
+
+msgid "Sites and extension repositories"
+msgstr "אתרים ומאגרי הרחבות"
+
+msgid "A file is"
+msgstr "תיק הוא"
+
+msgid "Go on in the background"
+msgstr "תמשיך לרקע"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "הורדות ממשיכות לרוץ בזמן שאתה קורא או משתמש בתוכנות אחרות"
+
+msgid "Keep the reader awake while downloading"
+msgstr "שמור על הקוראים ערים בזמן ההורדה"
+
+msgid "Notifications"
+msgstr "התראות"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "כאשר ההורדות נעשו וכאשר יש פרקים חדשים"
+
+msgid "Look for new chapters"
+msgstr "חפש פרקים חדשים"
+
+msgid "Delete chapters you have finished"
+msgstr "מחיקת פרקים שסיימת"
+
+msgid "Only files this app made"
+msgstr "רק קבצים שהתוכנה הזו יצרה"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "תמונות קטנות יותר מ-MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "מהיר יותר, ועושה את העבודה שלו על המסך הזה"
+
+msgid "Show adult sources and manga"
+msgstr "להראות מקורות למבוגרים ומאנגה"
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "Manga Downloads"
+msgstr "Manga Downloads"
+
+msgid "Follow a series first."
+msgstr "תחילה."
+
+msgid "Looking for new chapters…"
+msgstr "מחפשים פרקים חדשים…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "פרק חדש אחד"
+msgstr[1] "%d פרקים חדשים"
+
+msgid "No new chapters"
+msgstr "אין פרקים חדשים"
+
+msgid "Its source is switched off."
+msgstr "מקורו כבוי."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "מצא מאנגה בתוך חיפוש או באמצעות החיפוש, ואז הורד פרקים או עקוב אחריה. הסדרות שאתה עוקב אחרן מופיעות כאן, עם מספר הפרקים החדשים."
+
+msgid "Browse"
+msgstr "עיין"
+
+msgid "Downloads (%d)"
+msgstr "הורדות (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "חיפשתי פרקים חדשים %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "האתר הזה בודק אם יש דפדפן אמיתי ולא נותן לקוראים להיכנס"
+
+msgid "the site answered %d"
+msgstr "האתר ענה %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "שפות רבות, מתורגמות על ידי קבוצות מתנדבים"
+
+msgid "Chapter %s"
+msgstr "פרק %s"
+
+msgid "One-shot"
+msgstr "ירי אחד"
+
+msgid "this chapter is encrypted by the site"
+msgstr "פרק זה מוצפן על ידי האתר"
+
+msgid "no pages found"
+msgstr "לא נמצאו עמודים"
+
+msgid "not an extension repository"
+msgstr "לא מאגר הרחבות"
+
+msgid "no sources in it"
+msgstr "אין מקורות בזה"
+
+msgid "the server answered %d"
+msgstr "השרת ענה %d"
+
+msgid "Manga downloaded"
+msgstr "המאנגה הורד"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "יש %d קובץ בספרייה"
+msgstr[1] "יש %d קבצים בספרייה"
+
+msgid "page %d: %s"
+msgstr "עמוד %d: %s"
+
+msgid "its source is gone"
+msgstr "המקור שלו נעלם"

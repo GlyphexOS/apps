@@ -1,0 +1,101 @@
+# sudoku: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Lätt"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Hard"
+msgstr "Svår"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s ledtråd"
+msgstr[1] "%s tips"
+
+msgid "  ·  best %s"
+msgstr "  ·  bästa %s"
+
+msgid "Solved!"
+msgstr "Löst!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " med %s tips"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"En ny bästa tid."
+
+msgid "Look"
+msgstr "Titta"
+
+msgid "New puzzle"
+msgstr "Nytt pussel"
+
+msgid "Notes: on"
+msgstr "Anmärkningar: på"
+
+msgid "Notes: off"
+msgstr "Anmärkningar: off"
+
+msgid "Erase"
+msgstr "Radera"
+
+msgid "Undo"
+msgstr "Ångra"
+
+msgid "Hint"
+msgstr "Tips"
+
+msgid "More"
+msgstr "Mer"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Fel: visas på en gång"
+
+msgid "Mistakes: hidden"
+msgstr "Fel: dolda"
+
+msgid "Tap to change"
+msgstr "Tryck på för att ändra"
+
+msgid "Check the board"
+msgstr "Kolla på tavlan"
+
+msgid "No mistakes so far"
+msgstr "Inga misstag hittills"
+
+msgid "%s wrong"
+msgstr "%s fel"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s kvadrat är"
+msgstr[1] "%s rutor är"
+
+msgid "Start this puzzle again"
+msgstr "Starta pusslet igen"
+
+msgid "Best times"
+msgstr "Bästa tiderna"
+
+msgid "None yet"
+msgstr "Ingen ännu"

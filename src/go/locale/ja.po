@@ -1,0 +1,171 @@
+# go: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "初級"
+
+msgid "Easy"
+msgstr "やさしい"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "むずかしい"
+
+msgid "Expert"
+msgstr "エキスパート"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "引き分け"
+
+msgid "Black wins"
+msgstr "黒が勝ち"
+
+msgid "White wins"
+msgstr "白が勝ち"
+
+msgid "You win"
+msgstr "あなたの勝ち"
+
+msgid "The computer wins"
+msgstr "コンピュータが勝つ"
+
+msgid "By %d points."
+msgstr "%dポイントで。"
+
+msgid "By %s points."
+msgstr "%sポイントで。"
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "地域スコア：生きた石とその周りの場所。 ボード上の小さな四角は誰が何を取るかを示し、他の色の四角の石は死んだとみなされる。"
+
+msgid "The computer passes"
+msgstr "コンピュータが通過"
+
+msgid "The computer gives up."
+msgstr "コンピュータは諦めてしまい."
+
+msgid "Go"
+msgstr "移動"
+
+msgid "New game"
+msgstr "新しいゲーム"
+
+msgid "Thinking…"
+msgstr "考え中…"
+
+msgid "The game is over"
+msgstr "ゲームオーバーだ"
+
+msgid "Tap again to play there"
+msgstr "再度タップすると"
+
+msgid "Black to play"
+msgstr "黒が勝ち"
+
+msgid "White to play"
+msgstr "白が勝ち"
+
+msgid "Your turn"
+msgstr "あなたの番"
+
+msgid "took %d"
+msgstr "%d 時間かかった"
+
+msgid "komi %s"
+msgstr "%s に来て下さい"
+
+msgid "Ko: play somewhere else first"
+msgstr "まずは他の場所でやってみて"
+
+msgid "That stone would have no liberties"
+msgstr "石には自由はないだろう"
+
+msgid "None"
+msgstr "なし"
+
+msgid "%d stones for Black"
+msgstr "黒の石は %d"
+
+msgid "Board"
+msgstr "板だよ"
+
+msgid "A quarter of an hour"
+msgstr ""
+
+msgid "Play against"
+msgstr "相手に対してプレイする"
+
+msgid "The computer"
+msgstr "コンピューター"
+
+msgid "A friend, on this reader"
+msgstr "友達がこの読者です"
+
+msgid "Strength"
+msgstr "強さ"
+
+msgid "You are"
+msgstr "あなたは"
+
+msgid "Black (begins)"
+msgstr "黒（始め）"
+
+msgid "White"
+msgstr "白"
+
+msgid "Handicap"
+msgstr "ハンディキャップ"
+
+msgid "Komi"
+msgstr "コミー"
+
+msgid "Points White gets for playing second"
+msgstr ""
+
+msgid "Pass"
+msgstr "合格だ"
+
+msgid "Pass?"
+msgstr "受験？"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "両者が次々に通過するとゲームは終了し、カウントされる。"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Hint"
+msgstr "ヒント"
+
+msgid "Nothing left to gain: pass."
+msgstr "得るものは何も残らない：パス。"
+
+msgid "Count"
+msgstr "伯爵"
+
+msgid "Even"
+msgstr "ちょうどいい"
+
+msgid "Black leads by %s"
+msgstr "黒が %s でリード"
+
+msgid "White leads by %s"
+msgstr "白が %s でリード"
+
+msgid "Rules"
+msgstr "ルール"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr ""
+
+msgid "OK"
+msgstr "わかった"

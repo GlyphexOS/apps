@@ -1,0 +1,99 @@
+# sudoku: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "简单"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "困难"
+
+msgid "Expert"
+msgstr "专家"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s条提示"
+
+msgid "  ·  best %s"
+msgstr "  ·  最好的 %s"
+
+msgid "Solved!"
+msgstr "问题解决了！"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " 带有 %s 个提示"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"创下新的最佳时间。"
+
+msgid "Look"
+msgstr "听着"
+
+msgid "New puzzle"
+msgstr "新的谜题"
+
+msgid "Notes: on"
+msgstr "注：开"
+
+msgid "Notes: off"
+msgstr "注：非公开"
+
+msgid "Erase"
+msgstr "擦掉"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Hint"
+msgstr "提示"
+
+msgid "More"
+msgstr "更多"
+
+msgid "Sudoku"
+msgstr "数独"
+
+msgid "Mistakes: shown at once"
+msgstr "错误:一次显示"
+
+msgid "Mistakes: hidden"
+msgstr "错误:隐藏"
+
+msgid "Tap to change"
+msgstr "点击以更改"
+
+msgid "Check the board"
+msgstr "查看板子"
+
+msgid "No mistakes so far"
+msgstr "到目前为止没有错误"
+
+msgid "%s wrong"
+msgstr "%s 错误"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s个方格是"
+
+msgid "Start this puzzle again"
+msgstr "重新开始这个谜题"
+
+msgid "Best times"
+msgstr "最好的时刻"
+
+msgid "None yet"
+msgstr "还没有"

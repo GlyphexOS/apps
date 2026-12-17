@@ -1,0 +1,905 @@
+# bible: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Old Testament"
+msgstr "العهد القديم"
+
+msgid "OT"
+msgstr "ت"
+
+msgid "New Testament"
+msgstr "العهد الجديد"
+
+msgid "NT"
+msgstr "نت"
+
+msgid "Apocrypha / Deuterocanon"
+msgstr "الكتاب المقدس المُحرَّف / الكتاب المقدس الثاني"
+
+msgid "Apocrypha"
+msgstr "غير موثوق به"
+
+msgid "Tobit, Judith, Wisdom, Sirach, Baruch, Maccabees… Part of Catholic and Orthodox Bibles"
+msgstr "توبيت، جوديث، الحكمة، سيراك، باروخ، مكابيه"
+
+msgid "Other ancient books"
+msgstr "كتب قديمة أخرى"
+
+msgid "Ancient"
+msgstr "قديم"
+
+msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
+msgstr "إحنو، ويوبيلات، ياشير، وصايا الأبرشيات الإثنتي عشرة…"
+
+msgid "Early Christian writings"
+msgstr "الكتابات المسيحية المبكرة"
+
+msgid "Early Christian"
+msgstr "مسيحي مبكر"
+
+msgid "Barnabas, the Shepherd of Hermas, the Gospel of Nicodemus…"
+msgstr "بارنابا، وراعٍ من هيرماس، وإنجيل نيقوديموس…"
+
+msgid "Latter-day Saint scriptures"
+msgstr "الكتابات المقدسة للأيام الأخيرة -"
+
+msgid "Latter-day Saint"
+msgstr "من قديسي الأيام الأخيرة"
+
+msgid "The Book of Mormon, Doctrine and Covenants, Pearl of Great Price"
+msgstr "كتاب مورمون، المبدأ والعهد، اللؤلؤ الثمين جداً، كتاب المورمون، المبدأ والعهد، اللؤلؤ الثمين جداً"
+
+msgid "The Bible"
+msgstr "الإنجيل"
+
+msgid "Bible"
+msgstr "الإنجيل"
+
+msgid "The whole Bible in a year"
+msgstr "الكتاب المقدس بأكمله في سنة واحدة"
+
+msgid "Genesis to Revelation, 3–4 chapters a day"
+msgstr "من التكوين إلى زكريا، 3-4 فصول يوميا"
+
+msgid "Old and New Testament together"
+msgstr "العهدان القديم والجديد معاً"
+
+msgid "A year: every day some of each, Psalms and Proverbs too"
+msgstr "سنة كاملة: كل يوم بعض من كل شيء، وكذلك المزامير والأمثال، وبعض المزامير والأمثال أيضاً"
+
+msgid "The New Testament in 90 days"
+msgstr "العهد الجديد في 90 يوما"
+
+msgid "About 3 chapters a day"
+msgstr "قرابة 3 فصول في اليوم"
+
+msgid "The Gospels in 30 days"
+msgstr "إنجيلات في 30 يوما"
+
+msgid "Matthew, Mark, Luke and John"
+msgstr ""
+
+msgid "Psalms and Proverbs in a month"
+msgstr "مزامير وأمثال في شهر واحد، مصحف مقدس ومثل عربي"
+
+msgid "5 psalms and a proverb a day"
+msgstr "5 مزامير ومثل يوميا"
+
+msgid "A chapter a day: the New Testament"
+msgstr "فصل في اليوم: العهد الجديد"
+
+msgid "260 days, one chapter each"
+msgstr "260 يوما، فصل واحد لكل يوم"
+
+msgid "The wisdom books in 60 days"
+msgstr "كتب الحكمة في 60 يوما"
+
+msgid "Job, Psalms, Proverbs, Ecclesiastes, Song of Songs"
+msgstr ""
+
+msgid "%s OT books"
+msgstr "%s كتب OT"
+
+msgid "%s NT books"
+msgstr "%s كتب NT"
+
+msgid "%s deuterocanonical"
+msgstr "%s ثاني الكنائس"
+
+msgid "Downloading"
+msgstr "تنزيل"
+
+msgid " of %s"
+msgstr " من %s"
+
+msgid "Preparing it…"
+msgstr "أعد له…"
+
+msgid "From %s"
+msgstr "من %s"
+
+msgid "Download failed"
+msgstr "فشل التنزيل"
+
+msgid ""
+"%s\n"
+"\n"
+"Is Wi-Fi on?"
+msgstr ""
+"%s\n"
+"\n"
+"هل شبكة الواي فاي تعمل؟"
+
+msgid "Could not install it"
+msgstr "لم يكن من الممكن تركيبه"
+
+msgid "%s: %s verses"
+msgstr "%s: %s آيات"
+
+msgid "  ·  Strong's numbers"
+msgstr "  ·  أرقام سترونج"
+
+msgid "installed"
+msgstr "مركبة"
+
+msgid "Get a Bible"
+msgstr "احصل على إنجيل"
+
+msgid "Public domain translations from eBible.org"
+msgstr "ترجمات المجال العام من eBible"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "All languages"
+msgstr "جميع اللغات"
+
+msgid "Already installed"
+msgstr "مركبة بالفعل"
+
+msgid ""
+"%s\n"
+"%s%s\n"
+"\n"
+"Public domain, from eBible.org (%s). About 2–6 MB."
+msgstr ""
+"%s\n"
+"%s%s\n"
+"\n"
+"المجال العام، من eBible.org (%s). حوالي 2-6 ميغابايت."
+
+msgid ""
+"\n"
+"\n"
+"This edition has Strong's numbers on its words: tap a word to see the Hebrew or Greek behind it."
+msgstr ""
+"\n"
+"\n"
+"تحتوي هذه الطبعة على أرقام سترونغ على كلماتها: انقر على كلمة لرؤية العبرية أو اليونانية وراءها."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Download"
+msgstr "تنزيل"
+
+msgid "The list of translations"
+msgstr "قائمة الترجمات"
+
+msgid "the list could not be read"
+msgstr "لم يكن من الممكن قراءة القائمة"
+
+msgid "%s public-domain translations"
+msgstr "%s ترجمات في المجال العام"
+
+msgid "Cross references"
+msgstr "الإحالات المرجعية"
+
+msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
+msgstr "مثبّت  ·  openbible"
+
+msgid "About 340,000 links between verses, ranked by votes. 2 MB."
+msgstr "حوالي 000 340 وصلة بين الآيات، مرتبة حسب الأصوات. 2 ميغابايت."
+
+msgid "Installed"
+msgstr "مثبّت"
+
+msgid "Cross references (openbible.info)"
+msgstr "المراجع المتقاطعة (openbible"
+
+msgid "%s cross references"
+msgstr "%s إحالات مرجعية"
+
+msgid "Strong's dictionaries"
+msgstr "قواميس سترونج"
+
+msgid "Installed  ·  Open Scriptures, CC BY-SA (Strong, 1890/1894)"
+msgstr ""
+
+msgid "Every Hebrew and Greek word of the Bible explained. 3 MB."
+msgstr "شرح كل كلمة عبرية وإغريقية في الكتاب المقدس. 3 ميغابايت."
+
+msgid "Strong's Greek dictionary"
+msgstr "قاموس سترونغ اليوناني"
+
+msgid "Strong's Hebrew dictionary"
+msgstr "قاموس سترونغ العبري"
+
+msgid "%s entries"
+msgstr "%s مدخلات"
+
+msgid "King James Version with Strong's numbers"
+msgstr "نسخة الملك جيمس مع أرقام سترونغ"
+
+msgid "Tap any word to see its Hebrew or Greek; find every use of a word."
+msgstr "انقر على أي كلمة لرؤية معناها بالعبرية أو اليونانية؛ ابحث عن كل استخدام للكلمة."
+
+msgid "Study tools"
+msgstr "أدوات الدراسة"
+
+msgid "More scriptures"
+msgstr "المزيد من الكتب المقدسة"
+
+msgid "Books outside most Bibles, in old public-domain English translations"
+msgstr "كتب خارج معظم الإنجيل، في ترجمات إنجليزية قديمة في المجال العام"
+
+msgid "Where they go"
+msgstr "أين يذهبون"
+
+msgid "Text from %s."
+msgstr "نص من %s."
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Among the main books"
+msgstr "من بين الكتب الرئيسية"
+
+msgid "Part of the Bible: turning pages and searching include them"
+msgstr "جزء من الإنجيل: طي الصفحات والبحث يشملهما، وكذلك القيام ببعض الأعمال الأخرى"
+
+msgid "In a section of their own"
+msgstr ""
+
+msgid "Apart from the Bible, one tap away in Books"
+msgstr "وباستثناء الإنجيل، فإنه بإمكانك الاطلاع على الكتب بسهولة"
+
+msgid "Hidden"
+msgstr "مخفي"
+
+msgid "Not shown and not searched"
+msgstr "لم يظهر ولم يفحص"
+
+msgid "Main books"
+msgstr "الدفاتر الرئيسية"
+
+msgid "Own section"
+msgstr "قسم خاص به"
+
+msgid "Book by book"
+msgstr "كتاباً بعد كتاب"
+
+msgid "Not downloaded"
+msgstr "لم يتم تنزيله"
+
+msgid "Choose for each book…"
+msgstr "اختار لكل كتاب…"
+
+msgid "Main books and other scriptures"
+msgstr "الكتب الرئيسية وغيرها من النصوص المقدسة"
+
+msgid "You decide what counts as the Bible"
+msgstr "أنت تقرر ما يعد الكتاب المقدس، وأنت تقرر ما لا يعد كتابا"
+
+msgid "  ·  reading"
+msgstr "  ·  القراءة"
+
+msgid "Remove %s"
+msgstr "أزل %s"
+
+msgid "Remove %s?"
+msgstr "هل تريد حذف %s؟"
+
+msgid "Your highlights and notes stay."
+msgstr "تبقى النقاط البارزة والملاحظات."
+
+msgid "Get a Bible…"
+msgstr "احصل على إنجيل…"
+
+msgid "Over 100 public-domain translations, many languages"
+msgstr "أكثر من 100 ترجمة في المجال العام، بلغات كثيرة"
+
+msgid "More scriptures…"
+msgstr "المزيد من الكتب المقدسة…"
+
+msgid "Apocrypha, Enoch, Jubilees, early Christian writings, Book of Mormon…"
+msgstr "الكتاب المقدس، وإنوخ، ويوبيلات، والكتابات المسيحية المبكرة، وكتاب مورمون…"
+
+msgid "%d installed"
+msgstr "تم تركيب %d"
+
+msgid "Main books and other scriptures…"
+msgstr "الكتب الرئيسية وغيرها من النصوص المقدسة…"
+
+msgid "Which books count as the Bible, which have a section of their own"
+msgstr "أي الكتب تعتبر جزءاً من الإنجيل، وأي منها يحتوي على قسم خاص به"
+
+msgid "Study tools…"
+msgstr "أدوات الدراسة…"
+
+msgid "Strong's dictionaries, cross references"
+msgstr "قواميس سترونج، المراجع المتقاطعة"
+
+msgid "Library"
+msgstr "المكتبة"
+
+msgid "Tap to read it; hold to remove"
+msgstr "لمسها لقراءتها؛ وإبقائها لإزالتها"
+
+msgid "Finished: all %s days"
+msgstr "أنجزت: جميع %s أيام"
+
+msgid "Day %d of %d  ·  %d%%%s"
+msgstr "اليوم %d من %d  ·  %d%%%s"
+
+msgid "  ·  %s days behind"
+msgstr "  ·  تأخر %s أيام"
+
+msgid "  ·  ahead"
+msgstr "  ·  إلى الأمام"
+
+msgid "  ·  on track"
+msgstr "  ·  على المسار الصحيح"
+
+msgid "Day %s%s"
+msgstr ""
+
+msgid "  (today)"
+msgstr "  (اليوم)"
+
+msgid "Tap a day to read it; hold to mark it"
+msgstr "لمس يوم لقراءته؛ أو إبقائه لوضع علامة عليه"
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "Stop this plan?"
+msgstr "أوقفوا هذه الخطة؟"
+
+msgid "Its progress is forgotten."
+msgstr "وتقدمها قد نُسي."
+
+msgid "Reading plans"
+msgstr "خطط القراءة"
+
+msgid ""
+"%s\n"
+"\n"
+"%s days. Today's reading appears on the first screen."
+msgstr ""
+"%s\n"
+"\n"
+"%s أيام. تظهر قراءة اليوم على الشاشة الأولى."
+
+msgid "Start today"
+msgstr "ابدأ اليوم"
+
+msgid "Highlights"
+msgstr "التظليلات"
+
+msgid "Bookmarks"
+msgstr "الإشارات المرجعية"
+
+msgid "Notes"
+msgstr "الملاحظات"
+
+msgid "Hold a verse while reading to add one."
+msgstr "ضع أي آية بينما تقرأ لإضافة آية أخرى."
+
+msgid "Sort"
+msgstr "الترتيب"
+
+msgid "Newest first"
+msgstr "أحدث أولاً"
+
+msgid "In Bible order"
+msgstr "حسب الترتيب الوارد في الكتاب المقدس"
+
+msgid "Export"
+msgstr "التصدير"
+
+msgid "Bible notes (GlyphexOS)"
+msgstr "ملاحظات الإنجيل (GlyphexOS)"
+
+msgid "Saved in Documents/Bible notes.txt"
+msgstr "محفوظ في Documents/Bible notes"
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Size, spacing, font, layout, italics, parallel"
+msgstr "الحجم، المسافات، الخط، التخطيط، المائل، المتوازي"
+
+msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
+msgstr "الأخبار الكاذبة، إينوخ، كتاب مورمون"
+
+msgid "Cross references to show"
+msgstr "الإحالات المرجعية للعرض"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "≥ %s votes"
+msgstr "≥ %s أصوات"
+
+msgid "All of them"
+msgstr "كلهم"
+
+msgid "With a vote or more"
+msgstr "بصوت واحد أو أكثر"
+
+msgid "With 5 votes or more"
+msgstr "بخمسة أصوات أو أكثر"
+
+msgid "Only the strongest (20+)"
+msgstr "أقوى اللاعبين فقط (20+)"
+
+msgid "Clear the reading history"
+msgstr "مسح تاريخ القراءة"
+
+msgid "Cleared"
+msgstr "تم تطهير المنطقة"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Sources and licences"
+msgstr "المصادر والتراخيص"
+
+msgid ""
+"Bible texts: public domain, from eBible.org.\n"
+"\n"
+"More scriptures: old public-domain translations collected by the Scrollmapper project and the bcbooks scriptures-json project.\n"
+"\n"
+"Strong's dictionaries: Open Scriptures (CC BY-SA), from James Strong's 1890/1894 dictionaries.\n"
+"\n"
+"Cross references: openbible.info (CC BY), drawing mostly on the Treasury of Scripture Knowledge.\n"
+"\n"
+"The British Crown holds rights in the King James Version in the United Kingdom."
+msgstr ""
+"نصوص الإنجيل: المجال العام، من eBible.org.\n"
+"\n"
+"المزيد من الكتب المقدسة: ترجمات قديمة في المجال العام جمعها مشروع Scrollmapper ومشروع bcbooks scriptures-json.\n"
+"\n"
+"قواميس سترونغ: الكتاب المقدس المفتوح (CC BY-SA)، من قاموس جيمس سترونغ لعام 1890/1894.\n"
+"\n"
+"المراجع المتقاطعة: openbible.info (CC BY)، مستمدة في معظمها من خزانة معارف الكتاب المقدس.\n"
+"\n"
+"وللتاج البريطاني حقوق في نسخة الملك جيمس في المملكة المتحدة، أما نسخة الملك جيمس فهي ملكية التاج البريطاني."
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Welcome. Download a Bible to begin: over 100 public-domain translations in many languages, among them the King James Version (also with Strong's numbers), the World English Bible, the American Standard Version, Luther 1912, the Chinese Union Version and the Reina-Valera."
+msgstr "مرحبا بكم. تحميل إنجيل للبدء: أكثر من 100 ترجمة في المجال العام بالعديد من اللغات، ومن بينها نسخة الملك جيمس (مع أرقام سترونغ أيضا)، والإنجيل العالمي بالإنجليزية، والنسخة القياسية الأمريكية، ولوثر 1912، ونسخة الاتحاد الصيني، ورينيه فاليرا."
+
+msgid "CONTINUE READING"
+msgstr "واصل القراءة"
+
+msgid "VERSE OF THE DAY"
+msgstr "آية اليوم"
+
+msgid "%s  ·  DAY %s OF %s"
+msgstr "%s  ·  اليوم %s من %s"
+
+msgid "%s day%s to catch up"
+msgstr "%s يوم%s لللحاق بالركب"
+
+msgid "Books"
+msgstr "الكتب"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Plans"
+msgstr "الخطط"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Nothing read yet."
+msgstr "لم أقرأ شيئا بعد."
+
+msgid "Noto Serif"
+msgstr "خط نوتو سيريف"
+
+msgid "Noto Sans"
+msgstr "نوتو سانس"
+
+msgid "Download a Bible first"
+msgstr "قم بتنزيل إنجيل أولا"
+
+msgid "%s is not in the texts you have: see Library"
+msgstr "%s ليس في النصوص التي لديك: انظر المكتبة"
+
+msgid "Day %d  ·  %s"
+msgstr "اليوم %d  ·  %s"
+
+msgid "Last page in chapter"
+msgstr "الصفحة الأخيرة من الفصل"
+
+msgid "1 page left in chapter"
+msgstr "تبقى صفحة واحدة في الفصل"
+
+msgid "%s pages left in chapter"
+msgstr "%s صفحات متبقية في الفصل"
+
+msgid "Reading %d of %d today"
+msgstr "تقوم بقراءة %d من %d اليوم"
+
+msgid "%s %s is not in this translation. Tap the middle of the page and choose another one."
+msgstr "%s %s ليست في هذه الترجمة. لمس وسط الصفحة واختار صفحة أخرى."
+
+msgid "Day %s done"
+msgstr "تم إنجاز اليوم %s"
+
+msgid "The last chapter"
+msgstr "الفصل الأخير"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Marked"
+msgstr "علامة"
+
+msgid "Mark"
+msgstr "مارك"
+
+msgid "Bookmark removed"
+msgstr "تم إزالة العلامة المرجعية"
+
+msgid "Chapter bookmarked"
+msgstr "تم وضع علامة على الفصل"
+
+msgid "More"
+msgstr "المزيد"
+
+msgid "Page %d of %d"
+msgstr "صفحة %d من %d"
+
+msgid "Day %d  ·  reading %d of %d"
+msgstr "اليوم %d  ·  %d من %d"
+
+msgid "%s  ·  chapter %s of %s"
+msgstr "%s  ·  الفصل %s من %s"
+
+msgid "‹ Previous chapter"
+msgstr "الفصل السابق"
+
+msgid "Next chapter ›"
+msgstr "الفصل التالي ›"
+
+msgid "This is the first chapter"
+msgstr "هذا هو الفصل الأول"
+
+msgid "This is the last chapter"
+msgstr "هذا هو الفصل الأخير"
+
+msgid "Light"
+msgstr "فاتح"
+
+msgid "Dark"
+msgstr "داكن"
+
+msgid "Underline"
+msgstr "وضع خط تحت العنوان"
+
+msgid "Dashed"
+msgstr "انهارت"
+
+msgid "Highlight: change or remove"
+msgstr "إبراز: تغيير أو حذف"
+
+msgid "Highlight"
+msgstr "نقطة بارزة"
+
+msgid "Remove the highlight"
+msgstr "أزل اللون المسلط"
+
+msgid "Highlight %s"
+msgstr "ضع الضوء على %s"
+
+msgid "Remove bookmark"
+msgstr "أزل علامة التبويب"
+
+msgid "Bookmark"
+msgstr "إشارة مرجعية"
+
+msgid "Bookmarked"
+msgstr "وضعت علامة في الكتب المفضلة"
+
+msgid "Edit note"
+msgstr "ملاحظة تحريرية"
+
+msgid "Add a note"
+msgstr "أضف ملاحظة"
+
+msgid "Note on %s"
+msgstr "ملاحظة على %s"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Compare translations"
+msgstr "مقارنة الترجمات"
+
+msgid "Strong's: %s"
+msgstr "سترونغ: %s"
+
+msgid "Words of this chapter"
+msgstr "كلمات هذا الفصل"
+
+msgid "No Bible downloaded yet"
+msgstr "لم يتم تنزيل أي إنجيل بعد"
+
+msgid "Translation"
+msgstr "الترجمة"
+
+msgid "Text size"
+msgstr "حجم النص"
+
+msgid "  (normal)"
+msgstr "  (عادي)"
+
+msgid "Line spacing"
+msgstr "تباعد الأسطر"
+
+msgid "Margins"
+msgstr "الهوامش"
+
+msgid "Serif font"
+msgstr "خط سيريف"
+
+msgid "Layout"
+msgstr "التخطيط"
+
+msgid "A verse per line"
+msgstr "آية في كل سطر"
+
+msgid "Paragraphs"
+msgstr "الفقرات"
+
+msgid "Verse numbers"
+msgstr "أرقام الآيات"
+
+msgid "Added words in italics"
+msgstr "أضيفت الكلمات بالخط المائل"
+
+msgid "Words the translators added (KJV and others)"
+msgstr "الكلمات التي أضافها المترجمون (كتاب الملك جلعاد وغيرها)"
+
+msgid "Words of Jesus in bold"
+msgstr "كلمات يسوع مكتوبة بالخط الداكن"
+
+msgid "Where the translation marks them"
+msgstr "حيث تضع الترجمة علاماتها"
+
+msgid "Strong's numbers: tap a word"
+msgstr "أرقام سترونج: انقر على كلمة"
+
+msgid "In translations that have them (KJV+)"
+msgstr "في الترجمات التي تحتوي عليها (KJV+)"
+
+msgid "Show which words have Strong's"
+msgstr "أظهر أي الكلمات لديها سترونغ"
+
+msgid "A thin line under them"
+msgstr "وهناك خط رفيع تحتهما"
+
+msgid "Parallel translation"
+msgstr "الترجمة الموازية"
+
+msgid "  ·  on"
+msgstr "  ·  أنا"
+
+msgid "  ·  off"
+msgstr "  ·  الرقيب"
+
+msgid "None"
+msgstr "بلا"
+
+msgid "Side by side with"
+msgstr "جنبا إلى جنب مع"
+
+msgid "Go to a reference…"
+msgstr "اذهب إلى مرجع…"
+
+msgid "Go to"
+msgstr "الانتقال إلى"
+
+msgid "John 3:16, Ps 23, 1 Cor 13…"
+msgstr "يوحنا 3:16، مزمور 23، كورنثوس الأولى 13…"
+
+msgid "Go"
+msgstr "انتقال"
+
+msgid "Not a reference I know"
+msgstr "لا أعرف أي مرجع"
+
+msgid "Parallel: off"
+msgstr "موازية: غير متصلة"
+
+msgid "Parallel: on"
+msgstr "موازية: على"
+
+msgid "Choose a parallel translation in Text"
+msgstr "اختار ترجمة موازية في النص"
+
+msgid "Bookmark this chapter"
+msgstr "ضع علامة على هذا الفصل"
+
+msgid "Cross references of this chapter"
+msgstr "المراجع المرجعية لهذا الفصل"
+
+msgid "Search this book"
+msgstr "ابحث في هذا الكتاب"
+
+msgid "No books here."
+msgstr "لا توجد كتب هنا."
+
+msgid "Go to…"
+msgstr "اذهب إلى…"
+
+msgid "The main books"
+msgstr "الدفاتر الرئيسية"
+
+msgid "Every book you have"
+msgstr "كل كتاب لديك"
+
+msgid "Gospels"
+msgstr "إنجيلات"
+
+msgid "Paul's letters"
+msgstr "رسائل بولس الرسائل التي كتبها بولس"
+
+msgid "The Law (Genesis–Deuteronomy)"
+msgstr "القانون (التكوين - الخروج)"
+
+msgid "Wisdom & poetry"
+msgstr "الحكمة والشعر، حكمة وشعر"
+
+msgid "The prophets"
+msgstr "الأنبياء"
+
+msgid "%d verse%s in %s"
+msgstr "%d آية%s في %s"
+
+msgid "%s: %s  ·  tap again for all"
+msgstr "%s: %s  ·  لمس مرة أخرى للجميع"
+
+msgid "Where the hits are, book by book (tap a bar)"
+msgstr "حيثما كانت النتائج، كتابا بكتاب (اسحب شريطا)"
+
+msgid "Showing the first %s of %s"
+msgstr "يظهر أول %s من %s"
+
+msgid "Words, a phrase, or a Strong's number (G26)"
+msgstr "كلمات، أو جملة، أو رقم سترونغ (G26)"
+
+msgid "Find"
+msgstr "بحث"
+
+msgid "All the words"
+msgstr "كل الكلمات"
+
+msgid "The phrase"
+msgstr "العبارة"
+
+msgid "Any word"
+msgstr "أي كلمة"
+
+msgid "Match"
+msgstr "عود قذيفة"
+
+msgid "Whole words"
+msgstr "كلمات كاملة"
+
+msgid "Parts of words"
+msgstr "أجزاء الكلمات"
+
+msgid "This book"
+msgstr "هذا الكتاب"
+
+msgid "Other…"
+msgstr "أشياء أخرى…"
+
+msgid "In"
+msgstr "في"
+
+msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
+msgstr "حاول: \"يحب بعضنا البعض\"، \"الإيمان الأمل المحبة\"، \"G26\" (agapē)، \"H7225\""
+
+msgid "Words or a phrase"
+msgstr "كلمات أو جملة"
+
+msgid "Search in"
+msgstr "البحث في"
+
+msgid "Nothing found"
+msgstr "لا توجد نتائج"
+
+msgid "In every translation you have"
+msgstr "في كل ترجمة لديكم"
+
+msgid "Cross references are not downloaded yet: Library > Study tools > Cross references (about 2 MB)."
+msgstr "لم يتم تنزيل المراجع المتقاطعة بعد: المكتبة > أدوات الدراسة > المراجع المتقاطعة (حوالي 2 ميغابايت)."
+
+msgid "Later"
+msgstr "لاحقًا"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "%s  ·  %s found"
+msgstr "%s  ·  عُثر على %s"
+
+msgid "No cross references for this verse%s"
+msgstr "لا توجد إحالات مرجعية لهذه الآية %s"
+
+msgid " (with enough votes; see Settings)."
+msgstr " (بأصوات كافية؛ انظر الإعدادات)."
+
+msgid "%s votes"
+msgstr "%s أصوات"
+
+msgid "%s %s (the best of each verse)"
+msgstr "%s %s (أفضل ما في كل آية)"
+
+msgid "Strong's dictionary"
+msgstr "قاموس سترونج"
+
+msgid "The Strong's dictionaries are not downloaded yet: Library > Study tools > Strong's (about 3 MB)."
+msgstr "لم يتم تنزيل معاجم سترونغ بعد: المكتبة > أدوات الدراسة > سترونغ (حوالي 3 ميغابايت)."
+
+msgid "No entry for %s"
+msgstr "لا يوجد مدخل لـ %s"
+
+msgid "Hebrew"
+msgstr "العبرية"
+
+msgid "Greek"
+msgstr "اليونانية"
+
+msgid "Liberation Serif"
+msgstr "الحرية شريف"
+
+msgid "Meaning"
+msgstr "المعنى"
+
+msgid "In the King James Version"
+msgstr "في نسخة الملك جيمس"
+
+msgid "Origin"
+msgstr "المنشأ"
+
+msgid "Every verse with %s"
+msgstr "كل آية مع %s"
+
+msgid "Download “King James Version” (with Strong's numbers) in the Library"
+msgstr "تنزيل \"نسخة الملك جيمس\" (مع أرقام سترونغ) في المكتبة"
+
+msgid "Not found"
+msgstr "غير موجود"
+
+msgid "Words of %s %s"
+msgstr "كلمات %s %s"
+
+msgid "Most used (tap: every verse in the Bible)"
+msgstr "أكثر الأسماء استخداماً (نقر: كل آية في الكتاب المقدس)"

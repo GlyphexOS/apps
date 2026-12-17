@@ -1,0 +1,108 @@
+# clipboard: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "该条目已不复存在"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "复制:使用粘贴按钮将其粘贴"
+
+msgid "Unpin"
+msgstr "解除固定"
+
+msgid "Pin"
+msgstr "针"
+
+msgid "Pinned: it stays in the history"
+msgstr "固定:它会保留在历史记录中"
+
+msgid "Unpinned"
+msgstr "解绑"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Delete this entry?"
+msgstr "删除此条目？"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Copied text"
+msgstr "复制的文本"
+
+msgid "%s · %s characters"
+msgstr "%s · %s 个字符"
+
+msgid "History"
+msgstr "历史记录"
+
+msgid "Keep a history: on"
+msgstr "保留历史记录:开启"
+
+msgid "Keep a history: off"
+msgstr "保留历史记录:关闭"
+
+msgid "Older entries stay to paste again"
+msgstr "旧条目留下来再粘贴"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "只有最后一个副本,重新启动时忘记了"
+
+msgid "Entries to keep: %s"
+msgstr "要保留的条目: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "点击可进行更改(另外还保留了已固定的内容 )"
+
+msgid "%s entries"
+msgstr "%s 条目"
+
+msgid "Entries to keep"
+msgstr "要保留的条目"
+
+msgid "(only spaces)"
+msgstr "(仅限空格 )"
+
+msgid "Paste inserts this · "
+msgstr "粘贴插入此 · "
+
+msgid "Copy again"
+msgstr "再复制一次"
+
+msgid "Clipboard"
+msgstr "剪贴板"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"还没有复制任何内容。\n"
+"\n"
+"复制应用程序中的文本(按住文本字段,或选择书籍中的一段内容并点击复制按钮 ) , 或在安装了KDE Connect应用程序的计算机上复制。 您复制的所有内容都会出现在这里。"
+
+msgid "New"
+msgstr "新建"
+
+msgid "New clipboard text"
+msgstr "新的剪贴板文本"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear the history?"
+msgstr "清除历史记录？"
+
+msgid "Pinned entries stay."
+msgstr "固定的条目保留。"

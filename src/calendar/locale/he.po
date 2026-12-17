@@ -1,0 +1,328 @@
+# calendar: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(ללא כותרת)"
+
+msgid "All day"
+msgstr "כל היום"
+
+msgid "the server answered %d"
+msgstr "השרת ענה %d"
+
+msgid "not a calendar"
+msgstr "לא לוח שנה"
+
+msgid "Does not repeat"
+msgstr "לא חוזר"
+
+msgid "Every day"
+msgstr "כל יום"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "בכל יום שבוע (שני עד שישי) כל יום שבוע"
+
+msgid "Every week"
+msgstr "כל שבוע"
+
+msgid "Every two weeks"
+msgstr "כל שבועיים"
+
+msgid "Every month, on this date"
+msgstr "כל חודש, בתאריך הזה, בכל חודש, בתאריך הזה"
+
+msgid "Every month, on this weekday"
+msgstr "כל חודש, ביום ראשון הזה של השבוע, בכל יום חמישי"
+
+msgid "Every year"
+msgstr "כל שנה"
+
+msgid "until %s"
+msgstr "עד %s"
+
+msgid "Repeats"
+msgstr "חוזר"
+
+msgid "None"
+msgstr "ללא"
+
+msgid "When it starts"
+msgstr "כשזה מתחיל"
+
+msgid "5 minutes before"
+msgstr "5 דקות לפני"
+
+msgid "10 minutes before"
+msgstr "10 דקות לפני"
+
+msgid "30 minutes before"
+msgstr "30 דקות לפני"
+
+msgid "1 hour before"
+msgstr "שעה לפני"
+
+msgid "2 hours before"
+msgstr "שעתיים לפני"
+
+msgid "1 day before"
+msgstr "יום אחד לפני"
+
+msgid "2 days before"
+msgstr "יומיים לפני כן"
+
+msgid "%d minutes before"
+msgstr "%d דקות לפני"
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Hour"
+msgstr "שעה"
+
+msgid "Minutes"
+msgstr "דקות"
+
+msgid "What is it?"
+msgstr "מה זה?"
+
+msgid "Title"
+msgstr "כותרת"
+
+msgid "Starts"
+msgstr "מתחיל"
+
+msgid "At"
+msgstr "אט"
+
+msgid "Ends"
+msgstr "סוף"
+
+msgid "Until and including"
+msgstr "עד ולרבות"
+
+msgid "Repeat"
+msgstr "חוזר"
+
+msgid "Repeat until"
+msgstr "חזור על התהליך עד"
+
+msgid "for ever"
+msgstr "לנצח"
+
+msgid "For ever"
+msgstr "לנצח"
+
+msgid "Choose a day…"
+msgstr "בחר יום…"
+
+msgid "Reminder"
+msgstr "תזכורת"
+
+msgid "Place"
+msgstr "מקום"
+
+msgid "Note"
+msgstr "הערה"
+
+msgid "New event"
+msgstr "אירוע חדש"
+
+msgid "Change the event"
+msgstr "שינוי האירוע"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "Reminder: %s"
+msgstr "תזכורת: %s"
+
+msgid "From the calendar “%s”"
+msgstr "מלוח השנה “%s”"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Only this day"
+msgstr "רק היום הזה"
+
+msgid "This and all later ones"
+msgstr "זה וכל אלה שאחריו"
+
+msgid "The whole series"
+msgstr "כל הסדרה"
+
+msgid "Delete “%s”?"
+msgstr "האם למחוק את “%s”?"
+
+msgid "Change"
+msgstr "שינוי"
+
+msgid "Copy to mine"
+msgstr "הודעה לשלי"
+
+msgid "Copied to your own events"
+msgstr "מוקלט לאירועים שלך"
+
+msgid "Event"
+msgstr "אירוע"
+
+msgid "read %s"
+msgstr "קראת %s"
+
+msgid "finished %s"
+msgstr "סיימתי %s"
+
+msgid "Nothing planned"
+msgstr "אין תוכניות"
+
+msgid "and %d more"
+msgstr "ו %d עוד"
+
+msgid "What comes next"
+msgstr "מה יקרה בהמשך"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "אין שום דבר מתכנן לשנה הבאה, לא תהיה שום הוצאה לפועל. לחץ על + כדי להוסיף משהו."
+
+msgid "today"
+msgstr "היום"
+
+msgid "tomorrow"
+msgstr "מחר"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "ביום %s"
+msgstr[1] "בעוד %s ימים"
+
+msgid "Address of the calendar"
+msgstr "כתובת הלוח השנה"
+
+msgid "Add"
+msgstr "הוספה"
+
+msgid "Loading the calendar…"
+msgstr "הורדת הלוח השנה…"
+
+msgid "Not added"
+msgstr "לא הוסף"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"השתמשו בכתובת שמסתיימת ב-.ics: בלוח השנה של Google זו \"הכתובת הסודיה בפורמט iCal\" בהגדרות הלוח השנה; ב-Nextcloud זה \"העתק קישור מנוי\"."
+
+msgid "%s added"
+msgstr "הוסף %s"
+
+msgid "Jewish holidays"
+msgstr "חגים יהודיים"
+
+msgid "Muslim holidays"
+msgstr "חגים מוסלמים"
+
+msgid "Christian holidays"
+msgstr "חגים נוצריים"
+
+msgid "Hindu holidays"
+msgstr "חגים הינדים"
+
+msgid "Holidays"
+msgstr "חופשות"
+
+msgid "Not loaded: %s"
+msgstr "לא עמוס: %s"
+
+msgid "Loaded %s"
+msgstr "הוטען %s"
+
+msgid "Rename…"
+msgstr "שינוי שם…"
+
+msgid "Name"
+msgstr "שם"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Add a calendar by its address…"
+msgstr "הוסף לוח שנה לפי כתובת…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "גוגל, נקסטקלאוד, איי-קלאוד, כל כתובת .ics. רק כאן, לא שונה."
+
+msgid "Add holidays…"
+msgstr "הוספת חופשות…"
+
+msgid "Of a country or a religion"
+msgstr "של מדינה או של דת"
+
+msgid "Load the calendars again"
+msgstr "תטעין מחדש את הלוחות הזמנים"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "מתבצעת מעצמה כאשר אתה פתוח את האפליקציה ועבר יום"
+
+msgid "Loading…"
+msgstr "טוען…"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "Show how much I read"
+msgstr "תראה כמה אני קורא"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "כרטיס קטן בחודש, והספרים הסתיימו ביום אחד"
+
+msgid "Import an .ics file…"
+msgstr "ייבוא קובץ"
+
+msgid "Choose a calendar file"
+msgstr "בחר קובץ לוח שנה"
+
+msgid "Export my events"
+msgstr "ייצוא האירועים שלי"
+
+msgid "As Documents/Calendar.ics"
+msgstr "כמסמכים/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "נשמר כ-Documents/Calendar"
+
+msgid "Calendars"
+msgstr "לוחות שנה"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "לוחץ כדי להראות או להסתיר, החזיק כדי לשנות את השם או להסיר"
+
+msgid "Week"
+msgstr "שבוע"
+
+msgid "List"
+msgstr "רשימה"
+
+msgid "Month"
+msgstr "חודש"
+
+msgid "Calendar"
+msgstr "לוח שנה"
+
+msgid "Today"
+msgstr "היום"
+
+msgid "No events in that file."
+msgstr "אין אירועים בקובץ הזה."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "להוסיף אירוע אחד?"
+msgstr[1] "להוסיף %d אירועים?"

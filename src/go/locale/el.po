@@ -1,0 +1,171 @@
+# go: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Αρχάριος"
+
+msgid "Easy"
+msgstr "Εύκολο"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Hard"
+msgstr "Δύσκολο"
+
+msgid "Expert"
+msgstr "Ειδικός"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Σκέφτεται μέχρι και δώδεκα δευτερόλεπτα ανά κίνηση"
+
+msgid "A draw"
+msgstr "Ισοπαλία"
+
+msgid "Black wins"
+msgstr "Τα μαύρα κερδίζουν"
+
+msgid "White wins"
+msgstr "Τα λευκά κερδίζουν"
+
+msgid "You win"
+msgstr "Κερδίσατε"
+
+msgid "The computer wins"
+msgstr "Ο υπολογιστής κερδίζει"
+
+msgid "By %d points."
+msgstr ""
+
+msgid "By %s points."
+msgstr ""
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Βαθμολόγηση περιοχής: ζωντανές πέτρες και τα μέρη που τις περιβάλλουν. Τα μικρά τετράγωνα στο ταμπλό δείχνουν ποιος παίρνει τι."
+
+msgid "The computer passes"
+msgstr "Ο υπολογιστής περνάει"
+
+msgid "The computer gives up."
+msgstr "Ο υπολογιστής τα παρατάει."
+
+msgid "Go"
+msgstr "Μετάβαση"
+
+msgid "New game"
+msgstr "Νέο παιχνίδι"
+
+msgid "Thinking…"
+msgstr "Σκέφτεται…"
+
+msgid "The game is over"
+msgstr "Το παιχνίδι τελείωσε"
+
+msgid "Tap again to play there"
+msgstr "Πατήστε ξανά για να παίξετε εκεί"
+
+msgid "Black to play"
+msgstr "Μαύρο για να παίξει"
+
+msgid "White to play"
+msgstr "Τα λευκά παίζουν"
+
+msgid "Your turn"
+msgstr "Η σειρά σας"
+
+msgid "took %d"
+msgstr ""
+
+msgid "komi %s"
+msgstr "ήρθε το %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Κ: παίξε κάπου αλλού πρώτα"
+
+msgid "That stone would have no liberties"
+msgstr "Αυτή η πέτρα δεν θα είχε καμία ελευθερία"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "%d stones for Black"
+msgstr ""
+
+msgid "Board"
+msgstr "Πίνακας"
+
+msgid "A quarter of an hour"
+msgstr "Ένα τέταρτο της ώρας"
+
+msgid "Play against"
+msgstr "Παίξτε εναντίον"
+
+msgid "The computer"
+msgstr "Ο υπολογιστής"
+
+msgid "A friend, on this reader"
+msgstr "Ένας φίλος, σε αυτό το αναγνώστη"
+
+msgid "Strength"
+msgstr "Δύναμη"
+
+msgid "You are"
+msgstr "Εσύ είσαι"
+
+msgid "Black (begins)"
+msgstr "Μαύρο (αρχίζει)"
+
+msgid "White"
+msgstr "Λευκό"
+
+msgid "Handicap"
+msgstr "Χάντικαπ"
+
+msgid "Komi"
+msgstr "Κόμι"
+
+msgid "Points White gets for playing second"
+msgstr "Πόντοι που παίρνουν τα λευκά για το δεύτερο παιχνίδι"
+
+msgid "Pass"
+msgstr "Πέρασε"
+
+msgid "Pass?"
+msgstr "- Πέρασες;"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Όταν και οι δύο περάσουν το ένα μετά το άλλο, το παιχνίδι τελειώνει και μετράται."
+
+msgid "Undo"
+msgstr "Αναίρεση"
+
+msgid "Hint"
+msgstr "Υπόδειξη"
+
+msgid "Nothing left to gain: pass."
+msgstr "Δεν έχει απομείνει τίποτα να κερδίσει: πέρασε."
+
+msgid "Count"
+msgstr "Κόμη"
+
+msgid "Even"
+msgstr "Ακόμα"
+
+msgid "Black leads by %s"
+msgstr "Τα μαύρα προηγούνται κατά %s"
+
+msgid "White leads by %s"
+msgstr "Τα λευκά προηγούνται κατά %s"
+
+msgid "Rules"
+msgstr "Κανόνες"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Οι παίκτες με τη σειρά τους τοποθετούν μια πέτρα σε ένα σημείο. Οι συνδεδεμένες πέτρες χωρίς ένα κενό σημείο δίπλα τους αφαιρούνται. Μια θέση δεν μπορεί να επαναληφθεί αμέσως (Κο). Μετά από δύο πασάδες, όποιος έχει περισσότερο σκαλί κερδίζει, με τα λευκά να έχουν το κόμι στην κορυφή."
+
+msgid "OK"
+msgstr "Εντάξει"

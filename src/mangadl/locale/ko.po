@@ -1,0 +1,592 @@
+# mangadl: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "Not loaded: %s"
+msgstr "로드되지 않음: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi가 꺼져 있습니다."
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d 다운로드 추가"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "추가되었습니다. Wi-Fi가 켜져 있을 때 시작됩니다."
+
+msgid "in the library"
+msgstr "도서관에서"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d장"
+
+msgid "Choose chapters"
+msgstr "챕터를 선택하세요"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid "From chapter – to chapter"
+msgstr "챕터에서 챕터로"
+
+msgid "For example 1-20"
+msgstr "예를 들어 1-20"
+
+msgid "No such chapters"
+msgstr "그런 장은 없어요"
+
+msgid "Still coming out"
+msgstr "아직도 나오고 있어요"
+
+msgid "Finished"
+msgstr "완독"
+
+msgid "On hiatus"
+msgstr "휴식이 있어요"
+
+msgid "Cancelled"
+msgstr "취소합니다"
+
+msgid "Download…"
+msgstr "다운로드…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "챕터는 출판사의 사이트에만 있습니다."
+
+msgid "No chapters here."
+msgstr "여기에는 챕터가 없습니다."
+
+msgid "The next one (%s)"
+msgstr "다음 번째 (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "다음 %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "아직 여기에 없는 모든 것 (%d)"
+
+msgid "Download %d chapters?"
+msgstr "%d 장 다운로드?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "카드의 일부가 걸릴 수 있습니다. 백그라운드에서 계속 진행되고 있습니다."
+
+msgid "From … to …"
+msgstr ""
+
+msgid "Choose…"
+msgstr "선택…"
+
+msgid "Don't download new chapters by itself"
+msgstr "새로운 장을 자체적으로 다운로드하지 마십시오"
+
+msgid "Download new chapters by itself"
+msgstr "새로운 장을 자체적으로 다운로드합니다"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "새로운 챕터가 나오면 다운로드됩니다."
+
+msgid "Off"
+msgstr "끔"
+
+msgid "Stop following"
+msgstr "쫓는 거 그만해요"
+
+msgid "Followed: you are told about new chapters."
+msgstr ": 당신은 새로운 장에 대해 알려진다."
+
+msgid "Order"
+msgstr "질서"
+
+msgid "Read"
+msgstr "읽기"
+
+msgid "Download again"
+msgstr "다시 다운로드하세요"
+
+msgid "Delete the file"
+msgstr "파일을 삭제하세요"
+
+msgid "Already in the queue"
+msgstr "이미 대기열에 섰어요"
+
+msgid "Following"
+msgstr "뒤따라요"
+
+msgid "Follow"
+msgstr "팔로우"
+
+msgid "Nothing found"
+msgstr "찾은 항목 없음"
+
+msgid "Popular"
+msgstr "인기"
+
+msgid "New chapters"
+msgstr "새로운 장"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Search %s"
+msgstr "%s 검색"
+
+msgid "Languages"
+msgstr "언어"
+
+msgid "Made with"
+msgstr "와 함께 만든"
+
+msgid "found out when first opened"
+msgstr "처음으로 열 때 발견"
+
+msgid "It is found out again the next time."
+msgstr "다음 번에 다시 발견된다."
+
+msgid "Several languages"
+msgstr "여러 언어 지원"
+
+msgid "Languages on MangaDex"
+msgstr "MangaDex에 있는 언어"
+
+msgid "Searching…"
+msgstr "검색 중…"
+
+msgid "Search all sources"
+msgstr "모든 소스를 검색합니다"
+
+msgid "Sources"
+msgstr "소스"
+
+msgid "Tap to switch a source on"
+msgstr "소스를 켜려면 탭합니다"
+
+msgid "Nothing here for this language."
+msgstr "이 언어에 대한 정보가 없습니다."
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "All languages"
+msgstr "모든 언어"
+
+msgid "Loading the list of sources…"
+msgstr "소스 목록을 로드하는 중…"
+
+msgid "Extension repository"
+msgstr "확장 저장소"
+
+msgid "Address of the repository"
+msgstr "저장소의 주소입니다"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Switch this source off"
+msgstr "이 소스를 끄세요"
+
+msgid "Sources of %s…"
+msgstr "%s의 소스…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d개의 소스"
+
+msgid "Remove this repository"
+msgstr "이 저장소를 제거합니다"
+
+msgid "Add an extension repository…"
+msgstr "확장 기능 저장소 추가…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "미혼 또는 그 포크 중 하나에서 사용하는 주소"
+
+msgid "How sources work"
+msgstr "소스가 작동하는 방법"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "누르면 꺼집니다"
+
+msgid "Stopped: %s"
+msgstr "중지됨: %s"
+
+msgid "making the comic"
+msgstr "만화를 만드는 것"
+
+msgid "page %d of %d"
+msgstr "%2$d의 %1$d 페이지"
+
+msgid "waiting"
+msgstr "기다리고 있어요"
+
+msgid "Try again"
+msgstr "다시 시도"
+
+msgid "Do this one next"
+msgstr "다음에 이걸 해봐"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Downloads"
+msgstr "다운로드"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d 파일"
+
+msgid "Nothing is being downloaded."
+msgstr "아무것도 다운로드되지 않습니다."
+
+msgid "Go on"
+msgstr "빨리 가자"
+
+msgid "Pause"
+msgstr "일시 정지"
+
+msgid "Try all failed ones again"
+msgstr "실패한 모든 옵션을 다시 시도해 보세요"
+
+msgid "Empty the queue"
+msgstr "대기열 비우세요"
+
+msgid "Empty the queue?"
+msgstr "대기열을 비우시겠습니까?"
+
+msgid "Empty"
+msgstr "비어있어요"
+
+msgid "Best on this reader"
+msgstr "이 리더에 최고입니다"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "다른 리더와 앱에도 고정된 레이아웃"
+
+msgid "Nothing"
+msgstr "아무것도 아니에요"
+
+msgid "Margins"
+msgstr "여백"
+
+msgid "Margins and page numbers"
+msgstr "여백과 페이지 번호"
+
+msgid "Split"
+msgstr "분리"
+
+msgid "Two pages, the right one first for manga"
+msgstr "두 페이지, 오른쪽 페이지 먼저 만화"
+
+msgid "Turn"
+msgstr "돌아서요"
+
+msgid "One page, the reader held sideways"
+msgstr "한 페이지를 읽는 사람은 옆으로 들고 있었다"
+
+msgid "Turn, then split"
+msgstr "돌아서, 그리고 분리"
+
+msgid "The whole picture first, then its halves"
+msgstr "먼저 전체 그림을, 그 다음 반으로 나누어 보자"
+
+msgid "Leave as they are"
+msgstr "그대로 두세요"
+
+msgid "Enlarge to the screen"
+msgstr "화면으로 확대합니다"
+
+msgid "Keeps the proportions"
+msgstr "비율을 유지하고 있습니다"
+
+msgid "Fill the screen"
+msgstr "화면을 가득 채워라"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "약간, 최대 6 %까지 스트레칭"
+
+msgid "Never enlarge"
+msgstr "절대 확대하지 마세요"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "작은 페이지는 작게 남고, 큰 페이지는 항상 축소된다"
+
+msgid "Leave"
+msgstr "가요"
+
+msgid "Close wide gaps between rows"
+msgstr "행 사이의 넓은 간격을 닫습니다"
+
+msgid "Close them both ways"
+msgstr "양쪽으로 닫아"
+
+msgid "As the source says"
+msgstr "소스가 말하는 것처럼"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "일본 만화의 경우 왼쪽에서 오른쪽으로, 알려지지 않은 경우"
+
+msgid "Right to left"
+msgstr "오른쪽에서 왼쪽으로"
+
+msgid "Left to right"
+msgstr "왼쪽에서 오른쪽으로 읽습니다"
+
+msgid "None"
+msgstr "없음"
+
+msgid "In the page's colour"
+msgstr "페이지의 색으로"
+
+msgid "White"
+msgstr "흰색"
+
+msgid "Black"
+msgstr "검은색"
+
+msgid "File"
+msgstr "파일"
+
+msgid "Crop"
+msgstr "자르기"
+
+msgid "How boldly to crop"
+msgstr "얼마나 대담하게 자르는지"
+
+msgid "Only clean paper"
+msgstr "깨끗한 종이만 사용해요"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Also over dirty scans"
+msgstr "더러운 스캔도 마찬가지입니다"
+
+msgid "Double pages"
+msgstr "이중 페이지"
+
+msgid "Reading direction"
+msgstr "읽기 방향"
+
+msgid "Size"
+msgstr "크기"
+
+msgid "Gaps between panels"
+msgstr "패널 사이의 간격"
+
+msgid "Cut long strips into screens"
+msgstr "긴 스트립을 자르고 스크린으로 만든다"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "웹툰의 경우; 그림이 조용한 곳을 잘라내십시오"
+
+msgid "Gamma"
+msgstr "감마"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "흑백을 더욱 깊게 만들어 보세요"
+
+msgid "Pale scans get real blacks"
+msgstr "창백한 스캔은 진짜 검정색을 얻습니다"
+
+msgid "Smooth screentones"
+msgstr "부드러운 화면 톤"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "점이 있는 지역의 파도 모양에 대항하여; 조금 부드럽다"
+
+msgid "Sharpen"
+msgstr "날카롭게"
+
+msgid "Borders"
+msgstr "경계선"
+
+msgid "To fill the screen around the page"
+msgstr "페이지 주위의 화면을 채우려면"
+
+msgid "PNG with 16 grays"
+msgstr "16그레이스케일의 PNG입니다"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "화면에 정확히 나타나는 것; JPEG보다 더 큰 파일"
+
+msgid "JPEG quality"
+msgstr "JPEG 품질"
+
+msgid "normal"
+msgstr "정상"
+
+msgid "Screen"
+msgstr "화면"
+
+msgid "For comics you want to take to another reader"
+msgstr "만화를 다른 독자에게 전달하고 싶은 경우"
+
+msgid "Back to the usual settings"
+msgstr "일반 설정으로 돌아갑니다"
+
+msgid "How comics are made"
+msgstr "만화가 어떻게 만들어지는가"
+
+msgid "Each chapter"
+msgstr "각 장"
+
+msgid "A whole volume"
+msgstr "책 한 권이요"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "본문이 권의 이름을 지정하는 경우; 다른 장은 그들 스스로"
+
+msgid "Never"
+msgstr "안 함"
+
+msgid "Every 6 hours"
+msgstr "6시간마다"
+
+msgid "Every 12 hours"
+msgstr "12시간마다"
+
+msgid "Once a day"
+msgstr "하루에 한 번"
+
+msgid "Once a week"
+msgstr "일주일에 한 번"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "자르기, 이중 페이지, 크기, 회색조, 파일 형식"
+
+msgid "Sites and extension repositories"
+msgstr "사이트 및 확장 기능 저장소"
+
+msgid "A file is"
+msgstr "파일이죠"
+
+msgid "Go on in the background"
+msgstr "뒤에서 계속해"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "다른 앱을 읽거나 사용하는 동안 다운로드가 계속 실행됩니다"
+
+msgid "Keep the reader awake while downloading"
+msgstr "다운로드하는 동안 리더를 깨어있게 유지하십시오"
+
+msgid "Notifications"
+msgstr "알림"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "다운로드가 완료되고 새로운 장이 있을 때"
+
+msgid "Look for new chapters"
+msgstr "새로운 챕터를 찾아보세요"
+
+msgid "Delete chapters you have finished"
+msgstr "읽기를 마친 장을 삭제합니다"
+
+msgid "Only files this app made"
+msgstr "이 앱에서 만든 파일만 사용할 수 있습니다"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "MangaDex에서 작은 사진을 얻었습니다"
+
+msgid "Faster, and good enough for this screen"
+msgstr "빠르고 이 화면에 충분히 좋아요"
+
+msgid "Show adult sources and manga"
+msgstr "성인 소스와 만화를 보여줍니다"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Manga Downloads"
+msgstr "만화 다운로드"
+
+msgid "Follow a series first."
+msgstr "먼저 시리즈를 따르세요."
+
+msgid "Looking for new chapters…"
+msgstr "새로운 장을 찾고 있습니다…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d개의 새로운 챕터"
+
+msgid "No new chapters"
+msgstr "새로운 챕터 없음"
+
+msgid "Its source is switched off."
+msgstr "에너지원이 꺼져있어요."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "찾아보기 또는 검색을 통해 만화를 찾은 다음, 챕터를 다운로드하거나 팔로우합니다. 팔로우하는 시리즈가 여기에 새 챕터 수와 함께 나타납니다."
+
+msgid "Browse"
+msgstr "찾아보기"
+
+msgid "Downloads (%d)"
+msgstr "다운로드 (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "새 챕터 %s를 찾고 있습니다"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "이 사이트는 실제 브라우저를 확인하고 리더를 허용하지 않습니다"
+
+msgid "the site answered %d"
+msgstr ""
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "자원봉사자 그룹이 번역한 다양한 언어"
+
+msgid "Chapter %s"
+msgstr "장 %s"
+
+msgid "One-shot"
+msgstr "한 번 쏘면 돼"
+
+msgid "this chapter is encrypted by the site"
+msgstr "이 장은 사이트에 의해 암호화됩니다"
+
+msgid "no pages found"
+msgstr "페이지를 찾을 수 없습니다"
+
+msgid "not an extension repository"
+msgstr "확장 기능 저장소가 아닙니다"
+
+msgid "no sources in it"
+msgstr "소스가 없습니다"
+
+msgid "the server answered %d"
+msgstr "서버가 %d 답변을 보냈습니다"
+
+msgid "Manga downloaded"
+msgstr "만화 다운로드"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "라이브러리에 파일이 %d개 있습니다"
+
+msgid "page %d: %s"
+msgstr "페이지 %d: %s"
+
+msgid "its source is gone"
+msgstr "그 원천은 사라졌다"

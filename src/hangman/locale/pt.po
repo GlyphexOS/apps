@@ -1,0 +1,84 @@
+# hangman: pt
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Fácil"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Hard"
+msgstr "Difícil"
+
+msgid "All"
+msgstr "Tudo"
+
+msgid "Your friend's word"
+msgstr "A palavra do seu amigo"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d vitórias · %d derrotas · série de %d (melhor %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s errado %s à esquerda"
+
+msgid "Not in the word: %s"
+msgstr "Não na palavra: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Ainda não adivinhei errado"
+
+msgid "You got it!"
+msgstr "Você entendeu!"
+
+msgid "The word was:"
+msgstr "A palavra foi:"
+
+msgid "Next word"
+msgstr "Próxima palavra"
+
+msgid "Hint"
+msgstr "Dica"
+
+msgid "Options"
+msgstr "Opções"
+
+msgid "No guess left to pay for a hint"
+msgstr "Não há mais como adivinhar, basta pagar por uma dica"
+
+msgid "All categories"
+msgstr "Todas as categorias"
+
+msgid "%s words"
+msgstr "%s palavras"
+
+msgid "Hangman"
+msgstr "Forca"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "Two players"
+msgstr "Dois jogadores"
+
+msgid "Type a word for a friend to guess"
+msgstr "Digite uma palavra para um amigo adivinhar"
+
+msgid "A word for your friend"
+msgstr "Uma palavra para o seu amigo"
+
+msgid "Letters and spaces"
+msgstr "Letras e espaços"
+
+msgid "Play"
+msgstr "Jogue"
+
+msgid "At least two letters"
+msgstr "Pelo menos duas letras"
+
+msgid "Give up"
+msgstr "Desista"

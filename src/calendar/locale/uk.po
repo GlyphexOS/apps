@@ -1,0 +1,330 @@
+# calendar: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(без заголовка)"
+
+msgid "All day"
+msgstr "Увесь день"
+
+msgid "the server answered %d"
+msgstr "сервер відповів %d"
+
+msgid "not a calendar"
+msgstr "не календар"
+
+msgid "Does not repeat"
+msgstr "Не повторюється"
+
+msgid "Every day"
+msgstr "Щодня"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Кожен робочий день (з понеділка по п'ятницю)"
+
+msgid "Every week"
+msgstr "Щотижня"
+
+msgid "Every two weeks"
+msgstr "Кожні дві тижні"
+
+msgid "Every month, on this date"
+msgstr "Кожного місяця, в цю дату"
+
+msgid "Every month, on this weekday"
+msgstr "Кожного місяця, в цей день тижня"
+
+msgid "Every year"
+msgstr "Щороку"
+
+msgid "until %s"
+msgstr "до %s"
+
+msgid "Repeats"
+msgstr "Повторюємо"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "When it starts"
+msgstr "Коли все почнеться"
+
+msgid "5 minutes before"
+msgstr "За 5 хвилин до цього"
+
+msgid "10 minutes before"
+msgstr "За 10 хв"
+
+msgid "30 minutes before"
+msgstr "За 30 хв"
+
+msgid "1 hour before"
+msgstr "За годину до початку"
+
+msgid "2 hours before"
+msgstr "За 2 години до"
+
+msgid "1 day before"
+msgstr "1 день до"
+
+msgid "2 days before"
+msgstr "За 2 дні до цього"
+
+msgid "%d minutes before"
+msgstr "%d хвилин до"
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "Hour"
+msgstr "Годину"
+
+msgid "Minutes"
+msgstr "За хвилини"
+
+msgid "What is it?"
+msgstr "Що це?"
+
+msgid "Title"
+msgstr "Назва"
+
+msgid "Starts"
+msgstr "Запуск"
+
+msgid "At"
+msgstr "А"
+
+msgid "Ends"
+msgstr "Кінець"
+
+msgid "Until and including"
+msgstr "До і включно"
+
+msgid "Repeat"
+msgstr "Повторюйте"
+
+msgid "Repeat until"
+msgstr "Повторюйте доти"
+
+msgid "for ever"
+msgstr "назавжди"
+
+msgid "For ever"
+msgstr "Навсегда"
+
+msgid "Choose a day…"
+msgstr "Виберіть день…"
+
+msgid "Reminder"
+msgstr "Нагадування"
+
+msgid "Place"
+msgstr "Місце"
+
+msgid "Note"
+msgstr "Нотатка"
+
+msgid "New event"
+msgstr "Нова подія"
+
+msgid "Change the event"
+msgstr "Змінити подію"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Reminder: %s"
+msgstr "Нагадування: %s"
+
+msgid "From the calendar “%s”"
+msgstr "З календаря «%s»"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Only this day"
+msgstr "Тільки в цей день"
+
+msgid "This and all later ones"
+msgstr "Цей і всі наступні"
+
+msgid "The whole series"
+msgstr "Вся серія"
+
+msgid "Delete “%s”?"
+msgstr "Вилучити «%s»?"
+
+msgid "Change"
+msgstr "Змінити"
+
+msgid "Copy to mine"
+msgstr "Копія на моє"
+
+msgid "Copied to your own events"
+msgstr "Копіювання до ваших власних подій"
+
+msgid "Event"
+msgstr "Подія"
+
+msgid "read %s"
+msgstr "прочитано %s"
+
+msgid "finished %s"
+msgstr "завершено %s"
+
+msgid "Nothing planned"
+msgstr "Нічого не заплановано"
+
+msgid "and %d more"
+msgstr "і %d більше"
+
+msgid "What comes next"
+msgstr "Що далі"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "На наступний рік нічого не планується. Натисніть +."
+
+msgid "today"
+msgstr "сьогодні"
+
+msgid "tomorrow"
+msgstr "завтра"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "за %s день"
+msgstr[1] "за %s дні"
+msgstr[2] "за %s днів"
+
+msgid "Address of the calendar"
+msgstr "Адреса календаря"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Loading the calendar…"
+msgstr "Завантаження календаря…"
+
+msgid "Not added"
+msgstr "Не додано"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Використовуйте адресу, що закінчується на .ics: в Google Календар це «Секретна адреса у форматі iCal» з налаштувань календаря; в Nextcloud «Скопіювати посилання підписки»."
+
+msgid "%s added"
+msgstr "Додано %s"
+
+msgid "Jewish holidays"
+msgstr "Єврейські свята"
+
+msgid "Muslim holidays"
+msgstr "Мусульманські свята"
+
+msgid "Christian holidays"
+msgstr "Християнські свята"
+
+msgid "Hindu holidays"
+msgstr "Індуїстські свята"
+
+msgid "Holidays"
+msgstr "Свята"
+
+msgid "Not loaded: %s"
+msgstr "Не завантажено: %s"
+
+msgid "Loaded %s"
+msgstr "Завантажено %s"
+
+msgid "Rename…"
+msgstr "Перейменувати…"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Add a calendar by its address…"
+msgstr "Додати календар за адресою…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, будь-яка адреса .ics. Тут тільки показано, не змінено."
+
+msgid "Add holidays…"
+msgstr "Додати свята…"
+
+msgid "Of a country or a religion"
+msgstr "Країни чи релігії"
+
+msgid "Load the calendars again"
+msgstr "Перезавантажте календарі"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Це відбувається самостійно, коли ви відкриваєте додаток і минув день"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Show how much I read"
+msgstr "Покажи"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Невеликий бар в місяць, і книги закінчено за день"
+
+msgid "Import an .ics file…"
+msgstr "Імпортувати файл"
+
+msgid "Choose a calendar file"
+msgstr "Виберіть файл календаря"
+
+msgid "Export my events"
+msgstr "Експортувати мої події"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Як Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Збережено як Documents/Calendar"
+
+msgid "Calendars"
+msgstr "Календари"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Натисніть, щоб показати або сховати, тримайте, щоб перейменувати або вилучити"
+
+msgid "Week"
+msgstr "Тиждень"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Month"
+msgstr "Місяць"
+
+msgid "Calendar"
+msgstr "Календар"
+
+msgid "Today"
+msgstr "Сьогодні"
+
+msgid "No events in that file."
+msgstr "У цьому файлі немає подій."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Додати %d подію?"
+msgstr[1] "Додати %d події?"
+msgstr[2] "Додати %d подій?"

@@ -1,0 +1,246 @@
+# chess: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Εύκολο"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Hard"
+msgstr "Δύσκολο"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "%s wins by checkmate"
+msgstr ""
+
+msgid "White"
+msgstr "Λευκό"
+
+msgid "Black"
+msgstr "Μαύρο"
+
+msgid "Checkmate: you win!"
+msgstr "Ματ: κερδίζετε!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Ματ: ο υπολογιστής κερδίζει"
+
+msgid "Draw: stalemate"
+msgstr "Ισοπαλία: αδιέξοδο"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Ισοπαλία: 50 κινήσεις χωρίς αιχμαλωσία ή κίνηση πιόνου"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Κλήρωση: δεν υπάρχουν αρκετά κομμάτια για να γίνει ματ"
+
+msgid "Draw: the same position three times"
+msgstr "Κέρδος: ίδια θέση τρεις φορές"
+
+msgid "Two players"
+msgstr "Δύο παίκτες"
+
+msgid "You (%s) vs computer · %s"
+msgstr ""
+
+msgid "Thinking…"
+msgstr "Σκέφτεται…"
+
+msgid "%s to move%s"
+msgstr "%s για να μετακινήσετε%s"
+
+msgid " · check!"
+msgstr " · έλεγχος!"
+
+msgid "Your move%s"
+msgstr ""
+
+msgid " · you are in check!"
+msgstr " · είστε σε τσακ!"
+
+msgid "No moves yet"
+msgstr "Καμία κίνηση ακόμα"
+
+msgid "Queen"
+msgstr "Ντάμα"
+
+msgid "Rook"
+msgstr "Πύργος"
+
+msgid "Bishop"
+msgstr "Πίσκοπος"
+
+msgid "Knight"
+msgstr "Ιππότης"
+
+msgid "Promote to"
+msgstr "Προαγωγή σε"
+
+msgid "Game over"
+msgstr "Το παιχνίδι τελείωσε"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d νίκες, %d ήττες, %d ισοπαλίες."
+
+msgid "Look at the board"
+msgstr "Κοίτα τον πίνακα"
+
+msgid "New game"
+msgstr "Νέο παιχνίδι"
+
+msgid "Search depth"
+msgstr "Βάθος αναζήτησης"
+
+msgid "moves ahead it may look"
+msgstr "κινείται προς τα εμπρός"
+
+msgid "%s plies"
+msgstr "%s στρώματα"
+
+msgid "Thinking time"
+msgstr "Ώρα για σκέψη"
+
+msgid "the most it thinks per move"
+msgstr "το πολύ που σκέφτεται ανά κίνηση"
+
+msgid "Randomness"
+msgstr "Τυχαιότητα"
+
+msgid "how loosely it picks among good moves"
+msgstr "πόσο χαλαρά επιλέγει ανάμεσα σε καλές κινήσεις"
+
+msgid "%s cp"
+msgstr "%s βλ"
+
+msgid "Mistakes"
+msgstr "Λάθη"
+
+msgid "chance of a random move"
+msgstr "πιθανότητα μιας τυχαίας κίνησης"
+
+msgid "Draws"
+msgstr "Ισοπαλία"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "κάτω από το 0 είναι ευτυχής να κάνει ισοπαλία, πάνω από το 0 παίζει"
+
+msgid "avoids (%s)"
+msgstr "αποφεύγει (%s)"
+
+msgid "accepts (%s)"
+msgstr "δέχεται (%s)"
+
+msgid "Piece activity"
+msgstr "Δραστηριότητα κομματιού"
+
+msgid "how much it values active pieces"
+msgstr "πόσο εκτιμά τα ενεργά κομμάτια"
+
+msgid "King safety"
+msgstr "Βασιλική ασφάλεια"
+
+msgid "how much it shelters its king"
+msgstr "πόσο πολύ προστατεύει τον βασιλιά της"
+
+msgid "Pawn structure"
+msgstr "Δομή πιόνων"
+
+msgid "passed, isolated pawns"
+msgstr "πέρασαν, απομονωμένα πιόνια"
+
+msgid "Positional weight"
+msgstr "Θέση βάρους"
+
+msgid "position against material"
+msgstr "θέση ενάντια στο υλικό"
+
+msgid "Custom computer"
+msgstr "Προσαρμοσμένος υπολογιστής"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Opening book"
+msgstr "Άνοιγμα βιβλίου"
+
+msgid "known first moves, for variety"
+msgstr "γνωστές πρώτες κινήσεις, για ποικιλία"
+
+msgid "Computer"
+msgstr "Υπολογιστής"
+
+msgid "A friend"
+msgstr "Ένας φίλος"
+
+msgid "YOU PLAY"
+msgstr "ΕΣΎ ΠΑΊΖΕΙΣ"
+
+msgid "Random"
+msgstr "Τυχαία"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d νίκες · %d ήττες · %d ισοπαλίες σε αυτό το επίπεδο"
+
+msgid "No games at this level yet"
+msgstr "Δεν υπάρχουν παιχνίδια σε αυτό το επίπεδο ακόμα"
+
+msgid "Adjust the custom computer…"
+msgstr "Προσαρμογή του προσαρμοσμένου υπολογιστή…"
+
+msgid "Start"
+msgstr "Έναρξη"
+
+msgid "New"
+msgstr "Νέο"
+
+msgid "Undo"
+msgstr "Αναίρεση"
+
+msgid "Hint"
+msgstr "Υπόδειξη"
+
+msgid "Flip"
+msgstr "Αναποδογύρισε"
+
+msgid "More"
+msgstr "Περισσότερα"
+
+msgid "Thinking of a hint…"
+msgstr "Σκέφτομαι μια υπόδειξη…"
+
+msgid "Hint: %s"
+msgstr "Συμβουλή: %s"
+
+msgid "Chess"
+msgstr "Σκάκι"
+
+msgid " · two players"
+msgstr " · δύο παίκτες"
+
+msgid "Resign"
+msgstr "Παραιτήσου"
+
+msgid "You resigned"
+msgstr "Παραιτήθηκες"
+
+msgid "Hide coordinates"
+msgstr "Απόκρυψη συντεταγμένων"
+
+msgid "Show coordinates"
+msgstr "Εμφάνιση συντεταγμένων"
+
+msgid "Custom computer…"
+msgstr "Προσαρμοσμένος υπολογιστής…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Αντιγράψτε τη θέση (ΦΕΝ) στις Σημειώσεις"
+
+msgid "Saved in Notes"
+msgstr "Αποθηκεύεται στις Σημειώσεις"

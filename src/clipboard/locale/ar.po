@@ -1,0 +1,108 @@
+# clipboard: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "لقد اختفى ذلك القيد"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "نسخت: لصقها بزناد اللصق"
+
+msgid "Unpin"
+msgstr "فك الدبوس"
+
+msgid "Pin"
+msgstr "العنوان"
+
+msgid "Pinned: it stays in the history"
+msgstr "مُثبتة: تبقى في التاريخ"
+
+msgid "Unpinned"
+msgstr "لم يتم تثبيته"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Delete this entry?"
+msgstr "هل تريد حذف هذا القيد؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Copied text"
+msgstr "نص مستنسخ"
+
+msgid "%s · %s characters"
+msgstr "%s · %s شخصية"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Keep a history: on"
+msgstr "الاحتفاظ بتاريخ: على"
+
+msgid "Keep a history: off"
+msgstr "الاحتفاظ بتاريخ: معطل"
+
+msgid "Older entries stay to paste again"
+msgstr "وتبقى القيودات القديمة لللصق مرة أخرى"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "النسخة الأخيرة فقط، التي تنسى عند إعادة التشغيل"
+
+msgid "Entries to keep: %s"
+msgstr "القيود التي ينبغي الاحتفاظ بها: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "لمس لتغيير (يجري الاحتفاظ بالعناصر المثبتة بالإضافة إلى ذلك)"
+
+msgid "%s entries"
+msgstr "%s مدخلات"
+
+msgid "Entries to keep"
+msgstr "القيود التي يجب الاحتفاظ بها"
+
+msgid "(only spaces)"
+msgstr "(مساحات فارغة فقط)"
+
+msgid "Paste inserts this · "
+msgstr "يقوم اللصق بإدراج هذا · "
+
+msgid "Copy again"
+msgstr "لقد تم استلام الرسالة مرة أخرى"
+
+msgid "Clipboard"
+msgstr "الحافظة"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"لم ينسخ شيء بعد.\n"
+"\n"
+"نسخ النص في تطبيق (احفظ حقل نص، أو اختر مقطعاً من كتاب وزر النسخ)، أو نسخ على حاسوبك مع تطبيق KDE Connect. يظهر هنا كل ما تنسخه."
+
+msgid "New"
+msgstr "جديد"
+
+msgid "New clipboard text"
+msgstr "نص جديد في لوح التجميع"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Clear the history?"
+msgstr "هل تريد أن تزيل التاريخ؟"
+
+msgid "Pinned entries stay."
+msgstr "وتبقى المدخلات المربطة."

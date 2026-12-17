@@ -1,0 +1,153 @@
+# notes: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "शीर्षकहीन नोट"
+
+msgid "Could not save: %s"
+msgstr "सहेजा नहीं जा सका: %s"
+
+msgid "Saved"
+msgstr "सहेजा गया"
+
+msgid "Today %s"
+msgstr "आज %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "पृष्ठ %d / %d  ·  "
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Delete “%s”?"
+msgstr "“%s” मिटाएँ?"
+
+msgid "The note is deleted from the SD card."
+msgstr "नोट एसडी कार्ड से मिटाया जाता है।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Note deleted"
+msgstr "नोट मिटाया गया"
+
+msgid "New note"
+msgstr "नया नोट"
+
+msgid "The first line is the title…"
+msgstr "पहली पंक्ति शीर्षक है…"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "The book is no longer in the library"
+msgstr "यह पुस्तक अब पुस्तकालय में नहीं है"
+
+msgid "Cannot open the book"
+msgstr "पुस्तक को खोल नहीं सकता"
+
+msgid "Bookmark: %s"
+msgstr "बुकमार्क: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "पसंदीदा अध्याय: %s"
+
+msgid "%s note%s"
+msgstr "%s नोट%s"
+
+msgid "Open book"
+msgstr "किताब खोलें"
+
+msgid "Edit note"
+msgstr "नोट संपादित करें"
+
+msgid "Add note"
+msgstr "नोट जोड़ें"
+
+msgid "Note"
+msgstr "नोट"
+
+msgid "Delete this %s?"
+msgstr "इस %s को मिटाएं?"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Book"
+msgstr "किताब"
+
+msgid "note"
+msgstr "नोट"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Highlights"
+msgstr "हाइलाइट"
+
+msgid "Notes"
+msgstr "नोट्स"
+
+msgid "Bookmarks"
+msgstr "बुकमार्क"
+
+msgid "Favourites"
+msgstr "पसंदीदा"
+
+msgid "Nothing here."
+msgstr "यहाँ कुछ नहीं है."
+
+msgid "Add a note about this book"
+msgstr "इस पुस्तक के बारे में एक नोट जोड़ें"
+
+msgid "Note on %s"
+msgstr "%s पर नोट"
+
+msgid "the book"
+msgstr "पुस्तक"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "अभी तक कोई पुस्तक टिप्पणियां नहीं हैं। पढ़ते समय, किसी शब्द को उभारने या नोट जोड़ने के लिए इसे पकड़े रखें; इसे पसंदीदा बनाने के लिए पृष्ठ के ऊपरी दाएं कोने को पकड़ें।"
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "अभी तक कोई पसंदीदा नहीं है। किसी पुस्तक में पाठ चुनें और स्टार पर टैप करें, या विषयसूची तालिका में एक अध्याय को पकड़े रखें।"
+
+msgid "My notes"
+msgstr "मेरी नोट्स"
+
+msgid "Book notes"
+msgstr "नोटबुक"
+
+msgid "(empty)"
+msgstr "(खाली)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s हाइलाइट"
+msgstr[1] "%s हाइलाइट"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s नोट"
+msgstr[1] "%s नोट्स"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s पुस्तकचिह्न"
+msgstr[1] "%s पुस्तकचिह्न"
+
+msgid "%s favourite%s"
+msgstr "%s पसंदीदा%s"
+
+msgid "Rename"
+msgstr "नाम बदलें"
+
+msgid "Rename note"
+msgstr "नोट का नाम बदलें"

@@ -1,0 +1,69 @@
+# minesweeper: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "新手"
+
+msgid "Intermediate"
+msgstr "中级"
+
+msgid "Expert"
+msgstr "专家"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Cleared!"
+msgstr "清理完毕！"
+
+msgid "Boom!"
+msgstr "砰！"
+
+msgid "Time %s s%s"
+msgstr "时间 %s s%s"
+
+msgid " · a new best time"
+msgstr " · 创造新的最佳时间"
+
+msgid "You opened a mine."
+msgstr "你开了个矿."
+
+msgid "Look"
+msgstr "听着"
+
+msgid "New game"
+msgstr "新游戏"
+
+msgid "%s · %s mines left"
+msgstr "%s · 剩下%s枚地雷"
+
+msgid "  ·  best %s s"
+msgstr "  ·  best %s s"
+
+msgid "Flag: on"
+msgstr "标志:开启"
+
+msgid "Flag: off"
+msgstr "标志:关闭"
+
+msgid "Level"
+msgstr "级别"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s 枚地雷%s"
+
+msgid " · best %s s"
+msgstr " · 最佳 %s 个"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s 枚地雷(点击更改 )"
+
+msgid "Columns, rows, mines"
+msgstr "列、行、地雷"
+
+msgid "Play"
+msgstr "播放"

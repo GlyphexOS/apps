@@ -1,0 +1,435 @@
+# clock: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Sun"
+msgstr "нд"
+
+msgid "Mon"
+msgstr "пн"
+
+msgid "Tue"
+msgstr "вт"
+
+msgid "Wed"
+msgstr "ср"
+
+msgid "Thu"
+msgstr "чт"
+
+msgid "Fri"
+msgstr "пт"
+
+msgid "Sat"
+msgstr "сб"
+
+msgid "Sunday"
+msgstr "неділя"
+
+msgid "Monday"
+msgstr "понеділок"
+
+msgid "Tuesday"
+msgstr "вівторок"
+
+msgid "Wednesday"
+msgstr "середа"
+
+msgid "Thursday"
+msgstr "четвер"
+
+msgid "Friday"
+msgstr "пʼятниця"
+
+msgid "Saturday"
+msgstr "субота"
+
+msgid "January"
+msgstr "Січень"
+
+msgid "February"
+msgstr "Лютий"
+
+msgid "March"
+msgstr "Березень"
+
+msgid "April"
+msgstr "Квітень"
+
+msgid "May"
+msgstr "Травень"
+
+msgid "June"
+msgstr "Червень"
+
+msgid "July"
+msgstr "Липень"
+
+msgid "August"
+msgstr "Серпень"
+
+msgid "September"
+msgstr "Вересень"
+
+msgid "October"
+msgstr "Жовтень"
+
+msgid "November"
+msgstr "Листопад"
+
+msgid "December"
+msgstr "Грудень"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "менше ніж за хвилину"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s день"
+msgstr[1] "%s дні"
+msgstr[2] "%s днів"
+
+msgid "%s min"
+msgstr "%s хв"
+
+msgid "Once"
+msgstr "Один раз"
+
+msgid "Every day"
+msgstr "Щодня"
+
+msgid "Weekdays"
+msgstr "Дні тижня"
+
+msgid "Weekends"
+msgstr "Вихідні"
+
+msgid "Clock"
+msgstr "Годинник"
+
+msgid "Alarms"
+msgstr "Сигналізація"
+
+msgid "Timer"
+msgstr "Таймер"
+
+msgid "Stopwatch"
+msgstr "Хронометр"
+
+msgid "Reading"
+msgstr "Читання"
+
+msgid "The clock is not set yet"
+msgstr "Годинник ще не встановили"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "Цей параметр встановлюється при наступному підключенні до Wi-Fi."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Нагадування не встановлено"
+
+msgid "WORLD CLOCKS"
+msgstr "СВІТОВІ ГОДИННИКИ"
+
+msgid "+ Add city"
+msgstr "+ Додати місто"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Додати міста, щоб побачити їх час поряд з вашим: друзі, сім'я, місця, куди ви подорожуєте."
+
+msgid "Tomorrow"
+msgstr "Завтра"
+
+msgid "Yesterday"
+msgstr "Вчора"
+
+msgid "Today"
+msgstr "Сьогодні"
+
+msgid "same time"
+msgstr "в той же час"
+
+msgid "Add a city"
+msgstr "Додати місто"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "До п'яти міст: натисніть на одне, щоб вилучити його"
+
+msgid "World clock"
+msgstr "Всесвітній годинник"
+
+msgid "Move up"
+msgstr "Піднімайтеся"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "No alarm is on"
+msgstr "Будівельний сигнал не ввімкнено"
+
+msgid "Next alarm in %s"
+msgstr "Наступне нагадування в %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Читач прокидається на його сигнали, навіть зі сну. Передне світло мигає."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Поки що немає нагадування. Натисніть «Нова будильник», щоб пробудити ваш Kobo: він загоряється і показує будильник, поки ви не відключите його або не встановите на дрім-режим."
+
+msgid "+ New alarm"
+msgstr "+ Нова нагадування"
+
+msgid "Alarm in %s"
+msgstr "Нагадування в %s"
+
+msgid "Alarm"
+msgstr "Будильник"
+
+msgid "Could not set the alarm: %s"
+msgstr "Не вдалося встановити нагадування: %s"
+
+msgid "Edit alarm"
+msgstr "Редагувати нагадування"
+
+msgid "New alarm"
+msgstr "Нова нагадування"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "−10 min"
+msgstr "−10 хв"
+
+msgid "+10 min"
+msgstr "+10 хв"
+
+msgid "REPEAT"
+msgstr "ПОВТОРЮЙТЕ"
+
+msgid "Label"
+msgstr "Мітка"
+
+msgid "Snooze"
+msgstr "Днем"
+
+msgid "Flash the front light"
+msgstr "Блискуче переднє світло"
+
+msgid "Delete this alarm"
+msgstr "Вилучити це нагадування"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Delete this alarm?"
+msgstr "Вилучити це нагадування?"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "%s is done"
+msgstr "%s завершено"
+
+msgid "%s timer"
+msgstr "Таймер %s"
+
+msgid "Paused"
+msgstr "Призупинено"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Продовжуйте"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "+1 min"
+msgstr "+1 хв"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "−1 min"
+msgstr "−1 хв"
+
+msgid "QUICK"
+msgstr "ШВИДКО"
+
+msgid "Name: %s"
+msgstr "Назва: %s"
+
+msgid "none (tap to name it)"
+msgstr "немає (натисніть)"
+
+msgid "Start"
+msgstr "Почати"
+
+msgid "Name this timer"
+msgstr "Назвіть цей таймер"
+
+msgid "Tea, laundry, nap…"
+msgstr "Чай, прання, дрімка…"
+
+msgid "Lap %s  %s"
+msgstr "Крок %s  %s"
+
+msgid "Stop"
+msgstr "Стоп"
+
+msgid "Continue"
+msgstr "Продовжити"
+
+msgid "Lap"
+msgstr "Лап"
+
+msgid "Reset"
+msgstr "Скинути"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Тут з'являються кола. Хронометр продовжує працювати, коли ви закриваєте програму або пристрій переходить у режим сну."
+
+msgid "LAP"
+msgstr "ЛАП"
+
+msgid "LAP TIME"
+msgstr "ЧАС ЗА КОЛО"
+
+msgid "TOTAL"
+msgstr "ВСЬОГО"
+
+msgid " fastest"
+msgstr " найшвидший"
+
+msgid " slowest"
+msgstr " найповільніший"
+
+msgid "Lap %s"
+msgstr "Крок %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Лектор не прийняв це налаштування"
+
+msgid "time was up"
+msgstr "час закінчився"
+
+msgid "the reader slept"
+msgstr "читач сів"
+
+msgid "book closed"
+msgstr "книга закрита"
+
+msgid "Sleepy cat"
+msgstr "Сплячий кіт"
+
+msgid "Moon and stars"
+msgstr "Місяць і зірки"
+
+msgid "Cup of tea"
+msgstr "Чашка чаю"
+
+msgid "Bookworm"
+msgstr "Книжковий черв'як"
+
+msgid "Sunny day"
+msgstr "Сонячний день"
+
+msgid "Plain clock"
+msgstr "Простий годинник"
+
+msgid "Lectern's reading timer"
+msgstr "Таймер читання лекторію"
+
+msgid "timer this week"
+msgstr "таймер на цей тиждень"
+
+msgid "timers this week"
+msgstr "таймерів на цей тиждень"
+
+msgid "read with a timer"
+msgstr "читання з таймером"
+
+msgid "average sitting"
+msgstr "середній сидячий"
+
+msgid "read until the end"
+msgstr "читайте до кінця"
+
+msgid "TIMER SETTINGS"
+msgstr "НАЛАШТУВАННЯ ТАЙМЕРА"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Налаштування таймера Lectern з'являються тут після встановлення Lectern (GlyphexOS 0.9 або новіша версія)."
+
+msgid "Usual length"
+msgstr "Звичайна довжина"
+
+msgid "Picture when the time is up"
+msgstr "Зобразіть, коли закінчиться час"
+
+msgid "Message"
+msgstr "Повідомлення"
+
+msgid "Time for a break!"
+msgstr "Пора на перерву!"
+
+msgid "Finish the page first"
+msgstr "Спочатку закінчуйте сторінку"
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "HISTORY"
+msgstr "ІСТОРІЯ"
+
+msgid "Clear"
+msgstr "Очистити"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Якщо ви використовуєте таймер в Лекції (Таймер у нижній частині меню читання), тут буде показано кожне засідання."
+
+msgid "A book"
+msgstr "Книга"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d хв заплановано · прочитано %d хв%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s сторінка"
+msgstr[1] "%s сторінки"
+msgstr[2] "%s сторінок"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›  (свіп)"
+
+msgid "Clear the timer history?"
+msgstr "Очистити історію таймера?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Статистика читання на домашньому екрані залишається незмінною."
+
+msgid "%s minutes"
+msgstr "%s хвилин"
+
+msgid "Picture"
+msgstr "Зображення"
+
+msgid "Message when the time is up"
+msgstr "Повідомлення, коли час закінчиться"

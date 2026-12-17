@@ -1,0 +1,599 @@
+# mangadl: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Not loaded: %s"
+msgstr "Yüklenmemiş: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi kapalı."
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d indirme eklendi"
+msgstr[1] "%d indirmeler eklendi"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Eklendi. Wi-Fi ağı aktif olduğunda başlar."
+
+msgid "in the library"
+msgstr "kütüphanede"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d bölüm"
+msgstr[1] "%d bölüm"
+
+msgid "Choose chapters"
+msgstr "Bölümleri seç"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "From chapter – to chapter"
+msgstr "Bölümden bölüme"
+
+msgid "For example 1-20"
+msgstr "Örneğin 1-20"
+
+msgid "No such chapters"
+msgstr "Böyle bölümler yok"
+
+msgid "Still coming out"
+msgstr "Hala çıkıyor"
+
+msgid "Finished"
+msgstr "Bitti"
+
+msgid "On hiatus"
+msgstr "Bir ara var"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Download…"
+msgstr "İndir…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Bu bölümler sadece yayıncı kuruluşun kendi sitesinde mevcuttur."
+
+msgid "No chapters here."
+msgstr "Burada bölüm yok."
+
+msgid "The next one (%s)"
+msgstr "Bir sonraki (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "Bir sonraki %d"
+msgstr[1] "Sonraki %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Her şey burada henüz yok (%d)"
+
+msgid "Download %d chapters?"
+msgstr "%d bölümü indirebilir miyim?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Bu bir süre alır ve kartınızın bazılarını da tüketebilir. Arka planda devam ediyor."
+
+msgid "From … to …"
+msgstr "…'den …'e …'a kadar…"
+
+msgid "Choose…"
+msgstr "Seç…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Yeni bölümleri kendiliğinden indirme"
+
+msgid "Download new chapters by itself"
+msgstr "Yeni bölümleri kendiliğinden indir"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Yeni bölümler çıktıklarında indirilir."
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Stop following"
+msgstr "Beni takip etmeyi bırak"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Sonra: yeni bölümler hakkında size bilgi verilir."
+
+msgid "Order"
+msgstr "Düzen"
+
+msgid "Read"
+msgstr "Oku"
+
+msgid "Download again"
+msgstr "Tekrar indirin"
+
+msgid "Delete the file"
+msgstr "Dosyayı sil"
+
+msgid "Already in the queue"
+msgstr "Kuyruğa girdim bile"
+
+msgid "Following"
+msgstr "İzliyorum"
+
+msgid "Follow"
+msgstr "Takip et"
+
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+msgid "Popular"
+msgstr "Popüler"
+
+msgid "New chapters"
+msgstr "Yeni bölümler"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Search %s"
+msgstr "%s'i arayın"
+
+msgid "Languages"
+msgstr "Diller"
+
+msgid "Made with"
+msgstr "Yapılmış"
+
+msgid "found out when first opened"
+msgstr "ilk açıldığında fark ettim"
+
+msgid "It is found out again the next time."
+msgstr "Bir sonraki sefere tekrar ortaya çıkar."
+
+msgid "Several languages"
+msgstr "Çeşitli dillerde"
+
+msgid "Languages on MangaDex"
+msgstr "MangaDex'te diller"
+
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+msgid "Search all sources"
+msgstr "Tüm kaynakları ara"
+
+msgid "Sources"
+msgstr "Kaynaklar"
+
+msgid "Tap to switch a source on"
+msgstr "Kaynağı açmak için dokun"
+
+msgid "Nothing here for this language."
+msgstr "Burada bu dil için hiçbir şey yok."
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "All languages"
+msgstr "Tüm diller"
+
+msgid "Loading the list of sources…"
+msgstr "Kaynaklar listesi yükleniyor…"
+
+msgid "Extension repository"
+msgstr "Uzantıların deposu"
+
+msgid "Address of the repository"
+msgstr "Depo adresi"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Switch this source off"
+msgstr "Bu kaynağı kapat"
+
+msgid "Sources of %s…"
+msgstr "%s'nin kaynakları…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d kaynak"
+msgstr[1] "%d kaynak"
+
+msgid "Remove this repository"
+msgstr "Bu depoyu kaldır"
+
+msgid "Add an extension repository…"
+msgstr "Bir uzantıyı ekle…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Mihon'da veya onun bir kolunda kullandığınız adres"
+
+msgid "How sources work"
+msgstr "Kaynaklar nasıl çalışır"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Kapatmak için bir tanesini tut"
+
+msgid "Stopped: %s"
+msgstr "Durduruldu: %s"
+
+msgid "making the comic"
+msgstr "çizgi romanı yapmak"
+
+msgid "page %d of %d"
+msgstr ""
+
+msgid "waiting"
+msgstr "bekle"
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Do this one next"
+msgstr "Bir sonraki sefer bunu yap"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d dosya"
+msgstr[1] "%d dosya"
+
+msgid "Nothing is being downloaded."
+msgstr "Hiçbir şey indiriliyor değil."
+
+msgid "Go on"
+msgstr "Hadi"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Try all failed ones again"
+msgstr "Başarısız olanları tekrar deneyin"
+
+msgid "Empty the queue"
+msgstr "Kuyruğu boşalt"
+
+msgid "Empty the queue?"
+msgstr "Kuyruğu boşaltmak ister misin?"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Best on this reader"
+msgstr "Bu okuyucu için en iyi"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Diğer okuyucu ve uygulamalar için de sabit görünüm"
+
+msgid "Nothing"
+msgstr "Hiçbir şey"
+
+msgid "Margins"
+msgstr "Kenar boşlukları"
+
+msgid "Margins and page numbers"
+msgstr "Kenar ve sayfa numaraları"
+
+msgid "Split"
+msgstr "Bölünmüş"
+
+msgid "Two pages, the right one first for manga"
+msgstr "İki sayfa, manga için sağdaki ilk"
+
+msgid "Turn"
+msgstr "Dön"
+
+msgid "One page, the reader held sideways"
+msgstr "Bir sayfa, okuyucu tarafından yan yana tutuldu"
+
+msgid "Turn, then split"
+msgstr "Dön, sonra bölün"
+
+msgid "The whole picture first, then its halves"
+msgstr "Önce bütün resim, sonra yarısı"
+
+msgid "Leave as they are"
+msgstr "Onları bırakın"
+
+msgid "Enlarge to the screen"
+msgstr "Ekrana büyüt"
+
+msgid "Keeps the proportions"
+msgstr "Oranları koruyor"
+
+msgid "Fill the screen"
+msgstr "Ekranı doldur"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Biraz, en fazla %6"
+
+msgid "Never enlarge"
+msgstr "Sakın büyütme"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Küçük sayfalar küçük kalır; büyük olanlar her zaman küçülür"
+
+msgid "Leave"
+msgstr "Git"
+
+msgid "Close wide gaps between rows"
+msgstr "Sıralar arasındaki geniş boşlukları kapatın"
+
+msgid "Close them both ways"
+msgstr "Her iki yöne de kapatın"
+
+msgid "As the source says"
+msgstr "Kaynağın dediği gibi"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Japon manga için sağdan sola, ve bilinmediği zaman"
+
+msgid "Right to left"
+msgstr "Sağdan sola"
+
+msgid "Left to right"
+msgstr "Soldan sağa"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "In the page's colour"
+msgstr "Sayfanın rengi ile"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "Black"
+msgstr "Siyah"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Crop"
+msgstr "Çevir"
+
+msgid "How boldly to crop"
+msgstr "Ne kadar cesurca ekilmiştir"
+
+msgid "Only clean paper"
+msgstr "Sadece temiz kağıt"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Also over dirty scans"
+msgstr "Ayrıca kirli taramalar"
+
+msgid "Double pages"
+msgstr "İki sayfa"
+
+msgid "Reading direction"
+msgstr "Okuma yönünde"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Gaps between panels"
+msgstr "Paneller arasında boşluklar"
+
+msgid "Cut long strips into screens"
+msgstr "Uzun şeritleri ekranlara kesin"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Webtoonlar için; resimin sakin olduğu yerde kesin"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Siyah ve beyaz derinleşir"
+
+msgid "Pale scans get real blacks"
+msgstr "Solgun taramalar gerçek siyahlar elde eder"
+
+msgid "Smooth screentones"
+msgstr "Süper ekran tonları"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Noktalı alanlardaki dalgalı desenlere karşı; biraz yumuşak"
+
+msgid "Sharpen"
+msgstr "Kesin"
+
+msgid "Borders"
+msgstr "Sınırlar"
+
+msgid "To fill the screen around the page"
+msgstr "Ekranı sayfanın etrafında doldurmak için"
+
+msgid "PNG with 16 grays"
+msgstr "16 gri tonlu PNG"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Tam olarak ekranın gösterdiği gibi; JPEG'den daha büyük dosyalar"
+
+msgid "JPEG quality"
+msgstr "JPEG kalitesi"
+
+msgid "normal"
+msgstr "normal"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgid "For comics you want to take to another reader"
+msgstr "Bir başka okuyucuya götürmek istediğiniz çizgi romanlar için"
+
+msgid "Back to the usual settings"
+msgstr "Normal ayarlara geri dönün"
+
+msgid "How comics are made"
+msgstr "Nasıl çizgi roman yapılır"
+
+msgid "Each chapter"
+msgstr "Her bölüm"
+
+msgid "A whole volume"
+msgstr "Tam bir kitap"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Kaynağın adlandırdığı kitaplar; diğer bölümler kendi başlarına"
+
+msgid "Never"
+msgstr "Asla"
+
+msgid "Every 6 hours"
+msgstr "6 saatte bir"
+
+msgid "Every 12 hours"
+msgstr "Her 12 saatte bir"
+
+msgid "Once a day"
+msgstr "Günde bir kez"
+
+msgid "Once a week"
+msgstr "Haftada bir kez"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Kesim, çift sayfalar, boyut, gri tonları, dosya biçimi"
+
+msgid "Sites and extension repositories"
+msgstr "Siteler ve eklenti depoları"
+
+msgid "A file is"
+msgstr "Dosya var"
+
+msgid "Go on in the background"
+msgstr "Arka planda devam et"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Diğer uygulamaları okurken veya kullanırken indirmeler devam etmektedir"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Okuyucuyu indirme sırasında uyanık tutun"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "İndirmeler tamamlandığında ve yeni bölümler olduğunda"
+
+msgid "Look for new chapters"
+msgstr "Yeni bölümleri arayın"
+
+msgid "Delete chapters you have finished"
+msgstr "Bitirdiğiniz bölümleri sil"
+
+msgid "Only files this app made"
+msgstr "Sadece bu uygulama tarafından oluşturulan dosyalar"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "MangaDex'ten daha küçük resimler"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Daha hızlı ve bu ekran için yeterince iyi"
+
+msgid "Show adult sources and manga"
+msgstr "Erkek kaynakları ve manga göster"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Manga Downloads"
+msgstr "Manga Downloads"
+
+msgid "Follow a series first."
+msgstr "Önce bir dizi izleyin."
+
+msgid "Looking for new chapters…"
+msgstr "Yeni bölümler arıyorum…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d yeni bölüm"
+msgstr[1] "%d yeni bölüm"
+
+msgid "No new chapters"
+msgstr "Yeni bölüm yok"
+
+msgid "Its source is switched off."
+msgstr "Kaynağı kapatıldı."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Arama veya Araştırma altında bir manga bul, sonra bölümleri indirin ya da izleyin. Dizileri izlediğinizde, burada yeni bölüm sayısı ile birlikte gösteriliyor."
+
+msgid "Browse"
+msgstr "Araştır"
+
+msgid "Downloads (%d)"
+msgstr "İndirmeler (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "%s yeni bölümler arandı"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "bu site gerçek bir tarayıcı olup olmadığını kontrol eder ve okuyucunun içeri girmesine izin vermez"
+
+msgid "the site answered %d"
+msgstr "site %d cevap verdi"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Gönüllüler tarafından çeviri yapılan birçok dil"
+
+msgid "Chapter %s"
+msgstr "%s"
+
+msgid "One-shot"
+msgstr "Tek atış"
+
+msgid "this chapter is encrypted by the site"
+msgstr "bu bölüm site tarafından şifrelenmiştir"
+
+msgid "no pages found"
+msgstr "sayfa bulunamamıştır"
+
+msgid "not an extension repository"
+msgstr "bir uzantısı deposu değildir"
+
+msgid "no sources in it"
+msgstr "orada bir kaynak yoktur"
+
+msgid "the server answered %d"
+msgstr "sunucu %d cevabı verdi"
+
+msgid "Manga downloaded"
+msgstr "Manga indirildi"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "Kütüphanede %d dosya var"
+msgstr[1] "Kütüphanede %d dosya var"
+
+msgid "page %d: %s"
+msgstr "%d sayfa: %s"
+
+msgid "its source is gone"
+msgstr "Kaynağı yok oldu"

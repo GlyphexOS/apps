@@ -1,0 +1,246 @@
+# chess: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "آسان"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "سخت"
+
+msgid "Custom"
+msgstr "سفارشی"
+
+msgid "%s wins by checkmate"
+msgstr "%s با مات و ختنه برنده شد"
+
+msgid "White"
+msgstr "سفید"
+
+msgid "Black"
+msgstr "سیاه"
+
+msgid "Checkmate: you win!"
+msgstr "شطرنج مات: تو برنده شدی!"
+
+msgid "Checkmate: the computer wins"
+msgstr "شطرنج مات: کامپیوتر برنده می‌شود"
+
+msgid "Draw: stalemate"
+msgstr "مساوی: بن‌بست"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "مساوی: ۵۰ حرکت بدون گرفتن یا حرکت پیاده"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "برنده: قطعه کافی برای مات کردن وجود ندارد"
+
+msgid "Draw: the same position three times"
+msgstr "برنده شدن: سه بار در همان موقعیت"
+
+msgid "Two players"
+msgstr "دو بازیکن"
+
+msgid "You (%s) vs computer · %s"
+msgstr "شما (%s) در مقابل کامپیوتر · %s"
+
+msgid "Thinking…"
+msgstr "در حال فکر کردن…"
+
+msgid "%s to move%s"
+msgstr "%s برای حرکت%s"
+
+msgid " · check!"
+msgstr " · چک!"
+
+msgid "Your move%s"
+msgstr "حرکت شما%s"
+
+msgid " · you are in check!"
+msgstr " · شما در چک هستید!"
+
+msgid "No moves yet"
+msgstr "هنوز حرکتی نشده"
+
+msgid "Queen"
+msgstr "ملکه"
+
+msgid "Rook"
+msgstr "برج"
+
+msgid "Bishop"
+msgstr "اسقف"
+
+msgid "Knight"
+msgstr "شوالیه"
+
+msgid "Promote to"
+msgstr "ترفیع بده بهش"
+
+msgid "Game over"
+msgstr "بازی تموم شد"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr ""
+
+msgid "Look at the board"
+msgstr "به تخته نگاه کنيد"
+
+msgid "New game"
+msgstr "بازی جدید"
+
+msgid "Search depth"
+msgstr "عمق جستجو"
+
+msgid "moves ahead it may look"
+msgstr "به نظر می رسد"
+
+msgid "%s plies"
+msgstr "%s لایه"
+
+msgid "Thinking time"
+msgstr "وقت فکر کردنه"
+
+msgid "the most it thinks per move"
+msgstr "حداکثر آنچه که در هر حرکت فکر می‌کند"
+
+msgid "Randomness"
+msgstr "تصادفی"
+
+msgid "how loosely it picks among good moves"
+msgstr "چقدر رها از میان حرکت‌های خوب انتخاب می‌کند"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "اشتباهات"
+
+msgid "chance of a random move"
+msgstr "شانس یک حرکت تصادفی"
+
+msgid "Draws"
+msgstr "مساوی"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "زیر صفر از برد خوشحال است، بالای صفر بازی را ادامه می‌دهد"
+
+msgid "avoids (%s)"
+msgstr "از (%s) اجتناب می‌کند"
+
+msgid "accepts (%s)"
+msgstr "قبول می‌شود (%s)"
+
+msgid "Piece activity"
+msgstr "فعالیت قطعه"
+
+msgid "how much it values active pieces"
+msgstr "چقدر به قطعات فعال ارزش می‌گذارد"
+
+msgid "King safety"
+msgstr "امنيت پادشاه"
+
+msgid "how much it shelters its king"
+msgstr "چقدر از پادشاهش محافظت می کند"
+
+msgid "Pawn structure"
+msgstr "ساختار پیاده"
+
+msgid "passed, isolated pawns"
+msgstr "پیاده های جداگانه"
+
+msgid "Positional weight"
+msgstr "وزن موقعیتی"
+
+msgid "position against material"
+msgstr "موقعیت در مقابل ماده"
+
+msgid "Custom computer"
+msgstr "کامپیوتر سفارشی"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Opening book"
+msgstr "کتاب باز کردن"
+
+msgid "known first moves, for variety"
+msgstr "برای تنوع"
+
+msgid "Computer"
+msgstr "کامپیوتر"
+
+msgid "A friend"
+msgstr "یک دوست"
+
+msgid "YOU PLAY"
+msgstr "تو نواخت"
+
+msgid "Random"
+msgstr "تصادفی"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr ""
+
+msgid "No games at this level yet"
+msgstr "هنوز در این سطح بازی وجود ندارد"
+
+msgid "Adjust the custom computer…"
+msgstr "تنظیمات کامپیوتر سفارشی…"
+
+msgid "Start"
+msgstr "شروع"
+
+msgid "New"
+msgstr "جدید"
+
+msgid "Undo"
+msgstr "واگرد"
+
+msgid "Hint"
+msgstr "راهنمایی"
+
+msgid "Flip"
+msgstr "برگرد"
+
+msgid "More"
+msgstr "بیشتر"
+
+msgid "Thinking of a hint…"
+msgstr "به یک اشاره فکر می‌کنم…"
+
+msgid "Hint: %s"
+msgstr "نکته: %s"
+
+msgid "Chess"
+msgstr "شطرنج"
+
+msgid " · two players"
+msgstr " · دو بازیکن"
+
+msgid "Resign"
+msgstr "استعفا"
+
+msgid "You resigned"
+msgstr "تو استعفا دادی"
+
+msgid "Hide coordinates"
+msgstr "مخفی کردن مختصات"
+
+msgid "Show coordinates"
+msgstr "مختصات را نشان بده"
+
+msgid "Custom computer…"
+msgstr "رایانه‌های سفارشی…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "رونوشت موقعیت (FEN) به یادداشت ها"
+
+msgid "Saved in Notes"
+msgstr "در یادداشت‌ها ذخیره شد"

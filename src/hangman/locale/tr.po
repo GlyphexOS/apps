@@ -1,0 +1,84 @@
+# hangman: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Your friend's word"
+msgstr "Arkadaşın sözünü tutmuş"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d galibiyet · %d mağlubiyet · seri %d (en iyi %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s yanlış %s kaldı"
+
+msgid "Not in the word: %s"
+msgstr "Kelime anlamında değil: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Yanlış tahminler yok"
+
+msgid "You got it!"
+msgstr "Başardın!"
+
+msgid "The word was:"
+msgstr "Söz şuydu:"
+
+msgid "Next word"
+msgstr "Sıradaki kelime"
+
+msgid "Hint"
+msgstr "İpucu"
+
+msgid "Options"
+msgstr "Seçenekleri"
+
+msgid "No guess left to pay for a hint"
+msgstr "Bir ipucu için ödemek için tahmin etmek kalmadı"
+
+msgid "All categories"
+msgstr "Tüm kategoriler"
+
+msgid "%s words"
+msgstr "%s kelime"
+
+msgid "Hangman"
+msgstr "Aslan"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Two players"
+msgstr "İki oyuncu"
+
+msgid "Type a word for a friend to guess"
+msgstr "Bir arkadaşın tahmin etmesi için bir kelime yazın"
+
+msgid "A word for your friend"
+msgstr "Arkadaşına bir söz söylemek istiyorum"
+
+msgid "Letters and spaces"
+msgstr "Harfler ve boşluklar"
+
+msgid "Play"
+msgstr "Oyna"
+
+msgid "At least two letters"
+msgstr "En az iki harf"
+
+msgid "Give up"
+msgstr "Pes et"

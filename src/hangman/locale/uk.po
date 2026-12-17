@@ -1,0 +1,84 @@
+# hangman: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Легкий"
+
+msgid "Normal"
+msgstr "Звичайний"
+
+msgid "Hard"
+msgstr "Складний"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Your friend's word"
+msgstr "Слово твого друга"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d перемог · %d програшів · серія %d (найкраща %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s неправильно %s залишилося"
+
+msgid "Not in the word: %s"
+msgstr "Не в слові: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Поки що не було ніяких помилок"
+
+msgid "You got it!"
+msgstr "Ви впоралися!"
+
+msgid "The word was:"
+msgstr "Слово було:"
+
+msgid "Next word"
+msgstr "Наступне слово"
+
+msgid "Hint"
+msgstr "Підказка"
+
+msgid "Options"
+msgstr "Параметри"
+
+msgid "No guess left to pay for a hint"
+msgstr "Не залишилося жодного вгадування, щоб заплатити за підказку"
+
+msgid "All categories"
+msgstr "Всі категорії"
+
+msgid "%s words"
+msgstr "%s слів"
+
+msgid "Hangman"
+msgstr "Повішальник"
+
+msgid "Category"
+msgstr "Категорія"
+
+msgid "Two players"
+msgstr "Двоє гравців"
+
+msgid "Type a word for a friend to guess"
+msgstr "Введіть слово, яке має вгадати ваш друг"
+
+msgid "A word for your friend"
+msgstr "Сказати слово твоєму другу"
+
+msgid "Letters and spaces"
+msgstr "Букви і пробіли"
+
+msgid "Play"
+msgstr "Відтворити"
+
+msgid "At least two letters"
+msgstr "Принаймні дві літери"
+
+msgid "Give up"
+msgstr "Здавайтеся"

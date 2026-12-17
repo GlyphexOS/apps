@@ -1,0 +1,599 @@
+# mangadl: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "Φόρτωση…"
+
+msgid "Not loaded: %s"
+msgstr "Χωρίς φορτίο: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Το είναι απενεργοποιημένο."
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d λήψη προστέθηκε"
+msgstr[1] "%d λήψεις προστέθηκαν"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Προστέθηκε. Ξεκινά όταν το δίκτυο είναι ενεργοποιημένο."
+
+msgid "in the library"
+msgstr "στη βιβλιοθήκη"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d κεφάλαιο"
+msgstr[1] "%d κεφάλαια"
+
+msgid "Choose chapters"
+msgstr "Επιλέξτε κεφάλαια"
+
+msgid "Download"
+msgstr "Λήψη"
+
+msgid "From chapter – to chapter"
+msgstr "Από κεφάλαιο σε κεφάλαιο"
+
+msgid "For example 1-20"
+msgstr "Για παράδειγμα 1-20"
+
+msgid "No such chapters"
+msgstr "Δεν υπάρχουν τέτοια κεφάλαια"
+
+msgid "Still coming out"
+msgstr "Ακόμα βγαίνουν"
+
+msgid "Finished"
+msgstr "Ολοκληρωμένα"
+
+msgid "On hiatus"
+msgstr "Έχουμε ένα διάλειμμα"
+
+msgid "Cancelled"
+msgstr "Ακυρώθηκε"
+
+msgid "Download…"
+msgstr "Λήψη…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Τα κεφάλαια βρίσκονται μόνο στην ιστοσελίδα του εκδότη, όπου μπορείτε να τα κατεβάσετε."
+
+msgid "No chapters here."
+msgstr "Δεν υπάρχουν κεφάλαια εδώ."
+
+msgid "The next one (%s)"
+msgstr ""
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "Το επόμενο %d"
+msgstr[1] "Τα επόμενα %d"
+
+msgid "Everything not here yet (%d)"
+msgstr ""
+
+msgid "Download %d chapters?"
+msgstr ""
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Αυτό παίρνει λίγο καιρό και μερικά από την κάρτα. Συνεχίζεται στο παρασκήνιο."
+
+msgid "From … to …"
+msgstr "Από … έως…"
+
+msgid "Choose…"
+msgstr "Επιλέξτε…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Μην κατεβάζετε νέα κεφάλαια από μόνη της"
+
+msgid "Download new chapters by itself"
+msgstr "Κατεβάστε νέα κεφάλαια από μόνη της"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Τα νέα κεφάλαια κατεβάζονται μόλις κυκλοφορήσουν και τα ίδια είναι διαθέσιμα για λήψη."
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Stop following"
+msgstr "Σταματήστε να με ακολουθείτε"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Ακολουθεί: σας ενημερώνουν για νέα κεφάλαια."
+
+msgid "Order"
+msgstr "Τάξη"
+
+msgid "Read"
+msgstr "Διάβασμα"
+
+msgid "Download again"
+msgstr "Κατεβάστε ξανά"
+
+msgid "Delete the file"
+msgstr "Διαγράψτε το αρχείο"
+
+msgid "Already in the queue"
+msgstr "Ήδη στην ουρά"
+
+msgid "Following"
+msgstr "Ακολουθεί"
+
+msgid "Follow"
+msgstr "Παρακολούθηση"
+
+msgid "Nothing found"
+msgstr "Δεν βρέθηκε τίποτα"
+
+msgid "Popular"
+msgstr "Δημοφιλή"
+
+msgid "New chapters"
+msgstr "Νέα κεφάλαια"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Search %s"
+msgstr "Αναζήτηση στο %s"
+
+msgid "Languages"
+msgstr "Γλώσσες"
+
+msgid "Made with"
+msgstr "Κατασκευασμένο με"
+
+msgid "found out when first opened"
+msgstr "το ανακάλυψα όταν το άνοιξα για πρώτη φορά"
+
+msgid "It is found out again the next time."
+msgstr "Ανακαλύπτεται ξανά την επόμενη φορά, και πάλι με τον ίδιο τρόπο."
+
+msgid "Several languages"
+msgstr "Πολλές γλώσσες"
+
+msgid "Languages on MangaDex"
+msgstr "Γλώσσες στο ΜανγκαΔεξ"
+
+msgid "Searching…"
+msgstr "Αναζήτηση…"
+
+msgid "Search all sources"
+msgstr "Αναζήτηση σε όλες τις πηγές"
+
+msgid "Sources"
+msgstr "Πηγές"
+
+msgid "Tap to switch a source on"
+msgstr "Πατήστε για να ενεργοποιήσετε μια πηγή"
+
+msgid "Nothing here for this language."
+msgstr "Δεν υπάρχει τίποτα εδώ για αυτή τη γλώσσα."
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "All languages"
+msgstr "Όλες οι γλώσσες"
+
+msgid "Loading the list of sources…"
+msgstr "Φόρτωση της λίστας πηγών…"
+
+msgid "Extension repository"
+msgstr "Αποθετήριο επεκτάσεων"
+
+msgid "Address of the repository"
+msgstr "Διεύθυνση του αποθετηρίου"
+
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgid "Switch this source off"
+msgstr "Απενεργοποιήστε αυτήν την πηγή"
+
+msgid "Sources of %s…"
+msgstr "Πηγές του %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d πηγή"
+msgstr[1] "%d πηγές"
+
+msgid "Remove this repository"
+msgstr "Αφαίρεση αυτού του αποθετηρίου"
+
+msgid "Add an extension repository…"
+msgstr "Προσθήκη αποθετηρίου επέκτασης…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Η διεύθυνση που χρησιμοποιείτε στο Μίχον ή σε ένα από τα διακλαδώματα του"
+
+msgid "How sources work"
+msgstr "Πώς λειτουργούν οι πηγές"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Κρατήστε πατημένο το ένα για να το απενεργοποιήσετε"
+
+msgid "Stopped: %s"
+msgstr "Σταματημένο: %s"
+
+msgid "making the comic"
+msgstr "κάνοντας το κόμικ"
+
+msgid "page %d of %d"
+msgstr "σελίδα %d από %d"
+
+msgid "waiting"
+msgstr "αναμονή"
+
+msgid "Try again"
+msgstr "Δοκιμάστε ξανά"
+
+msgid "Do this one next"
+msgstr "Κάντε αυτό το επόμενο"
+
+msgid "Remove"
+msgstr "Κατάργηση"
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d αρχείο"
+msgstr[1] "%d αρχεία"
+
+msgid "Nothing is being downloaded."
+msgstr "Δεν γίνεται λήψη τίποτα."
+
+msgid "Go on"
+msgstr "Έλα"
+
+msgid "Pause"
+msgstr "Παύση"
+
+msgid "Try all failed ones again"
+msgstr "Δοκιμάστε ξανά όλα τα αποτυχημένα"
+
+msgid "Empty the queue"
+msgstr "Αδειάστε την ουρά"
+
+msgid "Empty the queue?"
+msgstr "Να αδειάσετε την ουρά;"
+
+msgid "Empty"
+msgstr "Άδειο"
+
+msgid "Best on this reader"
+msgstr "Το καλύτερο σε αυτόν τον αναγνώστη"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Σταθερή διάταξη, και για άλλους αναγνώστες και εφαρμογές, αλλά και για άλλες εφαρμογές"
+
+msgid "Nothing"
+msgstr "Τίποτα"
+
+msgid "Margins"
+msgstr "Περιθώρια"
+
+msgid "Margins and page numbers"
+msgstr "Περιθώρια και αριθμοί σελίδων"
+
+msgid "Split"
+msgstr "Σπλιτ"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Δύο σελίδες, η δεξιά πρώτη για το Μάνγκα"
+
+msgid "Turn"
+msgstr "Γυρίστε"
+
+msgid "One page, the reader held sideways"
+msgstr "Μια σελίδα, ο αναγνώστης κρατούσε στο πλάι"
+
+msgid "Turn, then split"
+msgstr "Γύρνα, μετά χωρίσου"
+
+msgid "The whole picture first, then its halves"
+msgstr "Πρώτα ολόκληρη η εικόνα, μετά τα μισά της"
+
+msgid "Leave as they are"
+msgstr "Αφήστε τα όπως είναι"
+
+msgid "Enlarge to the screen"
+msgstr "Μεγέθυνση στην οθόνη"
+
+msgid "Keeps the proportions"
+msgstr "Διατηρεί τις αναλογίες"
+
+msgid "Fill the screen"
+msgstr "Γεμίστε την οθόνη"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Τεντώνει λίγο, το πολύ 6%"
+
+msgid "Never enlarge"
+msgstr "Ποτέ μην μεγεθύνετε"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Οι μικρές σελίδες παραμένουν μικρές, οι μεγάλες πάντα συρρικνώνονται"
+
+msgid "Leave"
+msgstr "Φύγε"
+
+msgid "Close wide gaps between rows"
+msgstr "Κλείστε τα μεγάλα κενά μεταξύ των σειρών"
+
+msgid "Close them both ways"
+msgstr "Κλείστε τα και με τους δύο τρόπους"
+
+msgid "As the source says"
+msgstr "Όπως λέει η πηγή"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Από δεξιά προς τα αριστερά για το ιαπωνικό μάνγκα, και όταν δεν είναι γνωστό"
+
+msgid "Right to left"
+msgstr "Από δεξιά προς τα αριστερά"
+
+msgid "Left to right"
+msgstr "Από αριστερά προς τα δεξιά"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "In the page's colour"
+msgstr "Στο χρώμα της σελίδας"
+
+msgid "White"
+msgstr "Λευκό"
+
+msgid "Black"
+msgstr "Μαύρο"
+
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "Crop"
+msgstr "Περικοπή"
+
+msgid "How boldly to crop"
+msgstr "Πόσο τολμηρά να περικοπεί"
+
+msgid "Only clean paper"
+msgstr "Μόνο καθαρό χαρτί"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "Also over dirty scans"
+msgstr "Επίσης"
+
+msgid "Double pages"
+msgstr "Διπλές σελίδες"
+
+msgid "Reading direction"
+msgstr "Κατεύθυνση ανάγνωσης"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "Gaps between panels"
+msgstr "Χάσματα μεταξύ των πάνελ"
+
+msgid "Cut long strips into screens"
+msgstr "Κόψτε μακριές λωρίδες σε οθόνες"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Για διαδικτυακά κόμικς, κόψτε εκεί που η εικόνα είναι ήρεμη"
+
+msgid "Gamma"
+msgstr "Γάμμα"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Βαθύνει το ασπρόμαυρο"
+
+msgid "Pale scans get real blacks"
+msgstr "Οι ανοιχτόχρωμες σαρώσεις παίρνουν πραγματικά μαύρα"
+
+msgid "Smooth screentones"
+msgstr "Ομαλοί τόνοι οθόνης"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Ενάντια σε κυματιστά μοτίβα σε διακεκομμένες περιοχές"
+
+msgid "Sharpen"
+msgstr "Ακονίστε"
+
+msgid "Borders"
+msgstr "Σύνορα"
+
+msgid "To fill the screen around the page"
+msgstr "Για να γεμίσετε την οθόνη γύρω από τη σελίδα"
+
+msgid "PNG with 16 grays"
+msgstr "με 16 αποχρώσεις του γκρι"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Ακριβώς αυτό που δείχνει η οθόνη"
+
+msgid "JPEG quality"
+msgstr "Ποιότητα"
+
+msgid "normal"
+msgstr "φυσιολογικό"
+
+msgid "Screen"
+msgstr "Οθόνη"
+
+msgid "For comics you want to take to another reader"
+msgstr "Για κόμικς που θέλετε να μεταφέρετε σε άλλο αναγνώστη"
+
+msgid "Back to the usual settings"
+msgstr "Επιστροφή στις συνήθεις ρυθμίσεις"
+
+msgid "How comics are made"
+msgstr "Πώς γίνονται τα κόμικς"
+
+msgid "Each chapter"
+msgstr "Κάθε κεφάλαιο"
+
+msgid "A whole volume"
+msgstr "Ένας ολόκληρος τόμος"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Όπου η πηγή ονομάζει τόμους, άλλα κεφάλαια από μόνα τους"
+
+msgid "Never"
+msgstr "Ποτέ"
+
+msgid "Every 6 hours"
+msgstr "Κάθε 6 ώρες"
+
+msgid "Every 12 hours"
+msgstr "Κάθε 12 ώρες"
+
+msgid "Once a day"
+msgstr "Μία φορά την ημέρα"
+
+msgid "Once a week"
+msgstr "Μία φορά την εβδομάδα"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Περικοπή, διπλές σελίδες, μέγεθος, αποχρώσεις του γκρι, μορφή αρχείου"
+
+msgid "Sites and extension repositories"
+msgstr "Ιστοσελίδες και αποθετήρια επεκτάσεων"
+
+msgid "A file is"
+msgstr "Ένα αρχείο είναι"
+
+msgid "Go on in the background"
+msgstr "Συνέχισε στο παρασκήνιο"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Οι λήψεις συνεχίζουν να εκτελούνται ενώ διαβάζετε ή χρησιμοποιείτε άλλες εφαρμογές"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Κρατήστε τον αναγνώστη ξύπνιο κατά τη διάρκεια της λήψης"
+
+msgid "Notifications"
+msgstr "Ειδοποιήσεις"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "Όταν ολοκληρωθούν οι λήψεις και όταν υπάρχουν νέα κεφάλαια"
+
+msgid "Look for new chapters"
+msgstr "Ψάξτε για νέα κεφάλαια"
+
+msgid "Delete chapters you have finished"
+msgstr "Διαγράψτε κεφάλαια που έχετε ολοκληρώσει"
+
+msgid "Only files this app made"
+msgstr "Μόνο αρχεία που δημιουργήθηκαν από αυτήν την εφαρμογή"
+
+msgid "Smaller pictures from MangaDex"
+msgstr ""
+
+msgid "Faster, and good enough for this screen"
+msgstr "Ταχύτερη και αρκετά καλή για αυτή την οθόνη"
+
+msgid "Show adult sources and manga"
+msgstr "Εμφάνιση πηγών ενηλίκων και μάνγκα"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Manga Downloads"
+msgstr "Λήψεις"
+
+msgid "Follow a series first."
+msgstr "Ακολουθήστε πρώτα μια σειρά."
+
+msgid "Looking for new chapters…"
+msgstr "Ψάχνοντας για νέα κεφάλαια…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d νέο κεφάλαιο"
+msgstr[1] "%d νέα κεφάλαια"
+
+msgid "No new chapters"
+msgstr "Δεν υπάρχουν νέα κεφάλαια"
+
+msgid "Its source is switched off."
+msgstr "Η πηγή του είναι απενεργοποιημένη."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Βρείτε ένα μάνγκα στην περιοχή Περιήγηση ή με την αναζήτηση, στη συνέχεια κατεβάστε κεφάλαια ή ακολουθήστε το. Οι σειρές που παρακολουθείτε εμφανίζονται εδώ, με τον αριθμό των νέων κεφαλαίων."
+
+msgid "Browse"
+msgstr "Περιηγηθείτε"
+
+msgid "Downloads (%d)"
+msgstr ""
+
+msgid "Looked for new chapters %s"
+msgstr "Αναζήτηση νέων κεφαλαίων %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "αυτός ο ιστότοπος ελέγχει για ένα πραγματικό πρόγραμμα περιήγησης και δεν επιτρέπει στον αναγνώστη να εισέλθει"
+
+msgid "the site answered %d"
+msgstr ""
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Πολλές γλώσσες, μεταφρασμένες από ομάδες εθελοντών"
+
+msgid "Chapter %s"
+msgstr ""
+
+msgid "One-shot"
+msgstr "Μία βολή"
+
+msgid "this chapter is encrypted by the site"
+msgstr "αυτό το κεφάλαιο είναι κρυπτογραφημένο από την ιστοσελίδα"
+
+msgid "no pages found"
+msgstr "δεν βρέθηκαν σελίδες"
+
+msgid "not an extension repository"
+msgstr "δεν είναι αποθετήριο επεκτάσεων"
+
+msgid "no sources in it"
+msgstr "δεν υπάρχουν πηγές σε αυτό"
+
+msgid "the server answered %d"
+msgstr ""
+
+msgid "Manga downloaded"
+msgstr "Κατεβάστηκε το μάνγκα"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "%d αρχείο βρίσκεται στη βιβλιοθήκη"
+msgstr[1] "%d αρχεία βρίσκονται στη βιβλιοθήκη"
+
+msgid "page %d: %s"
+msgstr ""
+
+msgid "its source is gone"
+msgstr "Η πηγή του έχει χαθεί"

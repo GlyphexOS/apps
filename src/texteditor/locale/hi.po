@@ -1,0 +1,186 @@
+# texteditor: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "सहेजा नहीं जा सका: %s"
+
+msgid "Saved"
+msgstr "सहेजा गया"
+
+msgid "New text"
+msgstr "नया पाठ"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · बाइनरी फ़ाइल (सिर्फ देखने के लिए)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "इसे संपादित करने के लिए किसी पंक्ति पर टैप करें  ·  पृष्ठों को पलटने के लिए किनारों को स्विच करें या टैप करें"
+
+msgid "End of the file"
+msgstr "फ़ाइल का अंत"
+
+msgid "Line %s"
+msgstr "पंक्ति %s"
+
+msgid "Edit from here"
+msgstr "यहाँ से संपादित करें"
+
+msgid "Insert a line above"
+msgstr "ऊपर एक पंक्ति प्रविष्ट करें"
+
+msgid "Insert a line below"
+msgstr "नीचे एक पंक्ति प्रविष्ट करें"
+
+msgid "Duplicate line"
+msgstr "दोहराई गई पंक्ति"
+
+msgid "Delete line"
+msgstr "पंक्ति मिटाएँ"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "यह एक बाइनरी फ़ाइल है: इसे संपादित करने से इसका नुकसान हो सकता है"
+
+msgid "Lines %d–%d"
+msgstr "पंक्तियाँ %d-%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "फ़ाइल बड़ी है: इसे भाग-भाग कर संपादित करें (एक पंक्ति पर टैप करें)"
+
+msgid "Continued from the top"
+msgstr "ऊपर से जारी रखा"
+
+msgid "“%s” not found"
+msgstr "“%s” नहीं मिला"
+
+msgid "Find"
+msgstr "ढूँढें"
+
+msgid "Save as"
+msgstr "इस रूप में सहेजें"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Replace %s?"
+msgstr "%s को बदलना चाहते हैं?"
+
+msgid "A file with that name exists there."
+msgstr "उस नाम की एक फ़ाइल वहाँ मौजूद है।"
+
+msgid "Replace"
+msgstr "बदलो"
+
+msgid "Save changes to %s?"
+msgstr "परिवर्तनों को %s में सहेजें?"
+
+msgid "Your changes are lost otherwise."
+msgstr "अन्यथा आपके परिवर्तन खो जाएंगे।"
+
+msgid "Don't save"
+msgstr "बचाओ नहीं"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Save as…"
+msgstr "इस रूप में सहेजें…"
+
+msgid "Edit the whole file"
+msgstr "पूरी फ़ाइल का संपादन करें"
+
+msgid "Go to line…"
+msgstr "लाइन पर जाएँ…"
+
+msgid "Go to line (1–%s)"
+msgstr "पंक्ति (1–%s) पर जाएँ"
+
+msgid "Go"
+msgstr "जाएँ"
+
+msgid "Find next"
+msgstr "अगला ढूंढें"
+
+msgid "Don't wrap long lines"
+msgstr "लंबी पंक्तियों को न लपेटें"
+
+msgid "Wrap long lines"
+msgstr "लंबी पंक्तियों को लपेटें"
+
+msgid "Proportional font"
+msgstr "अनुपातिक फ़ॉन्ट"
+
+msgid "Monospace font"
+msgstr "मोनोस्पेस फ़ॉन्ट"
+
+msgid "Text size…"
+msgstr "पाठ आकार…"
+
+msgid "Text size"
+msgstr "पाठ का आकार"
+
+msgid "Small"
+msgstr "छोटा"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Large"
+msgstr "बड़ा"
+
+msgid "Extra large"
+msgstr "बहुत बड़ा"
+
+msgid "Hide line numbers"
+msgstr "पंक्ति संख्या छुपाएँ"
+
+msgid "Show line numbers"
+msgstr "पंक्ति संख्याएँ दिखाएँ"
+
+msgid "Use Unix line endings (LF)"
+msgstr "यूनिक्स लाइन एंडींग (एलएफ) का प्रयोग करें"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "विंडोज लाइन एंडींग (सीआरएलएफ) का उपयोग करें"
+
+msgid "Format JSON"
+msgstr "जेसन फॉर्मेट"
+
+msgid "Reload from the card"
+msgstr "कार्ड से फिर से लोड करें"
+
+msgid "Text Editor"
+msgstr "पाठ संपादक"
+
+msgid "Edit page"
+msgstr "पृष्ठ संपादित करें"
+
+msgid "Cannot open %s: %s"
+msgstr "%s खोल नहीं सकता: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "यह एक बाइनरी फ़ाइल की तरह दिखता है: केवल पढ़ने योग्य दिखाया गया है"
+
+msgid "Start an empty file"
+msgstr "एक खाली फ़ाइल शुरू करें"
+
+msgid "Open a file…"
+msgstr "एक फ़ाइल खोलें…"
+
+msgid "Choose with the file manager"
+msgstr "फ़ाइल प्रबंधक के साथ चुनें"
+
+msgid "Open a text file"
+msgstr "एक पाठ फ़ाइल खोलें"

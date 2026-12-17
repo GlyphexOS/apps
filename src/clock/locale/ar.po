@@ -1,0 +1,441 @@
+# clock: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Sun"
+msgstr "الأحد"
+
+msgid "Mon"
+msgstr "الاثنين"
+
+msgid "Tue"
+msgstr "الثلاثاء"
+
+msgid "Wed"
+msgstr "الأربعاء"
+
+msgid "Thu"
+msgstr "الخميس"
+
+msgid "Fri"
+msgstr "الجمعة"
+
+msgid "Sat"
+msgstr "السبت"
+
+msgid "Sunday"
+msgstr "الأحد"
+
+msgid "Monday"
+msgstr "الاثنين"
+
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+msgid "Thursday"
+msgstr "الخميس"
+
+msgid "Friday"
+msgstr "الجمعة"
+
+msgid "Saturday"
+msgstr "السبت"
+
+msgid "January"
+msgstr "يناير"
+
+msgid "February"
+msgstr "فبراير"
+
+msgid "March"
+msgstr "مارس"
+
+msgid "April"
+msgstr "أبريل"
+
+msgid "May"
+msgstr "مايو"
+
+msgid "June"
+msgstr "يونيو"
+
+msgid "July"
+msgstr "يوليو"
+
+msgid "August"
+msgstr "أغسطس"
+
+msgid "September"
+msgstr "سبتمبر"
+
+msgid "October"
+msgstr "أكتوبر"
+
+msgid "November"
+msgstr "نوفمبر"
+
+msgid "December"
+msgstr "ديسمبر"
+
+msgid "Liberation Sans"
+msgstr "تحرير دون"
+
+msgid "Noto Sans"
+msgstr "نوتو سانس"
+
+msgid "less than a minute"
+msgstr "أقل من دقيقة"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s يوم"
+msgstr[1] "يوم واحد"
+msgstr[2] "يومان"
+msgstr[3] "%s أيام"
+msgstr[4] "%s يومًا"
+msgstr[5] "%s يوم"
+
+msgid "%s min"
+msgstr "%s دقيقة"
+
+msgid "Once"
+msgstr "مرة واحدة"
+
+msgid "Every day"
+msgstr "كل يوم"
+
+msgid "Weekdays"
+msgstr "أيام الأسبوع"
+
+msgid "Weekends"
+msgstr "عطلة نهاية الأسبوع"
+
+msgid "Clock"
+msgstr "الساعة"
+
+msgid "Alarms"
+msgstr "أجهزة إنذار"
+
+msgid "Timer"
+msgstr "مؤقت"
+
+msgid "Stopwatch"
+msgstr "ساعة توقّف"
+
+msgid "Reading"
+msgstr "القراءة"
+
+msgid "The clock is not set yet"
+msgstr "لم يتم بعد ضبط الساعة، لذا فإنه لا يمكن تحديدها"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "ويتم تحديده في المرة التالية التي يتم فيها اتصال الشبكة اللاسلكية."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "لا تنبيه"
+
+msgid "WORLD CLOCKS"
+msgstr "الساعات العالمية"
+
+msgid "+ Add city"
+msgstr "+ أضف مدينة"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "أضف مدناً لرؤية وقتهم بجانب وقتك: الأصدقاء، العائلة، الأماكن التي تسافر إليها."
+
+msgid "Tomorrow"
+msgstr "غداً"
+
+msgid "Yesterday"
+msgstr "البارحة"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "same time"
+msgstr "في نفس الوقت"
+
+msgid "Add a city"
+msgstr "أضف مدينة"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "حتى خمس مدن: اضغط على مدينة واحدة لإزالتها"
+
+msgid "World clock"
+msgstr "ساعة عالمية"
+
+msgid "Move up"
+msgstr "تحرك للأعلى"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "No alarm is on"
+msgstr "لا يوجد منبه"
+
+msgid "Next alarm in %s"
+msgstr "التنبيه التالي في %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "يستيقظ القارئ على إنذاراتها، حتى من النوم. ويقوم الضوء الأمامي بالومضة."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "لا توجد إنذارات بعد. انقر على \"نذير جديد\" للاستيقاظ إلى جهاز كوبو الخاص بك: يضيء ويعرض التنبيه حتى ترفضه أو تضع عليه فترة تأجيل."
+
+msgid "+ New alarm"
+msgstr "+ إنذار جديد"
+
+msgid "Alarm in %s"
+msgstr "إنذار في %s"
+
+msgid "Alarm"
+msgstr "منبه"
+
+msgid "Could not set the alarm: %s"
+msgstr "لم يكن من الممكن تحديد وقت التنبيه: %s"
+
+msgid "Edit alarm"
+msgstr "تحرير التنبيه"
+
+msgid "New alarm"
+msgstr "إنذار جديد"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "−10 min"
+msgstr "-10 دقائق"
+
+msgid "+10 min"
+msgstr "+10 دقائق"
+
+msgid "REPEAT"
+msgstr "أكرر"
+
+msgid "Label"
+msgstr "علامة"
+
+msgid "Snooze"
+msgstr "أخرج من النوم"
+
+msgid "Flash the front light"
+msgstr "ولوحة أمامية متوهجة"
+
+msgid "Delete this alarm"
+msgstr "حذف هذا التنبيه"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Delete this alarm?"
+msgstr "هل تريد حذف هذا التنبيه؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "%s is done"
+msgstr "%s تم"
+
+msgid "%s timer"
+msgstr "%s توقيت"
+
+msgid "Paused"
+msgstr "توقفت"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "سيرتك الذاتية"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "+1 min"
+msgstr "+ دقيقة واحدة"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "−1 min"
+msgstr "-1 دقيقة"
+
+msgid "QUICK"
+msgstr "بسرعة"
+
+msgid "Name: %s"
+msgstr "الاسم: %s"
+
+msgid "none (tap to name it)"
+msgstr "لا شيء (اسحب لتسميته)"
+
+msgid "Start"
+msgstr "بدء"
+
+msgid "Name this timer"
+msgstr "اسمي هذا الموقّت"
+
+msgid "Tea, laundry, nap…"
+msgstr "الشاي، الغسيل، النوم…"
+
+msgid "Lap %s  %s"
+msgstr "الجولة %s  %s"
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "Continue"
+msgstr "متابعة"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "تظهر هنا أرقام الجولات. يستمر تشغيل ساعة التوقيت عندما تغلق التطبيق أو عندما يدخل القارئ في حالة نوم."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "وقت الجولة"
+
+msgid "TOTAL"
+msgstr "المجموع"
+
+msgid " fastest"
+msgstr " أسرع"
+
+msgid " slowest"
+msgstr " أبطأ"
+
+msgid "Lap %s"
+msgstr "الجولة %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "ولم يقبل ليكن هذا الوضع، فأصبحت وظيفته هي أن يقوم بعملية التثبيت"
+
+msgid "time was up"
+msgstr "انتهى الوقت"
+
+msgid "the reader slept"
+msgstr "كان القارئ نائما"
+
+msgid "book closed"
+msgstr "كتاب مغلق"
+
+msgid "Sleepy cat"
+msgstr "قطة نائمة"
+
+msgid "Moon and stars"
+msgstr "القمر والنجوم"
+
+msgid "Cup of tea"
+msgstr "كوب من الشاي"
+
+msgid "Bookworm"
+msgstr "دود الكتاب"
+
+msgid "Sunny day"
+msgstr "يوم مشمس"
+
+msgid "Plain clock"
+msgstr "ساعة بسيطة"
+
+msgid "Lectern's reading timer"
+msgstr "توقيت القراءة على المنصة"
+
+msgid "timer this week"
+msgstr "ساعة هذا الأسبوع"
+
+msgid "timers this week"
+msgstr "ساعة هذا الأسبوع"
+
+msgid "read with a timer"
+msgstr "اقرأ مع توقيت"
+
+msgid "average sitting"
+msgstr "متوسط الجلوس"
+
+msgid "read until the end"
+msgstr "اقرأوا حتى النهاية"
+
+msgid "TIMER SETTINGS"
+msgstr "إعدادات الموقّت"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "تظهر هنا إعدادات توقيت Lectern بمجرد تثبيت Lectern (GlyphexOS 0.9 أو أحدث)."
+
+msgid "Usual length"
+msgstr "الطول المعتاد"
+
+msgid "Picture when the time is up"
+msgstr "تخيل عندما ينتهي الوقت، تخيل أنك تقوم بعملية ما"
+
+msgid "Message"
+msgstr "رسالة"
+
+msgid "Time for a break!"
+msgstr "حان وقت الاستراحة!"
+
+msgid "Finish the page first"
+msgstr "أنتهي من الصفحة أولا"
+
+msgid "On"
+msgstr "مفعّل"
+
+msgid "Off"
+msgstr "متوقف"
+
+msgid "HISTORY"
+msgstr "التاريخ"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "عندما تستخدم توقيت المنصة (التوقيت في أسفل قائمة القراءة)، فإن كل جلسة مدرجة هنا."
+
+msgid "A book"
+msgstr "كتاب"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d دقيقة مخطط لها · قراءة %d دقيقة%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s صفحة"
+msgstr[1] "صفحة واحدة"
+msgstr[2] "صفحتان"
+msgstr[3] "%s صفحات"
+msgstr[4] "%s صفحة"
+msgstr[5] "%s صفحة"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›  (سحب)"
+
+msgid "Clear the timer history?"
+msgstr "هل تريد أن تمحى تاريخ التوقيت؟"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "لا تتأثر إحصاءات القراءة الخاصة بك في الشاشة الرئيسية."
+
+msgid "%s minutes"
+msgstr "%s دقائق"
+
+msgid "Picture"
+msgstr "صورة"
+
+msgid "Message when the time is up"
+msgstr "رسالة عند انتهاء الوقت المحدد"

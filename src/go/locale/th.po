@@ -1,0 +1,171 @@
+# go: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "มือใหม่"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "Expert"
+msgstr "ผู้เชี่ยวชาญ"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "เสมอ"
+
+msgid "Black wins"
+msgstr "สีดำชนะ ดำชนะ"
+
+msgid "White wins"
+msgstr "ขาวชนะ"
+
+msgid "You win"
+msgstr "คุณชนะ"
+
+msgid "The computer wins"
+msgstr "คอมพิวเตอร์ชนะ"
+
+msgid "By %d points."
+msgstr "ด้วย %d คะแนน"
+
+msgid "By %s points."
+msgstr "โดย %s แต้ม"
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "การให้คะแนนพื้นที่: หินที่มีชีวิตและที่อยู่รอบๆ มัน สีเขียวเล็กๆบนกระดานแสดงว่าใครจะได้รับอะไร หินที่มีสีเขียวของสีอื่นถูกถือว่าตาย"
+
+msgid "The computer passes"
+msgstr "คอมพิวเตอร์ผ่าน เข้าระบบได้"
+
+msgid "The computer gives up."
+msgstr "คอมพิวเตอร์ยอมแพ้."
+
+msgid "Go"
+msgstr "ไป"
+
+msgid "New game"
+msgstr "เกมใหม่"
+
+msgid "Thinking…"
+msgstr "กำลังคิด…"
+
+msgid "The game is over"
+msgstr "เกมจบแล้ว หมดเวลาแล้ว"
+
+msgid "Tap again to play there"
+msgstr "คลิกอีกครั้งเพื่อเล่นที่นั่น"
+
+msgid "Black to play"
+msgstr "ดำเล่น สีดำเล่น"
+
+msgid "White to play"
+msgstr "ขาวไป ขาวเล่น"
+
+msgid "Your turn"
+msgstr "ตาคุณ"
+
+msgid "took %d"
+msgstr "ใช้เวลา %d"
+
+msgid "komi %s"
+msgstr "ขอบคุณ %s มาถึงแล้ว"
+
+msgid "Ko: play somewhere else first"
+msgstr "ไปเล่นที่อื่นก่อนสิ"
+
+msgid "That stone would have no liberties"
+msgstr "หินนั้นจะไม่มีอิสระ มันจะไม่สามารถทำอะไรได้เลย"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "%d stones for Black"
+msgstr "หิน %d สำหรับดำ"
+
+msgid "Board"
+msgstr "กระดาน"
+
+msgid "A quarter of an hour"
+msgstr ""
+
+msgid "Play against"
+msgstr "เดิมพันกับ ต่อสู้กับ"
+
+msgid "The computer"
+msgstr "คอมพิวเตอร์"
+
+msgid "A friend, on this reader"
+msgstr "เพื่อนคนหนึ่งที่อ่านหนังสือเล่มนี้"
+
+msgid "Strength"
+msgstr ""
+
+msgid "You are"
+msgstr "ใช่แล้ว คุณเป็น จริงๆ"
+
+msgid "Black (begins)"
+msgstr "ดำ (เริ่ม)"
+
+msgid "White"
+msgstr "ขาว"
+
+msgid "Handicap"
+msgstr "ฮานดิแคป ความพิการ"
+
+msgid "Komi"
+msgstr "โคมิ"
+
+msgid "Points White gets for playing second"
+msgstr "จุดที่ไวท์ได้รับจากการเล่นเป็นตัวที่สอง"
+
+msgid "Pass"
+msgstr "ผ่าน ผ่านแล้ว"
+
+msgid "Pass?"
+msgstr "ผ่านหรือยัง?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "เมื่อทั้งคู่ผ่านไปตามลำดับกัน เกมจบลงและนับคะแนน"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Hint"
+msgstr "คำใบ้"
+
+msgid "Nothing left to gain: pass."
+msgstr "ไม่มีอะไรเหลือให้ได้เลย: ผ่าน"
+
+msgid "Count"
+msgstr "เคาน์ท์ ขอบคุณ"
+
+msgid "Even"
+msgstr ""
+
+msgid "Black leads by %s"
+msgstr "ดำนำ %s"
+
+msgid "White leads by %s"
+msgstr "ขาวนำ %s"
+
+msgid "Rules"
+msgstr "กติกา"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "ผู้เล่นจะต้องแยกกันวางหินลงบนจุดหนึ่ง หลังจากนั้นผู้เล่นก็จะต้องแยกกันวางหินลงบนจุดอื่น หินที่เชื่อมต่อกันโดยไม่มีจุดว่างอยู่ข้างๆ จะถูกเอาออกไป หากมีจุดว่างอยู่ข้างๆ ก็จะถูกนำออกไป ตำแหน่งหนึ่งไม่สามารถซ้ำได้ในเวลาเดียวกัน (ko) แพ้เมื่อไม่มีอะไรเหลือให้ได้ หลังจากสองครั้งที่แพ้ ใครก็ตามที่มีส่วนของกระดานมากกว่าจะชนะ ขาวจะเอาคอมิขึ้นไปอยู่บนสุด"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"

@@ -1,0 +1,361 @@
+# downloads: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "Còn %s"
+
+msgid "%s min left"
+msgstr "Còn %s phút"
+
+msgid "%d h %02d left"
+msgstr "Còn %d giờ %02d phút"
+
+msgid "%s days left"
+msgstr "Còn %s ngày"
+
+msgid "in your library"
+msgstr "trong thư viện của bạn"
+
+msgid "in %s"
+msgstr "trong %s"
+
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Xong  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Lỗi: %s"
+
+msgid "Paused%s"
+msgstr "Đã tạm dừng%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s trong %s"
+
+msgid "Waiting: %s"
+msgstr "Chờ đợi: %s"
+
+msgid "Waiting to start"
+msgstr "Đang chờ bắt đầu"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Đang lấy danh sách tập tin từ đồng nghiệp…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s đồng nghiệp"
+
+msgid "Checking the data on the card…"
+msgstr "Đang kiểm tra dữ liệu trên thẻ…"
+
+msgid "%s of %s"
+msgstr "%s trong %s"
+
+msgid "%s peers%s"
+msgstr "%s đồng nghiệp%s"
+
+msgid " (%s seeds)"
+msgstr " (%s seeds)"
+
+msgid "That did not work"
+msgstr "Nhưng không được"
+
+msgid "Torrent added"
+msgstr "Torrent được thêm vào"
+
+msgid "Magnet link added: finding peers"
+msgstr "Liên kết magnet được thêm vào: tìm kiếm đồng nghiệp"
+
+msgid "Download added"
+msgstr "Tải về đã được thêm vào"
+
+msgid "Try again"
+msgstr "Thử lại"
+
+msgid "Resume"
+msgstr "Tiếp tục đi"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Show in Files"
+msgstr "Hiện trong Tập tin"
+
+msgid "Details"
+msgstr "Chi tiết"
+
+msgid "Remove from the list"
+msgstr "Xoá khỏi danh sách"
+
+msgid "Remove and delete the files"
+msgstr "Xoá và xóa các tập tin"
+
+msgid "Delete the files?"
+msgstr "Xoá tập tin?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Dữ liệu đã tải về sẽ bị xóa khỏi thẻ."
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Nothing downloading"
+msgstr "Không tải về gì cả"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s trong danh sách"
+
+msgid "%s active"
+msgstr "%s đang hoạt động"
+
+msgid "Nothing active"
+msgstr "Không có gì hoạt động cả"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Active"
+msgstr "Sẵn sàng"
+
+msgid "Finished"
+msgstr "Đã đọc xong"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+
+msgid "The copied link"
+msgstr "Liên kết sao chép"
+
+msgid "A link or magnet link…"
+msgstr "Một liên kết hay một liên kết từ trường…"
+
+msgid "Download a link"
+msgstr "Tải xuống một liên kết"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "A .torrent file…"
+msgstr "Một tập tin"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Tải về từ thư mục của bạn hoặc bất cứ nơi nào trên thẻ"
+
+msgid "Choose a torrent"
+msgstr "Chọn một torrent"
+
+msgid "Add a download"
+msgstr "Thêm tải về"
+
+msgid "Size"
+msgstr "Kích thước"
+
+msgid "not known yet"
+msgstr "chưa biết"
+
+msgid "Downloaded"
+msgstr "Tải về"
+
+msgid "Saved to"
+msgstr "Để rồi"
+
+msgid "From"
+msgstr "Từ"
+
+msgid "Pieces"
+msgstr "Miếng"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d of %d  (%s mỗi)"
+
+msgid "Peers"
+msgstr "Đồng nghiệp"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d kết nối  ·  %d đã biết  ·  DHT %d nodes"
+
+msgid "Private"
+msgstr "Tư nhân"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "chỉ có các tracker (không DHT hoặc trao đổi đồng nghiệp)"
+
+msgid "Hash"
+msgstr "Hash"
+
+msgid "Files"
+msgstr "Tệp"
+
+msgid "Trackers"
+msgstr "Điều khiển"
+
+msgid "The file list comes from the peers first…"
+msgstr "Danh sách tập tin đến từ các đồng nghiệp trước tiên…"
+
+msgid "  (seed)"
+msgstr "  (seed)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  has %d%%  ·  %s nhận được%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  chờ đến lượt nó"
+
+msgid "No peer connected right now"
+msgstr "Không có máy nào được kết nối ngay lúc này"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d hạt giống, %d đồng đội"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  lại nữa ở %s"
+
+msgid "%s min"
+msgstr "%s phút"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Không có trackers: các đồng nghiệp đến từ DHT và các đối tác khác"
+
+msgid "No limit"
+msgstr "Không giới hạn"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "Lưu tải về vào"
+
+msgid "Books/Downloads (the library)"
+msgstr "Sách/Tải về (thư viện)"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "Documents"
+msgstr "Tài liệu"
+
+msgid "Put books in the library"
+msgstr "Đặt sách vào thư viện"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, truyện tranh… đi đến Sách/Tải xuống"
+
+msgid "Notifications"
+msgstr "Thông báo"
+
+msgid "When a download is done or fails"
+msgstr "Khi một tải về được hoàn thành hoặc thất bại"
+
+msgid "Stay awake while downloading"
+msgstr "Bạn nên thức dậy khi đang tải xuống"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo không ngủ (Wi-Fi dừng khi nó ngủ)"
+
+msgid "Files at the same time"
+msgstr "Các tập tin cùng một lúc"
+
+msgid "Torrent connections"
+msgstr "Kết nối torrent"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Nhiều hơn có thể nhanh hơn; Wi-Fi có chỗ cho khoảng 12"
+
+msgid "%s peers"
+msgstr "%s đồng nghiệp"
+
+msgid "Speed limit"
+msgstr "Giới hạn tốc độ"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Tìm kiếm các đồng nghiệp không có trackers (được nhiều liên kết magnet yêu cầu)"
+
+msgid "Peer exchange"
+msgstr "Trao đổi đồng nghiệp"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Hãy tìm hiểu thêm về các đồng nghiệp từ những người đã kết nối"
+
+msgid "Clear finished downloads"
+msgstr "Xoá các tải về đã hoàn thành"
+
+msgid "From the list (the files stay)"
+msgstr "Từ danh sách (các tập tin vẫn còn)"
+
+msgid "%s removed from the list"
+msgstr "%s đã được gỡ bỏ khỏi danh sách"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Chỉ tải xuống: torrents không bao giờ tải lên hoặc hạt giống"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Một trình quản lý tải xuống và chương trình khách BitTorrent cho GlyphexOS.\n"
+"\n"
+"Liên kết: http và https, có thể tiếp tục. Torrents: tập tin .torrent và liên kết magnet, trình theo dõi HTTP và UDP, DHT (chỉ đọc) và trao đổi đồng nghiệp. Mỗi mảnh được kiểm tra so với hash của nó.\n"
+"\n"
+"Torrents ở đây chỉ tải xuống: không có gì được cung cấp cho các đồng nghiệp khác, và khi một torrent hoàn thành kết nối của nó đóng.\n"
+"\n"
+"Chỉ tải về những gì bạn được phép."
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Settings"
+msgstr "Cài đặt"

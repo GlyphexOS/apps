@@ -1,0 +1,431 @@
+# clock: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sun"
+msgstr "CN"
+
+msgid "Mon"
+msgstr "Thứ 2"
+
+msgid "Tue"
+msgstr "Thứ 3"
+
+msgid "Wed"
+msgstr "Thứ 4"
+
+msgid "Thu"
+msgstr "Thứ 5"
+
+msgid "Fri"
+msgstr "Thứ 6"
+
+msgid "Sat"
+msgstr "Thứ 7"
+
+msgid "Sunday"
+msgstr "Chủ Nhật"
+
+msgid "Monday"
+msgstr "Thứ Hai"
+
+msgid "Tuesday"
+msgstr "Thứ Ba"
+
+msgid "Wednesday"
+msgstr "Thứ Tư"
+
+msgid "Thursday"
+msgstr "Thứ Năm"
+
+msgid "Friday"
+msgstr "Thứ Sáu"
+
+msgid "Saturday"
+msgstr "Thứ Bảy"
+
+msgid "January"
+msgstr "Tháng 1"
+
+msgid "February"
+msgstr "Tháng 2"
+
+msgid "March"
+msgstr "Tháng 3"
+
+msgid "April"
+msgstr "Tháng 4"
+
+msgid "May"
+msgstr "Tháng 5"
+
+msgid "June"
+msgstr "Tháng 6"
+
+msgid "July"
+msgstr "Tháng 7"
+
+msgid "August"
+msgstr "Tháng 8"
+
+msgid "September"
+msgstr "Tháng 9"
+
+msgid "October"
+msgstr "Tháng 10"
+
+msgid "November"
+msgstr "Tháng 11"
+
+msgid "December"
+msgstr "Tháng 12"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "không đến một phút"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s ngày"
+
+msgid "%s min"
+msgstr "%s phút"
+
+msgid "Once"
+msgstr "Một lần"
+
+msgid "Every day"
+msgstr "Mỗi ngày"
+
+msgid "Weekdays"
+msgstr "Ngày làm việc"
+
+msgid "Weekends"
+msgstr "Cuối tuần"
+
+msgid "Clock"
+msgstr "Đồng hồ"
+
+msgid "Alarms"
+msgstr "Cảnh báo"
+
+msgid "Timer"
+msgstr "Hẹn giờ"
+
+msgid "Stopwatch"
+msgstr "Thời gian"
+
+msgid "Reading"
+msgstr "Đọc"
+
+msgid "The clock is not set yet"
+msgstr "Đồng hồ vẫn chưa được đặt"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "Nó sẽ được thiết lập vào lần kết nối Wi-Fi tiếp theo."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Không có báo thức"
+
+msgid "WORLD CLOCKS"
+msgstr "ĐỒNG HỒ THẾ GIỚI"
+
+msgid "+ Add city"
+msgstr "+ Thêm thành phố"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr ""
+
+msgid "Tomorrow"
+msgstr "Ngày mai"
+
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+msgid "Today"
+msgstr "Hôm nay"
+
+msgid "same time"
+msgstr "cùng một lúc"
+
+msgid "Add a city"
+msgstr "Thêm thành phố"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Đến năm thành phố: nhấn một thành phố để loại bỏ nó"
+
+msgid "World clock"
+msgstr "Đồng hồ thế giới"
+
+msgid "Move up"
+msgstr "Đi lên"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "No alarm is on"
+msgstr "Không có báo động"
+
+msgid "Next alarm in %s"
+msgstr "Sóng báo tiếp theo trong %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Người đọc thức dậy để nghe báo động của nó, thậm chí từ giấc ngủ. Đèn trước nhấp nháy."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Vẫn chưa có báo động. Nhấn vào “Ký hiệu báo thức mới” để được gọi lên bởi Kobo: nó sẽ sáng và hiển thị cảnh báo cho đến khi bạn bỏ qua hoặc ngắt."
+
+msgid "+ New alarm"
+msgstr "+ Sóng báo mới"
+
+msgid "Alarm in %s"
+msgstr "Sóng báo động trong %s"
+
+msgid "Alarm"
+msgstr "Báo thức"
+
+msgid "Could not set the alarm: %s"
+msgstr "Không thể đặt báo thức: %s"
+
+msgid "Edit alarm"
+msgstr "Sửa báo động"
+
+msgid "New alarm"
+msgstr "Sóng báo mới"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "−10 min"
+msgstr "−10 min"
+
+msgid "+10 min"
+msgstr "+10 min"
+
+msgid "REPEAT"
+msgstr "LẶP LẠI"
+
+msgid "Label"
+msgstr "Nhãn"
+
+msgid "Snooze"
+msgstr "Để ngủ"
+
+msgid "Flash the front light"
+msgstr "Đèn trước chớp sáng"
+
+msgid "Delete this alarm"
+msgstr "Xoá báo động này"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Delete this alarm?"
+msgstr "Xoá báo động này?"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "%s is done"
+msgstr "%s đã hoàn thành"
+
+msgid "%s timer"
+msgstr "%s timer"
+
+msgid "Paused"
+msgstr "Ngừng"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Tiếp tục đi"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "+1 min"
+msgstr "+1 phút"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "−1 min"
+msgstr "-1 min"
+
+msgid "QUICK"
+msgstr "NHANH LÊN"
+
+msgid "Name: %s"
+msgstr "Tên: %s"
+
+msgid "none (tap to name it)"
+msgstr "không có (nhấp để đặt tên)"
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "Name this timer"
+msgstr "Đặt tên cho cái đồng hồ này"
+
+msgid "Tea, laundry, nap…"
+msgstr "Trà, giặt ủi… ngủ trưa…"
+
+msgid "Lap %s  %s"
+msgstr "Phần %s  %s"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgid "Lap"
+msgstr ""
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Lượt đi xuất hiện ở đây. Thời gian vẫn tiếp tục chạy khi bạn đóng ứng dụng hoặc máy đọc đang ngủ."
+
+msgid "LAP"
+msgstr "LAPTOP"
+
+msgid "LAP TIME"
+msgstr "THỜI GIAN VÒNG"
+
+msgid "TOTAL"
+msgstr "TỔNG CỘNG"
+
+msgid " fastest"
+msgstr " nhanh nhất"
+
+msgid " slowest"
+msgstr " chậm nhất"
+
+msgid "Lap %s"
+msgstr "Đọc %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Lectern không chấp nhận thiết lập này"
+
+msgid "time was up"
+msgstr "thời gian đã hết"
+
+msgid "the reader slept"
+msgstr "người đọc ngủ"
+
+msgid "book closed"
+msgstr "cuốn sách đóng"
+
+msgid "Sleepy cat"
+msgstr "Mèo ngủ say"
+
+msgid "Moon and stars"
+msgstr "Mặt trăng và các vì sao"
+
+msgid "Cup of tea"
+msgstr "Một cốc trà"
+
+msgid "Bookworm"
+msgstr "Đuôi chuột"
+
+msgid "Sunny day"
+msgstr "Một ngày nắng đẹp"
+
+msgid "Plain clock"
+msgstr "Đồng hồ đơn giản"
+
+msgid "Lectern's reading timer"
+msgstr "Thời gian đọc của bàn giảng"
+
+msgid "timer this week"
+msgstr "timer tuần"
+
+msgid "timers this week"
+msgstr "thời gian trong tuần này"
+
+msgid "read with a timer"
+msgstr "đọc với một đồng hồ đo thời gian"
+
+msgid "average sitting"
+msgstr "trung bình ngồi"
+
+msgid "read until the end"
+msgstr "đọc đến cuối"
+
+msgid "TIMER SETTINGS"
+msgstr "THIẾT LẬP ĐỒNG HỒ"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Các cài đặt đồng hồ của Lectern xuất hiện ở đây sau khi Lectern (GlyphexOS 0.9 hoặc mới hơn) được cài đặt."
+
+msgid "Usual length"
+msgstr "Chiều dài bình thường"
+
+msgid "Picture when the time is up"
+msgstr "Hình ảnh khi thời gian kết thúc"
+
+msgid "Message"
+msgstr "Tin nhắn"
+
+msgid "Time for a break!"
+msgstr "Đến lúc nghỉ ngơi rồi!"
+
+msgid "Finish the page first"
+msgstr "Kết thúc trang trước"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "HISTORY"
+msgstr "LỊCH SỬ"
+
+msgid "Clear"
+msgstr "Xóa sạch"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Khi bạn sử dụng đồng hồ trong Lectern (Đồng hồ ở cuối thực đơn đọc), mỗi lần ngồi đều được liệt kê ở đây."
+
+msgid "A book"
+msgstr "Một cuốn sách"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d min dự kiến · đọc %d min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s trang"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›   (swipe)"
+
+msgid "Clear the timer history?"
+msgstr "Xoá lịch sử đồng hồ không?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Thống kê đọc của bạn trên màn hình chính không bị ảnh hưởng."
+
+msgid "%s minutes"
+msgstr "%s phút"
+
+msgid "Picture"
+msgstr "Hình ảnh"
+
+msgid "Message when the time is up"
+msgstr "Lời nhắn khi thời gian kết thúc"

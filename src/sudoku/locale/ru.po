@@ -1,0 +1,103 @@
+# sudoku: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "Expert"
+msgstr "Эксперт"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s подсказка"
+msgstr[1] "%s подсказки"
+msgstr[2] "%s подсказок"
+
+msgid "  ·  best %s"
+msgstr "  ·  лучший %s"
+
+msgid "Solved!"
+msgstr "Решено!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " с %s подсказками"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Новое лучшее время."
+
+msgid "Look"
+msgstr "Послушай"
+
+msgid "New puzzle"
+msgstr "Новая головоломка"
+
+msgid "Notes: on"
+msgstr "Примечания: он"
+
+msgid "Notes: off"
+msgstr "Примечания: оф"
+
+msgid "Erase"
+msgstr "Стереть"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Hint"
+msgstr "Подсказка"
+
+msgid "More"
+msgstr "Ещё"
+
+msgid "Sudoku"
+msgstr "Судоку"
+
+msgid "Mistakes: shown at once"
+msgstr "Ошибки: показаны сразу"
+
+msgid "Mistakes: hidden"
+msgstr "Ошибки: скрытые"
+
+msgid "Tap to change"
+msgstr "Нажмите"
+
+msgid "Check the board"
+msgstr "Проверьте доску"
+
+msgid "No mistakes so far"
+msgstr "Пока не было ошибок"
+
+msgid "%s wrong"
+msgstr "%s неправильно"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s квадратный м"
+msgstr[1] "%s квадрата"
+msgstr[2] "%s квадратов"
+
+msgid "Start this puzzle again"
+msgstr "Начните эту головоломку заново"
+
+msgid "Best times"
+msgstr "Лучшие времена"
+
+msgid "None yet"
+msgstr "Пока нет"

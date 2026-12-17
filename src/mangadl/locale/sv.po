@@ -1,0 +1,599 @@
+# mangadl: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "Laddar…"
+
+msgid "Not loaded: %s"
+msgstr "Inte lastad: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi är avstängt."
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d nedladdning tillagd"
+msgstr[1] "%d nedladdningar tillagda"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Tillagt. Den startar när Wi-Fi är på."
+
+msgid "in the library"
+msgstr "i biblioteket"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d kap"
+msgstr[1] "%d kapitel"
+
+msgid "Choose chapters"
+msgstr "Välj kapitel"
+
+msgid "Download"
+msgstr "Ladda ner"
+
+msgid "From chapter – to chapter"
+msgstr "Från kapitel – till kapitel"
+
+msgid "For example 1-20"
+msgstr "Till exempel 1-20"
+
+msgid "No such chapters"
+msgstr "Inga sådana kapitel"
+
+msgid "Still coming out"
+msgstr "Det kommer fortfarande ut"
+
+msgid "Finished"
+msgstr "Utläst"
+
+msgid "On hiatus"
+msgstr "Det är en paus"
+
+msgid "Cancelled"
+msgstr "Inställd"
+
+msgid "Download…"
+msgstr "Ladda ner…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Kapitlen finns endast på förlagets egen webbplats."
+
+msgid "No chapters here."
+msgstr "Inga kapitel här."
+
+msgid "The next one (%s)"
+msgstr "Nästa (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "Nästa %d"
+msgstr[1] "Nästa %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Allt är inte här ännu (%d)"
+
+msgid "Download %d chapters?"
+msgstr "Ladda ner %d kapitel?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Det tar ett tag och en del av kortet. Det pågår i bakgrunden."
+
+msgid "From … to …"
+msgstr "Från … till…"
+
+msgid "Choose…"
+msgstr "Välj…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Ladda inte ner nya kapitel av sig själv"
+
+msgid "Download new chapters by itself"
+msgstr "Ladda ner nya kapitel av sig själv"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Nya kapitel laddas ner när de kommer ut, och nya böcker kan köpas direkt."
+
+msgid "Off"
+msgstr "Av"
+
+msgid "Stop following"
+msgstr "Sluta följa"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Följd: du får information om nya kapitel."
+
+msgid "Order"
+msgstr "Ordning"
+
+msgid "Read"
+msgstr "Läs"
+
+msgid "Download again"
+msgstr "Ladda ner igen"
+
+msgid "Delete the file"
+msgstr "Radera filen"
+
+msgid "Already in the queue"
+msgstr "Redan i kö"
+
+msgid "Following"
+msgstr "Följer"
+
+msgid "Follow"
+msgstr "Följ"
+
+msgid "Nothing found"
+msgstr "Inget hittades"
+
+msgid "Popular"
+msgstr "Populärt"
+
+msgid "New chapters"
+msgstr "Nya kapitel"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Search %s"
+msgstr "Sök i %s"
+
+msgid "Languages"
+msgstr "Språk"
+
+msgid "Made with"
+msgstr "Tillverkad av"
+
+msgid "found out when first opened"
+msgstr "fick reda på när jag först öppnade"
+
+msgid "It is found out again the next time."
+msgstr "Det får man reda på igen nästa gång, och det är ju inte så konstigt."
+
+msgid "Several languages"
+msgstr "Flera språk"
+
+msgid "Languages on MangaDex"
+msgstr "Språk på MangaDex"
+
+msgid "Searching…"
+msgstr "Söker…"
+
+msgid "Search all sources"
+msgstr "Sök i alla källor"
+
+msgid "Sources"
+msgstr "Källor"
+
+msgid "Tap to switch a source on"
+msgstr "Tryck för att slå på en källa"
+
+msgid "Nothing here for this language."
+msgstr "Inget här för det här språket."
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "All languages"
+msgstr "Alla språk"
+
+msgid "Loading the list of sources…"
+msgstr "Laddar listan över källor…"
+
+msgid "Extension repository"
+msgstr "Tilläggsarkiv"
+
+msgid "Address of the repository"
+msgstr "Adress till förrådet"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "Switch this source off"
+msgstr "Stäng av den här källan"
+
+msgid "Sources of %s…"
+msgstr "Källor till %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d källa"
+msgstr[1] "%d källor"
+
+msgid "Remove this repository"
+msgstr "Ta bort detta förråd"
+
+msgid "Add an extension repository…"
+msgstr "Lägg till en tilläggsdatabas…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Adressen du använder i Mihon eller en av dess grenar"
+
+msgid "How sources work"
+msgstr "Hur källorna fungerar"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Håll ned en för att stänga av den"
+
+msgid "Stopped: %s"
+msgstr "Stoppad: %s"
+
+msgid "making the comic"
+msgstr "gör serietidningen"
+
+msgid "page %d of %d"
+msgstr "sida %d av %d"
+
+msgid "waiting"
+msgstr "väntar"
+
+msgid "Try again"
+msgstr "Försök igen"
+
+msgid "Do this one next"
+msgstr "Gör det här nästa gång"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Downloads"
+msgstr "Nedladdningar"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d fil"
+msgstr[1] "%d filer"
+
+msgid "Nothing is being downloaded."
+msgstr "Ingenting hämtas."
+
+msgid "Go on"
+msgstr "Fortsätt"
+
+msgid "Pause"
+msgstr "Paus"
+
+msgid "Try all failed ones again"
+msgstr "Försök alla misslyckade en gång till"
+
+msgid "Empty the queue"
+msgstr "Töm kön"
+
+msgid "Empty the queue?"
+msgstr "Tömma kön?"
+
+msgid "Empty"
+msgstr "Tomt"
+
+msgid "Best on this reader"
+msgstr "Bäst på den här läsaren"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Fast layout, även för andra läsare och appar"
+
+msgid "Nothing"
+msgstr "Ingenting"
+
+msgid "Margins"
+msgstr "Marginaler"
+
+msgid "Margins and page numbers"
+msgstr "Marginaler och sidnummer"
+
+msgid "Split"
+msgstr "Split"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Två sidor, den högra först för manga och den vänstra för anime"
+
+msgid "Turn"
+msgstr "Vänd"
+
+msgid "One page, the reader held sideways"
+msgstr "En sida, läsaren höll i sidled"
+
+msgid "Turn, then split"
+msgstr "Vänd, dela sedan"
+
+msgid "The whole picture first, then its halves"
+msgstr "Hela bilden först, sedan dess halvor"
+
+msgid "Leave as they are"
+msgstr "Lämna dem som de är"
+
+msgid "Enlarge to the screen"
+msgstr "Förstora till skärmen"
+
+msgid "Keeps the proportions"
+msgstr "Behåller proportionerna"
+
+msgid "Fill the screen"
+msgstr "Fyll skärmen"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Stretcher lite, som mest 6 %"
+
+msgid "Never enlarge"
+msgstr "Förstora aldrig"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Små sidor förblir små, stora krymper alltid"
+
+msgid "Leave"
+msgstr "Gå"
+
+msgid "Close wide gaps between rows"
+msgstr "Stäng breda mellanrum mellan raderna"
+
+msgid "Close them both ways"
+msgstr "Stäng dem på båda sidor"
+
+msgid "As the source says"
+msgstr "Som källan säger"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Höger till vänster för japansk manga, och när det inte är känt"
+
+msgid "Right to left"
+msgstr "Höger till vänster"
+
+msgid "Left to right"
+msgstr "Från vänster till höger"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "In the page's colour"
+msgstr "I sidans färg"
+
+msgid "White"
+msgstr "Vit"
+
+msgid "Black"
+msgstr "Svart"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "Crop"
+msgstr "Beskärning"
+
+msgid "How boldly to crop"
+msgstr "Hur djärvt att beskära"
+
+msgid "Only clean paper"
+msgstr "Endast rent papper"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Also over dirty scans"
+msgstr "Också över smutsiga skanningar"
+
+msgid "Double pages"
+msgstr "Dubbla sidor"
+
+msgid "Reading direction"
+msgstr "Läsriktning"
+
+msgid "Size"
+msgstr "Storlek"
+
+msgid "Gaps between panels"
+msgstr "Mellanrum mellan panelerna"
+
+msgid "Cut long strips into screens"
+msgstr "Skär långa remsor till skärmar"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "För webtoons; klippa där bilden är lugn"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1,0 lämnar gråttonerna ensamma; mer är mörkare"
+
+msgid "Deepen black and white"
+msgstr "Fördjupa svart och vitt"
+
+msgid "Pale scans get real blacks"
+msgstr "Bleka skanningar får riktiga svarta"
+
+msgid "Smooth screentones"
+msgstr "Jämna skärmtoner"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Mot vågiga mönster i prickade områden; lite mjukare"
+
+msgid "Sharpen"
+msgstr "Vässa"
+
+msgid "Borders"
+msgstr "Gränser"
+
+msgid "To fill the screen around the page"
+msgstr "För att fylla skärmen runt sidan"
+
+msgid "PNG with 16 grays"
+msgstr "PNG med 16 gråtoner"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Exakt vad skärmen visar; större filer än JPEG"
+
+msgid "JPEG quality"
+msgstr "JPEG-kvalitet"
+
+msgid "normal"
+msgstr "normal"
+
+msgid "Screen"
+msgstr "Skärm"
+
+msgid "For comics you want to take to another reader"
+msgstr "För serier som du vill ta med till en annan läsare"
+
+msgid "Back to the usual settings"
+msgstr "Tillbaka till de vanliga inställningarna"
+
+msgid "How comics are made"
+msgstr "Hur serietidningar görs"
+
+msgid "Each chapter"
+msgstr "Varje kapitel"
+
+msgid "A whole volume"
+msgstr "En hel volym"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Där källan namnger volymer; andra kapitel på egen hand"
+
+msgid "Never"
+msgstr "Aldrig"
+
+msgid "Every 6 hours"
+msgstr "Var sjätte timme"
+
+msgid "Every 12 hours"
+msgstr "Var 12"
+
+msgid "Once a day"
+msgstr "En gång om dagen"
+
+msgid "Once a week"
+msgstr "En gång i veckan"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Beskärning, dubbla sidor, storlek, gråskala, filformat"
+
+msgid "Sites and extension repositories"
+msgstr "Webbplatser och tilläggsarkiv"
+
+msgid "A file is"
+msgstr "En fil är"
+
+msgid "Go on in the background"
+msgstr "Fortsätt i bakgrunden"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Nedladdningar fortsätter att köras medan du läser eller använder andra appar"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Håll läsaren vaken under nedladdningen"
+
+msgid "Notifications"
+msgstr "Aviseringar"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "När nedladdningarna är klara och när det finns nya kapitel"
+
+msgid "Look for new chapters"
+msgstr "Leta efter nya kapitel"
+
+msgid "Delete chapters you have finished"
+msgstr "Radera kapitel som du har läst färdigt"
+
+msgid "Only files this app made"
+msgstr "Endast filer som denna app skapat"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "Mindre bilder från MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Snabbare och tillräckligt bra för den här skärmen"
+
+msgid "Show adult sources and manga"
+msgstr "Visa vuxenkällor och manga"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Manga Downloads"
+msgstr "Manga nedladdningar"
+
+msgid "Follow a series first."
+msgstr "Följ en serie först."
+
+msgid "Looking for new chapters…"
+msgstr "Letar efter nya kapitel…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d nytt kapitel"
+msgstr[1] "%d nya kapitel"
+
+msgid "No new chapters"
+msgstr "Inga nya kapitel"
+
+msgid "Its source is switched off."
+msgstr "Källan är avstängd."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Hitta en manga under Bläddra eller med sökfunktionen, ladda sedan ner kapitel eller följ den. Här visas de serier du följer, med antalet nya kapitel."
+
+msgid "Browse"
+msgstr "Bläddra"
+
+msgid "Downloads (%d)"
+msgstr "Nedladdningar (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "Sökte efter nya kapitel %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "den här webbplatsen kontrollerar om det är en riktig webbläsare och släpper inte in läsaren"
+
+msgid "the site answered %d"
+msgstr "webbplatsen svarade %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Många språk, översatta av volontärgrupper"
+
+msgid "Chapter %s"
+msgstr "Kapitel %s"
+
+msgid "One-shot"
+msgstr "Ett skott"
+
+msgid "this chapter is encrypted by the site"
+msgstr "detta kapitel är krypterat av webbplatsen"
+
+msgid "no pages found"
+msgstr "inga sidor hittades"
+
+msgid "not an extension repository"
+msgstr "inte ett tilläggsarkiv"
+
+msgid "no sources in it"
+msgstr "inga källor i den"
+
+msgid "the server answered %d"
+msgstr "servern svarade %d"
+
+msgid "Manga downloaded"
+msgstr "Mangan har laddats ner"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "%d fil finns i biblioteket"
+msgstr[1] "%d filer finns i biblioteket"
+
+msgid "page %d: %s"
+msgstr "sida %d: %s"
+
+msgid "its source is gone"
+msgstr "dess källa är borta"

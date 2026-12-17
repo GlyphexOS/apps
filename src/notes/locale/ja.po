@@ -1,0 +1,150 @@
+# notes: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "タイトルなしのメモ"
+
+msgid "Could not save: %s"
+msgstr "保存できませんでした: %s"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Today %s"
+msgstr "今日は %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "%d / %d ページ  ·  "
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete “%s”?"
+msgstr "“%s”を削除しますか？"
+
+msgid "The note is deleted from the SD card."
+msgstr "メモはSDカードから削除されます。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Note deleted"
+msgstr "ノート削除"
+
+msgid "New note"
+msgstr "新しいメモ"
+
+msgid "The first line is the title…"
+msgstr "最初の行はタイトル…"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "The book is no longer in the library"
+msgstr "図書館に本はなくなった"
+
+msgid "Cannot open the book"
+msgstr "本を開けません"
+
+msgid "Bookmark: %s"
+msgstr "ブックマーク: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "好きな章: %s"
+
+msgid "%s note%s"
+msgstr "%s ノート %s"
+
+msgid "Open book"
+msgstr "開けた本を見て"
+
+msgid "Edit note"
+msgstr "メモを編集します"
+
+msgid "Add note"
+msgstr "メモを追加"
+
+msgid "Note"
+msgstr "メモ"
+
+msgid "Delete this %s?"
+msgstr "この %s を削除しますか？"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Book"
+msgstr "本"
+
+msgid "note"
+msgstr "注意"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Highlights"
+msgstr "ハイライト"
+
+msgid "Notes"
+msgstr "メモ"
+
+msgid "Bookmarks"
+msgstr "ブックマーク"
+
+msgid "Favourites"
+msgstr "お気に入り"
+
+msgid "Nothing here."
+msgstr "何もない　ここは何もない。"
+
+msgid "Add a note about this book"
+msgstr "この本についてのメモを追加してください"
+
+msgid "Note on %s"
+msgstr "%s に関する注釈"
+
+msgid "the book"
+msgstr "本だよ"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "まだブックノートはありません。 読むときは、単語を長押ししてハイライトしたりメモを追加したり、ページの右上角を長押ししてブックマークしたりできます。"
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "まだお気に入りはありません。 本のテキストを選択して星をタップするか、目次の章を長押しします。"
+
+msgid "My notes"
+msgstr "私のメモです"
+
+msgid "Book notes"
+msgstr "ノート"
+
+msgid "(empty)"
+msgstr "(空)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%sつのハイライト"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s枚"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s本のブックマーク"
+
+msgid "%s favourite%s"
+msgstr "%s ファミリーリスト %s"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Rename note"
+msgstr "メモの名前を変更します"

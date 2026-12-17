@@ -1,0 +1,120 @@
+# reversi: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "초보"
+
+msgid "Sees one move ahead and makes mistakes"
+msgstr "한 번의 이동을 보고 실수를 저지른다"
+
+msgid "Easy"
+msgstr "쉬움"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Hard"
+msgstr "어려움"
+
+msgid "Expert"
+msgstr "전문가"
+
+msgid "Thinks up to six seconds, plays the end perfectly"
+msgstr ""
+
+msgid "A draw"
+msgstr "무승부"
+
+msgid "Black wins"
+msgstr "검정이 이긴다"
+
+msgid "White wins"
+msgstr "백이 이긴다"
+
+msgid "You win"
+msgstr "이겼습니다"
+
+msgid "The computer wins"
+msgstr "컴퓨터가 이긴다"
+
+msgid "Black %d, white %d"
+msgstr "검정색 %d, 흰색 %d"
+
+msgid "Black cannot move and passes"
+msgstr "검은색은 이동할 수 없고"
+
+msgid "White cannot move and passes"
+msgstr "백은 이동할 수 없고"
+
+msgid "Reversi"
+msgstr "리버시"
+
+msgid "New game"
+msgstr "새 게임"
+
+msgid "Thinking…"
+msgstr "생각 중…"
+
+msgid "The game is over"
+msgstr "게임은 끝났어요"
+
+msgid "Black to play"
+msgstr "검정색이 플레이합니다"
+
+msgid "White to play"
+msgstr "백이 간다"
+
+msgid "Your turn"
+msgstr "내 차례"
+
+msgid "Two players"
+msgstr "플레이어 두 명"
+
+msgid "Play against"
+msgstr "맞서 플레이하세요"
+
+msgid "The computer"
+msgstr "컴퓨터"
+
+msgid "A friend, on this reader"
+msgstr "친구가 이 리더에요"
+
+msgid "Strength"
+msgstr "강도"
+
+msgid "You are"
+msgstr "네가 그래"
+
+msgid "Black (begins)"
+msgstr "블랙 (시작)"
+
+msgid "White"
+msgstr "흰색"
+
+msgid "Show where one can play"
+msgstr "누가 어디서 연주할 수 있는지 보여줘"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "Undo"
+msgstr "실행 취소"
+
+msgid "Hint"
+msgstr "힌트"
+
+msgid "Rules"
+msgstr "규칙"
+
+msgid "Place a disc so that a row of the other colour lies between it and another disc of yours: they all turn to your colour. Whoever cannot do that passes. When nobody can move, the one with more discs wins. Corners are never turned back."
+msgstr "원반을 놓으면 다른 색깔의 줄이 그 원반과 당신의 다른 원반 사이에 있게 되고, 모두 당신의 색깔로 바뀐다. 그렇게 못하는 사람은 통과한다. 아무도 이동할 수 없을 때는 더 많은 원반을 가진 사람이 승리한다. 코너는 결코 되돌아가지 않습니다."
+
+msgid "OK"
+msgstr "좋아요"

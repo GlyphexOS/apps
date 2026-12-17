@@ -1,0 +1,171 @@
+# go: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Beginner"
+msgstr "مبتدئ"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "Expert"
+msgstr "خبير"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "يفكر لمدة تصل إلى اثنتي عشرة ثانية في كل حركة"
+
+msgid "A draw"
+msgstr "تعادل"
+
+msgid "Black wins"
+msgstr "الأسود يفوز"
+
+msgid "White wins"
+msgstr "يفوز الأبيض"
+
+msgid "You win"
+msgstr "لقد فزت"
+
+msgid "The computer wins"
+msgstr "يفوز الحاسوب"
+
+msgid "By %d points."
+msgstr "بنسبة %d نقاط."
+
+msgid "By %s points."
+msgstr "بـ %s نقاط."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "تسجيل نقاط المنطقة: الأحجار الحية والأماكن المحيطة بها. تبين المربعات الصغيرة على اللوح من يحصل على ماذا؛ وتعتبر الأحجار التي بها مربع اللون الآخر ميتة."
+
+msgid "The computer passes"
+msgstr "ويستجيب الحاسوب"
+
+msgid "The computer gives up."
+msgstr "يستسلم الحاسوب."
+
+msgid "Go"
+msgstr "انتقال"
+
+msgid "New game"
+msgstr "لعبة جديدة"
+
+msgid "Thinking…"
+msgstr "يفكر…"
+
+msgid "The game is over"
+msgstr "انتهت اللعبة"
+
+msgid "Tap again to play there"
+msgstr "انقر مرة أخرى لتشغيله هناك"
+
+msgid "Black to play"
+msgstr "الأسود يلعب"
+
+msgid "White to play"
+msgstr "الأبيض يلعب"
+
+msgid "Your turn"
+msgstr "دورك"
+
+msgid "took %d"
+msgstr "استغرق %d"
+
+msgid "komi %s"
+msgstr "أنا %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "كو: لعب في مكان آخر أولا"
+
+msgid "That stone would have no liberties"
+msgstr "فلن يكون لهذا الحجر أي حريات، ولن يكون له أي حريات"
+
+msgid "None"
+msgstr "بلا"
+
+msgid "%d stones for Black"
+msgstr "%d حجر للأسود"
+
+msgid "Board"
+msgstr "لوح خشبي"
+
+msgid "A quarter of an hour"
+msgstr "ربع ساعة"
+
+msgid "Play against"
+msgstr "اللعب ضد"
+
+msgid "The computer"
+msgstr "الحاسوب"
+
+msgid "A friend, on this reader"
+msgstr ""
+
+msgid "Strength"
+msgstr "القوة"
+
+msgid "You are"
+msgstr "أنت كذلك"
+
+msgid "Black (begins)"
+msgstr "الأسود (يبدأ)"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "Handicap"
+msgstr "الإعاقة"
+
+msgid "Komi"
+msgstr "كومي"
+
+msgid "Points White gets for playing second"
+msgstr "النقاط التي يحصل عليها الأبيض للعب في المركز الثاني"
+
+msgid "Pass"
+msgstr "حصل على النجاح"
+
+msgid "Pass?"
+msgstr "مرور؟"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "وعندما يمر كلاهما تلو الآخر، تنتهي اللعبة ويتم العد."
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Hint"
+msgstr "تلميح"
+
+msgid "Nothing left to gain: pass."
+msgstr "لم يبق شيء للحصول عليه: المرور."
+
+msgid "Count"
+msgstr "العد"
+
+msgid "Even"
+msgstr "زوج"
+
+msgid "Black leads by %s"
+msgstr "الأسود يتقدم بنسبة %s"
+
+msgid "White leads by %s"
+msgstr "الأبيض يتقدم بنسبة %s"
+
+msgid "Rules"
+msgstr "القواعد"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "يتناوب اللاعبون على وضع حجر على نقطة. وتُزال الأحجار المتصلة التي لا توجد نقطة فارغة بجانبها. لا يجوز تكرار وضع ما في وقت واحد (كو). تمر عندما لا يبقى شيء لكسب؛ وبعد مرتين، يفوز من يحتفظ بأكثر من اللوح، ويحصل الأبيض على كومي في القمة."
+
+msgid "OK"
+msgstr "حسنا"

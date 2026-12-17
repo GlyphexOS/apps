@@ -1,0 +1,69 @@
+# minesweeper: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Beginner"
+msgstr "مبتدئ"
+
+msgid "Intermediate"
+msgstr "المستوى المتوسط"
+
+msgid "Expert"
+msgstr "خبير"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Cleared!"
+msgstr "لقد تم إخلاء الطريق!"
+
+msgid "Boom!"
+msgstr "بوم!"
+
+msgid "Time %s s%s"
+msgstr "التوقيت %s ثانية%s"
+
+msgid " · a new best time"
+msgstr " · أفضل وقت جديد"
+
+msgid "You opened a mine."
+msgstr "لقد فتحت منجماً."
+
+msgid "Look"
+msgstr "انظر"
+
+msgid "New game"
+msgstr "لعبة جديدة"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s ألغام متبقية"
+
+msgid "  ·  best %s s"
+msgstr "  ·  أفضل %s س"
+
+msgid "Flag: on"
+msgstr "العلم: قيد التشغيل"
+
+msgid "Flag: off"
+msgstr "العلم: معطل"
+
+msgid "Level"
+msgstr "المستوى"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s، %s ألغام%s"
+
+msgid " · best %s s"
+msgstr " · أفضل %s س"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s، %s ألغام (نقر للتغيير)"
+
+msgid "Columns, rows, mines"
+msgstr "أعمدة، صفوف، ألغام"
+
+msgid "Play"
+msgstr "اللعب"

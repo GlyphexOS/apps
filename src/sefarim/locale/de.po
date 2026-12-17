@@ -83,16 +83,16 @@ msgid "Genesis 1:3, Berakhot 2a, Rashi, or any words"
 msgstr "1"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "Search the texts for “%s”"
-msgstr "Suche in den Texten nach „%s"
+msgstr "Suche in den Texten nach „%s“”"
 
 msgid "Bookmarks and notes"
 msgstr "Lesezeichen und Notizen"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Halten Sie beim Lesen eine Passage gedrückt, um sie als Lesezeichen zu markieren oder eine Notiz zu schreiben."
+msgstr "Halten Sie beim Lesen eine Passage gedrückt, um ein Lesezeichen zu setzen oder eine Notiz zu schreiben."
 
 msgid "History"
 msgstr "Verlauf"
@@ -115,7 +115,7 @@ msgid "Delete the texts?"
 msgstr "Die Texte löschen?"
 
 msgid "They are loaded again when you open them."
-msgstr "Sie werden beim Öffnen wieder geladen und können sofort wieder verwendet werden."
+msgstr "Beim Öffnen werden sie wieder geladen, d."
 
 msgid "Delete"
 msgstr "Löschen"
@@ -145,7 +145,7 @@ msgid ""
 msgstr ""
 "Die Texte, Übersetzungen und Verbindungen stammen von Sefaria.org, einer gemeinnützigen Bibliothek jüdischer Texte. Jeder Text trägt seine eigene Lizenz, die am Ende des Textes angegeben ist.\n"
 "\n"
-"Hebräische Schriftart: Noto Serif Hebrew (SIL Open Font License) mit 16-stelligen Zeichen."
+"Hebräische Schriftart: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "OK"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "DAS LERNEN VON HEUTE"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Schalten Sie WLAN ein, um die wöchentliche Portion, Daf Yomi und mehr zu sehen: Daf Yomi ist eine wöchentliche Portion."
+msgstr ""
 
 msgid "Loading…"
 msgstr "Wird geladen…"
@@ -256,7 +256,7 @@ msgid "Translation language"
 msgstr "Übersetzungssprache"
 
 msgid "English is used where a text has no translation in it"
-msgstr ""
+msgstr "Englisch wird verwendet, wenn ein Text keine Übersetzung enthält"
 
 msgid "This text could not be loaded: %s"
 msgstr "Dieser Text konnte nicht geladen werden: %s"
@@ -265,10 +265,10 @@ msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
 msgstr "WLAN ist deaktiviert. Texte, die Sie zuvor gelesen oder gespeichert haben, öffnen Sie ohne sie."
 
 msgid "This is the beginning"
-msgstr "Das ist der Anfang, das ist der Beginn"
+msgstr "Das ist der Anfang"
 
 msgid "This is the end"
-msgstr "Das ist das Ende, das Ende"
+msgstr "Das ist das Ende"
 
 msgid "Contents"
 msgstr "Inhalt"
@@ -292,13 +292,13 @@ msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the mi
 msgstr "Halten Sie eine Passage für ihre Kommentare, das Wörterbuch und Notizen bereit. Tippen Sie auf die Mitte, um das Menü zu öffnen."
 
 msgid "The contents could not be loaded: %s"
-msgstr "Der Inhalt konnte nicht geladen werden: Die Seite existiert nicht: %s"
+msgstr "Der Inhalt konnte nicht geladen werden: %s"
 
 msgid "Save %s on the reader?"
 msgstr "%s auf dem Lesegerät speichern?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Jeder Teil wird einmal geladen, sodass das ganze Buch ohne WLAN gelesen werden kann und jeder Teil auch ohne Internetverbindung gelesen werden kann."
+msgstr "Jeder Teil wird einmal geladen, sodass das gesamte Buch auch ohne WLAN gelesen werden kann."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Es ist bereits gespeichert."

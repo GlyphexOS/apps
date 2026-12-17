@@ -1,0 +1,311 @@
+# dictionary: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Also:"
+msgstr "Också:"
+
+msgid "Did you mean?"
+msgstr "Menade du?"
+
+msgid "Starts like it"
+msgstr "Det börjar så här"
+
+msgid "“%s” is not in %s"
+msgstr "”%s” finns inte i %s"
+
+msgid "any dictionary: none is switched on."
+msgstr "någon ordbok: ingen är påslagen."
+
+msgid "your dictionaries"
+msgstr "dina ordböcker"
+
+msgid "Added to favourites"
+msgstr "Tillagd i favoriter"
+
+msgid "Removed from favourites"
+msgstr "Borttagen från favoriter"
+
+msgid "Random word"
+msgstr "Slumpmässigt ord"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Reset flashcard progress"
+msgstr "Återställ bildkortsförlopp"
+
+msgid "Card reset"
+msgstr "Kort återställs"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   ”%s” är en form av ”%s"
+
+msgid "Type a word"
+msgstr "Skriv ett ord"
+
+msgid "recent"
+msgstr "senaste"
+
+msgid "did you mean?"
+msgstr "menade du?"
+
+msgid "No matches"
+msgstr "Inga matchningar"
+
+msgid "Look up"
+msgstr "Slå upp"
+
+msgid "box %s"
+msgstr "box %s"
+
+msgid "Remove from favourites"
+msgstr "Ta bort från favoriter"
+
+msgid "in %s"
+msgstr "i %s"
+
+msgid "Recent searches"
+msgstr "Senaste sökningarna"
+
+msgid "Favourites"
+msgstr "Favoriter"
+
+msgid "Words from your books"
+msgstr "Ord ur dina böcker"
+
+msgid "Words you look up appear here."
+msgstr "Ord du slår upp visas här."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Tryck på stjärnan på en definition för att behålla ordet här. Favoriter är också dina bildkort."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Här visas de ord du slår upp när du läser i Lectern, tillsammans med den bok de kommer från."
+
+msgid "Clear"
+msgstr "Rensa"
+
+msgid "Clear recent searches?"
+msgstr "Rensa de senaste sökningarna?"
+
+msgid "Forget words from your books?"
+msgstr "Har du glömt bort ord från dina böcker?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "Listan över ord som du har slagit upp medan du läste rensas."
+
+msgid "Flashcards"
+msgstr "Kort"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "Dina bildkort är dina favoritord%s. Stämpla ett ord på dess definition för att lägga till det i listan."
+
+msgid " and the words you looked up while reading"
+msgstr " och de ord du letade upp när du läste"
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "All done"
+msgstr "Allt är klart"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"Nästa kommer i %s dag%s."
+
+msgid "Review all anyway"
+msgstr "Granska allt ändå"
+
+msgid "Done for today"
+msgstr "Klart för idag"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d kom ihåg, %d att träna igen"
+
+msgid "box %s of 5"
+msgstr "låda %s av 5"
+
+msgid "new card"
+msgstr "nytt kort"
+
+msgid "(no definition found)"
+msgstr "(ingen definition hittades)"
+
+msgid "Do you know what it means?"
+msgstr "Vet du vad det betyder?"
+
+msgid "Card %d of %d"
+msgstr "Kort %d av %d"
+
+msgid "Finished"
+msgstr "Utläst"
+
+msgid "Show the meaning"
+msgstr "Visa betydelsen"
+
+msgid "Again"
+msgstr "Igen"
+
+msgid "I knew it"
+msgstr "Jag visste det"
+
+msgid "No dictionary is switched on"
+msgstr "Ingen ordbok är påslagen"
+
+msgid "Dictionary"
+msgstr "Ordbok"
+
+msgid "Browse which dictionary?"
+msgstr "Bläddra i vilken ordbok?"
+
+msgid "‹  Previous"
+msgstr "‹  Föregående"
+
+msgid "Next  ›"
+msgstr "Nästa ›"
+
+msgid "%s words%s"
+msgstr "%s ord%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  i mappen Ordlistor"
+
+msgid "  ·  included"
+msgstr "  ·  ingår"
+
+msgid "Move up"
+msgstr "Gå uppåt"
+
+msgid "About this dictionary"
+msgstr "Om den här ordboken"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s poster\n"
+"%s"
+
+msgid "No description."
+msgstr "Ingen beskrivning finns tillgänglig."
+
+msgid "Dictionaries"
+msgstr "Ordböcker"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Ingen ordbok är installerad. Kopiera en StarDict-ordbok (.ifo, .idx och .dict eller .dict.dz-filer) till mappen Ordböcker (/home/reader/Dictionaries) via USB eller FTP."
+
+msgid "Help"
+msgstr "Hjälp"
+
+msgid "Adding dictionaries"
+msgstr "Lägga till ordböcker"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS läser StarDict-ordböcker: kopiera .ifo, .idx och .dict (eller .dict.dz)-filerna, i en mapp eller lösa, till Ordböcker på kortet (/home/reader/Dictionaries) via USB eller FTP, tryck sedan på Skanna om.\n"
+"\n"
+"Tryck på en ordlista för att sätta på eller stänga av den. Lectern använder samma ordböcker."
+
+msgid "Rescan"
+msgstr "Återuppta"
+
+msgid "%s dictionar%s found"
+msgstr "%s ordlistan%s hittades"
+
+msgid "Small"
+msgstr "Liten"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Large"
+msgstr "Stor"
+
+msgid "Text size"
+msgstr "Textstorlek"
+
+msgid "Word of the day"
+msgstr "Dagens ord"
+
+msgid "On the first screen"
+msgstr "På den första skärmen"
+
+msgid "Remember searches"
+msgstr "Komma ihåg sökningar"
+
+msgid "Keep a list of the words you look up"
+msgstr "Föra en lista över de ord du slår upp, och lägg till dem i din ordbok"
+
+msgid "Words from your books in flashcards"
+msgstr "Ord från dina böcker i bildkort"
+
+msgid "Not only favourites"
+msgstr "Inte bara favoriter"
+
+msgid "Which to search, in which order"
+msgstr "Vilka som ska sökas, i vilken ordning"
+
+msgid "Reset all flashcards?"
+msgstr "Återställa alla bildkort?"
+
+msgid "Every card starts again from the first box."
+msgstr "Varje kort börjar om från den första rutan och så vidare."
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Flashcards reset"
+msgstr "Flashcards återställd"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Look up a word"
+msgstr "Slå upp ett ord"
+
+msgid "WORD OF THE DAY"
+msgstr "DAGENS ORD"
+
+msgid "None yet"
+msgstr "Ingen ännu"
+
+msgid "Star words to keep them"
+msgstr "Stjärnorna ord för att hålla dem"
+
+msgid "Looked up in Lectern"
+msgstr "Tittade upp i lärosalen"
+
+msgid "%s to review today"
+msgstr "%s att recensera idag"
+
+msgid "Nothing to review"
+msgstr "Inget att recensera"
+
+msgid "Browse A–Z"
+msgstr "Bläddra A–Ö"
+
+msgid "Learn something new"
+msgstr "Lär dig något nytt"
+
+msgid "No dictionary"
+msgstr "Ingen ordbok"

@@ -1,0 +1,103 @@
+# sudoku: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Snadné"
+
+msgid "Medium"
+msgstr "Střední"
+
+msgid "Hard"
+msgstr "Těžké"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s nápověda"
+msgstr[1] "%s nápovědy"
+msgstr[2] "%s nápověd"
+
+msgid "  ·  best %s"
+msgstr "  ·  nejlepší %s"
+
+msgid "Solved!"
+msgstr "Vyřešeno!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " s %s nápovědami"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Nový nejlepší čas."
+
+msgid "Look"
+msgstr "Podívejte"
+
+msgid "New puzzle"
+msgstr "Nová hádanka"
+
+msgid "Notes: on"
+msgstr "Poznámky: zapnuto"
+
+msgid "Notes: off"
+msgstr "Poznámky: off"
+
+msgid "Erase"
+msgstr "Vymazat"
+
+msgid "Undo"
+msgstr "Zpět"
+
+msgid "Hint"
+msgstr "Nápověda"
+
+msgid "More"
+msgstr "Další"
+
+msgid "Sudoku"
+msgstr "Sudoku"
+
+msgid "Mistakes: shown at once"
+msgstr "Chyby: zobrazeny najednou"
+
+msgid "Mistakes: hidden"
+msgstr "Chyby: skryté"
+
+msgid "Tap to change"
+msgstr "Klepnutím na tlačítko změníte"
+
+msgid "Check the board"
+msgstr "Podívejte se na tabuli"
+
+msgid "No mistakes so far"
+msgstr "Zatím žádné chyby"
+
+msgid "%s wrong"
+msgstr "%s špatně"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s čtverec je"
+msgstr[1] "%s čtverce jsou"
+msgstr[2] "%s čtverců jsou"
+
+msgid "Start this puzzle again"
+msgstr "Začněte tuto hádanku znovu"
+
+msgid "Best times"
+msgstr "Nejlepší časy"
+
+msgid "None yet"
+msgstr "Zatím žádný"

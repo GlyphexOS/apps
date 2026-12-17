@@ -1,0 +1,273 @@
+# files: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "选择一个文件"
+
+msgid "could not delete %s"
+msgstr "无法删除 %s"
+
+msgid "missing: %s"
+msgstr "缺失: %s"
+
+msgid "folders nested too deeply"
+msgstr "文件夹嵌套太深"
+
+msgid "cannot copy a folder into itself"
+msgstr "不能将文件夹复制到本身"
+
+msgid "Cannot open %s: %s"
+msgstr "无法打开 %s: %s"
+
+msgid "Home"
+msgstr "主页"
+
+msgid "SD card"
+msgstr "SD卡"
+
+msgid "Attach %s"
+msgstr "附加 %s"
+
+msgid "Attach"
+msgstr "附件"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "%s selected"
+msgstr "已选择 %s"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s 已复制:打开文件夹并点击粘贴"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "要移动 %s:打开文件夹并点击粘贴"
+
+msgid "Delete %s item%s?"
+msgstr "删除 %s item%s？"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "将从SD卡中删除这些文件。 这是无法撤销的."
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Deleted"
+msgstr "已删除"
+
+msgid "%s could not be deleted"
+msgstr "无法删除 %s"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Paste %s"
+msgstr "粘贴 %s"
+
+msgid "Copying %s: %d%%"
+msgstr "复制 %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "停止: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "已移动 "
+
+msgid "Copied "
+msgstr "已复制 "
+
+msgid "New folder"
+msgstr "新文件夹"
+
+msgid "Folder name"
+msgstr "文件夹名称"
+
+msgid "Create"
+msgstr "创造"
+
+msgid "“%s” already exists"
+msgstr "“ %s”已经存在"
+
+msgid "Could not create the folder"
+msgstr "无法创建文件夹"
+
+msgid "Sort by…"
+msgstr "排序方式…"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Newest first"
+msgstr "最新的先"
+
+msgid "Largest first"
+msgstr "最大的先"
+
+msgid "Sort by"
+msgstr "排序方式"
+
+msgid "Date (newest first)"
+msgstr "日期(最新至旧)"
+
+msgid "Size (largest first)"
+msgstr "尺寸(从最大到小)"
+
+msgid "Type"
+msgstr "类型"
+
+msgid "Hide hidden files"
+msgstr "隐藏隐藏的文件"
+
+msgid "Show hidden files"
+msgstr "显示隐藏文件"
+
+msgid "Storage"
+msgstr "存储空间"
+
+msgid "%s free of %s"
+msgstr "%s 没有 %s"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Clear the clipboard"
+msgstr "清除剪贴板"
+
+msgid "Not found: %s"
+msgstr "未找到: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "没有安装的应用程序可以打开这种类型的文件"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "阅读应用"
+
+msgid "App"
+msgstr "附录"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "用以下程序打开“%s ”"
+
+msgid "Forget choice"
+msgstr "忘掉选择"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "没有应用程序可以打开这种类型的文件。"
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "无法打开“%s ”"
+
+msgid "Open with…"
+msgstr "打开方式…"
+
+msgid "Where: %s"
+msgstr "地点: %s"
+
+msgid "Size: %s%s"
+msgstr "尺寸: %s%s"
+
+msgid " in %d file%s"
+msgstr " %d 文件中%s"
+
+msgid "Changed: %s"
+msgstr "更改: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (总是用 %s 打开 )"
+
+msgid "Opens with: %s"
+msgstr "打开: %s"
+
+msgid "Rename"
+msgstr "重命名"
+
+msgid "Could not rename: %s"
+msgstr "无法找到文件 \" / \": %s"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "复制:打开文件夹,点击粘贴"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "Open the new folder and tap Paste"
+msgstr "打开新文件夹,点击粘贴"
+
+msgid "Delete “%s”?"
+msgstr "删除 “ %s ”？"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "文件夹及其中的所有内容都将从SD卡中删除。"
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "文件将从SD卡中删除。 这是无法撤销的."
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Books"
+msgstr "书籍"
+
+msgid "Downloads"
+msgstr "下载"
+
+msgid "Pictures"
+msgstr "图片"
+
+msgid "Notes"
+msgstr "笔记"
+
+msgid "Sketches"
+msgstr "草图"
+
+msgid "Apps"
+msgstr "应用"
+
+msgid "Fonts"
+msgstr "字体"
+
+msgid "SD card (everything)"
+msgstr "SD卡(一切 )"
+
+msgid "Places"
+msgstr "地点"
+
+msgid "Files"
+msgstr "文件"
+
+msgid "No matching files here."
+msgstr "没有找到匹配的文件。"
+
+msgid "This folder is empty."
+msgstr "此文件夹为空。"

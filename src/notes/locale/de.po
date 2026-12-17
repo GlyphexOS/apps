@@ -9,7 +9,7 @@ msgid "Untitled note"
 msgstr "Notiz ohne Titel"
 
 msgid "Could not save: %s"
-msgstr "Speichern nicht möglich: Fehler beim Speichern: %s"
+msgstr "Speichern nicht möglich: %s"
 
 msgid "Saved"
 msgstr "Gespeichert"
@@ -30,7 +30,7 @@ msgid "Delete “%s”?"
 msgstr "„%s“ löschen?"
 
 msgid "The note is deleted from the SD card."
-msgstr "Die Notiz wird von der SD-Karte gelöscht und die Notiz wird nicht mehr angezeigt."
+msgstr "Die Notiz wird von der SD-Karte gelöscht und die Notiz wird gelöscht"
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -57,7 +57,7 @@ msgid "Bookmark: %s"
 msgstr "Lesezeichen: %s"
 
 msgid "Favourite chapter: %s"
-msgstr "Lieblingskapitel: Die Geschichte von der kleinen Frau %s"
+msgstr "Lieblings-Kapitel: %s"
 
 msgid "%s note%s"
 msgstr "%s Anmerkung%s"
@@ -126,7 +126,7 @@ msgid "Book notes"
 msgstr "Notizen"
 
 msgid "(empty)"
-msgstr "(leer"
+msgstr "(leer)"
 
 msgid "%s highlight"
 msgid_plural "%s highlights"

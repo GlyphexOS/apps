@@ -60,10 +60,10 @@ msgid "Two numbers, for example 51.5, -0.12"
 msgstr "Zwei Zahlen, z.B"
 
 msgid "Reminder on (tap to turn off)"
-msgstr "Erinnerung ein (tippen Sie zum Ausschalten"
+msgstr "Erinnerung ein (tippen Sie zum Ausschalten)"
 
 msgid "Tap for a reminder"
-msgstr "Tippen Sie auf, um eine Erinnerung zu erhalten"
+msgstr "Tippen Sie auf"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
 msgstr "Es klingelt zu dieser Zeit, auch wenn der Leser schläft. Öffnen Sie die App alle paar Tage: Die Zeiten ändern sich mit der Jahreszeit."
@@ -87,7 +87,7 @@ msgid "How Fajr and Isha are worked out"
 msgstr "Wie Fajr und Ischa ausgearbeitet werden"
 
 msgid "Hanafi (later)"
-msgstr "Hanafi (später"
+msgstr "Hanafi (später)"
 
 msgid "Shafi, Maliki, Hanbali"
 msgstr "Shafi, Maliki, Hanbali"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Sehen Sie der Sonne zu, dann biegen Sie %d° nach links ab."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Die Sonne ist untergegangen: Benutze einen Kompass und wende dich von Norden zum Pfeil, der auf dem Bild zu sehen ist."
+msgstr "Die Sonne ist untergegangen: Verwenden Sie einen Kompass und wenden Sie sich von Norden zum Pfeil."
 
 msgid "Adjust"
 msgstr "Einstellen"
@@ -180,7 +180,7 @@ msgid "Phrase"
 msgstr "Satz"
 
 msgid "Tap anywhere to count  ·  %d in all"
-msgstr "Tippen Sie auf eine beliebige Stelle, um zu zählen  ·  %d in all"
+msgstr "Tippen Sie auf eine beliebige Stelle  ·  %d in all"
 
 msgid "33 + 33 + 34: done"
 msgstr "33 + 33 + 34: fertig"
@@ -197,7 +197,7 @@ msgid "Loading…"
 msgstr "Wird geladen…"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "The last chapter"
 msgstr "Das letzte Kapitel"
@@ -230,7 +230,7 @@ msgid "Bookmarks and notes"
 msgstr "Lesezeichen und Notizen"
 
 msgid "Hold a verse while reading to bookmark it or write a note."
-msgstr "Halten Sie beim Lesen einen Vers gedrückt, um ihn als Lesezeichen zu markieren oder eine Notiz zu schreiben."
+msgstr "Halten Sie beim Lesen einen Vers gedrückt, um ihn als Lesezeichen zu markieren oder eine Notiz zu schreiben"
 
 msgid "Finish the Quran in…"
 msgstr "Beende den Koran in…"
@@ -263,10 +263,10 @@ msgid "Day %d of %d"
 msgstr "Tag %d von %d"
 
 msgid "You have finished the Quran. May it be accepted."
-msgstr "Du hast den Quran vollständig gelesen, und du bist ein Gerechter. Möge es angenommen werden."
+msgstr "Du hast den Qur'an vollständig gelesen. Möge es angenommen werden."
 
 msgid "Read so far: %d%%"
-msgstr "Bisher gelesen: Lesen Sie hier: %d%%"
+msgstr "Lesen Sie bisher: %d%%"
 
 msgid "Today's part is done."
 msgstr "Der heutige Teil ist erledigt."
@@ -302,7 +302,7 @@ msgid "Delete loaded tafsirs and hadith"
 msgstr "Löschen geladene Tafsirs und Hadith"
 
 msgid "They are loaded again when you open them"
-msgstr "Sie werden beim Öffnen wieder geladen und können sofort wieder verwendet werden"
+msgstr "Beim Öffnen werden sie wieder geladen, d"
 
 msgid "Delete them?"
 msgstr "Sie löschen?"
@@ -327,7 +327,7 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Arabischer Text: Tanzil Project (tanzil.net), Uthmani, unverändert. Übersetzungen, Taswirs und Hadith: die offenen Sammlungen quran-api und hadith-api von fawazahmed0 und tafsir_api von spa5k. Adhkar: Seen-Arabic (MIT. Cities: GeoNames (CC BY. Schriftart: Amiri Quran (SIL Open Font License.\n"
+"Arabischer Text: Tanzil Project (tanzil.net), Uthmani, unverändert. Übersetzungen, Taswirs und Hadith: die offenen Sammlungen quran-api und hadith-api von fawazahmed0 und tafsir_api von spa5k. Adhkar: Seen-Arabic (MIT). Städte: GeoNames (CC BY). Schriftart: Amiri Quran (SIL Open Font License).\n"
 "\n"
 "Gebetszeiten und der Hidschra-Kalender werden berechnet."
 
@@ -383,7 +383,7 @@ msgid "Choose a tafsir"
 msgstr "Wählen Sie einen Tafsir aus"
 
 msgid "In every translation you have"
-msgstr "In jeder Übersetzung, die Sie haben"
+msgstr "In jeder Übersetzung"
 
 msgid "Tafsir"
 msgstr "Tafsir"
@@ -458,13 +458,13 @@ msgid "Choose a translation?"
 msgstr "Eine Übersetzung auswählen?"
 
 msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
-msgstr "Der arabische Text befindet sich auf dem Lesegerät, der arabische Text ist auf dem Lesegerät. Übersetzungen in 97 Sprachen können über WLAN geladen werden und bleiben hier, wo sie auch verbleiben."
+msgstr "Der arabische Text befindet sich auf dem Lesegerät. Übersetzungen in 97 Sprachen können über WLAN geladen werden und bleiben hier, wo sie auch verbleiben."
 
 msgid "Choose"
 msgstr "Auswählen"
 
 msgid "This is the beginning"
-msgstr "Das ist der Anfang, das ist der Beginn"
+msgstr "Das ist der Anfang"
 
 msgid "The end of the Quran"
 msgstr "Das Ende des Qur´an"
@@ -505,7 +505,7 @@ msgid "Page"
 msgstr "Seite"
 
 msgid "Page of the mushaf (1–604)"
-msgstr "Seite des Mushafs (1–604"
+msgstr "Seite des Mushafs (1–604)"
 
 msgid "Go"
 msgstr "Los"
@@ -574,7 +574,7 @@ msgid "Mid-Shaban"
 msgstr "Mitte des Shaban"
 
 msgid "First day of Ramadan"
-msgstr "Erster Tag des Ramadan, der erste Tag des Monats"
+msgstr "Erster Tag des Ramadan"
 
 msgid "Laylat al-Qadr (27th night)"
 msgstr "Die Nacht des 27"

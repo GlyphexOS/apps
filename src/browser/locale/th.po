@@ -1,0 +1,581 @@
+# browser: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "ยังไม่มีอะไรที่นี่เลย ยังไม่ได้ทำอะไรเลย"
+
+msgid "New tab"
+msgstr "แท็บใหม่"
+
+msgid "Tabs (%s)"
+msgstr "แท็บ (%s)"
+
+msgid "Bookmarks"
+msgstr "ที่คั่นหนังสือ"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Copy page address"
+msgstr "คัดลอกที่อยู่หน้า"
+
+msgid "Address copied"
+msgstr "คัดลอกที่อยู่แล้ว คัดลอกแล้ว"
+
+msgid "Remove bookmark"
+msgstr "ลบที่คั่นหน้าออก"
+
+msgid "Bookmark this page"
+msgstr "คั่นหน้านี้ไว้ในคั่นหน้า เก็บไว้ในคั่นหน้า"
+
+msgid "Bookmarked"
+msgstr "ทำคั่นหน้าไว้แล้ว"
+
+msgid "Bookmark removed"
+msgstr "ที่คั่นหน้าถูกลบออกแล้ว คั่นหน้าถูกลบออกแล้ว"
+
+msgid "Leave reader view"
+msgstr "ออกจากมุมมองผู้อ่าน ออกไป"
+
+msgid "Reader view"
+msgstr "มุมมองผู้อ่าน"
+
+msgid "Full page (styles, pictures)"
+msgstr "เต็มหน้า (สไตล์, รูปภาพ)"
+
+msgid "Light mode (text only, faster)"
+msgstr "โหมดแสง (ข้อความเท่านั้น, เร็วกว่า)"
+
+msgid "Text size…"
+msgstr "ขนาดตัวอักษร…"
+
+msgid "Find in page…"
+msgstr "ค้นหาในหน้า…"
+
+msgid "Allow ads on %s"
+msgstr "อนุญาตโฆษณาบน %s"
+
+msgid "Block ads on %s"
+msgstr "บล็อกโฆษณาบน %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "โฆษณาอนุญาตบนเว็บไซต์นี้; กำลังโหลดใหม่"
+
+msgid "Blocking ads again; reloading"
+msgstr "กำลังบล็อกโฆษณาอีกครั้ง; โหลดใหม่"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Close browser"
+msgstr "ปิดเบราว์เซอร์"
+
+msgid "Search with %s or type an address"
+msgstr "ค้นหาด้วย %s หรือพิมพ์ที่อยู่ คลิกที่นี่"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "การค้นหาส่วนตัว: ไม่มีประวัติการค้นหาจะถูกเก็บไว้ และคุกกี้จะถูกลืมเมื่อคุณปิดเบราว์เซอร์"
+
+msgid "Recently visited"
+msgstr "เข้าเยี่ยมชมเมื่อเร็ว ๆ นี้"
+
+msgid "Unknown error"
+msgstr "ไม่รู้จักข้อผิดพลาด"
+
+msgid "No internet connection"
+msgstr "ไม่มีการเชื่อมต่ออินเทอร์เน็ต"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "เครือข่ายไร้สายคือ %s เชื่อมต่อกับเครือข่ายใน ตั้งค่า > ไวไฟและ FTP จากนั้นกดที่ ลองใหม่"
+
+msgid "on but not connected"
+msgstr "เปิด แต่ยังไม่เชื่อมต่อ ปิด แต่ยังไม่เชื่อมต่อ"
+
+msgid "This connection is not secure"
+msgstr "การเชื่อมต่อนี้ไม่ปลอดภัย"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"บางคนอาจจะแกล้งทำเป็นว่าเป็นเว็บไซต์นี้ หากคุณไว้ใจมัน (เช่น อุปกรณ์ในเครือข่ายของคุณเอง) คุณก็สามารถทำต่อไปได้"
+
+msgid "Site not found"
+msgstr "ไม่พบเว็บไซต์ หาไม่เจอ"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"ตรวจสอบที่อยู่ URL ว่ามีข้อผิดพลาดในการพิมพ์หรือไม่"
+
+msgid "Stopped"
+msgstr "หยุดแล้ว"
+
+msgid "Loading was stopped."
+msgstr "การโหลดถูกหยุด กำลังโหลดอยู่"
+
+msgid "This page could not be loaded"
+msgstr "ไม่สามารถโหลดหน้านี้ได้ ไม่ได้พบหน้าที่คุณต้องการ"
+
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+msgid "Continue anyway (not secure)"
+msgstr "อย่างไรก็ตาม ให้ทำต่อไป (ไม่ปลอดภัย)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "เปิดสำเนาที่เก็บไว้ในแฟ้มสำรองข้อมูล (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "เชื่อมต่อยังไง วิธีการเชื่อมต่อ"
+
+msgid "Turn Wi-Fi on"
+msgstr "เปิด Wi-Fi ปิด Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "กดและกดปุ่มไอคอน Wi-Fi ที่หน้าจอเริ่มต้นเพื่อเลือกเครือข่าย เลือกเครือข่าย"
+
+msgid "The site is checking for a full browser"
+msgstr "เว็บไซต์นี้กำลังตรวจสอบว่ามีเบราว์เซอร์ที่รองรับทั้งหมดหรือไม่"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "เว็บไซต์นี้จะตรวจสอบเบราว์เซอร์ก่อนที่จะเปิด. การตรวจสอบจะทำงานที่นี่และโดยทั่วไปใช้เวลาไม่กี่วินาที หากมันกลับมาอีกครั้ง เว็บไซต์นั้นจะไม่ยอมรับเบราว์เซอร์นี้"
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "เว็บไซต์นี้ตรวจสอบเบราว์เซอร์ด้วยจาวาสคริปต์ ซึ่งถูกปิดการใช้งานในตัวเลือกการตั้งค่าของเบราว์เซอร์"
+
+msgid "This page is still building itself"
+msgstr "หน้านี้ยังคงสร้างตัวเองอยู่ ตอนนี้ยังไม่ได้เปิดให้เข้าชม"
+
+msgid "This page may need JavaScript"
+msgstr "หน้านี้อาจจะต้องใช้จาวาสคริปต์ จึงจะใช้งานได้"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "สคริปต์ของมันกำลังทำงานอยู่ มันกำลังทำงานอยู่ หากไม่มีอะไรปรากฏขึ้น ลองใช้มุมมองผู้อ่าน หรือสำเนาที่เก็บไว้ในแฟ้มสำรองข้อมูล"
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "เนื้อหาน้อยมากที่มาโดยไม่มีสคริปต์ บางครั้งอาจจะไม่สามารถเข้าถึงได้ เปิดใช้งานจาวาสคริปต์ในการตั้งค่าเบราว์เซอร์ หรือลองใช้มุมมองผู้อ่าน"
+
+msgid "Archived copy"
+msgstr "ในแฟ้มเก็บถาวร"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Open in a new tab"
+msgstr "เปิดในแท็บใหม่"
+
+msgid "Bookmark link"
+msgstr "เพิ่มลิงก์ไว้ในคั่นหน้า"
+
+msgid "Copy link"
+msgstr "คัดลอกลิงค์ ขอบคุณมากครับ"
+
+msgid "Link copied"
+msgstr "คัดลอกลิงก์แล้ว"
+
+msgid "Download with Downloads"
+msgstr "ดาวน์โหลดจากเว็บไซต์ Downloads"
+
+msgid "Open picture"
+msgstr "เปิดรูป ถ่ายรูปได้เลย"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "หนังสือ/ดาวน์โหลด (มันจะปรากฏในหอสมุดของคุณ)"
+
+msgid "the Downloads folder"
+msgstr "โฟลเดอร์ดาวน์โหลด"
+
+msgid "Save this file?"
+msgstr "บันทึกแฟ้มนี้หรือไม่?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“ดาวน์โหลด” ดึงมันในพื้นหลังและสามารถทำต่อได้ (ลิงก์ที่คุณต้องเซ็นเข้าใช้งานได้เฉพาะกับ Save)"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Download complete"
+msgstr "ดาวน์โหลดเสร็จสมบูรณ์แล้ว ขอบคุณ"
+
+msgid "%s (%s) is in %s"
+msgstr ""
+
+msgid "Saved: %s"
+msgstr "บันทึก: %s"
+
+msgid "Could not save the file"
+msgstr "ไม่สามารถบันทึกแฟ้มได้ เนื่องจากไม่สามารถเข้าถึงไฟล์ได้"
+
+msgid "(empty)"
+msgstr "(ว่าง)"
+
+msgid "Choose"
+msgstr "เลือก"
+
+msgid "Start page"
+msgstr "หน้าเริ่มต้น"
+
+msgid "Tabs (hold one to close it)"
+msgstr "แท็บ (กดปุ่มเพื่อปิด) แท็บที่เปิดอยู่"
+
+msgid "Close all"
+msgstr "ปิดทุกอย่างซะ ปิดทั้งหมด"
+
+msgid "Remove"
+msgstr "นำออก"
+
+msgid "Open in new tab"
+msgstr "เปิดในแท็บใหม่"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "คั่นหน้า (กดเพื่อลบ)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "ยังไม่มีการคั่นหน้า ยังไม่มีเลย เปิดเมนูบนหน้าเว็บ และเลือก “Bookmark this page” เพิ่มที่คั่นหน้านี้ไว้ในลิสต์ค้นหา"
+
+msgid "Clear"
+msgstr "ล้าง"
+
+msgid "Clear history?"
+msgstr "ประวัติศาสตร์ชัดเจนมั้ย?"
+
+msgid "Every visited page is forgotten."
+msgstr "ทุกหน้าที่เข้าเยี่ยมชมจะถูกลืมไป ทุกอย่างที่เคยทำก็จะถูกลืมไป"
+
+msgid "Private browsing is on: no history is kept."
+msgstr "เปิดการค้นหาส่วนตัว: ไม่มีประวัติจะถูกเก็บไว้ ประวัติจะถูกลบออกจากระบบ"
+
+msgid "No pages visited yet."
+msgstr "ยังไม่มีการเข้าชมหน้าใดๆ เลยครับ"
+
+msgid "Back and forward"
+msgstr "ไปข้างหน้า ไปข้างหลัง"
+
+msgid "Smallest"
+msgstr "เล็กที่สุด ขนาดเล็กที่สุด"
+
+msgid "Small"
+msgstr "เล็ก"
+
+msgid "Normal"
+msgstr "ปกติ"
+
+msgid "Large"
+msgstr "ใหญ่"
+
+msgid "Larger"
+msgstr "ใหญ่กว่านี้"
+
+msgid "Largest"
+msgstr ""
+
+msgid "Text size"
+msgstr "ขนาดตัวอักษร"
+
+msgid "Find in page"
+msgstr "ค้นหาในหน้า"
+
+msgid "Word or phrase"
+msgstr "คำหรือวลี"
+
+msgid "Find"
+msgstr "ค้นหา"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "พบ “%s” หาไม่ได้ ใช้ค้นหาอีกครั้งสำหรับตัวเลือกถัดไป."
+
+msgid "“%s” is not on this page"
+msgstr "“%s” ไม่ได้อยู่ในหน้านี้ ไม่มีในเว็บไซต์"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "The site's"
+msgstr "เว็บไซต์ของ มันเป็น"
+
+msgid "Always sans-serif"
+msgstr "แบบอักษร sans-serif เสมอ"
+
+msgid "Always serif"
+msgstr "เซริฟเสมอๆ แบบอักษรเซริฟ"
+
+msgid "Search engine"
+msgstr "เครื่องมือค้นหา"
+
+msgid "Private browsing"
+msgstr ""
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "ไม่มีประวัติ; คุกกี้ถูกลืมเมื่อปิดเบราว์เซอร์"
+
+msgid "Block ads and trackers"
+msgstr "บล็อกโฆษณาและเครื่องมือติดตาม ปิดการใช้งานแอปพลิเคชันที่ติดตามคุณ"
+
+msgid "Turn off for one site from the page menu"
+msgstr "ปิดการใช้งานสำหรับเว็บไซต์หนึ่งจากเมนูหน้า"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "ซ่อนสติกกี้บาร์และแบนเนอร์คุกกี้ ซ่อนการแสดงผลของหน้าต่าง"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "แก้ไขหัวเรื่อง, ป๊อปอัป และแบนเนอร์การยินยอม"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "ถามเว็บไซต์ให้ไม่ติดตาม (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "บล็อกคุกกี้ของบุคคลที่สาม ปิดการใช้งานคุกกี้ของบุคคลที่สาม"
+
+msgid "Stops most cross-site tracking"
+msgstr "หยุดการติดตามระหว่างเว็บไซต์ส่วนใหญ่"
+
+msgid "Accept cookies"
+msgstr "ยอมรับคุกกี้"
+
+msgid "Needed to stay logged in"
+msgstr "จำเป็นต้องล็อกอินอยู่ตลอดเวลา"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "จำเป็นต่อเว็บไซต์และการตรวจสอบเบราว์เซอร์หลายแห่ง; ปิด: หน้าที่เร็วขึ้นและเงียบกว่า"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "ใช้การเชื่อมต่อที่ปลอดภัยก่อน (HTTPS) ใช้ HTTPS ก่อน"
+
+msgid "Light mode for every site"
+msgstr "โหมดแสงสำหรับทุกเว็บไซต์"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "ข้อความเท่านั้น: ไม่ใช้สไตล์หรือรูปภาพในหน้า, เร็วขึ้นมาก"
+
+msgid "Load pictures"
+msgstr "โหลดรูปภาพ"
+
+msgid "Font"
+msgstr "แบบอักษร"
+
+msgid "Identify as"
+msgstr "ระบุตัวตนเป็น"
+
+msgid "Clear cookies"
+msgstr "ลบคุกกี้ออก"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s เก็บไว้ · ล็อกออกจากเว็บไซต์"
+
+msgid "Clear cookies?"
+msgstr "ล้างคุกกี้หรือไม่?"
+
+msgid "You will be logged out of every site."
+msgstr "คุณจะถูกล็อกออกจากทุกเว็บไซต์ หากคุณไม่เข้าสู่ระบบในเวลานี้"
+
+msgid "Cookies cleared"
+msgstr "คุกกี้ถูกลบ ยกเลิก"
+
+msgid "Clear history"
+msgstr "ทำความสะอาดประวัติศาสตร์"
+
+msgid "History cleared"
+msgstr "ประวัติถูกลบออกแล้ว"
+
+msgid "Reload blocking lists"
+msgstr "โหลดรายการบล็อกใหม่ โหลดใหม่"
+
+msgid "Blocking lists reloaded"
+msgstr "โหลดรายการบล็อกใหม่แล้ว ดาวน์โหลดใหม่"
+
+msgid "About this browser"
+msgstr "เกี่ยวกับเบราว์เซอร์นี้"
+
+msgid "What works and what does not"
+msgstr "อะไรที่ทำงานได้ และ อะไรที่ไม่ ทำไมถึงต้องใช้วิธีนี้"
+
+msgid "About the browser"
+msgstr "เกี่ยวกับเบราว์เซอร์"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"เครื่องมือเว็บของ GlyphexOS: HTML, CSS (รวมถึง flexobox, media queries และ variables), ภาพ (JPEG, PNG, GIF), การเชื่อมต่อที่ปลอดภัย (TLS 1.2), คุกกี้, ฟอร์ม, บล็อคโฆษณาและมุมมองผู้อ่าน\n"
+"\n"
+"มันทำงานกับ JavaScript (QuickJS: JavaScript สมัยใหม่, DOM, fetch, WebSockets, canvas, storage) ดังนั้นเว็บไซต์ส่วนใหญ่และการตรวจสอบเบราว์เซอร์จะทำงานได้ ไม่มี WebGL วิดีโอหรือเสียง และหน้าจะถูกวาดใหม่มากสุดสองครั้งต่อวินาทีบน E Ink. ปิดการใช้งานจาวาสคริปต์ในตัวตั้งค่าเหล่านี้เพื่ออ่านที่เร็วขึ้นและเงียบลง"
+
+msgid "Browser settings"
+msgstr "ตั้งค่าเบราว์เซอร์ ตั้งค่าโปรแกรมค้นหา"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "ลิงก์นี้ต้องการจาวาสคริปต์ (ปิดการใช้งานในตัวเลือกของเบราว์เซอร์)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "ลิงก์อีเมลและโทรศัพท์ไม่สามารถเปิดได้ที่นี่ ขออภัยครับ"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "ติดตั้งแอพพลิเคชั่นดาวน์โหลดเพื่อเปิดลิงก์แมกนีต"
+
+msgid "Close a tab first (8 at most)"
+msgstr "ปิดแท็บก่อน (สูงสุด 8 แท็บ) ปิดแท็บก่อน"
+
+msgid "Search or enter an address"
+msgstr "ค้นหาหรือป้อนที่อยู่ คลิกที่นี่"
+
+msgid "Search with %s"
+msgstr "ค้นหาด้วย %s"
+
+msgid "Go"
+msgstr "ไป"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "พิมพ์คำที่จะค้นหาด้วย %s หรือที่อยู่เช่น gutenberg.org"
+
+msgid "Search or enter address"
+msgstr "ค้นหาหรือป้อนที่อยู่ คลิกที่นี่"
+
+msgid "Reader · %s"
+msgstr "เครื่องอ่าน · %s"
+
+msgid "This is the first page"
+msgstr "นี่คือหน้าแรก นี่เป็นหน้าแรกของหนังสือ"
+
+msgid "Loading %s…"
+msgstr "กำลังโหลด %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"กด ✕ ที่ด้านบนเพื่อหยุด การสแกนจะถูกทำซ้ำทุกครั้งที่คุณกดปุ่มนี้"
+
+msgid "Getting the page's styles"
+msgstr "กำลังเอาสไตล์ของหน้ามา กำลังรับสไตล์ของหน้า"
+
+msgid "Waiting for the site"
+msgstr "รอที่ตั้งอยู่"
+
+msgid "File"
+msgstr "แฟ้ม ไฟล์"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "นี่คือแฟ้ม ไม่ใช่หน้าเว็บ (%s, %s) นี่เป็นแฟ้มที่ใช้ในการสร้างเว็บไซต์"
+
+msgid "unknown type"
+msgstr "ไม่รู้ประเภท"
+
+msgid "Uploading files is not supported yet"
+msgstr "การอัพโหลดแฟ้มยังไม่ได้รับการสนับสนุน ยังไม่มี"
+
+msgid "This button does nothing here"
+msgstr "ปุ่มนี้ไม่ได้ทำอะไรเลย นี่มันปุ่มที่ไม่มีประโยชน์อะไรเลย"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "ปุ่มนี้ต้องการจาวาสคริปต์ (ปิดการใช้งานในตัวตั้งเบราว์เซอร์)"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Text"
+msgstr "ข้อความ"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "End of the page"
+msgstr "สุดหน้า ขอบคุณครับ"
+
+msgid "Page %d of %d"
+msgstr "หน้า %d จาก %d"
+
+msgid "Pictures %d/%d"
+msgstr "ภาพ %d/%d"
+
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "โฆษณา%sรายการถูกบล็อก ปิดการใช้งาน"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "ดักดักโก ลิตต์"
+
+msgid "Brave Search"
+msgstr "บราว์เซอร์ที่กล้าหาญ"
+
+msgid "Google (basic)"
+msgstr "กูเกิล (พื้นฐาน)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "โทรศัพท์ (Chrome ในระบบแอนดรอยด์)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "หน้าขนาดมือถือ; จัดวางที่ดีที่สุดบนจอภาพนี้"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "คอมพิวเตอร์ (Chrome ใน Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "หน้าจอเต็ม (ข้อความเล็ก) หน้าจอเต็ม (ข้อความใหญ่)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "ความซื่อสัตย์ (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "บอกสิ่งที่มันเป็น บางเว็บไซต์ส่งหน้าที่เรียบง่ายกว่า บางเว็บไซต์ส่งหน้าที่ยาวกว่า"
+
+msgid "Project Gutenberg (free books)"
+msgstr "โปรเจกต์กูเทนเบิร์ก (หนังสือฟรี)"
+
+msgid "Standard Ebooks"
+msgstr "หนังสืออิเล็กทรอนิกส์มาตรฐาน"
+
+msgid "NPR text-only news"
+msgstr "NPR ข่าวเฉพาะข้อความ ข่าว"
+
+msgid "CNN lite"
+msgstr "ซีเอ็นเอ็นไลท์"
+
+msgid "Hacker News"
+msgstr "แฮกเกอร์นิวส์"

@@ -1,0 +1,246 @@
+# chess: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "Custom"
+msgstr "Своё"
+
+msgid "%s wins by checkmate"
+msgstr "%s выигрывает матом"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Black"
+msgstr "Чёрный"
+
+msgid "Checkmate: you win!"
+msgstr "Мат: вы выиграли!"
+
+msgid "Checkmate: the computer wins"
+msgstr "Мат: выигрывает компьютер"
+
+msgid "Draw: stalemate"
+msgstr "Ничья: тупик"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "Ничья: 50 ходов без захвата или пешки"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "Ничья: недостаточно фигур для матирования"
+
+msgid "Draw: the same position three times"
+msgstr "Дроу: одна и та же позиция три раза"
+
+msgid "Two players"
+msgstr "Два игрока"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Вы (%s) против компьютера · %s"
+
+msgid "Thinking…"
+msgstr "Думает…"
+
+msgid "%s to move%s"
+msgstr "%s ходить%s"
+
+msgid " · check!"
+msgstr " · проверка!"
+
+msgid "Your move%s"
+msgstr "Ваш ход%s"
+
+msgid " · you are in check!"
+msgstr " · Вы в шахе!"
+
+msgid "No moves yet"
+msgstr "Ходов еще нет"
+
+msgid "Queen"
+msgstr "Королева"
+
+msgid "Rook"
+msgstr "Башня"
+
+msgid "Bishop"
+msgstr "Епископ"
+
+msgid "Knight"
+msgstr "Рыцарь"
+
+msgid "Promote to"
+msgstr "Продвижение по службе"
+
+msgid "Game over"
+msgstr "Игра закончена"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d выиграно, %d проиграно, %d ничья."
+
+msgid "Look at the board"
+msgstr "Посмотрите на доску"
+
+msgid "New game"
+msgstr "Новая игра"
+
+msgid "Search depth"
+msgstr "Глубина поиска"
+
+msgid "moves ahead it may look"
+msgstr "движется вперед"
+
+msgid "%s plies"
+msgstr "%s слоев"
+
+msgid "Thinking time"
+msgstr "Время подумать"
+
+msgid "the most it thinks per move"
+msgstr "наибольшее количество, которое он думает за ход"
+
+msgid "Randomness"
+msgstr "Случайность"
+
+msgid "how loosely it picks among good moves"
+msgstr "как мягко он выбирает между хорошими ходом"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "Ошибки"
+
+msgid "chance of a random move"
+msgstr "шанс случайного хода"
+
+msgid "Draws"
+msgstr "Ничьи"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "ниже 0 он с удовольствием рисует, выше 0 он играет"
+
+msgid "avoids (%s)"
+msgstr "избегает (%s)"
+
+msgid "accepts (%s)"
+msgstr "принимает (%s)"
+
+msgid "Piece activity"
+msgstr "Деятельность по кускам"
+
+msgid "how much it values active pieces"
+msgstr "насколько она ценит активные фигуры"
+
+msgid "King safety"
+msgstr "Безопасность короля"
+
+msgid "how much it shelters its king"
+msgstr "как сильно она укрывает своего царя"
+
+msgid "Pawn structure"
+msgstr "Структура пешек"
+
+msgid "passed, isolated pawns"
+msgstr "прошедшие, изолированные пешки"
+
+msgid "Positional weight"
+msgstr "Позиционный вес"
+
+msgid "position against material"
+msgstr "положение против материала"
+
+msgid "Custom computer"
+msgstr "Пользовательский компьютер"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Opening book"
+msgstr "Открывающая книга"
+
+msgid "known first moves, for variety"
+msgstr "известные первые ходы, для разнообразия"
+
+msgid "Computer"
+msgstr "Компьютер"
+
+msgid "A friend"
+msgstr "Друг"
+
+msgid "YOU PLAY"
+msgstr "ВЫ ИГРАЕТЕ"
+
+msgid "Random"
+msgstr "Случайно"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d выиграно · %d проиграно · %d ничья на этом уровне"
+
+msgid "No games at this level yet"
+msgstr "Пока нет игр на этом уровне"
+
+msgid "Adjust the custom computer…"
+msgstr "Настройка пользовательского компьютера…"
+
+msgid "Start"
+msgstr "Начать"
+
+msgid "New"
+msgstr "Новое"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Hint"
+msgstr "Подсказка"
+
+msgid "Flip"
+msgstr "Перевернуть"
+
+msgid "More"
+msgstr "Ещё"
+
+msgid "Thinking of a hint…"
+msgstr "Думаю о намеке…"
+
+msgid "Hint: %s"
+msgstr "Подсказка: %s"
+
+msgid "Chess"
+msgstr "Шахматы"
+
+msgid " · two players"
+msgstr " · два игрока"
+
+msgid "Resign"
+msgstr "Отставься"
+
+msgid "You resigned"
+msgstr "Вы ушли в отставку"
+
+msgid "Hide coordinates"
+msgstr "Скрыть координаты"
+
+msgid "Show coordinates"
+msgstr "Показать координаты"
+
+msgid "Custom computer…"
+msgstr "Пользовательский компьютер…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "Копировать позицию (FEN) в Примечания"
+
+msgid "Saved in Notes"
+msgstr "Сохранено в Заметки"

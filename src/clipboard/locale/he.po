@@ -1,0 +1,108 @@
+# clipboard: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "That entry is gone"
+msgstr "הרשומה הזו נעלמה"
+
+msgid "Copy"
+msgstr "העתקה"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "הודפס: הדבק אותו עם הכפתור הדבקה"
+
+msgid "Unpin"
+msgstr "תפסיקי להדביק"
+
+msgid "Pin"
+msgstr "סכין"
+
+msgid "Pinned: it stays in the history"
+msgstr "מושתל: הוא נשאר בהיסטוריה"
+
+msgid "Unpinned"
+msgstr "לא קשורה"
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Copied"
+msgstr "הועתק"
+
+msgid "Delete this entry?"
+msgstr "מחק את הקטע הזה?"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Copied text"
+msgstr "טקסט שהועתק"
+
+msgid "%s · %s characters"
+msgstr "%s · %s תווים"
+
+msgid "History"
+msgstr "היסטוריה"
+
+msgid "Keep a history: on"
+msgstr "שמירה על היסטוריה: ב"
+
+msgid "Keep a history: off"
+msgstr "שמירה על היסטוריה: כבה"
+
+msgid "Older entries stay to paste again"
+msgstr "רשימות ישנות נשאר להדביק שוב"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "רק ההעתק האחרון, נשכח בתחילת המערכת מחדש"
+
+msgid "Entries to keep: %s"
+msgstr "רשימות לשמור: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "לחץ כדי לשנות (הסיכות הוסבו ונשמרות בנוסף)"
+
+msgid "%s entries"
+msgstr "%s רשומות"
+
+msgid "Entries to keep"
+msgstr "רשימות לשמור"
+
+msgid "(only spaces)"
+msgstr "(רק חללים)"
+
+msgid "Paste inserts this · "
+msgstr "הדבקה מוסיפה את זה · "
+
+msgid "Copy again"
+msgstr "שוב"
+
+msgid "Clipboard"
+msgstr "לוח"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"עדיין לא העתיקנו כלום.\n"
+"\n"
+"העתק טקסט באייפון (החזק שדה טקסט, או בחר קטע בספר ולחץ על כפתור העתק), או העתק במחשב שלך עם היישום KDE Connect מותקנת. כל מה שאתה עותק מופיע כאן."
+
+msgid "New"
+msgstr "חדש"
+
+msgid "New clipboard text"
+msgstr "טקסט חדש במקלדת"
+
+msgid "Clear"
+msgstr "ניקוי"
+
+msgid "Clear the history?"
+msgstr "ממילא?"
+
+msgid "Pinned entries stay."
+msgstr "רשומות מסומנות נשארות."

@@ -1,0 +1,361 @@
+# downloads: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "%s tersisa"
+
+msgid "%s min left"
+msgstr "%s min left"
+
+msgid "%d h %02d left"
+msgstr "%d h %02d tersisa"
+
+msgid "%s days left"
+msgstr "Sisa %s hari"
+
+msgid "in your library"
+msgstr "di perpustakaan Anda"
+
+msgid "in %s"
+msgstr "di %s"
+
+msgid "Downloads"
+msgstr "Unduhan"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Selesai  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Gagal: %s"
+
+msgid "Paused%s"
+msgstr "Dijeda%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s dari %s"
+
+msgid "Waiting: %s"
+msgstr "Menanti: %s"
+
+msgid "Waiting to start"
+msgstr "Tunggu untuk mulai"
+
+msgid "Connecting…"
+msgstr "Menghubungkan…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Mendapatkan daftar berkas dari rekan…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s peers"
+
+msgid "Checking the data on the card…"
+msgstr "Memastikan data pada kartu…"
+
+msgid "%s of %s"
+msgstr "%s dari %s"
+
+msgid "%s peers%s"
+msgstr "%s peers%s"
+
+msgid " (%s seeds)"
+msgstr " (%s seeds)"
+
+msgid "That did not work"
+msgstr "Itu tidak berhasil"
+
+msgid "Torrent added"
+msgstr "Torrent ditambahkan"
+
+msgid "Magnet link added: finding peers"
+msgstr "Link magnet ditambahkan: menemukan rekan"
+
+msgid "Download added"
+msgstr "Unduh ditambahkan"
+
+msgid "Try again"
+msgstr "Coba lagi"
+
+msgid "Resume"
+msgstr "Teruskan"
+
+msgid "Pause"
+msgstr "Jeda"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Show in Files"
+msgstr "Tampilkan dalam Berkas"
+
+msgid "Details"
+msgstr "Detail"
+
+msgid "Remove from the list"
+msgstr "Buang dari daftar"
+
+msgid "Remove and delete the files"
+msgstr "Buang dan hapus berkas-berkas tersebut"
+
+msgid "Delete the files?"
+msgstr "Hapus berkas?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Data yang diunduh akan dihapus dari kartu."
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Nothing downloading"
+msgstr "Tidak ada yang diunduh"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s dalam daftar"
+
+msgid "%s active"
+msgstr "%s aktif"
+
+msgid "Nothing active"
+msgstr "Tidak ada yang aktif"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Finished"
+msgstr "Selesai"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+
+msgid "The copied link"
+msgstr "Link yang disalin"
+
+msgid "A link or magnet link…"
+msgstr "Sebuah tautan atau magnet link…"
+
+msgid "Download a link"
+msgstr "Unduh tautan"
+
+msgid "Download"
+msgstr "Unduh"
+
+msgid "A .torrent file…"
+msgstr "Berkas"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Dari Unduh Anda atau di mana pun pada kartu"
+
+msgid "Choose a torrent"
+msgstr "Pilih torrent"
+
+msgid "Add a download"
+msgstr "Tambahkan unduhan"
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgid "not known yet"
+msgstr "belum diketahui"
+
+msgid "Downloaded"
+msgstr "Diunduh"
+
+msgid "Saved to"
+msgstr "Simpan untuk"
+
+msgid "From"
+msgstr "Dari"
+
+msgid "Pieces"
+msgstr "Berkas"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d dari %d  (%s masing-masing)"
+
+msgid "Peers"
+msgstr "Setara"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d terhubung  ·  %d diketahui  ·  DHT %d nodes"
+
+msgid "Private"
+msgstr "Pribadi"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "hanya pelacak (tidak ada DHT atau pertukaran setara)"
+
+msgid "Hash"
+msgstr "Hashish"
+
+msgid "Files"
+msgstr "Berkas"
+
+msgid "Trackers"
+msgstr "Pelacak"
+
+msgid "The file list comes from the peers first…"
+msgstr "Daftar berkas berasal dari peer pertama…"
+
+msgid "  (seed)"
+msgstr "  (benih)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  has %d%%  ·  %s menerima%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  menunggu gilirannya"
+
+msgid "No peer connected right now"
+msgstr "Tidak ada peer yang terhubung saat ini"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d biji, %d rekan"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  lagi di %s"
+
+msgid "%s min"
+msgstr "%s mnt"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Tidak ada pelacak: rekan datang dari DHT dan rekan lain"
+
+msgid "No limit"
+msgstr "Tidak ada batasan"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "Simpan unduhan di"
+
+msgid "Books/Downloads (the library)"
+msgstr "Buku/Downloads (perpustakaan)"
+
+msgid "Home"
+msgstr "Beranda"
+
+msgid "Documents"
+msgstr "Dokumen"
+
+msgid "Put books in the library"
+msgstr "Letakkan buku-buku di perpustakaan"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, komik… pergi ke Buku/Download"
+
+msgid "Notifications"
+msgstr "Notifikasi"
+
+msgid "When a download is done or fails"
+msgstr "Ketika unduhan selesai atau gagal"
+
+msgid "Stay awake while downloading"
+msgstr "Tetap bangun saat mengunduh"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo tidak tertidur (Wi-Fi berhenti ketika ia tidur)"
+
+msgid "Files at the same time"
+msgstr "Berkas pada waktu yang sama"
+
+msgid "Torrent connections"
+msgstr "Koneksi torrent"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Lebih banyak bisa lebih cepat; Wi-Fi memiliki ruang untuk sekitar 12"
+
+msgid "%s peers"
+msgstr "%s peers"
+
+msgid "Speed limit"
+msgstr "Batas kecepatan"
+
+msgid "%s KB/s"
+msgstr "%s KB/detik"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Cari peer tanpa tracker (dibutuhkan oleh banyak link magnet)"
+
+msgid "Peer exchange"
+msgstr "Peer exchange"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Mengetahui lebih banyak tentang rekan-rekan dari yang terhubung"
+
+msgid "Clear finished downloads"
+msgstr "Hapus unduhan yang selesai"
+
+msgid "From the list (the files stay)"
+msgstr "Dari daftar (berkas tetap)"
+
+msgid "%s removed from the list"
+msgstr "%s dihapus dari daftar"
+
+msgid "About"
+msgstr "Tentang"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Hanya download: torrent tidak pernah mengunggah atau menanam"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Sebuah manajer unduhan dan BitTorrent klien untuk GlyphexOS.\n"
+"\n"
+"Link: http dan https, dapat dilanjutkan. Torrent: berkas .torrent dan tautan magnet, pelacak HTTP dan UDP, DHT (baca-saja) dan pertukaran setara. Setiap potongan dicek dengan hash-nya.\n"
+"\n"
+"Torrent di sini hanya unduhan: tidak ada yang ditawarkan kepada peer lain, dan ketika torrent selesai, koneksinya tertutup.\n"
+"\n"
+"Hanya unduh apa yang Anda diizinkan untuk."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Settings"
+msgstr "Pengaturan"

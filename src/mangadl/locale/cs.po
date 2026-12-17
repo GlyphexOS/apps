@@ -1,0 +1,606 @@
+# mangadl: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "Not loaded: %s"
+msgstr "Nenaloženo: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi je vypnuté."
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "Přidáno %d soubor ke stažení"
+msgstr[1] "%d stažení přidáno"
+msgstr[2] "%d stažení přidáno"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Přidáno. Spustí se, když je zapnuté Wi-Fi."
+
+msgid "in the library"
+msgstr "v knihovně"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d kapitola"
+msgstr[1] "%d kapitoly"
+msgstr[2] "%d kapitol"
+
+msgid "Choose chapters"
+msgstr "Vyberte si kapitoly"
+
+msgid "Download"
+msgstr "Stáhnout"
+
+msgid "From chapter – to chapter"
+msgstr "Od kapitoly ke kapitole"
+
+msgid "For example 1-20"
+msgstr "Například 1-20"
+
+msgid "No such chapters"
+msgstr "Žádné takové kapitoly"
+
+msgid "Still coming out"
+msgstr "Stále vychází"
+
+msgid "Finished"
+msgstr "Dočteno"
+
+msgid "On hiatus"
+msgstr "Je tu přestávka"
+
+msgid "Cancelled"
+msgstr "Zrušeno"
+
+msgid "Download…"
+msgstr "Stáhnout…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Kapitoly jsou pouze na vlastních stránkách vydavatele."
+
+msgid "No chapters here."
+msgstr "Zde nejsou žádné kapitoly."
+
+msgid "The next one (%s)"
+msgstr "Další (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "Další %d"
+msgstr[1] "Další %d"
+msgstr[2] "Další %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Všechno tady ještě není (%d)"
+
+msgid "Download %d chapters?"
+msgstr "Stáhnout %d kapitol?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "To chvíli trvá a část karty se vyčerpá. To se děje v pozadí."
+
+msgid "From … to …"
+msgstr "Od … do…"
+
+msgid "Choose…"
+msgstr "Vyberte…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Nestáhněte nové kapitoly samo o sobě"
+
+msgid "Download new chapters by itself"
+msgstr "Stahovat nové kapitoly sám"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Nové kapitoly jsou stahovány, jakmile jsou vydány."
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Stop following"
+msgstr "Přestaňte mě následovat"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Následuje: jste informováni o nových kapitolách."
+
+msgid "Order"
+msgstr "Pořádek"
+
+msgid "Read"
+msgstr "Číst"
+
+msgid "Download again"
+msgstr "Stáhněte si znovu"
+
+msgid "Delete the file"
+msgstr "Odstraňte soubor"
+
+msgid "Already in the queue"
+msgstr "Už ve frontě"
+
+msgid "Following"
+msgstr "Následující"
+
+msgid "Follow"
+msgstr "Sledovat"
+
+msgid "Nothing found"
+msgstr "Nic nenalezeno"
+
+msgid "Popular"
+msgstr "Oblíbené"
+
+msgid "New chapters"
+msgstr "Nové kapitoly"
+
+msgid "Search"
+msgstr "Hledat"
+
+msgid "Search %s"
+msgstr "Hledat %s"
+
+msgid "Languages"
+msgstr "Jazyky"
+
+msgid "Made with"
+msgstr "Vyrobeno z"
+
+msgid "found out when first opened"
+msgstr "zjistila jsem to při prvním otevření"
+
+msgid "It is found out again the next time."
+msgstr "Zjistí se to znovu příště, když se vrátí domů."
+
+msgid "Several languages"
+msgstr "Několik jazyků"
+
+msgid "Languages on MangaDex"
+msgstr "Jazyky na MangaDex"
+
+msgid "Searching…"
+msgstr "Hledání…"
+
+msgid "Search all sources"
+msgstr "Prohledat všechny zdroje"
+
+msgid "Sources"
+msgstr "Zdroje"
+
+msgid "Tap to switch a source on"
+msgstr "Klepnutím zapnete zdroj"
+
+msgid "Nothing here for this language."
+msgstr "Pro tento jazyk zde není nic."
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "All languages"
+msgstr "Všechny jazyky"
+
+msgid "Loading the list of sources…"
+msgstr "Načítám seznam zdrojů…"
+
+msgid "Extension repository"
+msgstr "Repozitář rozšíření"
+
+msgid "Address of the repository"
+msgstr "Adresa repozitáře"
+
+msgid "Add"
+msgstr "Přidat"
+
+msgid "Switch this source off"
+msgstr "Vypněte tento zdroj"
+
+msgid "Sources of %s…"
+msgstr "Zdroje %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d zdroj"
+msgstr[1] "%d zdroje"
+msgstr[2] "%d zdrojů"
+
+msgid "Remove this repository"
+msgstr "Odebrat tento repozitář"
+
+msgid "Add an extension repository…"
+msgstr "Přidat repozitář rozšíření…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Adresa, kterou používáte v Mihon nebo v jedné z jeho vedlejších sítí"
+
+msgid "How sources work"
+msgstr "Jak fungují zdroje"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Podržením jedné z nich ji vypnete"
+
+msgid "Stopped: %s"
+msgstr "Zastaveno: %s"
+
+msgid "making the comic"
+msgstr "dělání komiksu"
+
+msgid "page %d of %d"
+msgstr "strana %d z %d"
+
+msgid "waiting"
+msgstr "čekání"
+
+msgid "Try again"
+msgstr "Zkusit znovu"
+
+msgid "Do this one next"
+msgstr "Udělejte tohle příště"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Downloads"
+msgstr "Stahování"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d soubor"
+msgstr[1] "%d soubory"
+msgstr[2] "%d souborů"
+
+msgid "Nothing is being downloaded."
+msgstr "Nic se nestahuje."
+
+msgid "Go on"
+msgstr "Jdi"
+
+msgid "Pause"
+msgstr "Pozastavit"
+
+msgid "Try all failed ones again"
+msgstr "Zkuste všechny neúspěšné znovu"
+
+msgid "Empty the queue"
+msgstr "Vyprázdnit frontu"
+
+msgid "Empty the queue?"
+msgstr "Vyprázdnit frontu?"
+
+msgid "Empty"
+msgstr "Prázdný"
+
+msgid "Best on this reader"
+msgstr "Nejlepší na této čtečce"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Pevné rozložení, i pro ostatní čtečky a aplikace"
+
+msgid "Nothing"
+msgstr "Nic"
+
+msgid "Margins"
+msgstr "Okraje"
+
+msgid "Margins and page numbers"
+msgstr "Okraje a číslování stránek"
+
+msgid "Split"
+msgstr "Rozdělit"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Dvě stránky, ta pravá první pro mangy, druhá pro komiksy"
+
+msgid "Turn"
+msgstr "Otočte se"
+
+msgid "One page, the reader held sideways"
+msgstr "Jedna stránka, čtenář držel stranou"
+
+msgid "Turn, then split"
+msgstr "Otočte se, pak rozdělte"
+
+msgid "The whole picture first, then its halves"
+msgstr "Nejprve celý obraz, pak jeho poloviny"
+
+msgid "Leave as they are"
+msgstr "Nechte je tak"
+
+msgid "Enlarge to the screen"
+msgstr "Zvětšení na obrazovku"
+
+msgid "Keeps the proportions"
+msgstr "Zachovává proporce"
+
+msgid "Fill the screen"
+msgstr "Vyplnit obrazovku"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Trochu se natáhne, maximálně o 6 %"
+
+msgid "Never enlarge"
+msgstr "Nikdy nezvětšujte"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Malé stránky zůstávají malé, velké se vždy zmenšují"
+
+msgid "Leave"
+msgstr "Odejděte"
+
+msgid "Close wide gaps between rows"
+msgstr "Uzavřete široké mezery mezi řadami"
+
+msgid "Close them both ways"
+msgstr "Zavřete je oběma směry"
+
+msgid "As the source says"
+msgstr "Jak říká zdroj"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Zprava doleva pro japonskou mangu, a když to není známo"
+
+msgid "Right to left"
+msgstr "Zprava doleva"
+
+msgid "Left to right"
+msgstr "Zleva doprava"
+
+msgid "None"
+msgstr "Žádné"
+
+msgid "In the page's colour"
+msgstr "V barvě stránky"
+
+msgid "White"
+msgstr "Bílá"
+
+msgid "Black"
+msgstr "Černá"
+
+msgid "File"
+msgstr "Soubor"
+
+msgid "Crop"
+msgstr "Oříznout"
+
+msgid "How boldly to crop"
+msgstr "Jak odvážně oříznout"
+
+msgid "Only clean paper"
+msgstr "Pouze čistý papír"
+
+msgid "Normal"
+msgstr "Běžné"
+
+msgid "Also over dirty scans"
+msgstr "Také přes špinavé skenování"
+
+msgid "Double pages"
+msgstr "Dvojstránky"
+
+msgid "Reading direction"
+msgstr "Směr čtení"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Gaps between panels"
+msgstr "Mezery mezi panely"
+
+msgid "Cut long strips into screens"
+msgstr "Dlouhé proužky nakrájíme na síta"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Pro webtoony; střih tam, kde je obraz klidný"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Prohloubení černé a bílé"
+
+msgid "Pale scans get real blacks"
+msgstr "Bledé skeny dostanou skutečnou černou"
+
+msgid "Smooth screentones"
+msgstr "Hladké screentones"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Proti zvlněným vzorům v tečkovaných oblastech; trochu měkčí"
+
+msgid "Sharpen"
+msgstr "Zaostřit"
+
+msgid "Borders"
+msgstr "Hranice"
+
+msgid "To fill the screen around the page"
+msgstr "Chcete-li vyplnit obrazovku kolem stránky"
+
+msgid "PNG with 16 grays"
+msgstr "PNG s 16 odstíny šedé"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Přesně to, co se zobrazuje na obrazovce; větší soubory než JPEG"
+
+msgid "JPEG quality"
+msgstr "Kvalita JPEG"
+
+msgid "normal"
+msgstr "normální"
+
+msgid "Screen"
+msgstr "Obrazovka"
+
+msgid "For comics you want to take to another reader"
+msgstr "U komiksů, které chcete vzít k jinému čtenáři"
+
+msgid "Back to the usual settings"
+msgstr "Vraťte se do obvyklého nastavení"
+
+msgid "How comics are made"
+msgstr "Jak se tvoří komiksy"
+
+msgid "Each chapter"
+msgstr "Každá kapitola"
+
+msgid "A whole volume"
+msgstr "Celý svazek"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Kde zdroj jmenuje svazky; ostatní kapitoly samostatně"
+
+msgid "Never"
+msgstr "Nikdy"
+
+msgid "Every 6 hours"
+msgstr "Každých 6 hodin"
+
+msgid "Every 12 hours"
+msgstr "Každých 12 hodin"
+
+msgid "Once a day"
+msgstr "Jednou denně"
+
+msgid "Once a week"
+msgstr "Jednou týdně"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Oříznutí, dvojstránky, velikost, odstíny šedé, formát souboru"
+
+msgid "Sites and extension repositories"
+msgstr "Weby a repozitáře rozšíření"
+
+msgid "A file is"
+msgstr "Soubor je"
+
+msgid "Go on in the background"
+msgstr "Pokračujte v pozadí"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Stahování pokračuje, zatímco čtete nebo používáte jiné aplikace"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Udržujte čtečku během stahování vzhůru"
+
+msgid "Notifications"
+msgstr "Oznámení"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "Když jsou stahování dokončena a když jsou k dispozici nové kapitoly"
+
+msgid "Look for new chapters"
+msgstr "Hledejte nové kapitoly"
+
+msgid "Delete chapters you have finished"
+msgstr "Odstraňte kapitoly"
+
+msgid "Only files this app made"
+msgstr "Pouze soubory vytvořené touto aplikací"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "Menší obrázky z MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Rychlejší a dostatečně dobré pro tuto obrazovku"
+
+msgid "Show adult sources and manga"
+msgstr "Zobrazit zdroje pro dospělé a manga"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Manga Downloads"
+msgstr "Manga ke stažení"
+
+msgid "Follow a series first."
+msgstr "Nejprve sledujte seriál."
+
+msgid "Looking for new chapters…"
+msgstr "Hledám nové kapitoly…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d nová kapitola"
+msgstr[1] "%d nové kapitoly"
+msgstr[2] "%d nových kapitol"
+
+msgid "No new chapters"
+msgstr "Žádné nové kapitoly"
+
+msgid "Its source is switched off."
+msgstr "Jeho zdroj je vypnutý."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Manga se najde v sekci Procházet nebo pomocí vyhledávání, poté si stáhněte kapitoly nebo ji sledujte. Zde se zobrazí série, které sledujete, spolu s počtem nových kapitol."
+
+msgid "Browse"
+msgstr "Procházet"
+
+msgid "Downloads (%d)"
+msgstr "Počet stažení (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "Hledání nových kapitol %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "tento web kontroluje, zda se jedná o skutečný prohlížeč a čtečku do něj nepustí"
+
+msgid "the site answered %d"
+msgstr "web odpověděl %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Mnoho jazyků, překládáných skupinami dobrovolníků"
+
+msgid "Chapter %s"
+msgstr "Kapitola %s"
+
+msgid "One-shot"
+msgstr "Jeden výstřel"
+
+msgid "this chapter is encrypted by the site"
+msgstr "tato kapitola je šifrována webem"
+
+msgid "no pages found"
+msgstr "nebyly nalezeny žádné stránky"
+
+msgid "not an extension repository"
+msgstr "není repozitářem rozšíření"
+
+msgid "no sources in it"
+msgstr "žádné zdroje v něm"
+
+msgid "the server answered %d"
+msgstr "server odpověděl %d"
+
+msgid "Manga downloaded"
+msgstr "Manga stažena"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "V knihovně je %d soubor"
+msgstr[1] "V knihovně jsou %d soubory"
+msgstr[2] "V knihovně je %d souborů"
+
+msgid "page %d: %s"
+msgstr "strana %d: %s"
+
+msgid "its source is gone"
+msgstr "Jeho zdroj je pryč"

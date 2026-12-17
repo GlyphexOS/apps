@@ -1,0 +1,556 @@
+# anilist: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "系统提示您等待一分钟,请稍后再试。"
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "登录时间已过。 再次登录设置。"
+
+msgid "no such user"
+msgstr "没有这样的用户"
+
+msgid "Reading"
+msgstr "阅读"
+
+msgid "Plan to read"
+msgstr "计划阅读"
+
+msgid "Completed"
+msgstr "已完成"
+
+msgid "Paused"
+msgstr "暂停"
+
+msgid "Dropped"
+msgstr "掉下来了"
+
+msgid "Rereading"
+msgstr "重读"
+
+msgid "Not signed in"
+msgstr "未登录"
+
+msgid "no connection"
+msgstr "没有连接"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "已发送%d次更改"
+
+msgid "chapter %d"
+msgstr "第 %d 章"
+
+msgid "volume %d"
+msgstr "卷 %d"
+
+msgid "%s is %s"
+msgstr "%s 是 %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "AniList上没有找到 %s:请在你的系列下选择它"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "冒险"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "戏剧"
+
+msgid "Fantasy"
+msgstr "幻想"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "神秘"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "同步…"
+
+msgid "Everything is up to date"
+msgstr "一切都及时更新"
+
+msgid "Manga"
+msgstr "漫画"
+
+msgid "Novel"
+msgstr "小说"
+
+msgid "One-shot"
+msgstr "一次性"
+
+msgid "Manhwa"
+msgstr "漫画"
+
+msgid "Manhua"
+msgstr "漫画"
+
+msgid "vol. %s"
+msgstr "卷。 %s"
+
+msgid "ch. %s"
+msgstr "ch。 %s"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "Not loaded: %s"
+msgstr "未装载: %s"
+
+msgid "Nothing found"
+msgstr "未找到任何内容"
+
+msgid "Sign in first"
+msgstr "请先登录"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "更改列表需要登录:设置>帐户。"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Saving…"
+msgstr "保存…"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Not saved: %s"
+msgstr "未保存: %s"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "A number, please"
+msgstr "请给我一个号码，请"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "not in your lists"
+msgstr "没有在您的列表中"
+
+msgid "Chapters read"
+msgstr "章节读"
+
+msgid "Volumes read"
+msgstr "卷数阅读"
+
+msgid "Score"
+msgstr "得分"
+
+msgid "No score"
+msgstr "没有得分"
+
+msgid "Times reread"
+msgstr "重读《时代周刊》"
+
+msgid "Notes"
+msgstr "笔记"
+
+msgid "Private"
+msgstr "私人"
+
+msgid "Only you see it on AniList"
+msgstr "只有你在AniList上才能看到它"
+
+msgid "Remove from my lists"
+msgstr "从我的列表中删除"
+
+msgid "Remove %s?"
+msgstr "删除 %s？"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "AniList上的进度、分数和笔记将被删除。"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Removed"
+msgstr "删除"
+
+msgid "Adaptation"
+msgstr "适应"
+
+msgid "Prequel"
+msgstr "前传"
+
+msgid "Sequel"
+msgstr "续集"
+
+msgid "Side story"
+msgstr "旁白"
+
+msgid "Spin-off"
+msgstr "分支剧集"
+
+msgid "Alternative"
+msgstr "备选案文"
+
+msgid "Main story"
+msgstr "主题故事"
+
+msgid "Same characters"
+msgstr "相同的字符"
+
+msgid "Source"
+msgstr "资料来源"
+
+msgid "Related"
+msgstr "相关"
+
+msgid "Summary"
+msgstr "摘要"
+
+msgid "Compilation"
+msgstr "汇编"
+
+msgid "Contains"
+msgstr "含有"
+
+msgid "Finished"
+msgstr "已读完"
+
+msgid "Still coming out"
+msgstr "还在出来"
+
+msgid "Not out yet"
+msgstr "还没出来"
+
+msgid "Cancelled"
+msgstr "取消"
+
+msgid "On hiatus"
+msgstr "现在有间断"
+
+msgid "Length"
+msgstr "长度"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d卷"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d章"
+
+msgid "By"
+msgstr "由"
+
+msgid "Genres"
+msgstr "类型"
+
+msgid "You"
+msgstr "你"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Add to a list"
+msgstr "添加到列表中"
+
+msgid "Read ch. %d"
+msgstr "阅读ch。 %d"
+
+msgid "Download"
+msgstr "下载"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "从App Store安装Manga Downloads,将各章加载到阅读器上。"
+
+msgid "spoiler"
+msgstr "爆料"
+
+msgid "Readers also like"
+msgstr "读者也喜欢"
+
+msgid "Find it on AniList"
+msgstr "在AniList上找到它"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Searching…"
+msgstr "正在搜索…"
+
+msgid "read to chapter %d"
+msgstr "阅读到第 %d 章"
+
+msgid "read to volume %d"
+msgstr "读取到卷 %d"
+
+msgid "started"
+msgstr "开始"
+
+msgid "not read yet"
+msgstr "还没有读过"
+
+msgid "not found on AniList, tap to choose"
+msgstr "在AniList上找不到,点击选择"
+
+msgid "not synced"
+msgstr "未同步"
+
+msgid "matched at the next sync"
+msgstr "下次同步时匹配"
+
+msgid "Show on AniList"
+msgstr "上AniList的节目"
+
+msgid "Choose another…"
+msgstr "选择另一个…"
+
+msgid "Choose the manga…"
+msgstr "选择漫画…"
+
+msgid "Sync this series"
+msgstr "同步此系列"
+
+msgid "Never sync this series"
+msgstr "永远不要同步此系列"
+
+msgid "Your series"
+msgstr "你的系列"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "您的图书馆中的漫画和他们在AniList上的内容"
+
+msgid "No comic series in the library yet."
+msgstr "图书馆中尚无漫画系列。"
+
+msgid "Sync"
+msgstr "音频同步"
+
+msgid "Signing in…"
+msgstr "登录中…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList 回答: %s\n"
+"\n"
+"复制整个令牌;它大约长一千个字符。"
+
+msgid "Signed in as %s"
+msgstr "已以 %s 登录"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "登录AniList可以在手机或电脑上进行;只有它给你的令牌才会进入读卡器。"
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. 一次:打开anilist.co/settings/developer并创建一个新的客户端。 任何名称;作为重定向地址写入https : / /anilist.co/api/v2/oauth/pin。 它显示一个ID,一个短的数字:在下面键入它。"
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr "3. 批准并复制长令牌。 将它带到这里:在KDE Connect链接时复制(然后粘贴)或作为文本文件保存并通过FTP或USB放入文档。"
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "令牌只保存在该读卡器上,有效期为一年。"
+
+msgid "Account"
+msgstr "帐户"
+
+msgid "Looking at the public lists of %s"
+msgstr "查看 %s 的公共列表"
+
+msgid "Type the client ID"
+msgstr "输入客户端ID"
+
+msgid "Client ID"
+msgstr "客户ID"
+
+msgid "Paste the token"
+msgstr "粘贴令牌"
+
+msgid "Which one is the token?"
+msgstr "什么是标志？"
+
+msgid "Token from a file"
+msgstr "从文件中获取令牌"
+
+msgid "The file with the token"
+msgstr "带有令牌的文件"
+
+msgid "Only a user name"
+msgstr "只有一个用户名"
+
+msgid "AniList user name"
+msgstr "AniList 用户名"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Not found: %s"
+msgstr "未找到: %s"
+
+msgid "Sign out"
+msgstr "退出登录"
+
+msgid "Sign out?"
+msgstr "已退出？"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "令牌和列表从读取器中删除;AniList保留所有内容。"
+
+msgid "As in my AniList settings"
+msgstr "如同我的AniList设置"
+
+msgid "English"
+msgstr "英语"
+
+msgid "Romaji"
+msgstr "罗马字"
+
+msgid "Native"
+msgstr "原生"
+
+msgid "not signed in"
+msgstr "未登录"
+
+msgid "Sync in the background"
+msgstr "在后台同步"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "您所读的内容会自动推动您在AniList上的进度"
+
+msgid "How often"
+msgstr "频率"
+
+msgid "every %s"
+msgstr "每 %s 个"
+
+msgid "Match new series by themselves"
+msgstr "他们自己匹配新系列"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "只有当名称符合时才会显示;否则请在您的系列下选择"
+
+msgid "Add new entries as private"
+msgstr "将新条目添加为私人"
+
+msgid "Titles"
+msgstr "标题"
+
+msgid "Show adult manga"
+msgstr "成人漫画"
+
+msgid "What was synced"
+msgstr "什么是同步的"
+
+msgid "Nothing yet."
+msgstr "还没有."
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Trending now"
+msgstr "现在流行"
+
+msgid "Most popular"
+msgstr "最受欢迎"
+
+msgid "Top rated"
+msgstr "评分最高"
+
+msgid "New this year"
+msgstr "今年的新品"
+
+msgid "Finished series"
+msgstr "已完成的系列"
+
+msgid "Manhwa (Korea)"
+msgstr "韩国漫画(韩语)"
+
+msgid "Manhua (China)"
+msgstr "万华(中国)"
+
+msgid "Light novels"
+msgstr "轻小说"
+
+msgid "By genre…"
+msgstr "按类型…"
+
+msgid "Discover"
+msgstr "发现"
+
+msgid "Search manga"
+msgstr "搜索漫画"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d漫"
+
+msgid "Mean score %s"
+msgstr "平均分数 %s"
+
+msgid "Years"
+msgstr "年"
+
+msgid "%s on AniList"
+msgstr "%s 在AniList上"
+
+msgid "Loaded"
+msgstr "装上了"
+
+msgid "This list is empty."
+msgstr "您的购物车内没有商品。"
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "登录或显示用户名的公共列表:设置 > 帐户。 无需帐户即可发现和搜索作品。"
+
+msgid "Statistics"
+msgstr "统计"
+
+msgid "synced %s"
+msgstr "同步 %s"
+
+msgid "only looking"
+msgstr "只是看着"

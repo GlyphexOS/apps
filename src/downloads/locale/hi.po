@@ -1,0 +1,366 @@
+# downloads: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d केबी/सेकंड"
+
+msgid "%s s left"
+msgstr "%s बाएं हैं"
+
+msgid "%s min left"
+msgstr "%s मिनट शेष"
+
+msgid "%d h %02d left"
+msgstr "%d h %02d बाएं"
+
+msgid "%s days left"
+msgstr "%s दिन बाकी हैं"
+
+msgid "in your library"
+msgstr "अपने पुस्तकालय में"
+
+msgid "in %s"
+msgstr "%s में"
+
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "हो गया  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "असफल: %s"
+
+msgid "Paused%s"
+msgstr "%s ठहरा"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr ""
+
+msgid "Waiting: %s"
+msgstr "प्रतीक्षा: %s"
+
+msgid "Waiting to start"
+msgstr "शुरू करने के लिए इंतज़ार कर रहा है"
+
+msgid "Connecting…"
+msgstr "कनेक्ट हो रहा है…"
+
+msgid "Getting the file list from peers…%s"
+msgstr ""
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s सहकर्मी"
+
+msgid "Checking the data on the card…"
+msgstr "कार्ड पर डाटा की जांच कर रहा है…"
+
+msgid "%s of %s"
+msgstr "%2$s में से %1$s"
+
+msgid "%s peers%s"
+msgstr "%s सहकर्मी%s"
+
+msgid " (%s seeds)"
+msgstr " (%s बीज)"
+
+msgid "That did not work"
+msgstr "यह काम नहीं किया"
+
+msgid "Torrent added"
+msgstr "टोरेंट जोड़ा गया"
+
+msgid "Magnet link added: finding peers"
+msgstr "मैग्नेट लिंक जोड़ा गया: सहकर्मी ढूंढ रहे हैं"
+
+msgid "Download added"
+msgstr "डाउनलोड जोड़ा गया"
+
+msgid "Try again"
+msgstr "फिर कोशिश करें"
+
+msgid "Resume"
+msgstr "फिर से शुरू करो"
+
+msgid "Pause"
+msgstr "रोकें"
+
+msgid "Open"
+msgstr "खोलें"
+
+msgid "Show in Files"
+msgstr "फ़ाइलों में दिखाएँ"
+
+msgid "Details"
+msgstr "विवरण"
+
+msgid "Remove from the list"
+msgstr "सूची से हटा दें"
+
+msgid "Remove and delete the files"
+msgstr "फ़ाइलें हटाएं और मिटाएं"
+
+msgid "Delete the files?"
+msgstr "फ़ाइलों को मिटाएं?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"डाउनलोड डाटा कार्ड से मिटा दिया जाता है।"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Nothing downloading"
+msgstr "कुछ भी डाउनलोड नहीं है"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  सूची में %s"
+
+msgid "%s active"
+msgstr "%s सक्रिय है"
+
+msgid "Nothing active"
+msgstr "कुछ भी सक्रिय नहीं"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Active"
+msgstr "सक्रिय"
+
+msgid "Finished"
+msgstr "पूरी हुई"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"लिंक, मैग्नेट लिंक या .torrent फ़ाइल से एक फ़ाइल को डाउनलोड करने के लिए + पर टैप करें।\n"
+"\n"
+"जब आप ऐप छोड़ते हैं तो डाउनलोड जारी रहता है; जब एक पूरा हो जाता है तो आपको एक अधिसूचना मिलती है। किताबें सीधे आपके पुस्तकालय में जाती हैं।\n"
+"\n"
+"टोरेंट यहाँ केवल डाउनलोड करते हैं: कुछ भी अपलोड या साझा नहीं किया जाता है।"
+
+msgid "The copied link"
+msgstr "नक़ल की गई लिंक"
+
+msgid "A link or magnet link…"
+msgstr "एक लिंक या चुंबक लिंक…"
+
+msgid "Download a link"
+msgstr "लिंक डाउनलोड करें"
+
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+msgid "A .torrent file…"
+msgstr "एक"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "अपने डाउनलोड्स से या कार्ड पर कहीं भी"
+
+msgid "Choose a torrent"
+msgstr "एक टोरेंट चुनें"
+
+msgid "Add a download"
+msgstr "एक डाउनलोड जोड़ें"
+
+msgid "Size"
+msgstr "आकार"
+
+msgid "not known yet"
+msgstr "अभी तक ज्ञात नहीं है"
+
+msgid "Downloaded"
+msgstr "डाउनलोड किया गया"
+
+msgid "Saved to"
+msgstr "यहाँ सहेजा गया"
+
+msgid "From"
+msgstr "से"
+
+msgid "Pieces"
+msgstr "टुकड़े"
+
+msgid "%d of %d  (%s each)"
+msgstr "%2$d में से %1$d (%3$s प्रत्येक)"
+
+msgid "Peers"
+msgstr "सहकर्मी"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d जुड़ा  ·  %d ज्ञात  ·  डीएचटी %d नोड्स"
+
+msgid "Private"
+msgstr "निजी"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "केवल ट्रैकर (कोई डीएचटी या सहकर्मी विनिमय नहीं)"
+
+msgid "Hash"
+msgstr "हैश"
+
+msgid "Files"
+msgstr "फ़ाइलें"
+
+msgid "Trackers"
+msgstr "ट्रैकर"
+
+msgid "The file list comes from the peers first…"
+msgstr "फ़ाइल सूची पहले सहकर्मी से आती है…"
+
+msgid "  (seed)"
+msgstr "  (बीज)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  %d%% में है  ·  %s को%s मिला"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  अपनी बारी की प्रतीक्षा में"
+
+msgid "No peer connected right now"
+msgstr "अभी कोई सहकर्मी जुड़ा नहीं है"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d बीज, %d समकक्ष"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  %s में फिर से"
+
+msgid "%s min"
+msgstr "%s मिनट"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "कोई ट्रैकर नहीं: सहकर्मी डीएचटी और अन्य सहकर्मी से आते हैं"
+
+msgid "No limit"
+msgstr "कोई सीमा नहीं"
+
+msgid "100 KB/s"
+msgstr "100 केबी/सेकंड"
+
+msgid "250 KB/s"
+msgstr "250 केबी/सेकंड"
+
+msgid "500 KB/s"
+msgstr "500 केबी/सेकंड"
+
+msgid "1 MB/s"
+msgstr "1 एमबी/सेकंड"
+
+msgid "2 MB/s"
+msgstr "2MB/s"
+
+msgid "Save downloads in"
+msgstr "डाउनलोड को सहेजें"
+
+msgid "Books/Downloads (the library)"
+msgstr "पुस्तकें/डाउनलोड्स (पुस्तकालय)"
+
+msgid "Home"
+msgstr "होम"
+
+msgid "Documents"
+msgstr "दस्तावेज़"
+
+msgid "Put books in the library"
+msgstr "पुस्तकालय में किताबें रखो"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "ईपीयूबी, पीडीएफ, मोबि, कॉमिक"
+
+msgid "Notifications"
+msgstr "सूचनाएँ"
+
+msgid "When a download is done or fails"
+msgstr "जब एक डाउनलोड पूरा हो जाता है या असफल हो जाता है"
+
+msgid "Stay awake while downloading"
+msgstr "डाउनलोड करते समय जागरूक रहें"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "कोबो सो नहीं जाता है (जब यह सोता है तो वाई-फाई बंद हो जाता है)"
+
+msgid "Files at the same time"
+msgstr "एक ही समय में फ़ाइलें"
+
+msgid "Torrent connections"
+msgstr "टोरेंट कनेक्शन"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "अधिक तेज हो सकता है; वाई-फाई में लगभग 12 के लिए जगह है"
+
+msgid "%s peers"
+msgstr "%s सहकर्मी"
+
+msgid "Speed limit"
+msgstr "गति सीमा"
+
+msgid "%s KB/s"
+msgstr "%s केबी/सेकंड"
+
+msgid "DHT"
+msgstr "डीएचटी"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "बिना ट्रैकर के सहकर्मी ढूंढें (बहुत से मैग्नेट लिंक द्वारा आवश्यक)"
+
+msgid "Peer exchange"
+msgstr "सहकर्मी आदान-प्रदान"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "जुड़े हुए लोगों से अधिक सहकर्मी के बारे में जानें"
+
+msgid "Clear finished downloads"
+msgstr "समाप्त डाउनलोड साफ करें"
+
+msgid "From the list (the files stay)"
+msgstr "सूची से (फाइल शेष रहेंगे)"
+
+msgid "%s removed from the list"
+msgstr "%s को सूची से हटा दिया गया"
+
+msgid "About"
+msgstr "परिचय"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "केवल डाउनलोड: टोरेंट कभी भी अपलोड या बीज नहीं करते हैं"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"ग्लीफेकसओएस के लिए एक डाउनलोड प्रबंधक और बिटटोरेंट क्लाइंट।\n"
+"\n"
+"लिंक: एचटीटीपी और एचटीटीपीएस, पुनरारंभ योग्य। टोरेंट: .torrent फ़ाइलें और मैग्नेट लिंक, HTTP और UDP ट्रैकर, DHT (केवल पढ़ने के लिए) और सहकर्मी विनिमय। हर टुकड़ा अपने हैश के खिलाफ जांचा जाता है।\n"
+"\n"
+"टोरेंट यहाँ केवल डाउनलोड करते हैं: अन्य सहकर्मी को कुछ भी नहीं दिया जाता है, और जब एक टोरेंट पूरा हो जाता है तो इसके कनेक्शन बंद हो जाते हैं।\n"
+"\n"
+"केवल वही डाउनलोड करें जिसकी आपको अनुमति है।"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Settings"
+msgstr "सेटिंग"

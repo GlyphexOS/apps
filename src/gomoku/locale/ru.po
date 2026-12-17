@@ -1,0 +1,150 @@
+# gomoku: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "Custom"
+msgstr "Своё"
+
+msgid "Two players"
+msgstr "Два игрока"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Вы (%s) против компьютера · %s"
+
+msgid "Thinking…"
+msgstr "Думает…"
+
+msgid "%s to play"
+msgstr "%s для игры"
+
+msgid "Black"
+msgstr "Чёрный"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Your move"
+msgstr "Твой ход"
+
+msgid "Five or more in a row wins"
+msgstr "Пять или более подряд выигрывает"
+
+msgid "Exactly five in a row wins"
+msgstr "Выигрывает ровно пять подряд"
+
+msgid "%s wins"
+msgstr "%s выигрывает"
+
+msgid "You win!"
+msgstr "Вы выиграли!"
+
+msgid "The computer wins"
+msgstr "Выигрывает компьютер"
+
+msgid "Look"
+msgstr "Послушай"
+
+msgid "New game"
+msgstr "Новая игра"
+
+msgid "Draw: the board is full"
+msgstr "Ничья: стол полон"
+
+msgid "Look ahead (at most)"
+msgstr "Смотрите вперед (в лучшем случае)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s ход"
+msgstr[1] "%s хода"
+msgstr[2] "%s ходов"
+
+msgid "Thinking time"
+msgstr "Время подумать"
+
+msgid "%s s at most"
+msgstr "%s с максимум"
+
+msgid "Moves considered"
+msgstr "Ходы рассматриваются"
+
+msgid "Randomness"
+msgstr "Случайность"
+
+msgid "Attack or defence"
+msgstr "Атака или оборона"
+
+msgid "Custom computer"
+msgstr "Пользовательский компьютер"
+
+msgid "Gomoku"
+msgstr "Гомоку"
+
+msgid "five or more"
+msgstr "пять и более"
+
+msgid "exactly five"
+msgstr "ровно пять"
+
+msgid "Level"
+msgstr "Уровень"
+
+msgid "Thinks a few seconds"
+msgstr "Подумает несколько секунд"
+
+msgid "Opponent"
+msgstr "Противник"
+
+msgid "The computer"
+msgstr "Компьютер"
+
+msgid "A friend on this reader"
+msgstr "Друг на этом читателе"
+
+msgid "Who starts"
+msgstr "Кто начинает"
+
+msgid "You (black)"
+msgstr "Вы (черный)"
+
+msgid "Random"
+msgstr "Случайно"
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Five or more in a row"
+msgstr "Пять или более подряд"
+
+msgid "Exactly five"
+msgstr "Ровно пять"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Точно пять (оверлины не выигрывают)"
+
+msgid "Statistics"
+msgstr "Статистика"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s выиграл, %s проиграл на счету %s"
+
+msgid "No games yet"
+msgstr "Еще нет игр"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Options"
+msgstr "Варианты"

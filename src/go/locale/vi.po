@@ -1,0 +1,171 @@
+# go: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Người mới"
+
+msgid "Easy"
+msgstr "Dễ"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Hard"
+msgstr "Khó"
+
+msgid "Expert"
+msgstr "Chuyên gia"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "Hòa"
+
+msgid "Black wins"
+msgstr "Đen thắng"
+
+msgid "White wins"
+msgstr "Trắng thắng"
+
+msgid "You win"
+msgstr "Bạn thắng"
+
+msgid "The computer wins"
+msgstr "Máy tính thắng"
+
+msgid "By %d points."
+msgstr "Bằng %d điểm."
+
+msgid "By %s points."
+msgstr "Với %s điểm."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Điểm số khu vực: đá sống và những nơi xung quanh chúng. Các ô vuông nhỏ trên bảng chỉ ra ai sẽ nhận được gì; các viên đá có ô vuông màu khác được coi là đã chết."
+
+msgid "The computer passes"
+msgstr "Máy tính đã qua"
+
+msgid "The computer gives up."
+msgstr "Máy tính bỏ cuộc."
+
+msgid "Go"
+msgstr "Đi"
+
+msgid "New game"
+msgstr "Ván mới"
+
+msgid "Thinking…"
+msgstr "Đang nghĩ…"
+
+msgid "The game is over"
+msgstr "Trò chơi kết thúc rồi"
+
+msgid "Tap again to play there"
+msgstr "Nhấn lại để chơi ở đó"
+
+msgid "Black to play"
+msgstr "Đen đi"
+
+msgid "White to play"
+msgstr "Trắng đi"
+
+msgid "Your turn"
+msgstr "Lượt của bạn"
+
+msgid "took %d"
+msgstr "mất %d"
+
+msgid "komi %s"
+msgstr "đến %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: chơi ở chỗ khác trước"
+
+msgid "That stone would have no liberties"
+msgstr "Đá đó sẽ không có tự do, nó sẽ không được tự do"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "%d stones for Black"
+msgstr "%d viên đá cho Đen"
+
+msgid "Board"
+msgstr "Bảng"
+
+msgid "A quarter of an hour"
+msgstr ""
+
+msgid "Play against"
+msgstr "Đánh đối thủ"
+
+msgid "The computer"
+msgstr "Máy tính"
+
+msgid "A friend, on this reader"
+msgstr "Một người bạn, trên máy đọc sách này"
+
+msgid "Strength"
+msgstr "Sức mạnh"
+
+msgid "You are"
+msgstr "Anh là người đó"
+
+msgid "Black (begins)"
+msgstr "Đen (bắt đầu)"
+
+msgid "White"
+msgstr "Trắng"
+
+msgid "Handicap"
+msgstr "Khó khăn"
+
+msgid "Komi"
+msgstr "Komi"
+
+msgid "Points White gets for playing second"
+msgstr "Trắng được điểm khi chơi ở vị trí thứ hai"
+
+msgid "Pass"
+msgstr "Đi"
+
+msgid "Pass?"
+msgstr "- Đi?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Khi cả hai người đều đi qua một sau lưng nhau, trò chơi kết thúc và được tính."
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Hint"
+msgstr "Gợi ý"
+
+msgid "Nothing left to gain: pass."
+msgstr "Không còn gì để kiếm được: pass."
+
+msgid "Count"
+msgstr "Bá tước"
+
+msgid "Even"
+msgstr "Chẵn"
+
+msgid "Black leads by %s"
+msgstr "Đen dẫn trước %s"
+
+msgid "White leads by %s"
+msgstr "Trắng dẫn trước %s"
+
+msgid "Rules"
+msgstr "Luật chơi"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Người chơi lượt nhau đặt một viên đá vào một điểm. Những viên đá kết nối mà không có điểm trống bên cạnh chúng sẽ bị loại bỏ. Một vị trí không thể lặp lại cùng một lúc (ko). Đưa khi không còn gì để giành được; sau hai lần đưa, ai có nhiều bàn thắng hơn thì thắng, Trắng sẽ đặt komi lên trên."
+
+msgid "OK"
+msgstr "Được rồi"

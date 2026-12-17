@@ -1,0 +1,69 @@
+# minesweeper: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "शुरुआती"
+
+msgid "Intermediate"
+msgstr "मध्यवर्ती"
+
+msgid "Expert"
+msgstr "विशेषज्ञ"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Cleared!"
+msgstr "क्लीयर!"
+
+msgid "Boom!"
+msgstr "बूम!"
+
+msgid "Time %s s%s"
+msgstr "समय %s s%s"
+
+msgid " · a new best time"
+msgstr " · एक नया सर्वश्रेष्ठ समय"
+
+msgid "You opened a mine."
+msgstr "तुमने एक खान खोली है।"
+
+msgid "Look"
+msgstr "देखो"
+
+msgid "New game"
+msgstr "नया खेल"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s बम बचे हैं"
+
+msgid "  ·  best %s s"
+msgstr "  ·  सर्वश्रेष्ठ %s s"
+
+msgid "Flag: on"
+msgstr "झंडा: चालू"
+
+msgid "Flag: off"
+msgstr "ध्वज: बंद"
+
+msgid "Level"
+msgstr "स्तर"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s माइन्स%s"
+
+msgid " · best %s s"
+msgstr " · सर्वश्रेष्ठ %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s बम (बदलने के लिए टैप करें)"
+
+msgid "Columns, rows, mines"
+msgstr "स्तम्भ, पंक्तियाँ, खदानें"
+
+msgid "Play"
+msgstr "खेलें"

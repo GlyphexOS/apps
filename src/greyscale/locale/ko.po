@@ -1,0 +1,273 @@
+# greyscale: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d of %d"
+msgstr "%2$d개 중 %1$d위"
+
+msgid "One moment"
+msgstr "잠깐만요"
+
+msgid "Page or file %d of %d"
+msgstr "페이지 또는 파일 %d / %d"
+
+msgid "%s saved so far"
+msgstr "%s가 지금까지 저장되었습니다"
+
+msgid "Making it grey"
+msgstr "회색으로 만들어 버렸어요"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "긴 만화는 몇 분이면 끝난다. 언제든지 중단할 수 있습니다."
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "not enough free space on the card"
+msgstr "카드에 여유 공간이 부족합니다"
+
+msgid "%s (grey)"
+msgstr "%s (회색)"
+
+msgid "%s grey now (%s)."
+msgstr "%s은 회색입니다 (%s)."
+
+msgid "file is"
+msgstr "파일 이름"
+
+msgid "files are"
+msgstr "파일은"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s이 %s가 되었다: %s%% 줄었다."
+
+msgid "%s grey already."
+msgstr "%s는 이미 회색입니다."
+
+msgid "file was"
+msgstr "파일은"
+
+msgid "files were"
+msgstr "파일이었다"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s는 그대로 남겨졌습니다(이 형식은 쓰거나 손상될 수 없습니다)."
+
+msgid "picture was"
+msgstr "그림이었다"
+
+msgid "pictures were"
+msgstr "사진이었다"
+
+msgid "Stopped: the rest was not changed."
+msgstr "중지됨: 나머지는 변경되지 않았습니다."
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "아무것도 바뀌지 않았다."
+
+msgid "Show"
+msgstr "보기"
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Not converted"
+msgstr "변환되지 않았습니다"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Nothing to do"
+msgstr "할 일이 없어요"
+
+msgid "%s selected"
+msgstr "%s 선택됨"
+
+msgid "%s · tap to select"
+msgstr "%s · 탭하여 선택합니다"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "원본은 교체되고 색상은 영원히 사라진다."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "회색 복사본은 Pictures/Greyscale로 이동되고 원본은 남아 있습니다."
+
+msgid "Convert"
+msgstr "변환"
+
+msgid "Pictures"
+msgstr "사진"
+
+msgid "All"
+msgstr "모두"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "사진이 아직 없습니다. 브라우저나 다운로드 앱으로 일부를 다운로드하거나 USB, FTP 또는 KDE Connect를 통해 복사한 후 여기로 돌아와 보세요."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"텍스트, 노트와 책에 있는 당신의 위치는 그대로 남아 있습니다.\n"
+"\n"
+"교체: 회색 버전이 책의 자리를 차지합니다. 둘 다 유지하십시오 : 그것은 그 옆에 “… (회색)”로 추가됩니다."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"1페이지에서 다시 %s가 나타났습니다."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBR 파일이 CBZ 파일로 변환되고 시작됩니다"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBR 파일은 CBZ 파일이 되고 시작합니다"
+
+msgid "book or comic"
+msgstr "책이나 만화"
+
+msgid "books and comics"
+msgstr "책과 만화"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Keep both"
+msgstr "둘 다 가져가"
+
+msgid "Replace"
+msgstr "옮겨라"
+
+msgid "Search: “%s”"
+msgstr "검색: “%s”"
+
+msgid "Search…"
+msgstr "검색…"
+
+msgid "Title, author or series"
+msgstr "제목, 저자 또는 시리즈"
+
+msgid "Search books"
+msgstr "책을 검색하세요"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Show everything"
+msgstr "모든 걸 보여줘"
+
+msgid "Show books only"
+msgstr "책만 보여주기"
+
+msgid "Show comics only"
+msgstr "만화만 보여주세요"
+
+msgid "Select all shown"
+msgstr "표시된 모든 것을 선택합니다"
+
+msgid "For a whole series: search for it first"
+msgstr "전체 시리즈의 경우: 먼저 검색하세요"
+
+msgid "Select none"
+msgstr "없음을 선택합니다"
+
+msgid "Books & comics"
+msgstr "책과 만화"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "라이브러리에 아직 EPUB, CBZ 또는 CBR 파일이 없습니다. (PDF와 MOBI 도서는 변경할 수 없습니다"
+
+msgid "Nothing matches."
+msgstr "일치하는 게 없어요."
+
+msgid "High"
+msgstr "높아요"
+
+msgid "Largest files"
+msgstr "가장 큰 파일"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "No visible difference on this screen"
+msgstr "이 화면에서 보이는 차이가 없습니다"
+
+msgid "Small"
+msgstr "작게"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "가장 작은 파일; 미세한 패턴이 조금 손실됩니다"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "다운로드, 그림 및 기타 폴더에서"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "EPUB, CBZ 및 CBR 파일 내의 그림"
+
+msgid "Keep the original pictures"
+msgstr "원본 사진을 보관하세요"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "꺼짐: 회색 그림이 원본의 자리를 차지합니다"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "켜짐: 회색 사본은 Pictures/Greyscale로 이동합니다"
+
+msgid "Shrink to the screen"
+msgstr "화면으로 축소해"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "%s × %s보다 크다: 가장 빠르게 열지만 확대할 수 있는 세부 사항이 적습니다"
+
+msgid "Stronger contrast"
+msgstr "보다 강력한 대비"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "가장 어두운 회색은 검정, 가장 밝은 것은 흰색이 된다"
+
+msgid "Quality of JPEG pictures"
+msgstr "JPEG 사진의 품질"
+
+msgid "That file is gone"
+msgstr "그 파일은 사라졌어요"
+
+msgid "Make its pictures grey?"
+msgstr "회색으로 표시하겠습니까?"
+
+msgid "Grey already"
+msgstr "이미 회색이야"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s에는 색상이 없습니다. 할 일이 없어요."
+
+msgid "Make this picture grey?"
+msgstr "이 사진을 회색으로 표시하시겠습니까?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"사본은 Pictures/Grayscale로 이동됩니다."
+
+msgid "Make a copy"
+msgstr "복사해"
+
+msgid "Greyscale"
+msgstr "그레이스케일"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "이 화면은 회색을 보여줍니다. 색상이 없으면 파일은 더 작아지고 빠르게 열립니다."

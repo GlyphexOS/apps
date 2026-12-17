@@ -1,0 +1,153 @@
+# notes: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "Başlıksız not"
+
+msgid "Could not save: %s"
+msgstr "Kaydedilemedi: %s"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Today %s"
+msgstr "Bugün %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Sayfa %d / %d  ·  "
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete “%s”?"
+msgstr "“%s”'i silmek ister misiniz?"
+
+msgid "The note is deleted from the SD card."
+msgstr "Not SD kartından silinir."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Note deleted"
+msgstr "Not silinmiştir"
+
+msgid "New note"
+msgstr "Yeni not"
+
+msgid "The first line is the title…"
+msgstr "İlk satır başlık…"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "The book is no longer in the library"
+msgstr "Kitap artık kütüphanede yok"
+
+msgid "Cannot open the book"
+msgstr "Defter açılamadı"
+
+msgid "Bookmark: %s"
+msgstr "İndirim Kodu: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "En sevdiğim bölüm: %s"
+
+msgid "%s note%s"
+msgstr "%s not%s"
+
+msgid "Open book"
+msgstr "Açık kitap"
+
+msgid "Edit note"
+msgstr "Not düzenleyebilirsiniz"
+
+msgid "Add note"
+msgstr "Not ekle"
+
+msgid "Note"
+msgstr "Not"
+
+msgid "Delete this %s?"
+msgstr "Bu %s'yi silmek ister misiniz?"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Book"
+msgstr "Kitap"
+
+msgid "note"
+msgstr "not"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Highlights"
+msgstr "Vurgular"
+
+msgid "Notes"
+msgstr "Notlar"
+
+msgid "Bookmarks"
+msgstr "Yer imleri"
+
+msgid "Favourites"
+msgstr "Favoriler"
+
+msgid "Nothing here."
+msgstr "Burada bir şey yok."
+
+msgid "Add a note about this book"
+msgstr "Bu kitap hakkında bir not ekleyin"
+
+msgid "Note on %s"
+msgstr "%s hakkında not"
+
+msgid "the book"
+msgstr "kitap"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Henüz kitap notları yok. Okurken, bir kelimeyi işaretlemek veya not eklemek için onu tutarak okuyun; sayfanın sağ üst köşesine basarak bir kitaplık oluşturun."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Henüz favori yok. Bir kitapta metni seçin ve yıldıza dokunun, veya içerik tablosunda bir bölümü tutarak okuyun."
+
+msgid "My notes"
+msgstr "Notlarım"
+
+msgid "Book notes"
+msgstr "Notlar"
+
+msgid "(empty)"
+msgstr "(boş)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s"
+msgstr[1] "%s önemli nokta"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s not"
+msgstr[1] "%s not"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s sayfa notu"
+msgstr[1] "%s sayfa işaretleri"
+
+msgid "%s favourite%s"
+msgstr "%s favori%s"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Rename note"
+msgstr "Not"

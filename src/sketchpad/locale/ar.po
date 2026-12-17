@@ -1,0 +1,75 @@
+# sketchpad: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "لم يكن بالإمكان حفظ: %s"
+
+msgid "Saved “%s”"
+msgstr "تم حفظ “%s”"
+
+msgid "Sketch %04d-%02d-%02d %02d.%02d"
+msgstr ""
+
+msgid "Sketch"
+msgstr "رسم تخطيطي"
+
+msgid "Name this sketch"
+msgstr "اسمي هذا الرسم"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Please type a name"
+msgstr "يرجى كتابة اسم"
+
+msgid "A sketch with this name exists"
+msgstr "هناك رسم تخطيطي بهذا الاسم، ولكنه غير موجود"
+
+msgid "Save your changes?"
+msgstr "هل تريد حفظ التغييرات التي أدخلتها؟"
+
+msgid "“%s” was changed."
+msgstr "تم تغيير “%s."
+
+msgid "This sketch has not been saved."
+msgstr "لم يتم حفظ هذا الرسم البياني."
+
+msgid "Discard"
+msgstr "يرمى"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Clear the page?"
+msgstr "هل تريد أن تطهير الصفحة؟"
+
+msgid "Undo brings the drawing back."
+msgstr "التراجع يعيد الرسم إلى ما كان عليه."
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Sketchpad"
+msgstr "دفتر رسم"
+
+msgid "New sketch"
+msgstr "رسم جديد"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Rename sketch"
+msgstr "إعادة تسمية الرسم البياني"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete “%s”?"
+msgstr "هل تحذف \"%s\"؟"
+
+msgid "Close"
+msgstr "إغلاق"

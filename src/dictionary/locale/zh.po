@@ -1,0 +1,311 @@
+# dictionary: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Also:"
+msgstr "另外:"
+
+msgid "Did you mean?"
+msgstr "你的意思是？"
+
+msgid "Starts like it"
+msgstr "开始就这样了"
+
+msgid "“%s” is not in %s"
+msgstr "“%s”不在 %s 中"
+
+msgid "any dictionary: none is switched on."
+msgstr "任何字典:没有开启。"
+
+msgid "your dictionaries"
+msgstr "您的字典"
+
+msgid "Added to favourites"
+msgstr "已添加到收藏夹"
+
+msgid "Removed from favourites"
+msgstr "已从收藏夹中移除"
+
+msgid "Random word"
+msgstr "随机词"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Reset flashcard progress"
+msgstr "重置卡片进度"
+
+msgid "Card reset"
+msgstr "卡重置"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s”是“%s”的一种形式"
+
+msgid "Type a word"
+msgstr "输入一个单词"
+
+msgid "recent"
+msgstr "最近"
+
+msgid "did you mean?"
+msgstr "你的意思是？"
+
+msgid "No matches"
+msgstr "没有匹配"
+
+msgid "Look up"
+msgstr "查词"
+
+msgid "box %s"
+msgstr "箱子 %s"
+
+msgid "Remove from favourites"
+msgstr "从收藏夹中删除"
+
+msgid "in %s"
+msgstr "在 %s 中"
+
+msgid "Recent searches"
+msgstr "最近的搜索"
+
+msgid "Favourites"
+msgstr "收藏"
+
+msgid "Words from your books"
+msgstr "从你的书里摘取的词语"
+
+msgid "Words you look up appear here."
+msgstr "您查找的单词会出现在这里。"
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "点击定义上的星号,保留该词。 收藏夹也是你的卡片。"
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "在Lectern中阅读时查找的单词会在这里显示，并附有它们来自的书籍。"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear recent searches?"
+msgstr "清除最近的搜索？"
+
+msgid "Forget words from your books?"
+msgstr "书中忘记了单词？"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "您在阅读时查找的单词列表将被清除。"
+
+msgid "Flashcards"
+msgstr "卡片"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "您的卡片是您最喜欢的单词 %s。 将一个词的定义上加星号即可添加。"
+
+msgid " and the words you looked up while reading"
+msgstr " 以及你在阅读时搜索的单词"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "All done"
+msgstr "都做好了"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"下一个会在 %s 天%s 回来。"
+
+msgid "Review all anyway"
+msgstr "反正都要查看"
+
+msgid "Done for today"
+msgstr "今天就这样了"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d记住,%d再练习"
+
+msgid "box %s of 5"
+msgstr ""
+
+msgid "new card"
+msgstr "新卡"
+
+msgid "(no definition found)"
+msgstr "(未找到定义 )"
+
+msgid "Do you know what it means?"
+msgstr "你知道这是什么意思吗？"
+
+msgid "Card %d of %d"
+msgstr "卡片%d/%d"
+
+msgid "Finished"
+msgstr "已读完"
+
+msgid "Show the meaning"
+msgstr "显示意义"
+
+msgid "Again"
+msgstr "再说一遍"
+
+msgid "I knew it"
+msgstr "我知道"
+
+msgid "No dictionary is switched on"
+msgstr "没有开启字典"
+
+msgid "Dictionary"
+msgstr "字典"
+
+msgid "Browse which dictionary?"
+msgstr "浏览哪个字典？"
+
+msgid "‹  Previous"
+msgstr "‹ 上一页"
+
+msgid "Next  ›"
+msgstr "下一页 ›"
+
+msgid "%s words%s"
+msgstr "%s 字%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  您的字典文件夹"
+
+msgid "  ·  included"
+msgstr "  ·  包括"
+
+msgid "Move up"
+msgstr "上去"
+
+msgid "About this dictionary"
+msgstr "关于此字典"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s 条目\n"
+"%s"
+
+msgid "No description."
+msgstr "没有描述。"
+
+msgid "Dictionaries"
+msgstr "字典"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "没有安装字典。 通过USB或FTP将StarDict字典(.ifo、.idx和.dict或.dict.dz文件)复制到Dictionary文件夹(/home/reader/Dictionaries ) 。"
+
+msgid "Help"
+msgstr "救命啊"
+
+msgid "Adding dictionaries"
+msgstr "添加字典"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS 读取 StarDict 字典:通过 USB 或 FTP 将文件夹中或散列的 .ifo、.idx 和 .dict (或 .dict.dz) 文件复制到卡上的 Dictionarys ( / home/reader/Dictionary ) , 然后点击 Rescan。\n"
+"\n"
+"点击字典可将其打开或关闭;按住可将其向上移动(结果按此顺序显示 )。 Lectern使用相同的字典。"
+
+msgid "Rescan"
+msgstr "重新扫描"
+
+msgid "%s dictionar%s found"
+msgstr "找到 %s 字典%s"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Word of the day"
+msgstr "当天的话语"
+
+msgid "On the first screen"
+msgstr "在第一个屏幕上"
+
+msgid "Remember searches"
+msgstr "记住搜索"
+
+msgid "Keep a list of the words you look up"
+msgstr "保持一个你查找的词汇清单"
+
+msgid "Words from your books in flashcards"
+msgstr "用卡片记录书中词汇"
+
+msgid "Not only favourites"
+msgstr "不仅是最爱"
+
+msgid "Which to search, in which order"
+msgstr "哪些要搜索，按什么顺序"
+
+msgid "Reset all flashcards?"
+msgstr "重置所有卡片？"
+
+msgid "Every card starts again from the first box."
+msgstr "每张牌都从第一个方格开始，每次重新开始。"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Flashcards reset"
+msgstr "卡片重置"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Look up a word"
+msgstr "查找一个词"
+
+msgid "WORD OF THE DAY"
+msgstr "当天的话语"
+
+msgid "None yet"
+msgstr "还没有"
+
+msgid "Star words to keep them"
+msgstr "星字保持他们"
+
+msgid "Looked up in Lectern"
+msgstr "他抬头看了看讲台"
+
+msgid "%s to review today"
+msgstr "今天要审查的 %s"
+
+msgid "Nothing to review"
+msgstr "没有什么可评论的"
+
+msgid "Browse A–Z"
+msgstr "浏览 A–Z"
+
+msgid "Learn something new"
+msgstr "学习新东西"
+
+msgid "No dictionary"
+msgstr "没有字典"

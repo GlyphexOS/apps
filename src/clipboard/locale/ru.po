@@ -1,0 +1,108 @@
+# clipboard: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "Эта запись исчезла"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Копировано: вставьте его с помощью кнопки Вставить"
+
+msgid "Unpin"
+msgstr "Отприцепить"
+
+msgid "Pin"
+msgstr "ИП"
+
+msgid "Pinned: it stays in the history"
+msgstr "Прикреплен: он остается в истории"
+
+msgid "Unpinned"
+msgstr "Не прикреплено"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Delete this entry?"
+msgstr "Удалить эту запись?"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Copied text"
+msgstr "Копированный текст"
+
+msgid "%s · %s characters"
+msgstr "%s · %s символов"
+
+msgid "History"
+msgstr "История"
+
+msgid "Keep a history: on"
+msgstr "Хранение истории: вкл"
+
+msgid "Keep a history: off"
+msgstr "Хранение истории: отключено"
+
+msgid "Older entries stay to paste again"
+msgstr "Старые записи остаются вставить снова"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Только последняя копия, забытая при перезапуске"
+
+msgid "Entries to keep: %s"
+msgstr "Записи, которые следует сохранить: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Нажмите, чтобы изменить (прикрепленные сохраняются в дополнение)"
+
+msgid "%s entries"
+msgstr "%s записей"
+
+msgid "Entries to keep"
+msgstr "Записи"
+
+msgid "(only spaces)"
+msgstr "(только пробелы)"
+
+msgid "Paste inserts this · "
+msgstr "Вставить вставляет это · "
+
+msgid "Copy again"
+msgstr "Опять копия"
+
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Ничего еще не скопировано.\n"
+"\n"
+"Копирование текста в приложении (удерживайте текстовое поле или выберите отрывок из книги и нажмите кнопку копирования) или копирование на компьютере с установленным приложением KDE Connect. Здесь отображается все."
+
+msgid "New"
+msgstr "Новое"
+
+msgid "New clipboard text"
+msgstr "Новый текст буфера обмена"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear the history?"
+msgstr "Очистить историю?"
+
+msgid "Pinned entries stay."
+msgstr "Прикрепленные записи остаются."

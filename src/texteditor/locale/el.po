@@ -1,0 +1,186 @@
+# texteditor: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Δεν ήταν δυνατή η αποθήκευση: %s"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid "New text"
+msgstr "Νέο κείμενο"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · Κ"
+
+msgid " · binary file (view only)"
+msgstr " · δυαδικό αρχείο (μόνο για προβολή)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Πατήστε μια γραμμή για να την επεξεργαστείτε  ·  σύρετε ή πατήστε τις πλευρές για να γυρίσετε σελίδες"
+
+msgid "End of the file"
+msgstr "Τέλος του αρχείου"
+
+msgid "Line %s"
+msgstr ""
+
+msgid "Edit from here"
+msgstr "Επεξεργαστείτε το από εδώ"
+
+msgid "Insert a line above"
+msgstr "Εισαγωγή μιας γραμμής από πάνω"
+
+msgid "Insert a line below"
+msgstr "Εισάγετε μια γραμμή παρακάτω"
+
+msgid "Duplicate line"
+msgstr "Διπλότυπη γραμμή"
+
+msgid "Delete line"
+msgstr "Διαγραφή γραμμής"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Αυτό είναι ένα δυαδικό αρχείο: η επεξεργασία του θα το κατέστρεφε"
+
+msgid "Lines %d–%d"
+msgstr "Γραμμές %d-%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Το αρχείο είναι μεγάλο: επεξεργαστείτε το μέρος προς μέρος (πατήστε μια γραμμή)"
+
+msgid "Continued from the top"
+msgstr "Συνεχίζουμε από την κορυφή"
+
+msgid "“%s” not found"
+msgstr ""
+
+msgid "Find"
+msgstr "Εύρεση"
+
+msgid "Save as"
+msgstr "Αποθήκευση ως"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Replace %s?"
+msgstr "Αντικατάσταση %s;"
+
+msgid "A file with that name exists there."
+msgstr "Υπάρχει ένα αρχείο με αυτό το όνομα εκεί, αλλά δεν είναι διαθέσιμο."
+
+msgid "Replace"
+msgstr "Αντικαταστήστε"
+
+msgid "Save changes to %s?"
+msgstr "Αποθήκευση αλλαγών στο %s;"
+
+msgid "Your changes are lost otherwise."
+msgstr "Διαφορετικά."
+
+msgid "Don't save"
+msgstr "Μην αποταμιεύετε"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Save as…"
+msgstr "Αποθήκευση ως…"
+
+msgid "Edit the whole file"
+msgstr "Επεξεργαστείτε ολόκληρο το αρχείο"
+
+msgid "Go to line…"
+msgstr "Μετάβαση στη γραμμή…"
+
+msgid "Go to line (1–%s)"
+msgstr ""
+
+msgid "Go"
+msgstr "Μετάβαση"
+
+msgid "Find next"
+msgstr "Βρείτε το επόμενο"
+
+msgid "Don't wrap long lines"
+msgstr "Μην τυλίγετε μεγάλες γραμμές"
+
+msgid "Wrap long lines"
+msgstr "Τυλίξτε τις μακριές γραμμές"
+
+msgid "Proportional font"
+msgstr "Αναλογική γραμματοσειρά"
+
+msgid "Monospace font"
+msgstr "Γραμματοσειρά μονού πλάτους"
+
+msgid "Text size…"
+msgstr "Μέγεθος κειμένου…"
+
+msgid "Text size"
+msgstr "Μέγεθος κειμένου"
+
+msgid "Small"
+msgstr "Μικρό"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "Large"
+msgstr "Μεγάλο"
+
+msgid "Extra large"
+msgstr "Πολύ μεγάλο"
+
+msgid "Hide line numbers"
+msgstr "Απόκρυψη αριθμών γραμμών"
+
+msgid "Show line numbers"
+msgstr "Εμφάνιση αριθμών γραμμών"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Χρησιμοποιήστε καταλήξεις γραμμών (Κατάληξη γραμμής)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr ""
+
+msgid "Format JSON"
+msgstr ""
+
+msgid "Reload from the card"
+msgstr "Επαναφόρτωση από την κάρτα"
+
+msgid "Text Editor"
+msgstr "Επεξεργαστής κειμένου"
+
+msgid "Edit page"
+msgstr "Επεξεργασία σελίδας"
+
+msgid "Cannot open %s: %s"
+msgstr "Αδυναμία ανοίγματος %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Αυτό μοιάζει με δυαδικό αρχείο: εμφανίζεται μόνο για ανάγνωση"
+
+msgid "Start an empty file"
+msgstr "Ξεκινήστε ένα κενό αρχείο"
+
+msgid "Open a file…"
+msgstr "Άνοιγμα αρχείου…"
+
+msgid "Choose with the file manager"
+msgstr "Επιλέξτε με το διαχειριστή αρχείων"
+
+msgid "Open a text file"
+msgstr "Ανοίξτε ένα αρχείο κειμένου"

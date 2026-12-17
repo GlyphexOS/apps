@@ -1,0 +1,556 @@
+# anilist: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList ขอให้รอสักครู่ ลองใหม่อีกทีนะครับ เร็วๆ นี้"
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "ระยะเวลาในการล็อกอินหมดอายุแล้ว โปรดใช้อีกครั้ง ล็อกอินเข้าระบบอีกครั้งใน ตั้งค่า ล็อกอินเข้าระบบใหม่"
+
+msgid "no such user"
+msgstr "ไม่มีผู้ใช้เช่นนี้ มีแต่คนอื่นๆ"
+
+msgid "Reading"
+msgstr "การอ่าน"
+
+msgid "Plan to read"
+msgstr "วางแผนอ่านหนังสือ"
+
+msgid "Completed"
+msgstr "เสร็จสมบูรณ์แล้ว"
+
+msgid "Paused"
+msgstr "หยุดชั่วคราว กำลังพัก"
+
+msgid "Dropped"
+msgstr "ตกลงมาแล้ว ตกลงไปแล้ว"
+
+msgid "Rereading"
+msgstr "กำลังอ่านใหม่ๆ อยู่ครับ"
+
+msgid "Not signed in"
+msgstr "ยังไม่ได้ล็อกอิน ยังไม่เข้าระบบ"
+
+msgid "no connection"
+msgstr "ไม่มีการเชื่อมต่อ"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "มีการเปลี่ยนแปลง%dครั้ง ส่งแล้ว"
+
+msgid "chapter %d"
+msgstr "บทที่ %d"
+
+msgid "volume %d"
+msgstr "ขนาดเสียง %d"
+
+msgid "%s is %s"
+msgstr "%s คือ %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "หา %s ไม่พบใน AniList: เลือกมันจากรายการของคุณ รายการของคุณ"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "การผจญภัย ความเสี่ยงโชค"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "ละคร ดราม่า"
+
+msgid "Fantasy"
+msgstr "แฟนตาซี ความฝัน"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "ปริศนา ความลึกลับ"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "กำลังทำการ sync…"
+
+msgid "Everything is up to date"
+msgstr "ทุกอย่างทันสมัย ทุกอย่างถูกต้องตามกฎหมาย"
+
+msgid "Manga"
+msgstr "การ์ตูน"
+
+msgid "Novel"
+msgstr "นิยาย นวนิยาย"
+
+msgid "One-shot"
+msgstr "ยิงครั้งเดียว"
+
+msgid "Manhwa"
+msgstr "ฮันชุน"
+
+msgid "Manhua"
+msgstr "หนังสือมังงะ"
+
+msgid "vol. %s"
+msgstr "เล่มที่ %s"
+
+msgid "ch. %s"
+msgstr "ฉ %s"
+
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgid "Not loaded: %s"
+msgstr "ยังไม่ได้โหลด: %s"
+
+msgid "Nothing found"
+msgstr "ไม่พบอะไร"
+
+msgid "Sign in first"
+msgstr "ล็อกอินก่อนนะครับ เข้าระบบก่อน"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "การเปลี่ยนแปลงรายการของคุณต้องมีการล็อกอิน: ตั้งค่า > บัญชีผู้ใช้"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Saving…"
+msgstr "กำลังบันทึก…"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "Not saved: %s"
+msgstr "ยังไม่ได้บันทึก: %s"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "A number, please"
+msgstr "ขอเบอร์ด้วยครับ ขอบคุณค่ะ"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "not in your lists"
+msgstr "ไม่ได้อยู่ในรายชื่อของคุณ"
+
+msgid "Chapters read"
+msgstr "บทที่อ่าน"
+
+msgid "Volumes read"
+msgstr "หน่วยอ่าน จำนวนแผ่น อ่าน"
+
+msgid "Score"
+msgstr "คะแนน"
+
+msgid "No score"
+msgstr "ไม่มีคะแนน ไม่มีประตู"
+
+msgid "Times reread"
+msgstr "ไทม์สอ่านใหม่ๆ หนังสือเล่มนี้"
+
+msgid "Notes"
+msgstr "บันทึกย่อ"
+
+msgid "Private"
+msgstr "ส่วนตัว"
+
+msgid "Only you see it on AniList"
+msgstr "มีแต่คุณเท่านั้นที่เห็นมันบน AniList"
+
+msgid "Remove from my lists"
+msgstr "เอาออกจากรายการของฉัน"
+
+msgid "Remove %s?"
+msgstr "ลบ %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "ความคืบหน้า คะแนน และโน้ตบน AniList จะถูกลบออก ขณะนี้คุณสามารถเล่นได้ตามปกติ"
+
+msgid "Remove"
+msgstr "นำออก"
+
+msgid "Removed"
+msgstr "ลบออกแล้ว เอาออกไป"
+
+msgid "Adaptation"
+msgstr "การปรับตัว"
+
+msgid "Prequel"
+msgstr "เรื่องย่อ"
+
+msgid "Sequel"
+msgstr "ภาคต่อ"
+
+msgid "Side story"
+msgstr "เรื่องย่อ"
+
+msgid "Spin-off"
+msgstr "เรื่องย่อ สปีน-อฟ"
+
+msgid "Alternative"
+msgstr "ทางเลือกอื่นๆ อีกทางหนึ่ง"
+
+msgid "Main story"
+msgstr "เรื่องหลัก"
+
+msgid "Same characters"
+msgstr "ตัวละครเหมือนกัน ตัวละครเดียวกัน"
+
+msgid "Source"
+msgstr "แหล่งข่าว"
+
+msgid "Related"
+msgstr "เกี่ยวข้อง"
+
+msgid "Summary"
+msgstr "สรุป ข้อสรุป บทความสรุป"
+
+msgid "Compilation"
+msgstr "รวบรวม คลิปโป๊ หนังโป๊"
+
+msgid "Contains"
+msgstr ""
+
+msgid "Finished"
+msgstr "อ่านจบ"
+
+msgid "Still coming out"
+msgstr "ยังคงออกมาอยู่ ยังมีอีกเยอะ"
+
+msgid "Not out yet"
+msgstr "ยังไม่ออกมา ยังไม่มีข่าว"
+
+msgid "Cancelled"
+msgstr "ยกเลิกแล้ว"
+
+msgid "On hiatus"
+msgstr "มันมีช่วงเวลาว่าง"
+
+msgid "Length"
+msgstr "ความยาว"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] ""
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] ""
+
+msgid "By"
+msgstr "ลาก่อน"
+
+msgid "Genres"
+msgstr "ประเภท"
+
+msgid "You"
+msgstr "คุณ"
+
+msgid "Change"
+msgstr "เปลี่ยน"
+
+msgid "Add to a list"
+msgstr "เพิ่มเข้าไปในรายการ"
+
+msgid "Read ch. %d"
+msgstr "อ่าน บทที่ %d"
+
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "ติดตั้ง Manga Downloads จาก App Store เพื่อโหลดบทลงในเครื่องอ่าน"
+
+msgid "spoiler"
+msgstr "เรื่องเล่าลวงตา"
+
+msgid "Readers also like"
+msgstr "ผู้อ่านก็ชอบด้วย"
+
+msgid "Find it on AniList"
+msgstr "หาดูได้ที่ AniList ดูได้ที่นี่"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Searching…"
+msgstr "กำลังค้นหา…"
+
+msgid "read to chapter %d"
+msgstr ""
+
+msgid "read to volume %d"
+msgstr "อ่านไปยัง Volume %d"
+
+msgid "started"
+msgstr "เริ่มต้น"
+
+msgid "not read yet"
+msgstr "ยังไม่ได้อ่าน ยังไม่มี"
+
+msgid "not found on AniList, tap to choose"
+msgstr "ไม่พบใน AniList คลิกเพื่อเลือก"
+
+msgid "not synced"
+msgstr "ไม่ได้ปรับสมดุล ไม่เข้ากัน"
+
+msgid "matched at the next sync"
+msgstr "ตรงกับการ sync ครั้งต่อไป"
+
+msgid "Show on AniList"
+msgstr "แสดงบน AniList"
+
+msgid "Choose another…"
+msgstr "เลือกอีกอันหนึ่ง…"
+
+msgid "Choose the manga…"
+msgstr "เลือกมังงะ…"
+
+msgid "Sync this series"
+msgstr "ปรับแต่งตามลำดับนี้ ทำซิงค์"
+
+msgid "Never sync this series"
+msgstr "อย่าทำซิงค์รายการนี้เลยนะ อย่าทำซิงค์รายการนี้เลย"
+
+msgid "Your series"
+msgstr "ซีรีส์ของคุณ"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "หนังสือการ์ตูนในห้องสมุดของคุณและสิ่งที่พวกเขาเป็นบน AniList"
+
+msgid "No comic series in the library yet."
+msgstr "ยังไม่มีซีรีส์การ์ตูนในหอสมุด ยังไม่มีเลย"
+
+msgid "Sync"
+msgstr "ปรับสมดุลซินคอน"
+
+msgid "Signing in…"
+msgstr "กำลังล็อกอิน…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList ตอบกลับ: %s\n"
+"\n"
+"คัดลอกรหัสผ่านทั้งหมด มันยาวประมาณหนึ่งพันตัวอักษร คัดลอกรหัสผ่านทั้งหมด"
+
+msgid "Signed in as %s"
+msgstr ""
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "การเข้าใช้งาน AniList เกิดขึ้นบนโทรศัพท์หรือคอมพิวเตอร์ มีเพียงโต๊กเกอร์ที่มันให้คุณเท่านั้นที่จะมาที่เครื่องอ่าน"
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. ครั้งเดียว: เปิด anilist.co/settings/developer และสร้างไคลเอนต์ใหม่ ชื่อใดก็ได้; ในฐานะที่อยู่ส่งต่อเขียน https://anilist.co/api/v2/oauth/pin. มันแสดงหมายเลข ID หรือหมายเลขสั้นๆ พิมพ์ลงไปด้านล่าง"
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr "3. อนุมัติ และคัดลอก long token ออกไป นำมันมาที่นี่: คัดลอกมันในขณะที่ KDE Connect เชื่อมต่อ (จากนั้นปะ) หรือบันทึกมันเป็นแฟ้มข้อความและวางมันในเอกสารด้วย FTP หรือ USB"
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "โต๊กเก็ตจะถูกเก็บไว้ในเครื่องอ่านนี้เท่านั้น และมีอายุการใช้งานเป็นปี"
+
+msgid "Account"
+msgstr "บัญชี ชื่อบัญชี"
+
+msgid "Looking at the public lists of %s"
+msgstr "กำลังมองหารายชื่อสาธารณะของ %s"
+
+msgid "Type the client ID"
+msgstr "พิมพ์หมายเลขลูกค้า"
+
+msgid "Client ID"
+msgstr "หมายเลขลูกค้า"
+
+msgid "Paste the token"
+msgstr "ใส่รหัสเข้าไป เอาออกมา"
+
+msgid "Which one is the token?"
+msgstr "อันไหนคือสัญลักษณ์?"
+
+msgid "Token from a file"
+msgstr "ตัวแทนจากแฟ้ม"
+
+msgid "The file with the token"
+msgstr "แฟ้มที่มีโทเค็น"
+
+msgid "Only a user name"
+msgstr "ชื่อผู้ใช้เท่านั้น"
+
+msgid "AniList user name"
+msgstr "ชื่อผู้ใช้ AniList"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "Not found: %s"
+msgstr "ไม่พบ: %s"
+
+msgid "Sign out"
+msgstr "ออกจากระบบ"
+
+msgid "Sign out?"
+msgstr "ออกจากระบบหรือเปล่า?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "โต๊กเกอร์และรายการจะถูกลบออกจากเครื่องอ่าน AniList จะเก็บไว้ทุกอย่าง"
+
+msgid "As in my AniList settings"
+msgstr "เหมือนกับการตั้งค่า AniList ของผม"
+
+msgid "English"
+msgstr "ภาษาอังกฤษ"
+
+msgid "Romaji"
+msgstr "โรมาจิ"
+
+msgid "Native"
+msgstr "พื้นเมือง"
+
+msgid "not signed in"
+msgstr "ยังไม่ได้ล็อกอิน คุณยังไม่ได้ล็อกอิน"
+
+msgid "Sync in the background"
+msgstr "ปรับปรุงข้อมูลในเบื้องหลัง ทำซิงค์ในเบื้องหลัง"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "สิ่งที่คุณอ่านจะทำให้คุณก้าวหน้าใน AniList ได้ด้วยตัวมันเอง"
+
+msgid "How often"
+msgstr "บ่อยแค่ไหน"
+
+msgid "every %s"
+msgstr "ทุกๆ %s"
+
+msgid "Match new series by themselves"
+msgstr "พวกเขาจะทำการจับคู่รายการใหม่ด้วยตัวเองเอง"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "เฉพาะเมื่อชื่อตรงกับรายการเท่านั้น หากไม่ตรงกับชื่อโปรดเลือกจากรายการของคุณ"
+
+msgid "Add new entries as private"
+msgstr "เพิ่มรายการใหม่เป็นส่วนตัว เพิ่มเป็นส่วนตัว"
+
+msgid "Titles"
+msgstr "หัวข้อ ฉายา บทความ"
+
+msgid "Show adult manga"
+msgstr "แสดงมังงะสำหรับผู้ใหญ่"
+
+msgid "What was synced"
+msgstr "สิ่งที่ถูกปรับสมดุลกัน"
+
+msgid "Nothing yet."
+msgstr "ยังไม่ได้อะไรเลย ยังไม่มีเลย"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Trending now"
+msgstr "กำลังฮิตตอนนี้"
+
+msgid "Most popular"
+msgstr "ยอดนิยมที่สุด ยอดนิยมมากที่สุด"
+
+msgid "Top rated"
+msgstr "อันดับสูงสุด ยอดเยี่ยมมาก"
+
+msgid "New this year"
+msgstr "ใหม่ในปีนี้"
+
+msgid "Finished series"
+msgstr "ซีรีส์จบแล้ว"
+
+msgid "Manhwa (Korea)"
+msgstr "ฮันซู (เกาหลี)"
+
+msgid "Manhua (China)"
+msgstr "มังฮวา (จีน)"
+
+msgid "Light novels"
+msgstr "นิยายแสง นวนิยาย นิยายแนวคลาสสิก"
+
+msgid "By genre…"
+msgstr "ตามประเภท…"
+
+msgid "Discover"
+msgstr "ค้นพบ"
+
+msgid "Search manga"
+msgstr "ค้นหามังงะ"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d เล่ม"
+
+msgid "Mean score %s"
+msgstr "คะแนนเฉลี่ย %s"
+
+msgid "Years"
+msgstr "หลายปีแล้ว หลายปี"
+
+msgid "%s on AniList"
+msgstr "%s ใน AniList"
+
+msgid "Loaded"
+msgstr "เตรียมยิงแล้ว"
+
+msgid "This list is empty."
+msgstr "รายการนี้ว่างเปล่า ไม่มีสินค้าในชุด"
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "เข้าสู่ระบบ หรือแสดงรายการสาธารณะของชื่อผู้ใช้: ตั้งค่า > บัญชี ผู้ใช้ ค้นหาและค้นหางานโดยไม่ต้องมีบัญชี เข้าถึงได้จากทุกที่"
+
+msgid "Statistics"
+msgstr "สถิติ"
+
+msgid "synced %s"
+msgstr "ทำการ sync %s"
+
+msgid "only looking"
+msgstr "แค่มองดู มันก็แค่นั้น"

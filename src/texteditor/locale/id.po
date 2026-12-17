@@ -1,0 +1,186 @@
+# texteditor: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Tidak dapat menyimpan: %s"
+
+msgid "Saved"
+msgstr "Tersimpan"
+
+msgid "New text"
+msgstr "Teks baru"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · berkas biner (hanya dapat dilihat)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Tekan sebuah baris untuk menyuntingnya  ·  seret atau ketuk sisi untuk memutar halaman"
+
+msgid "End of the file"
+msgstr "Akhir dari berkas"
+
+msgid "Line %s"
+msgstr "Baris %s"
+
+msgid "Edit from here"
+msgstr "Edit dari sini"
+
+msgid "Insert a line above"
+msgstr "Selitkan baris di atas"
+
+msgid "Insert a line below"
+msgstr "Selitkan baris di bawah"
+
+msgid "Duplicate line"
+msgstr "Baris duplikat"
+
+msgid "Delete line"
+msgstr "Hapus baris"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Ini adalah berkas biner: menyensornya akan merusaknya"
+
+msgid "Lines %d–%d"
+msgstr "Baris %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Berkasnya besar: sunting bagian demi bagian (tap sebuah baris)"
+
+msgid "Continued from the top"
+msgstr "Dilanjutkan dari atas"
+
+msgid "“%s” not found"
+msgstr "“%s” tidak ditemukan"
+
+msgid "Find"
+msgstr "Temukan"
+
+msgid "Save as"
+msgstr "Simpan Sebagai"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Replace %s?"
+msgstr "Mengganti %s?"
+
+msgid "A file with that name exists there."
+msgstr "Berkas dengan nama itu sudah ada di sana."
+
+msgid "Replace"
+msgstr "Ganti"
+
+msgid "Save changes to %s?"
+msgstr "Simpan perubahan ke %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Perubahan Anda akan hilang jika tidak."
+
+msgid "Don't save"
+msgstr "Jangan menabung"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Save as…"
+msgstr "Simpan Sebagai…"
+
+msgid "Edit the whole file"
+msgstr "Sunting seluruh berkas"
+
+msgid "Go to line…"
+msgstr "Pergi ke baris…"
+
+msgid "Go to line (1–%s)"
+msgstr "Pergi ke baris (1–%s)"
+
+msgid "Go"
+msgstr "Pergi"
+
+msgid "Find next"
+msgstr "Cari berikutnya"
+
+msgid "Don't wrap long lines"
+msgstr "Jangan melilitkan baris panjang"
+
+msgid "Wrap long lines"
+msgstr "Lipat garis panjang"
+
+msgid "Proportional font"
+msgstr "Fonta proporsional"
+
+msgid "Monospace font"
+msgstr "Fonta monospace"
+
+msgid "Text size…"
+msgstr "Ukuran teks…"
+
+msgid "Text size"
+msgstr "Ukuran teks"
+
+msgid "Small"
+msgstr "Kecil"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Besar"
+
+msgid "Extra large"
+msgstr "Sangat besar"
+
+msgid "Hide line numbers"
+msgstr "Sembunyikan nomor baris"
+
+msgid "Show line numbers"
+msgstr "Tampilkan nomor baris"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Gunakan akhir baris Unix (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Gunakan akhir baris Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Format JSON"
+
+msgid "Reload from the card"
+msgstr "Isi ulang dari kartu"
+
+msgid "Text Editor"
+msgstr "Editor Teks"
+
+msgid "Edit page"
+msgstr "Edit halaman"
+
+msgid "Cannot open %s: %s"
+msgstr "Tidak dapat membuka %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Ini terlihat seperti berkas biner: ditunjukkan hanya-baca"
+
+msgid "Start an empty file"
+msgstr "Mulai berkas kosong"
+
+msgid "Open a file…"
+msgstr "Buka sebuah berkas…"
+
+msgid "Choose with the file manager"
+msgstr "Pilih dengan manajer berkas"
+
+msgid "Open a text file"
+msgstr "Buka berkas teks"

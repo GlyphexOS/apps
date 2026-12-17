@@ -1,0 +1,560 @@
+# anilist: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "Η σελίδα που ζητήσατε δεν βρέθηκε."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Η σύνδεση έχει λήξει. Συνδεθείτε ξανά στις Ρυθμίσεις."
+
+msgid "no such user"
+msgstr "δεν υπάρχει τέτοιος χρήστης"
+
+msgid "Reading"
+msgstr "Ανάγνωση"
+
+msgid "Plan to read"
+msgstr "Σχεδιάστε να διαβάσετε"
+
+msgid "Completed"
+msgstr "Ολοκληρώθηκε"
+
+msgid "Paused"
+msgstr "Σε παύση"
+
+msgid "Dropped"
+msgstr "Έπεσε"
+
+msgid "Rereading"
+msgstr "Ξαναδίνω"
+
+msgid "Not signed in"
+msgstr "Δεν έχετε συνδεθεί"
+
+msgid "no connection"
+msgstr "δεν υπάρχει σύνδεση"
+
+msgid "Not synced: %s"
+msgstr "Δεν συγχρονίζεται: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d αλλαγή στάλθηκε"
+msgstr[1] "%d αλλαγές αποστέλλονται"
+
+msgid "chapter %d"
+msgstr ""
+
+msgid "volume %d"
+msgstr ""
+
+msgid "%s is %s"
+msgstr ""
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "Το %s δεν βρέθηκε στη λίστα επιλέξτε το από τη σειρά σας"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Περιπέτεια"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Δράμα"
+
+msgid "Fantasy"
+msgstr "Φαντασία"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Μυστήριο"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Συγχρονισμός…"
+
+msgid "Everything is up to date"
+msgstr "Όλα είναι ενημερωμένα"
+
+msgid "Manga"
+msgstr "Μάνγκα"
+
+msgid "Novel"
+msgstr "Μυθιστόρημα"
+
+msgid "One-shot"
+msgstr "Μία βολή"
+
+msgid "Manhwa"
+msgstr "Μάνχουα"
+
+msgid "Manhua"
+msgstr "Μάνχουα"
+
+msgid "vol. %s"
+msgstr ""
+
+msgid "ch. %s"
+msgstr "κ. %s"
+
+msgid "Loading…"
+msgstr "Φόρτωση…"
+
+msgid "Not loaded: %s"
+msgstr "Χωρίς φορτίο: %s"
+
+msgid "Nothing found"
+msgstr "Δεν βρέθηκε τίποτα"
+
+msgid "Sign in first"
+msgstr "Συνδεθείτε πρώτα"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Για να αλλάξετε τις λίστες σας απαιτείται σύνδεση: Ρυθμίσεις > Λογαριασμός."
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Saving…"
+msgstr "Αποθήκευση…"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid "Not saved: %s"
+msgstr "Δεν αποθηκεύτηκε: %s"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "A number, please"
+msgstr "Έναν αριθμό, παρακαλώ"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "not in your lists"
+msgstr "το κατάλυμα δεν υπάρχει στις λίστες σας"
+
+msgid "Chapters read"
+msgstr "Διαβάζω κεφάλαια"
+
+msgid "Volumes read"
+msgstr "Οι τόμοι διαβάζονται"
+
+msgid "Score"
+msgstr "Βαθμολογία"
+
+msgid "No score"
+msgstr "Δεν υπάρχει σκορ"
+
+msgid "Times reread"
+msgstr "Ξαναδείτε τους Τάιμς"
+
+msgid "Notes"
+msgstr "Σημειώσεις"
+
+msgid "Private"
+msgstr "Ιδιωτικό"
+
+msgid "Only you see it on AniList"
+msgstr ""
+
+msgid "Remove from my lists"
+msgstr "Κατάργηση από τις λίστες μου"
+
+msgid "Remove %s?"
+msgstr "Αφαίρεση %s;"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Η πρόοδος, η βαθμολογία και οι σημειώσεις στη λίστα διαγράφονται."
+
+msgid "Remove"
+msgstr "Κατάργηση"
+
+msgid "Removed"
+msgstr "Αφαιρέθηκε"
+
+msgid "Adaptation"
+msgstr "Προσαρμογή"
+
+msgid "Prequel"
+msgstr "Ένα πρίκουελ"
+
+msgid "Sequel"
+msgstr "Συνέχεια"
+
+msgid "Side story"
+msgstr "Παράλληλη ιστορία"
+
+msgid "Spin-off"
+msgstr "Εξάρτηση"
+
+msgid "Alternative"
+msgstr "Εναλλακτική λύση"
+
+msgid "Main story"
+msgstr "Κύρια ιστορία"
+
+msgid "Same characters"
+msgstr "Ίδιοι χαρακτήρες"
+
+msgid "Source"
+msgstr "Πηγή"
+
+msgid "Related"
+msgstr "Σχετικά"
+
+msgid "Summary"
+msgstr "Περίληψη"
+
+msgid "Compilation"
+msgstr "Συλλογή"
+
+msgid "Contains"
+msgstr "Περιέχει"
+
+msgid "Finished"
+msgstr "Ολοκληρωμένα"
+
+msgid "Still coming out"
+msgstr "Ακόμα βγαίνουν"
+
+msgid "Not out yet"
+msgstr "Δεν έχει βγει ακόμα"
+
+msgid "Cancelled"
+msgstr "Ακυρώθηκε"
+
+msgid "On hiatus"
+msgstr "Έχουμε ένα διάλειμμα"
+
+msgid "Length"
+msgstr "Μήκος"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d τόμος"
+msgstr[1] "%d τόμοι"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d κεφάλαιο"
+msgstr[1] "%d κεφάλαια"
+
+msgid "By"
+msgstr "Γεια"
+
+msgid "Genres"
+msgstr "Είδη"
+
+msgid "You"
+msgstr "Εσείς"
+
+msgid "Change"
+msgstr "Αλλαγή"
+
+msgid "Add to a list"
+msgstr "Προσθήκη σε λίστα"
+
+msgid "Read ch. %d"
+msgstr "Διαβάστε κεφ. %d"
+
+msgid "Download"
+msgstr "Λήψη"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Εγκαταστήστε το από το για να φορτώσετε κεφάλαια στον αναγνώστη."
+
+msgid "spoiler"
+msgstr "σπόιλερ"
+
+msgid "Readers also like"
+msgstr "Επίσης αρέσει στους αναγνώστες"
+
+msgid "Find it on AniList"
+msgstr ""
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Searching…"
+msgstr "Αναζήτηση…"
+
+msgid "read to chapter %d"
+msgstr ""
+
+msgid "read to volume %d"
+msgstr ""
+
+msgid "started"
+msgstr "ξεκίνησε"
+
+msgid "not read yet"
+msgstr "δεν έχω διαβάσει ακόμα"
+
+msgid "not found on AniList, tap to choose"
+msgstr "δεν βρέθηκε στη λίστα πατήστε για να επιλέξετε"
+
+msgid "not synced"
+msgstr "δεν συγχρονίζεται"
+
+msgid "matched at the next sync"
+msgstr "αντιστοιχίζονται στον επόμενο συγχρονισμό"
+
+msgid "Show on AniList"
+msgstr "Προβολή στο Ανιλίστα"
+
+msgid "Choose another…"
+msgstr "Επιλέξτε άλλο…"
+
+msgid "Choose the manga…"
+msgstr "Διαλέξτε το μάνγκα…"
+
+msgid "Sync this series"
+msgstr "Συγχρονισμός αυτής της σειράς"
+
+msgid "Never sync this series"
+msgstr "Μην συγχρονίζετε ποτέ αυτή τη σειρά"
+
+msgid "Your series"
+msgstr "Η σειρά σας"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr ""
+
+msgid "No comic series in the library yet."
+msgstr "Δεν υπάρχουν ακόμα σειρές κόμικς στη βιβλιοθήκη."
+
+msgid "Sync"
+msgstr "Συγχρονισμός"
+
+msgid "Signing in…"
+msgstr "Σύνδεση…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"απάντησε: %s\n"
+"\n"
+"Αντιγράψτε ολόκληρο το διακριτικό."
+
+msgid "Signed in as %s"
+msgstr ""
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Η σύνδεση στο γίνεται από ένα τηλέφωνο ή έναν υπολογιστή."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1. Μία φορά: ανοίξτε την τοποθεσία και δημιουργήστε ένα νέο πρόγραμμα-πελάτη. Οποιοδήποτε όνομα. Εμφανίζει ένα αναγνωριστικό, έναν σύντομο αριθμό: πληκτρολογήστε τον παρακάτω."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Το διατηρείται μόνο σε αυτόν τον αναγνώστη και είναι έγκυρο για ένα χρόνο."
+
+msgid "Account"
+msgstr "Λογαριασμός"
+
+msgid "Looking at the public lists of %s"
+msgstr ""
+
+msgid "Type the client ID"
+msgstr "Πληκτρολογήστε το αναγνωριστικό του πελάτη"
+
+msgid "Client ID"
+msgstr "Αναγνωριστικό πελάτη"
+
+msgid "Paste the token"
+msgstr "Επικολλήστε το σημάδι"
+
+msgid "Which one is the token?"
+msgstr "Ποιο είναι το σημάδι;?"
+
+msgid "Token from a file"
+msgstr "Διακριτικό από ένα αρχείο"
+
+msgid "The file with the token"
+msgstr "Το αρχείο με το διακριτικό"
+
+msgid "Only a user name"
+msgstr "Μόνο ένα όνομα χρήστη"
+
+msgid "AniList user name"
+msgstr "Όνομα χρήστη"
+
+msgid "Show"
+msgstr "Εμφάνιση"
+
+msgid "Not found: %s"
+msgstr "Δεν βρέθηκε: %s"
+
+msgid "Sign out"
+msgstr "Έξοδος"
+
+msgid "Sign out?"
+msgstr "Έχετε αποσυνδεθεί;"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Το διακριτικό και οι λίστες διαγράφονται από τον αναγνώστη."
+
+msgid "As in my AniList settings"
+msgstr "Όπως και στις ρυθμίσεις μου"
+
+msgid "English"
+msgstr "Αγγλικά"
+
+msgid "Romaji"
+msgstr "Ρομάτζι"
+
+msgid "Native"
+msgstr "Αυτόχθονες"
+
+msgid "not signed in"
+msgstr "δεν έχετε συνδεθεί"
+
+msgid "Sync in the background"
+msgstr "Συγχρονισμός στο παρασκήνιο"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Αυτό που διαβάζετε κινεί την πρόοδό σας στη λίστα από μόνο του"
+
+msgid "How often"
+msgstr "Πόσο συχνά"
+
+msgid "every %s"
+msgstr "κάθε %s"
+
+msgid "Match new series by themselves"
+msgstr "Ταιριάξτε νέες σειρές από μόνα τους"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Μόνο όταν ταιριάζει το όνομα"
+
+msgid "Add new entries as private"
+msgstr "Προσθέστε νέες καταχωρήσεις ως ιδιωτικές"
+
+msgid "Titles"
+msgstr "Τίτλοι"
+
+msgid "Show adult manga"
+msgstr "Εμφάνιση ενηλίκων μάνγκα"
+
+msgid "What was synced"
+msgstr "Τι συγχρονίστηκε"
+
+msgid "Nothing yet."
+msgstr "Τίποτα ακόμα."
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Trending now"
+msgstr "Τώρα"
+
+msgid "Most popular"
+msgstr "Τα πιο δημοφιλή"
+
+msgid "Top rated"
+msgstr "Κορυφαία βαθμολογία"
+
+msgid "New this year"
+msgstr "Νέα φέτος"
+
+msgid "Finished series"
+msgstr "Ολοκληρωμένη σειρά"
+
+msgid "Manhwa (Korea)"
+msgstr "Κορέα"
+
+msgid "Manhua (China)"
+msgstr "Κίνα"
+
+msgid "Light novels"
+msgstr "Ελαφριά μυθιστορήματα"
+
+msgid "By genre…"
+msgstr "Ανά είδος…"
+
+msgid "Discover"
+msgstr "Ανακάλυψη"
+
+msgid "Search manga"
+msgstr "Αναζήτηση για μάνγκα"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d μάνγκο"
+msgstr[1] "%d μάνγκα"
+
+msgid "Mean score %s"
+msgstr ""
+
+msgid "Years"
+msgstr "Χρόνια"
+
+msgid "%s on AniList"
+msgstr "%s στη λίστα Ανιλίστα"
+
+msgid "Loaded"
+msgstr "Φορτωμένο"
+
+msgid "This list is empty."
+msgstr "Αυτή η λίστα είναι κενή."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Συνδεθείτε ή εμφανίστε τις δημόσιες λίστες ενός ονόματος χρήστη: Ρυθμίσεις > Λογαριασμός. Ανακαλύψτε και αναζητήστε εργασία χωρίς λογαριασμό."
+
+msgid "Statistics"
+msgstr "Στατιστικά"
+
+msgid "synced %s"
+msgstr "συγχρονίστηκε το %s"
+
+msgid "only looking"
+msgstr "απλά κοιτάζω"

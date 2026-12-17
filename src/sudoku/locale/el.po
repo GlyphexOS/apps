@@ -1,0 +1,101 @@
+# sudoku: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Εύκολο"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Hard"
+msgstr "Δύσκολο"
+
+msgid "Expert"
+msgstr "Ειδικός"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s υπαινιγμός"
+msgstr[1] "%s συμβουλές"
+
+msgid "  ·  best %s"
+msgstr "  ·  το καλύτερο %s"
+
+msgid "Solved!"
+msgstr "Το πρόβλημα λύθηκε!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " με %s συμβουλές"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"Ένας νέος καλύτερος χρόνος."
+
+msgid "Look"
+msgstr "Κοίτα"
+
+msgid "New puzzle"
+msgstr "Νέο παζλ"
+
+msgid "Notes: on"
+msgstr "Σημειώσεις: ενεργ"
+
+msgid "Notes: off"
+msgstr "Σημειώσεις: εκτός"
+
+msgid "Erase"
+msgstr "Διαγράψτε"
+
+msgid "Undo"
+msgstr "Αναίρεση"
+
+msgid "Hint"
+msgstr "Υπόδειξη"
+
+msgid "More"
+msgstr "Περισσότερα"
+
+msgid "Sudoku"
+msgstr "Σουντόκου"
+
+msgid "Mistakes: shown at once"
+msgstr "Λάθη: εμφανίζονται αμέσως"
+
+msgid "Mistakes: hidden"
+msgstr "Λάθη: κρυμμένα"
+
+msgid "Tap to change"
+msgstr "Πατήστε για να αλλάξετε"
+
+msgid "Check the board"
+msgstr "Ελέγξτε τον πίνακα"
+
+msgid "No mistakes so far"
+msgstr "Μέχρι στιγμής δεν έχει κάνει λάθη"
+
+msgid "%s wrong"
+msgstr "%s λάθος"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s τετράγωνο είναι"
+msgstr[1] "%s τετράγωνα είναι"
+
+msgid "Start this puzzle again"
+msgstr "Ξεκινήστε αυτό το παζλ ξανά"
+
+msgid "Best times"
+msgstr "Οι καλύτερες στιγμές"
+
+msgid "None yet"
+msgstr "Κανένα ακόμα"

@@ -1,0 +1,582 @@
+# browser: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "Er is hier nog niets."
+
+msgid "New tab"
+msgstr "Nieuw tabblad"
+
+msgid "Tabs (%s)"
+msgstr "Tabbladen (%s)"
+
+msgid "Bookmarks"
+msgstr "Bladwijzers"
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "Copy page address"
+msgstr "Kopieer het paginaadres"
+
+msgid "Address copied"
+msgstr "Adres gekopieerd"
+
+msgid "Remove bookmark"
+msgstr "Verwijder bladwijzer"
+
+msgid "Bookmark this page"
+msgstr "Maak een bladwijzer van deze pagina"
+
+msgid "Bookmarked"
+msgstr "Toegevoegd aan favorieten"
+
+msgid "Bookmark removed"
+msgstr "Bladwijzer verwijderd"
+
+msgid "Leave reader view"
+msgstr "Verlaat de lezerweergave"
+
+msgid "Reader view"
+msgstr "Leesweergave"
+
+msgid "Full page (styles, pictures)"
+msgstr "Volledige pagina (stijlen, afbeeldingen)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Lichte modus (alleen tekst, sneller)"
+
+msgid "Text size…"
+msgstr "Tekstgrootte…"
+
+msgid "Find in page…"
+msgstr "Zoek in pagina…"
+
+msgid "Allow ads on %s"
+msgstr "Advertenties toestaan op %s"
+
+msgid "Block ads on %s"
+msgstr "Advertenties op %s blokkeren"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Advertenties toegestaan op deze site; herladen"
+
+msgid "Blocking ads again; reloading"
+msgstr "Advertenties opnieuw blokkeren; herladen"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Close browser"
+msgstr "Sluit de browser"
+
+msgid "Search with %s or type an address"
+msgstr "Zoek met %s of typ een adres"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Privé browsen: er wordt geen geschiedenis bijgehouden en cookies worden vergeten wanneer u de browser afsluit."
+
+msgid "Recently visited"
+msgstr "Recent bezocht"
+
+msgid "Unknown error"
+msgstr "Onbekende fout"
+
+msgid "No internet connection"
+msgstr "Geen internetverbinding"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi is %s. Maak verbinding met een netwerk in Instellingen > Wi-Fi en FTP."
+
+msgid "on but not connected"
+msgstr "aan maar niet verbonden"
+
+msgid "This connection is not secure"
+msgstr "Deze verbinding is niet veilig"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Iemand doet zich voor als deze site, en probeert u te misleiden. Als u het apparaat vertrouwt (bijvoorbeeld een apparaat in uw eigen netwerk), kunt u toch doorgaan."
+
+msgid "Site not found"
+msgstr "Pagina niet gevonden"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Controleer het adres dat u heeft ingevoerd op typefouten."
+
+msgid "Stopped"
+msgstr "Gestopt"
+
+msgid "Loading was stopped."
+msgstr "Het laden is gestopt."
+
+msgid "This page could not be loaded"
+msgstr "De pagina die u zoekt kon niet worden gevonden"
+
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+msgid "Continue anyway (not secure)"
+msgstr "Ga toch door (niet veilig)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Open een gearchiveerde kopie (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Hoe verbinding te maken"
+
+msgid "Turn Wi-Fi on"
+msgstr "Schakel Wi-Fi in"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Houd het Wi-Fi-pictogram op het beginscherm ingedrukt om een netwerk te kiezen"
+
+msgid "The site is checking for a full browser"
+msgstr "De site controleert op een volledige browser"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Deze site controleert de browser voordat deze wordt geopend. De controle wordt hier uitgevoerd en duurt meestal een paar seconden."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Deze site controleert de browser met JavaScript, dat is uitgeschakeld in de browserinstellingen."
+
+msgid "This page is still building itself"
+msgstr "Deze pagina is nog in opbouw"
+
+msgid "This page may need JavaScript"
+msgstr "Voor het laden van deze pagina is JavaScript nodig"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "De scripts worden uitgevoerd. Als er niets wordt weergegeven, probeert u de lezersweergave of een gearchiveerde kopie."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Weinig inhoud kwam zonder scripts. Schakel JavaScript in in de browserinstellingen of probeer het opnieuw met de lezersweergave."
+
+msgid "Archived copy"
+msgstr "Gearchiveerde kopie"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Open in a new tab"
+msgstr "Open in een nieuw tabblad"
+
+msgid "Bookmark link"
+msgstr "Voeg deze link toe aan je favorieten"
+
+msgid "Copy link"
+msgstr "Kopieer de link"
+
+msgid "Link copied"
+msgstr "Link gekopieerd"
+
+msgid "Download with Downloads"
+msgstr "Downloaden met Downloads"
+
+msgid "Open picture"
+msgstr "Open de foto"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Boeken/Downloads (het verschijnt in je bibliotheek)"
+
+msgid "the Downloads folder"
+msgstr "de map Downloads"
+
+msgid "Save this file?"
+msgstr "Wilt u dit bestand opslaan?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“Downloads” haalt het op de achtergrond op en kan het hervatten (links waarvoor u moet inloggen werken alleen met Opslaan)."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Download complete"
+msgstr "Download voltooid"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) bevindt zich in %s"
+
+msgid "Saved: %s"
+msgstr "Opgeslagen: %s"
+
+msgid "Could not save the file"
+msgstr "Het bestand kon niet worden opgeslagen"
+
+msgid "(empty)"
+msgstr "(leeg)"
+
+msgid "Choose"
+msgstr "Kiezen"
+
+msgid "Start page"
+msgstr "Startpagina"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Tabbladen (houd er een vast om het te sluiten)"
+
+msgid "Close all"
+msgstr "Sluit alles"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Open in new tab"
+msgstr "Open in een nieuw tabblad"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Bladwijzers (ingedrukt houden om te verwijderen)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Nog geen bladwijzers. Open het menu op een pagina en kies “Deze pagina bladwijzeren”."
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "Clear history?"
+msgstr "Wil je de geschiedenis wissen?"
+
+msgid "Every visited page is forgotten."
+msgstr "Elke bezochte pagina wordt vergeten."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Privé browsen is ingeschakeld: er wordt geen geschiedenis bijgehouden."
+
+msgid "No pages visited yet."
+msgstr "Nog geen pagina's bezocht."
+
+msgid "Back and forward"
+msgstr "Heen en weer"
+
+msgid "Smallest"
+msgstr "Kleinste"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Large"
+msgstr "Groot"
+
+msgid "Larger"
+msgstr "Groter"
+
+msgid "Largest"
+msgstr "Grootste"
+
+msgid "Text size"
+msgstr "Tekstgrootte"
+
+msgid "Find in page"
+msgstr "Zoek in pagina"
+
+msgid "Word or phrase"
+msgstr "Woord of zinsdeel"
+
+msgid "Find"
+msgstr "Vinden"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "“%s” gevonden. Gebruik Zoeken opnieuw voor de volgende en"
+
+msgid "“%s” is not on this page"
+msgstr "“%s” staat niet op deze pagina"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "The site's"
+msgstr "De site van"
+
+msgid "Always sans-serif"
+msgstr "Altijd sans-serif"
+
+msgid "Always serif"
+msgstr "Altijd serif"
+
+msgid "Search engine"
+msgstr "Zoekmachine"
+
+msgid "Private browsing"
+msgstr "Privé browsen"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Geen geschiedenis; cookies worden vergeten wanneer de browser wordt gesloten"
+
+msgid "Block ads and trackers"
+msgstr "Blokkeer advertenties en trackers"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Schakel in het paginamenu voor één site uit"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Verberg sticky bars en cookie banners"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Vaste headers, pop-ups en toestemming banners"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Vraag sites om u niet te volgen (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Cookies van derden blokkeren"
+
+msgid "Stops most cross-site tracking"
+msgstr "Stopt de meeste cross-site tracking"
+
+msgid "Accept cookies"
+msgstr "Cookies accepteren"
+
+msgid "Needed to stay logged in"
+msgstr "Moet ingelogd blijven"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Nodig voor veel sites en browsercontroles; uit: snellere, stillere pagina's"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Gebruik eerst beveiligde verbindingen (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Lichtmodus voor elke site"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Alleen tekst: geen paginastijlen of afbeeldingen, veel sneller"
+
+msgid "Load pictures"
+msgstr "Afbeeldingen laden"
+
+msgid "Font"
+msgstr "Lettertype"
+
+msgid "Identify as"
+msgstr "Identificeer als"
+
+msgid "Clear cookies"
+msgstr "Cookies wissen"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s opgeslagen · meld je af van sites"
+
+msgid "Clear cookies?"
+msgstr "Wilt u cookies wissen?"
+
+msgid "You will be logged out of every site."
+msgstr "U wordt uitgelogd van alle sites, dus ook van deze site."
+
+msgid "Cookies cleared"
+msgstr "Cookies gewist"
+
+msgid "Clear history"
+msgstr "Duidelijke geschiedenis"
+
+msgid "History cleared"
+msgstr "Geschiedenis gewist"
+
+msgid "Reload blocking lists"
+msgstr "Blokkeringslijsten opnieuw laden"
+
+msgid "Blocking lists reloaded"
+msgstr "Blokkeringslijsten opnieuw geladen"
+
+msgid "About this browser"
+msgstr "Over deze browser"
+
+msgid "What works and what does not"
+msgstr "Wat werkt en wat niet, wat wel en wat niet werkt"
+
+msgid "About the browser"
+msgstr "Over de browser"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"GlyphexOS' eigen web engine: HTML, CSS (inclusief flexbox, media queries en variabelen), afbeeldingen (JPEG, PNG, GIF), beveiligde verbindingen (TLS 1.2), cookies, formulieren, ad blocking en een lezerweergave.\n"
+"\n"
+"Het draait JavaScript (QuickJS: modern JavaScript, het DOM, fetch, WebSockets, canvas, storage), dus de meeste sites en browser controles werken. Er is geen WebGL, video of audio en pagina's worden maximaal twee keer per seconde opnieuw getekend op E Ink. Schakel JavaScript uit in deze instellingen voor sneller en stiller lezen."
+
+msgid "Browser settings"
+msgstr "Browserinstellingen"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Voor deze link is JavaScript nodig (uitgeschakeld in de browserinstellingen)"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "E-mail en telefoon links kunnen hier niet worden geopend"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Installeer de Downloads-app om magneetlinks te openen en downloads te beheren"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Sluit eerst een tabblad (maximaal 8)"
+
+msgid "Search or enter an address"
+msgstr "Zoek of voer een adres in"
+
+msgid "Search with %s"
+msgstr "Zoeken met %s"
+
+msgid "Go"
+msgstr "Ga"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Typ woorden om te zoeken met %s, of een adres zoals gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Zoek of voer het adres in"
+
+msgid "Reader · %s"
+msgstr "Lezer · %s"
+
+msgid "This is the first page"
+msgstr "Dit is de eerste pagina"
+
+msgid "Loading %s…"
+msgstr "%s wordt geladen…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Tik bovenaan op ✕ om te stoppen."
+
+msgid "Getting the page's styles"
+msgstr "De stijlen van de pagina ophalen"
+
+msgid "Waiting for the site"
+msgstr "Wachten op de site"
+
+msgid "File"
+msgstr "Bestand"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Dit is een bestand, geen webpagina (%s, %s)."
+
+msgid "unknown type"
+msgstr "onbekend type"
+
+msgid "Uploading files is not supported yet"
+msgstr "Het uploaden van bestanden wordt nog niet ondersteund"
+
+msgid "This button does nothing here"
+msgstr "Deze knop doet hier niets"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Voor deze knop is JavaScript nodig (uitgeschakeld in de browserinstellingen)"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "End of the page"
+msgstr "Einde van de pagina"
+
+msgid "Page %d of %d"
+msgstr "Pagina %d van %d"
+
+msgid "Pictures %d/%d"
+msgstr "Foto's %d/%d"
+
+msgid "Loading…"
+msgstr "Laden…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s advertentie geblokkeerd"
+msgstr[1] "%s advertenties geblokkeerd"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (basis)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Telefoon (Chrome op Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Pagina's op telefoonformaat; beste lay-out op dit scherm"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Computer (Chrome op Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Volledige desktoppagina's (kleine tekst)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Eerlijk (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Zegt wat het is; sommige sites sturen eenvoudigere pagina's"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Project Gutenberg (gratis boeken)"
+
+msgid "Standard Ebooks"
+msgstr "Standaard e-boeken"
+
+msgid "NPR text-only news"
+msgstr "NPR alleen-tekst nieuws"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

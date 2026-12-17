@@ -1,0 +1,431 @@
+# clock: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sun"
+msgstr "อาทิตย์"
+
+msgid "Mon"
+msgstr "จันทร์"
+
+msgid "Tue"
+msgstr "อังคาร"
+
+msgid "Wed"
+msgstr "พุธ"
+
+msgid "Thu"
+msgstr "พฤหัส"
+
+msgid "Fri"
+msgstr "ศุกร์"
+
+msgid "Sat"
+msgstr "เสาร์"
+
+msgid "Sunday"
+msgstr "วันอาทิตย์"
+
+msgid "Monday"
+msgstr "วันจันทร์"
+
+msgid "Tuesday"
+msgstr "วันอังคาร"
+
+msgid "Wednesday"
+msgstr "วันพุธ"
+
+msgid "Thursday"
+msgstr "วันพฤหัสบดี"
+
+msgid "Friday"
+msgstr "วันศุกร์"
+
+msgid "Saturday"
+msgstr "วันเสาร์"
+
+msgid "January"
+msgstr "มกราคม"
+
+msgid "February"
+msgstr "กุมภาพันธ์"
+
+msgid "March"
+msgstr "มีนาคม"
+
+msgid "April"
+msgstr "เมษายน"
+
+msgid "May"
+msgstr "พฤษภาคม"
+
+msgid "June"
+msgstr "มิถุนายน"
+
+msgid "July"
+msgstr "กรกฎาคม"
+
+msgid "August"
+msgstr "สิงหาคม"
+
+msgid "September"
+msgstr "กันยายน"
+
+msgid "October"
+msgstr "ตุลาคม"
+
+msgid "November"
+msgstr "พฤศจิกายน"
+
+msgid "December"
+msgstr "ธันวาคม"
+
+msgid "Liberation Sans"
+msgstr "ตัวอักษร Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "แบบอักษรโนโต้ ซานสัน"
+
+msgid "less than a minute"
+msgstr "อีกไม่ถึงนาที"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s วัน"
+
+msgid "%s min"
+msgstr "%s นาที"
+
+msgid "Once"
+msgstr "ครั้งเดียว"
+
+msgid "Every day"
+msgstr "ทุกวัน"
+
+msgid "Weekdays"
+msgstr "วันจันทร์-ศุกร์ ทุกวัน"
+
+msgid "Weekends"
+msgstr "สุดสัปดาห์ ช่วงวันหยุดยาว"
+
+msgid "Clock"
+msgstr "นาฬิกา"
+
+msgid "Alarms"
+msgstr "สัญญาณเตือนภัย"
+
+msgid "Timer"
+msgstr "ตัวจับเวลา"
+
+msgid "Stopwatch"
+msgstr "นาฬิกาจับเวลา ชั่วโมง"
+
+msgid "Reading"
+msgstr "การอ่าน"
+
+msgid "The clock is not set yet"
+msgstr "นาฬิกายังไม่ถูกตั้งไว้ ยังไม่มีเวลาเลย"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "มันจะถูกตั้งค่าในครั้งต่อไปที่เชื่อมต่อ Wi-Fi เข้ากับเครือข่าย"
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "ไม่มีสัญญาณเตือนภัยตั้งไว้"
+
+msgid "WORLD CLOCKS"
+msgstr "นาฬิกาโลก"
+
+msgid "+ Add city"
+msgstr "+ เพิ่มเมือง"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "เพิ่มเมืองเพื่อดูเวลาของพวกเขาที่อยู่ใกล้กับของคุณ: เพื่อน ครอบครัว ที่คุณไปเที่ยว"
+
+msgid "Tomorrow"
+msgstr "พรุ่งนี้"
+
+msgid "Yesterday"
+msgstr "เมื่อวานนี้"
+
+msgid "Today"
+msgstr "วันนี้"
+
+msgid "same time"
+msgstr "ในเวลาเดียวกัน"
+
+msgid "Add a city"
+msgstr "เพิ่มเมือง"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "สูงสุดห้าเมือง: กดเมืองหนึ่งเพื่อลบมันออกไป"
+
+msgid "World clock"
+msgstr "นาฬิกาโลก"
+
+msgid "Move up"
+msgstr "ขึ้นไปข้างบน เร็วเข้า"
+
+msgid "Remove"
+msgstr "นำออก"
+
+msgid "No alarm is on"
+msgstr "ไม่มีสัญญาณเตือนภัยเลย ไม่มีเสียงดัง"
+
+msgid "Next alarm in %s"
+msgstr "แจ้งเตือนต่อไปใน %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "ผู้อ่านตื่นขึ้นมาเพื่อสัญญาณเตือนภัยของมัน แม้แต่จากความหลับ ไฟหน้ากระพริบ แสงไฟหน้ากระพริบ"
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "ยังไม่มีการแจ้งเตือน ยังไม่มีสัญญาณเตือน กด “สัญญาณเตือนใหม่” เพื่อตื่นขึ้นมาด้วย Kobo: มันจะสว่างและแสดงสัญญาณเตือนจนกว่าคุณจะปิดหรือย้อนเวลาไป"
+
+msgid "+ New alarm"
+msgstr "+ แจ้งเตือนใหม่"
+
+msgid "Alarm in %s"
+msgstr "แจ้งเตือนใน %s"
+
+msgid "Alarm"
+msgstr "นาฬิกาปลุก"
+
+msgid "Could not set the alarm: %s"
+msgstr "ไม่สามารถตั้งค่าการแจ้งเตือนได้: %s"
+
+msgid "Edit alarm"
+msgstr "แก้ไขการแจ้งเตือน"
+
+msgid "New alarm"
+msgstr "แจ้งเตือนใหม่"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "−10 min"
+msgstr "-10 นาที 10 วินาที"
+
+msgid "+10 min"
+msgstr "+10 นาที"
+
+msgid "REPEAT"
+msgstr "อีกครั้งครับ ขอย้ำ"
+
+msgid "Label"
+msgstr "ฉลาก"
+
+msgid "Snooze"
+msgstr "นอนไม่หลับ"
+
+msgid "Flash the front light"
+msgstr "ไฟหน้ากระพริบ สว่างขึ้น"
+
+msgid "Delete this alarm"
+msgstr "ลบการแจ้งเตือนนี้ ยกเลิกการแจ้งเตือนนี้"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "Delete this alarm?"
+msgstr "ลบการแจ้งเตือนนี้หรือไม่?"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "%s is done"
+msgstr "%s เสร็จสมบูรณ์แล้ว ทำต่อไป"
+
+msgid "%s timer"
+msgstr "%s นาฬิกา"
+
+msgid "Paused"
+msgstr "หยุดชั่วคราว กำลังพัก"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "กลับไปทำงานต่อเลย"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "+1 min"
+msgstr "+1 นาที"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "−1 min"
+msgstr "-1 นาที"
+
+msgid "QUICK"
+msgstr "เร็วเข้า"
+
+msgid "Name: %s"
+msgstr "ชื่อ: %s"
+
+msgid "none (tap to name it)"
+msgstr "ไม่มี (กดชื่อ) คลิกที่นี่เพื่อดูรายละเอียดเพิ่มเติม"
+
+msgid "Start"
+msgstr "เริ่ม"
+
+msgid "Name this timer"
+msgstr "ตั้งชื่อนาฬิกานี้ว่าอะไร"
+
+msgid "Tea, laundry, nap…"
+msgstr "ชา, ซักผ้า, นอนหลับ…"
+
+msgid "Lap %s  %s"
+msgstr "รอบ %s รอบ %s"
+
+msgid "Stop"
+msgstr "หยุด"
+
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgid "Lap"
+msgstr "เล่ม"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "รอบจะปรากฏที่นี่. นาฬิกาจับเวลาจะทำงานต่อไปเมื่อคุณปิดแอปหรือเครื่องอ่านวางอยู่ในสภาพพัก"
+
+msgid "LAP"
+msgstr "แล็ปท็อป"
+
+msgid "LAP TIME"
+msgstr "รอบเวลา"
+
+msgid "TOTAL"
+msgstr "ทั้งหมดเลยค่ะ"
+
+msgid " fastest"
+msgstr " เร็วที่สุด"
+
+msgid " slowest"
+msgstr " ช้าที่สุด"
+
+msgid "Lap %s"
+msgstr "รอบ %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "เลคเตอร์นไม่ได้ยอมรับการตั้งค่านี้ ดังนั้น โปรดใช้ตัวเลือกอื่นแทน"
+
+msgid "time was up"
+msgstr "เวลาหมดลงแล้ว หมดเวลาแล้ว"
+
+msgid "the reader slept"
+msgstr "ผู้อ่านหลับไปแล้ว คนอ่านก็นอนไม่หลับ"
+
+msgid "book closed"
+msgstr "หนังสือปิดแล้วครับ"
+
+msgid "Sleepy cat"
+msgstr "แมวหลับๆ นอนไม่หลับ"
+
+msgid "Moon and stars"
+msgstr "ดวงจันทร์และดาว ดาวฤกษ์ และดวงอาทิตย์"
+
+msgid "Cup of tea"
+msgstr "ชาชามนี้"
+
+msgid "Bookworm"
+msgstr "หนอนหนังสือ"
+
+msgid "Sunny day"
+msgstr ""
+
+msgid "Plain clock"
+msgstr "นาฬิกาธรรมดาๆ นั่นแหละ"
+
+msgid "Lectern's reading timer"
+msgstr "นาฬิกาอ่านหนังสือบนโต๊ะเรียน"
+
+msgid "timer this week"
+msgstr "นาฬิกาเวลาในสัปดาห์นี้"
+
+msgid "timers this week"
+msgstr "ตัวชี้เวลาอาทิตย์นี้"
+
+msgid "read with a timer"
+msgstr "อ่านด้วยไทม์แมชชีน"
+
+msgid "average sitting"
+msgstr "การนั่งโดยเฉลี่ย"
+
+msgid "read until the end"
+msgstr "อ่านจนจบนะคะ"
+
+msgid "TIMER SETTINGS"
+msgstr "ตั้งค่าเวลาปิด เวลาปิด ตั้งค่าไทม์แมชชีน"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "ตั้งค่าเวลาของ Lectern จะปรากฏที่นี่เมื่อติดตั้ง Lectern (GlyphexOS 0.9 หรือรุ่นใหม่กว่า) ไว้แล้ว"
+
+msgid "Usual length"
+msgstr "ความยาวปกติ ขนาดปกติ"
+
+msgid "Picture when the time is up"
+msgstr "วาดภาพเมื่อเวลาหมดลง ตอนนี้จบแล้ว"
+
+msgid "Message"
+msgstr "ข้อความ"
+
+msgid "Time for a break!"
+msgstr "ถึงเวลาพักแล้ว!"
+
+msgid "Finish the page first"
+msgstr "เสร็จหน้าก่อนนะ ทำได้แล้ว"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "HISTORY"
+msgstr "ประวัติศาสตร์"
+
+msgid "Clear"
+msgstr "ล้าง"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "เมื่อคุณใช้เวลานั่งใน Lectern (เวลานั่งอยู่ด้านล่างของเมนูอ่าน) ทุกครั้งที่คุณนั่งจะถูกแสดงไว้ที่นี่"
+
+msgid "A book"
+msgstr "หนังสือ หนังสือเล่มนึง"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "วางแผนไว้ %d นาที · อ่านไป %d นาที%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s หน้า"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr ""
+
+msgid "Clear the timer history?"
+msgstr "ลบประวัติการทำงานของนาฬิกาหรือไม่?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "สถิติการอ่านของคุณในหน้าจอหลักจะไม่ถูกแตะต้อง ไม่ได้สัมผัส"
+
+msgid "%s minutes"
+msgstr "%s นาที"
+
+msgid "Picture"
+msgstr "รูปภาพ"
+
+msgid "Message when the time is up"
+msgstr "แจ้งเมื่อเวลาหมดลง แจ้งเมื่อเวลาหมด"

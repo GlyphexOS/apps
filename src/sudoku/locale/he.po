@@ -1,0 +1,101 @@
+# sudoku: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "קל"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Hard"
+msgstr "קשה"
+
+msgid "Expert"
+msgstr "מומחה"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "רמז %s"
+msgstr[1] "%s רמזים"
+
+msgid "  ·  best %s"
+msgstr "  ·  %s הכי טוב"
+
+msgid "Solved!"
+msgstr "פתרון!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " עם %s רמזים"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"זמן חדש."
+
+msgid "Look"
+msgstr "תראה"
+
+msgid "New puzzle"
+msgstr "חידת חדשה"
+
+msgid "Notes: on"
+msgstr "רש\"י"
+
+msgid "Notes: off"
+msgstr "הערות: כבוי"
+
+msgid "Erase"
+msgstr "מחק"
+
+msgid "Undo"
+msgstr "ביטול פעולה"
+
+msgid "Hint"
+msgstr "רמז"
+
+msgid "More"
+msgstr "עוד"
+
+msgid "Sudoku"
+msgstr "סודוקו"
+
+msgid "Mistakes: shown at once"
+msgstr "שגיאות: מופיעות מיד"
+
+msgid "Mistakes: hidden"
+msgstr "שגיאות: חבויות"
+
+msgid "Tap to change"
+msgstr "לחץ כדי לשנות"
+
+msgid "Check the board"
+msgstr "בדוק את הלוח"
+
+msgid "No mistakes so far"
+msgstr "עד כה אין טעויות"
+
+msgid "%s wrong"
+msgstr "%s שגוי"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s ריבוע הוא"
+msgstr[1] "%s ריבועים הם"
+
+msgid "Start this puzzle again"
+msgstr "התחילו את הפאזל הזה שוב"
+
+msgid "Best times"
+msgstr "זמנים טובים"
+
+msgid "None yet"
+msgstr "עדיין לא"

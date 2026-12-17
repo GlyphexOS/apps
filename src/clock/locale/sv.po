@@ -1,0 +1,433 @@
+# clock: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "sön"
+
+msgid "Mon"
+msgstr "mån"
+
+msgid "Tue"
+msgstr "tis"
+
+msgid "Wed"
+msgstr "ons"
+
+msgid "Thu"
+msgstr "tors"
+
+msgid "Fri"
+msgstr "fre"
+
+msgid "Sat"
+msgstr "lör"
+
+msgid "Sunday"
+msgstr "söndag"
+
+msgid "Monday"
+msgstr "måndag"
+
+msgid "Tuesday"
+msgstr "tisdag"
+
+msgid "Wednesday"
+msgstr "onsdag"
+
+msgid "Thursday"
+msgstr "torsdag"
+
+msgid "Friday"
+msgstr "fredag"
+
+msgid "Saturday"
+msgstr "lördag"
+
+msgid "January"
+msgstr "Januari"
+
+msgid "February"
+msgstr "Februari"
+
+msgid "March"
+msgstr "Mars"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Maj"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "Augusti"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "December"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "mindre än en minut"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s dag"
+msgstr[1] "%s dagar"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "Once"
+msgstr "En gång"
+
+msgid "Every day"
+msgstr "Varje dag"
+
+msgid "Weekdays"
+msgstr "Vardagar"
+
+msgid "Weekends"
+msgstr "Helger"
+
+msgid "Clock"
+msgstr "Klocka"
+
+msgid "Alarms"
+msgstr "Larm"
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Stopwatch"
+msgstr "Stoppur"
+
+msgid "Reading"
+msgstr "Läsning"
+
+msgid "The clock is not set yet"
+msgstr "Klockan är inte inställd än"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "Den ställs in nästa gång Wi-Fi-anslutningen upprättas och används tills dess."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Inget larm"
+
+msgid "WORLD CLOCKS"
+msgstr "VÄRLDSUR"
+
+msgid "+ Add city"
+msgstr "+ Lägg till stad"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Lägg till städer för att se deras tid bredvid din: vänner, familj, platser du reser till."
+
+msgid "Tomorrow"
+msgstr "Imorgon"
+
+msgid "Yesterday"
+msgstr "Igår"
+
+msgid "Today"
+msgstr "Idag"
+
+msgid "same time"
+msgstr "samtidigt"
+
+msgid "Add a city"
+msgstr "Lägg till en stad"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Upp till fem städer: Håll ned en för att ta bort den"
+
+msgid "World clock"
+msgstr "Världsklocka"
+
+msgid "Move up"
+msgstr "Gå uppåt"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "No alarm is on"
+msgstr "Inget larm är påslaget"
+
+msgid "Next alarm in %s"
+msgstr "Nästa larm i %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Läsaren vaknar till sina larm, även från sömn. Den främre lampan blinkar."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Inga larm ännu. Tryck på ”Nyt alarm” för att vakna till din Kobo: den tänds och visar larmet tills du avbryter eller snoozear det."
+
+msgid "+ New alarm"
+msgstr "+ Nytt alarm"
+
+msgid "Alarm in %s"
+msgstr "Larm i %s"
+
+msgid "Alarm"
+msgstr "Alarm"
+
+msgid "Could not set the alarm: %s"
+msgstr "Det gick inte att ställa in alarmet: %s"
+
+msgid "Edit alarm"
+msgstr "Redigera alarm"
+
+msgid "New alarm"
+msgstr "Nytt larm"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "−10 min"
+msgstr "−10 min"
+
+msgid "+10 min"
+msgstr "+10 min"
+
+msgid "REPEAT"
+msgstr "UPPREPA"
+
+msgid "Label"
+msgstr "Etikett"
+
+msgid "Snooze"
+msgstr "Snooze"
+
+msgid "Flash the front light"
+msgstr "Blinkar framljus"
+
+msgid "Delete this alarm"
+msgstr "Radera detta alarm"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "Delete this alarm?"
+msgstr "Ta bort alarmet?"
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "%s is done"
+msgstr "%s är klar"
+
+msgid "%s timer"
+msgstr "%s timer"
+
+msgid "Paused"
+msgstr "Pausad"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Fortsätt"
+
+msgid "Pause"
+msgstr "Paus"
+
+msgid "+1 min"
+msgstr "+1 min"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "−1 min"
+msgstr "−1 min"
+
+msgid "QUICK"
+msgstr "SNABBT"
+
+msgid "Name: %s"
+msgstr "Namn: %s"
+
+msgid "none (tap to name it)"
+msgstr "ingen (tryck för att namnge den)"
+
+msgid "Start"
+msgstr "Starta"
+
+msgid "Name this timer"
+msgstr "Ge denna timer ett namn"
+
+msgid "Tea, laundry, nap…"
+msgstr "Te, tvätt, tupplur…"
+
+msgid "Lap %s  %s"
+msgstr "Varv %s  %s"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "Continue"
+msgstr "Fortsätt"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Varv visas här. Stoppuret fortsätter att köra när du stänger appen eller läsaren går i viloläge."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "VARVTID"
+
+msgid "TOTAL"
+msgstr "TOTALT"
+
+msgid " fastest"
+msgstr " snabbast"
+
+msgid " slowest"
+msgstr " långsammast"
+
+msgid "Lap %s"
+msgstr "Varv %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Lectern accepterade inte denna inställning"
+
+msgid "time was up"
+msgstr "tiden var ute"
+
+msgid "the reader slept"
+msgstr "läsaren sov"
+
+msgid "book closed"
+msgstr "bok stängd"
+
+msgid "Sleepy cat"
+msgstr "Sömnig katt"
+
+msgid "Moon and stars"
+msgstr "Månen och stjärnorna"
+
+msgid "Cup of tea"
+msgstr "En kopp te"
+
+msgid "Bookworm"
+msgstr "Bokmasken"
+
+msgid "Sunny day"
+msgstr "Solig dag"
+
+msgid "Plain clock"
+msgstr "Enkel klocka"
+
+msgid "Lectern's reading timer"
+msgstr "Talarstolens läsning timer"
+
+msgid "timer this week"
+msgstr "timer den här veckan"
+
+msgid "timers this week"
+msgstr "timers den här veckan"
+
+msgid "read with a timer"
+msgstr "läs med en timer"
+
+msgid "average sitting"
+msgstr "genomsnittlig sittande"
+
+msgid "read until the end"
+msgstr "läs till slutet"
+
+msgid "TIMER SETTINGS"
+msgstr "TIMERINSTÄLLNINGAR"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Lecterns timerinställningar visas här när Lectern (GlyphexOS 0.9 eller senare) är installerat."
+
+msgid "Usual length"
+msgstr "Vanlig längd"
+
+msgid "Picture when the time is up"
+msgstr "Bild när tiden är slut"
+
+msgid "Message"
+msgstr "Meddelande"
+
+msgid "Time for a break!"
+msgstr "Dags för en paus!"
+
+msgid "Finish the page first"
+msgstr "Slutför sidan först"
+
+msgid "On"
+msgstr "På"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "HISTORY"
+msgstr "HISTORIA"
+
+msgid "Clear"
+msgstr "Rensa"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "När du använder timern i Lectern (Timer längst ner på läsmenyn) visas varje sammanträde här."
+
+msgid "A book"
+msgstr "En bok"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d min planerad · lästid %d min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s sida"
+msgstr[1] "%s sidor"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›   (svep)"
+
+msgid "Clear the timer history?"
+msgstr "Vill du rensa timerns historik?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Din lässtatistik på startskärmen påverkas inte, och du kan fortsätta att läsa dina favoritböcker."
+
+msgid "%s minutes"
+msgstr "%s minuter"
+
+msgid "Picture"
+msgstr "Bild"
+
+msgid "Message when the time is up"
+msgstr "Meddelande när tiden är slut"

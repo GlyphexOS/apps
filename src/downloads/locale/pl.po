@@ -1,0 +1,361 @@
+# downloads: pl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "Pozostały %s"
+
+msgid "%s min left"
+msgstr "Pozostały %s min"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "Pozostało %s dni"
+
+msgid "in your library"
+msgstr "w Twojej bibliotece"
+
+msgid "in %s"
+msgstr "w %s"
+
+msgid "Downloads"
+msgstr "Pobrane"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "Gotowe  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "Niepowodzenie: %s"
+
+msgid "Paused%s"
+msgstr "Wstrzymano%s"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s z %s"
+
+msgid "Waiting: %s"
+msgstr "Oczekiwanie: %s"
+
+msgid "Waiting to start"
+msgstr "Czekamy na start"
+
+msgid "Connecting…"
+msgstr "Łączenie…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "Pobieranie listy plików z równorzędnych komputerów…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s peers"
+
+msgid "Checking the data on the card…"
+msgstr "Sprawdzanie danych na karcie…"
+
+msgid "%s of %s"
+msgstr "%s z %s"
+
+msgid "%s peers%s"
+msgstr "%s peers%s"
+
+msgid " (%s seeds)"
+msgstr " (%s nasion)"
+
+msgid "That did not work"
+msgstr "To nie zadziałało"
+
+msgid "Torrent added"
+msgstr "Dodano torrent"
+
+msgid "Magnet link added: finding peers"
+msgstr "Dodano link magnetyczny: znajdowanie rówieśników"
+
+msgid "Download added"
+msgstr "Dodano plik do pobrania"
+
+msgid "Try again"
+msgstr "Spróbuj ponownie"
+
+msgid "Resume"
+msgstr "Wracajmy do pracy"
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Show in Files"
+msgstr "Pokaż w Plik"
+
+msgid "Details"
+msgstr "Szczegóły"
+
+msgid "Remove from the list"
+msgstr "Usuń z listy"
+
+msgid "Remove and delete the files"
+msgstr "Usuń i usuń pliki"
+
+msgid "Delete the files?"
+msgstr "Usunięcie plików?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"Pobrane dane zostaną usunięte z karty."
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Nothing downloading"
+msgstr "Nic nie trzeba pobierać"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s na liście"
+
+msgid "%s active"
+msgstr "%s aktywny"
+
+msgid "Nothing active"
+msgstr "Nic nie jest aktywne"
+
+msgid "All"
+msgstr "Wszystko"
+
+msgid "Active"
+msgstr "Aktywny"
+
+msgid "Finished"
+msgstr "Przeczytane"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+
+msgid "The copied link"
+msgstr "Skopiowany link"
+
+msgid "A link or magnet link…"
+msgstr "Link lub link magnetyczny…"
+
+msgid "Download a link"
+msgstr "Pobierz link"
+
+msgid "Download"
+msgstr "Pobierz"
+
+msgid "A .torrent file…"
+msgstr "Plik"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "Z folderu Pobrane lub z dowolnego miejsca na karcie"
+
+msgid "Choose a torrent"
+msgstr "Wybierz torrent"
+
+msgid "Add a download"
+msgstr "Dodaj plik do pobrania"
+
+msgid "Size"
+msgstr "Rozmiar"
+
+msgid "not known yet"
+msgstr "jeszcze nieznany"
+
+msgid "Downloaded"
+msgstr "Pobrano"
+
+msgid "Saved to"
+msgstr "Zapisałem to"
+
+msgid "From"
+msgstr "Od"
+
+msgid "Pieces"
+msgstr "Kawałki"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d z %d (%s każdego)"
+
+msgid "Peers"
+msgstr "Rówieśnicy"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d połączeń  ·  %d znane  ·  DHT %d węzłów"
+
+msgid "Private"
+msgstr "Prywatnie"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "tylko trackery (bez DHT lub wymiany peer)"
+
+msgid "Hash"
+msgstr "Hash"
+
+msgid "Files"
+msgstr "Pliki"
+
+msgid "Trackers"
+msgstr "Trackery"
+
+msgid "The file list comes from the peers first…"
+msgstr "Lista plików pochodzi najpierw od równorzędnych użytkowników…"
+
+msgid "  (seed)"
+msgstr "  (nasion)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  has %d%%  ·  %s otrzymał%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  czeka na swoją kolej"
+
+msgid "No peer connected right now"
+msgstr "Brak połączenia z równorzędnym komputerem"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d nasion, %d rówieśników"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  znowu w %s"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "Brak trackerów: równi pochodzą z DHT i innych równych"
+
+msgid "No limit"
+msgstr "Bez limitu"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 MB/s"
+
+msgid "Save downloads in"
+msgstr "Zapisz pobierane pliki w"
+
+msgid "Books/Downloads (the library)"
+msgstr "Książki/Pobieranie (biblioteka)"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "Documents"
+msgstr "Dokumenty"
+
+msgid "Put books in the library"
+msgstr "Umieść książki w bibliotece"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, komiksy… przejdź do Książki/Pobierz"
+
+msgid "Notifications"
+msgstr "Powiadomienia"
+
+msgid "When a download is done or fails"
+msgstr "Kiedy pobieranie się zakończy lub nie powiedzie"
+
+msgid "Stay awake while downloading"
+msgstr "Nie śpij podczas pobierania"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Kobo nie zasypia (Wi-Fi przestaje działać, gdy urządzenie jest w trybie uśpienia)"
+
+msgid "Files at the same time"
+msgstr "Pliki w tym samym czasie"
+
+msgid "Torrent connections"
+msgstr "Połączenia torrentowe"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "Więcej może być szybciej; Wi-Fi ma miejsce dla około 12"
+
+msgid "%s peers"
+msgstr "%s peers"
+
+msgid "Speed limit"
+msgstr "Ograniczenie prędkości"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "Znajdź równorzędnych użytkowników bez trackerów (potrzebnych dla wielu linków magnetycznych)"
+
+msgid "Peer exchange"
+msgstr "Wymiana między rówieśnikami"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "Dowiedz się więcej o rówieśnikach od tych, którzy są z nimi połączeni"
+
+msgid "Clear finished downloads"
+msgstr "Wyczyść zakończone pobrania"
+
+msgid "From the list (the files stay)"
+msgstr "Z listy (pliki pozostają)"
+
+msgid "%s removed from the list"
+msgstr "%s usunięty z listy"
+
+msgid "About"
+msgstr "O programie"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "Tylko pobieranie: torrenty nigdy nie są przesyłane ani zasiewane"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"Menedżer pobierania i klient BitTorrent dla GlyphexOS.\n"
+"\n"
+"Linki: http i https, wznowialne. Torrenty: pliki .torrent i linki magnetyczne, trackery HTTP i UDP, DHT (tylko do odczytu) i wymiana peer-to-peer. Każdy fragment jest sprawdzany pod kątem swojego skrótu.\n"
+"\n"
+"Torrenty tutaj tylko pobierają: nic nie jest oferowane innym użytkownikom, a gdy torrent zostanie zakończony, jego połączenia są zamknięte.\n"
+"\n"
+"Pobieraj tylko to, co masz prawo pobrać."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Settings"
+msgstr "Ustawienia"

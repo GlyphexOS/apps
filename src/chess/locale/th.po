@@ -1,0 +1,246 @@
+# chess: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "ง่าย"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Hard"
+msgstr "ยาก"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "%s wins by checkmate"
+msgstr "%s ชนะด้วยการเช็คเมท เช็คเมท"
+
+msgid "White"
+msgstr "ขาว"
+
+msgid "Black"
+msgstr "ดำ"
+
+msgid "Checkmate: you win!"
+msgstr "ชิกเมท: คุณชนะ!"
+
+msgid "Checkmate: the computer wins"
+msgstr "ชิกเมท: คอมพิวเตอร์ชนะ"
+
+msgid "Draw: stalemate"
+msgstr "เสมอ: ยังติดขัดอยู่"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "เสมอ: 50 การย้ายโดยไม่มีการจับหรือย้ายโขดหิน"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "เสมอ: หมากไม่พอที่จะเอาชนะได้ เสียดาย"
+
+msgid "Draw: the same position three times"
+msgstr "ดรอป: ตำแหน่งเดียวกันสามครั้ง"
+
+msgid "Two players"
+msgstr "ผู้เล่นสองคน"
+
+msgid "You (%s) vs computer · %s"
+msgstr "คุณ (%s) พบกับคอมพิวเตอร์ · %s"
+
+msgid "Thinking…"
+msgstr "กำลังคิด…"
+
+msgid "%s to move%s"
+msgstr "%s ที่จะย้าย%s"
+
+msgid " · check!"
+msgstr " เช็ค!"
+
+msgid "Your move%s"
+msgstr "ตอนนี้คุณได้ย้ายไปที่%s แล้ว"
+
+msgid " · you are in check!"
+msgstr " · นายชนะแล้ว!"
+
+msgid "No moves yet"
+msgstr "ยังไม่มีการย้าย ยังไม่มีใครย้าย"
+
+msgid "Queen"
+msgstr "ราชินี"
+
+msgid "Rook"
+msgstr "ระเบิด"
+
+msgid "Bishop"
+msgstr "บิชอป ท่านบิชอป"
+
+msgid "Knight"
+msgstr "อัศวิน พระอัศวิน"
+
+msgid "Promote to"
+msgstr "เลื่อนตำแหน่งไป"
+
+msgid "Game over"
+msgstr "เกมจบ หมดเวลาแล้ว"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: ชนะ %d, แพ้ %d, เสมอ %d ประตู"
+
+msgid "Look at the board"
+msgstr "ดูที่กระดานดูสิ นี่มันอะไรกัน"
+
+msgid "New game"
+msgstr "เกมใหม่"
+
+msgid "Search depth"
+msgstr "ความลึกการค้นหา"
+
+msgid "moves ahead it may look"
+msgstr "ก้าวไปข้างหน้ามันอาจดูเหมือน"
+
+msgid "%s plies"
+msgstr "%s ชั้น"
+
+msgid "Thinking time"
+msgstr "คิดให้ดีๆนะคะ เวลาคิด"
+
+msgid "the most it thinks per move"
+msgstr "มากที่สุดที่มันคิดว่าต้องทำในแต่ละการเคลื่อนไหว"
+
+msgid "Randomness"
+msgstr "ความสุ ด"
+
+msgid "how loosely it picks among good moves"
+msgstr "มันเลือกท่าที่ดีๆได้ง่ายแค่ไหน"
+
+msgid "%s cp"
+msgstr "%s ซีพียู"
+
+msgid "Mistakes"
+msgstr "ความผิดพลาด"
+
+msgid "chance of a random move"
+msgstr "โอกาสในการสุ่มย้าย"
+
+msgid "Draws"
+msgstr "เสมอกัน แพ้กัน"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "ใต้0มันจะชอบเอาชนะ แต่เหนือ0มันก็ยังเล่นต่อไป"
+
+msgid "avoids (%s)"
+msgstr "หลีกเลี่ยง (%s)"
+
+msgid "accepts (%s)"
+msgstr "ยอมรับ (%s) ครับ"
+
+msgid "Piece activity"
+msgstr "กิจกรรมชิ้นงาน"
+
+msgid "how much it values active pieces"
+msgstr "มันให้ค่ากับชิ้นส่วนที่อยู่บนโต๊ะเท่าไหร่"
+
+msgid "King safety"
+msgstr "ความปลอดภัยของกษัตริย์"
+
+msgid "how much it shelters its king"
+msgstr "มันปกป้องกษัตริย์ของมันได้มากแค่ไหน"
+
+msgid "Pawn structure"
+msgstr "โครงสร้างของลูกเต๋า"
+
+msgid "passed, isolated pawns"
+msgstr "ผ่านไป, โจมตีโดดเดี่ยว"
+
+msgid "Positional weight"
+msgstr "น้ำหนักตำแหน่ง นั่นคือน้ำหนักที่เราตั้งไว้"
+
+msgid "position against material"
+msgstr "สถานที่ต่อวัสดุ"
+
+msgid "Custom computer"
+msgstr "คอมพิวเตอร์ที่ทำเอง"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Opening book"
+msgstr "เปิดหนังสือ หนังสือเปิด"
+
+msgid "known first moves, for variety"
+msgstr "เคลื่อนไหวแรกที่รู้จักกันดี เพื่อความหลากหลาย"
+
+msgid "Computer"
+msgstr "คอมพิวเตอร์"
+
+msgid "A friend"
+msgstr "เพื่อน"
+
+msgid "YOU PLAY"
+msgstr "นายเล่นเอง"
+
+msgid "Random"
+msgstr "สุ่ม"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "ชนะ %d · แพ้ %d · เสมอ %d ในระดับนี้"
+
+msgid "No games at this level yet"
+msgstr "ยังไม่มีเกมในระดับนี้"
+
+msgid "Adjust the custom computer…"
+msgstr "ปรับแต่งคอมพิวเตอร์ที่กำหนดเอง…"
+
+msgid "Start"
+msgstr "เริ่ม"
+
+msgid "New"
+msgstr "ใหม่"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Hint"
+msgstr "คำใบ้"
+
+msgid "Flip"
+msgstr "พลิก พลิกกลับ"
+
+msgid "More"
+msgstr "เพิ่มเติม"
+
+msgid "Thinking of a hint…"
+msgstr "กำลังคิดถึงคำอธิบาย…"
+
+msgid "Hint: %s"
+msgstr "คำแนะนำ: %s"
+
+msgid "Chess"
+msgstr "หมากรุก"
+
+msgid " · two players"
+msgstr " · นักเล่นสองคน ผู้เล่นสองคน"
+
+msgid "Resign"
+msgstr "ลาออก ลาออกซะ"
+
+msgid "You resigned"
+msgstr "คุณลาออกแล้ว ลาออกแล้ว"
+
+msgid "Hide coordinates"
+msgstr "ซ่อนพิกัด ปิดปฏิทิน"
+
+msgid "Show coordinates"
+msgstr "แสดงพิกัด พิกัด"
+
+msgid "Custom computer…"
+msgstr "คอมพิวเตอร์ที่กำหนดเอง…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "คัดลอกตำแหน่ง (FEN) ไปยังโน้ต"
+
+msgid "Saved in Notes"
+msgstr "บันทึกไว้ในโน้ต เก็บไว้ในโน้ต"

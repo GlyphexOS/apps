@@ -1,0 +1,246 @@
+# chess: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "やさしい"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Hard"
+msgstr "むずかしい"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "%s wins by checkmate"
+msgstr "%s がチェックメイトで勝利"
+
+msgid "White"
+msgstr "白"
+
+msgid "Black"
+msgstr "黒"
+
+msgid "Checkmate: you win!"
+msgstr "チェックメイト：勝利！"
+
+msgid "Checkmate: the computer wins"
+msgstr "チェックメイト：コンピュータの勝ち"
+
+msgid "Draw: stalemate"
+msgstr "引き分け"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "引き分け：50手目までは捕獲も歩きもしない"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "引き分け：マッチする駒が足りない"
+
+msgid "Draw: the same position three times"
+msgstr ""
+
+msgid "Two players"
+msgstr ""
+
+msgid "You (%s) vs computer · %s"
+msgstr "あなた (%s) vs コンピュータ · %s"
+
+msgid "Thinking…"
+msgstr "考え中…"
+
+msgid "%s to move%s"
+msgstr "%s を %s に移動します"
+
+msgid " · check!"
+msgstr " チェック！"
+
+msgid "Your move%s"
+msgstr "あなたの手は%sです"
+
+msgid " · you are in check!"
+msgstr " チェックだ！"
+
+msgid "No moves yet"
+msgstr "まだ動きません"
+
+msgid "Queen"
+msgstr "クイーン"
+
+msgid "Rook"
+msgstr "ルーク"
+
+msgid "Bishop"
+msgstr "ビショップ"
+
+msgid "Knight"
+msgstr "ナイト"
+
+msgid "Promote to"
+msgstr "昇進する"
+
+msgid "Game over"
+msgstr "ゲームオーバーだ"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: 勝利%d、敗戦%d、引き分け%d。"
+
+msgid "Look at the board"
+msgstr "板を見てみろ"
+
+msgid "New game"
+msgstr "新しいゲーム"
+
+msgid "Search depth"
+msgstr "検索深度"
+
+msgid "moves ahead it may look"
+msgstr "前進するように見えるかもしれません"
+
+msgid "%s plies"
+msgstr "%s の層"
+
+msgid "Thinking time"
+msgstr "考えてみる時間だ"
+
+msgid "the most it thinks per move"
+msgstr ""
+
+msgid "Randomness"
+msgstr "ランダム性"
+
+msgid "how loosely it picks among good moves"
+msgstr "いい動きをどれだけゆるやかに選ぶのか"
+
+msgid "%s cp"
+msgstr "%s cp"
+
+msgid "Mistakes"
+msgstr "間違い"
+
+msgid "chance of a random move"
+msgstr "ランダムな動きのチャンス"
+
+msgid "Draws"
+msgstr "引き分け"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "0以下は引き分けが楽しく、0以上はプレイする"
+
+msgid "avoids (%s)"
+msgstr "避ける (%s)"
+
+msgid "accepts (%s)"
+msgstr "受け入れる (%s)"
+
+msgid "Piece activity"
+msgstr "ピースアクション"
+
+msgid "how much it values active pieces"
+msgstr "どれだけの価値があるか"
+
+msgid "King safety"
+msgstr "キングセーフティだ"
+
+msgid "how much it shelters its king"
+msgstr "どれだけ王を庇護しているか"
+
+msgid "Pawn structure"
+msgstr "歩兵構造"
+
+msgid "passed, isolated pawns"
+msgstr "歩兵は孤立して通過した"
+
+msgid "Positional weight"
+msgstr "位置重量"
+
+msgid "position against material"
+msgstr "物質に対する位置"
+
+msgid "Custom computer"
+msgstr "カスタムコンピュータ"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Opening book"
+msgstr "開運図鑑"
+
+msgid "known first moves, for variety"
+msgstr "変わり者のために"
+
+msgid "Computer"
+msgstr "コンピュータだ"
+
+msgid "A friend"
+msgstr "友達だったのよ"
+
+msgid "YOU PLAY"
+msgstr "君が演奏しろ"
+
+msgid "Random"
+msgstr "ランダム"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d勝%d敗%d引き分け このレベルでの成績"
+
+msgid "No games at this level yet"
+msgstr "このレベルのゲームはまだありません"
+
+msgid "Adjust the custom computer…"
+msgstr "カスタムコンピュータを調整…"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "New"
+msgstr "新規"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Hint"
+msgstr "ヒント"
+
+msgid "Flip"
+msgstr "ふり返せ"
+
+msgid "More"
+msgstr "その他"
+
+msgid "Thinking of a hint…"
+msgstr "ヒントを考えてる…"
+
+msgid "Hint: %s"
+msgstr "ヒント: %s"
+
+msgid "Chess"
+msgstr "チェスだよ"
+
+msgid " · two players"
+msgstr ""
+
+msgid "Resign"
+msgstr "辞めてくれ"
+
+msgid "You resigned"
+msgstr "辞めたんだろうな"
+
+msgid "Hide coordinates"
+msgstr "座標を隠す"
+
+msgid "Show coordinates"
+msgstr "座標を表示する"
+
+msgid "Custom computer…"
+msgstr "カスタムコンピュータ…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "位置（FEN）をメモにコピー"
+
+msgid "Saved in Notes"
+msgstr "ノートに保存しました"

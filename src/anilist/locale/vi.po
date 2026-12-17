@@ -1,0 +1,556 @@
+# anilist: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList yêu cầu bạn chờ một phút; hãy thử lại sau."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Thời gian đăng nhập đã hết. Truy cập lại vào Settings."
+
+msgid "no such user"
+msgstr "không có người dùng như vậy"
+
+msgid "Reading"
+msgstr "Đọc"
+
+msgid "Plan to read"
+msgstr "Kế hoạch đọc"
+
+msgid "Completed"
+msgstr "Hoàn tất"
+
+msgid "Paused"
+msgstr "Ngừng"
+
+msgid "Dropped"
+msgstr "Bỏ rơi"
+
+msgid "Rereading"
+msgstr "Đang đọc lại"
+
+msgid "Not signed in"
+msgstr "Không đăng nhập"
+
+msgid "no connection"
+msgstr "không kết nối"
+
+msgid "Not synced: %s"
+msgstr "Not synced: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d thay đổi đã gửi"
+
+msgid "chapter %d"
+msgstr "chương %d"
+
+msgid "volume %d"
+msgstr "volume %d"
+
+msgid "%s is %s"
+msgstr "%s là %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "Không tìm thấy %s trên AniList: chọn nó dưới series của bạn"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Phiêu lưu"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Kịch"
+
+msgid "Fantasy"
+msgstr "Tưởng tượng"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Bí ẩn"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Đang đồng bộ…"
+
+msgid "Everything is up to date"
+msgstr "Mọi thứ đều được cập nhật"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "Novel"
+msgstr "Tiểu thuyết"
+
+msgid "One-shot"
+msgstr "Một phát"
+
+msgid "Manhwa"
+msgstr "Manhwa"
+
+msgid "Manhua"
+msgstr "Truyện tranh"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "ch. %s"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Not loaded: %s"
+msgstr "Không tải: %s"
+
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+msgid "Sign in first"
+msgstr "Đầu tiên"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Để thay đổi danh sách của bạn cần đăng nhập: Settings > Account."
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Saving…"
+msgstr "Đang lưu…"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "Not saved: %s"
+msgstr "Không lưu: %s"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "A number, please"
+msgstr "Làm ơn cho tôi một con số"
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "not in your lists"
+msgstr "không có trong danh sách của anh"
+
+msgid "Chapters read"
+msgstr "Đọc các chương"
+
+msgid "Volumes read"
+msgstr "Khối lượng đọc"
+
+msgid "Score"
+msgstr "Điểm"
+
+msgid "No score"
+msgstr "Không có điểm"
+
+msgid "Times reread"
+msgstr "Đọc lại tờ Times"
+
+msgid "Notes"
+msgstr "Ghi chú"
+
+msgid "Private"
+msgstr "Tư nhân"
+
+msgid "Only you see it on AniList"
+msgstr "Chỉ có bạn mới thấy nó trên AniList"
+
+msgid "Remove from my lists"
+msgstr "Xoá khỏi danh sách của tôi"
+
+msgid "Remove %s?"
+msgstr "Xoá %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Tiến trình, điểm số và ghi chú trên AniList sẽ bị xóa."
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Removed"
+msgstr "Bỏ đi"
+
+msgid "Adaptation"
+msgstr "Sự thích nghi"
+
+msgid "Prequel"
+msgstr "Prequel"
+
+msgid "Sequel"
+msgstr "Phần tiếp theo"
+
+msgid "Side story"
+msgstr "Tầng hầm"
+
+msgid "Spin-off"
+msgstr "Phim phụ"
+
+msgid "Alternative"
+msgstr "Alternate"
+
+msgid "Main story"
+msgstr "Câu chuyện chính"
+
+msgid "Same characters"
+msgstr "Cùng nhân vật"
+
+msgid "Source"
+msgstr "Nguồn"
+
+msgid "Related"
+msgstr "Liên quan"
+
+msgid "Summary"
+msgstr "Tóm tắt"
+
+msgid "Compilation"
+msgstr "Biên tập"
+
+msgid "Contains"
+msgstr "Có chứa"
+
+msgid "Finished"
+msgstr "Đã đọc xong"
+
+msgid "Still coming out"
+msgstr "Vẫn còn đang ra"
+
+msgid "Not out yet"
+msgstr "Vẫn chưa ra"
+
+msgid "Cancelled"
+msgstr "Hủy bỏ"
+
+msgid "On hiatus"
+msgstr "Có một khoảng trống"
+
+msgid "Length"
+msgstr "Chiều dài"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d tập"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d chương"
+
+msgid "By"
+msgstr "Bye"
+
+msgid "Genres"
+msgstr "Thể loại"
+
+msgid "You"
+msgstr "Bạn"
+
+msgid "Change"
+msgstr "Thay đổi"
+
+msgid "Add to a list"
+msgstr "Thêm vào danh sách"
+
+msgid "Read ch. %d"
+msgstr "Xem ch. %d"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Cài đặt Manga Downloads từ App Store để tải các chương vào máy đọc."
+
+msgid "spoiler"
+msgstr "spoiler"
+
+msgid "Readers also like"
+msgstr "Người đọc cũng thích"
+
+msgid "Find it on AniList"
+msgstr "Tìm nó trên AniList"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Searching…"
+msgstr "Đang tìm…"
+
+msgid "read to chapter %d"
+msgstr "đọc đến chương %d"
+
+msgid "read to volume %d"
+msgstr "đọc đến tập %d"
+
+msgid "started"
+msgstr "bắt đầu"
+
+msgid "not read yet"
+msgstr "chưa đọc"
+
+msgid "not found on AniList, tap to choose"
+msgstr "không tìm thấy trên AniList, nhấn để chọn"
+
+msgid "not synced"
+msgstr "không đồng bộ"
+
+msgid "matched at the next sync"
+msgstr "được tương ứng vào lần đồng bộ tiếp theo"
+
+msgid "Show on AniList"
+msgstr "Show on AniList"
+
+msgid "Choose another…"
+msgstr "Chọn một cái khác…"
+
+msgid "Choose the manga…"
+msgstr "Chọn manga…"
+
+msgid "Sync this series"
+msgstr "Đồng bộ loạt này"
+
+msgid "Never sync this series"
+msgstr "Đừng bao giờ đồng bộ loạt phim này"
+
+msgid "Your series"
+msgstr "Loạt phim của anh"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Những truyện tranh trong thư viện của bạn và chúng là gì trên AniList"
+
+msgid "No comic series in the library yet."
+msgstr "Vẫn chưa có loạt truyện tranh nào trong thư viện."
+
+msgid "Sync"
+msgstr "Đồng bộ"
+
+msgid "Signing in…"
+msgstr "Đang đăng nhập…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList trả lời: %s\n"
+"\n"
+"Copy toàn bộ token; nó dài khoảng một ngàn ký tự."
+
+msgid "Signed in as %s"
+msgstr "Đã đăng nhập với tên %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Đăng nhập vào AniList được thực hiện trên điện thoại hoặc máy tính; chỉ có mã mà nó cung cấp cho bạn sẽ xuất hiện trên thiết bị đọc."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  Một lần: mở anilist.co/settings/developer và tạo một client mới. Tên bất kỳ; như địa chỉ chuyển hướng viết https://anilist.co/api/v2/oauth/pin. Nó hiển thị một ID, một số ngắn: gõ nó vào dưới đây."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Mã chỉ được lưu trữ trên máy đọc này và có hiệu lực trong một năm."
+
+msgid "Account"
+msgstr "Tài khoản"
+
+msgid "Looking at the public lists of %s"
+msgstr "Đang xem danh sách công cộng của %s"
+
+msgid "Type the client ID"
+msgstr "Nhập ID khách hàng"
+
+msgid "Client ID"
+msgstr "Mã số khách hàng"
+
+msgid "Paste the token"
+msgstr "Chọn và dán mã"
+
+msgid "Which one is the token?"
+msgstr "Đây là một trong những điểm nhấn của dự án?"
+
+msgid "Token from a file"
+msgstr "Mã từ tập tin"
+
+msgid "The file with the token"
+msgstr "Tập tin với token"
+
+msgid "Only a user name"
+msgstr "Chỉ có một tên người dùng"
+
+msgid "AniList user name"
+msgstr "Tên người dùng AniList"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "Not found: %s"
+msgstr "Không tìm thấy: %s"
+
+msgid "Sign out"
+msgstr "Đăng xuất"
+
+msgid "Sign out?"
+msgstr "Ra khỏi hệ thống?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Mã và danh sách sẽ bị xóa khỏi trình đọc; AniList giữ lại tất cả."
+
+msgid "As in my AniList settings"
+msgstr "Như trong cài đặt AniList của tôi"
+
+msgid "English"
+msgstr "Tiếng Anh"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Native"
+msgstr "Tiếng mẹ đẻ"
+
+msgid "not signed in"
+msgstr "chưa đăng nhập"
+
+msgid "Sync in the background"
+msgstr "Đồng bộ hóa nền"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Những gì bạn đọc sẽ tự động chuyển động tiến trình của bạn trên AniList"
+
+msgid "How often"
+msgstr "Bao lâu một lần"
+
+msgid "every %s"
+msgstr "mỗi %s"
+
+msgid "Match new series by themselves"
+msgstr "Bằng cách tự kết hợp các loạt mới"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Chỉ khi tên phù hợp; nếu không chọn dưới series của bạn"
+
+msgid "Add new entries as private"
+msgstr "Đăng nhập vào mục mới như là riêng tư"
+
+msgid "Titles"
+msgstr "Tiêu đề"
+
+msgid "Show adult manga"
+msgstr "Chương trình manga dành cho người lớn"
+
+msgid "What was synced"
+msgstr "Những gì đã được đồng bộ"
+
+msgid "Nothing yet."
+msgstr "Chưa có gì cả."
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Trending now"
+msgstr "Xu hướng hiện nay"
+
+msgid "Most popular"
+msgstr "Được ưa chuộng nhất"
+
+msgid "Top rated"
+msgstr "Được đánh giá cao nhất"
+
+msgid "New this year"
+msgstr "Điều mới mẻ trong năm nay"
+
+msgid "Finished series"
+msgstr "Loạt phim kết thúc"
+
+msgid "Manhwa (Korea)"
+msgstr "Manhwa (Hàn Quốc)"
+
+msgid "Manhua (China)"
+msgstr "Manhua (Trung Quốc)"
+
+msgid "Light novels"
+msgstr "Tiểu thuyết nhẹ"
+
+msgid "By genre…"
+msgstr "Theo thể loại…"
+
+msgid "Discover"
+msgstr "Khám phá"
+
+msgid "Search manga"
+msgstr "Tìm manga"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d manga"
+
+msgid "Mean score %s"
+msgstr "Điểm trung bình %s"
+
+msgid "Years"
+msgstr "Năm"
+
+msgid "%s on AniList"
+msgstr "%s trên AniList"
+
+msgid "Loaded"
+msgstr "Đang nạp đạn"
+
+msgid "This list is empty."
+msgstr "Danh sách này là trống."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Đăng nhập, hoặc hiển thị danh sách công cộng của tên người dùng: Settings > Account. Khám phá và tìm kiếm tác phẩm mà không cần tài khoản."
+
+msgid "Statistics"
+msgstr "Thống kê"
+
+msgid "synced %s"
+msgstr "đã đồng bộ hóa %s"
+
+msgid "only looking"
+msgstr "chỉ nhìn thôi"

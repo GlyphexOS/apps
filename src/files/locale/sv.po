@@ -1,0 +1,273 @@
+# files: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Choose a file"
+msgstr "Välj en fil"
+
+msgid "could not delete %s"
+msgstr "det gick inte att ta bort %s"
+
+msgid "missing: %s"
+msgstr "missing: %s"
+
+msgid "folders nested too deeply"
+msgstr "mappar kapslade för djupt"
+
+msgid "cannot copy a folder into itself"
+msgstr "kan inte kopiera en mapp till sig själv"
+
+msgid "Cannot open %s: %s"
+msgstr "Det går inte att öppna %s: %s"
+
+msgid "Home"
+msgstr "Hem"
+
+msgid "SD card"
+msgstr "SD-kort"
+
+msgid "Attach %s"
+msgstr "Bifoga %s"
+
+msgid "Attach"
+msgstr "Fäst"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "%s selected"
+msgstr "%s markerad"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s kopierades: öppna en mapp och tryck på Klistra in"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s att flytta: öppna en mapp och tryck på Klistra in"
+
+msgid "Delete %s item%s?"
+msgstr "Ta bort %s objekt%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "De tas bort från SD-kortet. Detta kan inte ångras."
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "Deleted"
+msgstr "Raderat"
+
+msgid "%s could not be deleted"
+msgstr "Det gick inte att radera %s"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "Paste %s"
+msgstr "Klistra in %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Kopierar %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Stoppad: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Denna sida är flyttad "
+
+msgid "Copied "
+msgstr "Kopierat "
+
+msgid "New folder"
+msgstr "Ny mapp"
+
+msgid "Folder name"
+msgstr "Mappnamn"
+
+msgid "Create"
+msgstr "Skapa"
+
+msgid "“%s” already exists"
+msgstr "”%s” finns redan"
+
+msgid "Could not create the folder"
+msgstr "Det gick inte att skapa mappen"
+
+msgid "Sort by…"
+msgstr "Sortera efter…"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Newest first"
+msgstr "Nyast först"
+
+msgid "Largest first"
+msgstr "Största först"
+
+msgid "Sort by"
+msgstr "Sortera efter"
+
+msgid "Date (newest first)"
+msgstr "Datum (nyast först)"
+
+msgid "Size (largest first)"
+msgstr "Storlek (störst först)"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Hide hidden files"
+msgstr "Dölj dolda filer"
+
+msgid "Show hidden files"
+msgstr "Visa dolda filer"
+
+msgid "Storage"
+msgstr "Lagring"
+
+msgid "%s free of %s"
+msgstr "%s är ledig från %s"
+
+msgid "Unknown"
+msgstr "Okänd"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Clear the clipboard"
+msgstr "Rensa urklippet"
+
+msgid "Not found: %s"
+msgstr "Sidan hittades inte: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Ingen installerad app öppnar den här typen av fil"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Läsapp"
+
+msgid "App"
+msgstr "App"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Öppna ”%s” med"
+
+msgid "Forget choice"
+msgstr "Glöm valet"
+
+msgid ".%s files open with the default app again"
+msgstr "%s-filer öppnas med standardprogrammet igen"
+
+msgid "No app opens this kind of file."
+msgstr "Ingen app öppnar den här typen av fil."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Det går inte att öppna ”%s"
+
+msgid "Open with…"
+msgstr "Öppna med…"
+
+msgid "Where: %s"
+msgstr "Var: %s"
+
+msgid "Size: %s%s"
+msgstr "Storlek: %s%s"
+
+msgid " in %d file%s"
+msgstr " i %d fil%s"
+
+msgid "Changed: %s"
+msgstr "Ändrad: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (öppnas alltid med %s)"
+
+msgid "Opens with: %s"
+msgstr "Öppnas med: %s"
+
+msgid "Rename"
+msgstr "Byt namn"
+
+msgid "Could not rename: %s"
+msgstr "Det gick inte att byta namn på: %s"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Copy"
+msgstr "Kopiera"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Kopierat: öppna en mapp och tryck på Klistra in"
+
+msgid "Move"
+msgstr "Flytta"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Öppna den nya mappen och tryck på Klistra in"
+
+msgid "Delete “%s”?"
+msgstr "Radera ”%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Mappen och allt i den raderas från SD-kortet, vilket innebär att alla filer som finns i mappen raderas."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Filen tas bort från SD-kortet och kan inte återställas. Detta kan inte ångras."
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Books"
+msgstr "Böcker"
+
+msgid "Downloads"
+msgstr "Nedladdningar"
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "Notes"
+msgstr "Anteckningar"
+
+msgid "Sketches"
+msgstr "Skiss"
+
+msgid "Apps"
+msgstr "Appar"
+
+msgid "Fonts"
+msgstr "Teckensnitt"
+
+msgid "SD card (everything)"
+msgstr "SD-kort (allt)"
+
+msgid "Places"
+msgstr "Platser"
+
+msgid "Files"
+msgstr "Filer"
+
+msgid "No matching files here."
+msgstr "Inga matchande filer här."
+
+msgid "This folder is empty."
+msgstr "Den här mappen är tom."

@@ -9,7 +9,7 @@ msgid "Loading…"
 msgstr "Wird geladen…"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "Wi-Fi is off."
 msgstr "WLAN ist deaktiviert."
@@ -70,7 +70,7 @@ msgid "No chapters here."
 msgstr "Es gibt keine Kapitel hier."
 
 msgid "The next one (%s)"
-msgstr "Der nächste (%s"
+msgstr "Der nächste (%s)"
 
 msgid "The next %d"
 msgid_plural "The next %d"
@@ -78,7 +78,7 @@ msgstr[0] "Die nächste %d"
 msgstr[1] "Die nächsten %d"
 
 msgid "Everything not here yet (%d)"
-msgstr "Alles ist noch nicht da (%d"
+msgstr "Alles ist noch nicht da (%d)"
 
 msgid "Download %d chapters?"
 msgstr "%d Kapitel herunterladen?"
@@ -99,7 +99,7 @@ msgid "Download new chapters by itself"
 msgstr "Laden Sie neue Kapitel von selbst herunter"
 
 msgid "New chapters are downloaded when they come out."
-msgstr "Neue Kapitel werden heruntergeladen, sobald sie erscheinen und die Inhalte sind immer aktuell."
+msgstr ""
 
 msgid "Off"
 msgstr "Aus"
@@ -230,10 +230,10 @@ msgid "Hold one to switch it off"
 msgstr "Halten Sie eine Taste gedrückt, um sie auszuschalten"
 
 msgid "Stopped: %s"
-msgstr "Gestoppt: %s"
+msgstr "Stopped: %s"
 
 msgid "making the comic"
-msgstr "1987: Der Comic wird gedreht"
+msgstr "Herstellung des Comics"
 
 msgid "page %d of %d"
 msgstr "Seite %d von %d"
@@ -262,7 +262,7 @@ msgid "Nothing is being downloaded."
 msgstr "Es wird nichts heruntergeladen."
 
 msgid "Go on"
-msgstr "Mach weiter,"
+msgstr "Mach weiter"
 
 msgid "Pause"
 msgstr "Pause"
@@ -286,7 +286,7 @@ msgid "Fixed layout, for other readers and apps too"
 msgstr "Festes Layout, auch für andere Reader und Apps"
 
 msgid "Nothing"
-msgstr "Nichts,"
+msgstr "Nichts"
 
 msgid "Margins"
 msgstr "Ränder"
@@ -313,7 +313,7 @@ msgid "The whole picture first, then its halves"
 msgstr "Zuerst das ganze Bild, dann die Hälften"
 
 msgid "Leave as they are"
-msgstr "Lassen Sie sie so, wie sie sind"
+msgstr ""
 
 msgid "Enlarge to the screen"
 msgstr "Vergrößern Sie auf den Bildschirm"
@@ -340,7 +340,7 @@ msgid "Close wide gaps between rows"
 msgstr "Schließen Sie breite Lücken zwischen den Reihen"
 
 msgid "Close them both ways"
-msgstr "Schließen Sie sie auf beide Seiten"
+msgstr ""
 
 msgid "As the source says"
 msgstr "Wie die Quelle sagt"
@@ -400,7 +400,7 @@ msgid "Cut long strips into screens"
 msgstr "Lange Streifen zu Sieben schneiden"
 
 msgid "For webtoons; cut where the picture is calm"
-msgstr "Für Webtoons: Schneiden Sie dort, wo das Bild ruhig ist"
+msgstr "Für Webtoons; schneiden Sie dort, wo das Bild ruhig ist"
 
 msgid "Gamma"
 msgstr "Gamma"
@@ -472,10 +472,10 @@ msgid "Every 12 hours"
 msgstr "Alle 12 Stunden"
 
 msgid "Once a day"
-msgstr "Einmal täglich, 1-2 Tropfen"
+msgstr "Einmal am Tag"
 
 msgid "Once a week"
-msgstr ""
+msgstr "Einmal wöchentlich"
 
 msgid "Cropping, double pages, size, gray tones, file format"
 msgstr "Zuschneiden, Doppelseiten, Größe, Graustufen, Dateiformat"
@@ -505,10 +505,10 @@ msgid "Look for new chapters"
 msgstr "Suchen Sie nach neuen Kapiteln"
 
 msgid "Delete chapters you have finished"
-msgstr "Löschen Sie Kapitel, die Sie bereits beendet haben"
+msgstr "Löschen Sie Kapitel"
 
 msgid "Only files this app made"
-msgstr "Nur Dateien, die von dieser App erstellt wurden"
+msgstr "Nur Dateien"
 
 msgid "Smaller pictures from MangaDex"
 msgstr "Kleinere Bilder von MangaDex"
@@ -549,7 +549,7 @@ msgid "Browse"
 msgstr "Durchsuchen"
 
 msgid "Downloads (%d)"
-msgstr "Downloads (%d"
+msgstr "Downloads (%d)"
 
 msgid "Looked for new chapters %s"
 msgstr "Es wurde nach neuen Kapiteln gesucht %s"

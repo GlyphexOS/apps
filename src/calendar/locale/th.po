@@ -1,0 +1,326 @@
+# calendar: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(ไม่มีชื่อ)"
+
+msgid "All day"
+msgstr "ทั้งวัน"
+
+msgid "the server answered %d"
+msgstr "เซิร์ฟเวอร์ตอบกลับ %d"
+
+msgid "not a calendar"
+msgstr "ไม่ใช่ปฏิทินนะครับ มันเป็นแค่ปฏิทิน"
+
+msgid "Does not repeat"
+msgstr "ไม่มีการซ้ำซ้อน ไม่ได้เกิดขึ้นอีก"
+
+msgid "Every day"
+msgstr "ทุกวัน"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "ทุกวันทำการ (จันทร์ถึงศุกร์) ทุกวันทำการ ตั้งแต่จันทร์ถึงศุกร์"
+
+msgid "Every week"
+msgstr "ทุกสัปดาห์ ทุกอาทิตย์"
+
+msgid "Every two weeks"
+msgstr "ทุกสองสัปดาห์ ทุกๆสองสัปดาห์"
+
+msgid "Every month, on this date"
+msgstr "ทุกเดือน วันนี้เลยนะครับ วันนี้แหละ"
+
+msgid "Every month, on this weekday"
+msgstr "ทุกเดือน วันอาทิตย์นี้ ทุกวัน"
+
+msgid "Every year"
+msgstr "ทุกปี ทุกปีเลย"
+
+msgid "until %s"
+msgstr "จนถึง %s"
+
+msgid "Repeats"
+msgstr "อีกครั้งครับ ขอย้ำ"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "When it starts"
+msgstr "เมื่อมันเริ่มต้นขึ้น ตอนนี้"
+
+msgid "5 minutes before"
+msgstr "5 นาทีก่อน ก่อน 5นาที ก่อน 5นาทีก่อน"
+
+msgid "10 minutes before"
+msgstr ""
+
+msgid "30 minutes before"
+msgstr "30 นาทีก่อน"
+
+msgid "1 hour before"
+msgstr "1 ชั่วโมงก่อนเวลานัดหมาย ขอบคุณครับ"
+
+msgid "2 hours before"
+msgstr ""
+
+msgid "1 day before"
+msgstr "1 วันก่อน"
+
+msgid "2 days before"
+msgstr "2 วันก่อนหน้านี้"
+
+msgid "%d minutes before"
+msgstr "%d นาทีก่อน"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Hour"
+msgstr "หนึ่งชั่วโมง"
+
+msgid "Minutes"
+msgstr "อีกไม่กี่นาที"
+
+msgid "What is it?"
+msgstr "อะไรนะ เกิดอะไรขึ้น?"
+
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgid "Starts"
+msgstr "เริ่มต้น"
+
+msgid "At"
+msgstr "ศ"
+
+msgid "Ends"
+msgstr "หมดแล้ว"
+
+msgid "Until and including"
+msgstr ""
+
+msgid "Repeat"
+msgstr "อีกครั้งครับ ขอย้ำ"
+
+msgid "Repeat until"
+msgstr "ทำซ้ำไปจนกว่า จะเสร็จสิ้น"
+
+msgid "for ever"
+msgstr "ตลอดไป"
+
+msgid "For ever"
+msgstr "ตลอดไป ตลอดกาล"
+
+msgid "Choose a day…"
+msgstr "เลือกวันหนึ่ง…"
+
+msgid "Reminder"
+msgstr "เตือนสติ เตือนให้นึก"
+
+msgid "Place"
+msgstr "สถานที่"
+
+msgid "Note"
+msgstr "บันทึก"
+
+msgid "New event"
+msgstr "เหตุการณ์ใหม่ งานใหม่"
+
+msgid "Change the event"
+msgstr "เปลี่ยนเหตุการณ์ เปลี่ยนวัน เวลา"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Reminder: %s"
+msgstr "ข้อความเตือน: %s"
+
+msgid "From the calendar “%s”"
+msgstr "จากปฏิทิน “%s”"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Only this day"
+msgstr "เฉพาะวันนี้เท่านั้น วันนี้เป็นวันเดียว"
+
+msgid "This and all later ones"
+msgstr "อันนี้และอีกหลายๆ อย่างที่ตามมา ทุกอย่าง"
+
+msgid "The whole series"
+msgstr "เรื่องราวทั้งหมด ทุกเรื่องเลย"
+
+msgid "Delete “%s”?"
+msgstr "ลบ “%s”?"
+
+msgid "Change"
+msgstr "เปลี่ยน"
+
+msgid "Copy to mine"
+msgstr "รับทราบ ผมเองครับ"
+
+msgid "Copied to your own events"
+msgstr "คัดลอกไปยังเหตุการณ์ของคุณเอง คลิกที่นี่เพื่อดูรายละเอียด"
+
+msgid "Event"
+msgstr "งาน"
+
+msgid "read %s"
+msgstr "อ่าน %s"
+
+msgid "finished %s"
+msgstr "เสร็จสิ้น %s"
+
+msgid "Nothing planned"
+msgstr "ไม่มีแผน"
+
+msgid "and %d more"
+msgstr "และ %d อีกมากมาย"
+
+msgid "What comes next"
+msgstr "อะไรจะเกิดขึ้นต่อไป"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "ไม่มีอะไรวางแผนไว้ในปีหน้า ไม่มีอะไรแผนไว้ในปีหน้า คลิก + เพื่อเพิ่มอะไรบางอย่าง กด + เพื่อเพิ่มสิ่งอื่นๆ"
+
+msgid "today"
+msgstr "วันนี้"
+
+msgid "tomorrow"
+msgstr "พรุ่งนี้"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "ภายใน%sวัน"
+
+msgid "Address of the calendar"
+msgstr "ที่อยู่ของปฏิทิน"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "Loading the calendar…"
+msgstr "กำลังโหลดปฏิทิน…"
+
+msgid "Not added"
+msgstr "ยังไม่ได้เพิ่ม"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"ใช้ที่อยู่ที่จบด้วย .ics: ใน Google Calendar มันคือ “ที่อยู่ลับในรูปแบบ iCal” ของการตั้งค่าปฏิทิน; ใน Nextcloud “คัดลอกลิงก์รับจดหมาย”."
+
+msgid "%s added"
+msgstr "%s ถูกเพิ่มเข้าไป"
+
+msgid "Jewish holidays"
+msgstr "วันหยุดยาวของชาวยิว"
+
+msgid "Muslim holidays"
+msgstr "วันหยุดของมุสลิม ช่วงวันหยุดนักขัตฤกษ์"
+
+msgid "Christian holidays"
+msgstr "วันหยุดคริสต์ศาสนา"
+
+msgid "Hindu holidays"
+msgstr "วันหยุดฮินดู ช่วงวันหยุด"
+
+msgid "Holidays"
+msgstr "ช่วงวันหยุด"
+
+msgid "Not loaded: %s"
+msgstr "ยังไม่ได้โหลด: %s"
+
+msgid "Loaded %s"
+msgstr "กำลังโหลด %s"
+
+msgid "Rename…"
+msgstr "เปลี่ยนชื่อ…"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Remove"
+msgstr "นำออก"
+
+msgid "Add a calendar by its address…"
+msgstr "เพิ่มปฏิทินโดยใช้ที่อยู่ของมัน…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "กูเกิล, เน็กซ์คลาวด์, ไอคิวแคลอว์, ที่อยู่อีเมล .ics ใดๆก็ได้ แสดงเฉพาะที่นี่ ไม่เปลี่ยนแปลง"
+
+msgid "Add holidays…"
+msgstr "เพิ่มวันหยุด…"
+
+msgid "Of a country or a religion"
+msgstr "ของประเทศ หรือศาสนา ความเชื่อหรือศาสนาใดๆ"
+
+msgid "Load the calendars again"
+msgstr "โหลดปฏิทินใหม่ โปรดดูที่ปฏิทิน"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "มันจะทำด้วยตัวมันเองเมื่อคุณเปิดแอป และวันหนึ่งก็ผ่านไปแล้ว"
+
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "Show how much I read"
+msgstr "แสดงให้เห็นว่าฉันอ่านมากแค่ไหน"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "ร้านเล็กๆในเดือนนึง และหนังสือก็จบลงในวันเดียว"
+
+msgid "Import an .ics file…"
+msgstr "นำเข้าแฟ้ม"
+
+msgid "Choose a calendar file"
+msgstr "เลือกแฟ้มปฏิทิน"
+
+msgid "Export my events"
+msgstr "ส่งออกเหตุการณ์ของฉัน นำเข้าจากต่างประเทศ"
+
+msgid "As Documents/Calendar.ics"
+msgstr "ตาม Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "บันทึกไว้ในรูปแบบ Documents/Calendar"
+
+msgid "Calendars"
+msgstr "ปฏิทิน พจนานุกรม หนังสือ"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "แตะเพื่อแสดงหรือซ่อน, กดและยืนเพื่อเปลี่ยนชื่อหรือลบ"
+
+msgid "Week"
+msgstr "สัปดาห์"
+
+msgid "List"
+msgstr "รายการ"
+
+msgid "Month"
+msgstr "เดือน"
+
+msgid "Calendar"
+msgstr "ปฏิทิน"
+
+msgid "Today"
+msgstr "วันนี้"
+
+msgid "No events in that file."
+msgstr "ไม่มีเหตุการณ์ในแฟ้มนั้น."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "เพิ่ม%dเหตุการณ์หรือไม่?"

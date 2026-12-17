@@ -12,7 +12,7 @@ msgid "could not delete %s"
 msgstr "%s konnte nicht gelöscht werden"
 
 msgid "missing: %s"
-msgstr ""
+msgstr "fehlt: %s"
 
 msgid "folders nested too deeply"
 msgstr "Ordner sind zu tief verschachtelt"
@@ -51,7 +51,7 @@ msgid "Delete %s item%s?"
 msgstr "%s item%s löschen?"
 
 msgid "They are deleted from the SD card. This cannot be undone."
-msgstr ""
+msgstr "Sie werden von der SD-Karte gelöscht. Dies kann nicht rückgängig gemacht werden."
 
 msgid "Delete"
 msgstr "Löschen"
@@ -72,13 +72,13 @@ msgid "Copying %s: %d%%"
 msgstr "%s wird kopiert: %d%%"
 
 msgid "Stopped: %s"
-msgstr "Gestoppt: %s"
+msgstr "Stopped: %s"
 
 msgid "%s%s item%s"
 msgstr ""
 
 msgid "Moved "
-msgstr ""
+msgstr "Wir sind umgezogen "
 
 msgid "Copied "
 msgstr "Kopiert "
@@ -114,10 +114,10 @@ msgid "Sort by"
 msgstr "Sortieren nach"
 
 msgid "Date (newest first)"
-msgstr "Datum (neueste zuerst"
+msgstr "Datum (neueste zuerst)"
 
 msgid "Size (largest first)"
-msgstr "Größe (größte zuerst"
+msgstr "Größe (größte zuerst)"
 
 msgid "Type"
 msgstr "Typ"
@@ -153,7 +153,7 @@ msgid "Always opens .%s files"
 msgstr ""
 
 msgid "Reading manager"
-msgstr "Lese-Manager"
+msgstr "Lese-App"
 
 msgid "App"
 msgstr "App"
@@ -177,16 +177,16 @@ msgid "Hold an app to always open .%s files with it"
 msgstr ""
 
 msgid "Cannot open “%s”"
-msgstr "„%s“ kann nicht geöffnet werden"
+msgstr "„%s“ kann nicht geöffnet werden”"
 
 msgid "Open with…"
 msgstr "Öffnen mit…"
 
 msgid "Where: %s"
-msgstr ""
+msgstr "Wo: %s"
 
 msgid "Size: %s%s"
-msgstr "Größe: 100 x 100 cm: %s%s"
+msgstr "Größe: %s%s"
 
 msgid " in %d file%s"
 msgstr " in %d Datei%s"
@@ -198,7 +198,7 @@ msgid "Type: .%s%s"
 msgstr ""
 
 msgid "  (always opens with %s)"
-msgstr "  (wird immer mit %s geöffnet"
+msgstr "  (wird immer mit %s geöffnet)"
 
 msgid "Opens with: %s"
 msgstr "Öffnet mit: %s"
@@ -207,7 +207,7 @@ msgid "Rename"
 msgstr "Umbenennen"
 
 msgid "Could not rename: %s"
-msgstr "Konnte nicht umbenannt werden: Dateiname ist falsch: %s"
+msgstr "Konnte nicht umbenannt werden: %s"
 
 msgid "Open"
 msgstr "Öffnen"
@@ -228,10 +228,10 @@ msgid "Delete “%s”?"
 msgstr "„%s“ löschen?"
 
 msgid "The folder and everything in it are deleted from the SD card."
-msgstr "Der Ordner und alle darin enthaltenen Dateien werden von der SD-Karte gelöscht, sodass keine Daten mehr auf der Karte gespeichert sind."
+msgstr "Der Ordner und alle darin enthaltenen Dateien werden von der SD-Karte gelöscht."
 
 msgid "The file is deleted from the SD card. This cannot be undone."
-msgstr ""
+msgstr "Die Datei wird von der SD-Karte gelöscht und auf der SD-Karte gespeichert Dies kann nicht rückgängig gemacht werden."
 
 msgid "Details"
 msgstr "Details"
@@ -258,7 +258,7 @@ msgid "Fonts"
 msgstr "Schriftarten"
 
 msgid "SD card (everything)"
-msgstr "SD-Karte (alles"
+msgstr "SD-Karte (alles)"
 
 msgid "Places"
 msgstr "Orte"

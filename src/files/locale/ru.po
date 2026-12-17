@@ -1,0 +1,273 @@
+# files: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "Выберите файл"
+
+msgid "could not delete %s"
+msgstr "не удалось удалить %s"
+
+msgid "missing: %s"
+msgstr "отсутствует: %s"
+
+msgid "folders nested too deeply"
+msgstr "папки вложены слишком глубоко"
+
+msgid "cannot copy a folder into itself"
+msgstr "не может скопировать папку в себя"
+
+msgid "Cannot open %s: %s"
+msgstr "Не удается открыть %s: %s"
+
+msgid "Home"
+msgstr "Домой"
+
+msgid "SD card"
+msgstr "SD-карта"
+
+msgid "Attach %s"
+msgstr "Приложить %s"
+
+msgid "Attach"
+msgstr "Приложение"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "%s selected"
+msgstr "%s выбран"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s скопировано: откройте папку и нажмите Вставить"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s для перемещения: откройте папку и нажмите Вставить"
+
+msgid "Delete %s item%s?"
+msgstr "Удалить %s элемент%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "Они удаляются с SD-карты. Это нельзя отменить."
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Deleted"
+msgstr "Удалено"
+
+msgid "%s could not be deleted"
+msgstr "%s не удаляется"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Paste %s"
+msgstr "Вставить %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Копирование %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Остановлено: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Перенесено "
+
+msgid "Copied "
+msgstr "Скопировано "
+
+msgid "New folder"
+msgstr "Новая папка"
+
+msgid "Folder name"
+msgstr "Имя папки"
+
+msgid "Create"
+msgstr "Создать"
+
+msgid "“%s” already exists"
+msgstr "«%s» уже существует"
+
+msgid "Could not create the folder"
+msgstr "Не удалось создать папку"
+
+msgid "Sort by…"
+msgstr "Сортировать по…"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Newest first"
+msgstr "Сначала самые новые"
+
+msgid "Largest first"
+msgstr "Самый большой в первую очередь"
+
+msgid "Sort by"
+msgstr "Сортировать по"
+
+msgid "Date (newest first)"
+msgstr "Дата (по последней)"
+
+msgid "Size (largest first)"
+msgstr "Размер (от самого большого)"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Hide hidden files"
+msgstr "Скрыть скрытые файлы"
+
+msgid "Show hidden files"
+msgstr "Показать скрытые файлы"
+
+msgid "Storage"
+msgstr "Хранилище"
+
+msgid "%s free of %s"
+msgstr "%s свободен от %s"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Clear the clipboard"
+msgstr "Очистить буфер обмена"
+
+msgid "Not found: %s"
+msgstr "Не найдено: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Ни одно из установленных приложений не открывает этот тип файла"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Приложение для чтения"
+
+msgid "App"
+msgstr "Приложение"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Открыть “%s” с помощью"
+
+msgid "Forget choice"
+msgstr "Забудьте о выборе"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Никакое приложение не открывает этот тип файла."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Не удается открыть “%s”"
+
+msgid "Open with…"
+msgstr "Открыть в…"
+
+msgid "Where: %s"
+msgstr "Где: %s"
+
+msgid "Size: %s%s"
+msgstr "Размер: %s%s"
+
+msgid " in %d file%s"
+msgstr " в %d файле%s"
+
+msgid "Changed: %s"
+msgstr "Изменено: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (всегда открывается с %s)"
+
+msgid "Opens with: %s"
+msgstr "Открывается с: %s"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Could not rename: %s"
+msgstr "Не удалось переименовать: %s"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Копирование: откройте папку и нажмите Вставить"
+
+msgid "Move"
+msgstr "Переместить"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Откройте новую папку и нажмите Вставить"
+
+msgid "Delete “%s”?"
+msgstr "Удалить «%s»?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Папка и все, что в ней находится, удаляется с SD-карты."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Файл удаляется с SD-карты. Это нельзя отменить."
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Books"
+msgstr "Книги"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Pictures"
+msgstr "Изображения"
+
+msgid "Notes"
+msgstr "Заметки"
+
+msgid "Sketches"
+msgstr "Наброски"
+
+msgid "Apps"
+msgstr "Приложения"
+
+msgid "Fonts"
+msgstr "Шрифты"
+
+msgid "SD card (everything)"
+msgstr "SD-карта (все)"
+
+msgid "Places"
+msgstr "Места"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "No matching files here."
+msgstr "Здесь нет соответствующих файлов."
+
+msgid "This folder is empty."
+msgstr "Эта папка пуста."

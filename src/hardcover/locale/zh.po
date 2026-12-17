@@ -1,0 +1,611 @@
+# hardcover: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "您的目标无法创建在 硬皮: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "您的主文件夹中没有“硬皮客户端id.txt ” 。"
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "键入您的 Hardcover 应用程序的 Client ID。"
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "这看起来不像客户端ID:复制在hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "没有连接"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Hardcover 不知道此客户端 ID。 在 hardcover.app/account/developer-apps 下的应用中检查它,然后点击“更改”重新键入。"
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "您的 Hardcover 应用不允许使用代码登录。 在 hardcover.app/account/developer-apps 上编辑它,并打开“设备授权授予 ” 。"
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "您的 Hardcover 应用缺少权限。 在 hardcover %s."
+
+msgid "no answer"
+msgstr "没有回答"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "首先键入您的 Hardcover 应用程序的 Client ID。"
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "您的主文件夹中没有“硬皮证券.txt ” 。"
+
+msgid "Type the token."
+msgstr "输入令牌。"
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "硬皮书没有接受这个令牌。 在 %s 创建一个新的。"
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover 回复了 %s"
+
+msgid "not signed in"
+msgstr "未登录"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "硬皮本月允许的 %d 请求已用完"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "此读者已退出:请再次登录"
+
+msgid "signed out by Hardcover"
+msgstr "签名出版者"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "令牌未被接受(过期或撤销 )"
+
+msgid "no user"
+msgstr "没有用户"
+
+msgid "Want to read"
+msgstr "想读书"
+
+msgid "Currently reading"
+msgstr "当前正在阅读"
+
+msgid "Read"
+msgstr "阅读"
+
+msgid "Paused"
+msgstr "暂停"
+
+msgid "Did not finish"
+msgstr "没有完成"
+
+msgid "Ignored"
+msgstr "被忽略"
+
+msgid "no results"
+msgstr "没有结果"
+
+msgid "just now"
+msgstr "刚刚"
+
+msgid "%s min ago"
+msgstr "%s 分钟前"
+
+msgid "%s h ago"
+msgstr "%s 小时前"
+
+msgid "%s d ago"
+msgstr ""
+
+msgid "Library"
+msgstr "书库"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Lists"
+msgstr "列表"
+
+msgid "Goals"
+msgstr "目标"
+
+msgid "Sync"
+msgstr "音频同步"
+
+msgid "Sign in to Hardcover"
+msgstr "登录到硬皮书"
+
+msgid "On your phone or computer, open"
+msgstr "在手机或电脑上打开"
+
+msgid "and enter this code:"
+msgstr "然后输入以下代码:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "等待您批准您的 Hardcover 应用程序…"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Personal token"
+msgstr "个人代币"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "在手机或电脑上,登录到Hardcover并打开 %s 以创建令牌。 给它这些权限: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "在这里键入令牌,或将其保存为“Hardcover token.txt”在此阅读器的主文件夹(通过USB或FTP)并从该文件中读取。 令牌一旦起作用,文件就会被删除。"
+
+msgid "Type the token"
+msgstr "输入令牌"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "阅读“硬皮证券"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Hardcover"
+msgstr "硬皮书"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "跟踪你读过的书,评分和评论书籍,保持阅读目标。 在这本Kobo上阅读时,您的进度会自动转到硬皮书。"
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "连接您自己的硬皮应用程序(一次 )"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "在手机或电脑上,登录到Hardcover并打开 %s。"
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "选择“移动、桌面或CLI ” , 任意名称(例如,移动、桌面或CLI) 请在“我的Kobo ” ) ,保持“设备授权授予”打开并勾选: %s. 保存."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "在此键入应用的客户端 ID。 只有你自己:你做的事情都在自己的限制范围之内。"
+
+msgid "Type the Client ID"
+msgstr "输入客户端ID"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "阅读“硬皮客户端id"
+
+msgid "Sign in with a code"
+msgstr "使用代码登录"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "您在手机或电脑上进行批准:不需要在Kobo上输入密码。"
+
+msgid "Your Hardcover app: %s"
+msgstr "您的硬皮应用程序: %s"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Use a personal token instead"
+msgstr "使用个人令牌"
+
+msgid "Signed in as %s"
+msgstr "已以 %s 登录"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "您已登录,但无法读取您的个人资料: %s"
+
+msgid "The code expired. Try again."
+msgstr "代码已过期。 再试一次."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "硬皮书的登录被拒绝。"
+
+msgid "Sign-in failed: %s"
+msgstr "登录失败: %s"
+
+msgid "Signed in"
+msgstr "登录"
+
+msgid "Connect to Wi-Fi first"
+msgstr "首先连接到Wi-Fi"
+
+msgid "Checking the token…"
+msgstr "检查令牌…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "客户ID已保存:现在使用代码登录"
+
+msgid "Asking Hardcover for a code…"
+msgstr "请求硬皮版的代码…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "您的应用程序的 Client ID"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "来自 hardcover"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Your Hardcover token"
+msgstr "你的硬皮代币"
+
+msgid "Paste or type the whole token"
+msgstr "粘贴或键入整个令牌"
+
+msgid "Sign in"
+msgstr "登录"
+
+msgid "Reading"
+msgstr "阅读"
+
+msgid "Reading all your shelves…"
+msgstr "阅读你的所有书架…"
+
+msgid "Looking for changes…"
+msgstr "寻找变化…"
+
+msgid "Could not load: %s"
+msgstr "无法加载模块: %s"
+
+msgid "Loading your books…"
+msgstr "加载您的书籍…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "连接到Wi-Fi网络即可查看您的图书。"
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "这个货架上还没有任何东西。 搜索中找到图书,或在Kobo上开始阅读。"
+
+msgid "%s pages%s"
+msgstr "%s页面%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "页面%d,共%d页"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Title, author, series or ISBN"
+msgstr "标题、作者、系列或ISBN"
+
+msgid "Search failed: %s"
+msgstr "搜索失败: %s"
+
+msgid "Searching Hardcover…"
+msgstr "搜索硬皮书…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "查找任何硬皮书籍,然后设置其状态、评分或添加到列表中。"
+
+msgid "No books found."
+msgstr "没有找到任何书籍。"
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s本书"
+
+msgid "%s pages"
+msgstr "%s 页"
+
+msgid "%s readers"
+msgstr "%s 读者"
+
+msgid "Search Hardcover"
+msgstr "搜索"
+
+msgid "Everyone"
+msgstr "大家"
+
+msgid "Followers"
+msgstr "关注者"
+
+msgid "Only me"
+msgstr "只有我"
+
+msgid "Book"
+msgstr "书"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "硬皮书: ★ %.2f (%s评分 )"
+
+msgid "YOUR SHELF"
+msgstr "你的书架"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "YOUR RATING"
+msgstr "你的评分"
+
+msgid "PROGRESS"
+msgstr "进展情况"
+
+msgid "page %d of %d"
+msgstr ""
+
+msgid "page %s"
+msgstr "%s 页"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Journal"
+msgstr "日记"
+
+msgid "Add to list"
+msgstr "添加到列表"
+
+msgid "Review"
+msgstr "回顾"
+
+msgid "On this Kobo: %s · synced"
+msgstr "关于这本Kobo: %s · 同步"
+
+msgid "Put it on a shelf first"
+msgstr "先把它放在一个架子上，然后再放到另一个架子上"
+
+msgid "Not changed: %s"
+msgstr "未变: %s"
+
+msgid "Remove from your shelves?"
+msgstr "从货架上拿走？"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "您对此书的评分、评论和阅读量将被删除。"
+
+msgid "Page you are on"
+msgstr "您正在浏览的页面不存在"
+
+msgid "Page"
+msgstr "页"
+
+msgid "A page number, please"
+msgstr "请提供页码，请"
+
+msgid "+ Add a note"
+msgstr "+ 添加笔记"
+
+msgid "Note about %s"
+msgstr "关于 %s 的说明"
+
+msgid "this book"
+msgstr "这本书"
+
+msgid "Your thoughts…"
+msgstr "你的想法…"
+
+msgid "Who can see it?"
+msgstr "谁能看见它？"
+
+msgid "Note saved"
+msgstr "备注已保存"
+
+msgid "+ Add a quote"
+msgstr "+ 添加引用"
+
+msgid "Quote from %s"
+msgstr "引自 %s"
+
+msgid "The line you want to remember"
+msgstr "您想要记住的那一行"
+
+msgid "Quote saved"
+msgstr "报价已保存"
+
+msgid "Could not load the journal"
+msgstr "无法加载日志"
+
+msgid "Reading journal"
+msgstr "阅读日记"
+
+msgid "%s books"
+msgstr "%s 书籍"
+
+msgid "Added to %s"
+msgstr "已添加到 %s"
+
+msgid "Add to a list"
+msgstr "添加到列表中"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "您还没有列表:在 hardcover.app."
+
+msgid "Your review"
+msgstr "你的评论"
+
+msgid "What did you think?"
+msgstr "你觉得呢？"
+
+msgid "Publish"
+msgstr "发布"
+
+msgid "Spoilers?"
+msgstr "预告片？"
+
+msgid "Does your review reveal the plot?"
+msgstr "你的评论是否揭示了剧情？"
+
+msgid "No"
+msgstr "否"
+
+msgid "Review saved"
+msgstr "评论已保存"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "Your lists"
+msgstr "你的清单"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "尚无列表。 您在 hardcover.app 上创建的列表将显示在这里。"
+
+msgid "This list is empty."
+msgstr "您的购物车内没有商品。"
+
+msgid "Refreshing…"
+msgstr "清新…"
+
+msgid "You"
+msgstr "你"
+
+msgid " · %s books"
+msgstr " · %s 书籍"
+
+msgid "READING GOALS"
+msgstr "阅读目标"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "还没有阅读目标。 在hardcover.app上设置一个(例如:今年24本书)并在这里跟踪它。"
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%2$d 个中的第 %1$d 个 %3$s · %4$s 到 %5$s"
+
+msgid "while you read, every 15 minutes"
+msgstr "当你阅读时,每15分钟"
+
+msgid "while you read, every half hour"
+msgstr "当你读书的时候,每半小时一次"
+
+msgid "while you read, every hour"
+msgstr "当你读书的时候,每小时"
+
+msgid "while you read, every 3 hours"
+msgstr "当你阅读时,每3小时"
+
+msgid "Sync from this Kobo"
+msgstr "从此Kobo同步"
+
+msgid "Syncing now…"
+msgstr "现在同步中…"
+
+msgid "Last sync %s"
+msgstr "上次同步 %s"
+
+msgid "Not synced yet"
+msgstr "尚未同步"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s本书链接"
+
+msgid "Sync now"
+msgstr "立即同步"
+
+msgid "Sync in the background"
+msgstr "在后台同步"
+
+msgid "Link books by themselves"
+msgstr "他们自己链接书籍"
+
+msgid "when the title and an author clearly match"
+msgstr "当标题和作者明确匹配时"
+
+msgid "Mark books as read"
+msgstr "将书籍标记为已读"
+
+msgid "when you finish them on this Kobo"
+msgstr "当你在这本Kobo上读完它们时"
+
+msgid "Share reading goals"
+msgstr "分享阅读目标"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "年度目标在这里和硬皮版保持相同"
+
+msgid "Share highlights as quotes"
+msgstr "将重点作为引文分享"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "新的高亮显示会转到您的阅读日记 ( %s )"
+
+msgid "%d of %d requests used this month"
+msgstr "本月使用了%2$d个请求中的%1$d个"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "需要匹配 ( %s )"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "点击以选择硬皮书"
+
+msgid "WHAT WAS SENT"
+msgstr "发送了什么"
+
+msgid "Nothing yet."
+msgstr "还没有."
+
+msgid "Sign out%s"
+msgstr "注销%s"
+
+msgid " · %s pages"
+msgstr " · %s 页"
+
+msgid "Linked"
+msgstr "链接"
+
+msgid "Search Hardcover…"
+msgstr "搜索 硬皮书…"
+
+msgid "Search for %s"
+msgstr "搜索 %s"
+
+msgid "It is not on Hardcover"
+msgstr "书没有硬皮封面"
+
+msgid "Never sync this book"
+msgstr "永远不要同步这本书"
+
+msgid "Which book is “%s”?"
+msgstr "“%s”是哪本书？"
+
+msgid "Synced"
+msgstr "同步"
+
+msgid "Requests"
+msgstr "请求"
+
+msgid "Free member: 5,000 a month"
+msgstr "免费会员:每月5,000"
+
+msgid "Supporter: 50,000 a month"
+msgstr "支持者:每月50,000"
+
+msgid "Who can see the quotes?"
+msgstr "谁可以看到报价？"
+
+msgid "Sign out of Hardcover?"
+msgstr "退出硬皮书？"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "此读卡器停止同步。 您的数据会保留在硬皮书上。"
+
+msgid "Sign out"
+msgstr "退出登录"
+
+msgid "not sent: %s"
+msgstr "未发送: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "硬皮书拒绝了一个变化: %s"
+
+msgid "already syncing"
+msgstr "已经同步"
+
+msgid "waiting for Wi-Fi"
+msgstr "等待Wi-Fi"
+
+msgid "saving requests for later this month"
+msgstr "保存请求,以待本月晚些时候"
+
+msgid "could not read your shelves: %s"
+msgstr "无法阅读你的书架: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "链接 “ %s” 至 Hardcover"
+
+msgid "search for “%s” failed: %s"
+msgstr "对“%s”的搜索失败: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“ %s ” : 请选择硬皮书"

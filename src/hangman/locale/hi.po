@@ -1,0 +1,84 @@
+# hangman: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "आसान"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Hard"
+msgstr "कठिन"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Your friend's word"
+msgstr "तुम्हारे दोस्त का शब्द"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d जीते · %d हारे · स्ट्राइक रेट %d (सर्वश्रेष्ठ %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s गलत %s बाएं"
+
+msgid "Not in the word: %s"
+msgstr "शब्द में नहीं: %s"
+
+msgid "No wrong guesses yet"
+msgstr "अभी तक कोई गलत अनुमान नहीं है"
+
+msgid "You got it!"
+msgstr "आप इसे मिल गया!"
+
+msgid "The word was:"
+msgstr "वह शब्द था:"
+
+msgid "Next word"
+msgstr "अगला शब्द"
+
+msgid "Hint"
+msgstr "संकेत"
+
+msgid "Options"
+msgstr "विकल्प"
+
+msgid "No guess left to pay for a hint"
+msgstr "कोई अनुमान नहीं छोड़ा गया है एक संकेत के लिए भुगतान करने के लिए"
+
+msgid "All categories"
+msgstr "सभी श्रेणियाँ"
+
+msgid "%s words"
+msgstr "%s शब्द"
+
+msgid "Hangman"
+msgstr "हंकिंगमैन"
+
+msgid "Category"
+msgstr "श्रेणी"
+
+msgid "Two players"
+msgstr "दो खिलाड़ी"
+
+msgid "Type a word for a friend to guess"
+msgstr "एक शब्द टाइप करें ताकि एक दोस्त अंदाजा लगा सके"
+
+msgid "A word for your friend"
+msgstr "अपने दोस्त के लिए एक शब्द"
+
+msgid "Letters and spaces"
+msgstr "अक्षर और खाली जगहें"
+
+msgid "Play"
+msgstr "खेलें"
+
+msgid "At least two letters"
+msgstr "कम से कम दो अक्षर"
+
+msgid "Give up"
+msgstr "छोड़ दो"

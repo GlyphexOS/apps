@@ -1,0 +1,285 @@
+# catalogs: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "75 000 безкоштовних книг, переважно класики англійської літератури"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "Класичні твори, ретельно накладені і перевірені"
+
+msgid "Newest"
+msgstr "Найновіші"
+
+msgid "Most popular"
+msgstr "Найпопулярніші"
+
+msgid "Fiction"
+msgstr "Фантастика"
+
+msgid "Science Fiction"
+msgstr "Наукова фантастика"
+
+msgid "Fantasy"
+msgstr "Фантазія"
+
+msgid "Mystery"
+msgstr "Таємниця"
+
+msgid "Adventure"
+msgstr "Пригоди"
+
+msgid "Philosophy"
+msgstr "Філософія"
+
+msgid "Poetry"
+msgstr "Поезія"
+
+msgid "Drama"
+msgstr "Драма"
+
+msgid "Short stories"
+msgstr "Короткі оповідання"
+
+msgid "Children's"
+msgstr "Дитячі"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "Мільйони відсканованих книг, а також коміксів і журналів"
+
+msgid "Most downloaded"
+msgstr "Найчастіше завантажується"
+
+msgid "History"
+msgstr "Історія"
+
+msgid "Comics"
+msgstr "Комікси"
+
+msgid "Pulp magazines"
+msgstr "Журнали"
+
+msgid "Cookbooks"
+msgstr "Кулінарні книги"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "Тексти бібліотеки Вікімедіа, вашою мовою"
+
+msgid "Books under Creative Commons licences"
+msgstr "Книги під ліцензіями Creative Commons"
+
+msgid "Research papers, as PDF"
+msgstr "Дослідницькі статті, як PDF"
+
+msgid "Computer science"
+msgstr "Інформатика"
+
+msgid "Physics"
+msgstr "Фізика"
+
+msgid "Mathematics"
+msgstr "Математика"
+
+msgid "Biology"
+msgstr "Біологія"
+
+msgid "Economics"
+msgstr "Економіка"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "У calibre: З'єднати/спільно використовувати > Запустити сервер контенту"
+
+msgid "Your Calibre-Web address"
+msgstr "Ваш веб-адреса Calibre"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "Адрес OPDS з параметрів вашого облікового запису Kavita"
+
+msgid "Comics and manga server"
+msgstr "Сервер коміксів і манги"
+
+msgid "calibre OPDS PHP server"
+msgstr "сервер calibre OPDS PHP"
+
+msgid "Another OPDS catalogue"
+msgstr "Ще один каталог OPDS"
+
+msgid "By its address"
+msgstr "За адресою"
+
+msgid "In your library"
+msgstr "У вашій бібліотеці"
+
+msgid "“%s” is in your library"
+msgstr "«%s» знаходиться у вашій бібліотеці"
+
+msgid "Download failed"
+msgstr "Помилка звантаження"
+
+msgid "Not loaded: %s"
+msgstr "Не завантажено: %s"
+
+msgid "the server sent something else"
+msgstr "сервер надіслав щось інше"
+
+msgid "Loading “%s”"
+msgstr "Завантаження «%s»"
+
+msgid "Read"
+msgstr "Читати"
+
+msgid "Looking…"
+msgstr "Подивіться…"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "Nothing to download"
+msgstr "Нічого не потрібно завантажувати"
+
+msgid "Other formats"
+msgstr "Інші формати"
+
+msgid "Formats"
+msgstr "Формати"
+
+msgid "Search %s"
+msgstr "Пошук %s"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "Встановіть ім'я користувача і пароль: тримайте сервер на першому екрані."
+
+msgid "Nothing here"
+msgstr "Тут нічого немає"
+
+msgid "Filter"
+msgstr "Фільтр"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "Wi-Fi вимкнено. Ввімкніть його у верхній панелі."
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Search the free libraries"
+msgstr "Пошук у вільних бібліотеках"
+
+msgid "Searching…"
+msgstr "Пошук…"
+
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "User name"
+msgstr "Ім'я користувача"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Try it"
+msgstr "Спробуй"
+
+msgid "Connecting…"
+msgstr "З'єднання…"
+
+msgid "It works"
+msgstr "Це працює"
+
+msgid "No connection"
+msgstr "Зв'язку немає"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"Зчитувач і комп'ютер повинні бути підключені до однієї мережі Wi-Fi. Чи відкривається адреса в браузері?"
+
+msgid "Remove this server"
+msgstr "Вилучити цей сервер"
+
+msgid "New server"
+msgstr "Новий сервер"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "Which kind of server?"
+msgstr "Який сервер?"
+
+msgid "Folder for books"
+msgstr "Тека для книг"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "Комікси йдуть в Мангу, у папку їх серії"
+
+msgid "Folder inside Books"
+msgstr "Тека всередині Books"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "The libraries on the first screen"
+msgstr "Бібліотеки на першому екрані"
+
+msgid "Catalogs"
+msgstr "Каталоги"
+
+msgid "Loading"
+msgstr "Завантаження"
+
+msgid "Your servers"
+msgstr "Ваші сервери"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "Додати ваш калібр, Komga або Kavita"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "Або будь-який інший каталог з OPDS"
+
+msgid "Free libraries"
+msgstr "Вільні бібліотеки"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "сервер вимагає ім'я користувача і пароль (або відмовляється їх дати)"
+
+msgid "the server answered %d"
+msgstr "сервер відповів %d"
+
+msgid "not a catalogue"
+msgstr "це не каталог"
+
+msgid "Show"
+msgstr "Показати"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "це не каталог (OPDS)"
+
+msgid "this catalogue has no search"
+msgstr "у цьому каталогу немає пошуку"

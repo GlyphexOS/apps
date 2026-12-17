@@ -1,0 +1,590 @@
+# quran: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Mecca"
+msgstr ""
+
+msgid "Madina"
+msgstr ""
+
+msgid "Fajr"
+msgstr "火"
+
+msgid "Sunrise"
+msgstr "日出"
+
+msgid "Dhuhr"
+msgstr "祖赫尔"
+
+msgid "Asr"
+msgstr "阿斯尔"
+
+msgid "Maghrib"
+msgstr "马格里布"
+
+msgid "Isha"
+msgstr "艾莎"
+
+msgid "Prayer time"
+msgstr "祷告时间"
+
+msgid "Where are you?"
+msgstr "你在哪里？"
+
+msgid "Cities in your time zone; it stays on this reader"
+msgstr "您所在时区的城市;它会保留在此阅读器上"
+
+msgid "No city found. Search, or enter the coordinates."
+msgstr "没有找到城市。 搜索或输入坐标。"
+
+msgid "City"
+msgstr "城市"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Coordinates"
+msgstr "坐标"
+
+msgid "Latitude, longitude"
+msgstr "纬度、经度"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Two numbers, for example 51.5, -0.12"
+msgstr "两个数，例如51.5, -0.12"
+
+msgid "Reminder on (tap to turn off)"
+msgstr "提醒打开(点击关闭 )"
+
+msgid "Tap for a reminder"
+msgstr "点击以提醒"
+
+msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
+msgstr "当读者睡觉时，它也会响起。 每隔几天打开应用程序:时间随着季节而变化。"
+
+msgid "Place"
+msgstr "地点"
+
+msgid "Method"
+msgstr "方法"
+
+msgid "Fajr %s°"
+msgstr "火力%s°"
+
+msgid "Isha %d min after Maghrib"
+msgstr "东方时区午夜后的伊沙 %d 分钟"
+
+msgid "Isha %s°"
+msgstr "是 %s°"
+
+msgid "How Fajr and Isha are worked out"
+msgstr "早晨和晚上是如何算的"
+
+msgid "Hanafi (later)"
+msgstr "哈纳菲派(后来)"
+
+msgid "Shafi, Maliki, Hanbali"
+msgstr "沙菲派、马利基派、汉白律派"
+
+msgid "Adjust by minutes"
+msgstr "按分钟调整"
+
+msgid "To match your mosque"
+msgstr "与你的清真寺相匹配"
+
+msgid "%+d minutes"
+msgstr "%+d分钟"
+
+msgid "Today"
+msgstr "今天"
+
+msgid "Prayer times"
+msgstr "祷告时间"
+
+msgid "Qibla"
+msgstr "朝向"
+
+msgid "N"
+msgstr "N"
+
+msgid "E"
+msgstr "E"
+
+msgid "S"
+msgstr "S"
+
+msgid "W"
+msgstr "W"
+
+msgid "%d° from north"
+msgstr "从北方 %d°"
+
+msgid "%d km to Makkah"
+msgstr "距麦加 %d 公里"
+
+msgid "Face the sun, then turn %d° to the right."
+msgstr "面对太阳,然后向右转 %d°。"
+
+msgid "Face the sun, then turn %d° to the left."
+msgstr "面对太阳,然后向左转 %d°。"
+
+msgid "The sun is down: use a compass and turn from north to the arrow."
+msgstr "太阳下山了:用指南针从北向箭头转."
+
+msgid "Adjust"
+msgstr "调整"
+
+msgid "The month began"
+msgstr "一个月开始了"
+
+msgid "2 days later"
+msgstr "两天后"
+
+msgid "1 day later"
+msgstr "1天后"
+
+msgid "As calculated"
+msgstr "按照计算"
+
+msgid "1 day earlier"
+msgstr "1天前"
+
+msgid "2 days earlier"
+msgstr "2天前"
+
+msgid "%d times"
+msgstr "%d 次"
+
+msgid "Once"
+msgstr "一次"
+
+msgid "Morning adhkar"
+msgstr "早上好"
+
+msgid "Evening adhkar"
+msgstr "晚上adhkar"
+
+msgid "Duas of the Quran"
+msgstr "古兰经的祈祷"
+
+msgid "Tasbih"
+msgstr "赞美主"
+
+msgid "Phrase"
+msgstr "短语"
+
+msgid "Tap anywhere to count  ·  %d in all"
+msgstr "点击任意位置进行计数  ·  总数中的 %d"
+
+msgid "33 + 33 + 34: done"
+msgstr "33 + 33 + 34:完成"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d章"
+
+msgid "Hadith %d–%d"
+msgstr "圣训%d-%d"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "Not loaded: %s"
+msgstr "未装载: %s"
+
+msgid "The last chapter"
+msgstr "最后一章"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Hadith"
+msgstr "圣训"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Al-Kahf 10, 2:255, or words"
+msgstr "洞穴10,2:255,或词"
+
+msgid "Searching…"
+msgstr "正在搜索…"
+
+msgid "Nothing found. Load a translation to search in your language."
+msgstr "没有找到任何内容。 上传翻译以搜索您的语言。"
+
+msgid "Nothing found."
+msgstr "没有找到任何内容。"
+
+msgid "Bookmarks and notes"
+msgstr "书签和笔记"
+
+msgid "Hold a verse while reading to bookmark it or write a note."
+msgstr "读经时按住一节经文,以便将其加入书签或写笔记。"
+
+msgid "Finish the Quran in…"
+msgstr "完成古兰经在…"
+
+msgid "30 days"
+msgstr "30天"
+
+msgid "a juz a day"
+msgstr "一天一句话"
+
+msgid "7 days"
+msgstr "7天"
+
+msgid "a manzil a day"
+msgstr "一天一套房子"
+
+msgid "60 days"
+msgstr "60天"
+
+msgid "90 days"
+msgstr "90天"
+
+msgid "6 months"
+msgstr "6个月"
+
+msgid "a year"
+msgstr "一年"
+
+msgid "Day %d of %d"
+msgstr "第%d天/%d天"
+
+msgid "You have finished the Quran. May it be accepted."
+msgstr "你已完成《古兰经》的诵读. 愿接受."
+
+msgid "Read so far: %d%%"
+msgstr "阅读到目前为止: %d%%"
+
+msgid "Today's part is done."
+msgstr "今天的部分已经完成了."
+
+msgid "Today: from %s to %s"
+msgstr "今天: 从 %s 到 %s"
+
+msgid "Verses count when you turn past them, in order."
+msgstr "当你按顺序转过经文时,它们就算了。"
+
+msgid "Stop the plan"
+msgstr "停止计划"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Read"
+msgstr "阅读"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Layout, size, translations, tafsir"
+msgstr "布局、大小、翻译、解释"
+
+msgid "Place, method, reminders"
+msgstr "地点、方法、提醒"
+
+msgid "Delete loaded tafsirs and hadith"
+msgstr "删除加载的解释和圣训"
+
+msgid "They are loaded again when you open them"
+msgstr "当你打开它们时,它们会重新加载"
+
+msgid "Delete them?"
+msgstr "删除它们？"
+
+msgid "Translations, bookmarks and notes stay."
+msgstr "翻译、书签和笔记都会保留下来。"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Deleted"
+msgstr "已删除"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Quran"
+msgstr "古兰经"
+
+msgid ""
+"Arabic text: Tanzil Project (tanzil.net), Uthmani, unchanged. Translations, tafsirs and hadith: the open collections quran-api and hadith-api by fawazahmed0 and tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (CC BY). Font: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
+msgstr ""
+"阿拉伯文本：Tanzil项目 (tanzil.net)，Uthmani，未更改。 翻译、解释和圣训: fawazahmed0 的 quran-api 和 hadith-api 开放集合以及 spa5k。 Adhkar: 阿拉伯语(MIT)。 城市:地理名称 (CC BY )。 字体: Amiri Quran (SIL开放字体许可证 )。\n"
+"\n"
+"礼拜时间和回历日历是计算的；在它们不同的地方，请遵循你的清真寺。"
+
+msgid "CONTINUE READING"
+msgstr "继续阅读"
+
+msgid "START READING"
+msgstr "开始阅读"
+
+msgid "%s in %s"
+msgstr "%s 在%s中"
+
+msgid "Tap to choose your city and see the prayer times."
+msgstr "点击选择您的城市,查看祷告时间。"
+
+msgid "VERSE OF THE DAY"
+msgstr "当天的经文"
+
+msgid "Surahs"
+msgstr "章节"
+
+msgid "Plan"
+msgstr "平面图"
+
+msgid "Bookmarks"
+msgstr "书签"
+
+msgid "Duas"
+msgstr ""
+
+msgid "Adhkar"
+msgstr "阿兹卡尔"
+
+msgid "Hijri calendar"
+msgstr "回历"
+
+msgid "Revealed in %s  ·  %d verses"
+msgstr "在 %s 中揭示  ·  %d 节"
+
+msgid "prostration"
+msgstr "俯伏"
+
+msgid "Explained together with verse %d"
+msgstr "与第%d节一同解释"
+
+msgid "This tafsir says nothing about this verse."
+msgstr "这个解经没有说这节经文。"
+
+msgid "Other tafsir"
+msgstr "其他解释"
+
+msgid "Choose a tafsir"
+msgstr "选择一个译本"
+
+msgid "In every translation you have"
+msgstr "您所拥有的每一本译本"
+
+msgid "Tafsir"
+msgstr "解经"
+
+msgid "Remove bookmark"
+msgstr "删除书签"
+
+msgid "Bookmark"
+msgstr "书签"
+
+msgid "Edit note"
+msgstr "编辑注释"
+
+msgid "Add a note"
+msgstr "添加笔记"
+
+msgid "Every translation"
+msgstr "每一本翻译"
+
+msgid "academic, by a non-Muslim"
+msgstr "学术性的，由一个非穆斯林人写的"
+
+msgid "get"
+msgstr "获得"
+
+msgid "Loading %s…"
+msgstr "加载 %s…"
+
+msgid "%s is ready"
+msgstr "%s 已准备就绪"
+
+msgid "Remove %s"
+msgstr "删除 %s"
+
+msgid "Another language…"
+msgstr "另一种语言…"
+
+msgid "Get a translation…"
+msgstr "获取翻译…"
+
+msgid "290 translations in 97 languages"
+msgstr "97种语言的290个翻译"
+
+msgid "Translations"
+msgstr "翻译"
+
+msgid "Up to three under each verse; hold one to remove it"
+msgstr "每节经文下最多三个;按住一个可移除"
+
+msgid "Verse by verse with translation"
+msgstr "逐节翻译"
+
+msgid "Verse by verse, Arabic only"
+msgstr "逐节逐节，仅以阿拉伯文写成"
+
+msgid "Flowing, like the mushaf"
+msgstr "流动,就像是马沙夫"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Translations and transliteration"
+msgstr "翻译和音译"
+
+msgid "none"
+msgstr "无"
+
+msgid "Choose a translation?"
+msgstr "选择一个翻译？"
+
+msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
+msgstr "阿拉伯文本在读卡器上，阅读器上有阿拉伯文。 97种语言的翻译可以通过Wi-Fi加载并保留在这里。"
+
+msgid "Choose"
+msgstr "选择"
+
+msgid "This is the beginning"
+msgstr "这是开始"
+
+msgid "The end of the Quran"
+msgstr "古兰经的结局"
+
+msgid "Juz %d  ·  page %d"
+msgstr "已经 %d 次  ·  第 %d 页"
+
+msgid "Show all"
+msgstr "显示所有"
+
+msgid "Memorise"
+msgstr "记住"
+
+msgid "Recite, then tap a verse to check it."
+msgstr "背诵,然后点击一节经文来检查。"
+
+msgid "Marked"
+msgstr "标记"
+
+msgid "Mark"
+msgstr "马克"
+
+msgid "%d verse"
+msgid_plural "%d verses"
+msgstr[0] "%d节经文"
+
+msgid "Juz %d"
+msgstr "已经 %d 次"
+
+msgid "Page %d"
+msgstr "第 %d 页"
+
+msgid "Juz"
+msgstr "朱斯"
+
+msgid "Page"
+msgstr "页"
+
+msgid "Page of the mushaf (1–604)"
+msgstr "穆沙法的页面(1-604)"
+
+msgid "Go"
+msgstr "前往"
+
+msgid "There are 604 pages."
+msgstr "共有604页."
+
+msgid "No longer memorised"
+msgstr "不再记忆"
+
+msgid "I know it by heart"
+msgstr "我记得它"
+
+msgid "the download is damaged"
+msgstr "下载损坏"
+
+msgid "Muharram"
+msgstr "穆哈拉姆月"
+
+msgid "Safar"
+msgstr "赛法尔月"
+
+msgid "Rabi al-Awwal"
+msgstr "拉比·阿瓦尔月"
+
+msgid "Rabi al-Thani"
+msgstr "拉比·阿勒萨尼"
+
+msgid "Jumada al-Ula"
+msgstr "上帝的国度"
+
+msgid "Jumada al-Akhirah"
+msgstr "来世之日"
+
+msgid "Rajab"
+msgstr "拉贾卜月"
+
+msgid "Shaban"
+msgstr "沙班月"
+
+msgid "Ramadan"
+msgstr "斋月"
+
+msgid "Shawwal"
+msgstr "夏瓦尔月"
+
+msgid "Dhu al-Qadah"
+msgstr "始祖节"
+
+msgid "Dhu al-Hijjah"
+msgstr "回历十二月"
+
+msgid "Islamic New Year"
+msgstr "伊斯兰新年"
+
+msgid "Day of Ashura"
+msgstr "阿舒拉节"
+
+msgid "Mawlid an-Nabi"
+msgstr "穆罕默德诞辰节"
+
+msgid "Isra and Miraj"
+msgstr "伊斯拉和米拉杰"
+
+msgid "Mid-Shaban"
+msgstr "夏班月中旬"
+
+msgid "First day of Ramadan"
+msgstr "斋月的第一天"
+
+msgid "Laylat al-Qadr (27th night)"
+msgstr "权能之夜(第27夜)"
+
+msgid "Eid al-Fitr"
+msgstr "开斋节"
+
+msgid "The Hajj begins"
+msgstr "朝觐开始"
+
+msgid "Day of Arafah"
+msgstr "阿拉法特日"
+
+msgid "Eid al-Adha"
+msgstr "宰牲节"

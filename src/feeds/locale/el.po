@@ -1,0 +1,290 @@
+# feeds: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "Παγκόσμια νέα"
+
+msgid "Technology"
+msgstr "Τεχνολογία"
+
+msgid "Science"
+msgstr "Επιστήμη"
+
+msgid "Books and culture"
+msgstr "Βιβλία και πολιτισμός"
+
+msgid "E-readers and manga"
+msgstr "Ηλεκτρονικά αναγνώστη και μάνγκα"
+
+msgid "Comics"
+msgstr "Κόμικς"
+
+msgid "Essays and long reads"
+msgstr "Δοκίμια και μεγάλα κείμενα"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d νέο άρθρο"
+msgstr[1] "%d νέα άρθρα"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Το είναι απενεργοποιημένο. Ενεργοποιήστε το στην επάνω γραμμή για να λαμβάνετε τις ειδήσεις."
+
+msgid "Looking for news…"
+msgstr "Ψάχνοντας για νέα…"
+
+msgid "Nothing new"
+msgstr "Τίποτα καινούργιο"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d χρήστης δεν απάντησε"
+msgstr[1] "%d τροφές δεν απάντησαν"
+
+msgid "Open in the Browser"
+msgstr "Άνοιγμα στο πρόγραμμα περιήγησης"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Εγκαταστήστε το πρόγραμμα περιήγησης από το για να ανοίγετε ιστοσελίδες. Η διεύθυνση αντιγράφηκε."
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Αυτή η τροφοδοσία στέλνει μόνο τον τίτλο. Πατήστε στο κέντρο της σελίδας και, στη συνέχεια, πατήστε Πλήρες κείμενο."
+
+msgid "Loading the whole article…"
+msgstr "Φόρτωση ολόκληρου του άρθρου…"
+
+msgid "Not loaded: %s"
+msgstr "Χωρίς φορτίο: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Δεν βρέθηκε κανένα κείμενο άρθρου στη σελίδα Αυτή η σελίδα δεν υπάρχει. Το πρόγραμμα περιήγησης μπορεί να το δείξει."
+
+msgid "The last article"
+msgstr "Το τελευταίο άρθρο"
+
+msgid "The first article"
+msgstr "Το πρώτο άρθρο"
+
+msgid "Copy the address"
+msgstr "Αντιγράψτε τη διεύθυνση"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Starred"
+msgstr "Με πρωταγωνιστή"
+
+msgid "Star"
+msgstr "Αστέρι"
+
+msgid "Kept under Starred"
+msgstr "Διατηρήθηκε στην κατηγορία Αστέρι"
+
+msgid "No longer starred"
+msgstr "Δεν πρωταγωνιστεί πλέον"
+
+msgid "Full text"
+msgstr "Πλήρες κείμενο"
+
+msgid "Browser"
+msgstr "Πρόγραμμα περιήγησης"
+
+msgid "Text"
+msgstr "Κείμενο"
+
+msgid "Text size"
+msgstr "Μέγεθος κειμένου"
+
+msgid "Next"
+msgstr "Επόμενο"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "Unread"
+msgstr "Αδιάβαστα"
+
+msgid "Mark everything here as read?"
+msgstr "Σημειώστε τα πάντα εδώ ως αναγνωσμένα;"
+
+msgid "Mark as read"
+msgstr "Σημειώστε το ως αναγνωσμένο"
+
+msgid "Nothing unread."
+msgstr "Δεν υπάρχουν μη αναγνωσμένα."
+
+msgid "Nothing here yet."
+msgstr "Δεν υπάρχει τίποτα εδώ ακόμα."
+
+msgid "Add a feed"
+msgstr "Προσθέστε μια τροφοδοσία"
+
+msgid "The address of a feed or a website"
+msgstr "Η διεύθυνση μιας τροφοδοσίας ή ενός ιστότοπου"
+
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgid "Looking for feeds…"
+msgstr "Ψάχνω για τροφές…"
+
+msgid "No feed was found there."
+msgstr "Δεν βρέθηκε τροφή εκεί."
+
+msgid "%s added"
+msgstr "Προστέθηκε το %s"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Προστέθηκε, αλλά δεν έχει φορτωθεί ακόμα: %s"
+
+msgid "Which one?"
+msgstr "Ποιο;"
+
+msgid "Tap to switch on or off"
+msgstr "Πατήστε για ενεργοποίηση ή απενεργοποίηση"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d σίτιση"
+msgstr[1] "%d τροφές"
+
+msgid "%d on"
+msgstr ""
+
+msgid "Another feed…"
+msgstr "Άλλη μια τροφοδοσία…"
+
+msgid "By the address of the feed or the website"
+msgstr "Με τη διεύθυνση της τροφοδοσίας ή του ιστότοπου"
+
+msgid "Import an OPML file…"
+msgstr "Εισαγωγή αρχείου…"
+
+msgid "The list of feeds from another reader"
+msgstr "Η λίστα των τροφοδοσιών από άλλο αναγνώστη"
+
+msgid "Choose an OPML file"
+msgstr ""
+
+msgid "Add feeds"
+msgstr "Προσθέστε τροφές"
+
+msgid "Don't notify about new articles"
+msgstr "Μην ειδοποιήστε για νέα άρθρα"
+
+msgid "Notify about new articles"
+msgstr "Ειδοποιήστε μας για νέα άρθρα"
+
+msgid "Looking for news in the background is now on."
+msgstr "Η αναζήτηση ειδήσεων στο παρασκήνιο είναι τώρα ενεργοποιημένη."
+
+msgid "Show what the feed sends"
+msgstr "Εμφανίζει τι στέλνει η τροφοδοσία"
+
+msgid "Always load the whole article"
+msgstr "Πάντα να φορτώνετε ολόκληρο το άρθρο"
+
+msgid "Folder…"
+msgstr "Φάκελος…"
+
+msgid "Folder"
+msgstr "Φάκελος"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Rename…"
+msgstr "Μετονομασία…"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Remove"
+msgstr "Κατάργηση"
+
+msgid "Remove %s?"
+msgstr "Αφαίρεση %s;"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Τα άρθρα της διαγράφονται, ακόμα και αυτά με αστέρι."
+
+msgid "Look for news in the background"
+msgstr "Ψάξτε για νέα στο παρασκήνιο"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr ""
+
+msgid "How often"
+msgstr "Πόσο συχνά"
+
+msgid "every %s"
+msgstr "κάθε %s"
+
+msgid "Notifications"
+msgstr "Ειδοποιήσεις"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Για τις τροφοδοσίες που επιλέξατε: κρατήστε πατημένη μια τροφοδοσία στην πρώτη οθόνη"
+
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgid "Export the list of feeds"
+msgstr "Εξαγωγή της λίστας των τροφοδοσιών"
+
+msgid "As an OPML file in Documents"
+msgstr "Ως αρχείο στα Έγγραφα"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Αποθηκεύτηκε ως Έγγραφα/Ροές"
+
+msgid "Delete loaded pictures"
+msgstr "Διαγραφή φορτωμένων εικόνων"
+
+msgid "Deleted"
+msgstr "Διαγράφηκε"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Feeds"
+msgstr "Ροές"
+
+msgid "Choose feeds"
+msgstr "Επιλέξτε τροφές"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Ειδήσεις, επιστήμη, βιβλία, κόμικς, σε πολλές γλώσσες"
+
+msgid "All articles"
+msgstr "Όλα τα άρθρα"
+
+msgid "Checked %s"
+msgstr "Ελέγχθηκε το %s"
+
+msgid "Not loaded yet"
+msgstr "Δεν έχει φορτωθεί ακόμα"
+
+msgid "Last look: %s"
+msgstr "Τελευταία ματιά: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "Προστέθηκε %d ροή"
+msgstr[1] "Προστέθηκαν %d τροφές"
+
+msgid "not a feed"
+msgstr "δεν είναι μια τροφή"
+
+msgid "the server answered %d"
+msgstr ""
+
+msgid "the feed could not be read"
+msgstr "η τροφοδοσία δεν μπόρεσε να διαβαστεί"

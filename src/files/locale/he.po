@@ -1,0 +1,273 @@
+# files: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Choose a file"
+msgstr "בחר קובץ"
+
+msgid "could not delete %s"
+msgstr "לא ניתן למחוק את %s"
+
+msgid "missing: %s"
+msgstr "חסר: %s"
+
+msgid "folders nested too deeply"
+msgstr "תיקיות מקננות עמוק מדי"
+
+msgid "cannot copy a folder into itself"
+msgstr "אי אפשר להעתיק תיקיה לתוך עצמה"
+
+msgid "Cannot open %s: %s"
+msgstr "אי אפשר לפתוח %s: %s"
+
+msgid "Home"
+msgstr "בית"
+
+msgid "SD card"
+msgstr "כרטיס SD"
+
+msgid "Attach %s"
+msgstr "הצטרף ל %s"
+
+msgid "Attach"
+msgstr "תוסיפו"
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "%s selected"
+msgstr "%s נבחר"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s הודפס: פתחו תיקיה ולחצו על הדבקה"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s להזיז: פתחו תיקיה ולחצו על הדבקה"
+
+msgid "Delete %s item%s?"
+msgstr "האם למחוק את %s item%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "הם נמחקים מכרטיס ה-SD, והם נשארים על המחשב. זה לא ניתן לבטל."
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Deleted"
+msgstr "נמחק"
+
+msgid "%s could not be deleted"
+msgstr "לא ניתן היה למחוק את %s"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "Paste %s"
+msgstr "הדבק את %s"
+
+msgid "Copying %s: %d%%"
+msgstr "עותק %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "עצרה: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "עברנו "
+
+msgid "Copied "
+msgstr "הועתק "
+
+msgid "New folder"
+msgstr "תיקיה חדשה"
+
+msgid "Folder name"
+msgstr "שם התיקיה"
+
+msgid "Create"
+msgstr "יצור"
+
+msgid "“%s” already exists"
+msgstr "“%s” כבר קיים"
+
+msgid "Could not create the folder"
+msgstr "לא ניתן ליצור את התיקיה"
+
+msgid "Sort by…"
+msgstr "סדר לפי… מיון לפי…"
+
+msgid "Name"
+msgstr "שם"
+
+msgid "Newest first"
+msgstr "החדש ביותר קודם"
+
+msgid "Largest first"
+msgstr "הגדולים קודם"
+
+msgid "Sort by"
+msgstr "מיון לפי"
+
+msgid "Date (newest first)"
+msgstr "תאריך (החדש ביותר קודם)"
+
+msgid "Size (largest first)"
+msgstr "גודל (הגדול ביותר קודם)"
+
+msgid "Type"
+msgstr "סוג"
+
+msgid "Hide hidden files"
+msgstr "להסתיר קבצים חבויים"
+
+msgid "Show hidden files"
+msgstr "הראה קבצים חבויים"
+
+msgid "Storage"
+msgstr "אחסון"
+
+msgid "%s free of %s"
+msgstr "%s פנוי מ-%s"
+
+msgid "Unknown"
+msgstr "לא ידוע"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Clear the clipboard"
+msgstr "ניקוי מקלדת"
+
+msgid "Not found: %s"
+msgstr "לא נמצא: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "אין שום אפליקציה מותקנת לפתוח את הקובץ הזה"
+
+msgid "Always opens .%s files"
+msgstr "תמיד פותח קובצי %s"
+
+msgid "Reading manager"
+msgstr "מנהל קריאה"
+
+msgid "App"
+msgstr "תל אביב"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "פתוח “%s” עם"
+
+msgid "Forget choice"
+msgstr "שכח מהבחירה"
+
+msgid ".%s files open with the default app again"
+msgstr "קבצי %s נפתחים שוב עם התוכנית ברירת המחדל"
+
+msgid "No app opens this kind of file."
+msgstr "אף אפליקציה לא פותחת קובץ מסוג זה."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr "החזיקו את היישום כדי תמיד לפתוח קבצים בפורמט %s איתו"
+
+msgid "Cannot open “%s”"
+msgstr "לא ניתן לפתוח את “%s”"
+
+msgid "Open with…"
+msgstr "פתיחה באמצעות…"
+
+msgid "Where: %s"
+msgstr "איפה: %s"
+
+msgid "Size: %s%s"
+msgstr "גודל: %s%s"
+
+msgid " in %d file%s"
+msgstr " ב-%d קבצים%s"
+
+msgid "Changed: %s"
+msgstr "שונה: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (תמיד נפתח עם %s)"
+
+msgid "Opens with: %s"
+msgstr "נפתח עם: %s"
+
+msgid "Rename"
+msgstr "שינוי שם"
+
+msgid "Could not rename: %s"
+msgstr "לא ניתן לשנות את השם: %s"
+
+msgid "Open"
+msgstr "פתיחה"
+
+msgid "Copy"
+msgstr "העתקה"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "מוקדם: פתחו תיקיה ולחצו על הדבקה"
+
+msgid "Move"
+msgstr "העברה"
+
+msgid "Open the new folder and tap Paste"
+msgstr "פתח את התיקיה החדשה ולחץ על הדבקה"
+
+msgid "Delete “%s”?"
+msgstr "האם למחוק את “%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "התיקיה וכל מה שהיא מכילה נמחקים מכרטיס SD."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "הקובץ נמחק מכרטיס ה-SD. זה לא ניתן לבטל."
+
+msgid "Details"
+msgstr "פרטים"
+
+msgid "Books"
+msgstr "ספרים"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "Pictures"
+msgstr "תמונות"
+
+msgid "Notes"
+msgstr "הערות"
+
+msgid "Sketches"
+msgstr "רישומים"
+
+msgid "Apps"
+msgstr "אפליקציות"
+
+msgid "Fonts"
+msgstr "פונטים"
+
+msgid "SD card (everything)"
+msgstr "כרטיס SD (הכל)"
+
+msgid "Places"
+msgstr "מקומות"
+
+msgid "Files"
+msgstr "קבצים"
+
+msgid "No matching files here."
+msgstr "אין קבצים שמתאים כאן."
+
+msgid "This folder is empty."
+msgstr "התיקיה הזו ריקה."

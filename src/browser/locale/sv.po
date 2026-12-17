@@ -1,0 +1,582 @@
+# browser: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Nothing here yet."
+msgstr "Inget här ännu."
+
+msgid "New tab"
+msgstr "Ny flik"
+
+msgid "Tabs (%s)"
+msgstr "Flikar (%s)"
+
+msgid "Bookmarks"
+msgstr "Bokmärken"
+
+msgid "History"
+msgstr "Historik"
+
+msgid "Copy page address"
+msgstr "Kopiera sidadressen"
+
+msgid "Address copied"
+msgstr "Adressen kopieras"
+
+msgid "Remove bookmark"
+msgstr "Ta bort bokmärke"
+
+msgid "Bookmark this page"
+msgstr "Bokmärk den här sidan"
+
+msgid "Bookmarked"
+msgstr "Bokmärkt"
+
+msgid "Bookmark removed"
+msgstr "Bokmärket har tagits bort"
+
+msgid "Leave reader view"
+msgstr "Lämna läsarvyn"
+
+msgid "Reader view"
+msgstr "Läsarvy"
+
+msgid "Full page (styles, pictures)"
+msgstr "Helsida (format, bilder)"
+
+msgid "Light mode (text only, faster)"
+msgstr "Ljusläge (endast text, snabbare)"
+
+msgid "Text size…"
+msgstr "Textstorlek…"
+
+msgid "Find in page…"
+msgstr "Sök på sidan…"
+
+msgid "Allow ads on %s"
+msgstr "Tillåt annonser på %s"
+
+msgid "Block ads on %s"
+msgstr "Blockera annonser på %s"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "Annonser tillåtna på denna webbplats; omladdning"
+
+msgid "Blocking ads again; reloading"
+msgstr "Blockerar annonser igen; laddar om"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Close browser"
+msgstr "Stäng webbläsaren"
+
+msgid "Search with %s or type an address"
+msgstr "Sök med %s eller skriv in en adress"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "Privat surfning: ingen historik sparas och cookies glöms bort när du stänger webbläsaren."
+
+msgid "Recently visited"
+msgstr "Nyligen besökt"
+
+msgid "Unknown error"
+msgstr "Okänt fel"
+
+msgid "No internet connection"
+msgstr "Ingen internetuppkoppling"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi är %s. Anslut till ett nätverk i Inställningar > Wi-Fi och FTP."
+
+msgid "on but not connected"
+msgstr "på men inte ansluten"
+
+msgid "This connection is not secure"
+msgstr "Denna anslutning är inte säker"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"Någon kan låtsas vara den här webbplatsen, eller så är det någon annan som gör det. Om du litar på den (till exempel en enhet i ditt eget nätverk) kan du fortsätta ändå."
+
+msgid "Site not found"
+msgstr "Sidan kunde inte hittas"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"Kontrollera att du skrivit in adressen korrekt och försök igen."
+
+msgid "Stopped"
+msgstr "Stoppad"
+
+msgid "Loading was stopped."
+msgstr "Laddningen stoppades."
+
+msgid "This page could not be loaded"
+msgstr "Sidan kunde inte hittas"
+
+msgid "Try again"
+msgstr "Försök igen"
+
+msgid "Continue anyway (not secure)"
+msgstr "Fortsätt ändå (ej säker)"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "Öppna en arkiverad kopia (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "Så här ansluter du"
+
+msgid "Turn Wi-Fi on"
+msgstr "Slå på Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "Håll ned Wi-Fi-ikonen på startskärmen för att välja ett nätverk"
+
+msgid "The site is checking for a full browser"
+msgstr "Webbplatsen kontrollerar om du har en komplett webbläsare"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "Den här webbplatsen kontrollerar webbläsaren innan den öppnas. Kontrollen körs här och tar vanligtvis några sekunder."
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "Den här webbplatsen kontrollerar webbläsaren med JavaScript, som är avstängt i webbläsarens inställningar."
+
+msgid "This page is still building itself"
+msgstr "Den här sidan håller fortfarande på att byggas upp"
+
+msgid "This page may need JavaScript"
+msgstr "Den här sidan kan kräva JavaScript för att fungera korrekt"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "Dess skript körs. Om inget visas kan du prova läsarvyn eller en arkiverad kopia."
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "Lite innehåll kom utan skript. Aktivera JavaScript i webbläsarens inställningar, eller prova med läsarvyn."
+
+msgid "Archived copy"
+msgstr "Arkiverad kopia"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Open in a new tab"
+msgstr "Öppna i en ny flik"
+
+msgid "Bookmark link"
+msgstr "Bokmärk länken"
+
+msgid "Copy link"
+msgstr "Kopiera länken"
+
+msgid "Link copied"
+msgstr "Länken kopierad"
+
+msgid "Download with Downloads"
+msgstr "Ladda ner med Nedladdningar"
+
+msgid "Open picture"
+msgstr "Öppna bilden"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "Böcker/Nedladdningar (den visas i ditt bibliotek)"
+
+msgid "the Downloads folder"
+msgstr "i mappen Hämtade filer"
+
+msgid "Save this file?"
+msgstr "Spara den här filen?"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"\"Nedladdningar\" hämtar den i bakgrunden och kan återuppta den (länkar som kräver att du är inloggad fungerar endast med Spara)."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Downloads"
+msgstr "Nedladdningar"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Download complete"
+msgstr "Nedladdningen är klar"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) är i %s"
+
+msgid "Saved: %s"
+msgstr "Sparad: %s"
+
+msgid "Could not save the file"
+msgstr "Det gick inte att spara filen"
+
+msgid "(empty)"
+msgstr "(tomt)"
+
+msgid "Choose"
+msgstr "Välj"
+
+msgid "Start page"
+msgstr "Startsida"
+
+msgid "Tabs (hold one to close it)"
+msgstr "Flikar (håll en för att stänga den)"
+
+msgid "Close all"
+msgstr "Stäng alla"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Open in new tab"
+msgstr "Öppna i ny flik"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "Bokmärken (håll ned för att ta bort)"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "Inga bokmärken ännu. Öppna menyn på en sida och välj ”Bokmärk den här sidan” eller ”Skapa bokmärke för den här sidan."
+
+msgid "Clear"
+msgstr "Rensa"
+
+msgid "Clear history?"
+msgstr "Vill du rensa historiken?"
+
+msgid "Every visited page is forgotten."
+msgstr "Varje besökt sida glöms bort."
+
+msgid "Private browsing is on: no history is kept."
+msgstr "Privat surfning är aktiverat: ingen historik sparas."
+
+msgid "No pages visited yet."
+msgstr "Inga sidor besökta ännu."
+
+msgid "Back and forward"
+msgstr "Fram och tillbaka"
+
+msgid "Smallest"
+msgstr "Minsta"
+
+msgid "Small"
+msgstr "Liten"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Stor"
+
+msgid "Larger"
+msgstr "Större"
+
+msgid "Largest"
+msgstr "Största"
+
+msgid "Text size"
+msgstr "Textstorlek"
+
+msgid "Find in page"
+msgstr "Hitta på sidan"
+
+msgid "Word or phrase"
+msgstr "Ord eller fras"
+
+msgid "Find"
+msgstr "Hitta"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "Hittade ”%s. Använd Sök igen för nästa, och använd sedan Sök igen för nästa."
+
+msgid "“%s” is not on this page"
+msgstr "”%s” finns inte på den här sidan"
+
+msgid "On"
+msgstr "På"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "The site's"
+msgstr "Webbplatsen är"
+
+msgid "Always sans-serif"
+msgstr "Alltid sans-serif"
+
+msgid "Always serif"
+msgstr "Alltid serif"
+
+msgid "Search engine"
+msgstr "Sökmotor"
+
+msgid "Private browsing"
+msgstr "Privat surfning"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "Ingen historik; cookies glöms bort när webbläsaren stängs"
+
+msgid "Block ads and trackers"
+msgstr "Blockera annonser och spårare"
+
+msgid "Turn off for one site from the page menu"
+msgstr "Stäng av för en webbplats från sidmenyn"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "Dölj klibbiga fält och cookie-banners"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "Fasta rubriker, popup-fönster och samtyckesbanners"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "Be webbplatser att inte spåra dig (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "Blockera cookies från tredje part"
+
+msgid "Stops most cross-site tracking"
+msgstr "Stoppar de flesta spårningar över flera webbplatser"
+
+msgid "Accept cookies"
+msgstr "Acceptera cookies"
+
+msgid "Needed to stay logged in"
+msgstr "Behövs för att hålla dig inloggad"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "Krävs av många webbplatser och webbläsarkontroller; av: snabbare, tystare sidor"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "Använd säkra anslutningar först (HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "Ljusläge för varje plats"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "Endast text: inga sidformat eller bilder, mycket snabbare"
+
+msgid "Load pictures"
+msgstr "Ladda bilder"
+
+msgid "Font"
+msgstr "Typsnitt"
+
+msgid "Identify as"
+msgstr "Identifiera som"
+
+msgid "Clear cookies"
+msgstr "Rensa cookies"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s lagrat · loggar ut dig från webbplatser"
+
+msgid "Clear cookies?"
+msgstr "Hur raderar jag cookies?"
+
+msgid "You will be logged out of every site."
+msgstr "Du kommer att loggas ut från alla webbplatser."
+
+msgid "Cookies cleared"
+msgstr "Cookies har rensats"
+
+msgid "Clear history"
+msgstr "Rensa historia"
+
+msgid "History cleared"
+msgstr "Historiken rensad"
+
+msgid "Reload blocking lists"
+msgstr "Ladda om blockeringslistor"
+
+msgid "Blocking lists reloaded"
+msgstr "Blockeringslistor har laddats om"
+
+msgid "About this browser"
+msgstr "Om den här webbläsaren"
+
+msgid "What works and what does not"
+msgstr "Vad som fungerar och vad som inte gör det"
+
+msgid "About the browser"
+msgstr "Om webbläsaren"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"GlyphexOS egen webbmotor: HTML, CSS (inklusive flexbox, mediafrågor och variabler), bilder (JPEG, PNG, GIF), säkra anslutningar (TLS 1.2), cookies, formulär, annonsblockering och en läsarvy.\n"
+"\n"
+"Den kör JavaScript (QuickJS: modernt JavaScript, DOM, fetch, WebSockets, canvas, lagring), så de flesta webbplatser och webbläsarkontroller fungerar. Det finns ingen WebGL, video eller ljud och sidorna ritas om högst två gånger i sekunden på E Ink. Stäng av JavaScript i dessa inställningar för snabbare, tystare läsning."
+
+msgid "Browser settings"
+msgstr "Webbläsarinställningar"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "Denna länk kräver JavaScript (aktiverat i webbläsarens inställningar) för att fungera korrekt"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "Länkar till e-post och telefon kan inte öppnas här"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "Installera appen Nedladdningar för att öppna magnetlänkar"
+
+msgid "Close a tab first (8 at most)"
+msgstr "Stäng en flik först (max 8)"
+
+msgid "Search or enter an address"
+msgstr "Sök eller ange en adress"
+
+msgid "Search with %s"
+msgstr "Sök med %s"
+
+msgid "Go"
+msgstr "Gå"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "Skriv in ord för att söka med %s, eller en adress som gutenberg.org."
+
+msgid "Search or enter address"
+msgstr "Sök eller ange adress"
+
+msgid "Reader · %s"
+msgstr "Läsare · %s"
+
+msgid "This is the first page"
+msgstr "Detta är den första sidan"
+
+msgid "Loading %s…"
+msgstr "Laddar %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"Tryck på ✕ längst upp för att stoppa."
+
+msgid "Getting the page's styles"
+msgstr "Hämtar sidans formatmallar"
+
+msgid "Waiting for the site"
+msgstr "Väntar på webbplatsen"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "Det här är en fil, inte en webbsida (%s, %s) Detta är en fil, inte en webbsida."
+
+msgid "unknown type"
+msgstr "okänd typ"
+
+msgid "Uploading files is not supported yet"
+msgstr "Uppladdning av filer stöds inte ännu"
+
+msgid "This button does nothing here"
+msgstr "Den här knappen gör ingenting här"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "Denna knapp kräver JavaScript (aktiverat i webbläsarens inställningar) för att fungera korrekt"
+
+msgid "Password"
+msgstr "Lösenord"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "End of the page"
+msgstr "Slut på sidan"
+
+msgid "Page %d of %d"
+msgstr "Sida %d av %d"
+
+msgid "Pictures %d/%d"
+msgstr "Bilder %d/%d"
+
+msgid "Loading…"
+msgstr "Laddar…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s annons blockerad"
+msgstr[1] "%s annonser blockerade"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo Lite"
+
+msgid "Brave Search"
+msgstr "Brave Search"
+
+msgid "Google (basic)"
+msgstr "Google (grundläggande)"
+
+msgid "Phone (Chrome on Android)"
+msgstr "Telefon (Chrome på Android)"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "Sidor i telefonstorlek; bästa layouten på den här skärmen"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "Dator (Chrome på Windows)"
+
+msgid "Full desktop pages (small text)"
+msgstr "Fullstora skrivbordssidor (liten text)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "Ärlig (GlyphexOS)"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "Säger vad det är; vissa sajter skickar enklare sidor"
+
+msgid "Project Gutenberg (free books)"
+msgstr "Project Gutenberg (fria böcker)"
+
+msgid "Standard Ebooks"
+msgstr "Standard e-böcker"
+
+msgid "NPR text-only news"
+msgstr "NPR text-only news"
+
+msgid "CNN lite"
+msgstr "CNN lite"
+
+msgid "Hacker News"
+msgstr "Hacker News"

@@ -1,0 +1,80 @@
+# gallery: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Cannot show this picture: %s"
+msgstr "この画像を表示できません: %s"
+
+msgid "%d of %d"
+msgstr "%2$d件中%1$d件目です"
+
+msgid "Zoom 2×"
+msgstr "ズーム2倍"
+
+msgid "Zoom 4×"
+msgstr "ズーム4倍"
+
+msgid "Fit"
+msgstr "フィット"
+
+msgid "Rotate"
+msgstr "回転して"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Last picture"
+msgstr "最後の写真"
+
+msgid "First picture"
+msgstr "最初の写真"
+
+msgid ""
+"Folder: %s\n"
+"Size: %s%s"
+msgstr ""
+"フォルダ: %s\n"
+"寸法: %s%s"
+
+msgid ""
+"\n"
+"Pixels: %d × %d"
+msgstr ""
+"\n"
+"ピクセル: %d × %d"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Delete “%s”?"
+msgstr "“%s”を削除しますか？"
+
+msgid "The picture is deleted from the SD card."
+msgstr "画像はSDカードから削除されます。"
+
+msgid "Could not delete"
+msgstr "削除できませんでした"
+
+msgid "%s picture%s%s"
+msgstr ""
+
+msgid "All pictures"
+msgstr "すべての写真"
+
+msgid "Gallery"
+msgstr "ギャラリー"
+
+msgid "No pictures yet. Put pictures in the Pictures folder (with a computer, FTP, or the Browser's downloads) and they appear here."
+msgstr "まだ写真はありません。 画像をPicturesフォルダに保存すると（コンピュータ、FTP、ブラウザのダウンロード）ここに表示されます。"
+
+msgid "%s picture%s"
+msgstr "%s 画像 %s"

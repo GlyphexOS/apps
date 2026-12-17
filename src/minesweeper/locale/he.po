@@ -1,0 +1,69 @@
+# minesweeper: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "מתחיל"
+
+msgid "Intermediate"
+msgstr "אמצעי"
+
+msgid "Expert"
+msgstr "מומחה"
+
+msgid "Custom"
+msgstr "מותאם אישית"
+
+msgid "Cleared!"
+msgstr "פנוי!"
+
+msgid "Boom!"
+msgstr "בום!"
+
+msgid "Time %s s%s"
+msgstr "שעה %s ש%s"
+
+msgid " · a new best time"
+msgstr " · זמן חדש"
+
+msgid "You opened a mine."
+msgstr "פתחת מכרה."
+
+msgid "Look"
+msgstr "תראה"
+
+msgid "New game"
+msgstr "משחק חדש"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s מוקשים נותרו"
+
+msgid "  ·  best %s s"
+msgstr "  ·  הטוב ביותר %s s"
+
+msgid "Flag: on"
+msgstr "דגל: על"
+
+msgid "Flag: off"
+msgstr "דגל: כבה"
+
+msgid "Level"
+msgstr "רמה"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s מוקשים%s"
+
+msgid " · best %s s"
+msgstr " · %s הטוב ביותר של"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s מוקשים (לחץ כדי לשנות)"
+
+msgid "Columns, rows, mines"
+msgstr "עמודים, שורות, מוקשים"
+
+msgid "Play"
+msgstr "נגינה"

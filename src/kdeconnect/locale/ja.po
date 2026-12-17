@@ -1,0 +1,168 @@
+# kdeconnect: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "このリーダーとペアリングしたい"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "待ち：コンピュータで要求を受け入れる"
+
+msgid "Paired · connected%s"
+msgstr "ペア化 · %sに接続"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "ペアリング済み · 現在接続できません（同じWi-Fi？ 』（KDE Connect running?"
+
+msgid "Found in your network · not paired"
+msgstr "ネットワークで見つかりましたが、ペアリングされていません"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "Seen in your network"
+msgstr "ネットワークで見つかった"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "実行されていない: %s"
+
+msgid "unknown error"
+msgstr "未知のエラー"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fiがオフまたは接続されていない: コンピュータはWi-Fi上でのみリーダーを見つけることができる。"
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "KDE Connect %2$s に “%1$s” として表示されます"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Search again"
+msgstr "もう一度検索してください"
+
+msgid "Clipboard…"
+msgstr "クリップボード…"
+
+msgid "Devices"
+msgstr "デバイス"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"コンピュータが見つかりません。\n"
+"\n"
+"コンピュータにKDE Connectをインストール（Linux: kdeconnectパッケージ、WindowsとMacOS: kdeconnect.kde.org、GNOME:GSConnect拡張機能）し、リーダーと同じWi-Fiネットワークに接続しておく。 リーダーはデバイスリストに “%s” として表示されます。"
+
+msgid "Accept"
+msgstr "受け入れます"
+
+msgid "Decline"
+msgstr "断る"
+
+msgid "Send file"
+msgstr "ファイルを送る"
+
+msgid "More"
+msgstr "その他"
+
+msgid "Pair"
+msgstr "ペアだ"
+
+msgid "Files"
+msgstr "ファイル"
+
+msgid "from %s"
+msgstr "%sからです"
+
+msgid "to %s"
+msgstr "%s に送信します"
+
+msgid "failed: %s"
+msgstr "失敗: %s"
+
+msgid "Pair with %s?"
+msgstr "%s とペアリングしますか？"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "コンピュータはファイルとクリップボードをこのリーダーに送信し、あなたがここにコピーしたものを取得することができます。 あなたがそのコンピュータで要求した場合のみ受け入れます。"
+
+msgid "Paired with %s"
+msgstr "%sとペアリングしました"
+
+msgid "Send to %s"
+msgstr "%s に送信します"
+
+msgid "No file manager"
+msgstr "ファイルマネージャーはありません"
+
+msgid "Send the clipboard"
+msgstr "クリップボードを送る"
+
+msgid "What you copied last on the reader"
+msgstr "読み取り装置に最後にコピーしたもの"
+
+msgid "Sent"
+msgstr "送信者"
+
+msgid "Ping"
+msgstr "ピン"
+
+msgid "A notification on the computer"
+msgstr "コンピュータに通知が表示されます"
+
+msgid "Pinged"
+msgstr "ピンギング"
+
+msgid "Unpair"
+msgstr "ペアを解除しろ"
+
+msgid "Forget this computer"
+msgstr "コンピュータは忘れろ"
+
+msgid "Unpair %s?"
+msgstr "%s のペアを解除しますか？"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "もう一度ペアリングするまでは何も送信できない。"
+
+msgid "Name of this reader"
+msgstr "このリーダーの名前です"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "コンピュータ上のKDE Connectにおけるリーダーの表示方法です。"
+
+msgid "Looking for computers…"
+msgstr "コンピュータを探してる…"
+
+msgid "Clipboard"
+msgstr "クリップボード"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Paired"
+msgstr "ペア"
+
+msgid "Accept the request on the computer"
+msgstr "コンピュータで要求を受け入れます"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "ペアリング要求が有効期限を過ぎました"
+
+msgid "Sending…"
+msgstr "送信中…"
+
+msgid "Sending %s files…"
+msgstr "%s ファイルを送信中…"

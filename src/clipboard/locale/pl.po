@@ -1,0 +1,108 @@
+# clipboard: pl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "Ten wpis zniknął"
+
+msgid "Copy"
+msgstr "Kopiuj"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "Skopiowane: wklej za pomocą przycisku Wklej"
+
+msgid "Unpin"
+msgstr "Odpiąć"
+
+msgid "Pin"
+msgstr "Pin"
+
+msgid "Pinned: it stays in the history"
+msgstr "Przypięte: pozostaje w historii"
+
+msgid "Unpinned"
+msgstr "Odpięte"
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Copied"
+msgstr "Skopiowano"
+
+msgid "Delete this entry?"
+msgstr "Usunąć ten wpis?"
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Copied text"
+msgstr "Skopiowany tekst"
+
+msgid "%s · %s characters"
+msgstr "%s · %s znaków"
+
+msgid "History"
+msgstr "Historia"
+
+msgid "Keep a history: on"
+msgstr "Zapisz historię: włączone"
+
+msgid "Keep a history: off"
+msgstr "Zapisywanie historii: wyłączone"
+
+msgid "Older entries stay to paste again"
+msgstr "Starsze wpisy pozostają do ponownego wklejenia"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "Tylko ostatnia kopia, zapomniana przy restarcie"
+
+msgid "Entries to keep: %s"
+msgstr "Wpisy do zachowania: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "Dotknij, aby zmienić (przypięte są dodatkowo przechowywane)"
+
+msgid "%s entries"
+msgstr "%s wpisy"
+
+msgid "Entries to keep"
+msgstr "Wpisy do zachowania"
+
+msgid "(only spaces)"
+msgstr "(tylko spacje)"
+
+msgid "Paste inserts this · "
+msgstr "Wklej wstawia ten · "
+
+msgid "Copy again"
+msgstr "Przepisz jeszcze raz"
+
+msgid "Clipboard"
+msgstr "Schowek"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"Nic jeszcze nie skopiowano.\n"
+"\n"
+"Kopiuj tekst w aplikacji (przytrzymaj pole tekstowe lub zaznacz fragment w książce i naciśnij przycisk kopiowania) lub kopiuj na komputerze z zainstalowaną aplikacją KDE Connect. Wszystko."
+
+msgid "New"
+msgstr "Nowy"
+
+msgid "New clipboard text"
+msgstr "Nowy tekst schowka"
+
+msgid "Clear"
+msgstr "Wyczyść"
+
+msgid "Clear the history?"
+msgstr "Czyszczenie historii?"
+
+msgid "Pinned entries stay."
+msgstr "Przypięte wpisy pozostają."

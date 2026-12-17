@@ -1,0 +1,581 @@
+# browser: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Nothing here yet."
+msgstr "这里还没有任何内容。"
+
+msgid "New tab"
+msgstr "新选项卡"
+
+msgid "Tabs (%s)"
+msgstr "标签页(%s )"
+
+msgid "Bookmarks"
+msgstr "书签"
+
+msgid "History"
+msgstr "历史记录"
+
+msgid "Copy page address"
+msgstr "复制页面地址"
+
+msgid "Address copied"
+msgstr "地址复制"
+
+msgid "Remove bookmark"
+msgstr "删除书签"
+
+msgid "Bookmark this page"
+msgstr "将此页面加入书签"
+
+msgid "Bookmarked"
+msgstr "已加入书签"
+
+msgid "Bookmark removed"
+msgstr "已删除书签"
+
+msgid "Leave reader view"
+msgstr "离开读者视图"
+
+msgid "Reader view"
+msgstr "读者视角"
+
+msgid "Full page (styles, pictures)"
+msgstr "全页(样式、图片 )"
+
+msgid "Light mode (text only, faster)"
+msgstr "轻型模式(仅文本,更快 )"
+
+msgid "Text size…"
+msgstr "文本大小…"
+
+msgid "Find in page…"
+msgstr "在页面中查找…"
+
+msgid "Allow ads on %s"
+msgstr "允许在 %s 上显示广告"
+
+msgid "Block ads on %s"
+msgstr "阻止 %s 上的广告"
+
+msgid "Ads allowed on this site; reloading"
+msgstr "此网站允许广告;重载"
+
+msgid "Blocking ads again; reloading"
+msgstr "再次屏蔽广告;重新加载"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Close browser"
+msgstr "关闭浏览器"
+
+msgid "Search with %s or type an address"
+msgstr "使用 %s 搜索或键入地址"
+
+msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
+msgstr "私人浏览:不保留历史记录,并且在关闭浏览器时会忘记cookie。"
+
+msgid "Recently visited"
+msgstr "最近访问过"
+
+msgid "Unknown error"
+msgstr "未知错误"
+
+msgid "No internet connection"
+msgstr "没有互联网连接"
+
+msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
+msgstr "Wi-Fi 是 %s。 在“设置”>“Wi-Fi与FTP”中连接到网络,然后轻点“重试 ”。"
+
+msgid "on but not connected"
+msgstr "开启但未连接"
+
+msgid "This connection is not secure"
+msgstr "此连接不安全"
+
+msgid ""
+"%s\n"
+"\n"
+"Someone could be pretending to be this site. If you trust it (for example a device on your own network), you can continue anyway."
+msgstr ""
+"%s\n"
+"\n"
+"有人可能在假装是这个网站。 如果您信任它(例如,在您自己的网络上的设备 ) , 那么您可以继续。"
+
+msgid "Site not found"
+msgstr "网站未找到"
+
+msgid ""
+"%s\n"
+"\n"
+"Check the address for typing mistakes."
+msgstr ""
+"%s\n"
+"\n"
+"请检查您输入的地址是否正确。"
+
+msgid "Stopped"
+msgstr "停止"
+
+msgid "Loading was stopped."
+msgstr "装载已停止。"
+
+msgid "This page could not be loaded"
+msgstr "无法找到该页"
+
+msgid "Try again"
+msgstr "重试"
+
+msgid "Continue anyway (not secure)"
+msgstr "无论如何继续(不安全 )"
+
+msgid "Open an archived copy (Wayback Machine)"
+msgstr "打开存档副本 (Wayback Machine)"
+
+msgid "How to connect"
+msgstr "如何连接"
+
+msgid "Turn Wi-Fi on"
+msgstr "打开Wi-Fi"
+
+msgid "Hold the Wi-Fi icon on the home screen to choose a network"
+msgstr "按住主屏幕上的Wi-Fi图标可选择网络"
+
+msgid "The site is checking for a full browser"
+msgstr "网站正在检查完整版浏览器"
+
+msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
+msgstr "此网站在打开之前会检查浏览器。 检查在这里运行,通常需要几秒钟;如果它不断返回,则表示网站不接受该浏览器。"
+
+msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
+msgstr "此网站使用JavaScript检查浏览器,在浏览器设置中关闭。"
+
+msgid "This page is still building itself"
+msgstr "此页面仍在建设中,请稍后再来"
+
+msgid "This page may need JavaScript"
+msgstr "此页面可能需要 JavaScript"
+
+msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
+msgstr "它的脚本正在运行. 如果没有显示任何内容,请尝试阅读器视图或存档副本。"
+
+msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
+msgstr "没有脚本的内容很少。 在浏览器设置中打开JavaScript,或者尝试阅读器视图。"
+
+msgid "Archived copy"
+msgstr "存档副本"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open in a new tab"
+msgstr "在新标签中打开"
+
+msgid "Bookmark link"
+msgstr "将链接保存到书签中"
+
+msgid "Copy link"
+msgstr "复制链接"
+
+msgid "Link copied"
+msgstr "链接已复制"
+
+msgid "Download with Downloads"
+msgstr "下载"
+
+msgid "Open picture"
+msgstr "打开图片"
+
+msgid "Books/Downloads (it appears in your library)"
+msgstr "图书/下载(它会出现在您的资料库中 )"
+
+msgid "the Downloads folder"
+msgstr "下载文件夹"
+
+msgid "Save this file?"
+msgstr "保存此文件？"
+
+msgid ""
+"%s\n"
+"%s\n"
+"\n"
+"It is saved to %s.%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"“Downloads” fetches it in the background and can resume it (links that need you to be signed in only work with Save)."
+msgstr ""
+"\n"
+"\n"
+"“下载”在后台检索它,并可以恢复(需要您登录的链接只能使用 Save )。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Downloads"
+msgstr "下载"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Download complete"
+msgstr "下载完成"
+
+msgid "%s (%s) is in %s"
+msgstr "%s (%s) 位于 %s 中"
+
+msgid "Saved: %s"
+msgstr "已保存: %s"
+
+msgid "Could not save the file"
+msgstr "无法保存文件"
+
+msgid "(empty)"
+msgstr "(空 )"
+
+msgid "Choose"
+msgstr "选择"
+
+msgid "Start page"
+msgstr "首页"
+
+msgid "Tabs (hold one to close it)"
+msgstr "选项卡(按住一个选项卡即可关闭它)"
+
+msgid "Close all"
+msgstr "关闭所有"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Open in new tab"
+msgstr "在新标签中打开"
+
+msgid "Bookmarks (hold to remove)"
+msgstr "书签(按住可移除 )"
+
+msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
+msgstr "还没有书签。 打开网页上的菜单,选择“将此页面加入书签 ”。"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear history?"
+msgstr "清除历史记录？"
+
+msgid "Every visited page is forgotten."
+msgstr "访问过的每一个网页都被忘记了。"
+
+msgid "Private browsing is on: no history is kept."
+msgstr "私人浏览已开启:不保留历史记录。"
+
+msgid "No pages visited yet."
+msgstr "尚未访问过的页面。"
+
+msgid "Back and forward"
+msgstr "往前"
+
+msgid "Smallest"
+msgstr "最小"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Larger"
+msgstr "更大"
+
+msgid "Largest"
+msgstr "最大"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Find in page"
+msgstr "查找页面"
+
+msgid "Word or phrase"
+msgstr "单词或短语"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Found “%s”. Use Find again for the next one."
+msgstr "找到 “ %s ”。 下一个单词再次使用查找。"
+
+msgid "“%s” is not on this page"
+msgstr "“ %s”不在此页面上"
+
+msgid "On"
+msgstr "开"
+
+msgid "Off"
+msgstr "关"
+
+msgid "The site's"
+msgstr "网站的"
+
+msgid "Always sans-serif"
+msgstr "总是无衬线体"
+
+msgid "Always serif"
+msgstr "总是塞里夫字体"
+
+msgid "Search engine"
+msgstr "搜索引擎"
+
+msgid "Private browsing"
+msgstr "私人浏览"
+
+msgid "No history; cookies forgotten when the browser closes"
+msgstr "没有历史记录;浏览器关闭时会忘记cookie"
+
+msgid "Block ads and trackers"
+msgstr "屏蔽广告和跟踪器"
+
+msgid "Turn off for one site from the page menu"
+msgstr "从页面菜单中关闭一个网站"
+
+msgid "Hide sticky bars and cookie banners"
+msgstr "隐藏粘性栏和cookie横幅"
+
+msgid "Fixed headers, pop-ups and consent banners"
+msgstr "固定标题、弹出窗口和同意横幅"
+
+msgid "Ask sites not to track (DNT, GPC)"
+msgstr "请求网站不要跟踪 (DNT, GPC)"
+
+msgid "Block third-party cookies"
+msgstr "阻止第三方cookies"
+
+msgid "Stops most cross-site tracking"
+msgstr "停止大多数跨网站跟踪"
+
+msgid "Accept cookies"
+msgstr "接受cookies"
+
+msgid "Needed to stay logged in"
+msgstr "需要保持登录状态"
+
+msgid "Needed by many sites and browser checks; off: faster, quieter pages"
+msgstr "许多网站和浏览器检查都需要;关闭:更快、更安静的页面"
+
+msgid "Use secure connections first (HTTPS)"
+msgstr "首先使用安全连接(HTTPS)"
+
+msgid "Light mode for every site"
+msgstr "每个站点的灯光模式"
+
+msgid "Text only: no page styles or pictures, much faster"
+msgstr "仅文本:无页面样式或图片,速度快得多"
+
+msgid "Load pictures"
+msgstr "加载图片"
+
+msgid "Font"
+msgstr "字体"
+
+msgid "Identify as"
+msgstr "确定为"
+
+msgid "Clear cookies"
+msgstr "清除cookies"
+
+msgid "%s stored · logs you out of sites"
+msgstr "%s 存储 · 将您从站点注销"
+
+msgid "Clear cookies?"
+msgstr "清除cookies？"
+
+msgid "You will be logged out of every site."
+msgstr "您将从所有站点注销。"
+
+msgid "Cookies cleared"
+msgstr "已清除cookies"
+
+msgid "Clear history"
+msgstr "清除历史记录"
+
+msgid "History cleared"
+msgstr "历史清除"
+
+msgid "Reload blocking lists"
+msgstr "重新加载阻止列表"
+
+msgid "Blocking lists reloaded"
+msgstr "重新加载了阻止列表"
+
+msgid "About this browser"
+msgstr "关于此浏览器"
+
+msgid "What works and what does not"
+msgstr "什么有效、什么无效"
+
+msgid "About the browser"
+msgstr "关于浏览器"
+
+msgid ""
+"GlyphexOS's own web engine: HTML, CSS (including flexbox, media queries and variables), pictures (JPEG, PNG, GIF), secure connections (TLS 1.2), cookies, forms, ad blocking and a reader view.\n"
+"\n"
+"It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
+msgstr ""
+"GlyphexOS自己的网页引擎:HTML、CSS(包括flexbox、媒体查询和变量 ) 、 图片(JPEG、PNG、GIF ) 、 安全连接(TLS 1.2 ) 、 Cookie、表单、广告拦截和读者视图。\n"
+"\n"
+"它运行JavaScript(QuickJS:现代JavaScript、DOM、fetch、WebSockets、canvas、存储 ) , 因此大多数网站和浏览器检查都能正常工作。 没有WebGL、视频或音频,E Ink上最多每秒重绘两次页面。 在这些设置中关闭JavaScript,以便读取更快、更安静。"
+
+msgid "Browser settings"
+msgstr "浏览器设置"
+
+msgid "This link needs JavaScript (turned off in the browser settings)"
+msgstr "此链接需要 JavaScript(在浏览器设置中关闭 )"
+
+msgid "Email and phone links cannot be opened here"
+msgstr "电子邮件和电话链接无法在这里打开"
+
+msgid "Install the Downloads app to open magnet links"
+msgstr "安装下载应用程序以打开磁铁链接"
+
+msgid "Close a tab first (8 at most)"
+msgstr "先关闭一个标签页(最多8个 )"
+
+msgid "Search or enter an address"
+msgstr "搜索或输入地址"
+
+msgid "Search with %s"
+msgstr "使用 %s 搜索"
+
+msgid "Go"
+msgstr "前往"
+
+msgid "Type words to search with %s, or an address such as gutenberg.org."
+msgstr "键入要搜索的词语,使用 %s 或地址(如 gutenberg.org.cn)进行搜索。"
+
+msgid "Search or enter address"
+msgstr "搜索或输入地址"
+
+msgid "Reader · %s"
+msgstr "阅读器 · %s"
+
+msgid "This is the first page"
+msgstr "这是第一页"
+
+msgid "Loading %s…"
+msgstr "加载 %s…"
+
+msgid ""
+"%s%s\n"
+"\n"
+"Tap ✕ at the top to stop."
+msgstr ""
+"%s%s\n"
+"\n"
+"点击顶部的✕可停止。"
+
+msgid "Getting the page's styles"
+msgstr "获取页面的样式"
+
+msgid "Waiting for the site"
+msgstr "等待网站"
+
+msgid "File"
+msgstr "档案"
+
+msgid "This is a file, not a web page (%s, %s)."
+msgstr "这是一个文件,而不是网页(%s, %s )。"
+
+msgid "unknown type"
+msgstr "未知类型"
+
+msgid "Uploading files is not supported yet"
+msgstr "尚不支持上传文件"
+
+msgid "This button does nothing here"
+msgstr "这个按钮在这里什么都不做"
+
+msgid "This button needs JavaScript (turned off in the browser settings)"
+msgstr "此按钮需要JavaScript(在浏览器设置中关闭 )"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "End of the page"
+msgstr "页面结束"
+
+msgid "Page %d of %d"
+msgstr "第 %d 页，共 %d 页"
+
+msgid "Pictures %d/%d"
+msgstr "图片%d/%d"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "%s ad blocked"
+msgid_plural "%s ads blocked"
+msgstr[0] "%s个广告被阻止"
+
+msgid "%sPrivate"
+msgstr "%sPrivate"
+
+msgid "DuckDuckGo Lite"
+msgstr "DuckDuckGo 简体版"
+
+msgid "Brave Search"
+msgstr "勇敢搜索"
+
+msgid "Google (basic)"
+msgstr "谷歌(基础 )"
+
+msgid "Phone (Chrome on Android)"
+msgstr "手机(安卓系统上的Chrome浏览器 )"
+
+msgid "Phone-sized pages; best layout on this screen"
+msgstr "手机尺寸的页面;在这个屏幕上最好的布局"
+
+msgid "Computer (Chrome on Windows)"
+msgstr "电脑(Windows 上的Chrome浏览器 )"
+
+msgid "Full desktop pages (small text)"
+msgstr "桌面全屏(小文字)"
+
+msgid "Honest (GlyphexOS)"
+msgstr "诚实(GlyphexOS )"
+
+msgid "Says what it is; some sites send simpler pages"
+msgstr "说明它是什么;一些网站发送更简单的页面"
+
+msgid "Project Gutenberg (free books)"
+msgstr "古腾堡计划(免费图书 )"
+
+msgid "Standard Ebooks"
+msgstr "标准电子书"
+
+msgid "NPR text-only news"
+msgstr "NPR仅提供文本新闻"
+
+msgid "CNN lite"
+msgstr "CNN简体中文版"
+
+msgid "Hacker News"
+msgstr "黑客新闻"

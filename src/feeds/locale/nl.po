@@ -1,0 +1,290 @@
+# feeds: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "Wereldnieuws"
+
+msgid "Technology"
+msgstr "Technologie"
+
+msgid "Science"
+msgstr "Wetenschap"
+
+msgid "Books and culture"
+msgstr "Boeken en cultuur"
+
+msgid "E-readers and manga"
+msgstr "E-readers en manga"
+
+msgid "Comics"
+msgstr "Strips"
+
+msgid "Essays and long reads"
+msgstr "Essays en lange verhalen"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d nieuw artikel"
+msgstr[1] "%d nieuwe artikelen"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi is uitgeschakeld. Schakel het in de bovenste balk om het nieuws te krijgen."
+
+msgid "Looking for news…"
+msgstr "Op zoek naar nieuws…"
+
+msgid "Nothing new"
+msgstr "Niets nieuws"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d feed heeft niet geantwoord"
+msgstr[1] "%d feeds hebben niet geantwoord"
+
+msgid "Open in the Browser"
+msgstr "Open in de browser"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Installeer de Browser uit de App Store om webpagina's te openen en klik op 'Openen' om de browser te starten. Het adres is gekopieerd."
+
+msgid "OK"
+msgstr "Oké"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Deze feed stuurt alleen de kop. Tik in het midden van de pagina en tik vervolgens op Volledige tekst."
+
+msgid "Loading the whole article…"
+msgstr "Het hele artikel wordt geladen…"
+
+msgid "Not loaded: %s"
+msgstr "Niet geladen: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Er is geen artikeltekst gevonden op deze pagina. De browser kan het tonen."
+
+msgid "The last article"
+msgstr "Het laatste artikel"
+
+msgid "The first article"
+msgstr "Het eerste artikel"
+
+msgid "Copy the address"
+msgstr "Kopieer het adres en plak het op de pagina"
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Starred"
+msgstr "Met sterren"
+
+msgid "Star"
+msgstr "Ster"
+
+msgid "Kept under Starred"
+msgstr "Behouden onder Starred"
+
+msgid "No longer starred"
+msgstr "Niet langer in de hoofdrol"
+
+msgid "Full text"
+msgstr "Volledige tekst"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Text size"
+msgstr "Tekstgrootte"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "All"
+msgstr "Alles"
+
+msgid "Unread"
+msgstr "Ongelezen"
+
+msgid "Mark everything here as read?"
+msgstr "Markeer alles als gelezen?"
+
+msgid "Mark as read"
+msgstr "Markeer als gelezen"
+
+msgid "Nothing unread."
+msgstr "Niets ongelezen."
+
+msgid "Nothing here yet."
+msgstr "Er is hier nog niets."
+
+msgid "Add a feed"
+msgstr "Voeg een feed toe"
+
+msgid "The address of a feed or a website"
+msgstr "Het adres van een feed of website, bijvoorbeeld"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Looking for feeds…"
+msgstr "Op zoek naar feeds…"
+
+msgid "No feed was found there."
+msgstr "Er is daar geen feed gevonden."
+
+msgid "%s added"
+msgstr "%s toegevoegd"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Toegevoegd, maar nog niet geladen: %s"
+
+msgid "Which one?"
+msgstr "Welke?"
+
+msgid "Tap to switch on or off"
+msgstr "Tik om de knop aan of uit te zetten"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d voeding"
+msgstr[1] "%d feeds"
+
+msgid "%d on"
+msgstr "%d op"
+
+msgid "Another feed…"
+msgstr "Nog een feed…"
+
+msgid "By the address of the feed or the website"
+msgstr "Door het adres van de feed of de website"
+
+msgid "Import an OPML file…"
+msgstr "Een OPML-bestand importeren…"
+
+msgid "The list of feeds from another reader"
+msgstr "De lijst met feeds van een andere lezer"
+
+msgid "Choose an OPML file"
+msgstr "Kies een OPML-bestand"
+
+msgid "Add feeds"
+msgstr "Feeds toevoegen"
+
+msgid "Don't notify about new articles"
+msgstr "Niet op de hoogte brengen van nieuwe artikelen"
+
+msgid "Notify about new articles"
+msgstr "Houd mij op de hoogte van nieuwe artikelen"
+
+msgid "Looking for news in the background is now on."
+msgstr "Op de achtergrond op zoek naar nieuws is nu aan."
+
+msgid "Show what the feed sends"
+msgstr "Toont wat de feed verzendt"
+
+msgid "Always load the whole article"
+msgstr "Laad altijd het hele artikel"
+
+msgid "Folder…"
+msgstr "Map…"
+
+msgid "Folder"
+msgstr "Map"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Rename…"
+msgstr "Naam wijzigen…"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Remove %s?"
+msgstr "%s verwijderen?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "De artikelen worden verwijderd, ook de met een ster gemarkeerde."
+
+msgid "Look for news in the background"
+msgstr "Kijk op de achtergrond naar nieuws"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "Terwijl de lezer ingeschakeld is en op wifi staat. Verbruikt een kleine batterij."
+
+msgid "How often"
+msgstr "Hoe vaak"
+
+msgid "every %s"
+msgstr "elke %s"
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "Voor de feeds die u hebt gekozen: houd een feed op het eerste scherm ingedrukt"
+
+msgid "Pictures"
+msgstr "Afbeeldingen"
+
+msgid "Export the list of feeds"
+msgstr "Exporteer de lijst met feeds"
+
+msgid "As an OPML file in Documents"
+msgstr "Als een OPML-bestand in Documenten"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Opgeslagen als Documenten/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Verwijder geladen foto's"
+
+msgid "Deleted"
+msgstr "Verwijderd"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Choose feeds"
+msgstr "Kies feeds"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Nieuws, wetenschap, boeken, stripverhalen, in vele talen; of elke website"
+
+msgid "All articles"
+msgstr "Alle artikelen"
+
+msgid "Checked %s"
+msgstr "%s gecontroleerd"
+
+msgid "Not loaded yet"
+msgstr "Nog niet geladen"
+
+msgid "Last look: %s"
+msgstr "Laatste look: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d feed toegevoegd"
+msgstr[1] "%d feeds toegevoegd"
+
+msgid "not a feed"
+msgstr "geen feed"
+
+msgid "the server answered %d"
+msgstr "de server heeft geantwoord met %d"
+
+msgid "the feed could not be read"
+msgstr "de feed kon niet worden gelezen"

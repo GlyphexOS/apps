@@ -39,7 +39,7 @@ msgid "no connection"
 msgstr "Keine Verbindung"
 
 msgid "Not synced: %s"
-msgstr ""
+msgstr "Nicht synchronisiert: %s"
 
 msgid "%d change sent"
 msgid_plural "%d changes sent"
@@ -113,7 +113,7 @@ msgid "Syncing…"
 msgstr "Synchronisierung…"
 
 msgid "Everything is up to date"
-msgstr "Alles ist auf dem neuesten Stand, alles funktioniert"
+msgstr "Alles ist auf dem neuesten Stand"
 
 msgid "Manga"
 msgstr "Manga"
@@ -131,7 +131,7 @@ msgid "Manhua"
 msgstr "Manhua"
 
 msgid "vol. %s"
-msgstr "Band 1, S. %s"
+msgstr "Vol. %s"
 
 msgid "ch. %s"
 msgstr "Ch. %s"
@@ -140,7 +140,7 @@ msgid "Loading…"
 msgstr "Wird geladen…"
 
 msgid "Not loaded: %s"
-msgstr "Nicht geladen: Nicht beladen: %s"
+msgstr "Nicht geladen: %s"
 
 msgid "Nothing found"
 msgstr "Nichts gefunden"
@@ -155,13 +155,13 @@ msgid "OK"
 msgstr "OK"
 
 msgid "Saving…"
-msgstr ""
+msgstr "Wird gespeichert…"
 
 msgid "Saved"
 msgstr "Gespeichert"
 
 msgid "Not saved: %s"
-msgstr ""
+msgstr "Nicht gespeichert: %s"
 
 msgid "Save"
 msgstr "Speichern"
@@ -173,7 +173,7 @@ msgid "Status"
 msgstr "Status"
 
 msgid "not in your lists"
-msgstr "Hotel La Pergola befindet sich nicht in Ihren Listen"
+msgstr "Es befindet sich nicht in Ihren Listen"
 
 msgid "Chapters read"
 msgstr "Kapitel gelesen"
@@ -206,7 +206,7 @@ msgid "Remove %s?"
 msgstr "%s entfernen?"
 
 msgid "Progress, score and notes on AniList are deleted."
-msgstr "Fortschritt, Punktestand und Notizen auf der AniList werden gelöscht, die Anmeldung wird nicht mehr unterstützt."
+msgstr "Der Fortschritt, die Punktzahl und die Notizen auf der AniList werden gelöscht."
 
 msgid "Remove"
 msgstr "Entfernen"
@@ -239,7 +239,7 @@ msgid "Same characters"
 msgstr "Gleiche Charaktere"
 
 msgid "Source"
-msgstr "Quelle: Quelle"
+msgstr "Quelle"
 
 msgid "Related"
 msgstr "Verwandt"
@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "Herunterladen"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Installieren Sie Manga Downloads aus dem App Store, um Kapitel auf den Reader zu laden und die Manga-Downloads auf Ihrem Gerät zu sehen."
+msgstr "Installieren Sie Manga Downloads aus dem App Store, um Kapitel auf den Reader zu laden."
 
 msgid "spoiler"
 msgstr "Spoiler"
@@ -333,13 +333,13 @@ msgid "not read yet"
 msgstr "Noch nicht gelesen"
 
 msgid "not found on AniList, tap to choose"
-msgstr "Wenn Sie auf AniList nicht gefunden werden, tippen Sie zum Auswählen"
+msgstr "Auf AniList nicht gefunden, tippen Sie zum Auswählen"
 
 msgid "not synced"
 msgstr "nicht synchronisiert"
 
 msgid "matched at the next sync"
-msgstr "Bei der nächsten Synchronisation wird die Übereinstimmung wiederhergestellt"
+msgstr "Bei der nächsten Synchronisation abgeglichen"
 
 msgid "Show on AniList"
 msgstr "Zeigen Sie auf AniList"
@@ -387,13 +387,13 @@ msgid "Signing in on AniList happens on a phone or computer; only the token it g
 msgstr "Die Anmeldung bei AniList erfolgt über ein Smartphone oder einen Computer."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1. Einmal: Öffnen Sie anilist.co/settings/developer und erstellen Sie einen neuen Client. Ein beliebiger Name; als Weiterleitungsadresse schreiben Sie https://anilist.co/api/v2/oauth/pin. Es zeigt eine ID, eine kurze Zahl: Geben Sie sie unten ein."
+msgstr ""
 
 msgid "2.  On the phone or computer open:"
 msgstr "2"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3. Genehmigen und das lange Token kopieren. Bringen Sie es hierher: Kopieren Sie es, während KDE Connect verknüpft ist (dann Einfügen), oder speichern Sie es als Textdatei und legen Sie es in Dokumente mit FTP oder USB."
+msgstr ""
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "Der Token wird nur auf diesem Lesegerät gespeichert und ist ein Jahr lang gültig."
@@ -510,10 +510,10 @@ msgid "Finished series"
 msgstr "Fertiggestellte Serie"
 
 msgid "Manhwa (Korea)"
-msgstr "Manhwa (Korea"
+msgstr "Manhwa (Korea)"
 
 msgid "Manhua (China)"
-msgstr "Manhua (China"
+msgstr "Manhua (China)"
 
 msgid "Light novels"
 msgstr "Light Novels"

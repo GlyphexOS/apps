@@ -1,0 +1,720 @@
+# matrix: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "لا يمكن الوصول إلى خادم ماتريكس في “%s”. تحقق من العنوان والشبكة اللاسلكية."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "لا يسمح هذا الخادم إلا بالدخول الوحيد. دخل على جهاز آخر، واختر رموز الدخول هناك (أو استخدم \"الدخول باستخدام الرموز\")، ثم أدخلها هنا."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS على Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "فشل التسجيل: %s"
+
+msgid "Cannot reach that server."
+msgstr "لا يمكن الوصول إلى ذلك الخادم."
+
+msgid "The server signed this device out."
+msgstr "وقع الخادم على هذا الجهاز."
+
+msgid "Invitation"
+msgstr "دعوة"
+
+msgid "Empty room"
+msgstr "غرفة فارغة"
+
+msgid " and %s others"
+msgstr " و %s آخرين"
+
+msgid "Message deleted"
+msgstr "تم حذف الرسالة"
+
+msgid "Waiting for the key to this message…"
+msgstr "في انتظار المفتاح إلى هذه الرسالة…"
+
+msgid "%s is now %s"
+msgstr "%s أصبح الآن %s"
+
+msgid "%s changed their picture"
+msgstr "%s غيرت صورتها"
+
+msgid " joined"
+msgstr " انضمت"
+
+msgid " left"
+msgstr " يسرى"
+
+msgid " was invited"
+msgstr " ووجهت الدعوة"
+
+msgid " was banned"
+msgstr " تم حظر"
+
+msgid " asked to join"
+msgstr " طلبت الانضمام"
+
+msgid "%s named the room “%s”"
+msgstr "أسم %s الغرفة “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s غير الموضوع"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "الرسائل هنا مشفرة من النهاية إلى النهاية"
+
+msgid "%s created the room"
+msgstr "أنشأ %s الغرفة"
+
+msgid "%s changed the room picture"
+msgstr "%s غير صورة الغرفة"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "أرسل قبل أن يحصل هذا الجهاز على المفتاح: سأسأل أجهزةك الأخرى والمفتاح الاحتياطي…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "تعذر فك التشفير (%s)"
+
+msgid "You"
+msgstr "أنت"
+
+msgid "sent a picture"
+msgstr "أرسلت صورة"
+
+msgid "sent %s"
+msgstr "أرسلت %s"
+
+msgid "a file"
+msgstr "ملف"
+
+msgid "New message"
+msgstr "رسالة جديدة"
+
+msgid "Sent a picture"
+msgstr "أرسلت صورة"
+
+msgid "Sent a file"
+msgstr "أرسلت ملفا"
+
+msgid "Encrypted message"
+msgstr "رسالة مشفرة"
+
+msgid "%s new messages · %s"
+msgstr "%s رسالة جديدة · %s"
+
+msgid "%s invited you to %s"
+msgstr "دعاك %s إلى %s"
+
+msgid "no answer for 150 s"
+msgstr "لم يرد أي رد لمدة 150 ثانية"
+
+msgid "The file is gone."
+msgstr "الملف اختفى."
+
+msgid "The file is larger than 50 MB."
+msgstr "الملف أكبر من 50 ميغابايت."
+
+msgid "Cannot read the file."
+msgstr "لا يمكن قراءة الملف."
+
+msgid "upload failed: %s"
+msgstr "فشل التحميل: %s"
+
+msgid "Cannot read the picture"
+msgstr "لا أستطيع قراءة الصورة"
+
+msgid "the file was changed"
+msgstr "تم تغيير الملف"
+
+msgid "no file"
+msgstr "لا يوجد ملف"
+
+msgid "cannot write %s"
+msgstr "لا يمكن كتابة %s"
+
+msgid "could not decrypt: %s"
+msgstr "لم يتسن فك التشفير: %s"
+
+msgid "Matrix"
+msgstr "ماتريكس"
+
+msgid "Sign in to your account"
+msgstr "تسجيل الدخول إلى حسابك"
+
+msgid "Homeserver"
+msgstr "الخادم المنزلي"
+
+msgid "Login token"
+msgstr "رمز الدخول"
+
+msgid "From another signed-in device"
+msgstr "من جهاز آخر مسجل فيه الدخول"
+
+msgid "User name"
+msgstr "اسم المستخدم"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+msgid "Sign in with a password instead"
+msgstr "دخل بكلمة سر بدلا من ذلك"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "تسجيل الدخول باستخدام رموز (خواديم التسجيل الوحيد)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "يتم تشفير الرسائل من النهاية إلى النهاية على هذا الجهاز. وبعد التسجيل، يمكنك التحقق منه بهاتفك أو حاسوبك، أو بمفتاح استعادة حسابك، لقراءة الرسائل المشفرة القديمة."
+
+msgid "Fill in every field first"
+msgstr "يرجى ملء كل حقل أولا"
+
+msgid "Signing in…"
+msgstr "تسجيل الدخول…"
+
+msgid "Could not sign in"
+msgstr "لم يكن بالإمكان التسجيل"
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "This device is verified"
+msgstr "تم التحقق من هذا الجهاز"
+
+msgid "Could not sign this device: %s"
+msgstr "تعذر التوقيع على هذا الجهاز: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "استعادة المفاتيح من النسخة الاحتياطية…"
+
+msgid "%s room keys restored"
+msgstr "تم استعادة مفاتيح الغرفة %s"
+
+msgid "Recovery key or security passphrase"
+msgstr "مفتاح استرداد أو كلمة سر أمنية"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "فك القفل"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "مفتاح الاسترداد الذي حفظته عندما قمت بإنشاء النسخ الاحتياطي الآمن (48 حرفاً ورقماً في مجموعات من أربعة)، أو عبارة المرور الأمنية."
+
+msgid "Not unlocked"
+msgstr "لم يتم فتح القفل"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "تم فتحه، ولكن لم يكن هناك شيء مخزن فيه"
+
+msgid "Unlocked: %s secrets"
+msgstr "تم فتح: %s أسرار"
+
+msgid "Waiting for your account data…"
+msgstr "في انتظار بيانات حسابك…"
+
+msgid "Verify this device"
+msgstr "تحقق من هذا الجهاز"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "لقراءة رسائلك المشفرة هنا وجعل الآخرين يثقون بهذا الجهاز، تحقق منه بجهاز آخر حيث أنت مسجل فيه أو بمفتاح استعادة."
+
+msgid "Later"
+msgstr "لاحقًا"
+
+msgid "Recovery key"
+msgstr "مفتاح استرداد البيانات"
+
+msgid "Other device"
+msgstr "جهاز آخر"
+
+msgid "Cancelled on the Kobo"
+msgstr "ألغي على جهاز كوبو"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "افتح تطبيق Element (أو أي تطبيق آخر من تطبيقات Matrix) على هاتفك أو حاسوبك. يظهر طلب للتحقق من هذا الجهاز هناك: قبله."
+
+msgid "Waiting for your other device…"
+msgstr "في انتظار جهازك الآخر…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "يريد جهازك “%s” التحقق من هذا الجهاز."
+
+msgid "Not now"
+msgstr "ليس الآن"
+
+msgid "Declined"
+msgstr "رُفض الطلب"
+
+msgid "Verify"
+msgstr "التحقق"
+
+msgid "Connecting to your other device…"
+msgstr "اتصال بجهازك الآخر…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "تحقق من أن جهازك الآخر يظهر نفس الرموز العاطفية، بنفس الترتيب:"
+
+msgid "Numbers: %s"
+msgstr "الأرقام: %s"
+
+msgid "They don't match"
+msgstr "لا يتطابقان"
+
+msgid "They match"
+msgstr "إنهما متطابقان"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "في انتظار تأكيد جهازك الآخر…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "تم التحقق من صحة المعلومات. يمكن لهذا الجهاز الآن قراءة رسائلك المشفرة، وتثق به أجهزةك الأخرى."
+
+msgid "Verification stopped%s"
+msgstr "توقف التحقق %s"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Try again"
+msgstr "حاول مجددًا"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "تحقق من هذا الجهاز بجهاز آخر حيث أنت مسجل (هاتف أو حاسوب). ستقوم بمقارنة بعض الرموز التعبيرية."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Start"
+msgstr "بدء"
+
+msgid "Verification request"
+msgstr "طلب التحقق"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "يريد جهاز آخر من أجهزتك التحقق من هذا الجهاز كوبو، لذا فأنت بحاجة إلى التحقق منه."
+
+msgid "Offline: %s"
+msgstr "خارج الشبكة: %s"
+
+msgid "Connecting…"
+msgstr "جارٍ الاتصال…"
+
+msgid "This device is not verified yet"
+msgstr "لم يتم التحقق من هذا الجهاز بعد"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "هناك الكثير من التطبيقات التي تعمل في الخلفية: يغلق ماتريكس"
+
+msgid "Chats"
+msgstr "الدردشات"
+
+msgid "New chat with…"
+msgstr "محادثة جديدة مع…"
+
+msgid "Start a chat with"
+msgstr "ابدأ محادثة مع"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr ""
+
+msgid "Creating the chat…"
+msgstr "إنشاء الدردشة…"
+
+msgid "Join a room…"
+msgstr "انضم إلى غرفة…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "عنوان الغرفة"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "انضموا"
+
+msgid "Joining…"
+msgstr "الانضمام إلى…"
+
+msgid "From %s"
+msgstr "من %s"
+
+msgid "muted"
+msgstr "مكتم"
+
+msgid "%s invited you."
+msgstr "لقد دعاك %s."
+
+msgid "Decline"
+msgstr "انخفاض"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "لا توجد محادثات بعد. انقر فوق + لبدء إحداها."
+
+msgid "Loading your chats…"
+msgstr "تحميل محادثاتك…"
+
+msgid "That chat is not available"
+msgstr "هذا الدردشة غير متاح"
+
+msgid "Encrypted · "
+msgstr "مشفرة · "
+
+msgid "%s members"
+msgstr "%s أعضاء"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "امسحوا إلى اليمين أو انقر هنا للرسائل الأقدم"
+
+msgid "Beginning of the conversation"
+msgstr "بداية المحادثة"
+
+msgid "a message"
+msgstr "أرسل رسالة"
+
+msgid "Sending…"
+msgstr "إرسال…"
+
+msgid "Loading the picture…"
+msgstr "تحميل الصورة…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap للتنزيل"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "لم يرسل: %s (احمل لإعادة المحاولة)"
+
+msgid "(edited)"
+msgstr "(منقح)"
+
+msgid "Loading older messages…"
+msgstr "تحميل رسائل أقدم…"
+
+msgid "Opening the picture…"
+msgstr "فتح الصورة…"
+
+msgid "Could not open: %s"
+msgstr "لم يكن من الممكن فتح: %s"
+
+msgid "Picture from %s"
+msgstr "الصورة من %s"
+
+msgid "Downloading %s…"
+msgstr "تنزيل %s…"
+
+msgid "the file"
+msgstr "الملف"
+
+msgid "Download failed: %s"
+msgstr "فشل التنزيل: %s"
+
+msgid "Download complete"
+msgstr "تم الانتهاء من التنزيل"
+
+msgid "%s is in Downloads"
+msgstr "%s في قائمة التنزيلات"
+
+msgid "Edit message"
+msgstr "تحرير الرسالة"
+
+msgid "Reply to %s"
+msgstr "الرد على %s"
+
+msgid "Message"
+msgstr "رسالة"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Send"
+msgstr "إرسال"
+
+msgid "Send again"
+msgstr "أرسل مرة أخرى"
+
+msgid "Reply"
+msgstr "الرد"
+
+msgid "React…"
+msgstr "رد الفعل…"
+
+msgid "React"
+msgstr "رد الفعل"
+
+msgid "👍  Thumbs up"
+msgstr "👍  إبهام إلى الأعلى"
+
+msgid "❤  Heart"
+msgstr "❤  القلب"
+
+msgid "😂  Laugh"
+msgstr "ضحك"
+
+msgid "😮  Surprised"
+msgstr "😮 متفاجئ"
+
+msgid "🎉  Party"
+msgstr "🎉  حفلة"
+
+msgid "😢  Sad"
+msgstr "😢 حزين"
+
+msgid "👎  Thumbs down"
+msgstr "👎  إبهام إلى أسفل"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete this message?"
+msgstr "هل تريد حذف هذه الرسالة؟"
+
+msgid "It is removed for everyone in the chat."
+msgstr "ويتم إزالته بالنسبة للجميع في المحادثة."
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "From: %s"
+msgstr "من: %s"
+
+msgid "Sent: %s"
+msgstr "أرسلت: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "مشفرة: لم يتم فك التشفير بعد"
+
+msgid "Encrypted (end-to-end)"
+msgstr "مشفرة (من النهاية إلى النهاية)"
+
+msgid "Event: %s"
+msgstr "الحدث: %s"
+
+msgid "Write an encrypted message…"
+msgstr ""
+
+msgid "Write a message…"
+msgstr "أكتب رسالة…"
+
+msgid "Send a file"
+msgstr "إرسال ملف"
+
+msgid "Topic"
+msgstr "موضوع"
+
+msgid "End-to-end encrypted"
+msgstr "تشفير من النهاية إلى النهاية"
+
+msgid "Not encrypted"
+msgstr "غير مشفرة"
+
+msgid "Only the people here can read the messages"
+msgstr "لا يستطيع سوى الأشخاص الموجودين هنا قراءة الرسائل، ولا يستطيع غيرهم قراءتها"
+
+msgid "The server can read the messages"
+msgstr "ويمكن للخادوم قراءة الرسائل، ويستطيع الخادم قراءة الرسائل"
+
+msgid "Notifications: off"
+msgstr "الإخطارات: غير موجودة"
+
+msgid "Notifications: on"
+msgstr "الإخطارات: تشغيل"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "انقر لتحويلهم إلى %s لهذا الدردشة"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "اترك هذا الدردشة"
+
+msgid "Leave “%s”?"
+msgstr "هل تريد ترك “%s”؟"
+
+msgid "You stop receiving its messages."
+msgstr "وتتوقف عن تلقي رسائله."
+
+msgid "Leave"
+msgstr "إجازة"
+
+msgid "Chat"
+msgstr "الدردشة"
+
+msgid "On"
+msgstr "مفعّل"
+
+msgid "Off"
+msgstr "متوقف"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  انقر لتغيير اسمك"
+
+msgid "Display name"
+msgstr "الاسم الظاهري"
+
+msgid "Name changed"
+msgstr "الاسم تغير"
+
+msgid "Profile picture"
+msgstr "صورة الشخصية"
+
+msgid "Choose a picture with the file manager"
+msgstr "اختار صورة من مدير الملفات"
+
+msgid "Your profile picture"
+msgstr "صورة ملفك الشخصي"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "New messages in the system notifications"
+msgstr "الرسائل الجديدة في إشعارات النظام"
+
+msgid "Show message text in notifications"
+msgstr "أظهر نص الرسالة في الإخطارات"
+
+msgid "Keep running in the background"
+msgstr "استمر في التشغيل في الخلفية"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "يحافظ ترك التطبيق على اتصاله (للإشعارات). مطفأ: يغلقه الخروج."
+
+msgid "Send read receipts"
+msgstr "إرسال إشعارات القراءة"
+
+msgid "Others see when you read their messages"
+msgstr "يرى الآخرون عندما تقرأ رسائلهم، ويعرفون أنك تقوم بقراءة رسائلهم"
+
+msgid "This device: %s"
+msgstr "هذا الجهاز: %s"
+
+msgid "not verified"
+msgstr "لم يتم التحقق"
+
+msgid "Key %s…"
+msgstr "المفتاح %s…"
+
+msgid "Verify with another device"
+msgstr "تحقق من ذلك بجهاز آخر"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "قارن رمز التعبير العاطفي مع هاتفك أو حاسوبك"
+
+msgid "Use recovery key or passphrase"
+msgstr "استخدم مفتاح الاسترداد أو العبارة المرورية"
+
+msgid "Verifies this device and restores old messages"
+msgstr "يتحقق من هذا الجهاز ويستعيد الرسائل القديمة"
+
+msgid "Restore messages from key backup"
+msgstr "استعادة الرسائل من نسخة احتياطية للمفتاح"
+
+msgid "%s room keys on this device"
+msgstr "%s مفاتيح الغرفة على هذا الجهاز"
+
+msgid "Sessions"
+msgstr "الدورات"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "أجهزةك المسجلة: أعيد تسميتها، خروج"
+
+msgid "Loading your sessions…"
+msgstr "تحميل جلساتك…"
+
+msgid " (this device)"
+msgstr " (هذا الجهاز)"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Session name"
+msgstr "اسم الجلسة"
+
+msgid "Renamed"
+msgstr "أعيد تسميته"
+
+msgid "Sign out this session"
+msgstr "أخرج من هذه الجلسة"
+
+msgid "Your password (to confirm)"
+msgstr "كلمة المرور الخاصة بك (لتأكيدها)"
+
+msgid "Sign out"
+msgstr "تسجيل الخروج"
+
+msgid "Signed out"
+msgstr "تم التوقيع على الخروج"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "لا يمكن قراءة الرسائل المشفرة هنا بعد ذلك ما لم تتحقق من ذلك مرة أخرى"
+
+msgid "Sign out of %s?"
+msgstr "هل تريد الخروج من %s؟"
+
+msgid "This device's keys are deleted."
+msgstr "تم حذف مفاتيح هذا الجهاز."
+
+msgid "Signing out…"
+msgstr "خروج…"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "عميل ماتريكس لنظام التشغيل GlyphexOS · التشفير: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "مصفوفة لنظام التشغيل GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"الخادوم: %s\n"
+"الجهاز: %s\n"
+"مفتاح الهوية: %s"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Uploading your picture…"
+msgstr ""
+
+msgid "Profile picture changed"
+msgstr "تغيرت صورة الحساب"
+
+msgid "Sending %s…"
+msgstr "إرسال %s…"
+
+msgid "Not sent: %s"
+msgstr "لم يرسل: %s"
+
+msgid "Wi-Fi connected"
+msgstr "اتصال لاسلكي متاح"
+
+msgid "woke up"
+msgstr "استيقظت"

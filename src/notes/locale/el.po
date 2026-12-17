@@ -1,0 +1,153 @@
+# notes: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "Άτυπη σημείωση"
+
+msgid "Could not save: %s"
+msgstr "Δεν ήταν δυνατή η αποθήκευση: %s"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid "Today %s"
+msgstr "Σήμερα %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Σελίδα %d από %d  ·  "
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Delete “%s”?"
+msgstr "Διαγραφή “%s”;"
+
+msgid "The note is deleted from the SD card."
+msgstr "Η σημείωση διαγράφεται από την κάρτα."
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Note deleted"
+msgstr "Η σημείωση διαγράφηκε"
+
+msgid "New note"
+msgstr "Νέα σημείωση"
+
+msgid "The first line is the title…"
+msgstr "Η πρώτη γραμμή είναι ο τίτλος…"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "The book is no longer in the library"
+msgstr "Το βιβλίο δεν βρίσκεται πλέον στη βιβλιοθήκη, αλλά είναι διαθέσιμο στο διαδίκτυο"
+
+msgid "Cannot open the book"
+msgstr "Δεν είναι δυνατό το άνοιγμα του βιβλίου"
+
+msgid "Bookmark: %s"
+msgstr "Σελιδοδείκτης: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "Αγαπημένο κεφάλαιο: %s"
+
+msgid "%s note%s"
+msgstr ""
+
+msgid "Open book"
+msgstr "Ανοιχτό βιβλίο"
+
+msgid "Edit note"
+msgstr "Επεξεργασία σημείωσης"
+
+msgid "Add note"
+msgstr "Προσθήκη σημείωσης"
+
+msgid "Note"
+msgstr "Σημείωση"
+
+msgid "Delete this %s?"
+msgstr "Διαγραφή αυτού του %s;"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Book"
+msgstr "Βιβλίο"
+
+msgid "note"
+msgstr "σημείωση"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "Highlights"
+msgstr "Επισημάνσεις"
+
+msgid "Notes"
+msgstr "Σημειώσεις"
+
+msgid "Bookmarks"
+msgstr "Σελιδοδείκτες"
+
+msgid "Favourites"
+msgstr "Αγαπημένα"
+
+msgid "Nothing here."
+msgstr "Δεν υπάρχει τίποτα εδώ."
+
+msgid "Add a note about this book"
+msgstr "Προσθέστε μια σημείωση σχετικά με αυτό το βιβλίο"
+
+msgid "Note on %s"
+msgstr "Σημείωση για το %s"
+
+msgid "the book"
+msgstr "το βιβλίο"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Δεν υπάρχουν σημειώσεις βιβλίου ακόμα. Κατά την ανάγνωση, κρατήστε πατημένο το πλήκτρο μιας λέξης για να την επισημάνετε ή να προσθέσετε μια σημείωση."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Δεν υπάρχουν αγαπημένα ακόμα. Επιλέξτε κείμενο σε ένα βιβλίο και πατήστε το αστέρι ή κρατήστε πατημένο ένα κεφάλαιο στον πίνακα περιεχομένων."
+
+msgid "My notes"
+msgstr "Οι σημειώσεις μου"
+
+msgid "Book notes"
+msgstr "Σημειώσεις βιβλίου"
+
+msgid "(empty)"
+msgstr "(άδειο)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s αποκορύφωμα"
+msgstr[1] "%s στιγμιότυπα"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s σημείωση"
+msgstr[1] "%s σημειώσεις"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s σελιδοδείκτης"
+msgstr[1] "%s σελιδοδείκτες"
+
+msgid "%s favourite%s"
+msgstr ""
+
+msgid "Rename"
+msgstr "Μετονομασία"
+
+msgid "Rename note"
+msgstr "Μετονομασία σημείωσης"

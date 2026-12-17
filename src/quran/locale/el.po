@@ -1,0 +1,589 @@
+# quran: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Mecca"
+msgstr ""
+
+msgid "Madina"
+msgstr ""
+
+msgid "Fajr"
+msgstr "Πυρκαγιά"
+
+msgid "Sunrise"
+msgstr "Ανατολή ηλίου"
+
+msgid "Dhuhr"
+msgstr "Ντουχρ"
+
+msgid "Asr"
+msgstr "Ασρ"
+
+msgid "Maghrib"
+msgstr "Μαγκρέμπ"
+
+msgid "Isha"
+msgstr "Ίσα"
+
+msgid "Prayer time"
+msgstr "Ώρα προσευχής"
+
+msgid "Where are you?"
+msgstr "Πού είσαι;"
+
+msgid "Cities in your time zone; it stays on this reader"
+msgstr "Πόλεις στη ζώνη ώρας σας"
+
+msgid "No city found. Search, or enter the coordinates."
+msgstr "Δεν βρέθηκε πόλη. Αναζήτηση ή εισάγετε τις συντεταγμένες."
+
+msgid "City"
+msgstr "Πόλη"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Coordinates"
+msgstr "Συντεταγμένες"
+
+msgid "Latitude, longitude"
+msgstr "Γεωγραφικό πλάτος, γεωγραφικό μήκος"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Two numbers, for example 51.5, -0.12"
+msgstr "Δύο αριθμοί, για παράδειγμα 51.5, -0.12"
+
+msgid "Reminder on (tap to turn off)"
+msgstr "Υπενθύμιση ενεργή (πατήστε για να απενεργοποιήσετε)"
+
+msgid "Tap for a reminder"
+msgstr "Πατήστε για υπενθύμιση"
+
+msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
+msgstr "Χτυπάει εκείνη την ώρα, ακόμα και όταν ο αναγνώστης κοιμάται. Ανοίξτε την εφαρμογή κάθε λίγες μέρες: οι ώρες αλλάζουν ανάλογα με την εποχή."
+
+msgid "Place"
+msgstr "Τόπος"
+
+msgid "Method"
+msgstr "Μέθοδος"
+
+msgid "Fajr %s°"
+msgstr ""
+
+msgid "Isha %d min after Maghrib"
+msgstr ""
+
+msgid "Isha %s°"
+msgstr ""
+
+msgid "How Fajr and Isha are worked out"
+msgstr "Πώς δουλεύονται το Φατζρ και η Ίσα"
+
+msgid "Hanafi (later)"
+msgstr "Χαναφί (αργότερα)"
+
+msgid "Shafi, Maliki, Hanbali"
+msgstr "Σαφί, Μαλίκι, Χανμπάλι"
+
+msgid "Adjust by minutes"
+msgstr "Ρυθμίστε ανά λεπτά"
+
+msgid "To match your mosque"
+msgstr "Για να ταιριάζει με το τζαμί σας"
+
+msgid "%+d minutes"
+msgstr ""
+
+msgid "Today"
+msgstr "Σήμερα"
+
+msgid "Prayer times"
+msgstr "Ώρες προσευχής"
+
+msgid "Qibla"
+msgstr "Κιμπέλα"
+
+msgid "N"
+msgstr "N"
+
+msgid "E"
+msgstr "E"
+
+msgid "S"
+msgstr "S"
+
+msgid "W"
+msgstr "W"
+
+msgid "%d° from north"
+msgstr ""
+
+msgid "%d km to Makkah"
+msgstr ""
+
+msgid "Face the sun, then turn %d° to the right."
+msgstr ""
+
+msgid "Face the sun, then turn %d° to the left."
+msgstr ""
+
+msgid "The sun is down: use a compass and turn from north to the arrow."
+msgstr "Ο ήλιος έχει δύσει: χρησιμοποιήστε μια πυξίδα και στρίψτε από το βορρά προς το βέλος."
+
+msgid "Adjust"
+msgstr "Ρυθμίστε"
+
+msgid "The month began"
+msgstr "Ο μήνας άρχισε"
+
+msgid "2 days later"
+msgstr "2 ημέρες αργότερα"
+
+msgid "1 day later"
+msgstr "1 ημέρα αργότερα"
+
+msgid "As calculated"
+msgstr "Όπως υπολογίστηκε"
+
+msgid "1 day earlier"
+msgstr "1 ημέρα νωρίτερα"
+
+msgid "2 days earlier"
+msgstr "2 ημέρες νωρίτερα"
+
+msgid "%d times"
+msgstr ""
+
+msgid "Once"
+msgstr "Μία φορά"
+
+msgid "Morning adhkar"
+msgstr "Καλημέρα"
+
+msgid "Evening adhkar"
+msgstr "Βραδινό άντκαρ"
+
+msgid "Duas of the Quran"
+msgstr "Δούας του Κορανίου"
+
+msgid "Tasbih"
+msgstr "Τασμπίχ"
+
+msgid "Phrase"
+msgstr "Φράση"
+
+msgid "Tap anywhere to count  ·  %d in all"
+msgstr ""
+
+msgid "33 + 33 + 34: done"
+msgstr "33 + 33 + 34: έγινε"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d κεφάλαιο"
+msgstr[1] "%d κεφάλαια"
+
+msgid "Hadith %d–%d"
+msgstr "Χαντίθ %d-%d"
+
+msgid "Loading…"
+msgstr "Φόρτωση…"
+
+msgid "Not loaded: %s"
+msgstr "Χωρίς φορτίο: %s"
+
+msgid "The last chapter"
+msgstr "Το τελευταίο κεφάλαιο"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Hadith"
+msgstr "Χαντίθ"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Al-Kahf 10, 2:255, or words"
+msgstr "Αλ-Καάφ 10, 2:255, ή λέξεις"
+
+msgid "Searching…"
+msgstr "Αναζήτηση…"
+
+msgid "Nothing found. Load a translation to search in your language."
+msgstr "Δεν βρέθηκε τίποτα. Ανεβάστε μια μετάφραση για να κάνετε αναζήτηση στη γλώσσα σας."
+
+msgid "Nothing found."
+msgstr "Δεν βρέθηκε τίποτα."
+
+msgid "Bookmarks and notes"
+msgstr "Σελιδοδείκτες και σημειώσεις"
+
+msgid "Hold a verse while reading to bookmark it or write a note."
+msgstr "Κρατήστε ένα εδάφιο ενώ το διαβάζετε για να το προσθέσετε στους σελιδοδείκτες σας ή να γράψετε μια σημείωση."
+
+msgid "Finish the Quran in…"
+msgstr "Ολοκληρώστε το Κοράνι σε…"
+
+msgid "30 days"
+msgstr "30 ημέρες"
+
+msgid "a juz a day"
+msgstr "ένα χυμό την ημέρα"
+
+msgid "7 days"
+msgstr "7 ημέρες"
+
+msgid "a manzil a day"
+msgstr "ένα μανζίλ την ημέρα"
+
+msgid "60 days"
+msgstr "60 ημέρες"
+
+msgid "90 days"
+msgstr "90 ημέρες"
+
+msgid "6 months"
+msgstr "6 μήνες"
+
+msgid "a year"
+msgstr "ένα χρόνο"
+
+msgid "Day %d of %d"
+msgstr "Μέρα %d από %d"
+
+msgid "You have finished the Quran. May it be accepted."
+msgstr "Έχετε τελειώσει το Κοράνι. Ας γίνει δεκτή."
+
+msgid "Read so far: %d%%"
+msgstr "Διαβάστε μέχρι στιγμής: %d%%"
+
+msgid "Today's part is done."
+msgstr "Το σημερινό μέρος τελείωσε."
+
+msgid "Today: from %s to %s"
+msgstr ""
+
+msgid "Verses count when you turn past them, in order."
+msgstr "Οι στίχοι μετράνε όταν τους προσπερνάτε, με τη σειρά που γράφτηκαν."
+
+msgid "Stop the plan"
+msgstr "Σταματήστε το σχέδιο"
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Read"
+msgstr "Διάβασμα"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Text"
+msgstr "Κείμενο"
+
+msgid "Layout, size, translations, tafsir"
+msgstr "Διάταξη, μέγεθος, μεταφράσεις, ερμηνεία"
+
+msgid "Place, method, reminders"
+msgstr "Τόπος, μέθοδος, υπενθυμίσεις"
+
+msgid "Delete loaded tafsirs and hadith"
+msgstr "Διαγράψτε φορτωμένα ταφσέρ και χαντίθ"
+
+msgid "They are loaded again when you open them"
+msgstr "Φορτώνονται ξανά όταν τα ανοίγετε, οπότε δεν χρειάζεται να τα ανοίγετε ξανά"
+
+msgid "Delete them?"
+msgstr "Να τα διαγράψετε;"
+
+msgid "Translations, bookmarks and notes stay."
+msgstr "Οι μεταφράσεις, οι σελιδοδείκτες και οι σημειώσεις παραμένουν."
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Deleted"
+msgstr "Διαγράφηκε"
+
+msgid "About"
+msgstr "Σχετικά"
+
+msgid "Quran"
+msgstr "Κοράνι"
+
+msgid ""
+"Arabic text: Tanzil Project (tanzil.net), Uthmani, unchanged. Translations, tafsirs and hadith: the open collections quran-api and hadith-api by fawazahmed0 and tafsir_api by spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (CC BY). Font: Amiri Quran (SIL Open Font License).\n"
+"\n"
+"Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
+msgstr ""
+
+msgid "CONTINUE READING"
+msgstr "ΣΥΝΕΧΊΣΤΕ ΝΑ ΔΙΑΒΆΖΕΤΕ"
+
+msgid "START READING"
+msgstr "ΞΕΚΙΝΉΣΤΕ ΝΑ ΔΙΑΒΆΖΕΤΕ"
+
+msgid "%s in %s"
+msgstr ""
+
+msgid "Tap to choose your city and see the prayer times."
+msgstr "Πατήστε για να επιλέξετε την πόλη σας και δείτε τις ώρες προσευχής."
+
+msgid "VERSE OF THE DAY"
+msgstr "ΣΤΊΧΟΣ ΤΗΣ ΗΜΈΡΑΣ"
+
+msgid "Surahs"
+msgstr "Σούρες"
+
+msgid "Plan"
+msgstr "Σχέδιο"
+
+msgid "Bookmarks"
+msgstr "Σελιδοδείκτες"
+
+msgid "Duas"
+msgstr "Δύο"
+
+msgid "Adhkar"
+msgstr "Αντχκάρ"
+
+msgid "Hijri calendar"
+msgstr "Ημερολόγιο Χίτζρι"
+
+msgid "Revealed in %s  ·  %d verses"
+msgstr ""
+
+msgid "prostration"
+msgstr "κατάπτωση"
+
+msgid "Explained together with verse %d"
+msgstr ""
+
+msgid "This tafsir says nothing about this verse."
+msgstr "Αυτό το εφαρµογή δεν λέει τίποτα για αυτό το στίχο."
+
+msgid "Other tafsir"
+msgstr "Άλλες ερμηνείες"
+
+msgid "Choose a tafsir"
+msgstr "Επιλέξτε μια μετάφραση"
+
+msgid "In every translation you have"
+msgstr "Σε κάθε μετάφραση που έχετε"
+
+msgid "Tafsir"
+msgstr "Ερμηνεία"
+
+msgid "Remove bookmark"
+msgstr "Κατάργηση σελιδοδείκτη"
+
+msgid "Bookmark"
+msgstr "Σελιδοδείκτης"
+
+msgid "Edit note"
+msgstr "Επεξεργασία σημείωσης"
+
+msgid "Add a note"
+msgstr "Προσθέστε μια σημείωση"
+
+msgid "Every translation"
+msgstr "Κάθε μετάφραση"
+
+msgid "academic, by a non-Muslim"
+msgstr "ακαδημαϊκό, από μη μουσουλμάνο"
+
+msgid "get"
+msgstr "παίρνω"
+
+msgid "Loading %s…"
+msgstr "Φόρτωση %s…"
+
+msgid "%s is ready"
+msgstr "Το %s είναι έτοιμο"
+
+msgid "Remove %s"
+msgstr "Αφαιρέστε το %s"
+
+msgid "Another language…"
+msgstr "Μια άλλη γλώσσα…"
+
+msgid "Get a translation…"
+msgstr "Λήψη μετάφρασης…"
+
+msgid "290 translations in 97 languages"
+msgstr "290 μεταφράσεις σε 97 γλώσσες"
+
+msgid "Translations"
+msgstr "Μεταφράσεις"
+
+msgid "Up to three under each verse; hold one to remove it"
+msgstr "Έως τρεις κάτω από κάθε στίχο"
+
+msgid "Verse by verse with translation"
+msgstr "Στίχο προς στίχο με μετάφραση"
+
+msgid "Verse by verse, Arabic only"
+msgstr "Στίχο προς στίχο, μόνο στα αραβικά"
+
+msgid "Flowing, like the mushaf"
+msgstr "Ρέει, σαν το μουσάφ"
+
+msgid "Layout"
+msgstr "Διάταξη"
+
+msgid "Text size"
+msgstr "Μέγεθος κειμένου"
+
+msgid "Translations and transliteration"
+msgstr "Μεταφράσεις και μεταγραφές"
+
+msgid "none"
+msgstr "κανένα"
+
+msgid "Choose a translation?"
+msgstr "Επιλέξτε μια μετάφραση;"
+
+msgid "The Arabic text is on the reader. Translations in 97 languages can be loaded over Wi-Fi and stay here."
+msgstr "Το αραβικό κείμενο βρίσκεται στον αναγνώστη. Μεταφράσεις σε 97 γλώσσες μπορούν να φορτωθούν μέσω και να παραμείνουν εδώ."
+
+msgid "Choose"
+msgstr "Επιλογή"
+
+msgid "This is the beginning"
+msgstr "Αυτή είναι η αρχή"
+
+msgid "The end of the Quran"
+msgstr "Το τέλος του Κορανίου"
+
+msgid "Juz %d  ·  page %d"
+msgstr ""
+
+msgid "Show all"
+msgstr "Εμφάνιση όλων"
+
+msgid "Memorise"
+msgstr "Απομνημονεύστε"
+
+msgid "Recite, then tap a verse to check it."
+msgstr "Απαγγείλατε και μετά αγγίξτε ένα εδάφιο για να το ελέγξετε."
+
+msgid "Marked"
+msgstr "Σημειωμένο"
+
+msgid "Mark"
+msgstr "Μάρκο"
+
+msgid "%d verse"
+msgid_plural "%d verses"
+msgstr[0] "%dος στίχος"
+msgstr[1] "%d στίχοι"
+
+msgid "Juz %d"
+msgstr ""
+
+msgid "Page %d"
+msgstr ""
+
+msgid "Juz"
+msgstr "Ιουστίνος"
+
+msgid "Page"
+msgstr "Σελίδα"
+
+msgid "Page of the mushaf (1–604)"
+msgstr "Σελίδα του μουσάφ (1–604)"
+
+msgid "Go"
+msgstr "Μετάβαση"
+
+msgid "There are 604 pages."
+msgstr "Υπάρχουν 604 σελίδες."
+
+msgid "No longer memorised"
+msgstr "Δεν απομνημονεύεται πλέον"
+
+msgid "I know it by heart"
+msgstr "Το ξέρω απ' έξω"
+
+msgid "the download is damaged"
+msgstr "το αρχείο λήψης είναι κατεστραμμένο"
+
+msgid "Muharram"
+msgstr "Μουχαρράμ"
+
+msgid "Safar"
+msgstr "Σαφάρ"
+
+msgid "Rabi al-Awwal"
+msgstr "Ραμπί αλ-Αουάλ"
+
+msgid "Rabi al-Thani"
+msgstr "Ραμπί αλ-Θανί"
+
+msgid "Jumada al-Ula"
+msgstr "Μουχάμμαντ αλ-Ουλά"
+
+msgid "Jumada al-Akhirah"
+msgstr "Τζούντα αλ-Ακίρα"
+
+msgid "Rajab"
+msgstr "Ρατζάμ"
+
+msgid "Shaban"
+msgstr "Σαμπάν"
+
+msgid "Ramadan"
+msgstr "Ραμαζάνι"
+
+msgid "Shawwal"
+msgstr "Σάββατο"
+
+msgid "Dhu al-Qadah"
+msgstr "Ζου αλ-Κάντα"
+
+msgid "Dhu al-Hijjah"
+msgstr "Ζου αλ-Χιτζά"
+
+msgid "Islamic New Year"
+msgstr "Ισλαμικό Νέο Έτος"
+
+msgid "Day of Ashura"
+msgstr "Ημέρα της Ασούρα"
+
+msgid "Mawlid an-Nabi"
+msgstr "Μαουλίντ αλ-Νάμπι"
+
+msgid "Isra and Miraj"
+msgstr "Ίρα και Μίρατζ"
+
+msgid "Mid-Shaban"
+msgstr "Μέσα του Σαμπάν"
+
+msgid "First day of Ramadan"
+msgstr "Πρώτη μέρα του Ραμαζανιού"
+
+msgid "Laylat al-Qadr (27th night)"
+msgstr "Λαϊλάτ αλ-Κάντρ (27η νύχτα)"
+
+msgid "Eid al-Fitr"
+msgstr "Εΐντ αλ Φιτρ"
+
+msgid "The Hajj begins"
+msgstr "Το Χατζ αρχίζει"
+
+msgid "Day of Arafah"
+msgstr "Ημέρα της Αράφα"
+
+msgid "Eid al-Adha"
+msgstr "Εΐντ αλ-Άντα"

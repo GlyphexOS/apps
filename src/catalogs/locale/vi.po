@@ -1,0 +1,285 @@
+# catalogs: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "75"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "Những tác phẩm cổ điển, được in và chỉnh sửa cẩn thận"
+
+msgid "Newest"
+msgstr "Mới nhất"
+
+msgid "Most popular"
+msgstr "Được ưa chuộng nhất"
+
+msgid "Fiction"
+msgstr "Tiểu thuyết"
+
+msgid "Science Fiction"
+msgstr "Khoa học viễn tưởng"
+
+msgid "Fantasy"
+msgstr "Tưởng tượng"
+
+msgid "Mystery"
+msgstr "Bí ẩn"
+
+msgid "Adventure"
+msgstr "Phiêu lưu"
+
+msgid "Philosophy"
+msgstr "Triết học"
+
+msgid "Poetry"
+msgstr "Thơ"
+
+msgid "Drama"
+msgstr "Kịch"
+
+msgid "Short stories"
+msgstr "Tiểu thuyết ngắn"
+
+msgid "Children's"
+msgstr "Trẻ em"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "Hàng triệu cuốn sách được quét, còn có truyện tranh và tạp chí"
+
+msgid "Most downloaded"
+msgstr "Tải về nhiều nhất"
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Comics"
+msgstr "Truyện tranh"
+
+msgid "Pulp magazines"
+msgstr "Tạp chí Pulp"
+
+msgid "Cookbooks"
+msgstr "Sách nấu ăn"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "Văn bản của thư viện Wikimedia, bằng ngôn ngữ của bạn"
+
+msgid "Books under Creative Commons licences"
+msgstr "Sách dưới giấy phép Creative Commons"
+
+msgid "Research papers, as PDF"
+msgstr "Các bài báo nghiên cứu, như PDF"
+
+msgid "Computer science"
+msgstr "Khoa học máy tính"
+
+msgid "Physics"
+msgstr "Vật lý"
+
+msgid "Mathematics"
+msgstr "Toán học"
+
+msgid "Biology"
+msgstr "Sinh học"
+
+msgid "Economics"
+msgstr "Kinh tế học"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "Trong calibre: Cài đặt/đặt tên > Tạo thư mục"
+
+msgid "Your Calibre-Web address"
+msgstr "Địa chỉ Calibre-Web của bạn"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "Địa chỉ OPDS từ cài đặt tài khoản Kavita của bạn"
+
+msgid "Comics and manga server"
+msgstr "Truyện tranh và manga server"
+
+msgid "calibre OPDS PHP server"
+msgstr "máy chủ PHP calibre OPDS"
+
+msgid "Another OPDS catalogue"
+msgstr "Một danh mục OPDS khác"
+
+msgid "By its address"
+msgstr "Theo địa chỉ của nó"
+
+msgid "In your library"
+msgstr "Trong thư viện của anh"
+
+msgid "“%s” is in your library"
+msgstr "“%s” đang nằm trong thư viện của bạn"
+
+msgid "Download failed"
+msgstr "Tải xuống thất bại"
+
+msgid "Not loaded: %s"
+msgstr "Không tải: %s"
+
+msgid "the server sent something else"
+msgstr "máy chủ gửi thứ gì đó khác"
+
+msgid "Loading “%s”"
+msgstr "Đang tải “%s”"
+
+msgid "Read"
+msgstr "Đọc"
+
+msgid "Looking…"
+msgstr "Nhìn…"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Nothing to download"
+msgstr "Không có gì để tải về"
+
+msgid "Other formats"
+msgstr "Các định dạng khác"
+
+msgid "Formats"
+msgstr "Định dạng"
+
+msgid "Search %s"
+msgstr "Tìm kiếm %s"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "Đặt tên người dùng và mật khẩu: giữ máy chủ trên màn hình đầu tiên."
+
+msgid "Nothing here"
+msgstr "Không có gì cả"
+
+msgid "Filter"
+msgstr "Lọc"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "Wi-Fi đã tắt. Bật nó lên ở thanh bên trên."
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Search the free libraries"
+msgstr "Tìm kiếm trong các thư viện miễn phí"
+
+msgid "Searching…"
+msgstr "Đang tìm…"
+
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Address"
+msgstr "Địa chỉ"
+
+msgid "User name"
+msgstr "Tên người dùng"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Try it"
+msgstr "Thử đi"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "It works"
+msgstr "Nó có tác dụng rồi"
+
+msgid "No connection"
+msgstr "Không có kết nối"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"Máy đọc và máy tính phải ở cùng một mạng Wi-Fi. Địa chỉ có mở trong trình duyệt không?"
+
+msgid "Remove this server"
+msgstr "Xoá máy chủ này"
+
+msgid "New server"
+msgstr "Máy chủ mới"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "Which kind of server?"
+msgstr "- Kiểu máy chủ nào?"
+
+msgid "Folder for books"
+msgstr "Thư mục cho sách"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "Truyện tranh đi đến Manga, trong một thư mục của loạt phim của họ"
+
+msgid "Folder inside Books"
+msgstr "Thư mục bên trong Sách"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "The libraries on the first screen"
+msgstr "Thư viện trên màn hình đầu tiên"
+
+msgid "Catalogs"
+msgstr "Catalogue"
+
+msgid "Loading"
+msgstr "Đang tải"
+
+msgid "Your servers"
+msgstr "Máy chủ của anh"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "Thêm khẩu súng của bạn, Komga hoặc Kavita"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "Hoặc bất kỳ danh mục nào khác với OPDS"
+
+msgid "Free libraries"
+msgstr "Thư viện miễn phí"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "máy chủ yêu cầu tên người dùng và mật khẩu (hoặc từ chối)"
+
+msgid "the server answered %d"
+msgstr "máy chủ trả lời %d"
+
+msgid "not a catalogue"
+msgstr "không phải là một danh mục"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "đây không phải là một danh mục (OPDS)"
+
+msgid "this catalogue has no search"
+msgstr "catalogue này không có tính năng tìm kiếm"

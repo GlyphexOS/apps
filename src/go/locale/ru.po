@@ -1,0 +1,171 @@
+# go: ru
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Новичок"
+
+msgid "Easy"
+msgstr "Лёгкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Hard"
+msgstr "Сложный"
+
+msgid "Expert"
+msgstr "Эксперт"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Думает до двенадцати секунд на ход"
+
+msgid "A draw"
+msgstr "Ничья"
+
+msgid "Black wins"
+msgstr "Выигрывают черные"
+
+msgid "White wins"
+msgstr "Белые выигрывают"
+
+msgid "You win"
+msgstr "Вы победили"
+
+msgid "The computer wins"
+msgstr "Выигрывает компьютер"
+
+msgid "By %d points."
+msgstr "На %d очков."
+
+msgid "By %s points."
+msgstr "На %s очков."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Оценка площади: живые камни и места вокруг них. Небольшие квадраты на доске показывают, кто что получает; камни с квадратом другого цвета считаются мертвыми."
+
+msgid "The computer passes"
+msgstr "Компьютер проходит"
+
+msgid "The computer gives up."
+msgstr "Компьютер сдается."
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "New game"
+msgstr "Новая игра"
+
+msgid "Thinking…"
+msgstr "Думает…"
+
+msgid "The game is over"
+msgstr "Игра закончена"
+
+msgid "Tap again to play there"
+msgstr "Нажмите еще раз"
+
+msgid "Black to play"
+msgstr "Чёрные играть"
+
+msgid "White to play"
+msgstr "Белые играют"
+
+msgid "Your turn"
+msgstr "Ваш ход"
+
+msgid "took %d"
+msgstr "заняло %d"
+
+msgid "komi %s"
+msgstr "как %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ко: Сначала играй где-нибудь еще"
+
+msgid "That stone would have no liberties"
+msgstr "Этот камень не имел бы никаких свобод"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "%d stones for Black"
+msgstr "%d камней для черных"
+
+msgid "Board"
+msgstr "Доска"
+
+msgid "A quarter of an hour"
+msgstr "Четверть часа"
+
+msgid "Play against"
+msgstr "Играть против"
+
+msgid "The computer"
+msgstr "Компьютер"
+
+msgid "A friend, on this reader"
+msgstr "Друг, на этом читателе"
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "You are"
+msgstr "Ты"
+
+msgid "Black (begins)"
+msgstr "Чёрный (начинает)"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Handicap"
+msgstr "Хандикап"
+
+msgid "Komi"
+msgstr "Коми"
+
+msgid "Points White gets for playing second"
+msgstr "Очки белые получают за игру второй"
+
+msgid "Pass"
+msgstr "Проход"
+
+msgid "Pass?"
+msgstr "Прошел?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Когда оба проходят один за другим, игра заканчивается и считается."
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Hint"
+msgstr "Подсказка"
+
+msgid "Nothing left to gain: pass."
+msgstr "Ничего не осталось."
+
+msgid "Count"
+msgstr "Счёт"
+
+msgid "Even"
+msgstr "Четыре"
+
+msgid "Black leads by %s"
+msgstr ""
+
+msgid "White leads by %s"
+msgstr ""
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Игроки по очереди помещают камень на точку. Соединенные камни без пустого места рядом с ними снимаются. Позиция не может быть повторена сразу (ко). Пас, когда не осталось ничего выиграть; после двух пасов тот, кто держит больше доски, побеждает, а белые получают коми наверху."
+
+msgid "OK"
+msgstr "Ладно"

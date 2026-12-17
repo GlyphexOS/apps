@@ -1,0 +1,149 @@
+# gomoku: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Lätt"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Hard"
+msgstr "Svår"
+
+msgid "Custom"
+msgstr "Egen"
+
+msgid "Two players"
+msgstr "Två spelare"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Du (%s) mot datorn · %s"
+
+msgid "Thinking…"
+msgstr "Tänker…"
+
+msgid "%s to play"
+msgstr "%s att spela"
+
+msgid "Black"
+msgstr "Svart"
+
+msgid "White"
+msgstr "Vit"
+
+msgid "Your move"
+msgstr "Det är ditt drag"
+
+msgid "Five or more in a row wins"
+msgstr "Fem eller fler symboler i rad ger vinst"
+
+msgid "Exactly five in a row wins"
+msgstr "Exakt fem i rad vinner"
+
+msgid "%s wins"
+msgstr "%s vinner"
+
+msgid "You win!"
+msgstr "Du vinner!"
+
+msgid "The computer wins"
+msgstr "Datorn vinner"
+
+msgid "Look"
+msgstr "Titta"
+
+msgid "New game"
+msgstr "Nytt spel"
+
+msgid "Draw: the board is full"
+msgstr "Oavgjort: brädet är fullt"
+
+msgid "Look ahead (at most)"
+msgstr "Se framåt (på sin höjd)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s drag"
+msgstr[1] "%s drag"
+
+msgid "Thinking time"
+msgstr "Tid att tänka"
+
+msgid "%s s at most"
+msgstr "%s s som mest"
+
+msgid "Moves considered"
+msgstr "Övervägda drag"
+
+msgid "Randomness"
+msgstr "Slumpmässighet"
+
+msgid "Attack or defence"
+msgstr "Anfall eller försvar"
+
+msgid "Custom computer"
+msgstr "Anpassad dator"
+
+msgid "Gomoku"
+msgstr "Gomoku"
+
+msgid "five or more"
+msgstr "fem eller fler"
+
+msgid "exactly five"
+msgstr "exakt fem"
+
+msgid "Level"
+msgstr "Nivå"
+
+msgid "Thinks a few seconds"
+msgstr "Tänkte några sekunder"
+
+msgid "Opponent"
+msgstr "Motståndare"
+
+msgid "The computer"
+msgstr "Datorn"
+
+msgid "A friend on this reader"
+msgstr "En vän på denna läsare"
+
+msgid "Who starts"
+msgstr "Vem börjar"
+
+msgid "You (black)"
+msgstr "Du (svart)"
+
+msgid "Random"
+msgstr "Slumpvis"
+
+msgid "Rules"
+msgstr "Regler"
+
+msgid "Five or more in a row"
+msgstr "Fem eller fler i rad"
+
+msgid "Exactly five"
+msgstr "Exakt fem"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Exakt fem (överlinjer vinner inte)"
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s vann, %s förlorade på %s"
+
+msgid "No games yet"
+msgstr "Inga spel ännu"
+
+msgid "Undo"
+msgstr "Ångra"
+
+msgid "Options"
+msgstr "Alternativ"

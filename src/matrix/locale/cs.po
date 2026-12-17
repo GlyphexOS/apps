@@ -1,0 +1,720 @@
+# matrix: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Nelze se dostat na server Matrix na „%s“”. Zkontrolujte adresu a Wi-Fi."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Tento server umožňuje pouze jednotné přihlašování. Přihlaste se na jiném zařízení, vytvořte si tam přihlašovací token (nebo použijte možnost „Přihlásit pomocí tokenu“) a zadejte jej sem."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS na Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Přihlášení se nezdařilo: %s"
+
+msgid "Cannot reach that server."
+msgstr "K tomuto serveru nelze přistupovat."
+
+msgid "The server signed this device out."
+msgstr "Server toto zařízení odhlásil."
+
+msgid "Invitation"
+msgstr "Pozvánka"
+
+msgid "Empty room"
+msgstr "Prázdná místnost"
+
+msgid " and %s others"
+msgstr " a %s dalších"
+
+msgid "Message deleted"
+msgstr "Zpráva smazána"
+
+msgid "Waiting for the key to this message…"
+msgstr "Čekám na klíč k této zprávě…"
+
+msgid "%s is now %s"
+msgstr "%s je nyní %s"
+
+msgid "%s changed their picture"
+msgstr "%s si aktualizoval"
+
+msgid " joined"
+msgstr " připojil"
+
+msgid " left"
+msgstr " vlevo"
+
+msgid " was invited"
+msgstr " byl pozván"
+
+msgid " was banned"
+msgstr " byl zakázán"
+
+msgid " asked to join"
+msgstr " požádal o připojení"
+
+msgid "%s named the room “%s”"
+msgstr "%s pojmenovaly místnost „%s“”"
+
+msgid "%s changed the topic"
+msgstr "%s změnil téma"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Zprávy jsou zde šifrovány end-to-end"
+
+msgid "%s created the room"
+msgstr "%s vytvořil místnost"
+
+msgid "%s changed the room picture"
+msgstr "%s změnil obrázek místnosti"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Odesláno předtím, než toto zařízení obdrželo klíč: zeptá se na vaše ostatní zařízení a zálohu klíče…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Nelze dešifrovat (%s)"
+
+msgid "You"
+msgstr "Vy"
+
+msgid "sent a picture"
+msgstr "poslal fotku"
+
+msgid "sent %s"
+msgstr "odesláno %s"
+
+msgid "a file"
+msgstr "soubor"
+
+msgid "New message"
+msgstr "Nová zpráva"
+
+msgid "Sent a picture"
+msgstr "Poslal fotku"
+
+msgid "Sent a file"
+msgstr "Odeslal jsem soubor"
+
+msgid "Encrypted message"
+msgstr "Šifrovaná zpráva"
+
+msgid "%s new messages · %s"
+msgstr "%s nových zpráv · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s vás pozval na %s"
+
+msgid "no answer for 150 s"
+msgstr "žádná odpověď na 150 s"
+
+msgid "The file is gone."
+msgstr "Soubor je pryč."
+
+msgid "The file is larger than 50 MB."
+msgstr "Soubor je větší než 50 MB."
+
+msgid "Cannot read the file."
+msgstr "Soubor nelze přečíst."
+
+msgid "upload failed: %s"
+msgstr "upload failed: %s"
+
+msgid "Cannot read the picture"
+msgstr "Nelze načíst obrázek"
+
+msgid "the file was changed"
+msgstr "soubor byl změněn"
+
+msgid "no file"
+msgstr "žádný soubor"
+
+msgid "cannot write %s"
+msgstr "nelze zapsat %s"
+
+msgid "could not decrypt: %s"
+msgstr "nelze dešifrovat: %s"
+
+msgid "Matrix"
+msgstr "Matrix"
+
+msgid "Sign in to your account"
+msgstr "Přihlaste se ke svému účtu"
+
+msgid "Homeserver"
+msgstr "Domácí server"
+
+msgid "Login token"
+msgstr "Přihlašovací token"
+
+msgid "From another signed-in device"
+msgstr "Z jiného přihlášeného zařízení"
+
+msgid "User name"
+msgstr "Uživatelské jméno"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Sign in"
+msgstr "Přihlásit se"
+
+msgid "Sign in with a password instead"
+msgstr "Místo toho se přihlaste pomocí hesla"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Přihlaste se pomocí tokenu (servery jednotného přihlašování)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Zprávy jsou na tomto zařízení šifrovány end-to-end. Po přihlášení můžete ověřit svůj účet pomocí telefonu nebo počítače, případně pomocí obnovovacího klíče, abyste si mohli přečíst starší šifrované zprávy."
+
+msgid "Fill in every field first"
+msgstr "Nejprve vyplňte všechna pole"
+
+msgid "Signing in…"
+msgstr "Přihlašuji se…"
+
+msgid "Could not sign in"
+msgstr "Nelze se přihlásit"
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "This device is verified"
+msgstr "Toto zařízení je ověřeno"
+
+msgid "Could not sign this device: %s"
+msgstr "Nelze podepsat toto zařízení: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Obnovování klíčů ze zálohy…"
+
+msgid "%s room keys restored"
+msgstr "Klíče místnosti %s byly obnoveny"
+
+msgid "Recovery key or security passphrase"
+msgstr "Obnovovací klíč nebo bezpečnostní heslo"
+
+msgid "EsTc …"
+msgstr "EsTc … EsTc…"
+
+msgid "Unlock"
+msgstr "Odemknout"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Obnovovací klíč, který jste uložili při nastavování zabezpečeného zálohování (48 písmen a číslic ve skupinách po čtyřech), nebo bezpečnostní heslo."
+
+msgid "Not unlocked"
+msgstr "Není odemčené"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Odemčené, ale nic tam nebylo uloženo"
+
+msgid "Unlocked: %s secrets"
+msgstr "Odemknuto: %s secrets"
+
+msgid "Waiting for your account data…"
+msgstr "Čekám na údaje o vašem účtu…"
+
+msgid "Verify this device"
+msgstr "Ověřte toto zařízení"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "Chcete-li si zde číst své šifrované zprávy a umožnit ostatním, aby tomuto zařízení důvěřovali, ověřte jej pomocí jiného zařízení, na kterém jste přihlášeni, nebo pomocí svého obnovovacího klíče."
+
+msgid "Later"
+msgstr "Později"
+
+msgid "Recovery key"
+msgstr "Obnovovací klíč"
+
+msgid "Other device"
+msgstr "Jiné zařízení"
+
+msgid "Cancelled on the Kobo"
+msgstr "Zrušeno na Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Otevřete Element (nebo jinou aplikaci Matrix) na telefonu nebo počítači. Zobrazí se žádost o ověření tohoto zařízení: přijměte ji."
+
+msgid "Waiting for your other device…"
+msgstr "Čekám na vaše druhé zařízení…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Vaše zařízení „%s“ chce ověřit toto."
+
+msgid "Not now"
+msgstr "Teď ne"
+
+msgid "Declined"
+msgstr "Zamítnuto"
+
+msgid "Verify"
+msgstr "Ověřte"
+
+msgid "Connecting to your other device…"
+msgstr "Připojování k vašemu druhému zařízení…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Zkontrolujte, zda se na druhém zařízení zobrazují stejné emotikony ve stejném pořadí:"
+
+msgid "Numbers: %s"
+msgstr "Čísla: %s"
+
+msgid "They don't match"
+msgstr "Neshodují se"
+
+msgid "They match"
+msgstr "Hodí se"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Čekám na potvrzení od vašeho druhého zařízení…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Ověřeno. Toto zařízení nyní může číst vaše šifrované zprávy a je důvěryhodné pro ostatní zařízení."
+
+msgid "Verification stopped%s"
+msgstr "Ověření zastaveno %s"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Try again"
+msgstr "Zkusit znovu"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Ověřte toto zařízení pomocí jiného zařízení, na kterém jste přihlášeni (telefon nebo počítač). Budete porovnávat několik emoji."
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Start"
+msgstr "Začít"
+
+msgid "Verification request"
+msgstr "Žádost o ověření"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "Další z vašich zařízení chce ověřit toto Kobo."
+
+msgid "Offline: %s"
+msgstr "Offline: %s"
+
+msgid "Connecting…"
+msgstr "Připojování…"
+
+msgid "This device is not verified yet"
+msgstr "Toto zařízení ještě není ověřeno"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "Na pozadí běží příliš mnoho aplikací: Matrix se zavře, protože na pozadí běží příliš mnoho aplikací"
+
+msgid "Chats"
+msgstr "Chaty"
+
+msgid "New chat with…"
+msgstr "Nový chat s…"
+
+msgid "Start a chat with"
+msgstr "Začněte chatovat s"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Matrix ID vypadá jako @name:server"
+
+msgid "Creating the chat…"
+msgstr "Vytváření chatu…"
+
+msgid "Join a room…"
+msgstr "Přidejte se do místnosti…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Adresa pokoje"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Přidejte se"
+
+msgid "Joining…"
+msgstr "Připojuji se…"
+
+msgid "From %s"
+msgstr "Od %s"
+
+msgid "muted"
+msgstr "ztlumeno"
+
+msgid "%s invited you."
+msgstr "%s vás pozval."
+
+msgid "Decline"
+msgstr "Zamítnuto"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Zatím žádné chaty. Klepnutím na + spustíte nový."
+
+msgid "Loading your chats…"
+msgstr "Načítám vaše chaty…"
+
+msgid "That chat is not available"
+msgstr "Tento chat není k dispozici"
+
+msgid "Encrypted · "
+msgstr "Šifrované · "
+
+msgid "%s members"
+msgstr "%s členů"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Přejeďte prstem doprava nebo klepněte sem pro zobrazení starších zpráv"
+
+msgid "Beginning of the conversation"
+msgstr "Začátek konverzace"
+
+msgid "a message"
+msgstr "zpráva"
+
+msgid "Sending…"
+msgstr "Odesílání…"
+
+msgid "Loading the picture…"
+msgstr "Načítám obrázek…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap ke stažení"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Neodeslané: %s (podržte pro opakování)"
+
+msgid "(edited)"
+msgstr "(editováno)"
+
+msgid "Loading older messages…"
+msgstr "Načítání starších zpráv…"
+
+msgid "Opening the picture…"
+msgstr "Otevírám obrázek…"
+
+msgid "Could not open: %s"
+msgstr "Nelze otevřít: %s"
+
+msgid "Picture from %s"
+msgstr "Obrázek z %s"
+
+msgid "Downloading %s…"
+msgstr "Stahuji %s…"
+
+msgid "the file"
+msgstr "soubor"
+
+msgid "Download failed: %s"
+msgstr "Stahování se nezdařilo: %s"
+
+msgid "Download complete"
+msgstr "Stahování je dokončeno"
+
+msgid "%s is in Downloads"
+msgstr "%s je v části Stahování"
+
+msgid "Edit message"
+msgstr "Upravit zprávu"
+
+msgid "Reply to %s"
+msgstr "Odpověď pro %s"
+
+msgid "Message"
+msgstr "Zpráva"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Send"
+msgstr "Odeslat"
+
+msgid "Send again"
+msgstr "Odeslat znovu"
+
+msgid "Reply"
+msgstr "Odpověď"
+
+msgid "React…"
+msgstr "Reagovat…"
+
+msgid "React"
+msgstr "Reag"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Palce nahoru"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂  Směj se"
+
+msgid "😮  Surprised"
+msgstr "😮  Překvapený"
+
+msgid "🎉  Party"
+msgstr "🎉  Párty"
+
+msgid "😢  Sad"
+msgstr "😢  Smutné"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Palec dolů"
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete this message?"
+msgstr "Smazat tuto zprávu?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Je odstraněn pro všechny v chatu."
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "From: %s"
+msgstr "Od: %s"
+
+msgid "Sent: %s"
+msgstr "Posláno: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Šifrované: zatím není dešifrováno"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Šifrované (end-to-end)"
+
+msgid "Event: %s"
+msgstr "Událost: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Napsat šifrovanou zprávu…"
+
+msgid "Write a message…"
+msgstr "Napište vzkaz…"
+
+msgid "Send a file"
+msgstr "Odeslat soubor"
+
+msgid "Topic"
+msgstr "Téma"
+
+msgid "End-to-end encrypted"
+msgstr "Šifrování end-to-end"
+
+msgid "Not encrypted"
+msgstr "Není šifrováno"
+
+msgid "Only the people here can read the messages"
+msgstr "Zprávy mohou číst pouze lidé zde, takže je nemůžete přečíst"
+
+msgid "The server can read the messages"
+msgstr "Server může zprávy číst"
+
+msgid "Notifications: off"
+msgstr "Oznámení: vypnuto"
+
+msgid "Notifications: on"
+msgstr "Oznámení: zapnuto"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Klepnutím na ně je pro tento chat změníte na %s"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Opusťte tento chat"
+
+msgid "Leave “%s”?"
+msgstr "Opustit „%s“?"
+
+msgid "You stop receiving its messages."
+msgstr "Přestanete dostávat jeho zprávy."
+
+msgid "Leave"
+msgstr "Odejděte"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  klepnutím změníte své jméno"
+
+msgid "Display name"
+msgstr "Zobrazované jméno"
+
+msgid "Name changed"
+msgstr "Změna jména"
+
+msgid "Profile picture"
+msgstr "Profilový obrázek"
+
+msgid "Choose a picture with the file manager"
+msgstr "Vyberte obrázek pomocí správce souborů"
+
+msgid "Your profile picture"
+msgstr "Váš profilový obrázek"
+
+msgid "Notifications"
+msgstr "Oznámení"
+
+msgid "New messages in the system notifications"
+msgstr "Nové zprávy v systémových oznámeních"
+
+msgid "Show message text in notifications"
+msgstr "Zobrazit text zprávy v oznámeních"
+
+msgid "Keep running in the background"
+msgstr "Běh na pozadí"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Ukončením aplikace zůstane připojena (pro oznámení). Vypnuto: opuštěním se zavře."
+
+msgid "Send read receipts"
+msgstr "Odesílání potvrzení o přečtení"
+
+msgid "Others see when you read their messages"
+msgstr ""
+
+msgid "This device: %s"
+msgstr "Toto zařízení: %s"
+
+msgid "not verified"
+msgstr "neověřeno"
+
+msgid "Key %s…"
+msgstr "Klíč %s…"
+
+msgid "Verify with another device"
+msgstr "Ověřte si to na jiném zařízení"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Porovnejte emoji s telefonem nebo počítačem"
+
+msgid "Use recovery key or passphrase"
+msgstr "Použijte obnovovací klíč nebo heslo"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Ověří toto zařízení a obnoví staré zprávy"
+
+msgid "Restore messages from key backup"
+msgstr "Obnovení zpráv ze zálohy klíče"
+
+msgid "%s room keys on this device"
+msgstr "%s klíče pokoje na tomto zařízení"
+
+msgid "Sessions"
+msgstr "Sessions"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Vaše přihlášená zařízení: přejmenovat, odhlásit"
+
+msgid "Loading your sessions…"
+msgstr "Načítání vašich relací…"
+
+msgid " (this device)"
+msgstr " (toto zařízení)"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Session name"
+msgstr "Název relace"
+
+msgid "Renamed"
+msgstr "Přejmenováno"
+
+msgid "Sign out this session"
+msgstr "Odhlaste se z této relace"
+
+msgid "Your password (to confirm)"
+msgstr "Vaše heslo (pro potvrzení)"
+
+msgid "Sign out"
+msgstr "Odhlásit se"
+
+msgid "Signed out"
+msgstr "Odhlášen"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Šifrované zprávy jsou zde nečitelné, dokud je znovu neověříte"
+
+msgid "Sign out of %s?"
+msgstr "Chcete se odhlásit z %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Klíče tohoto zařízení jsou smazány."
+
+msgid "Signing out…"
+msgstr "Odhlašuji se…"
+
+msgid "About"
+msgstr "O aplikaci"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Matrix klient pro GlyphexOS · šifrování: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Matrix pro GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Server: %s\n"
+"Zařízení: %s\n"
+"Klíč identity: %s"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Uploading your picture…"
+msgstr "Nahrávám váš obrázek…"
+
+msgid "Profile picture changed"
+msgstr "Změnil jsem svůj profilový obrázek"
+
+msgid "Sending %s…"
+msgstr "Odesílání %s…"
+
+msgid "Not sent: %s"
+msgstr "Neodeslané: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi připojeno"
+
+msgid "woke up"
+msgstr "probudil"

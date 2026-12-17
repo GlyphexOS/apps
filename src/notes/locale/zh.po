@@ -1,0 +1,150 @@
+# notes: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "无标题笔记"
+
+msgid "Could not save: %s"
+msgstr "无法保存: %s"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Today %s"
+msgstr "今天 %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "第 %d 页，共 %d 页  ·  "
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete “%s”?"
+msgstr "删除 “ %s ”？"
+
+msgid "The note is deleted from the SD card."
+msgstr "便条将从SD卡中删除。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Note deleted"
+msgstr "注删除"
+
+msgid "New note"
+msgstr "新注"
+
+msgid "The first line is the title…"
+msgstr "第一行是标题…"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "The book is no longer in the library"
+msgstr "该书不再在图书馆，已被删除"
+
+msgid "Cannot open the book"
+msgstr "无法打开该图书"
+
+msgid "Bookmark: %s"
+msgstr "书签: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "最喜欢的章节: %s"
+
+msgid "%s note%s"
+msgstr "%s 注释%s"
+
+msgid "Open book"
+msgstr "打开书"
+
+msgid "Edit note"
+msgstr "编辑注释"
+
+msgid "Add note"
+msgstr "添加笔记"
+
+msgid "Note"
+msgstr "笔记"
+
+msgid "Delete this %s?"
+msgstr "删除此 %s？"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Book"
+msgstr "书"
+
+msgid "note"
+msgstr "注"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Highlights"
+msgstr "高亮"
+
+msgid "Notes"
+msgstr "笔记"
+
+msgid "Bookmarks"
+msgstr "书签"
+
+msgid "Favourites"
+msgstr "收藏"
+
+msgid "Nothing here."
+msgstr "这里什么都没有."
+
+msgid "Add a note about this book"
+msgstr "添加关于这本书的注释"
+
+msgid "Note on %s"
+msgstr "关于 %s 的注释"
+
+msgid "the book"
+msgstr "书"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "尚无书籍注释。 阅读时,按住单词以突出显示或添加注释;按住页面右上角以将其标记为书签。"
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "还没有收藏夹。 选择图书中的文本并点按星号,或在目录中按住某个章节。"
+
+msgid "My notes"
+msgstr "我的笔记"
+
+msgid "Book notes"
+msgstr "书本笔记"
+
+msgid "(empty)"
+msgstr "(空 )"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s个亮点"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s个书签"
+
+msgid "%s favourite%s"
+msgstr "%s 收藏夹%s"
+
+msgid "Rename"
+msgstr "重命名"
+
+msgid "Rename note"
+msgstr "重命名笔记"

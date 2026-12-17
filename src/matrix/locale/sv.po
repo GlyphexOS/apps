@@ -1,0 +1,720 @@
+# matrix: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "Det går inte att nå en Matrix-server på ”%s. Kontrollera adressen och wifi-nätverket."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "Den här servern tillåter endast enkel inloggning. Logga in på en annan enhet, skapa ett inloggningstoken där (eller använd ”Logga in med ett token”) och ange det här."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS på Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "Inloggningen misslyckades: %s"
+
+msgid "Cannot reach that server."
+msgstr "Det går inte att nå den servern."
+
+msgid "The server signed this device out."
+msgstr "Servern har loggat ut den här enheten."
+
+msgid "Invitation"
+msgstr "Inbjudan"
+
+msgid "Empty room"
+msgstr "Tomt rum"
+
+msgid " and %s others"
+msgstr " och %s andra"
+
+msgid "Message deleted"
+msgstr "Meddelandet har tagits bort"
+
+msgid "Waiting for the key to this message…"
+msgstr "Väntar på nyckeln till detta meddelande…"
+
+msgid "%s is now %s"
+msgstr "%s är nu %s"
+
+msgid "%s changed their picture"
+msgstr "%s har uppdaterat sin bild"
+
+msgid " joined"
+msgstr " gick med"
+
+msgid " left"
+msgstr " vänster"
+
+msgid " was invited"
+msgstr " var inbjuden"
+
+msgid " was banned"
+msgstr " blev förbjudet"
+
+msgid " asked to join"
+msgstr " bad om att få gå med"
+
+msgid "%s named the room “%s”"
+msgstr "%s har gett rummet namnet ”%s"
+
+msgid "%s changed the topic"
+msgstr "%s har ändrat ämnet"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "Meddelanden här är änd-till-än-krypterade"
+
+msgid "%s created the room"
+msgstr "%s skapade rummet"
+
+msgid "%s changed the room picture"
+msgstr "%s har uppdaterat rumsbilden"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "Skickat innan den här enheten fick nyckeln: frågar dina andra enheter och nyckelbackup…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "Det gick inte att dekryptera (%s)"
+
+msgid "You"
+msgstr "Du"
+
+msgid "sent a picture"
+msgstr "skickade en bild"
+
+msgid "sent %s"
+msgstr "sänt %s"
+
+msgid "a file"
+msgstr "en fil"
+
+msgid "New message"
+msgstr "Nytt meddelande"
+
+msgid "Sent a picture"
+msgstr "Skickat en bild"
+
+msgid "Sent a file"
+msgstr "Skickat en fil"
+
+msgid "Encrypted message"
+msgstr "Krypterat meddelande"
+
+msgid "%s new messages · %s"
+msgstr "%s nya meddelanden · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s har bjudit in dig till %s"
+
+msgid "no answer for 150 s"
+msgstr "inget svar på 150 s"
+
+msgid "The file is gone."
+msgstr "Filen är borta."
+
+msgid "The file is larger than 50 MB."
+msgstr "Filen är större än 50 MB."
+
+msgid "Cannot read the file."
+msgstr "Det går inte att läsa filen."
+
+msgid "upload failed: %s"
+msgstr "uppladdningen misslyckades: %s"
+
+msgid "Cannot read the picture"
+msgstr "Det går inte att läsa bilden"
+
+msgid "the file was changed"
+msgstr "filen ändrades"
+
+msgid "no file"
+msgstr "ingen fil"
+
+msgid "cannot write %s"
+msgstr "kan inte skriva %s"
+
+msgid "could not decrypt: %s"
+msgstr "det gick inte att dekryptera: %s"
+
+msgid "Matrix"
+msgstr "Matrix"
+
+msgid "Sign in to your account"
+msgstr "Logga in på ditt konto"
+
+msgid "Homeserver"
+msgstr "Hemserver"
+
+msgid "Login token"
+msgstr "Inloggningstoken"
+
+msgid "From another signed-in device"
+msgstr "Från en annan inloggad enhet"
+
+msgid "User name"
+msgstr "Användarnamn"
+
+msgid "@name:matrix.org or name"
+msgstr "@namn:matrix"
+
+msgid "Password"
+msgstr "Lösenord"
+
+msgid "Sign in"
+msgstr "Logga in"
+
+msgid "Sign in with a password instead"
+msgstr "Logga in med ett lösenord istället"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "Logga in med ett token (singelinloggningsservrar)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "Meddelanden är heltäckande krypterade på den här enheten. När du har loggat in kan du verifiera det med din telefon eller dator, eller med din återställningsnyckel, för att läsa äldre krypterade meddelanden."
+
+msgid "Fill in every field first"
+msgstr "Fyll i alla fält först"
+
+msgid "Signing in…"
+msgstr "Loggar in…"
+
+msgid "Could not sign in"
+msgstr "Det gick inte att logga in"
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "This device is verified"
+msgstr "Denna enhet är verifierad"
+
+msgid "Could not sign this device: %s"
+msgstr "Det gick inte att signera den här enheten: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "Återställer nycklar från säkerhetskopian…"
+
+msgid "%s room keys restored"
+msgstr "%s rumsnycklar återställda"
+
+msgid "Recovery key or security passphrase"
+msgstr "Återställningsnyckel eller säkerhetslösenfras"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "Lås upp"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "Återställningsnyckeln du sparade när du konfigurerade säker säkerhetskopiering (48 bokstäver och siffror i grupper om fyra) eller din lösenfras."
+
+msgid "Not unlocked"
+msgstr "Inte upplåst"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "Låst upp, men inget var lagrat där"
+
+msgid "Unlocked: %s secrets"
+msgstr "Olåst: %s hemligheter"
+
+msgid "Waiting for your account data…"
+msgstr "Väntar på dina kontouppgifter…"
+
+msgid "Verify this device"
+msgstr "Kontrollera den här enheten"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "För att läsa dina krypterade meddelanden här och låta andra lita på den här enheten, verifiera den med en annan enhet där du är inloggad eller med din återställningsnyckel."
+
+msgid "Later"
+msgstr "Senare"
+
+msgid "Recovery key"
+msgstr "Återställningsnyckel"
+
+msgid "Other device"
+msgstr "Annan enhet"
+
+msgid "Cancelled on the Kobo"
+msgstr "Avbruten på Kobo"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "Öppna Element (eller en annan Matrix-app) på din telefon eller dator. En begäran om att verifiera den här enheten visas där: acceptera det."
+
+msgid "Waiting for your other device…"
+msgstr "Väntar på din andra enhet…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "Din enhet ”%s” vill verifiera den här."
+
+msgid "Not now"
+msgstr "Inte nu"
+
+msgid "Declined"
+msgstr "Avslag"
+
+msgid "Verify"
+msgstr "Verifiera"
+
+msgid "Connecting to your other device…"
+msgstr "Ansluta till din andra enhet…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "Kontrollera att den andra enheten visar samma emoji, i samma ordning:"
+
+msgid "Numbers: %s"
+msgstr "Siffror: %s"
+
+msgid "They don't match"
+msgstr "De stämmer inte överens"
+
+msgid "They match"
+msgstr "De matchar"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "Väntar på att din andra enhet ska bekräfta…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "Verifierad. Den här enheten kan nu läsa dina krypterade meddelanden och är betrodd av dina andra enheter."
+
+msgid "Verification stopped%s"
+msgstr "Verifieringen stoppades%s"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Try again"
+msgstr "Försök igen"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "Verifiera den här enheten med en annan enhet där du är inloggad (telefon eller dator). Du kommer att jämföra några emoji."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Start"
+msgstr "Starta"
+
+msgid "Verification request"
+msgstr "Begäran om verifiering"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "En annan av dina enheter vill verifiera denna Kobo, så du måste verifiera den."
+
+msgid "Offline: %s"
+msgstr "Offline: %s"
+
+msgid "Connecting…"
+msgstr "Ansluter…"
+
+msgid "This device is not verified yet"
+msgstr "Denna enhet är inte verifierad ännu"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "För många appar körs i bakgrunden: Matrix stängs, och du kan inte använda andra appar"
+
+msgid "Chats"
+msgstr "Chatt"
+
+msgid "New chat with…"
+msgstr "Ny chatt med…"
+
+msgid "Start a chat with"
+msgstr "Börja chatta med"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "Ett matrisid ser ut som @namn:server"
+
+msgid "Creating the chat…"
+msgstr "Skapa chatten…"
+
+msgid "Join a room…"
+msgstr "Gå med i ett rum…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "Rummets adress"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "Gå med"
+
+msgid "Joining…"
+msgstr "Går med…"
+
+msgid "From %s"
+msgstr "Från %s"
+
+msgid "muted"
+msgstr "avstängd"
+
+msgid "%s invited you."
+msgstr "%s har bjudit in dig."
+
+msgid "Decline"
+msgstr "Avslag"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "Inga chattar än. Tryck på + för att starta en."
+
+msgid "Loading your chats…"
+msgstr "Laddar dina chattar…"
+
+msgid "That chat is not available"
+msgstr "Den chatten är inte tillgänglig"
+
+msgid "Encrypted · "
+msgstr "Krypterad · "
+
+msgid "%s members"
+msgstr "%s medlemmar"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "Svep åt höger eller tryck här för att se äldre meddelanden"
+
+msgid "Beginning of the conversation"
+msgstr "Början på konversationen"
+
+msgid "a message"
+msgstr "ett meddelande"
+
+msgid "Sending…"
+msgstr "Skickar…"
+
+msgid "Loading the picture…"
+msgstr "Laddar bilden…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap för att ladda ner"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "Inte skickat: %s (håll ned för att försöka igen)"
+
+msgid "(edited)"
+msgstr "(redigerad)"
+
+msgid "Loading older messages…"
+msgstr "Läser in äldre meddelanden…"
+
+msgid "Opening the picture…"
+msgstr "Öppnar bilden…"
+
+msgid "Could not open: %s"
+msgstr "Kunde inte öppna: %s"
+
+msgid "Picture from %s"
+msgstr "Bild från %s"
+
+msgid "Downloading %s…"
+msgstr "Hämtar %s…"
+
+msgid "the file"
+msgstr "filen"
+
+msgid "Download failed: %s"
+msgstr "Nedladdningen misslyckades: %s"
+
+msgid "Download complete"
+msgstr "Nedladdningen är klar"
+
+msgid "%s is in Downloads"
+msgstr "%s finns i Nedladdningar"
+
+msgid "Edit message"
+msgstr "Redigera meddelande"
+
+msgid "Reply to %s"
+msgstr "Svara till %s"
+
+msgid "Message"
+msgstr "Meddelande"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Send"
+msgstr "Skicka"
+
+msgid "Send again"
+msgstr "Skicka igen"
+
+msgid "Reply"
+msgstr "Svara"
+
+msgid "React…"
+msgstr "Reagera…"
+
+msgid "React"
+msgstr "Reagera"
+
+msgid "👍  Thumbs up"
+msgstr "👍  Tummen upp"
+
+msgid "❤  Heart"
+msgstr "❤  Heart"
+
+msgid "😂  Laugh"
+msgstr "😂 Skratta"
+
+msgid "😮  Surprised"
+msgstr "😮  Överraskad"
+
+msgid "🎉  Party"
+msgstr "🎉 Fest"
+
+msgid "😢  Sad"
+msgstr "😢  Sad"
+
+msgid "👎  Thumbs down"
+msgstr "👎  Tummen ner"
+
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "Delete this message?"
+msgstr "Vill du ta bort det här meddelandet?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "Den tas bort för alla i chatten och visas inte längre."
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "From: %s"
+msgstr "Från: %s"
+
+msgid "Sent: %s"
+msgstr "Sent: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "Krypterad: inte dekrypterat ännu"
+
+msgid "Encrypted (end-to-end)"
+msgstr "Krypterad (änd-till-änd)"
+
+msgid "Event: %s"
+msgstr "Händelse: %s"
+
+msgid "Write an encrypted message…"
+msgstr "Skriv ett krypterat meddelande…"
+
+msgid "Write a message…"
+msgstr "Skriv ett meddelande…"
+
+msgid "Send a file"
+msgstr "Skicka en fil"
+
+msgid "Topic"
+msgstr "Ämne"
+
+msgid "End-to-end encrypted"
+msgstr "Krypterad från början till slut"
+
+msgid "Not encrypted"
+msgstr "Inte krypterad"
+
+msgid "Only the people here can read the messages"
+msgstr "Det är bara de här personerna som kan läsa meddelandena, det är bara de som kan läsa meddelandena"
+
+msgid "The server can read the messages"
+msgstr "Servern kan läsa meddelandena"
+
+msgid "Notifications: off"
+msgstr "Meddelanden: av"
+
+msgid "Notifications: on"
+msgstr "Meddelanden: på"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "Tryck för att göra dem till %s för den här chatten"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "Lämna chatten"
+
+msgid "Leave “%s”?"
+msgstr "Lämna ”%s”?"
+
+msgid "You stop receiving its messages."
+msgstr "Du slutar ta emot meddelanden."
+
+msgid "Leave"
+msgstr "Gå"
+
+msgid "Chat"
+msgstr "Chatt"
+
+msgid "On"
+msgstr "På"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  tryck på för att ändra ditt namn"
+
+msgid "Display name"
+msgstr "Visningsnamn"
+
+msgid "Name changed"
+msgstr "Namn ändrat"
+
+msgid "Profile picture"
+msgstr "Profilbild"
+
+msgid "Choose a picture with the file manager"
+msgstr "Välj en bild med filhanteraren"
+
+msgid "Your profile picture"
+msgstr "Din profilbild"
+
+msgid "Notifications"
+msgstr "Aviseringar"
+
+msgid "New messages in the system notifications"
+msgstr "Nya meddelanden i systemmeddelandena"
+
+msgid "Show message text in notifications"
+msgstr "Visa meddelandetext i aviseringar"
+
+msgid "Keep running in the background"
+msgstr "Fortsätt köra i bakgrunden"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "Om du lämnar appen förblir den ansluten (för meddelanden). Av: när du lämnar stängs den."
+
+msgid "Send read receipts"
+msgstr "Skicka läskvitton"
+
+msgid "Others see when you read their messages"
+msgstr "Andra ser när du läser deras meddelanden, så att du kan se när du har läst dem"
+
+msgid "This device: %s"
+msgstr "Denna enhet: %s"
+
+msgid "not verified"
+msgstr "ej verifierad"
+
+msgid "Key %s…"
+msgstr "Nyckel %s…"
+
+msgid "Verify with another device"
+msgstr "Kontrollera med en annan enhet"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "Jämför emoji med din telefon eller dator"
+
+msgid "Use recovery key or passphrase"
+msgstr "Använd återställningsnyckel eller lösenfras"
+
+msgid "Verifies this device and restores old messages"
+msgstr "Verifierar enheten och återställer gamla meddelanden"
+
+msgid "Restore messages from key backup"
+msgstr "Återställ meddelanden från nyckelsäkerhetskopiering"
+
+msgid "%s room keys on this device"
+msgstr "%s rumsnycklar på den här enheten"
+
+msgid "Sessions"
+msgstr "Sessioner"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "Dina inloggade enheter: byta namn, logga ut"
+
+msgid "Loading your sessions…"
+msgstr "Laddar dina sessioner…"
+
+msgid " (this device)"
+msgstr " (denna enhet)"
+
+msgid "Rename"
+msgstr "Byt namn"
+
+msgid "Session name"
+msgstr "Sessionsnamn"
+
+msgid "Renamed"
+msgstr "Namnändrat"
+
+msgid "Sign out this session"
+msgstr "Logga ut från den här sessionen"
+
+msgid "Your password (to confirm)"
+msgstr "Ditt lösenord (för att bekräfta)"
+
+msgid "Sign out"
+msgstr "Logga ut"
+
+msgid "Signed out"
+msgstr "Utloggad"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "Krypterade meddelanden är oläsliga här efteråt om du inte verifierar igen"
+
+msgid "Sign out of %s?"
+msgstr "Logga ut från %s?"
+
+msgid "This device's keys are deleted."
+msgstr "Den här enhetens nycklar raderas."
+
+msgid "Signing out…"
+msgstr "Loggar ut…"
+
+msgid "About"
+msgstr "Om"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "Matrix-klient för GlyphexOS · kryptering: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "Matris för GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"Server: %s\n"
+"Enhet: %s\n"
+"Identitetsnyckel: %s"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Uploading your picture…"
+msgstr "Laddar upp din bild…"
+
+msgid "Profile picture changed"
+msgstr "Profilbild ändrats"
+
+msgid "Sending %s…"
+msgstr "Skickar %s…"
+
+msgid "Not sent: %s"
+msgstr "Inte skickat: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi ansluten"
+
+msgid "woke up"
+msgstr "vaknade"

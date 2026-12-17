@@ -1,0 +1,273 @@
+# files: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Choose a file"
+msgstr "Bir dosya seçin"
+
+msgid "could not delete %s"
+msgstr "%s silinemedi"
+
+msgid "missing: %s"
+msgstr "missing: %s"
+
+msgid "folders nested too deeply"
+msgstr "dizinler çok derin bir şekilde yerleştirilmiştir"
+
+msgid "cannot copy a folder into itself"
+msgstr "bir klasörü kendi içine kopyalayamazsınız"
+
+msgid "Cannot open %s: %s"
+msgstr "%s açılamadı: %s"
+
+msgid "Home"
+msgstr "Ana sayfa"
+
+msgid "SD card"
+msgstr "SD kart"
+
+msgid "Attach %s"
+msgstr "%s'yi ekle"
+
+msgid "Attach"
+msgstr "Bağla"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "%s selected"
+msgstr "%s seçildi"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s kopyalandı: bir klasör açın ve Yapıştır'a dokunun"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s'yi taşımak için: bir klasörü açın ve Yapıştır'a dokunun"
+
+msgid "Delete %s item%s?"
+msgstr "%s öğe%s'yi silmek ister misiniz?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "SD kartından silinirler. Bu geri alınamaz."
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Deleted"
+msgstr "Silindi"
+
+msgid "%s could not be deleted"
+msgstr "%s silinemedi"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Paste %s"
+msgstr "%s'yi yapıştır"
+
+msgid "Copying %s: %d%%"
+msgstr "%s kopyalanıyor: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Durduruldu: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Taşınıyor "
+
+msgid "Copied "
+msgstr "Kopyalandı "
+
+msgid "New folder"
+msgstr "Yeni klasör"
+
+msgid "Folder name"
+msgstr "Dizin adı"
+
+msgid "Create"
+msgstr "Yarat"
+
+msgid "“%s” already exists"
+msgstr "“%s” zaten var"
+
+msgid "Could not create the folder"
+msgstr "Dizin oluşturulamadı"
+
+msgid "Sort by…"
+msgstr "Sırala…"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Newest first"
+msgstr "En yeni önce"
+
+msgid "Largest first"
+msgstr "En büyük önce"
+
+msgid "Sort by"
+msgstr "Sırala"
+
+msgid "Date (newest first)"
+msgstr "Tarih (en yeni önce)"
+
+msgid "Size (largest first)"
+msgstr "Boyut (en büyük önce)"
+
+msgid "Type"
+msgstr "Tipi"
+
+msgid "Hide hidden files"
+msgstr "Gizli dosyaları gizler"
+
+msgid "Show hidden files"
+msgstr "Gizli dosyaları göster"
+
+msgid "Storage"
+msgstr "Depolama"
+
+msgid "%s free of %s"
+msgstr "%s, %s'den boş"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Clear the clipboard"
+msgstr "Klipboardu boşaltın"
+
+msgid "Not found: %s"
+msgstr "Bulunamadı: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Bu tür bir dosyayı açacak herhangi bir uygulama yüklenmedi"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Okuma uygulaması"
+
+msgid "App"
+msgstr "App"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "“%s”yi şuyla aç"
+
+msgid "Forget choice"
+msgstr "Seçimi unutun"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Hiçbir uygulama bu tür bir dosyayı açmaz."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "“%s” açılamadı"
+
+msgid "Open with…"
+msgstr "Şununla aç…"
+
+msgid "Where: %s"
+msgstr "Nerede: %s"
+
+msgid "Size: %s%s"
+msgstr "Boyut: %s%s"
+
+msgid " in %d file%s"
+msgstr ""
+
+msgid "Changed: %s"
+msgstr "Değişti: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (her zaman %s ile açılır)"
+
+msgid "Opens with: %s"
+msgstr "Açılır: %s"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Could not rename: %s"
+msgstr "Adı değiştirilemedi: %s"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Kopyalandı: bir klasörü açın ve Yapıştır'a dokunun"
+
+msgid "Move"
+msgstr "Taşı"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Yeni klasörü açın ve Yapıştır'a dokunun"
+
+msgid "Delete “%s”?"
+msgstr "“%s”'i silmek ister misiniz?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Dizin ve içindeki her şey SD kartından silinir."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Dosya SD kartından silinir. Bu geri alınamaz."
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Books"
+msgstr "Kitaplar"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "Pictures"
+msgstr "Resimler"
+
+msgid "Notes"
+msgstr "Notlar"
+
+msgid "Sketches"
+msgstr "Skits"
+
+msgid "Apps"
+msgstr "Uygulamalar"
+
+msgid "Fonts"
+msgstr "Yazı tipleri"
+
+msgid "SD card (everything)"
+msgstr "SD kart (her şey)"
+
+msgid "Places"
+msgstr "Yerler"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "No matching files here."
+msgstr "Burada eşleşen bir dosya yok."
+
+msgid "This folder is empty."
+msgstr "Bu dizin boştur."

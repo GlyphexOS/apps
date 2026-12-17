@@ -1,0 +1,273 @@
+# files: pl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "Wybierz plik"
+
+msgid "could not delete %s"
+msgstr "nie można usunąć %s"
+
+msgid "missing: %s"
+msgstr "brakuje: %s"
+
+msgid "folders nested too deeply"
+msgstr "foldery zagnieżdżone zbyt głęboko"
+
+msgid "cannot copy a folder into itself"
+msgstr "nie można skopiować folderu do siebie"
+
+msgid "Cannot open %s: %s"
+msgstr "Nie można otworzyć %s: %s"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "SD card"
+msgstr "Karta SD"
+
+msgid "Attach %s"
+msgstr "Dołącz %s"
+
+msgid "Attach"
+msgstr "Załącz"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "%s selected"
+msgstr "%s wybrano"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s skopiowano: otwórz folder i dotknij Wklej"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s do przeniesienia: otwórz folder i dotknij Wklej"
+
+msgid "Delete %s item%s?"
+msgstr "Usunąć %s element%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "Są one usuwane z karty SD. Tego nie można cofnąć."
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Deleted"
+msgstr "Usunięto"
+
+msgid "%s could not be deleted"
+msgstr "Nie można usunąć pliku %s"
+
+msgid "Done"
+msgstr "Gotowe"
+
+msgid "Paste %s"
+msgstr "Wklej %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Kopiowanie %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Zatrzymany: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Przeniesiono "
+
+msgid "Copied "
+msgstr "Skopiowano "
+
+msgid "New folder"
+msgstr "Nowy folder"
+
+msgid "Folder name"
+msgstr "Nazwa folderu"
+
+msgid "Create"
+msgstr "Twórz"
+
+msgid "“%s” already exists"
+msgstr "„%s” już istnieje"
+
+msgid "Could not create the folder"
+msgstr "Nie można utworzyć folderu"
+
+msgid "Sort by…"
+msgstr "Sortuj według…"
+
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "Newest first"
+msgstr "Najpierw najnowsze"
+
+msgid "Largest first"
+msgstr "Największy pierwszy"
+
+msgid "Sort by"
+msgstr "Sortuj według"
+
+msgid "Date (newest first)"
+msgstr "Data (najpierw najnowsza)"
+
+msgid "Size (largest first)"
+msgstr "Rozmiar (od największego)"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Hide hidden files"
+msgstr "Ukryj ukryte pliki"
+
+msgid "Show hidden files"
+msgstr "Pokaż ukryte pliki"
+
+msgid "Storage"
+msgstr "Pamięć"
+
+msgid "%s free of %s"
+msgstr "%s wolny od %s"
+
+msgid "Unknown"
+msgstr "Nieznany"
+
+msgid "Close"
+msgstr "Zamknij"
+
+msgid "Clear the clipboard"
+msgstr "Wyczyść schowek"
+
+msgid "Not found: %s"
+msgstr "Nie znaleziono: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Brak zainstalowanej aplikacji, która otwiera ten typ pliku"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Aplikacja do czytania"
+
+msgid "App"
+msgstr "App"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Otwórz „%s” za pomocą"
+
+msgid "Forget choice"
+msgstr "Zapomnij o wyborze"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Żadna aplikacja nie otwiera tego typu pliku."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Nie można otworzyć „%s“”"
+
+msgid "Open with…"
+msgstr "Otwórz w…"
+
+msgid "Where: %s"
+msgstr "Gdzie: %s"
+
+msgid "Size: %s%s"
+msgstr "Rozmiar: %s%s"
+
+msgid " in %d file%s"
+msgstr " w %d pliku%s"
+
+msgid "Changed: %s"
+msgstr "Zmieniono: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (zawsze otwiera się z %s)"
+
+msgid "Opens with: %s"
+msgstr "Opens with: %s"
+
+msgid "Rename"
+msgstr "Zmień nazwę"
+
+msgid "Could not rename: %s"
+msgstr "Nie można zmienić nazwy: %s"
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Copy"
+msgstr "Kopiuj"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Skopiowane: otwórz folder i dotknij opcji Wklej"
+
+msgid "Move"
+msgstr "Przenieś"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Otwórz nowy folder i naciśnij przycisk Wklej"
+
+msgid "Delete “%s”?"
+msgstr "Usunąć „%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Folder i wszystkie jego elementy zostaną usunięte z karty SD."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Plik zostanie usunięty z karty SD. Tego nie można cofnąć."
+
+msgid "Details"
+msgstr "Szczegóły"
+
+msgid "Books"
+msgstr "Książki"
+
+msgid "Downloads"
+msgstr "Pobrane"
+
+msgid "Pictures"
+msgstr "Obrazy"
+
+msgid "Notes"
+msgstr "Notatki"
+
+msgid "Sketches"
+msgstr "Szkice"
+
+msgid "Apps"
+msgstr "Aplikacje"
+
+msgid "Fonts"
+msgstr "Czcionki"
+
+msgid "SD card (everything)"
+msgstr "Karta SD (wszystko)"
+
+msgid "Places"
+msgstr "Miejsca"
+
+msgid "Files"
+msgstr "Pliki"
+
+msgid "No matching files here."
+msgstr "Nie ma tu pasujących plików."
+
+msgid "This folder is empty."
+msgstr "Ten folder jest pusty."

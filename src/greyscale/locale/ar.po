@@ -1,0 +1,270 @@
+# greyscale: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "%d of %d"
+msgstr "%d من %d"
+
+msgid "One moment"
+msgstr "لحظة"
+
+msgid "Page or file %d of %d"
+msgstr "الصفحة أو الملف %d من %d"
+
+msgid "%s saved so far"
+msgstr "تم حفظ %s حتى الآن"
+
+msgid "Making it grey"
+msgstr "جعله رمادي اللون"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "تستغرق قصة كوميدية طويلة بضع دقائق. ويمكنك التوقف في أي وقت: ما تم إنجازه يبقى، والملف الذي يتم العمل عليه يحتفظ بألوانه."
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "not enough free space on the card"
+msgstr "لا يوجد مساحة حرة كافية على البطاقة"
+
+msgid "%s (grey)"
+msgstr "%s (رمادي)"
+
+msgid "%s grey now (%s)."
+msgstr "%s رمادي الآن (%s)."
+
+msgid "file is"
+msgstr "الملف هو"
+
+msgid "files are"
+msgstr "الملفات هي"
+
+msgid "%s became %s: %s %% less."
+msgstr ""
+
+msgid "%s grey already."
+msgstr "%s رمادي بالفعل."
+
+msgid "file was"
+msgstr "كان الملف"
+
+msgid "files were"
+msgstr "كانت الملفات"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "تركت %s كما هي (شكل لا يمكن كتابته أو متلف)."
+
+msgid "picture was"
+msgstr "كانت الصورة"
+
+msgid "pictures were"
+msgstr "كانت الصور"
+
+msgid "Stopped: the rest was not changed."
+msgstr "توقفت: لم يتغير الباقي، ولم تتغير أي بيانات أخرى."
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "لم يتغير شيء."
+
+msgid "Show"
+msgstr "إظهار"
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Not converted"
+msgstr "لم يحول"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Nothing to do"
+msgstr "لا شيء يمكن فعله"
+
+msgid "%s selected"
+msgstr "تم اختيار %s"
+
+msgid "%s · tap to select"
+msgstr "%s · انقر للاختيار"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "ويستعاض عن الألوان الأصلية: فالألوان تختفي إلى الأبد."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "تذهب النسخ الرمادية إلى Pictures/Greyscale؛ وتبقى الأصلية."
+
+msgid "Convert"
+msgstr "تحويل"
+
+msgid "Pictures"
+msgstr "الصور"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "لا توجد صور بعد. قم بتنزيل بعضها باستخدام المتصفح أو تطبيق التنزيلات، أو نسخها عبر USB أو FTP أو KDE Connect، ثم ارجع إلى هنا."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s مرة أخرى في الصفحة 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "يصبح ملف CBR ملفا CBZ ويبدأ"
+
+msgid "CBR files become CBZ files and start"
+msgstr "تصبح ملفات CBR ملفات CBZ وتبدأ"
+
+msgid "book or comic"
+msgstr "كتاب أو قصة كوميدية"
+
+msgid "books and comics"
+msgstr "الكتب والرسوم الهزلية"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Keep both"
+msgstr "احتفظ بالاثنين"
+
+msgid "Replace"
+msgstr "يستعاض عن عبارة"
+
+msgid "Search: “%s”"
+msgstr "البحث: “%s”"
+
+msgid "Search…"
+msgstr "البحث…"
+
+msgid "Title, author or series"
+msgstr "العنوان أو المؤلف أو السلسلة"
+
+msgid "Search books"
+msgstr "البحث في الكتب"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Show everything"
+msgstr "أريكم كل شيء"
+
+msgid "Show books only"
+msgstr "أظهر الكتب فقط"
+
+msgid "Show comics only"
+msgstr "عرض الرسوم المتحركة فقط"
+
+msgid "Select all shown"
+msgstr "انقر على كل ما هو مبين"
+
+msgid "For a whole series: search for it first"
+msgstr "بالنسبة لسلسلة كاملة: ابحث عنها أولا"
+
+msgid "Select none"
+msgstr "لا تختار أياً"
+
+msgid "Books & comics"
+msgstr "الكتب والرسوم الهزلية، كتب ورسوم هزلية"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "لا توجد ملفات EPUB أو CBZ أو CBR في المكتبة بعد. (لا يمكن تغيير الكتب في شكل PDF و MOBI)"
+
+msgid "Nothing matches."
+msgstr "لا يوجد تطابق."
+
+msgid "High"
+msgstr "مرتفع"
+
+msgid "Largest files"
+msgstr "أكبر الملفات حجما"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "No visible difference on this screen"
+msgstr "لا يوجد فرق مرئي على هذه الشاشة"
+
+msgid "Small"
+msgstr "صغير"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "أصغر الملفات؛ الأنماط الدقيقة تفقد قليلا"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "من ملفات التنزيل والصور ومجلداتك الأخرى"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "الصور الموجودة داخل ملفات EPUB و CBZ و CBR"
+
+msgid "Keep the original pictures"
+msgstr "احتفظ بالصور الأصلية"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "معطل: تحل الصورة الرمادية محل الصورة الأصلية"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "على: تذهب النسخ الرمادية إلى Pictures/Greyscale"
+
+msgid "Shrink to the screen"
+msgstr "انكمش إلى الشاشة"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "أكبر من %s × %s: يفتح أسرع، ولكن أقل تفصيلا للتكبير"
+
+msgid "Stronger contrast"
+msgstr "تناقض أقوى"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "يصبح اللون الأسود أسوداً، واللون الأبيض أبيضاً"
+
+msgid "Quality of JPEG pictures"
+msgstr "جودة الصور JPEG"
+
+msgid "That file is gone"
+msgstr "لقد اختفى ذلك الملف"
+
+msgid "Make its pictures grey?"
+msgstr "هل تجعلون صورها رمادية؟"
+
+msgid "Grey already"
+msgstr "رمادي بالفعل"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s ليس له لون. لا شيء يمكن فعله."
+
+msgid "Make this picture grey?"
+msgstr "هل تريد أن تجعل هذه الصورة رمادية؟"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"وتذهب النسخة إلى Pictures/Greyscale."
+
+msgid "Make a copy"
+msgstr "اصنع نسخة"
+
+msgid "Greyscale"
+msgstr "مستويات الرمادي"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "تظهر هذه الشاشة ألواناً رمادية. وبدون الألوان، تكون الملفات أصغر حجما وتُفتح بسرعة أكبر."

@@ -1,0 +1,435 @@
+# clock: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Sun"
+msgstr "ne"
+
+msgid "Mon"
+msgstr "po"
+
+msgid "Tue"
+msgstr "út"
+
+msgid "Wed"
+msgstr "st"
+
+msgid "Thu"
+msgstr "čt"
+
+msgid "Fri"
+msgstr "pá"
+
+msgid "Sat"
+msgstr "so"
+
+msgid "Sunday"
+msgstr "neděle"
+
+msgid "Monday"
+msgstr "pondělí"
+
+msgid "Tuesday"
+msgstr "úterý"
+
+msgid "Wednesday"
+msgstr "středa"
+
+msgid "Thursday"
+msgstr "čtvrtek"
+
+msgid "Friday"
+msgstr "pátek"
+
+msgid "Saturday"
+msgstr "sobota"
+
+msgid "January"
+msgstr "Leden"
+
+msgid "February"
+msgstr "Únor"
+
+msgid "March"
+msgstr "Březen"
+
+msgid "April"
+msgstr "Duben"
+
+msgid "May"
+msgstr "Květen"
+
+msgid "June"
+msgstr "Červen"
+
+msgid "July"
+msgstr "Červenec"
+
+msgid "August"
+msgstr "Srpen"
+
+msgid "September"
+msgstr "Září"
+
+msgid "October"
+msgstr "Říjen"
+
+msgid "November"
+msgstr "Listopad"
+
+msgid "December"
+msgstr "Prosinec"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "méně než minutu"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s den"
+msgstr[1] "%s dny"
+msgstr[2] "%s dnů"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "Once"
+msgstr "Jednou"
+
+msgid "Every day"
+msgstr "Každý den"
+
+msgid "Weekdays"
+msgstr "Ve všední dny"
+
+msgid "Weekends"
+msgstr "Víkendy"
+
+msgid "Clock"
+msgstr "Hodiny"
+
+msgid "Alarms"
+msgstr "Alarmy"
+
+msgid "Timer"
+msgstr "Časovač"
+
+msgid "Stopwatch"
+msgstr "Stopky"
+
+msgid "Reading"
+msgstr "Čtení"
+
+msgid "The clock is not set yet"
+msgstr "Hodiny ještě nejsou nastaveny"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "Nastaví se při příštím připojení k síti Wi-Fi."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Není nastaven žádný budík"
+
+msgid "WORLD CLOCKS"
+msgstr "SVĚTOVÉ HODINY"
+
+msgid "+ Add city"
+msgstr "+ Přidat město"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Přidejte města, abyste viděli jejich čas vedle vašeho: přátelé, rodina, místa, kam cestujete."
+
+msgid "Tomorrow"
+msgstr "Zítra"
+
+msgid "Yesterday"
+msgstr "Včera"
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "same time"
+msgstr "ve stejnou dobu"
+
+msgid "Add a city"
+msgstr "Přidejte město"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Až pět měst: podržte jedno z nich, abyste ho odstranili"
+
+msgid "World clock"
+msgstr "Světové hodiny"
+
+msgid "Move up"
+msgstr "Jdi nahoru"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "No alarm is on"
+msgstr "Není zapnutý žádný budík"
+
+msgid "Next alarm in %s"
+msgstr "Další alarm v %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "Čtenář se probudí na své alarmy, a to i ze spánku. Přední světlo bliká."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Zatím žádné alarmy. Klepnutím na „Nový budík“ se probudíte pomocí svého zařízení Kobo: rozsvítí se a zobrazí alarm, dokud jej nezavřete nebo neodložíte."
+
+msgid "+ New alarm"
+msgstr "+ Nový alarm"
+
+msgid "Alarm in %s"
+msgstr "Alarm v %s"
+
+msgid "Alarm"
+msgstr "Budík"
+
+msgid "Could not set the alarm: %s"
+msgstr "Nelze nastavit budík: %s"
+
+msgid "Edit alarm"
+msgstr "Upravit alarm"
+
+msgid "New alarm"
+msgstr "Nový alarm"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "−10 min"
+msgstr "−10 min"
+
+msgid "+10 min"
+msgstr "+10 min"
+
+msgid "REPEAT"
+msgstr "OPAKUJTE"
+
+msgid "Label"
+msgstr "Štítek"
+
+msgid "Snooze"
+msgstr "Odložení"
+
+msgid "Flash the front light"
+msgstr "Přední světlo bliká"
+
+msgid "Delete this alarm"
+msgstr "Odstranit tento alarm"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Delete this alarm?"
+msgstr "Smazat tento alarm?"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "%s is done"
+msgstr "%s je hotovo"
+
+msgid "%s timer"
+msgstr "%s časovač"
+
+msgid "Paused"
+msgstr "Pozastaveno"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Pokračujte"
+
+msgid "Pause"
+msgstr "Pozastavit"
+
+msgid "+1 min"
+msgstr "+1 min"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "−1 min"
+msgstr "−1 min"
+
+msgid "QUICK"
+msgstr "RYCHLE"
+
+msgid "Name: %s"
+msgstr "Název: %s"
+
+msgid "none (tap to name it)"
+msgstr "žádný (klepnutím jej pojmenujte)"
+
+msgid "Start"
+msgstr "Začít"
+
+msgid "Name this timer"
+msgstr "Pojmenujte tento časovač"
+
+msgid "Tea, laundry, nap…"
+msgstr "Čaj, prádlo, šátek…"
+
+msgid "Lap %s  %s"
+msgstr "Lap %s  %s"
+
+msgid "Stop"
+msgstr "Zastavit"
+
+msgid "Continue"
+msgstr "Pokračovat"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Obnovit výchozí"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Zde se zobrazují kola. Stopky budou pokračovat v běhu i po zavření aplikace nebo přechodu čtečky do režimu spánku."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "ČAS NA KOLO"
+
+msgid "TOTAL"
+msgstr "CELKEM"
+
+msgid " fastest"
+msgstr " nejrychlejší"
+
+msgid " slowest"
+msgstr " nejpomalejší"
+
+msgid "Lap %s"
+msgstr "Kolo %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Přednáškový pult toto nastavení nepřijal"
+
+msgid "time was up"
+msgstr "čas vypršel"
+
+msgid "the reader slept"
+msgstr "čtenář spal"
+
+msgid "book closed"
+msgstr "kniha uzavřena"
+
+msgid "Sleepy cat"
+msgstr "Ospalá kočka"
+
+msgid "Moon and stars"
+msgstr "Měsíc a hvězdy"
+
+msgid "Cup of tea"
+msgstr "Šálek čaje"
+
+msgid "Bookworm"
+msgstr "Knihomolek"
+
+msgid "Sunny day"
+msgstr "Slunečný den"
+
+msgid "Plain clock"
+msgstr "Jednoduché hodiny"
+
+msgid "Lectern's reading timer"
+msgstr "Časovač čtení řečnického pultu"
+
+msgid "timer this week"
+msgstr "časovač tento týden"
+
+msgid "timers this week"
+msgstr "tento týden"
+
+msgid "read with a timer"
+msgstr "číst s časovačem"
+
+msgid "average sitting"
+msgstr "průměrné sezení"
+
+msgid "read until the end"
+msgstr "přečtěte si až do konce"
+
+msgid "TIMER SETTINGS"
+msgstr "NASTAVENÍ ČASOVAČE"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Nastavení časovače Lecternu se zde zobrazí po instalaci aplikace Lectern (GlyphexOS 0.9 nebo novější)."
+
+msgid "Usual length"
+msgstr "Obvyklá délka"
+
+msgid "Picture when the time is up"
+msgstr "Vytvořte si obrázek, až vyprší čas"
+
+msgid "Message"
+msgstr "Zpráva"
+
+msgid "Time for a break!"
+msgstr "Je čas na přestávku!"
+
+msgid "Finish the page first"
+msgstr "Nejprve dokončit stránku"
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "HISTORY"
+msgstr "HISTORIE"
+
+msgid "Clear"
+msgstr "Vymazat"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Pokud používáte časovač v Přednáškové síni (Časovač ve spodní části nabídky čtení), je zde uvedeno každé zasedání."
+
+msgid "A book"
+msgstr "Kniha"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d min plánováno · přečtení %d min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s strana"
+msgstr[1] "%s strany"
+msgstr[2] "%s stran"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›   (přejetí)"
+
+msgid "Clear the timer history?"
+msgstr "Vymazat historii časovače?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Vaše statistiky čtení na domovské obrazovce zůstanou nedotčeny."
+
+msgid "%s minutes"
+msgstr "%s minut"
+
+msgid "Picture"
+msgstr "Obrázek"
+
+msgid "Message when the time is up"
+msgstr "Zpráva, když čas vyprší"

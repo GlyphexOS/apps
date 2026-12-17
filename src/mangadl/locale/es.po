@@ -1,0 +1,599 @@
+# mangadl: es
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Loading…"
+msgstr "Cargando…"
+
+msgid "Not loaded: %s"
+msgstr "No cargado: %s"
+
+msgid "Wi-Fi is off."
+msgstr "La conexión Wi-Fi está desactivada."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d descarga añadida"
+msgstr[1] "%d descargas añadidas"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Agregado. Se inicia cuando la conexión Wi-Fi está activada."
+
+msgid "in the library"
+msgstr "en la biblioteca"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d capítulo"
+msgstr[1] "%d capítulos"
+
+msgid "Choose chapters"
+msgstr "Elige los capítulos"
+
+msgid "Download"
+msgstr "Descargar"
+
+msgid "From chapter – to chapter"
+msgstr "De capítulo en capítulo"
+
+msgid "For example 1-20"
+msgstr "Por ejemplo"
+
+msgid "No such chapters"
+msgstr "No hay capítulos de este tipo"
+
+msgid "Still coming out"
+msgstr "Todavía está saliendo"
+
+msgid "Finished"
+msgstr "Terminado"
+
+msgid "On hiatus"
+msgstr "Hay un intervalo"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Download…"
+msgstr "Descargar…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Los capítulos están en el sitio de la propia editorial, solo."
+
+msgid "No chapters here."
+msgstr "No hay capítulos aquí."
+
+msgid "The next one (%s)"
+msgstr "El siguiente (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "El siguiente %d"
+msgstr[1] "Los próximos %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Todo no está aquí todavía (%d)"
+
+msgid "Download %d chapters?"
+msgstr "¿Descargar %d capítulos?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Eso lleva un tiempo y parte de la tarjeta. Todo esto sucede en segundo plano, en el fondo."
+
+msgid "From … to …"
+msgstr "De … a…"
+
+msgid "Choose…"
+msgstr "Elegir…"
+
+msgid "Don't download new chapters by itself"
+msgstr "No descargue nuevos capítulos por sí mismo"
+
+msgid "Download new chapters by itself"
+msgstr "Descargar nuevos capítulos por sí mismo"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Los nuevos capítulos se descargan a medida que salen."
+
+msgid "Off"
+msgstr "No"
+
+msgid "Stop following"
+msgstr "Deja de seguirme"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Seguido: se te informa de nuevos capítulos."
+
+msgid "Order"
+msgstr "Orden"
+
+msgid "Read"
+msgstr "Leer"
+
+msgid "Download again"
+msgstr "Descárguelo de nuevo"
+
+msgid "Delete the file"
+msgstr "Elimine el archivo"
+
+msgid "Already in the queue"
+msgstr "Ya en la cola"
+
+msgid "Following"
+msgstr "Siguiendo"
+
+msgid "Follow"
+msgstr "Seguir"
+
+msgid "Nothing found"
+msgstr "No se encontró nada"
+
+msgid "Popular"
+msgstr "Popular"
+
+msgid "New chapters"
+msgstr "Nuevos capítulos"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Search %s"
+msgstr "Buscar en %s"
+
+msgid "Languages"
+msgstr "Idiomas"
+
+msgid "Made with"
+msgstr "Hecho con"
+
+msgid "found out when first opened"
+msgstr "me enteré cuando lo abrí por primera vez"
+
+msgid "It is found out again the next time."
+msgstr "Se descubre de nuevo la próxima vez y se vuelve a repetir."
+
+msgid "Several languages"
+msgstr "Varios idiomas"
+
+msgid "Languages on MangaDex"
+msgstr "Idiomas en MangaDex"
+
+msgid "Searching…"
+msgstr "Buscando…"
+
+msgid "Search all sources"
+msgstr "Buscar en todas las fuentes"
+
+msgid "Sources"
+msgstr "Fuentes"
+
+msgid "Tap to switch a source on"
+msgstr "Toque para encender una fuente"
+
+msgid "Nothing here for this language."
+msgstr "No hay nada aquí para este idioma."
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "All languages"
+msgstr "Todos los idiomas"
+
+msgid "Loading the list of sources…"
+msgstr "Cargando la lista de fuentes…"
+
+msgid "Extension repository"
+msgstr "Repositorio de extensiones"
+
+msgid "Address of the repository"
+msgstr "Dirección del repositorio"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Switch this source off"
+msgstr "Apague esta fuente"
+
+msgid "Sources of %s…"
+msgstr "Fuentes de %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d fuente"
+msgstr[1] "%d fuentes"
+
+msgid "Remove this repository"
+msgstr "Eliminar este repositorio"
+
+msgid "Add an extension repository…"
+msgstr "Agregar un repositorio de extensión…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "La dirección que usas en Mihon o en una de sus bifurcaciones"
+
+msgid "How sources work"
+msgstr "Cómo funcionan las fuentes"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Mantenga pulsado uno para apagarlo"
+
+msgid "Stopped: %s"
+msgstr "Detenido: %s"
+
+msgid "making the comic"
+msgstr "haciendo el cómic"
+
+msgid "page %d of %d"
+msgstr "página %d de %d"
+
+msgid "waiting"
+msgstr "esperando"
+
+msgid "Try again"
+msgstr "Reintentar"
+
+msgid "Do this one next"
+msgstr "Haz esto a continuación"
+
+msgid "Remove"
+msgstr "Quitar"
+
+msgid "Downloads"
+msgstr "Descargas"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d archivo"
+msgstr[1] "%d filas"
+
+msgid "Nothing is being downloaded."
+msgstr "No se está descargando nada."
+
+msgid "Go on"
+msgstr "Vamos"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Try all failed ones again"
+msgstr "Vuelve a intentar todos los que fallaron"
+
+msgid "Empty the queue"
+msgstr "Vaciar la cola"
+
+msgid "Empty the queue?"
+msgstr "¿Vaciar la cola?"
+
+msgid "Empty"
+msgstr "Vacío"
+
+msgid "Best on this reader"
+msgstr "Lo mejor en este lector"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Diseño fijo, para otros lectores y aplicaciones también"
+
+msgid "Nothing"
+msgstr "Nada"
+
+msgid "Margins"
+msgstr "Márgenes"
+
+msgid "Margins and page numbers"
+msgstr "Márgenes y números de página"
+
+msgid "Split"
+msgstr "División"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Dos páginas, la derecha primero para el manga y la izquierda para el cómic"
+
+msgid "Turn"
+msgstr "Gire"
+
+msgid "One page, the reader held sideways"
+msgstr "Una página, el lector la sostiene de lado"
+
+msgid "Turn, then split"
+msgstr "Girar, luego dividir"
+
+msgid "The whole picture first, then its halves"
+msgstr "Primero la imagen entera, luego sus mitades"
+
+msgid "Leave as they are"
+msgstr "Déjalos como están"
+
+msgid "Enlarge to the screen"
+msgstr "Ampliar a la pantalla"
+
+msgid "Keeps the proportions"
+msgstr "Mantiene las proporciones"
+
+msgid "Fill the screen"
+msgstr "Llena la pantalla"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Se estira un poco, como mucho 6 %"
+
+msgid "Never enlarge"
+msgstr "Nunca amplíe"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Las páginas pequeñas se mantienen pequeñas; las grandes siempre se reducen"
+
+msgid "Leave"
+msgstr "Sal"
+
+msgid "Close wide gaps between rows"
+msgstr "Cerrar los espacios anchos entre las hileras"
+
+msgid "Close them both ways"
+msgstr "Ciérralos de ambas maneras"
+
+msgid "As the source says"
+msgstr "Como dice la fuente"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "De derecha a izquierda para el manga japonés, y cuando no se conoce"
+
+msgid "Right to left"
+msgstr "De derecha a izquierda"
+
+msgid "Left to right"
+msgstr "De izquierda a derecha"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "In the page's colour"
+msgstr "En el color de la página"
+
+msgid "White"
+msgstr "Blanco"
+
+msgid "Black"
+msgstr "Negro"
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Crop"
+msgstr "Recortar"
+
+msgid "How boldly to crop"
+msgstr "Qué audazmente para recortar"
+
+msgid "Only clean paper"
+msgstr "Solo papel limpio"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Also over dirty scans"
+msgstr "También sobre escaneos sucios"
+
+msgid "Double pages"
+msgstr "Páginas dobles"
+
+msgid "Reading direction"
+msgstr "Dirección de lectura"
+
+msgid "Size"
+msgstr "Tamaño"
+
+msgid "Gaps between panels"
+msgstr "Espacios entre paneles"
+
+msgid "Cut long strips into screens"
+msgstr "Cortar tiras largas en pantallas"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Para webtoons; corta donde la imagen está tranquila"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Profundizar el blanco y negro"
+
+msgid "Pale scans get real blacks"
+msgstr "Los escaneos pálidos obtienen negros reales"
+
+msgid "Smooth screentones"
+msgstr "Tonos de pantalla suaves"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Contra los patrones ondulados en las áreas punteadas; un poco más suave"
+
+msgid "Sharpen"
+msgstr "Afila"
+
+msgid "Borders"
+msgstr "Fronteras"
+
+msgid "To fill the screen around the page"
+msgstr "Para rellenar la pantalla alrededor de la página"
+
+msgid "PNG with 16 grays"
+msgstr "PNG con 16 grises"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Exactamente lo que muestra la pantalla; archivos más grandes que JPEG"
+
+msgid "JPEG quality"
+msgstr "Calidad JPEG"
+
+msgid "normal"
+msgstr "normal"
+
+msgid "Screen"
+msgstr "Pantalla"
+
+msgid "For comics you want to take to another reader"
+msgstr "Para los cómics que quieras llevar a otro lector, haz clic en el botón de \"Llevar"
+
+msgid "Back to the usual settings"
+msgstr "Volver a la configuración habitual"
+
+msgid "How comics are made"
+msgstr "Cómo se hacen los cómics"
+
+msgid "Each chapter"
+msgstr "Cada capítulo"
+
+msgid "A whole volume"
+msgstr "Todo un volumen"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Donde la fuente nombra volúmenes; otros capítulos por su cuenta"
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "Every 6 hours"
+msgstr "Cada 6 horas"
+
+msgid "Every 12 hours"
+msgstr "Cada 12 horas"
+
+msgid "Once a day"
+msgstr "Una vez al día"
+
+msgid "Once a week"
+msgstr "Una vez a la semana"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Recorte, páginas dobles, tamaño, tonos grises, formato de archivo"
+
+msgid "Sites and extension repositories"
+msgstr "Sitios y repositorios de extensiones"
+
+msgid "A file is"
+msgstr "Un archivo es"
+
+msgid "Go on in the background"
+msgstr "Sigue en segundo plano"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Las descargas se siguen ejecutando mientras lee o utiliza otras aplicaciones"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Mantenga el lector despierto mientras se descarga"
+
+msgid "Notifications"
+msgstr "Notificaciones"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "Cuando se hacen las descargas y cuando hay nuevos capítulos"
+
+msgid "Look for new chapters"
+msgstr "Busca nuevos capítulos"
+
+msgid "Delete chapters you have finished"
+msgstr "Eliminar capítulos que haya terminado"
+
+msgid "Only files this app made"
+msgstr "Solo los archivos creados por esta aplicación"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "Imágenes más pequeñas de MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Más rápido, y lo suficientemente bueno para esta pantalla"
+
+msgid "Show adult sources and manga"
+msgstr "Mostrar fuentes para adultos y manga"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Manga Downloads"
+msgstr "Descargas de Manga"
+
+msgid "Follow a series first."
+msgstr "Sigue primero una serie."
+
+msgid "Looking for new chapters…"
+msgstr "Buscando nuevos capítulos…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d nuevo capítulo"
+msgstr[1] "%d nuevos capítulos"
+
+msgid "No new chapters"
+msgstr "No hay nuevos capítulos"
+
+msgid "Its source is switched off."
+msgstr "Su fuente está apagada."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Encuentra un manga en Explorar o con la búsqueda, luego descarga capítulos o síguelo. Las series que sigues se muestran aquí, con el número de capítulos nuevos."
+
+msgid "Browse"
+msgstr "Navega"
+
+msgid "Downloads (%d)"
+msgstr "Descargas (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "Se han buscado nuevos capítulos %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "este sitio comprueba si se trata de un navegador real y no deja entrar al lector"
+
+msgid "the site answered %d"
+msgstr "el sitio respondió %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Muchos idiomas, traducidos por grupos de voluntarios"
+
+msgid "Chapter %s"
+msgstr "Capítulo %s"
+
+msgid "One-shot"
+msgstr "Una sola vez"
+
+msgid "this chapter is encrypted by the site"
+msgstr "este capítulo está encriptado por el sitio"
+
+msgid "no pages found"
+msgstr "no se han encontrado páginas"
+
+msgid "not an extension repository"
+msgstr "no es un repositorio de extensiones"
+
+msgid "no sources in it"
+msgstr "no hay fuentes en él"
+
+msgid "the server answered %d"
+msgstr "el servidor respondió %d"
+
+msgid "Manga downloaded"
+msgstr "Manga descargado"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "Hay %d archivo en la biblioteca"
+msgstr[1] "Hay %d archivos en la biblioteca"
+
+msgid "page %d: %s"
+msgstr "página %d: %s"
+
+msgid "its source is gone"
+msgstr "su fuente se ha ido"

@@ -1,0 +1,613 @@
+# hardcover: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "je doel kon niet worden gemaakt op Hardcover: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "Geen “Hardcover client id.txt” in uw thuismap."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Typ de klant-id van uw e-commerce app in het veld Client-ID."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "Dat lijkt niet op een Client ID: kopieer de klant-ID die onder uw app wordt weergegeven op hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "geen verbinding"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Controleer deze onder uw app op hardcover.app/account/developer-apps, en tik vervolgens op \"Wijzigen\" om het opnieuw in te voeren. Hardcover kent deze klant-ID niet."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Je Hardcover-app staat niet toe dat je inlogt met een code, dus moet je een code invoeren. Bewerk het op hardcover.app/account/developer-apps en schakel “Apparaatautorisatie verlenen” in."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Uw app heeft geen machtigingen. Bewerk het op hardcover %s."
+
+msgid "no answer"
+msgstr "geen antwoord"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "Typ eerst de Client ID van uw e-commerce app in en klik op 'Volgende'."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "Geen “Hardcover token.txt” in je homemap."
+
+msgid "Type the token."
+msgstr "Typ het token."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Hardcover heeft dit token niet geaccepteerd. Maak er een nieuwe aan op %s."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover heeft geantwoord %s"
+
+msgid "not signed in"
+msgstr "u bent niet ingelogd"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "de %d verzoeken die Hardcover deze maand toestaat zijn opgebruikt"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Deze lezer is uitgeschreven: meld u opnieuw aan"
+
+msgid "signed out by Hardcover"
+msgstr "gesigneerd door Hardcover"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "Het token is niet geaccepteerd (verlopen of ingetrokken)"
+
+msgid "no user"
+msgstr "geen gebruiker"
+
+msgid "Want to read"
+msgstr "Wil lezen"
+
+msgid "Currently reading"
+msgstr "Momenteel aan het lezen"
+
+msgid "Read"
+msgstr "Lezen"
+
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgid "Did not finish"
+msgstr "Niet afgemaakt"
+
+msgid "Ignored"
+msgstr "Genegeerd"
+
+msgid "no results"
+msgstr "geen resultaten"
+
+msgid "just now"
+msgstr "zojuist"
+
+msgid "%s min ago"
+msgstr "%s min geleden"
+
+msgid "%s h ago"
+msgstr "%s uur geleden"
+
+msgid "%s d ago"
+msgstr "%s d geleden"
+
+msgid "Library"
+msgstr "Bibliotheek"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Lists"
+msgstr "Lijsten"
+
+msgid "Goals"
+msgstr "Doelen"
+
+msgid "Sync"
+msgstr "Sync"
+
+msgid "Sign in to Hardcover"
+msgstr "Log in bij Hardcover"
+
+msgid "On your phone or computer, open"
+msgstr "Open op je telefoon of computer"
+
+msgid "and enter this code:"
+msgstr "voer deze code in:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "Wachten op uw goedkeuring van uw Hardcover app…"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Personal token"
+msgstr "Persoonlijke token"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "Meld je op een telefoon of computer aan bij Hardcover en open %s om een token te maken. Geef het de volgende machtigingen: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "Typ het token hier, of sla het op als “Hardcover token.txt” in de homemap van deze reader (via USB of FTP) en lees het uit het bestand. Het bestand wordt verwijderd zodra het token werkt."
+
+msgid "Type the token"
+msgstr "Typ het token"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "Lees “Hardcover token"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Hardcover"
+msgstr "Hardcover"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "Houd bij wat je leest, beoordeel en recenseer boeken, houd leesdoelen. Terwijl je op deze Kobo leest, gaat je voortgang vanzelf naar Hardcover en wordt het boek automatisch in de gewenste kleur weergegeven."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "Verbind je eigen Hardcover app (eenmalig)"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "Meld je op een telefoon of computer aan bij Hardcover en open %s."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "Kies “Mobiel, desktop of CLI”, een willekeurige naam (bijv. “Mijn Kobo”), houd “Apparaatautorisatie verlenen” ingeschakeld en vink het volgende aan: %s. Opslaan."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "Typ hier de client-ID van de app. Het is alleen van jou: wat je doet blijft binnen je eigen grenzen."
+
+msgid "Type the Client ID"
+msgstr "Typ de klant-id"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "Lees “Hardcover client id"
+
+msgid "Sign in with a code"
+msgstr "Meld u aan met een code"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "U geeft toestemming op uw telefoon of computer: er wordt geen wachtwoord ingevoerd op de Kobo."
+
+msgid "Your Hardcover app: %s"
+msgstr "Uw Hardcover app: %s"
+
+msgid "Change"
+msgstr "Wijzigen"
+
+msgid "Use a personal token instead"
+msgstr "Gebruik in plaats daarvan een persoonlijk token"
+
+msgid "Signed in as %s"
+msgstr "Aangemeld als %s"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "Je bent ingelogd, maar je profiel kon niet worden gelezen: %s"
+
+msgid "The code expired. Try again."
+msgstr "De code is verlopen. Probeer het opnieuw."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "Aanmelding werd geweigerd op Hardcover."
+
+msgid "Sign-in failed: %s"
+msgstr "Aanmelden mislukt: %s"
+
+msgid "Signed in"
+msgstr "Ingelogd"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Maak eerst verbinding met wifi"
+
+msgid "Checking the token…"
+msgstr "Het token wordt gecontroleerd…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "Klant-ID opgeslagen: nu inloggen met een code"
+
+msgid "Asking Hardcover for a code…"
+msgstr "Hardcover vragen om een code…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "Client ID van uw mobiele app"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "Van hardcover"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Your Hardcover token"
+msgstr "Jouw hardcover token"
+
+msgid "Paste or type the whole token"
+msgstr "Plak of typ het hele token"
+
+msgid "Sign in"
+msgstr "Inloggen"
+
+msgid "Reading"
+msgstr "Lezen"
+
+msgid "Reading all your shelves…"
+msgstr "Al je planken lezen…"
+
+msgid "Looking for changes…"
+msgstr "Op zoek naar verandering…"
+
+msgid "Could not load: %s"
+msgstr "Kan niet laden: %s"
+
+msgid "Loading your books…"
+msgstr "Uw boeken worden geladen…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Maak verbinding met wifi om je boeken te bekijken."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "Nog niets op deze plank. Zoek boeken in Zoeken, of begin er een te lezen op deze Kobo."
+
+msgid "%s pages%s"
+msgstr "%s pagina's%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹  Pagina %d van %d  ›"
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Title, author, series or ISBN"
+msgstr "Titel, auteur, serie of ISBN"
+
+msgid "Search failed: %s"
+msgstr "Zoeken mislukt: %s"
+
+msgid "Searching Hardcover…"
+msgstr "Hardcover…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Zoek een boek op Hardcover, stel de status in, beoordeel het of voeg het toe aan een lijst."
+
+msgid "No books found."
+msgstr "Geen boeken gevonden."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s boek"
+msgstr[1] "%s boeken"
+
+msgid "%s pages"
+msgstr "%s pagina's"
+
+msgid "%s readers"
+msgstr "%s lezers"
+
+msgid "Search Hardcover"
+msgstr "Zoeken Hardcover"
+
+msgid "Everyone"
+msgstr "Iedereen"
+
+msgid "Followers"
+msgstr "Volgers"
+
+msgid "Only me"
+msgstr "Alleen ik"
+
+msgid "Book"
+msgstr "Boek"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "Hardcover: ★ %.2f (%s beoordelingen)"
+
+msgid "YOUR SHELF"
+msgstr "JE PLANK"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "YOUR RATING"
+msgstr "JOUW BEOORDELING"
+
+msgid "PROGRESS"
+msgstr "VOORUITGANG"
+
+msgid "page %d of %d"
+msgstr "pagina %d van %d"
+
+msgid "page %s"
+msgstr "pagina %s"
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Journal"
+msgstr "Dagboek"
+
+msgid "Add to list"
+msgstr "Aan de lijst toevoegen"
+
+msgid "Review"
+msgstr "Beoordeling"
+
+msgid "On this Kobo: %s · synced"
+msgstr "Op deze Kobo: %s · gesynchroniseerd"
+
+msgid "Put it on a shelf first"
+msgstr "Zet het eerst op een plank"
+
+msgid "Not changed: %s"
+msgstr "Niet gewijzigd: %s"
+
+msgid "Remove from your shelves?"
+msgstr "Uit de schappen halen?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "Je beoordeling, recensie en gelezen delen van dit boek op Hardcover worden verwijderd."
+
+msgid "Page you are on"
+msgstr "Pagina waar u zich bevindt"
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid "A page number, please"
+msgstr "Een paginanummer, alstublieft"
+
+msgid "+ Add a note"
+msgstr "+ Voeg een notitie toe"
+
+msgid "Note about %s"
+msgstr "Opmerking over %s"
+
+msgid "this book"
+msgstr "dit boek"
+
+msgid "Your thoughts…"
+msgstr "Jouw gedachten…"
+
+msgid "Who can see it?"
+msgstr "Wie kan het zien?"
+
+msgid "Note saved"
+msgstr "Opmerking opgeslagen"
+
+msgid "+ Add a quote"
+msgstr "+ Een citaat toevoegen"
+
+msgid "Quote from %s"
+msgstr "Citaat van %s"
+
+msgid "The line you want to remember"
+msgstr "De regel die je wilt onthouden"
+
+msgid "Quote saved"
+msgstr "Offerte opgeslagen"
+
+msgid "Could not load the journal"
+msgstr "Het logboek kan niet worden geladen"
+
+msgid "Reading journal"
+msgstr "Leesdagboek"
+
+msgid "%s books"
+msgstr "%s boeken"
+
+msgid "Added to %s"
+msgstr "Toegevoegd aan %s"
+
+msgid "Add to a list"
+msgstr "Voeg toe aan een lijst"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "Je hebt nog geen lijsten: maak er een op hardcover.app."
+
+msgid "Your review"
+msgstr "Uw review"
+
+msgid "What did you think?"
+msgstr "Wat vond je ervan?"
+
+msgid "Publish"
+msgstr "Publiceren"
+
+msgid "Spoilers?"
+msgstr "Spoilers?"
+
+msgid "Does your review reveal the plot?"
+msgstr "Onthult je recensie het plot?"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Review saved"
+msgstr "Beoordeling opgeslagen"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Your lists"
+msgstr "Jouw lijsten"
+
+msgid "Loading…"
+msgstr "Laden…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "Nog geen lijsten. Hier worden lijsten weergegeven die je op hardcover.app hebt gemaakt."
+
+msgid "This list is empty."
+msgstr "Deze lijst is leeg."
+
+msgid "Refreshing…"
+msgstr "Verfrissend…"
+
+msgid "You"
+msgstr "Jij"
+
+msgid " · %s books"
+msgstr " · %s boeken"
+
+msgid "READING GOALS"
+msgstr "DOELEN LEZEN"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "Nog geen leesdoel. Stel er een in op hardcover.app (bijvoorbeeld: 24 boeken dit jaar) en volg het hier."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%d van %d %s · %s tot %s"
+
+msgid "while you read, every 15 minutes"
+msgstr "terwijl je leest, elke 15 minuten"
+
+msgid "while you read, every half hour"
+msgstr "terwijl je leest, elk half uur"
+
+msgid "while you read, every hour"
+msgstr "terwijl je leest, elk uur"
+
+msgid "while you read, every 3 hours"
+msgstr "terwijl je leest, om de 3 uur"
+
+msgid "Sync from this Kobo"
+msgstr "Synchroniseren vanaf deze Kobo"
+
+msgid "Syncing now…"
+msgstr "Nu synchroniseren…"
+
+msgid "Last sync %s"
+msgstr "Laatst gesynchroniseerd met %s"
+
+msgid "Not synced yet"
+msgstr "Nog niet gesynchroniseerd"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s boek gekoppeld"
+msgstr[1] "%s boeken gekoppeld"
+
+msgid "Sync now"
+msgstr "Nu synchroniseren"
+
+msgid "Sync in the background"
+msgstr "Synchroniseren op de achtergrond"
+
+msgid "Link books by themselves"
+msgstr "Koppel boeken door zichzelf"
+
+msgid "when the title and an author clearly match"
+msgstr "wanneer de titel en een auteur duidelijk overeenkomen"
+
+msgid "Mark books as read"
+msgstr "Markeer boeken als gelezen"
+
+msgid "when you finish them on this Kobo"
+msgstr "als je ze op deze Kobo af hebt"
+
+msgid "Share reading goals"
+msgstr "Deel leesdoelen"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "de jaarlijkse doelen hier en op Hardcover blijven hetzelfde"
+
+msgid "Share highlights as quotes"
+msgstr "Deel hoogtepunten als citaten"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "nieuwe hoogtepunten gaan naar je leesdagboek (%s)"
+
+msgid "%d of %d requests used this month"
+msgstr "%d van de %d verzoeken gebruikt deze maand"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "HEBBEN EEN MATCH NODIG (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "Tik op om het boek met harde kaft te kiezen"
+
+msgid "WHAT WAS SENT"
+msgstr "WAT WERD ER VERZONDEN"
+
+msgid "Nothing yet."
+msgstr "Nog niets."
+
+msgid "Sign out%s"
+msgstr "Afmelden %s"
+
+msgid " · %s pages"
+msgstr " · %s pagina's"
+
+msgid "Linked"
+msgstr "Gekoppeld"
+
+msgid "Search Hardcover…"
+msgstr "Zoeken Hardcover…"
+
+msgid "Search for %s"
+msgstr "Zoek naar %s"
+
+msgid "It is not on Hardcover"
+msgstr "Het is niet op hardcover"
+
+msgid "Never sync this book"
+msgstr "Dit boek nooit synchroniseren"
+
+msgid "Which book is “%s”?"
+msgstr "Welk boek is “%s”?"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "Verzoeken"
+
+msgid "Free member: 5,000 a month"
+msgstr "Gratis lid: 5"
+
+msgid "Supporter: 50,000 a month"
+msgstr "Supporter: 50"
+
+msgid "Who can see the quotes?"
+msgstr "Wie kan de offertes zien?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Uitloggen van Hardcover?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "Deze lezer stopt met synchroniseren. Uw gegevens op Hardcover blijven."
+
+msgid "Sign out"
+msgstr "Uitloggen"
+
+msgid "not sent: %s"
+msgstr "niet verzonden: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "Hardcover weigerde een verandering: %s"
+
+msgid "already syncing"
+msgstr "al aan het synchroniseren"
+
+msgid "waiting for Wi-Fi"
+msgstr "wachten op wifi"
+
+msgid "saving requests for later this month"
+msgstr "ik bewaar verzoeken voor later deze maand"
+
+msgid "could not read your shelves: %s"
+msgstr "ik kon je planken niet lezen: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "“%s” is gekoppeld aan Hardcover"
+
+msgid "search for “%s” failed: %s"
+msgstr "zoeken naar “%s” mislukt: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: kies het Hardcover boek"

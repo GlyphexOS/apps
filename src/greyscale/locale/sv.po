@@ -1,0 +1,273 @@
+# greyscale: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%d av %d"
+
+msgid "One moment"
+msgstr "Vänta lite"
+
+msgid "Page or file %d of %d"
+msgstr "Sida eller fil %d av %d"
+
+msgid "%s saved so far"
+msgstr "%s sparade hittills"
+
+msgid "Making it grey"
+msgstr "Gör det grått"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "En lång serietidning tar några minuter, en kort tar några minuter. Du kan när som helst stoppa: det färdiga stannar kvar och filen du arbetar med behåller sina färger."
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "not enough free space on the card"
+msgstr "det finns inte tillräckligt med ledigt utrymme på kortet"
+
+msgid "%s (grey)"
+msgstr "%s (grå)"
+
+msgid "%s grey now (%s)."
+msgstr "%s grå nu (%s)."
+
+msgid "file is"
+msgstr "filen är"
+
+msgid "files are"
+msgstr "filer är"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s blev %s: %s%% mindre."
+
+msgid "%s grey already."
+msgstr "%s är redan grått."
+
+msgid "file was"
+msgstr "filen var"
+
+msgid "files were"
+msgstr "filer var"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s lämnas som de är (ett format som inte kan skrivas, eller skadat)."
+
+msgid "picture was"
+msgstr "bilden var"
+
+msgid "pictures were"
+msgstr "bilder var"
+
+msgid "Stopped: the rest was not changed."
+msgstr "Stoppad: resten ändrades inte."
+
+msgid "… and %s more"
+msgstr "… och %s mer"
+
+msgid "Nothing was changed."
+msgstr "Ingenting förändrades."
+
+msgid "Show"
+msgstr "Visa"
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "Not converted"
+msgstr "Inte konverterad"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "Nothing to do"
+msgstr "Inget att göra"
+
+msgid "%s selected"
+msgstr "%s markerad"
+
+msgid "%s · tap to select"
+msgstr "%s · tryck för att välja"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "Originalen byts ut: färgerna är borta för gott."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "De grå kopiorna går till Bilder/Gråskalor."
+
+msgid "Convert"
+msgstr "Konvertera"
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "Inga bilder ännu. Ladda ner några med webbläsaren eller appen Hämtningar, eller kopiera dem via USB, FTP eller KDE Connect och kom sedan tillbaka hit."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"Det är bara bilderna som ändras, texten, anteckningarna och din plats i boken finns kvar.\n"
+"\n"
+"Ersätt: den grå versionen ersätter boken. Behåll båda: det läggs till bredvid som ”… (grått)."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s igen på sida 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBR-filen blir en CBZ-fil och startar"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBR-filer blir CBZ-filer och start"
+
+msgid "book or comic"
+msgstr "bok eller serietidning"
+
+msgid "books and comics"
+msgstr "böcker och serier"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Keep both"
+msgstr "Behåll båda"
+
+msgid "Replace"
+msgstr "Byt ut"
+
+msgid "Search: “%s”"
+msgstr "Sök: ”%s"
+
+msgid "Search…"
+msgstr "Sök…"
+
+msgid "Title, author or series"
+msgstr "Titel, författare eller serie"
+
+msgid "Search books"
+msgstr "Sök böcker"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Show everything"
+msgstr "Visa allt"
+
+msgid "Show books only"
+msgstr "Visa endast böcker"
+
+msgid "Show comics only"
+msgstr "Visa endast serier"
+
+msgid "Select all shown"
+msgstr "Välj alla som visas"
+
+msgid "For a whole series: search for it first"
+msgstr "För en hel serie: sök efter den först"
+
+msgid "Select none"
+msgstr "Välj ingen"
+
+msgid "Books & comics"
+msgstr "Böcker & serier"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "Det finns inga EPUB-, CBZ- eller CBR-filer i biblioteket ännu. (PDF- och MOBI-böcker kan inte ändras"
+
+msgid "Nothing matches."
+msgstr "Inget stämmer överens."
+
+msgid "High"
+msgstr "Hög"
+
+msgid "Largest files"
+msgstr "Största filerna"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "No visible difference on this screen"
+msgstr "Ingen synlig skillnad på den här skärmen"
+
+msgid "Small"
+msgstr "Liten"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "Minsta filerna; fina mönster förlorar lite"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "Från Nedladdningar, Bilder och dina andra mappar"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "Bilderna i EPUB-, CBZ- och CBR-filerna"
+
+msgid "Keep the original pictures"
+msgstr "Behåll originalbilderna"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "Av: den grå bilden ersätter originalet"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "På: grå kopior går till Bilder/Gråskalor"
+
+msgid "Shrink to the screen"
+msgstr "Krymp till skärmen"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "Större än %s × %s: öppnas snabbast, men med färre detaljer att zooma in i"
+
+msgid "Stronger contrast"
+msgstr "Starkare kontrast"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "Det mörkaste grå blir svart, det ljusaste vitt"
+
+msgid "Quality of JPEG pictures"
+msgstr "Kvalitet på JPEG-bilder"
+
+msgid "That file is gone"
+msgstr "Den filen är borta"
+
+msgid "Make its pictures grey?"
+msgstr "Göra bilderna grå?"
+
+msgid "Grey already"
+msgstr "Redan grå"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s har ingen färg i sig. Inget att göra."
+
+msgid "Make this picture grey?"
+msgstr "Vill du göra bilden grå?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"Kopian skulle gå till Bilder/Gråskalor."
+
+msgid "Make a copy"
+msgstr "Gör en kopia"
+
+msgid "Greyscale"
+msgstr "Gråskala"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "Den här skärmen visar gråskala. Utan färg blir filerna mindre och öppnas snabbare, vilket gör att du sparar tid."

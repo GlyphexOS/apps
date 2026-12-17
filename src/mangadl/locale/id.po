@@ -1,0 +1,592 @@
+# mangadl: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Loading…"
+msgstr "Memuat…"
+
+msgid "Not loaded: %s"
+msgstr "Tidak dimuat: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi mati."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "%d download ditambahkan"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Ditambah. Ini dimulai ketika Wi-Fi dinyalakan."
+
+msgid "in the library"
+msgstr "di perpustakaan"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d bab"
+
+msgid "Choose chapters"
+msgstr "Pilih bab"
+
+msgid "Download"
+msgstr "Unduh"
+
+msgid "From chapter – to chapter"
+msgstr "Dari bab ke bab"
+
+msgid "For example 1-20"
+msgstr "Contohnya 1-20"
+
+msgid "No such chapters"
+msgstr "Tidak ada bab seperti itu"
+
+msgid "Still coming out"
+msgstr "Masih keluar"
+
+msgid "Finished"
+msgstr "Selesai"
+
+msgid "On hiatus"
+msgstr "Ada hiatus"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Download…"
+msgstr "Download…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Bab-babnya hanya ada di situs penerbit sendiri."
+
+msgid "No chapters here."
+msgstr "Tidak ada bab di sini."
+
+msgid "The next one (%s)"
+msgstr "Yang berikutnya (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "%d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Semuanya belum ada di sini (%d)"
+
+msgid "Download %d chapters?"
+msgstr "Unduh %d bab?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Itu butuh waktu dan beberapa kartu. Semuanya terjadi di latar belakang."
+
+msgid "From … to …"
+msgstr "Dari … sampai…"
+
+msgid "Choose…"
+msgstr "Pilih…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Jangan mengunduh bab baru dengan sendirinya"
+
+msgid "Download new chapters by itself"
+msgstr "Unduh bab baru dengan sendirinya"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Bab-bab baru diunduh ketika mereka keluar."
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Stop following"
+msgstr "Berhenti mengikuti"
+
+msgid "Followed: you are told about new chapters."
+msgstr "Diikuti: Anda diberitahu tentang bab-bab baru."
+
+msgid "Order"
+msgstr "Ketertiban"
+
+msgid "Read"
+msgstr "Baca"
+
+msgid "Download again"
+msgstr "Unduh lagi"
+
+msgid "Delete the file"
+msgstr "Hapus berkasnya"
+
+msgid "Already in the queue"
+msgstr "Sudah ada di barisan"
+
+msgid "Following"
+msgstr "Berikutnya"
+
+msgid "Follow"
+msgstr "Ikuti"
+
+msgid "Nothing found"
+msgstr "Tidak ada yang ditemukan"
+
+msgid "Popular"
+msgstr "Populer"
+
+msgid "New chapters"
+msgstr "Bab-bab baru"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Search %s"
+msgstr "Cari %s"
+
+msgid "Languages"
+msgstr "Bahasa"
+
+msgid "Made with"
+msgstr "Dibuat dengan"
+
+msgid "found out when first opened"
+msgstr "saya menemukan ketika pertama kali dibuka"
+
+msgid "It is found out again the next time."
+msgstr "Hal ini ditemukan lagi lain kali."
+
+msgid "Several languages"
+msgstr "Berbagai bahasa"
+
+msgid "Languages on MangaDex"
+msgstr ""
+
+msgid "Searching…"
+msgstr "Mencari…"
+
+msgid "Search all sources"
+msgstr "Cari semua sumber"
+
+msgid "Sources"
+msgstr "Sumber"
+
+msgid "Tap to switch a source on"
+msgstr "Tekan untuk menyalakan sumber"
+
+msgid "Nothing here for this language."
+msgstr "Tidak ada di sini untuk bahasa ini."
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Language"
+msgstr "Bahasa"
+
+msgid "All languages"
+msgstr "Semua bahasa"
+
+msgid "Loading the list of sources…"
+msgstr "Memuat daftar sumber…"
+
+msgid "Extension repository"
+msgstr "Repositori ekstensi"
+
+msgid "Address of the repository"
+msgstr "Alamat repositori"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Switch this source off"
+msgstr "Matikan sumber ini"
+
+msgid "Sources of %s…"
+msgstr "Sumber dari %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d sumber"
+
+msgid "Remove this repository"
+msgstr "Hapus repositori ini"
+
+msgid "Add an extension repository…"
+msgstr "Tambahkan repositori ekstensi…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Alamat yang Anda gunakan di Mihon atau salah satu cabangnya"
+
+msgid "How sources work"
+msgstr "Bagaimana sumber bekerja"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Pegang satu untuk mematikannya"
+
+msgid "Stopped: %s"
+msgstr "Dihentikan: %s"
+
+msgid "making the comic"
+msgstr "membuat komik"
+
+msgid "page %d of %d"
+msgstr "halaman %d dari %d"
+
+msgid "waiting"
+msgstr "menunggu"
+
+msgid "Try again"
+msgstr "Coba lagi"
+
+msgid "Do this one next"
+msgstr "Lakukan ini berikutnya"
+
+msgid "Remove"
+msgstr "Hilangkan"
+
+msgid "Downloads"
+msgstr "Unduhan"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d berkas"
+
+msgid "Nothing is being downloaded."
+msgstr "Tidak ada yang diunduh."
+
+msgid "Go on"
+msgstr "Teruskan"
+
+msgid "Pause"
+msgstr "Jeda"
+
+msgid "Try all failed ones again"
+msgstr "Coba lagi semua yang gagal"
+
+msgid "Empty the queue"
+msgstr "Kosongkan barisan tunggu"
+
+msgid "Empty the queue?"
+msgstr "Kosongkan barisan?"
+
+msgid "Empty"
+msgstr "Kosong"
+
+msgid "Best on this reader"
+msgstr "Yang terbaik pada pembaca ini"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Layout tetap, untuk pembaca dan aplikasi lain juga"
+
+msgid "Nothing"
+msgstr "Tidak ada"
+
+msgid "Margins"
+msgstr "Margin"
+
+msgid "Margins and page numbers"
+msgstr "Margin dan nomor halaman"
+
+msgid "Split"
+msgstr "Split"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Dua halaman, yang kanan pertama untuk manga"
+
+msgid "Turn"
+msgstr "Berbalik"
+
+msgid "One page, the reader held sideways"
+msgstr "Satu halaman, pembaca di pegang ke samping"
+
+msgid "Turn, then split"
+msgstr "Berbalik, kemudian terbagi"
+
+msgid "The whole picture first, then its halves"
+msgstr "Seluruh gambar pertama, kemudian separuhnya"
+
+msgid "Leave as they are"
+msgstr "Biarkan saja"
+
+msgid "Enlarge to the screen"
+msgstr "Perbesar ke layar"
+
+msgid "Keeps the proportions"
+msgstr "Memiliki proporsi yang baik"
+
+msgid "Fill the screen"
+msgstr "Isi layar"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Sedikit meregang, paling banyak 6%"
+
+msgid "Never enlarge"
+msgstr "Jangan pernah memperbesar"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Halaman-halaman kecil tetap kecil; halaman-halaman besar selalu mengecil"
+
+msgid "Leave"
+msgstr "Pergilah"
+
+msgid "Close wide gaps between rows"
+msgstr "Tutup celah lebar di antara baris"
+
+msgid "Close them both ways"
+msgstr "Tutup keduanya"
+
+msgid "As the source says"
+msgstr "Seperti yang dikatakan sumbernya"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Dari kanan ke kiri untuk manga Jepang, dan ketika tidak diketahui"
+
+msgid "Right to left"
+msgstr "Dari kanan ke kiri"
+
+msgid "Left to right"
+msgstr "Kiri ke kanan"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "In the page's colour"
+msgstr "Dalam warna halaman"
+
+msgid "White"
+msgstr "Putih"
+
+msgid "Black"
+msgstr "Hitam"
+
+msgid "File"
+msgstr "Berkas"
+
+msgid "Crop"
+msgstr "Potong"
+
+msgid "How boldly to crop"
+msgstr "Betapa beraninya untuk menanam"
+
+msgid "Only clean paper"
+msgstr "Hanya kertas bersih"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Also over dirty scans"
+msgstr "Juga di atas scan kotor"
+
+msgid "Double pages"
+msgstr "Halaman ganda"
+
+msgid "Reading direction"
+msgstr "Arah membaca"
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgid "Gaps between panels"
+msgstr "Kesenjangan antara panel"
+
+msgid "Cut long strips into screens"
+msgstr "Potong pita panjang menjadi layar"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Untuk webtoon; potong di mana gambarnya tenang"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Mendalamkan hitam dan putih"
+
+msgid "Pale scans get real blacks"
+msgstr "Scans pucat mendapatkan hitam sesungguhnya"
+
+msgid "Smooth screentones"
+msgstr "Tone layar yang halus"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Melawan pola bergelombang di daerah bertitik; sedikit lebih lembut"
+
+msgid "Sharpen"
+msgstr "Ketatkan"
+
+msgid "Borders"
+msgstr "Perbatasan"
+
+msgid "To fill the screen around the page"
+msgstr "Untuk mengisi layar di sekitar halaman"
+
+msgid "PNG with 16 grays"
+msgstr "PNG dengan 16 warna abu-abu"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Tepat seperti yang ditampilkan layar; berkas lebih besar dari JPEG"
+
+msgid "JPEG quality"
+msgstr "Kualitas JPEG"
+
+msgid "normal"
+msgstr "normal"
+
+msgid "Screen"
+msgstr "Layar"
+
+msgid "For comics you want to take to another reader"
+msgstr "Untuk komik yang Anda ingin membawa ke pembaca lain"
+
+msgid "Back to the usual settings"
+msgstr "Kembali ke pengaturan biasa"
+
+msgid "How comics are made"
+msgstr "Bagaimana komik dibuat"
+
+msgid "Each chapter"
+msgstr "Setiap bab"
+
+msgid "A whole volume"
+msgstr "Sebuah volume penuh"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Di mana sumber menyebutkan volume; bab lain sendiri"
+
+msgid "Never"
+msgstr "Tidak pernah"
+
+msgid "Every 6 hours"
+msgstr "Setiap 6 jam"
+
+msgid "Every 12 hours"
+msgstr "Setiap 12 jam"
+
+msgid "Once a day"
+msgstr "Sekali sehari"
+
+msgid "Once a week"
+msgstr "Sehari seminggu"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Potong, halaman ganda, ukuran, nada abu-abu, format berkas"
+
+msgid "Sites and extension repositories"
+msgstr "Situs dan repositori ekstensi"
+
+msgid "A file is"
+msgstr "Berkasnya"
+
+msgid "Go on in the background"
+msgstr "Teruskan di latar belakang"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Unduh terus berjalan sementara Anda membaca atau menggunakan aplikasi lain"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Jaga pembaca tetap terjaga saat mengunduh"
+
+msgid "Notifications"
+msgstr "Notifikasi"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "Ketika unduhan selesai dan ketika ada bab baru"
+
+msgid "Look for new chapters"
+msgstr "Carilah bab-bab baru"
+
+msgid "Delete chapters you have finished"
+msgstr "Hapus bab yang sudah Anda selesaikan"
+
+msgid "Only files this app made"
+msgstr "Hanya berkas yang dibuat oleh aplikasi ini"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "Gambar-gambar yang lebih kecil dari MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Lebih cepat, dan cukup baik untuk layar ini"
+
+msgid "Show adult sources and manga"
+msgstr "Tampilkan sumber dewasa dan manga"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Manga Downloads"
+msgstr "Manga Downloads"
+
+msgid "Follow a series first."
+msgstr "Ikutilah sebuah serial terlebih dahulu."
+
+msgid "Looking for new chapters…"
+msgstr "Melihat bab-bab baru…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d bab baru"
+
+msgid "No new chapters"
+msgstr "Tidak ada bab baru"
+
+msgid "Its source is switched off."
+msgstr "Sumbernya dimatikan."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Cari manga di bawah Browse atau dengan pencarian, lalu unduh bab-babnya atau ikuti. Serial yang Anda ikuti akan muncul di sini, dengan jumlah bab baru."
+
+msgid "Browse"
+msgstr "Layari"
+
+msgid "Downloads (%d)"
+msgstr "Unduh (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "Mencari bab baru %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "situs ini memeriksa peramban nyata dan tidak membiarkan pembaca masuk"
+
+msgid "the site answered %d"
+msgstr "situs menjawab %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Banyak bahasa, diterjemahkan oleh kelompok relawan"
+
+msgid "Chapter %s"
+msgstr "Bab %s"
+
+msgid "One-shot"
+msgstr "Satu tembakan"
+
+msgid "this chapter is encrypted by the site"
+msgstr "bab ini terenkripsi oleh situs"
+
+msgid "no pages found"
+msgstr "tidak ada halaman yang ditemukan"
+
+msgid "not an extension repository"
+msgstr "bukan repositori ekstensi"
+
+msgid "no sources in it"
+msgstr "tidak ada sumber di dalamnya"
+
+msgid "the server answered %d"
+msgstr "server menjawab %d"
+
+msgid "Manga downloaded"
+msgstr "Manga diunduh"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "%d berkas ada di perpustakaan"
+
+msgid "page %d: %s"
+msgstr "halaman %d: %s"
+
+msgid "its source is gone"
+msgstr "Sumbernya sudah hilang"

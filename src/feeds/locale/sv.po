@@ -1,0 +1,290 @@
+# feeds: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "Världsnyheter"
+
+msgid "Technology"
+msgstr "Teknik"
+
+msgid "Science"
+msgstr "Vetenskap"
+
+msgid "Books and culture"
+msgstr "Böcker och kultur"
+
+msgid "E-readers and manga"
+msgstr "E-läsare och manga"
+
+msgid "Comics"
+msgstr "Serier"
+
+msgid "Essays and long reads"
+msgstr "Uppsatser och långa läsningar"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d ny artikel"
+msgstr[1] "%d nya artiklar"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi är avstängt. Slå på den i det övre fältet för att få nyheterna."
+
+msgid "Looking for news…"
+msgstr "Letar efter nyheter…"
+
+msgid "Nothing new"
+msgstr "Inget nytt"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d flöde svarade inte"
+msgstr[1] "%d flöden svarade inte"
+
+msgid "Open in the Browser"
+msgstr "Öppna i webbläsaren"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "Installera webbläsaren från App Store för att öppna webbsidor och ladda ner den senaste versionen av Safari. Adressen har kopierats."
+
+msgid "OK"
+msgstr "Okej"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "Detta flöde skickar endast rubriken. Tryck på mitten av sidan och sedan på Fulltext."
+
+msgid "Loading the whole article…"
+msgstr "Laddar hela artikeln…"
+
+msgid "Not loaded: %s"
+msgstr "Inte lastad: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "Sidan du försökte nå finns inte eller kan ha blivit flyttad. Webbläsaren kan visa den."
+
+msgid "The last article"
+msgstr "Den sista artikeln"
+
+msgid "The first article"
+msgstr "Den första artikeln"
+
+msgid "Copy the address"
+msgstr "Kopiera adressen"
+
+msgid "Copied"
+msgstr "Kopierat"
+
+msgid "Starred"
+msgstr "Stjärnmärkt"
+
+msgid "Star"
+msgstr "Stjärna"
+
+msgid "Kept under Starred"
+msgstr "Kept under Starred"
+
+msgid "No longer starred"
+msgstr "Inte längre medverkande"
+
+msgid "Full text"
+msgstr "Fulltext"
+
+msgid "Browser"
+msgstr "Webbläsare"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text size"
+msgstr "Textstorlek"
+
+msgid "Next"
+msgstr "Nästa"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "Unread"
+msgstr "Olästa"
+
+msgid "Mark everything here as read?"
+msgstr "Markera allt här som läst?"
+
+msgid "Mark as read"
+msgstr "Markera som läst"
+
+msgid "Nothing unread."
+msgstr "Inget oläst."
+
+msgid "Nothing here yet."
+msgstr "Inget här ännu."
+
+msgid "Add a feed"
+msgstr "Lägg till ett flöde"
+
+msgid "The address of a feed or a website"
+msgstr "Adressen till ett flöde eller en webbplats, t"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "Looking for feeds…"
+msgstr "Letar efter flöden…"
+
+msgid "No feed was found there."
+msgstr "Inget flöde hittades där."
+
+msgid "%s added"
+msgstr "%s tillagd"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "Tillagd, men inte laddad ännu: %s"
+
+msgid "Which one?"
+msgstr "- Vilken?"
+
+msgid "Tap to switch on or off"
+msgstr "Tryck för att slå på eller av"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d matning"
+msgstr[1] "%d matningar"
+
+msgid "%d on"
+msgstr "%d på"
+
+msgid "Another feed…"
+msgstr "Ett annat flöde…"
+
+msgid "By the address of the feed or the website"
+msgstr "Genom att ange adressen till flödet eller webbplatsen"
+
+msgid "Import an OPML file…"
+msgstr "Importera en OPML-fil…"
+
+msgid "The list of feeds from another reader"
+msgstr "Listan över flöden från en annan läsare"
+
+msgid "Choose an OPML file"
+msgstr "Välj en OPML-fil"
+
+msgid "Add feeds"
+msgstr "Lägg till flöden"
+
+msgid "Don't notify about new articles"
+msgstr "Meddela inte om nya artiklar"
+
+msgid "Notify about new articles"
+msgstr "Meddela mig om nya inlägg via e-post"
+
+msgid "Looking for news in the background is now on."
+msgstr "Letar efter nyheter i bakgrunden är nu på."
+
+msgid "Show what the feed sends"
+msgstr "Visar vad flödet skickar"
+
+msgid "Always load the whole article"
+msgstr "Läs alltid hela artikeln"
+
+msgid "Folder…"
+msgstr "Mapp…"
+
+msgid "Folder"
+msgstr "Mapp"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Rename…"
+msgstr "Byt namn…"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Remove %s?"
+msgstr "Ta bort %s?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "Dess artiklar raderas, stjärnmärkta också."
+
+msgid "Look for news in the background"
+msgstr "Håll utkik efter nyheter i bakgrunden"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "När läsaren är vaken och ansluten till Wi-Fi. Använder ett litet batteri."
+
+msgid "How often"
+msgstr "Hur ofta"
+
+msgid "every %s"
+msgstr "varje %s"
+
+msgid "Notifications"
+msgstr "Aviseringar"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "För de flöden du valt: Håll ett flöde på den första skärmen"
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "Export the list of feeds"
+msgstr "Exportera listan över flöden"
+
+msgid "As an OPML file in Documents"
+msgstr "Som en OPML-fil i Dokument"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "Sparas som Dokument/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "Radera inlästa bilder"
+
+msgid "Deleted"
+msgstr "Raderat"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Choose feeds"
+msgstr "Välj flöden"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "Nyheter, vetenskap, böcker, serier på många språk; eller vilken webbplats som helst"
+
+msgid "All articles"
+msgstr "Alla artiklar"
+
+msgid "Checked %s"
+msgstr "Kontrollerade %s"
+
+msgid "Not loaded yet"
+msgstr "Inte laddad än"
+
+msgid "Last look: %s"
+msgstr "Sista looken: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d flöde tillagd"
+msgstr[1] "%d flöden tillagda"
+
+msgid "not a feed"
+msgstr "inte ett flöde"
+
+msgid "the server answered %d"
+msgstr "servern svarade %d"
+
+msgid "the feed could not be read"
+msgstr "flödet kunde inte läsas"

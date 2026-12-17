@@ -1,0 +1,611 @@
+# hardcover: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "your goal cannot be created on Hardcover: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "Không có “Hardcover client id.txt” trong thư mục home của bạn."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Nhập ID Khách hàng của ứng dụng Hardcover."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "Trông nó không giống với ID Khách hàng: sao chép cái được hiển thị dưới ứng dụng của bạn tại hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "không kết nối"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Kiểm tra nó dưới ứng dụng của bạn tại hardcover.app/account/developer-apps, sau đó nhấn “Change” để nhập lại. Hardcover không biết ID Khách hàng này."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Ứng dụng Hardcover của bạn không cho phép đăng nhập bằng mã. Sửa nó tại hardcover.app/account/developer-apps và bật “Device Authorization Grant”."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "Ứng dụng Hardcover của bạn thiếu quyền truy cập. Sửa nó tại hardcover %s."
+
+msgid "no answer"
+msgstr "không trả lời"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "Đầu tiên nhập ID khách hàng của ứng dụng Hardcover."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "Không có “Hardcover token.txt” trong thư mục home của bạn."
+
+msgid "Type the token."
+msgstr "Nhập ký hiệu."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Hardcover không chấp nhận token này. Tạo một cái mới ở %s."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover trả lời %s"
+
+msgid "not signed in"
+msgstr "chưa đăng nhập"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "%d yêu cầu mà Hardcover cho phép trong tháng này đã được sử dụng"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Hardcover đã đăng ký người đọc này ra: hãy đăng nhập lại"
+
+msgid "signed out by Hardcover"
+msgstr "bản in có chữ ký của Hardcover"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "Mã không được chấp nhận (qua hạn hoặc bị hủy bỏ)"
+
+msgid "no user"
+msgstr "không có người dùng"
+
+msgid "Want to read"
+msgstr "Muốn đọc"
+
+msgid "Currently reading"
+msgstr "Hiện đang đọc"
+
+msgid "Read"
+msgstr "Đọc"
+
+msgid "Paused"
+msgstr "Ngừng"
+
+msgid "Did not finish"
+msgstr "Chưa xong"
+
+msgid "Ignored"
+msgstr "Bỏ qua"
+
+msgid "no results"
+msgstr "không có kết quả"
+
+msgid "just now"
+msgstr "vừa xong"
+
+msgid "%s min ago"
+msgstr "%s phút trước"
+
+msgid "%s h ago"
+msgstr ""
+
+msgid "%s d ago"
+msgstr "%s ngày trước"
+
+msgid "Library"
+msgstr "Thư viện"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Lists"
+msgstr "Danh sách"
+
+msgid "Goals"
+msgstr "Mục tiêu"
+
+msgid "Sync"
+msgstr "Đồng bộ"
+
+msgid "Sign in to Hardcover"
+msgstr "Truy cập vào Hardcover"
+
+msgid "On your phone or computer, open"
+msgstr "Trên điện thoại hoặc máy tính, mở"
+
+msgid "and enter this code:"
+msgstr "và nhập mã này:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "Đang chờ bạn phê duyệt ứng dụng Hardcover của mình…"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Personal token"
+msgstr "Mã số cá nhân"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "Trên điện thoại hoặc máy tính, đăng nhập vào Hardcover và mở %s để tạo một token. Cho phép các quyền như sau: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "Nhập mã token ở đây, hoặc lưu nó với tên “Hardcover token.txt” trong thư mục chủ của máy đọc (bằng USB hoặc FTP) và đọc từ file. Tập tin sẽ bị xóa khi token hoạt động."
+
+msgid "Type the token"
+msgstr "Nhập ký hiệu"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "Xem “Hardcover token"
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Hardcover"
+msgstr "Chất liệu"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "Theo dõi những gì bạn đọc, đánh giá và bình luận sách, giữ mục tiêu đọc. Trong khi bạn đọc trên Kobo này, tiến độ của bạn sẽ tự động chuyển sang Hardcover."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "Kết nối ứng dụng Hardcover của riêng bạn (một lần)"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "Trên điện thoại hoặc máy tính, đăng nhập vào Hardcover và mở %s."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "Chọn “Mobile, desktop, or CLI”, bất kỳ tên nào (ví dụ như Mobile, desktop, or CLI). “My Kobo”), giữ “Device Authorization Grant” bật và đánh dấu: %s. Giữ lại."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "Nhập ID Client của ứng dụng ở đây. Nó chỉ thuộc về bạn: những gì bạn làm vẫn nằm trong giới hạn của mình."
+
+msgid "Type the Client ID"
+msgstr "Nhập ID Khách hàng"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "Xem “Hardcover client id"
+
+msgid "Sign in with a code"
+msgstr "Đăng nhập bằng mã"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "Bạn chấp thuận trên điện thoại hoặc máy tính: không có mật khẩu nào được gõ lên Kobo."
+
+msgid "Your Hardcover app: %s"
+msgstr "Ứng dụng Hardcover của bạn: %s"
+
+msgid "Change"
+msgstr "Thay đổi"
+
+msgid "Use a personal token instead"
+msgstr "Thay vào đó"
+
+msgid "Signed in as %s"
+msgstr "Đã đăng nhập với tên %s"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "Bạn đã đăng nhập, nhưng hồ sơ của bạn không thể đọc được: %s"
+
+msgid "The code expired. Try again."
+msgstr "Mã đã hết hạn. Hãy thử lại."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "Đã từ chối đăng nhập trên Hardcover."
+
+msgid "Sign-in failed: %s"
+msgstr "Đăng nhập thất bại: %s"
+
+msgid "Signed in"
+msgstr "Đã đăng nhập"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Đầu tiên"
+
+msgid "Checking the token…"
+msgstr "Đang kiểm tra mã…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "Mã khách hàng đã được lưu: bây giờ đăng nhập với"
+
+msgid "Asking Hardcover for a code…"
+msgstr "Để hỏi về mã Hardcover…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "ID khách hàng của ứng dụng Hardcover của bạn"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "Từ hardcover"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Your Hardcover token"
+msgstr "Tên của bạn"
+
+msgid "Paste or type the whole token"
+msgstr "dán hoặc gõ toàn bộ ký hiệu"
+
+msgid "Sign in"
+msgstr "Đăng nhập"
+
+msgid "Reading"
+msgstr "Đọc"
+
+msgid "Reading all your shelves…"
+msgstr "Đọc hết kệ sách của anh…"
+
+msgid "Looking for changes…"
+msgstr "Tìm kiếm sự thay đổi…"
+
+msgid "Could not load: %s"
+msgstr "Không thể tải: %s"
+
+msgid "Loading your books…"
+msgstr "Đang tải sách của bạn…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Kết nối với Wi-Fi để xem sách của bạn."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "Chưa có gì trên kệ này. Tìm sách trong Tìm kiếm, hoặc bắt đầu đọc một cuốn sách trên Kobo này."
+
+msgid "%s pages%s"
+msgstr "%s trang%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹  Trang %d của %d  ›"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Title, author, series or ISBN"
+msgstr "Tiêu đề, tác giả hay loạt sách hoặc ISBN"
+
+msgid "Search failed: %s"
+msgstr "Tìm kiếm thất bại: %s"
+
+msgid "Searching Hardcover…"
+msgstr "Đang tìm kiếm sách cứng…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Tìm bất kỳ cuốn sách nào trên Hardcover, sau đó đặt trạng thái của nó, đánh giá nó hoặc thêm vào danh sách."
+
+msgid "No books found."
+msgstr "Không tìm thấy sách nào."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s cuốn sách"
+
+msgid "%s pages"
+msgstr "%s trang"
+
+msgid "%s readers"
+msgstr "%s đọc"
+
+msgid "Search Hardcover"
+msgstr "Hardcover"
+
+msgid "Everyone"
+msgstr "Mọi người"
+
+msgid "Followers"
+msgstr "Người theo dõi"
+
+msgid "Only me"
+msgstr "Chỉ có tôi"
+
+msgid "Book"
+msgstr "Sách"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "Chất liệu: ★ %.2f (%s ratings)"
+
+msgid "YOUR SHELF"
+msgstr "KỆ CỦA ANH"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "YOUR RATING"
+msgstr "ĐIỂM SỐ CỦA ANH"
+
+msgid "PROGRESS"
+msgstr "TIẾN BỘ"
+
+msgid "page %d of %d"
+msgstr "trang %d của %d"
+
+msgid "page %s"
+msgstr "trang %s"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Journal"
+msgstr "Tạp chí"
+
+msgid "Add to list"
+msgstr "Thêm vào danh sách"
+
+msgid "Review"
+msgstr "Lời bình"
+
+msgid "On this Kobo: %s · synced"
+msgstr "Về Kobo này: %s · đồng bộ"
+
+msgid "Put it on a shelf first"
+msgstr "Để nó lên kệ trước, đừng để nó ở trên kệ"
+
+msgid "Not changed: %s"
+msgstr "Không thay đổi: %s"
+
+msgid "Remove from your shelves?"
+msgstr "- Lấy khỏi kệ hàng của anh?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr ""
+
+msgid "Page you are on"
+msgstr "Trang bạn đang xem"
+
+msgid "Page"
+msgstr "Trang"
+
+msgid "A page number, please"
+msgstr "Xin hãy ghi số trang"
+
+msgid "+ Add a note"
+msgstr "+ Thêm ghi chú"
+
+msgid "Note about %s"
+msgstr "Ghi chú về %s"
+
+msgid "this book"
+msgstr "cuốn sách này"
+
+msgid "Your thoughts…"
+msgstr "Ý nghĩ của anh…"
+
+msgid "Who can see it?"
+msgstr "Ai có thể thấy nó?"
+
+msgid "Note saved"
+msgstr "Ghi chú đã được lưu"
+
+msgid "+ Add a quote"
+msgstr "+ Thêm trích dẫn"
+
+msgid "Quote from %s"
+msgstr "Trích dẫn từ %s"
+
+msgid "The line you want to remember"
+msgstr "Câu bạn muốn nhớ"
+
+msgid "Quote saved"
+msgstr "Lời trích dẫn đã được lưu"
+
+msgid "Could not load the journal"
+msgstr "Không thể tải nhật ký"
+
+msgid "Reading journal"
+msgstr "Đọc nhật ký"
+
+msgid "%s books"
+msgstr "%s books"
+
+msgid "Added to %s"
+msgstr "Đã thêm vào %s"
+
+msgid "Add to a list"
+msgstr "Thêm vào danh sách"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "Bạn chưa có danh sách: tạo một danh sách trên hardcover.app."
+
+msgid "Your review"
+msgstr "Đánh giá của bạn"
+
+msgid "What did you think?"
+msgstr "Anh nghĩ sao?"
+
+msgid "Publish"
+msgstr "Công bố"
+
+msgid "Spoilers?"
+msgstr "Thông tin gây sốc?"
+
+msgid "Does your review reveal the plot?"
+msgstr "Liệu bài đánh giá của bạn có tiết lộ cốt truyện không?"
+
+msgid "No"
+msgstr "Không"
+
+msgid "Review saved"
+msgstr "Lưu đánh giá"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "Your lists"
+msgstr "Danh sách của anh"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "Vẫn chưa có danh sách. Danh sách bạn tạo trên hardcover.app xuất hiện ở đây."
+
+msgid "This list is empty."
+msgstr "Danh sách này là trống."
+
+msgid "Refreshing…"
+msgstr "Thư giãn…"
+
+msgid "You"
+msgstr "Bạn"
+
+msgid " · %s books"
+msgstr " · %s books"
+
+msgid "READING GOALS"
+msgstr "ĐỌC CÁC BÀN THẮNG"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "Vẫn chưa có mục tiêu đọc. Đặt một trong số đó trên hardcover.app (ví dụ: 24 cuốn sách năm nay) và theo dõi nó ở đây."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%d trong %d %s · %s đến %s"
+
+msgid "while you read, every 15 minutes"
+msgstr "trong khi bạn đọc, mỗi 15 phút"
+
+msgid "while you read, every half hour"
+msgstr "trong khi bạn đọc, mỗi nửa tiếng"
+
+msgid "while you read, every hour"
+msgstr "trong khi bạn đọc, mỗi giờ"
+
+msgid "while you read, every 3 hours"
+msgstr "trong khi bạn đọc, mỗi 3 giờ"
+
+msgid "Sync from this Kobo"
+msgstr "Đồng bộ từ Kobo này"
+
+msgid "Syncing now…"
+msgstr "Đang đồng bộ hóa…"
+
+msgid "Last sync %s"
+msgstr "Đồng bộ cuối cùng %s"
+
+msgid "Not synced yet"
+msgstr "Vẫn chưa đồng bộ"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s cuốn sách liên kết"
+
+msgid "Sync now"
+msgstr "Đồng bộ ngay"
+
+msgid "Sync in the background"
+msgstr "Đồng bộ hóa nền"
+
+msgid "Link books by themselves"
+msgstr "Bằng cách liên kết sách với nhau"
+
+msgid "when the title and an author clearly match"
+msgstr "khi tiêu đề và tác giả trùng khớp rõ ràng"
+
+msgid "Mark books as read"
+msgstr "Đánh dấu sách đã đọc"
+
+msgid "when you finish them on this Kobo"
+msgstr "khi bạn đọc xong chúng trên Kobo này"
+
+msgid "Share reading goals"
+msgstr "Chia sẻ mục tiêu đọc sách"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "mục tiêu hàng năm ở đây và trên Hardcover vẫn giữ nguyên"
+
+msgid "Share highlights as quotes"
+msgstr "Chia sẻ những điểm nhấn như lời trích dẫn"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "những điểm nhấn mới sẽ được đưa vào nhật ký đọc của bạn (%s)"
+
+msgid "%d of %d requests used this month"
+msgstr "%d trong số %d yêu cầu được sử dụng trong tháng này"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "CẦN CHẤT LƯỢNG (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "Nhấn để chọn sách bìa cứng"
+
+msgid "WHAT WAS SENT"
+msgstr "CÁI GÌ ĐÃ ĐƯỢC GỬI"
+
+msgid "Nothing yet."
+msgstr "Chưa có gì cả."
+
+msgid "Sign out%s"
+msgstr "Ra khỏi hệ thống %s"
+
+msgid " · %s pages"
+msgstr " · %s trang"
+
+msgid "Linked"
+msgstr "Liên kết"
+
+msgid "Search Hardcover…"
+msgstr "Tìm kiếm Hardcover…"
+
+msgid "Search for %s"
+msgstr "Tìm kiếm %s"
+
+msgid "It is not on Hardcover"
+msgstr "Nó không có trên bìa cứng"
+
+msgid "Never sync this book"
+msgstr "Đừng bao giờ đồng bộ cuốn sách này"
+
+msgid "Which book is “%s”?"
+msgstr "“%s” là cuốn sách nào?"
+
+msgid "Synced"
+msgstr "Synced"
+
+msgid "Requests"
+msgstr "Yêu cầu"
+
+msgid "Free member: 5,000 a month"
+msgstr "Thành viên miễn phí: 5"
+
+msgid "Supporter: 50,000 a month"
+msgstr "Hỗ trợ: 50"
+
+msgid "Who can see the quotes?"
+msgstr "Ai có thể xem các câu trích dẫn?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Ra khỏi Hardcover?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "Thiết bị đọc này ngừng đồng bộ. Dữ liệu của bạn trên Hardcover sẽ được giữ lại."
+
+msgid "Sign out"
+msgstr "Đăng xuất"
+
+msgid "not sent: %s"
+msgstr "không gửi: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "Chất liệu: %s"
+
+msgid "already syncing"
+msgstr "đã đồng bộ"
+
+msgid "waiting for Wi-Fi"
+msgstr "chờ Wi-Fi"
+
+msgid "saving requests for later this month"
+msgstr "đang lưu yêu cầu cho tháng này"
+
+msgid "could not read your shelves: %s"
+msgstr "chẳng thể đọc được kệ của bạn: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "liên kết “%s” với Hardcover"
+
+msgid "search for “%s” failed: %s"
+msgstr "tìm kiếm “%s” thất bại: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: hãy chọn cuốn sách bìa cứng"

@@ -1,0 +1,148 @@
+# gomoku: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "Dễ"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Hard"
+msgstr "Khó"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Two players"
+msgstr "Hai người chơi"
+
+msgid "You (%s) vs computer · %s"
+msgstr "Bạn (%s) vs máy tính · %s"
+
+msgid "Thinking…"
+msgstr "Đang nghĩ…"
+
+msgid "%s to play"
+msgstr "%s để chơi"
+
+msgid "Black"
+msgstr "Đen"
+
+msgid "White"
+msgstr "Trắng"
+
+msgid "Your move"
+msgstr "Lần tới của anh"
+
+msgid "Five or more in a row wins"
+msgstr "Năm hoặc nhiều hơn trong một hàng thắng"
+
+msgid "Exactly five in a row wins"
+msgstr "Chính xác năm lá liền là thắng"
+
+msgid "%s wins"
+msgstr "%s thắng"
+
+msgid "You win!"
+msgstr "Anh thắng rồi!"
+
+msgid "The computer wins"
+msgstr "Máy tính thắng"
+
+msgid "Look"
+msgstr "Nhìn này"
+
+msgid "New game"
+msgstr "Ván mới"
+
+msgid "Draw: the board is full"
+msgstr "Draw: bàn cờ đã đầy"
+
+msgid "Look ahead (at most)"
+msgstr "Nhìn về phía trước (tối đa)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s nước"
+
+msgid "Thinking time"
+msgstr "Thời gian suy nghĩ"
+
+msgid "%s s at most"
+msgstr "%s tối đa"
+
+msgid "Moves considered"
+msgstr "Lập kế hoạch"
+
+msgid "Randomness"
+msgstr "Ngẫu nhiên"
+
+msgid "Attack or defence"
+msgstr "Tấn công hay phòng thủ"
+
+msgid "Custom computer"
+msgstr "Máy tính riêng"
+
+msgid "Gomoku"
+msgstr "Gomoku"
+
+msgid "five or more"
+msgstr "năm hoặc nhiều hơn"
+
+msgid "exactly five"
+msgstr "chính xác là năm"
+
+msgid "Level"
+msgstr "Cấp độ"
+
+msgid "Thinks a few seconds"
+msgstr "Nghĩ vài giây"
+
+msgid "Opponent"
+msgstr "Kẻ thù"
+
+msgid "The computer"
+msgstr "Máy tính"
+
+msgid "A friend on this reader"
+msgstr "Một người bạn trên máy đọc này"
+
+msgid "Who starts"
+msgstr "Ai bắt đầu"
+
+msgid "You (black)"
+msgstr "Anh (da đen)"
+
+msgid "Random"
+msgstr "Ngẫu nhiên"
+
+msgid "Rules"
+msgstr "Luật chơi"
+
+msgid "Five or more in a row"
+msgstr "Năm hoặc nhiều hơn trong một hàng"
+
+msgid "Exactly five"
+msgstr "Chính xác là năm"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "Chính xác năm (đường trên không thắng)"
+
+msgid "Statistics"
+msgstr "Thống kê"
+
+msgid "%s won, %s lost at %s"
+msgstr "%s thắng, %s thua ở %s"
+
+msgid "No games yet"
+msgstr "Vẫn chưa có trận nào"
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Options"
+msgstr "Các tùy chọn"

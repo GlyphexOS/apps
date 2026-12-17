@@ -1,0 +1,311 @@
+# dictionary: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Also:"
+msgstr "Juga:"
+
+msgid "Did you mean?"
+msgstr "Maksudmu?"
+
+msgid "Starts like it"
+msgstr "Mulai seperti itu"
+
+msgid "“%s” is not in %s"
+msgstr "“%s” tidak ada di %s"
+
+msgid "any dictionary: none is switched on."
+msgstr "any dictionary: tidak ada yang diaktifkan."
+
+msgid "your dictionaries"
+msgstr "kamus Anda"
+
+msgid "Added to favourites"
+msgstr "Ditambahkan ke Favorit"
+
+msgid "Removed from favourites"
+msgstr "Dibuang dari Favorit"
+
+msgid "Random word"
+msgstr "Kata acak"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Reset flashcard progress"
+msgstr "Reset progres kartu flash"
+
+msgid "Card reset"
+msgstr "Kartu diset ulang"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s” adalah bentuk dari “%s”"
+
+msgid "Type a word"
+msgstr "Ketik kata"
+
+msgid "recent"
+msgstr "recent"
+
+msgid "did you mean?"
+msgstr "apa maksudmu?"
+
+msgid "No matches"
+msgstr "Tidak ada umpan"
+
+msgid "Look up"
+msgstr "Cari kata"
+
+msgid "box %s"
+msgstr "kotak %s"
+
+msgid "Remove from favourites"
+msgstr "Buang dari Favorit"
+
+msgid "in %s"
+msgstr "di %s"
+
+msgid "Recent searches"
+msgstr "Pencarian terbaru"
+
+msgid "Favourites"
+msgstr "Favorit"
+
+msgid "Words from your books"
+msgstr "Kata-kata dari bukumu"
+
+msgid "Words you look up appear here."
+msgstr "Kata-kata yang Anda cari akan muncul di sini."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Tekan bintang pada definisi untuk menyimpan kata di sini. Favorit juga adalah kartu memori Anda."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Kata-kata yang Anda cari saat membaca di Lectern muncul di sini, dengan buku dari mana mereka berasal."
+
+msgid "Clear"
+msgstr "Bersihkan"
+
+msgid "Clear recent searches?"
+msgstr "Kosongkan pencarian terbaru?"
+
+msgid "Forget words from your books?"
+msgstr "Lupa kata-kata dari buku Anda?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "Daftar kata yang Anda cari saat membaca akan dihapus."
+
+msgid "Flashcards"
+msgstr "Kartu-kartu flash"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "Kartu-kartu Anda adalah kata-kata favorit Anda%s. Tandai sebuah kata pada definisinya untuk menambahkannya."
+
+msgid " and the words you looked up while reading"
+msgstr " dan kata-kata yang Anda cari saat membaca"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "All done"
+msgstr "Semua sudah selesai"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"Yang berikutnya akan kembali dalam %s hari%s."
+
+msgid "Review all anyway"
+msgstr "Periksa semuanya"
+
+msgid "Done for today"
+msgstr "Sudah selesai untuk hari ini"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d mengingat, %d untuk berlatih lagi"
+
+msgid "box %s of 5"
+msgstr "kotak %s dari 5"
+
+msgid "new card"
+msgstr "kartu baru"
+
+msgid "(no definition found)"
+msgstr "(tidak ditemukan definisi)"
+
+msgid "Do you know what it means?"
+msgstr "Apakah kamu tahu apa artinya?"
+
+msgid "Card %d of %d"
+msgstr "Kartu %d dari %d"
+
+msgid "Finished"
+msgstr "Selesai"
+
+msgid "Show the meaning"
+msgstr "Tunjukkan maknanya"
+
+msgid "Again"
+msgstr "Sekali lagi"
+
+msgid "I knew it"
+msgstr "Aku tahu itu"
+
+msgid "No dictionary is switched on"
+msgstr "Tidak ada kamus yang diaktifkan"
+
+msgid "Dictionary"
+msgstr "Kamus"
+
+msgid "Browse which dictionary?"
+msgstr "Cari di kamus mana?"
+
+msgid "‹  Previous"
+msgstr "‹  Previous"
+
+msgid "Next  ›"
+msgstr "Selanjutnya ›"
+
+msgid "%s words%s"
+msgstr "%s kata%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  anda folder kamus"
+
+msgid "  ·  included"
+msgstr "  ·  termasuk"
+
+msgid "Move up"
+msgstr "Bergerak ke atas"
+
+msgid "About this dictionary"
+msgstr "Tentang kamus ini"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s entri\n"
+"%s"
+
+msgid "No description."
+msgstr "Tidak ada deskripsi."
+
+msgid "Dictionaries"
+msgstr "Kamus"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Tidak ada kamus yang terinstal. Salin kamus StarDict (berkas .ifo, .idx dan .dict atau .dict.dz) ke folder Kamus (/home/reader/Dictionaries) melalui USB atau FTP."
+
+msgid "Help"
+msgstr "Tolong"
+
+msgid "Adding dictionaries"
+msgstr "Menambah kamus"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS membaca kamus StarDict: salin berkas .ifo, .idx dan .dict (atau .dict.dz), dalam folder atau terpisah-pisah, ke dalam Kamus pada kartu (/home/reader/Dictionaries) melalui USB atau FTP, lalu tekan Scan ulang.\n"
+"\n"
+"Sentuh kamus untuk menyalakan atau mematikannya; tahan untuk menaikkan (hasil ditampilkan dalam urutan ini). Lectern menggunakan kamus yang sama."
+
+msgid "Rescan"
+msgstr "Rescan"
+
+msgid "%s dictionar%s found"
+msgstr "%s kamus%s ditemukan"
+
+msgid "Small"
+msgstr "Kecil"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "Large"
+msgstr "Besar"
+
+msgid "Text size"
+msgstr "Ukuran teks"
+
+msgid "Word of the day"
+msgstr "Kata hari ini"
+
+msgid "On the first screen"
+msgstr "Pada layar pertama"
+
+msgid "Remember searches"
+msgstr "Ingat pencarian"
+
+msgid "Keep a list of the words you look up"
+msgstr "Simpan daftar kata-kata yang Anda cari"
+
+msgid "Words from your books in flashcards"
+msgstr "Kata-kata dari buku Anda dalam kartu memori"
+
+msgid "Not only favourites"
+msgstr "Bukan hanya favorit"
+
+msgid "Which to search, in which order"
+msgstr "Yang mana yang akan dicari, dalam urutan apa"
+
+msgid "Reset all flashcards?"
+msgstr "Reset semua kartu?"
+
+msgid "Every card starts again from the first box."
+msgstr "Setiap kartu dimulai lagi dari kotak pertama."
+
+msgid "Reset"
+msgstr "Atur ulang"
+
+msgid "Flashcards reset"
+msgstr "Kartu-kartu flash diset ulang"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Look up a word"
+msgstr "Cari kata"
+
+msgid "WORD OF THE DAY"
+msgstr "KATA HARI INI"
+
+msgid "None yet"
+msgstr "Belum ada"
+
+msgid "Star words to keep them"
+msgstr "Kata-kata bintang untuk menyimpannya"
+
+msgid "Looked up in Lectern"
+msgstr "Dia melihat di Lectern"
+
+msgid "%s to review today"
+msgstr "%s untuk ditinjau hari ini"
+
+msgid "Nothing to review"
+msgstr "Tidak ada yang perlu direview"
+
+msgid "Browse A–Z"
+msgstr "Lihat A–Z"
+
+msgid "Learn something new"
+msgstr "Belajar sesuatu yang baru"
+
+msgid "No dictionary"
+msgstr "Tidak ada kamus"

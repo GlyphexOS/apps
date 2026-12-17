@@ -1,0 +1,156 @@
+# notes: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "Записка без назви"
+
+msgid "Could not save: %s"
+msgstr "Не вдалося зберегти: %s"
+
+msgid "Saved"
+msgstr "Збережено"
+
+msgid "Today %s"
+msgstr "Сьогодні %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Сторінка %d з %d  ·  "
+
+msgid "Edit"
+msgstr "Редагувати"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Delete “%s”?"
+msgstr "Вилучити «%s»?"
+
+msgid "The note is deleted from the SD card."
+msgstr "Записку вилучають з SD-карти."
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Note deleted"
+msgstr "Зауваження вилучено"
+
+msgid "New note"
+msgstr "Нова нотатка"
+
+msgid "The first line is the title…"
+msgstr "Перший рядок - це заголовок…"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "The book is no longer in the library"
+msgstr "Книги більше немає в бібліотеці"
+
+msgid "Cannot open the book"
+msgstr "Неможливо відкрити книгу"
+
+msgid "Bookmark: %s"
+msgstr "Закладка: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "Улюблена глава: %s"
+
+msgid "%s note%s"
+msgstr "%s нота%s"
+
+msgid "Open book"
+msgstr "Відкрийте книгу"
+
+msgid "Edit note"
+msgstr "Редагувати нотатку"
+
+msgid "Add note"
+msgstr "Додати нотатку"
+
+msgid "Note"
+msgstr "Нотатка"
+
+msgid "Delete this %s?"
+msgstr "Вилучити цей %s?"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Book"
+msgstr "Книга"
+
+msgid "note"
+msgstr "зауваження"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Highlights"
+msgstr "Виділення"
+
+msgid "Notes"
+msgstr "Нотатки"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "Favourites"
+msgstr "Вибране"
+
+msgid "Nothing here."
+msgstr "Тут нічого немає."
+
+msgid "Add a note about this book"
+msgstr "Додати нотатку про цю книгу"
+
+msgid "Note on %s"
+msgstr "Зауваження до %s"
+
+msgid "the book"
+msgstr "книга"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Поки що немає жодних нотаток до книг. Під час читання, тримайте слово, щоб підсвічити його або додати нотатку; тримайте правий верхній кут сторінки, щоб зробити закладку."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Поки що немає улюблених. Виберіть текст у книзі і натисніть на зірку, або затримайтесь над розділом у змісту."
+
+msgid "My notes"
+msgstr "Мої нотатки"
+
+msgid "Book notes"
+msgstr "Книжні нотатки"
+
+msgid "(empty)"
+msgstr "(порожній)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s підсвічування"
+msgstr[1] "%s найважливіші моменти"
+msgstr[2] "%s найважливіших моментів"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s записка"
+msgstr[1] "%s ноти"
+msgstr[2] "%s нотаток"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s закладка"
+msgstr[1] "%s закладки"
+msgstr[2] "%s закладок"
+
+msgid "%s favourite%s"
+msgstr "%s улюблене%s"
+
+msgid "Rename"
+msgstr "Перейменувати"
+
+msgid "Rename note"
+msgstr "Перейменувати нотатку"

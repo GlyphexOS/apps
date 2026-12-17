@@ -1,0 +1,433 @@
+# clock: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "zo"
+
+msgid "Mon"
+msgstr "ma"
+
+msgid "Tue"
+msgstr "di"
+
+msgid "Wed"
+msgstr "wo"
+
+msgid "Thu"
+msgstr "do"
+
+msgid "Fri"
+msgstr "vr"
+
+msgid "Sat"
+msgstr "za"
+
+msgid "Sunday"
+msgstr "zondag"
+
+msgid "Monday"
+msgstr "maandag"
+
+msgid "Tuesday"
+msgstr "dinsdag"
+
+msgid "Wednesday"
+msgstr "woensdag"
+
+msgid "Thursday"
+msgstr "donderdag"
+
+msgid "Friday"
+msgstr "vrijdag"
+
+msgid "Saturday"
+msgstr "zaterdag"
+
+msgid "January"
+msgstr "Januari"
+
+msgid "February"
+msgstr "Februari"
+
+msgid "March"
+msgstr "Maart"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "Mei"
+
+msgid "June"
+msgstr "Juni"
+
+msgid "July"
+msgstr "Juli"
+
+msgid "August"
+msgstr "Augustus"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "Oktober"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "December"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "Noto Sans"
+
+msgid "less than a minute"
+msgstr "minder dan een minuut"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s dag"
+msgstr[1] "%s dagen"
+
+msgid "%s min"
+msgstr "%s min"
+
+msgid "Once"
+msgstr "Eén keer"
+
+msgid "Every day"
+msgstr "Elke dag"
+
+msgid "Weekdays"
+msgstr "Doordeweeks"
+
+msgid "Weekends"
+msgstr "In het weekend"
+
+msgid "Clock"
+msgstr "Klok"
+
+msgid "Alarms"
+msgstr "Alarm"
+
+msgid "Timer"
+msgstr "Timer"
+
+msgid "Stopwatch"
+msgstr "Stopwatch"
+
+msgid "Reading"
+msgstr "Lezen"
+
+msgid "The clock is not set yet"
+msgstr "De klok is nog niet ingesteld"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "De volgende keer dat er een Wi-Fi-verbinding tot stand wordt gebracht, wordt deze ingesteld"
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "Geen alarm ingesteld"
+
+msgid "WORLD CLOCKS"
+msgstr "WERELDKLOKKEN"
+
+msgid "+ Add city"
+msgstr "+ Stad toevoegen"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "Voeg steden toe om hun tijd naast de jouwe te zien: vrienden, familie, de plaatsen waar je naartoe reist."
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "Yesterday"
+msgstr "Gisteren"
+
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "same time"
+msgstr "op hetzelfde moment"
+
+msgid "Add a city"
+msgstr "Voeg een stad toe"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "Maximaal vijf steden: houd een stad ingedrukt om deze te verwijderen"
+
+msgid "World clock"
+msgstr "Wereldklok"
+
+msgid "Move up"
+msgstr "Ga omhoog"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "No alarm is on"
+msgstr "Er is geen alarm"
+
+msgid "Next alarm in %s"
+msgstr "Volgend alarm in %s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "De lezer wordt wakker voor zijn alarmen, zelfs uit de slaap. Het voorlicht knippert."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "Nog geen alarmen. Tik op \"Nieuw alarm\" om wakker te worden met je Kobo: het licht op en toont het alarm totdat je het negeert of uitslaat."
+
+msgid "+ New alarm"
+msgstr "+ Nieuw alarm"
+
+msgid "Alarm in %s"
+msgstr "Alarm in %s"
+
+msgid "Alarm"
+msgstr "Wekker"
+
+msgid "Could not set the alarm: %s"
+msgstr "Kan het alarm niet instellen: %s"
+
+msgid "Edit alarm"
+msgstr "Alarm bewerken"
+
+msgid "New alarm"
+msgstr "Nieuw alarm"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "−10 min"
+msgstr "−10 min"
+
+msgid "+10 min"
+msgstr "+10 min"
+
+msgid "REPEAT"
+msgstr "HERHAAL"
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Snooze"
+msgstr "Slapen"
+
+msgid "Flash the front light"
+msgstr "Het voorlicht knippert"
+
+msgid "Delete this alarm"
+msgstr "Verwijder dit alarm"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Delete this alarm?"
+msgstr "Dit alarm verwijderen?"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "%s is done"
+msgstr "%s is klaar"
+
+msgid "%s timer"
+msgstr "%s timer"
+
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "Ga verder"
+
+msgid "Pause"
+msgstr "Pauze"
+
+msgid "+1 min"
+msgstr "+1 min"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "−1 min"
+msgstr "−1 min"
+
+msgid "QUICK"
+msgstr "SNEL"
+
+msgid "Name: %s"
+msgstr "Naam: %s"
+
+msgid "none (tap to name it)"
+msgstr "geen (tik om een naam te geven)"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Name this timer"
+msgstr "Geef deze timer een naam"
+
+msgid "Tea, laundry, nap…"
+msgstr "Thee, wassen, dutje…"
+
+msgid "Lap %s  %s"
+msgstr "Lap %s  %s"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Continue"
+msgstr "Doorgaan"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Herstellen"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "Rondes worden hier weergegeven. De stopwatch blijft draaien als u de app afsluit of de lezer in slaapstand zet."
+
+msgid "LAP"
+msgstr "LAP"
+
+msgid "LAP TIME"
+msgstr "RONDETIJD"
+
+msgid "TOTAL"
+msgstr "TOTAAL"
+
+msgid " fastest"
+msgstr " snelste"
+
+msgid " slowest"
+msgstr " langzaamste"
+
+msgid "Lap %s"
+msgstr "Ronde %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "Het ledikant accepteerde deze instelling niet"
+
+msgid "time was up"
+msgstr "de tijd was om"
+
+msgid "the reader slept"
+msgstr "de lezer sliep"
+
+msgid "book closed"
+msgstr "boek gesloten"
+
+msgid "Sleepy cat"
+msgstr "Slaperig kat"
+
+msgid "Moon and stars"
+msgstr "Maan en sterren"
+
+msgid "Cup of tea"
+msgstr "Een kopje thee"
+
+msgid "Bookworm"
+msgstr "Boekenworm"
+
+msgid "Sunny day"
+msgstr "Zonnige dag"
+
+msgid "Plain clock"
+msgstr "Eenvoudige klok"
+
+msgid "Lectern's reading timer"
+msgstr "Leestimer van het spreekgestoelte"
+
+msgid "timer this week"
+msgstr "timer deze week"
+
+msgid "timers this week"
+msgstr "timers deze week"
+
+msgid "read with a timer"
+msgstr "lees met een timer"
+
+msgid "average sitting"
+msgstr "gemiddelde zitten"
+
+msgid "read until the end"
+msgstr "lees tot het einde"
+
+msgid "TIMER SETTINGS"
+msgstr "TIMER INSTELLINGEN"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "De timerinstellingen van Lectern verschijnen hier zodra Lectern (GlyphexOS 0.9 of hoger) is geïnstalleerd."
+
+msgid "Usual length"
+msgstr "Gebruikelijke lengte"
+
+msgid "Picture when the time is up"
+msgstr "Stel je voor wanneer de tijd om is"
+
+msgid "Message"
+msgstr "Bericht"
+
+msgid "Time for a break!"
+msgstr "Tijd voor een pauze!"
+
+msgid "Finish the page first"
+msgstr "Maak de pagina eerst af"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "HISTORY"
+msgstr "GESCHIEDENIS"
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "Wanneer u de timer in Lectern gebruikt (Timer onderaan het leesmenu), wordt hier elke zitting weergegeven."
+
+msgid "A book"
+msgstr "Een boek"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d min gepland · lezen %d min%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s pagina"
+msgstr[1] "%s pagina's"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d ›   (swipe)"
+
+msgid "Clear the timer history?"
+msgstr "Wilt u de timergeschiedenis wissen?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "Uw leesstatistieken in het startscherm worden niet aangeraakt."
+
+msgid "%s minutes"
+msgstr "%s minuten"
+
+msgid "Picture"
+msgstr "Afbeelding"
+
+msgid "Message when the time is up"
+msgstr "Een bericht wanneer de tijd om is"

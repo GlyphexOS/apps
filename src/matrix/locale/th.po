@@ -1,0 +1,720 @@
+# matrix: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "ไม่สามารถติดต่อเซิร์ฟเวอร์แมทริกซ์ที่ “%s” ได้ ขออภัยครับ ตรวจสอบที่อยู่และ Wi-Fi ด้วย"
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "เซิร์ฟเวอร์นี้รองรับการล็อกอินครั้งเดียวเท่านั้น เซิร์ฟเวอร์นี้ไม่รองรับการล็อกอินครั้งเดียว ล็อกอินบนอุปกรณ์อื่น สร้างโทเค็นเข้าสู่ระบบที่นั้น (หรือใช้ “Log in withatokens”) และป้อนมันที่นี่"
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "GlyphexOS บน Kobo Clara HD"
+
+msgid "Sign-in failed: %s"
+msgstr "การล็อกอินล้มเหลว: %s"
+
+msgid "Cannot reach that server."
+msgstr "ติดต่อเซิร์ฟเวอร์นั้นไม่ได้ เข้าถึงไม่ได้"
+
+msgid "The server signed this device out."
+msgstr "เซิร์ฟเวอร์ได้เซ็นออกจากอุปกรณ์นี้แล้ว เครื่องมือนี้ถูกลบออกจากระบบ"
+
+msgid "Invitation"
+msgstr "เชิญชวน"
+
+msgid "Empty room"
+msgstr "ห้องว่าง ไม่มีใครอยู่"
+
+msgid " and %s others"
+msgstr " และ %s คนอื่นๆ"
+
+msgid "Message deleted"
+msgstr "ข้อความถูกลบออกแล้ว ขอบคุณ"
+
+msgid "Waiting for the key to this message…"
+msgstr "กำลังรอกุญแจสำหรับข้อความนี้…"
+
+msgid "%s is now %s"
+msgstr ""
+
+msgid "%s changed their picture"
+msgstr "%s เปลี่ยนรูปภาพของเขา/เธอ"
+
+msgid " joined"
+msgstr " เข้าร่วม"
+
+msgid " left"
+msgstr " ทางซ้าย"
+
+msgid " was invited"
+msgstr " ผมได้รับเชิญมาร่วมงานด้วย"
+
+msgid " was banned"
+msgstr " ถูกห้ามใช้"
+
+msgid " asked to join"
+msgstr " ขอเข้าร่วมด้วย"
+
+msgid "%s named the room “%s”"
+msgstr "%s ตั้งชื่อห้องว่า “%s”"
+
+msgid "%s changed the topic"
+msgstr "%s เปลี่ยนหัวข้อ ขอบคุณมากครับ"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "ข้อความที่นี่ถูกเข้ารหัสจากต้นจนจบ ข้อความจะไม่ถูกเปิดเผยต่อผู้อื่น"
+
+msgid "%s created the room"
+msgstr "%s สร้างห้องนี้ขึ้นมา"
+
+msgid "%s changed the room picture"
+msgstr "%s เปลี่ยนรูปภาพห้อง ขอบคุณมากครับ"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "ถูกส่งก่อนที่อุปกรณ์นี้จะได้รับกุญแจ: ถามอุปกรณ์อื่นๆของคุณและกุญแจสำรอง…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "ไม่สามารถถอดรหัส (%s) ได้"
+
+msgid "You"
+msgstr "คุณ"
+
+msgid "sent a picture"
+msgstr "สั่งรูปมา ถ่ายมาให้ดู"
+
+msgid "sent %s"
+msgstr "ส่ง %s"
+
+msgid "a file"
+msgstr "แฟ้ม"
+
+msgid "New message"
+msgstr "ข้อความใหม่ มีข้อความใหม่"
+
+msgid "Sent a picture"
+msgstr "สั่งรูปมา ถ่ายไว้แล้ว"
+
+msgid "Sent a file"
+msgstr "แฟ้มส่งแล้ว ขอบคุณ"
+
+msgid "Encrypted message"
+msgstr "ข้อความถูกเข้ารหัสไว้"
+
+msgid "%s new messages · %s"
+msgstr "%s ข้อความใหม่ · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s ได้เชิญคุณเข้าร่วม %s"
+
+msgid "no answer for 150 s"
+msgstr "ไม่มีคำตอบใน 150 วินาที"
+
+msgid "The file is gone."
+msgstr "ไฟล์หายไปแล้ว แฟ้มหายไปแล้ว"
+
+msgid "The file is larger than 50 MB."
+msgstr "แฟ้มมีขนาดใหญ่กว่า 50 เมกะไบต์ (MB)"
+
+msgid "Cannot read the file."
+msgstr "ไม่สามารถอ่านแฟ้มได้"
+
+msgid "upload failed: %s"
+msgstr "โหลดล้มเหลว: %s"
+
+msgid "Cannot read the picture"
+msgstr "ไม่สามารถอ่านภาพได้ ขออภัยครับ"
+
+msgid "the file was changed"
+msgstr "แฟ้มถูกเปลี่ยนแปลงไปแล้ว"
+
+msgid "no file"
+msgstr "ไม่มีแฟ้ม"
+
+msgid "cannot write %s"
+msgstr "ไม่สามารถเขียน %s ได้"
+
+msgid "could not decrypt: %s"
+msgstr "ไม่สามารถถอดรหัส: %s"
+
+msgid "Matrix"
+msgstr "แมทริกซ์ เมทริกซ์"
+
+msgid "Sign in to your account"
+msgstr "ล็อกอินเข้าบัญชีของคุณ"
+
+msgid "Homeserver"
+msgstr "เซิร์ฟเวอร์บ้าน"
+
+msgid "Login token"
+msgstr "ล็อกอินโทเค็น"
+
+msgid "From another signed-in device"
+msgstr "จากอุปกรณ์อื่นที่ล็อกอินเข้าระบบ"
+
+msgid "User name"
+msgstr "ชื่อผู้ใช้"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Sign in"
+msgstr "ลงชื่อเข้าใช้"
+
+msgid "Sign in with a password instead"
+msgstr "ลองใช้รหัสผ่านแทน โปรดเข้าระบบด้วยรหัสผ่าน"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "เข้าสู่ระบบด้วยโทเคน (เซิร์ฟเวอร์ Single Sign-On)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "ข้อความจะถูกเข้ารหัสจากต้นจนจบบนอุปกรณ์นี้ ข้อความจะถูกเข้ารหัสตั้งแต่ต้นจนจบ หลังจากล็อกอินคุณสามารถตรวจสอบมันได้ด้วยโทรศัพท์หรือคอมพิวเตอร์ของคุณ หรือด้วยกุญแจการฟื้นฟูของคุณ เพื่ออ่านข้อความที่ถูกเข้ารหัสเก่า"
+
+msgid "Fill in every field first"
+msgstr "กรอกข้อมูลทุกช่องก่อน"
+
+msgid "Signing in…"
+msgstr "กำลังล็อกอิน…"
+
+msgid "Could not sign in"
+msgstr "ไม่สามารถล็อกอินได้ ล็อกอินไม่ได้"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Done"
+msgstr "เสร็จ"
+
+msgid "This device is verified"
+msgstr "อุปกรณ์นี้ได้รับการยืนยันแล้ว"
+
+msgid "Could not sign this device: %s"
+msgstr "ไม่สามารถเซ็นเครื่องมือนี้ได้: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "กำลังฟื้นคืนกุญแจจากแผ่นสำรองข้อมูล…"
+
+msgid "%s room keys restored"
+msgstr "กุญแจห้อง %s ถูกคืนมาแล้ว รีบไปที่หน้าต่างการตั้งค่า"
+
+msgid "Recovery key or security passphrase"
+msgstr "กุญแจฟื้นฟูหรือรหัสผ่านความปลอดภัย คำศัพท์ที่ใช้ในการเข้าถึงระบบ"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "เปิดประตู ล็อคประตู"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "กุญแจการฟื้นฟูที่คุณบันทึกไว้เมื่อคุณตั้งค่าการบำรุงรักษาอย่างปลอดภัย (48 ตัวอักษรและตัวเลขในกลุ่มละ4ตัว) หรือรหัสผ่านความปลอดภัยของคุณ"
+
+msgid "Not unlocked"
+msgstr "ยังไม่เปิดล็อค ไม่ได้ล็อค"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "เปิดแล้ว แต่ไม่มีอะไรถูกเก็บไว้ที่นั่น"
+
+msgid "Unlocked: %s secrets"
+msgstr "เปิดใช้งาน: %s ความลับ"
+
+msgid "Waiting for your account data…"
+msgstr "กำลังรอข้อมูลบัญชีของคุณ…"
+
+msgid "Verify this device"
+msgstr "ตรวจสอบอุปกรณ์นี้"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "หากต้องการอ่านข้อความที่เข้ารหัสของคุณที่นี่และให้คนอื่นไว้ใจอุปกรณ์นี้ ให้ตรวจสอบมันด้วยอุปกรณ์อื่นที่คุณได้ล็อกอิน หรือด้วยกุญแจฟื้นฟูของคุณ"
+
+msgid "Later"
+msgstr "ภายหลัง"
+
+msgid "Recovery key"
+msgstr "กุญแจฟื้นฟู"
+
+msgid "Other device"
+msgstr "อุปกรณ์อื่นๆ เครื่องอื่นๆ"
+
+msgid "Cancelled on the Kobo"
+msgstr "ยกเลิกบน Kobo นะครับ ยกเลิกแล้ว"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "เปิด Element (หรือแอพเมทริกซ์อื่นๆ) บนโทรศัพท์หรือคอมพิวเตอร์ของคุณ คลิกที่เมตริกซ์แล้วเลือก Open Element จากเมนูที่ปรากฏขึ้น จะมีคำขอให้ตรวจสอบอุปกรณ์นี้ปรากฏขึ้นที่นั่น: ยอมรับมัน"
+
+msgid "Waiting for your other device…"
+msgstr "กำลังรออุปกรณ์อื่นของคุณอยู่…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "อุปกรณ์ “%s” ของคุณต้องการยืนยันอุปกรณ์นี้ อุปกรณ์นี้ต้องการยืนยัน"
+
+msgid "Not now"
+msgstr "ไว้ก่อน"
+
+msgid "Declined"
+msgstr "ปฏิเสธ ขอร้องให้ยกเลิก"
+
+msgid "Verify"
+msgstr "ตรวจสอบ ตรวจสอบแล้ว"
+
+msgid "Connecting to your other device…"
+msgstr "กำลังเชื่อมต่อกับอุปกรณ์อื่นของคุณ…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "ตรวจสอบว่าอุปกรณ์อื่นของคุณแสดงอีโมจิเดียวกันในลำดับเดียวกัน:"
+
+msgid "Numbers: %s"
+msgstr "ตัวเลข: %s"
+
+msgid "They don't match"
+msgstr "มันไม่ตรงกัน มันไม่เหมือนกัน"
+
+msgid "They match"
+msgstr "มันตรงกัน มันเหมือนกัน"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "กำลังรอให้อุปกรณ์อื่นของคุณยืนยัน…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "ตรวจสอบแล้ว ขอยืนยัน อุปกรณ์นี้สามารถอ่านข้อความที่เข้ารหัสของคุณได้แล้ว และได้รับการไว้วางใจจากอุปกรณ์อื่นๆ ของคุณ"
+
+msgid "Verification stopped%s"
+msgstr "การตรวจสอบหยุด%s"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "ตรวจสอบอุปกรณ์นี้กับอุปกรณ์อื่นที่คุณได้ล็อกอิน (โทรศัพท์หรือคอมพิวเตอร์) ตรวจสอบว่าคุณมีบัญชี Apple ID ที่ถูกต้อง คุณจะต้องเปรียบเทียบอีโมจิสองสามตัว ด้วยกัน"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Start"
+msgstr "เริ่ม"
+
+msgid "Verification request"
+msgstr "ขอยืนยันการร้องขอ"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "อุปกรณ์อื่นของท่านต้องการยืนยันโคโบนี้ ขอบคุณครับ"
+
+msgid "Offline: %s"
+msgstr "ออฟไลน์: %s"
+
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "This device is not verified yet"
+msgstr "อุปกรณ์นี้ยังไม่ได้รับการยืนยัน ยังไม่สามารถเชื่อมต่อได้"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "แอพพลิเคชั่นทำงานในเบื้องหลังมากเกินไป: แมททริกซ์จะปิดตัวลง เมตริกซ์จะปิดตัวลง"
+
+msgid "Chats"
+msgstr "คุย โทรศัพท์ อีเมล"
+
+msgid "New chat with…"
+msgstr "คุยใหม่กับ…"
+
+msgid "Start a chat with"
+msgstr "เริ่มคุยกับ"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "หมายเลขผู้ใช้แมทริกซ์มีลักษณะเป็น @name:server"
+
+msgid "Creating the chat…"
+msgstr "กำลังสร้างการสนทนา…"
+
+msgid "Join a room…"
+msgstr "เข้าร่วมห้อง…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "ที่อยู่ห้อง หมายเลขโทรศัพท์"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "เข้าร่วมด้วย"
+
+msgid "Joining…"
+msgstr "กำลังเข้าร่วม…"
+
+msgid "From %s"
+msgstr "จาก %s"
+
+msgid "muted"
+msgstr "ปิดเสียง"
+
+msgid "%s invited you."
+msgstr ""
+
+msgid "Decline"
+msgstr "ปฏิเสธ ขอปฏิเสธ"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "ยังไม่มีการแชท ยังไม่มีคนโทรมา คลิก + เพื่อเริ่มต้นใหม่ กดที่นี่เพื่อเริ่มต้น"
+
+msgid "Loading your chats…"
+msgstr "กำลังโหลดการสนทนาของคุณ…"
+
+msgid "That chat is not available"
+msgstr "ไม่มีช่องโทรศัพท์สำหรับสนทนานั้น ขออภัยด้วยครับ"
+
+msgid "Encrypted · "
+msgstr "เข้ารหัส · "
+
+msgid "%s members"
+msgstr "สมาชิก %s"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "คลิกขวาหรือแตะที่นี่สำหรับข้อความเก่ากว่า"
+
+msgid "Beginning of the conversation"
+msgstr "เริ่มต้นการสนทนา เริ่มต้นการพูดคุย"
+
+msgid "a message"
+msgstr "ข้อความหนึ่ง ข้อความเดียว"
+
+msgid "Sending…"
+msgstr "กำลังส่ง…"
+
+msgid "Loading the picture…"
+msgstr "กำลังโหลดภาพ…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "%stap to download"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "ยังไม่ส่ง: %s (กดเพื่อลองใหม่)"
+
+msgid "(edited)"
+msgstr "(แก้ไข)"
+
+msgid "Loading older messages…"
+msgstr "กำลังโหลดข้อความเก่า…"
+
+msgid "Opening the picture…"
+msgstr "เปิดภาพ…"
+
+msgid "Could not open: %s"
+msgstr "ไม่สามารถเปิด: %s"
+
+msgid "Picture from %s"
+msgstr "ภาพจาก %s"
+
+msgid "Downloading %s…"
+msgstr "กำลังดาวน์โหลด %s…"
+
+msgid "the file"
+msgstr "แฟ้ม"
+
+msgid "Download failed: %s"
+msgstr "การดาวน์โหลดล้มเหลว: %s"
+
+msgid "Download complete"
+msgstr "ดาวน์โหลดเสร็จสมบูรณ์แล้ว ขอบคุณ"
+
+msgid "%s is in Downloads"
+msgstr "%s อยู่ในรายการดาวน์โหลด ดาวน์โหลดแล้ว"
+
+msgid "Edit message"
+msgstr "แก้ไขข้อความ"
+
+msgid "Reply to %s"
+msgstr "ตอบกลับไปยัง %s ครับ"
+
+msgid "Message"
+msgstr "ข้อความ"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Send"
+msgstr "ส่ง ส่งเลย"
+
+msgid "Send again"
+msgstr "ส่งใหม่ อีกครั้ง"
+
+msgid "Reply"
+msgstr "ตอบกลับ ขอบคุณ"
+
+msgid "React…"
+msgstr "แสดงปฏิกิริยา…"
+
+msgid "React"
+msgstr "รีแอคท์"
+
+msgid "👍  Thumbs up"
+msgstr "👍  โป้งขึ้น ขอบคุณมากๆ"
+
+msgid "❤  Heart"
+msgstr "❤ หัวใจ"
+
+msgid "😂  Laugh"
+msgstr "😂 หัวเราะ"
+
+msgid "😮  Surprised"
+msgstr "😮 เซอร์ไพรส์มากๆเลยค่ะ"
+
+msgid "🎉  Party"
+msgstr "🎉 ปาร์ตี้"
+
+msgid "😢  Sad"
+msgstr "😢 เสียใจ"
+
+msgid "👎  Thumbs down"
+msgstr "👎 โป้งลงไป ขอบคุณมากๆ"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Delete this message?"
+msgstr "ลบข้อความนี้หรือไม่?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "มันจะถูกลบออกจากทุกคนในแชท หากคุณไม่ยอมรับข้อความนี้"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "From: %s"
+msgstr "จาก: %s"
+
+msgid "Sent: %s"
+msgstr "ส่ง: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "เข้ารหัส: ยังไม่ถูกถอดรหัส ยังไม่มีข้อมูล"
+
+msgid "Encrypted (end-to-end)"
+msgstr "เข้ารหัส (จากต้นจนจบ) เข้ารหัสแบบ end-to-end"
+
+msgid "Event: %s"
+msgstr "เหตุการณ์: %s"
+
+msgid "Write an encrypted message…"
+msgstr "เขียนข้อความที่เข้ารหัสไว้…"
+
+msgid "Write a message…"
+msgstr "เขียนข้อความ…"
+
+msgid "Send a file"
+msgstr "ส่งแฟ้มมา ส่งไปเลย"
+
+msgid "Topic"
+msgstr "หัวข้อ"
+
+msgid "End-to-end encrypted"
+msgstr "เข้ารหัสจากต้นจนจบ เข้ารหัสแบบ end-to-end"
+
+msgid "Not encrypted"
+msgstr "ไม่ได้เข้ารหัส ไม่มีการเข้ารหัส"
+
+msgid "Only the people here can read the messages"
+msgstr "มีแต่คนที่นี่เท่านั้นที่สามารถอ่านข้อความได้ มีแต่คนที่นี่เท่านั้นที่อ่านได้"
+
+msgid "The server can read the messages"
+msgstr "เซิร์ฟเวอร์สามารถอ่านข้อความได้"
+
+msgid "Notifications: off"
+msgstr "แจ้งเตือน: ปิด"
+
+msgid "Notifications: on"
+msgstr "การแจ้งเตือน: เปิด"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "คลิกเพื่อเปลี่ยนพวกเขาเป็น %s สำหรับบทสนทนานี้"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "ออกจากแชทนี้ซะ ไปซะ"
+
+msgid "Leave “%s”?"
+msgstr "ทิ้ง “%s” ไปหรือยัง?"
+
+msgid "You stop receiving its messages."
+msgstr "คุณจะหยุดรับข้อความจากมัน."
+
+msgid "Leave"
+msgstr ""
+
+msgid "Chat"
+msgstr "คุยโทรศัพท์ โชว์"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  คลิกเพื่อเปลี่ยนชื่อของคุณ กด เพื่อเปลี่ยนชื่อของคุณ"
+
+msgid "Display name"
+msgstr "ชื่อแสดงผล"
+
+msgid "Name changed"
+msgstr "เปลี่ยนชื่อ เปลี่ยนชื่อใหม่"
+
+msgid "Profile picture"
+msgstr "รูปโปรไฟล์"
+
+msgid "Choose a picture with the file manager"
+msgstr "เลือกภาพด้วยโปรแกรมจัดการแฟ้ม เลือกรูปภาพ"
+
+msgid "Your profile picture"
+msgstr "รูปโปรไฟล์ของคุณ"
+
+msgid "Notifications"
+msgstr "การแจ้งเตือน"
+
+msgid "New messages in the system notifications"
+msgstr "ข้อความใหม่ในระบบแจ้งเตือน การแจ้งเตือนทางอีเมล์"
+
+msgid "Show message text in notifications"
+msgstr "แสดงข้อความในข้อความแจ้งเตือน แสดงข้อความที่ถูกส่งไปยังผู้รับแจ้ง"
+
+msgid "Keep running in the background"
+msgstr "ทำงานในเบื้องหลังต่อไป รอให้มันเสร็จสิ้น"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "การออกจากแอพจะทำให้มันยังคงเชื่อมต่อ (สำหรับแจ้งเตือน) อยู่ ปิด: การออกจะปิดมัน"
+
+msgid "Send read receipts"
+msgstr "ส่งการยืนยันการอ่าน แจ้งรับรองการอ่าน"
+
+msgid "Others see when you read their messages"
+msgstr "คนอื่นๆจะเห็นเมื่อคุณอ่านข้อความของพวกเขา"
+
+msgid "This device: %s"
+msgstr "อุปกรณ์นี้: %s"
+
+msgid "not verified"
+msgstr "ยังไม่ได้ตรวจสอบ"
+
+msgid "Key %s…"
+msgstr "กุญแจ %s…"
+
+msgid "Verify with another device"
+msgstr "ตรวจสอบกับอุปกรณ์อื่น"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "เปรียบเทียบอีโมจิกับโทรศัพท์หรือคอมพิวเตอร์ของคุณ"
+
+msgid "Use recovery key or passphrase"
+msgstr "ใช้กุญแจฟื้นฟูหรือรหัสผ่าน"
+
+msgid "Verifies this device and restores old messages"
+msgstr "ตรวจสอบอุปกรณ์นี้และฟื้นคืนข้อความเก่า"
+
+msgid "Restore messages from key backup"
+msgstr "ปรับปรุงข้อความจากแฟ้มสำรองกุญแจ"
+
+msgid "%s room keys on this device"
+msgstr "กุญแจห้อง %s บนอุปกรณ์นี้"
+
+msgid "Sessions"
+msgstr "เซสชัน เซสชั่น"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "อุปกรณ์ที่คุณได้ล็อกอิน: เปลี่ยนชื่อ, ออกจากระบบ"
+
+msgid "Loading your sessions…"
+msgstr "กำลังโหลดวาระการทำงานของคุณ…"
+
+msgid " (this device)"
+msgstr " (อุปกรณ์นี้)"
+
+msgid "Rename"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Session name"
+msgstr "ชื่อวาระการทำงาน"
+
+msgid "Renamed"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Sign out this session"
+msgstr "ออกจากวาระการทำงานนี้ ออกจากระบบ"
+
+msgid "Your password (to confirm)"
+msgstr "รหัสผ่านของคุณ (เพื่อยืนยัน)"
+
+msgid "Sign out"
+msgstr "ออกจากระบบ"
+
+msgid "Signed out"
+msgstr "ออกจากระบบแล้ว"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "ข้อความที่เข้ารหัสไว้จะไม่สามารถอ่านได้ในภายหลัง เว้นแต่คุณจะตรวจสอบอีกครั้ง"
+
+msgid "Sign out of %s?"
+msgstr "ออกจาก %s หรือไม่?"
+
+msgid "This device's keys are deleted."
+msgstr "กุญแจของอุปกรณ์นี้ถูกลบออกแล้ว."
+
+msgid "Signing out…"
+msgstr "กำลังออกจากระบบ…"
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "คลาวด์แมททริกซ์สำหรับ GlyphexOS · การเข้ารหัส: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "แม่แบบสำหรับ GlyphexOS"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"เซิร์ฟเวอร์: %s\n"
+"อุปกรณ์: %s\n"
+"กุญแจการระบุตัวตน: %s"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Uploading your picture…"
+msgstr "กำลังอัพโหลดรูปของคุณ…"
+
+msgid "Profile picture changed"
+msgstr "รูปโปรไฟล์เปลี่ยนไปแล้ว ขอบคุณครับ"
+
+msgid "Sending %s…"
+msgstr "กำลังส่ง %s…"
+
+msgid "Not sent: %s"
+msgstr "ยังไม่ส่ง: %s"
+
+msgid "Wi-Fi connected"
+msgstr "เชื่อมต่อ Wi-Fi เสร็จสมบูรณ์แล้ว"
+
+msgid "woke up"
+msgstr "ตื่นแล้ว"

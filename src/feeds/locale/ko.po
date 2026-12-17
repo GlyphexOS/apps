@@ -1,0 +1,286 @@
+# feeds: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "World news"
+msgstr "세계 뉴스"
+
+msgid "Technology"
+msgstr "기술"
+
+msgid "Science"
+msgstr "과학"
+
+msgid "Books and culture"
+msgstr "책과 문화"
+
+msgid "E-readers and manga"
+msgstr "전자책 리더기와 만화"
+
+msgid "Comics"
+msgstr "만화"
+
+msgid "Essays and long reads"
+msgstr "에세이와 장편 소설"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d개의 새로운 기사가 추가되었습니다"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "Wi-Fi가 꺼져 있습니다. 상단 메뉴에서 켜면 뉴스를 받을 수 있습니다."
+
+msgid "Looking for news…"
+msgstr "뉴스를 찾고 있습니다…"
+
+msgid "Nothing new"
+msgstr "새로운 건 없어요"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d개의 피드가 답변하지 않았습니다"
+
+msgid "Open in the Browser"
+msgstr "브라우저에서 열기"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "웹페이지를 열려면 App Store에서 Browser를 설치하세요. 주소가 복사되었습니다."
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "이 피드는 헤드라인만 보냅니다. 페이지 가운데를 탭한 다음 전체 텍스트를 탭합니다."
+
+msgid "Loading the whole article…"
+msgstr "전체 기사 로드 중…"
+
+msgid "Not loaded: %s"
+msgstr "로드되지 않음: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "페이지에 기사 텍스트가 없습니다. 브라우저가 그것을 보여줄 수 있습니다."
+
+msgid "The last article"
+msgstr "마지막 기사입니다"
+
+msgid "The first article"
+msgstr "첫번째 기사입니다"
+
+msgid "Copy the address"
+msgstr "주소를 복사해 놓고"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Starred"
+msgstr "별이 빛나는"
+
+msgid "Star"
+msgstr "별"
+
+msgid "Kept under Starred"
+msgstr "별이 있는"
+
+msgid "No longer starred"
+msgstr "더 이상 출연하지 않았다"
+
+msgid "Full text"
+msgstr "전체 텍스트"
+
+msgid "Browser"
+msgstr "브라우저"
+
+msgid "Text"
+msgstr "텍스트"
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "All"
+msgstr "모두"
+
+msgid "Unread"
+msgstr "안 읽음"
+
+msgid "Mark everything here as read?"
+msgstr "여기에 있는 모든 것을 읽은 것으로 표시하십니까?"
+
+msgid "Mark as read"
+msgstr "읽은 것으로 표시합니다"
+
+msgid "Nothing unread."
+msgstr "미읽은 글이 없습니다."
+
+msgid "Nothing here yet."
+msgstr "아직 아무것도 없습니다."
+
+msgid "Add a feed"
+msgstr "피드를 추가합니다"
+
+msgid "The address of a feed or a website"
+msgstr "피드 또는 웹사이트의 주소입니다"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Looking for feeds…"
+msgstr "피드 찾는 중…"
+
+msgid "No feed was found there."
+msgstr "피드가 없습니다."
+
+msgid "%s added"
+msgstr "%s가 추가되었습니다"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "추가되었지만 아직 로드되지 않음: %s"
+
+msgid "Which one?"
+msgstr "어느 쪽이요?"
+
+msgid "Tap to switch on or off"
+msgstr "탭하여 켜거나 끄기"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d 피드"
+
+msgid "%d on"
+msgstr "%d on"
+
+msgid "Another feed…"
+msgstr "또 다른 피드…"
+
+msgid "By the address of the feed or the website"
+msgstr "피드 또는 웹사이트의 주소로"
+
+msgid "Import an OPML file…"
+msgstr "OPML 파일 가져오기…"
+
+msgid "The list of feeds from another reader"
+msgstr "다른 리더의 피드 목록입니다"
+
+msgid "Choose an OPML file"
+msgstr "OPML 파일을 선택합니다"
+
+msgid "Add feeds"
+msgstr "피드 추가"
+
+msgid "Don't notify about new articles"
+msgstr "새로운 기사에 대해 알리지 않습니다"
+
+msgid "Notify about new articles"
+msgstr "새로운 기사에 대해 알려줍니다"
+
+msgid "Looking for news in the background is now on."
+msgstr "백그라운드에서 뉴스를 찾는 것은 이제 시작되었습니다."
+
+msgid "Show what the feed sends"
+msgstr "피드가 보내는 것을 표시합니다"
+
+msgid "Always load the whole article"
+msgstr "항상 기사 전체를 로드합니다"
+
+msgid "Folder…"
+msgstr "폴더…"
+
+msgid "Folder"
+msgstr "폴더"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Rename…"
+msgstr "이름 바꾸기…"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Remove %s?"
+msgstr "%s를 제거하시겠습니까?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "별표가 있는 기사도 마찬가지로 삭제된다."
+
+msgid "Look for news in the background"
+msgstr "백그라운드에서 뉴스를 확인하세요"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "리더가 깨어 있고 Wi-Fi에 연결되어 있는 동안. 작은 배터리를 사용합니다."
+
+msgid "How often"
+msgstr "빈도"
+
+msgid "every %s"
+msgstr "%s마다"
+
+msgid "Notifications"
+msgstr "알림"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "선택한 피드의 경우: 첫 번째 화면에서 피드를 길게 누르십시오"
+
+msgid "Pictures"
+msgstr "사진"
+
+msgid "Export the list of feeds"
+msgstr "피드 목록을 내보냅니다"
+
+msgid "As an OPML file in Documents"
+msgstr "문서에서 OPML 파일로"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "다음으로 저장됨 Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "로드된 사진을 삭제합니다"
+
+msgid "Deleted"
+msgstr "삭제됨"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Feeds"
+msgstr "피드"
+
+msgid "Choose feeds"
+msgstr "피드를 선택합니다"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "뉴스, 과학, 도서, 만화, 여러 언어로; 또는 어떤 웹 사이트"
+
+msgid "All articles"
+msgstr "모든 기사"
+
+msgid "Checked %s"
+msgstr "%s를 확인했습니다"
+
+msgid "Not loaded yet"
+msgstr "아직 로드되지 않았습니다"
+
+msgid "Last look: %s"
+msgstr "마지막 룩: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d개의 피드가 추가되었습니다"
+
+msgid "not a feed"
+msgstr "피드가 아닙니다"
+
+msgid "the server answered %d"
+msgstr "서버가 %d 답변을 보냈습니다"
+
+msgid "the feed could not be read"
+msgstr "피드를 읽을 수 없습니다"

@@ -36,7 +36,7 @@ msgid "Done  ·  %s  ·  %s"
 msgstr "Fertig  ·  %s  ·  %s"
 
 msgid "Failed: %s"
-msgstr ""
+msgstr "Fehlgeschlagen: %s"
 
 msgid "Paused%s"
 msgstr "%s angehalten"
@@ -45,7 +45,7 @@ msgid "  ·  %d%%  ·  %s of %s"
 msgstr "  ·  %d%%  ·  %s von %s"
 
 msgid "Waiting: %s"
-msgstr ""
+msgstr "Warten: %s"
 
 msgid "Waiting to start"
 msgstr "Warte auf den Start"
@@ -69,10 +69,10 @@ msgid "%s peers%s"
 msgstr "%s Peers%s"
 
 msgid " (%s seeds)"
-msgstr " (%s Seeds"
+msgstr " (%s Seeds)"
 
 msgid "That did not work"
-msgstr "Das hat nicht funktioniert, das ist nicht so"
+msgstr "Das hat nicht funktioniert"
 
 msgid "Torrent added"
 msgstr "Torrent hinzugefügt"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Die heruntergeladenen Daten werden von der Karte gelöscht, die Karte wird wiederhergestellt."
+"Die heruntergeladenen Daten werden von der Karte gelöscht."
 
 msgid "Delete"
 msgstr "Löschen"
@@ -199,7 +199,7 @@ msgid "Pieces"
 msgstr "Stücke"
 
 msgid "%d of %d  (%s each)"
-msgstr "%d von %d  (jeweils %s"
+msgstr "%d von %d  (jeweils %s)"
 
 msgid "Peers"
 msgstr "Gleichaltrige"
@@ -211,7 +211,7 @@ msgid "Private"
 msgstr "Privat"
 
 msgid "trackers only (no DHT or peer exchange)"
-msgstr "Nur für Tracker (kein DHT oder Peer-to-Peer-Austausch"
+msgstr "Nur für Tracker (kein DHT oder Peer-to-Peer-Austausch)"
 
 msgid "Hash"
 msgstr "Hash"
@@ -226,10 +226,10 @@ msgid "The file list comes from the peers first…"
 msgstr "Die Dateiliste kommt zuerst von den Peers…"
 
 msgid "  (seed)"
-msgstr "  (Samen"
+msgstr "  (Samen)"
 
 msgid "%s  ·  has %d%%  ·  %s received%s"
-msgstr "%s  ·  hat %d%%  ·  %s erhielt%s"
+msgstr "%s  ·  has %d%%  ·  %s erhielt%s"
 
 msgid "  ·  waiting for its turn"
 msgstr "  ·  Warten auf seine Reihe"
@@ -271,7 +271,7 @@ msgid "Save downloads in"
 msgstr "Downloads speichern in"
 
 msgid "Books/Downloads (the library)"
-msgstr "Bücher/Downloads (die Bibliothek"
+msgstr "Bücher/Downloads (die Bibliothek)"
 
 msgid "Home"
 msgstr "Start"
@@ -292,10 +292,10 @@ msgid "When a download is done or fails"
 msgstr "Wenn ein Download abgeschlossen ist oder fehlschlägt"
 
 msgid "Stay awake while downloading"
-msgstr "Bleiben Sie wach, während Sie herunterladen"
+msgstr "Bleiben Sie wach"
 
 msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
-msgstr "Der Kobo schlaft nicht ein (WLAN wird unterbrochen, wenn er schläft) Der Kobo schaltet sich nicht ein"
+msgstr "Der Kobo schläft nicht ein (WLAN stoppt, wenn er schläft)"
 
 msgid "Files at the same time"
 msgstr "Dateien gleichzeitig"
@@ -319,7 +319,7 @@ msgid "DHT"
 msgstr "DHT"
 
 msgid "Find peers without trackers (needed by many magnet links)"
-msgstr "Finden Sie Peers ohne Tracker (wird von vielen Magnet-Links benötigt) und finden Sie Peers, die sich nicht mit Ihnen verbinden"
+msgstr "Finden Sie Peers ohne Tracker (wird von vielen Magnet-Links benötigt)"
 
 msgid "Peer exchange"
 msgstr "Peer-Austausch"
@@ -331,7 +331,7 @@ msgid "Clear finished downloads"
 msgstr "Abgeschlossene Downloads löschen"
 
 msgid "From the list (the files stay)"
-msgstr "Aus der Liste (die Dateien bleiben"
+msgstr "Aus der Liste (die Dateien bleiben)"
 
 msgid "%s removed from the list"
 msgstr "%s wurde aus der Liste entfernt"
@@ -351,7 +351,7 @@ msgid ""
 "\n"
 "Only download what you are allowed to."
 msgstr ""
-"Ein Download-Manager und BitTorrent-Client für GlyphexOS, der auch als Torrent-Client verwendet werden kann.\n"
+"Ein Download-Manager und BitTorrent-Client für GlyphexOS.\n"
 "\n"
 "Links: http und https, fortgesetzbar. Torrents: .torrent-Dateien und Magnetlinks, HTTP- und UDP-Tracker, der DHT (read-only) und Peer-Exchange. Jedes Stück wird mit seinem Hash überprüft.\n"
 "\n"

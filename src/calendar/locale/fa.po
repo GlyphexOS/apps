@@ -1,0 +1,328 @@
+# calendar: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(بدون عنوان)"
+
+msgid "All day"
+msgstr "تمام روز"
+
+msgid "the server answered %d"
+msgstr "سرور %d را پاسخ داد"
+
+msgid "not a calendar"
+msgstr "یک تقویم نیست"
+
+msgid "Does not repeat"
+msgstr "تکرار نمی‌شود"
+
+msgid "Every day"
+msgstr "هر روز"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "هر روز هفته (دوشنبه تا جمعه)"
+
+msgid "Every week"
+msgstr "هر هفته"
+
+msgid "Every two weeks"
+msgstr "هر دو هفته یکبار"
+
+msgid "Every month, on this date"
+msgstr "هر ماه، در این تاریخ، در این روز"
+
+msgid "Every month, on this weekday"
+msgstr "هر ماه، در این روز هفته"
+
+msgid "Every year"
+msgstr "هر سال"
+
+msgid "until %s"
+msgstr "تا %s"
+
+msgid "Repeats"
+msgstr "تکرار ميکنم"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "When it starts"
+msgstr "وقتي شروع ميشه"
+
+msgid "5 minutes before"
+msgstr "۵ دقیقه قبل از آن"
+
+msgid "10 minutes before"
+msgstr "۱۰ دقیقه قبل از شروع"
+
+msgid "30 minutes before"
+msgstr "۳۰ دقیقه قبل از شروع"
+
+msgid "1 hour before"
+msgstr "یک ساعت قبل"
+
+msgid "2 hours before"
+msgstr "دو ساعت قبل"
+
+msgid "1 day before"
+msgstr "یک روز قبل"
+
+msgid "2 days before"
+msgstr "دو روز قبل"
+
+msgid "%d minutes before"
+msgstr "%d دقیقه قبل"
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Hour"
+msgstr "ساعت"
+
+msgid "Minutes"
+msgstr "دقيقه"
+
+msgid "What is it?"
+msgstr "چيه؟"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Starts"
+msgstr "شروع ميشه"
+
+msgid "At"
+msgstr "آ"
+
+msgid "Ends"
+msgstr "پایان می یابد"
+
+msgid "Until and including"
+msgstr "تا و شامل"
+
+msgid "Repeat"
+msgstr "تکرار ميکنم"
+
+msgid "Repeat until"
+msgstr "تکرار کنید تا زمانی که"
+
+msgid "for ever"
+msgstr "تا ابد"
+
+msgid "For ever"
+msgstr "تا ابد"
+
+msgid "Choose a day…"
+msgstr "یک روز را انتخاب کنید…"
+
+msgid "Reminder"
+msgstr "یادآوری"
+
+msgid "Place"
+msgstr "مکان"
+
+msgid "Note"
+msgstr "یادداشت"
+
+msgid "New event"
+msgstr "رویداد جدید"
+
+msgid "Change the event"
+msgstr "رویداد را تغییر بدهید"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Reminder: %s"
+msgstr "یادآوری: %s"
+
+msgid "From the calendar “%s”"
+msgstr "از تقویم “%s”"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Only this day"
+msgstr "فقط امروز"
+
+msgid "This and all later ones"
+msgstr "این و همه ی کتاب های بعدی"
+
+msgid "The whole series"
+msgstr "کل سریال"
+
+msgid "Delete “%s”?"
+msgstr "حذف “%s”؟"
+
+msgid "Change"
+msgstr "تغییر"
+
+msgid "Copy to mine"
+msgstr "رونوشت به من"
+
+msgid "Copied to your own events"
+msgstr "به رویدادهای خودتان رونوشت شده است"
+
+msgid "Event"
+msgstr "رویداد"
+
+msgid "read %s"
+msgstr "%s را خوانده ام"
+
+msgid "finished %s"
+msgstr "%s تمام شد"
+
+msgid "Nothing planned"
+msgstr "برنامه‌ای نیست"
+
+msgid "and %d more"
+msgstr "و %d بیشتر"
+
+msgid "What comes next"
+msgstr "بعدش چی میشه"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "برای سال آینده برنامه ای نداریم. برای اضافه کردن چیزی به آن."
+
+msgid "today"
+msgstr "امروز"
+
+msgid "tomorrow"
+msgstr "فردا"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "در %s روز"
+msgstr[1] "در %s روز"
+
+msgid "Address of the calendar"
+msgstr "آدرس تقویم"
+
+msgid "Add"
+msgstr "افزودن"
+
+msgid "Loading the calendar…"
+msgstr "در حال بارگذاری تقویم…"
+
+msgid "Not added"
+msgstr "اضافه نشده است"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"از آدرسی که با .ics به پایان می‌رسد استفاده کنید: در گوگل تقویم این “آدرس مخفی در قالب iCal” تنظیمات تقویم است؛ در نکست‌کلود “پیوند اشتراک رونوشت”."
+
+msgid "%s added"
+msgstr "%s اضافه شد"
+
+msgid "Jewish holidays"
+msgstr "تعطیلات یهودی"
+
+msgid "Muslim holidays"
+msgstr "تعطیلات مسلمانان"
+
+msgid "Christian holidays"
+msgstr "تعطیلات مسیحی"
+
+msgid "Hindu holidays"
+msgstr "تعطیلات هندوها"
+
+msgid "Holidays"
+msgstr "تعطیلات"
+
+msgid "Not loaded: %s"
+msgstr "بار نشده: %s"
+
+msgid "Loaded %s"
+msgstr "%s بارگذاری شد"
+
+msgid "Rename…"
+msgstr "تغییر نام…"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Remove"
+msgstr "برداشتن"
+
+msgid "Add a calendar by its address…"
+msgstr "اضافه کردن تقویم با آدرس آن…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "گوگل، نکست‌کلود، آی‌کلاود، هر آدرس .ics. فقط در اینجا نشان داده شده، تغییری نکرده است."
+
+msgid "Add holidays…"
+msgstr "اضافه کردن تعطیلات…"
+
+msgid "Of a country or a religion"
+msgstr "از یک کشور یا یک دین، از یک ملت یا یک دین"
+
+msgid "Load the calendars again"
+msgstr "تقویم‌ها را دوباره بارگذاری کنید"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "وقتی که برنامه را باز می‌کنید و یک روز می‌گذرد، به خودی خود انجام می‌شود"
+
+msgid "Loading…"
+msgstr "در حال بارگیری…"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "Show how much I read"
+msgstr "به من بگو چقدر کتاب خوندم"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "یک بار کوچک در ماه و کتاب‌ها در یک روز تمام شد"
+
+msgid "Import an .ics file…"
+msgstr "وارد کردن یک فایل"
+
+msgid "Choose a calendar file"
+msgstr "یک پرونده تقویم انتخاب کنید"
+
+msgid "Export my events"
+msgstr "صادرات رویدادهای من"
+
+msgid "As Documents/Calendar.ics"
+msgstr "به عنوان Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "ذخیره شده به عنوان Documents/Calendar"
+
+msgid "Calendars"
+msgstr "تقویم ها"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "برای نمایش یا مخفی کردن ضربه بزنید، برای تغییر نام یا حذف نگه دارید"
+
+msgid "Week"
+msgstr "هفته"
+
+msgid "List"
+msgstr "فهرست"
+
+msgid "Month"
+msgstr "ماه"
+
+msgid "Calendar"
+msgstr "تقویم"
+
+msgid "Today"
+msgstr "امروز"
+
+msgid "No events in that file."
+msgstr "در این پرونده هیچ رویدادی وجود ندارد."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] ""
+msgstr[1] ""

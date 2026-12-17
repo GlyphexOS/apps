@@ -1,0 +1,273 @@
+# files: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "Pilih berkas"
+
+msgid "could not delete %s"
+msgstr "tidak dapat menghapus %s"
+
+msgid "missing: %s"
+msgstr "missing: %s"
+
+msgid "folders nested too deeply"
+msgstr "folder bersarang terlalu dalam"
+
+msgid "cannot copy a folder into itself"
+msgstr "tidak dapat menyalin folder ke dalam diri sendiri"
+
+msgid "Cannot open %s: %s"
+msgstr "Tidak dapat membuka %s: %s"
+
+msgid "Home"
+msgstr "Beranda"
+
+msgid "SD card"
+msgstr "Kartu SD"
+
+msgid "Attach %s"
+msgstr "Lampirkan %s"
+
+msgid "Attach"
+msgstr "Lampirkan"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "%s selected"
+msgstr "%s dipilih"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s disalin: buka folder dan ketuk Tepek"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s untuk dipindah: buka folder dan ketuk Tepek"
+
+msgid "Delete %s item%s?"
+msgstr "Hapus %s item%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "Mereka dihapus dari kartu SD. Ini tidak dapat dibatalkan."
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Deleted"
+msgstr "Dihapus"
+
+msgid "%s could not be deleted"
+msgstr "%s tidak dapat dihapus"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Paste %s"
+msgstr "Tepek %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Menyalin %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Dihentikan: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Dipindahkan "
+
+msgid "Copied "
+msgstr "Disalin "
+
+msgid "New folder"
+msgstr "Folder baru"
+
+msgid "Folder name"
+msgstr "Nama folder"
+
+msgid "Create"
+msgstr "Ciptakan"
+
+msgid "“%s” already exists"
+msgstr "“%s” sudah ada"
+
+msgid "Could not create the folder"
+msgstr "Tidak dapat membuat folder"
+
+msgid "Sort by…"
+msgstr "Isih oleh…"
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Newest first"
+msgstr "Terbaru pertama"
+
+msgid "Largest first"
+msgstr "Yang terbesar pertama"
+
+msgid "Sort by"
+msgstr "Isi oleh"
+
+msgid "Date (newest first)"
+msgstr "Tanggal (baru pertama)"
+
+msgid "Size (largest first)"
+msgstr "Ukuran (terbesar pertama)"
+
+msgid "Type"
+msgstr "Tipe"
+
+msgid "Hide hidden files"
+msgstr "Sembunyikan berkas tersembunyi"
+
+msgid "Show hidden files"
+msgstr "Tampilkan berkas tersembunyi"
+
+msgid "Storage"
+msgstr "Penyimpanan"
+
+msgid "%s free of %s"
+msgstr "%s bebas dari %s"
+
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Clear the clipboard"
+msgstr "Kosongkan papan klip"
+
+msgid "Not found: %s"
+msgstr "Tidak ditemukan: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Tidak ada aplikasi yang terinstal untuk membuka jenis berkas ini"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Aplikasi baca"
+
+msgid "App"
+msgstr "App"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Buka “%s” dengan"
+
+msgid "Forget choice"
+msgstr "Lupakan pilihan"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Tidak ada aplikasi yang membuka jenis berkas ini."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Tidak dapat membuka “%s”"
+
+msgid "Open with…"
+msgstr "Buka dengan…"
+
+msgid "Where: %s"
+msgstr "Dimana: %s"
+
+msgid "Size: %s%s"
+msgstr "Ukuran: %s%s"
+
+msgid " in %d file%s"
+msgstr " dalam %d berkas%s"
+
+msgid "Changed: %s"
+msgstr "Diubah: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (selalu dibuka dengan %s)"
+
+msgid "Opens with: %s"
+msgstr "Buka dengan: %s"
+
+msgid "Rename"
+msgstr "Ganti nama"
+
+msgid "Could not rename: %s"
+msgstr "Tidak dapat mengganti nama: %s"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Disalin: buka folder dan ketuk Tepek"
+
+msgid "Move"
+msgstr "Pindahkan"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Buka folder baru dan ketuk Tepek"
+
+msgid "Delete “%s”?"
+msgstr "Hapus “%s”?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Folder dan semua yang ada di dalamnya dihapus dari kartu SD."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Berkas akan dihapus dari kartu SD. Ini tidak dapat dibatalkan."
+
+msgid "Details"
+msgstr "Detail"
+
+msgid "Books"
+msgstr "Buku"
+
+msgid "Downloads"
+msgstr "Unduhan"
+
+msgid "Pictures"
+msgstr "Gambar"
+
+msgid "Notes"
+msgstr "Catatan"
+
+msgid "Sketches"
+msgstr "Sketsa"
+
+msgid "Apps"
+msgstr "Aplikasi"
+
+msgid "Fonts"
+msgstr "Font"
+
+msgid "SD card (everything)"
+msgstr "Kartu SD (segalanya)"
+
+msgid "Places"
+msgstr "Tempat-tempat"
+
+msgid "Files"
+msgstr "Berkas"
+
+msgid "No matching files here."
+msgstr "Tidak ada berkas yang cocok di sini."
+
+msgid "This folder is empty."
+msgstr "Folder ini kosong."

@@ -1,0 +1,84 @@
+# hangman: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "쉬움"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Hard"
+msgstr "어려움"
+
+msgid "All"
+msgstr "모두"
+
+msgid "Your friend's word"
+msgstr "친구 말이야"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d승 · %d패 · 연속 %d승(베스트 %d)"
+
+msgid "%s wrong %s left"
+msgstr "%s 잘못된 %s 남았습니다"
+
+msgid "Not in the word: %s"
+msgstr "단어에서 아닙니다: %s"
+
+msgid "No wrong guesses yet"
+msgstr "아직 잘못된 추측은 없습니다"
+
+msgid "You got it!"
+msgstr "됐어!"
+
+msgid "The word was:"
+msgstr "그 말은 이러했다:"
+
+msgid "Next word"
+msgstr "다음 단어야"
+
+msgid "Hint"
+msgstr "힌트"
+
+msgid "Options"
+msgstr "옵션"
+
+msgid "No guess left to pay for a hint"
+msgstr "힌트를 위해 지불하는 추측이 남아있지 않습니다"
+
+msgid "All categories"
+msgstr "모든 카테고리"
+
+msgid "%s words"
+msgstr "%s 단어"
+
+msgid "Hangman"
+msgstr "행형"
+
+msgid "Category"
+msgstr "분류"
+
+msgid "Two players"
+msgstr "플레이어 두 명"
+
+msgid "Type a word for a friend to guess"
+msgstr "친구가 추측할 수 있도록 단어를 입력합니다"
+
+msgid "A word for your friend"
+msgstr "친구한테 말해줄게"
+
+msgid "Letters and spaces"
+msgstr "문자와 공백"
+
+msgid "Play"
+msgstr "플레이"
+
+msgid "At least two letters"
+msgstr "적어도 두 글자는 있어야 합니다"
+
+msgid "Give up"
+msgstr "포기해"

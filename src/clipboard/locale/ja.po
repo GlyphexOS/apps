@@ -1,0 +1,108 @@
+# clipboard: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "That entry is gone"
+msgstr "あのエントリは消えました"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copied: paste it with the Paste button"
+msgstr "コピーしたファイルを貼り付けボタンで貼り付けます"
+
+msgid "Unpin"
+msgstr "ピンを外して"
+
+msgid "Pin"
+msgstr "ピン番号"
+
+msgid "Pinned: it stays in the history"
+msgstr "ピンされた: 履歴に残る"
+
+msgid "Unpinned"
+msgstr "ピンを外した"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Delete this entry?"
+msgstr "このエントリを削除しますか？"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Copied text"
+msgstr "テキストをコピーしました"
+
+msgid "%s · %s characters"
+msgstr "%s · %s 文字"
+
+msgid "History"
+msgstr "履歴"
+
+msgid "Keep a history: on"
+msgstr "履歴を保存:オン"
+
+msgid "Keep a history: off"
+msgstr "履歴を保存: オフ"
+
+msgid "Older entries stay to paste again"
+msgstr "古いエントリは貼り付けるために残っている"
+
+msgid "Only the last copy, forgotten at restart"
+msgstr "最後のコピーだけは、再起動時に忘れられた"
+
+msgid "Entries to keep: %s"
+msgstr "保持するエントリ: %s"
+
+msgid "Tap to change (pinned ones are kept in addition)"
+msgstr "変更するにはタップしてください（ピンされたものは保持されます）"
+
+msgid "%s entries"
+msgstr "%s エントリ"
+
+msgid "Entries to keep"
+msgstr "保管するエントリ"
+
+msgid "(only spaces)"
+msgstr "(スペースのみ)"
+
+msgid "Paste inserts this · "
+msgstr "貼り付けでこの文字を挿入します "
+
+msgid "Copy again"
+msgstr "もう一度"
+
+msgid "Clipboard"
+msgstr "クリップボード"
+
+msgid ""
+"Nothing copied yet.\n"
+"\n"
+"Copy text in an app (hold a text field, or select a passage in a book and tap the copy button), or copy on your computer with the KDE Connect app installed. Everything you copy appears here."
+msgstr ""
+"まだ何もコピーされていません。\n"
+"\n"
+"アプリケーション内のテキストをコピー（テキストフィールドを長押ししたり、本の文章を選択してコピーボタンをタップ）するか、KDE Connectアプリがインストールされているコンピュータ上でコピーします。 ここにコピーしたものが表示されます。"
+
+msgid "New"
+msgstr "新規"
+
+msgid "New clipboard text"
+msgstr "新しいクリップボードテキストです"
+
+msgid "Clear"
+msgstr "消去"
+
+msgid "Clear the history?"
+msgstr "履歴をクリアしますか？"
+
+msgid "Pinned entries stay."
+msgstr "ピンされたエントリは残る。"

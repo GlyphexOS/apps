@@ -1,0 +1,246 @@
+# chess: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Easy"
+msgstr "سهل"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Hard"
+msgstr "صعب"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "%s wins by checkmate"
+msgstr "%s يفوز بالشطرنج والمات"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "Black"
+msgstr "أسود"
+
+msgid "Checkmate: you win!"
+msgstr "شطرنج مات: لقد ربحت!"
+
+msgid "Checkmate: the computer wins"
+msgstr "شطرنج مات: يفوز الحاسوب"
+
+msgid "Draw: stalemate"
+msgstr "تعادل: مأزق"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "التعادل: 50 خطوة بدون أسر أو نقل بيضة"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "التعادل: لا يوجد قطع كافية للمطابقة"
+
+msgid "Draw: the same position three times"
+msgstr "التعادل: نفس الموقف ثلاث مرات"
+
+msgid "Two players"
+msgstr "لاعبان"
+
+msgid "You (%s) vs computer · %s"
+msgstr "أنت (%s) ضد الحاسوب · %s"
+
+msgid "Thinking…"
+msgstr "يفكر…"
+
+msgid "%s to move%s"
+msgstr "%s لتحريك%s"
+
+msgid " · check!"
+msgstr " · تحقق!"
+
+msgid "Your move%s"
+msgstr "حركتك%s"
+
+msgid " · you are in check!"
+msgstr " · أنت في حالة شك!"
+
+msgid "No moves yet"
+msgstr "لا تحرك بعد"
+
+msgid "Queen"
+msgstr "الملكة"
+
+msgid "Rook"
+msgstr "برج"
+
+msgid "Bishop"
+msgstr "أسقف"
+
+msgid "Knight"
+msgstr "فارس"
+
+msgid "Promote to"
+msgstr "ترقية إلى"
+
+msgid "Game over"
+msgstr "انتهت اللعبة"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d فوزاً، %d خساراً، %d تعادلاً."
+
+msgid "Look at the board"
+msgstr "انظر إلى اللوحة"
+
+msgid "New game"
+msgstr "لعبة جديدة"
+
+msgid "Search depth"
+msgstr "عمق البحث"
+
+msgid "moves ahead it may look"
+msgstr "قد يبدو أن التقدم نحو الأمام"
+
+msgid "%s plies"
+msgstr "%s طبقات"
+
+msgid "Thinking time"
+msgstr "وقت للتفكير"
+
+msgid "the most it thinks per move"
+msgstr ""
+
+msgid "Randomness"
+msgstr "العشوائية"
+
+msgid "how loosely it picks among good moves"
+msgstr "كيف يختار بصورة غير دقيقة بين الحركات الجيدة"
+
+msgid "%s cp"
+msgstr "%s مقارنة"
+
+msgid "Mistakes"
+msgstr "الأخطاء"
+
+msgid "chance of a random move"
+msgstr "فرصة حركة عشوائية"
+
+msgid "Draws"
+msgstr "التعادلات"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "تحت الصفر يسعدها أن تلعب، فوق الصفر تستمر في اللعب"
+
+msgid "avoids (%s)"
+msgstr "يتجنب (%s)"
+
+msgid "accepts (%s)"
+msgstr "يقبل (%s)"
+
+msgid "Piece activity"
+msgstr "نشاط قطعة"
+
+msgid "how much it values active pieces"
+msgstr "كم قيمة قطعة نشطة"
+
+msgid "King safety"
+msgstr "سلامة الملك"
+
+msgid "how much it shelters its king"
+msgstr "كيف أنها تلجأ إلى ملكها"
+
+msgid "Pawn structure"
+msgstr "هيكل البيان"
+
+msgid "passed, isolated pawns"
+msgstr "تمر، بيادق معزولة"
+
+msgid "Positional weight"
+msgstr "الوزن الموضعي"
+
+msgid "position against material"
+msgstr "موقف ضد مادي"
+
+msgid "Custom computer"
+msgstr "حاسوب مصنوع حسب الطلب"
+
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+msgid "Opening book"
+msgstr "كتاب افتتاحي"
+
+msgid "known first moves, for variety"
+msgstr "حركة أولى معروفة، من أجل التنوع"
+
+msgid "Computer"
+msgstr "حاسوب"
+
+msgid "A friend"
+msgstr "صديق"
+
+msgid "YOU PLAY"
+msgstr "أنت تعزف"
+
+msgid "Random"
+msgstr "عشوائي"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d فوز · %d خسار · %d تعادل في هذا المستوى"
+
+msgid "No games at this level yet"
+msgstr "لا توجد مباريات بهذا المستوى بعد"
+
+msgid "Adjust the custom computer…"
+msgstr ""
+
+msgid "Start"
+msgstr "بدء"
+
+msgid "New"
+msgstr "جديد"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Hint"
+msgstr "تلميح"
+
+msgid "Flip"
+msgstr "قلبي"
+
+msgid "More"
+msgstr "المزيد"
+
+msgid "Thinking of a hint…"
+msgstr "أفكر في إشارة…"
+
+msgid "Hint: %s"
+msgstr "تلميح: %s"
+
+msgid "Chess"
+msgstr "الشطرنج"
+
+msgid " · two players"
+msgstr " · لاعبان"
+
+msgid "Resign"
+msgstr "استقيل"
+
+msgid "You resigned"
+msgstr "استقلت"
+
+msgid "Hide coordinates"
+msgstr "إخفاء الإحداثيات"
+
+msgid "Show coordinates"
+msgstr "أظهر الإحداثيات"
+
+msgid "Custom computer…"
+msgstr "حاسوب فريد…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "نسخ الموضع (FEN) إلى الملاحظات"
+
+msgid "Saved in Notes"
+msgstr "تم حفظه في الملاحظات"

@@ -1,0 +1,273 @@
+# files: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Choose a file"
+msgstr "Vyberte soubor"
+
+msgid "could not delete %s"
+msgstr "nelze odstranit %s"
+
+msgid "missing: %s"
+msgstr "chybí: %s"
+
+msgid "folders nested too deeply"
+msgstr "složky vnořené příliš hluboko"
+
+msgid "cannot copy a folder into itself"
+msgstr "nelze zkopírovat složku do sebe"
+
+msgid "Cannot open %s: %s"
+msgstr "Nelze otevřít %s: %s"
+
+msgid "Home"
+msgstr "Domů"
+
+msgid "SD card"
+msgstr "SD karta"
+
+msgid "Attach %s"
+msgstr "Připoj %s"
+
+msgid "Attach"
+msgstr "Připojit"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "%s selected"
+msgstr "Vybráno %s"
+
+msgid "%s copied: open a folder and tap Paste"
+msgstr "%s zkopírováno: otevřete složku a klepněte na Vložit"
+
+msgid "%s to move: open a folder and tap Paste"
+msgstr "%s k přesunutí: otevřete složku a klepněte na Vložit"
+
+msgid "Delete %s item%s?"
+msgstr "Smazat %s položku%s?"
+
+msgid "They are deleted from the SD card. This cannot be undone."
+msgstr "Z karty SD jsou smazány. To nelze vrátit zpět."
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Deleted"
+msgstr "Smazáno"
+
+msgid "%s could not be deleted"
+msgstr "%s nelze smazat"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Paste %s"
+msgstr "Vložit %s"
+
+msgid "Copying %s: %d%%"
+msgstr "Kopírování %s: %d%%"
+
+msgid "Stopped: %s"
+msgstr "Zastaveno: %s"
+
+msgid "%s%s item%s"
+msgstr ""
+
+msgid "Moved "
+msgstr "Stránka byla přemístěna "
+
+msgid "Copied "
+msgstr "Zkopírováno "
+
+msgid "New folder"
+msgstr "Nová složka"
+
+msgid "Folder name"
+msgstr "Název složky"
+
+msgid "Create"
+msgstr "Vytvořte"
+
+msgid "“%s” already exists"
+msgstr "„%s“ již existuje"
+
+msgid "Could not create the folder"
+msgstr "Složku nelze vytvořit"
+
+msgid "Sort by…"
+msgstr "Seřadit podle…"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Newest first"
+msgstr "Nejnovější jako první"
+
+msgid "Largest first"
+msgstr "Největší jako první"
+
+msgid "Sort by"
+msgstr "Seřadit podle"
+
+msgid "Date (newest first)"
+msgstr "Datum (od nejnovějšího)"
+
+msgid "Size (largest first)"
+msgstr "Velikost (největší jako první)"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Hide hidden files"
+msgstr "Skrýt skryté soubory"
+
+msgid "Show hidden files"
+msgstr "Zobrazit skryté soubory"
+
+msgid "Storage"
+msgstr "Úložiště"
+
+msgid "%s free of %s"
+msgstr "%s volné z %s"
+
+msgid "Unknown"
+msgstr "Neznámý"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Clear the clipboard"
+msgstr "Vymažte schránku"
+
+msgid "Not found: %s"
+msgstr "Nenalezeno: %s"
+
+msgid "No installed app opens this kind of file"
+msgstr "Není nainstalována žádná aplikace, která by otevřela tento typ souboru"
+
+msgid "Always opens .%s files"
+msgstr ""
+
+msgid "Reading manager"
+msgstr "Správce čtení"
+
+msgid "App"
+msgstr "App"
+
+msgid "%s now opens every .%s file"
+msgstr ""
+
+msgid "Open “%s” with"
+msgstr "Otevřít „%s“ pomocí"
+
+msgid "Forget choice"
+msgstr "Zapomeňte na volbu"
+
+msgid ".%s files open with the default app again"
+msgstr ""
+
+msgid "No app opens this kind of file."
+msgstr "Tento typ souboru neotevře žádná aplikace."
+
+msgid "Hold an app to always open .%s files with it"
+msgstr ""
+
+msgid "Cannot open “%s”"
+msgstr "Nelze otevřít „%s“”"
+
+msgid "Open with…"
+msgstr "Otevřít v…"
+
+msgid "Where: %s"
+msgstr "Kde: %s"
+
+msgid "Size: %s%s"
+msgstr "Velikost: %s%s"
+
+msgid " in %d file%s"
+msgstr " v %d souboru %s"
+
+msgid "Changed: %s"
+msgstr "Změněno: %s"
+
+msgid "Type: .%s%s"
+msgstr ""
+
+msgid "  (always opens with %s)"
+msgstr "  (vždy se otevře s %s)"
+
+msgid "Opens with: %s"
+msgstr "Otevírá se: %s"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Could not rename: %s"
+msgstr "Nelze přejmenovat: %s"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Copy"
+msgstr "Kopírovat"
+
+msgid "Copied: open a folder and tap Paste"
+msgstr "Zkopírováno: otevřete složku a klepněte na Vložit"
+
+msgid "Move"
+msgstr "Přesunout"
+
+msgid "Open the new folder and tap Paste"
+msgstr "Otevřete novou složku a klepněte na Vložit"
+
+msgid "Delete “%s”?"
+msgstr "Smazat „%s“?"
+
+msgid "The folder and everything in it are deleted from the SD card."
+msgstr "Složka a vše, co je v ní, bude z karty SD odstraněno."
+
+msgid "The file is deleted from the SD card. This cannot be undone."
+msgstr "Soubor je odstraněn z SD karty a nahrazen novým souborem. To nelze vrátit zpět."
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Books"
+msgstr "Knihy"
+
+msgid "Downloads"
+msgstr "Stahování"
+
+msgid "Pictures"
+msgstr "Obrázky"
+
+msgid "Notes"
+msgstr "Poznámky"
+
+msgid "Sketches"
+msgstr "Náčrty"
+
+msgid "Apps"
+msgstr "Aplikace"
+
+msgid "Fonts"
+msgstr "Písma"
+
+msgid "SD card (everything)"
+msgstr "SD karta (vše)"
+
+msgid "Places"
+msgstr "Místa"
+
+msgid "Files"
+msgstr "Soubory"
+
+msgid "No matching files here."
+msgstr "Nebyly nalezeny žádné soubory."
+
+msgid "This folder is empty."
+msgstr "Tato složka je prázdná."

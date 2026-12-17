@@ -1,0 +1,366 @@
+# downloads: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d کیلوبایت/ثانیه"
+
+msgid "%s s left"
+msgstr "%s باقی مانده است"
+
+msgid "%s min left"
+msgstr "%s دقیقه باقی مانده"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "%s روز باقی مانده"
+
+msgid "in your library"
+msgstr "در کتابخانه شماست"
+
+msgid "in %s"
+msgstr "در %s"
+
+msgid "Downloads"
+msgstr "دانلودها"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "تمام  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "شکست خورد: %s"
+
+msgid "Paused%s"
+msgstr "%s متوقف شد"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s از %s"
+
+msgid "Waiting: %s"
+msgstr "منتظر: %s"
+
+msgid "Waiting to start"
+msgstr "منتظر شروع هستم"
+
+msgid "Connecting…"
+msgstr "در حال اتصال…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "در حال گرفتن فهرست پرونده از همتایان…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s همتایان"
+
+msgid "Checking the data on the card…"
+msgstr "در حال بررسی داده‌های روی کارت…"
+
+msgid "%s of %s"
+msgstr "%s از %s"
+
+msgid "%s peers%s"
+msgstr "%s همتایان%s"
+
+msgid " (%s seeds)"
+msgstr " (%s seeds)"
+
+msgid "That did not work"
+msgstr "این کار جواب نداد"
+
+msgid "Torrent added"
+msgstr "تورنت اضافه شد"
+
+msgid "Magnet link added: finding peers"
+msgstr "پیوند مغناطیسی اضافه شد: پیدا کردن همتایان"
+
+msgid "Download added"
+msgstr "دانلود اضافه شد"
+
+msgid "Try again"
+msgstr "دوباره امتحان کنید"
+
+msgid "Resume"
+msgstr "ادامه بده"
+
+msgid "Pause"
+msgstr "مکث"
+
+msgid "Open"
+msgstr "باز کردن"
+
+msgid "Show in Files"
+msgstr "نمایش در فایل‌ها"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Remove from the list"
+msgstr "از لیست حذف کنید"
+
+msgid "Remove and delete the files"
+msgstr "فایل‌ها را حذف و پاک کنید"
+
+msgid "Delete the files?"
+msgstr "حذف پرونده ها؟"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"داده‌های دانلود شده از کارت حذف می‌شوند."
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Nothing downloading"
+msgstr "هیچ چیز دانلود نمیشه"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s در لیست"
+
+msgid "%s active"
+msgstr "%s فعال است"
+
+msgid "Nothing active"
+msgstr "هيچ فعالي نيست"
+
+msgid "All"
+msgstr "همه"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Finished"
+msgstr "تمام‌شده"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"برای دانلود یک فایل از یک لینک، یک پیوند مغناطیسی یا یک فایل .torrent به + ضربه بزنید.\n"
+"\n"
+"دانلودها وقتی که شما از برنامه خارج می‌شوید ادامه پیدا می‌کنند؛ هنگامی که یکی از آن‌ها تمام شد، یک اطلاعیه دریافت می‌کنید. کتاب‌ها مستقیماً به کتابخانه شما می‌روند.\n"
+"\n"
+"تورنت‌ها در اینجا فقط برای دانلود هستند: هیچ چیز آپلود یا به اشتراک گذاشته نمی‌شود."
+
+msgid "The copied link"
+msgstr "لینک کپی شده"
+
+msgid "A link or magnet link…"
+msgstr "یک پیوند یا یک پیوند مغناطیسی…"
+
+msgid "Download a link"
+msgstr "دانلود یک لینک"
+
+msgid "Download"
+msgstr "دانلود"
+
+msgid "A .torrent file…"
+msgstr "یک فایل"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "از دانلودهای خود یا هر جایی در کارت"
+
+msgid "Choose a torrent"
+msgstr "یک تورنت انتخاب کنید"
+
+msgid "Add a download"
+msgstr "اضافه کردن دانلود"
+
+msgid "Size"
+msgstr "اندازه"
+
+msgid "not known yet"
+msgstr "هنوز معلوم نیست"
+
+msgid "Downloaded"
+msgstr "دانلود شد"
+
+msgid "Saved to"
+msgstr "نگهش داريد"
+
+msgid "From"
+msgstr "از"
+
+msgid "Pieces"
+msgstr "تکه ها"
+
+msgid "%d of %d  (%s each)"
+msgstr ""
+
+msgid "Peers"
+msgstr "همتایان"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d اتصال  ·  %d شناخته شده  ·  %d گره DHT"
+
+msgid "Private"
+msgstr "خصوصي"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "فقط ردیاب‌ها (نه DHT یا تبادل همتا به همتا)"
+
+msgid "Hash"
+msgstr "هش"
+
+msgid "Files"
+msgstr "پرونده‌ها"
+
+msgid "Trackers"
+msgstr "ردیاب ها"
+
+msgid "The file list comes from the peers first…"
+msgstr "لیست پرونده از همتایان اول می آید…"
+
+msgid "  (seed)"
+msgstr "  (سلول)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  %d%% دارد  ·  %s دریافت کرد%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  به دنبال نوبت است"
+
+msgid "No peer connected right now"
+msgstr "در حال حاضر هیچ همتایی اتصال ندارد"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr ""
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  دوباره در %s"
+
+msgid "%s min"
+msgstr "%s دقیقه"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "هیچ ردیاب: همتایان از DHT و دیگر همتایان هستند"
+
+msgid "No limit"
+msgstr "محدودیت نیست"
+
+msgid "100 KB/s"
+msgstr "۱۰۰ کیلوبایت در ثانیه"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "۵۰۰ کیلوبایت بر ثانیه"
+
+msgid "1 MB/s"
+msgstr "۱ مگابایت بر ثانیه"
+
+msgid "2 MB/s"
+msgstr "۲ مگابایت بر ثانیه"
+
+msgid "Save downloads in"
+msgstr "ذخیره دانلودها در"
+
+msgid "Books/Downloads (the library)"
+msgstr "کتاب‌ها/بارگیری‌ها (کتابخانه)"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "Documents"
+msgstr "اسناد"
+
+msgid "Put books in the library"
+msgstr "کتابها را در کتابخانه بگذارید"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB، PDF، MOBI، کمیک… به کتاب‌ها/بارگیری‌ها بروید"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "When a download is done or fails"
+msgstr "هنگامی که یک دانلود انجام شده یا شکست خورده است"
+
+msgid "Stay awake while downloading"
+msgstr "در حین دانلود بیدار بمانید"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "کوبو به خواب نمی‌رود (وقتی که به خواب می‌رود وای‌فای متوقف می‌شود)"
+
+msgid "Files at the same time"
+msgstr "همزمان چندین فایل"
+
+msgid "Torrent connections"
+msgstr "اتصالات تورنت"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "تعداد بیشتری می‌توانند سریع‌تر باشند؛ وای-فای فضای کافی برای حدود ۱۲ دستگاه دارد"
+
+msgid "%s peers"
+msgstr "%s همتایان"
+
+msgid "Speed limit"
+msgstr "محدوديت سرعت"
+
+msgid "%s KB/s"
+msgstr "%s کیلوبایت/ثانیه"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "همتایان را بدون ردیاب پیدا کنید (که برای بسیاری از پیوندهای مغناطیسی لازم است)"
+
+msgid "Peer exchange"
+msgstr "تبادل همتا به همتا"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "درباره همتایان بیشتر از کسانی که به اینترنت متصل هستند، بدانید"
+
+msgid "Clear finished downloads"
+msgstr "پاک کردن دانلودهای تکمیل شده"
+
+msgid "From the list (the files stay)"
+msgstr "از لیست (پرونده ها باقی می مانند)"
+
+msgid "%s removed from the list"
+msgstr "%s از لیست حذف شد"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "فقط دانلود: تورنت‌ها هرگز بارگذاری یا بذر ندارند"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"یک مدیر بارگیری و مشتری بیت تورنت برای GlyphexOS.\n"
+"\n"
+"لینک‌ها: http و https، قابل ادامه. تورنت‌ها: فایل‌های .torrent و لینک‌های مغناطیسی، ردیاب‌های HTTP و UDP، DHT (فقط خواندن) و تبادل همتا به همتا. هر قطعه با هش آن چک می‌شود.\n"
+"\n"
+"تورنت‌ها در اینجا فقط دانلود می‌شوند: هیچ چیزی به همتایان دیگر ارائه نمی‌شود و هنگامی که یک تورنت کامل شود، اتصالات آن بسته می‌شود.\n"
+"\n"
+"فقط آنچه را که به شما اجازه داده شده است، دانلود کنید."
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Settings"
+msgstr "تنظیمات"

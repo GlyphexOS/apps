@@ -1,0 +1,69 @@
+# minesweeper: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Beginner"
+msgstr "初級"
+
+msgid "Intermediate"
+msgstr "中級"
+
+msgid "Expert"
+msgstr "エキスパート"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Cleared!"
+msgstr "クリア！"
+
+msgid "Boom!"
+msgstr "うわー！"
+
+msgid "Time %s s%s"
+msgstr "時間 %s s%s"
+
+msgid " · a new best time"
+msgstr " 新記録"
+
+msgid "You opened a mine."
+msgstr "あなたは鉱山を開いた。"
+
+msgid "Look"
+msgstr "見て"
+
+msgid "New game"
+msgstr "新しいゲーム"
+
+msgid "%s · %s mines left"
+msgstr "%s · 残り地雷は%s"
+
+msgid "  ·  best %s s"
+msgstr "  ·  最高の %s s"
+
+msgid "Flag: on"
+msgstr "フラッグ：オン"
+
+msgid "Flag: off"
+msgstr "フラグ:オフ"
+
+msgid "Level"
+msgstr "レベル"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s mine%s"
+
+msgid " · best %s s"
+msgstr " ·ベスト %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s、地雷 %s (タップで変更)"
+
+msgid "Columns, rows, mines"
+msgstr "列、行、地雷"
+
+msgid "Play"
+msgstr "プレイして"

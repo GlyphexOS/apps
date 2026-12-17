@@ -1,0 +1,153 @@
+# notes: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled note"
+msgstr "Onamnsatt anteckning"
+
+msgid "Could not save: %s"
+msgstr "Kunde inte spara: %s"
+
+msgid "Saved"
+msgstr "Sparat"
+
+msgid "Today %s"
+msgstr "Idag %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "Sida %d av %d  ·  "
+
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Delete"
+msgstr "Radera"
+
+msgid "Delete “%s”?"
+msgstr "Radera ”%s”?"
+
+msgid "The note is deleted from the SD card."
+msgstr "Anteckningen raderas från SD-kortet och du kan inte ta bort den igen."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Note deleted"
+msgstr "Anmärkning raderad"
+
+msgid "New note"
+msgstr "Ny anteckning"
+
+msgid "The first line is the title…"
+msgstr "Den första raden är titeln…"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "The book is no longer in the library"
+msgstr "Boken finns inte längre på biblioteket, men den finns på biblioteket"
+
+msgid "Cannot open the book"
+msgstr "Det går inte att öppna boken"
+
+msgid "Bookmark: %s"
+msgstr "Bokmärk: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "Favoritkapitel: %s"
+
+msgid "%s note%s"
+msgstr "%s anteckning%s"
+
+msgid "Open book"
+msgstr "Öppna boken"
+
+msgid "Edit note"
+msgstr "Redigera anteckning"
+
+msgid "Add note"
+msgstr "Lägg till anteckning"
+
+msgid "Note"
+msgstr "Anteckning"
+
+msgid "Delete this %s?"
+msgstr "Radera denna %s?"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Book"
+msgstr "Bok"
+
+msgid "note"
+msgstr "anm"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "Highlights"
+msgstr "Markeringar"
+
+msgid "Notes"
+msgstr "Anteckningar"
+
+msgid "Bookmarks"
+msgstr "Bokmärken"
+
+msgid "Favourites"
+msgstr "Favoriter"
+
+msgid "Nothing here."
+msgstr "Inget här."
+
+msgid "Add a note about this book"
+msgstr "Lägg till en kommentar om den här boken"
+
+msgid "Note on %s"
+msgstr "Anmärkning på %s"
+
+msgid "the book"
+msgstr "boken"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "Inga bokanteckningar än. När du läser kan du hålla ned ett ord för att markera det eller lägga till en anteckning."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "Inga favoriter ännu. Markera text i en bok och tryck på stjärnan, eller håll ned ett kapitel i innehållsförteckningen."
+
+msgid "My notes"
+msgstr "Mina anteckningar"
+
+msgid "Book notes"
+msgstr "Bokanteckningar"
+
+msgid "(empty)"
+msgstr "(tomt)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s höjdpunkt"
+msgstr[1] "%s höjdpunkter"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s anmärkning"
+msgstr[1] "%s noter"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s bokmärke"
+msgstr[1] "%s bokmärken"
+
+msgid "%s favourite%s"
+msgstr "%s favorit%s"
+
+msgid "Rename"
+msgstr "Byt namn"
+
+msgid "Rename note"
+msgstr "Byt namn på anteckningen"

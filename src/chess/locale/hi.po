@@ -1,0 +1,246 @@
+# chess: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "आसान"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Hard"
+msgstr "कठिन"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "%s wins by checkmate"
+msgstr "%s चेकमेट से जीतता है"
+
+msgid "White"
+msgstr "सफ़ेद"
+
+msgid "Black"
+msgstr "काला"
+
+msgid "Checkmate: you win!"
+msgstr "चेकमेट: आप जीते!"
+
+msgid "Checkmate: the computer wins"
+msgstr "चेकमेट: कंप्यूटर जीतता है"
+
+msgid "Draw: stalemate"
+msgstr "ड्रॉ: स्थगित"
+
+msgid "Draw: 50 moves without a capture or pawn move"
+msgstr "ड्रॉ: बिना किसी कैच या पैंथर चाल के 50 चाल"
+
+msgid "Draw: not enough pieces to mate"
+msgstr "ड्रॉ: मैच के लिए पर्याप्त टुकड़े नहीं हैं"
+
+msgid "Draw: the same position three times"
+msgstr "ड्रॉ: एक ही स्थिति तीन बार"
+
+msgid "Two players"
+msgstr "दो खिलाड़ी"
+
+msgid "You (%s) vs computer · %s"
+msgstr "आप (%s) कंप्यूटर के खिलाफ · %s"
+
+msgid "Thinking…"
+msgstr "सोच रहा है…"
+
+msgid "%s to move%s"
+msgstr "%s को%s पर चलना है"
+
+msgid " · check!"
+msgstr " · जाँच!"
+
+msgid "Your move%s"
+msgstr "आपकी चाल%s"
+
+msgid " · you are in check!"
+msgstr " · आप चेक में हैं!"
+
+msgid "No moves yet"
+msgstr "अभी तक कोई चाल नहीं चली है"
+
+msgid "Queen"
+msgstr "रानी"
+
+msgid "Rook"
+msgstr "रॉक"
+
+msgid "Bishop"
+msgstr "बिशप"
+
+msgid "Knight"
+msgstr "नाईट"
+
+msgid "Promote to"
+msgstr "पर प्रमोट करें"
+
+msgid "Game over"
+msgstr "खेल खत्म"
+
+msgid "%s: %d won, %d lost, %d drawn."
+msgstr "%s: %d जीते, %d हार गए, %d ड्रॉ हुए।"
+
+msgid "Look at the board"
+msgstr "बोर्ड को देखो"
+
+msgid "New game"
+msgstr "नया खेल"
+
+msgid "Search depth"
+msgstr "खोज गहराई"
+
+msgid "moves ahead it may look"
+msgstr "आगे बढ़ता है यह लग सकता है"
+
+msgid "%s plies"
+msgstr "%s परतें"
+
+msgid "Thinking time"
+msgstr "सोचने का समय"
+
+msgid "the most it thinks per move"
+msgstr "यह प्रति चाल में जितना सोचता है"
+
+msgid "Randomness"
+msgstr "यादृच्छिकता"
+
+msgid "how loosely it picks among good moves"
+msgstr "यह कितना हल्का है कि अच्छी चालों में से चुनता है"
+
+msgid "%s cp"
+msgstr "%s सीपी"
+
+msgid "Mistakes"
+msgstr "त्रुटियाँ"
+
+msgid "chance of a random move"
+msgstr "यादृच्छिक चाल की संभावना"
+
+msgid "Draws"
+msgstr "ड्रॉ"
+
+msgid "below 0 it is happy to draw, above 0 it plays on"
+msgstr "0से नीचे यह ड्रॉ करने के लिए खुश है,0से ऊपर यह खेलता है"
+
+msgid "avoids (%s)"
+msgstr "(%s) से बचता है"
+
+msgid "accepts (%s)"
+msgstr "स्वीकार करता है (%s)"
+
+msgid "Piece activity"
+msgstr "टुकड़ा गतिविधि"
+
+msgid "how much it values active pieces"
+msgstr "कितना यह सक्रिय टुकड़े की कीमत है"
+
+msgid "King safety"
+msgstr "किंग सेफ्टी"
+
+msgid "how much it shelters its king"
+msgstr "कितना वह अपने राजा को छिपाता है"
+
+msgid "Pawn structure"
+msgstr "पैवन संरचना"
+
+msgid "passed, isolated pawns"
+msgstr "पास, अलग-अलग पैड"
+
+msgid "Positional weight"
+msgstr "स्थितिगत वजन"
+
+msgid "position against material"
+msgstr "सामग्री के खिलाफ स्थिति"
+
+msgid "Custom computer"
+msgstr "कस्टम कंप्यूटर"
+
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgid "Opening book"
+msgstr "पुस्तक खोलना"
+
+msgid "known first moves, for variety"
+msgstr "ज्ञात पहली चाल, विविधता के लिए"
+
+msgid "Computer"
+msgstr "कंप्यूटर"
+
+msgid "A friend"
+msgstr "एक दोस्त"
+
+msgid "YOU PLAY"
+msgstr "आप खेलें"
+
+msgid "Random"
+msgstr "यादृच्छिक"
+
+msgid "%d won · %d lost · %d drawn at this level"
+msgstr "%d जीते · %d हार गए · इस स्तर पर %d ड्रॉ हुए"
+
+msgid "No games at this level yet"
+msgstr "अभी इस स्तर पर कोई खेल नहीं है"
+
+msgid "Adjust the custom computer…"
+msgstr "कस्टम कंप्यूटर को समायोजित करें…"
+
+msgid "Start"
+msgstr "शुरू करें"
+
+msgid "New"
+msgstr "नया"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Hint"
+msgstr "संकेत"
+
+msgid "Flip"
+msgstr "पलट"
+
+msgid "More"
+msgstr "और"
+
+msgid "Thinking of a hint…"
+msgstr "एक संकेत के बारे में सोच रहा हूँ…"
+
+msgid "Hint: %s"
+msgstr "नुस्खा: %s"
+
+msgid "Chess"
+msgstr "शतरंज"
+
+msgid " · two players"
+msgstr " · दो खिलाड़ी"
+
+msgid "Resign"
+msgstr "इस्तीफा दे दो"
+
+msgid "You resigned"
+msgstr "आपने इस्तीफा दे दिया"
+
+msgid "Hide coordinates"
+msgstr "निर्देशांक छुपाएँ"
+
+msgid "Show coordinates"
+msgstr "निर्देशांक दिखाएँ"
+
+msgid "Custom computer…"
+msgstr "मनपसंद कंप्यूटर…"
+
+msgid "Copy position (FEN) to Notes"
+msgstr "स्थिति (एफईएन) की कॉपी नोट्स में करें"
+
+msgid "Saved in Notes"
+msgstr "नोट्स में सहेजा गया"

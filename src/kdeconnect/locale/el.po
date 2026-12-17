@@ -1,0 +1,165 @@
+# kdeconnect: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kobo Clara HD"
+msgstr "Κόμπο Κλάρα Υψηλής Ευκρίνειας"
+
+msgid "Wants to pair with this reader"
+msgstr "Θέλει να συνδεθεί με αυτόν τον αναγνώστη"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Αναμονή: αποδοχή του αιτήματος στον υπολογιστή"
+
+msgid "Paired · connected%s"
+msgstr ""
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Συνδυασμένο · δεν είναι προσβάσιμο τώρα (ίδιο δίκτυο;); Το τρέχει;)"
+
+msgid "Found in your network · not paired"
+msgstr "Βρέθηκε στο δίκτυό σας · δεν έχει συζευχθεί"
+
+msgid "Connecting…"
+msgstr "Σύνδεση…"
+
+msgid "Seen in your network"
+msgstr "Εμφανίστηκε στο δίκτυό σας"
+
+msgid "KDE Connect"
+msgstr "Συνδεθείτε στο Κέντρο Ελέγχου"
+
+msgid "Not running: %s"
+msgstr "Δεν λειτουργεί: %s"
+
+msgid "unknown error"
+msgstr "άγνωστο σφάλμα"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr ""
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr ""
+
+msgid "Rename"
+msgstr "Μετονομασία"
+
+msgid "Search again"
+msgstr "Κάντε ξανά αναζήτηση"
+
+msgid "Clipboard…"
+msgstr "Πρόχειρο…"
+
+msgid "Devices"
+msgstr "Συσκευές"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+
+msgid "Accept"
+msgstr "Αποδέχομαι"
+
+msgid "Decline"
+msgstr "Αρνείται"
+
+msgid "Send file"
+msgstr "Αποστολή αρχείου"
+
+msgid "More"
+msgstr "Περισσότερα"
+
+msgid "Pair"
+msgstr "Ζεύγος"
+
+msgid "Files"
+msgstr "Αρχεία"
+
+msgid "from %s"
+msgstr "από το %s"
+
+msgid "to %s"
+msgstr "προς το %s"
+
+msgid "failed: %s"
+msgstr "αποτυχία: %s"
+
+msgid "Pair with %s?"
+msgstr "Να γίνει ζεύξη με το %s;"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Ο υπολογιστής μπορεί στη συνέχεια να στείλει αρχεία και το πρόχειρό του σε αυτόν τον αναγνώστη, και παίρνει ό,τι αντιγράφετε εδώ. Αποδοχή μόνο αν το ζητήσατε σε αυτόν τον υπολογιστή."
+
+msgid "Paired with %s"
+msgstr ""
+
+msgid "Send to %s"
+msgstr "Αποστολή στο %s"
+
+msgid "No file manager"
+msgstr "Δεν υπάρχει διαχειριστής αρχείων"
+
+msgid "Send the clipboard"
+msgstr "Στείλτε το πρόχειρο"
+
+msgid "What you copied last on the reader"
+msgstr "Αυτό που αντιγράψατε τελευταία στο πρόγραμμα ανάγνωσης"
+
+msgid "Sent"
+msgstr "Αποστ"
+
+msgid "Ping"
+msgstr "Πινγκ"
+
+msgid "A notification on the computer"
+msgstr "Μια ειδοποίηση στον υπολογιστή"
+
+msgid "Pinged"
+msgstr "Έχω πιεστεί"
+
+msgid "Unpair"
+msgstr "Αποζευγάρωμα"
+
+msgid "Forget this computer"
+msgstr "Ξέχνα αυτόν τον υπολογιστή"
+
+msgid "Unpair %s?"
+msgstr "Αποσύνδεση %s;"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Δεν μπορεί πλέον να στείλει τίποτα μέχρι να το ζευγοποιήσετε ξανά."
+
+msgid "Name of this reader"
+msgstr "Όνομα αυτού του αναγνώστη"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Πώς εμφανίζεται ο αναγνώστης στο στους υπολογιστές σας."
+
+msgid "Looking for computers…"
+msgstr "Ψάχνω για υπολογιστές…"
+
+msgid "Clipboard"
+msgstr "Πρόχειρο"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Paired"
+msgstr "Ζευγαρωμένα"
+
+msgid "Accept the request on the computer"
+msgstr "Αποδεχτείτε το αίτημα στον υπολογιστή"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "Η αίτηση αντιστοίχισης έχει λήξει: κάντε ξανά ζεύξη από τον υπολογιστή"
+
+msgid "Sending…"
+msgstr "Αποστολή…"
+
+msgid "Sending %s files…"
+msgstr "Αποστολή αρχείων %s…"

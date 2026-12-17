@@ -1,0 +1,84 @@
+# hangman: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "Εύκολο"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "Hard"
+msgstr "Δύσκολο"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "Your friend's word"
+msgstr "Τον λόγο του φίλου σου"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d νίκες · %d ήττες · σερί %d (καλύτερα %d)"
+
+msgid "%s wrong %s left"
+msgstr ""
+
+msgid "Not in the word: %s"
+msgstr "Όχι στη λέξη: %s"
+
+msgid "No wrong guesses yet"
+msgstr "Δεν υπάρχουν ακόμα λανθασμένες εικασίες"
+
+msgid "You got it!"
+msgstr "Το κατάφερες!"
+
+msgid "The word was:"
+msgstr "Η λέξη ήταν:"
+
+msgid "Next word"
+msgstr "Επόμενη λέξη"
+
+msgid "Hint"
+msgstr "Υπόδειξη"
+
+msgid "Options"
+msgstr "Επιλογές"
+
+msgid "No guess left to pay for a hint"
+msgstr "Δεν αφήνει καμία εικασία να πληρώσει για μια υπόδειξη"
+
+msgid "All categories"
+msgstr "Όλες οι κατηγορίες"
+
+msgid "%s words"
+msgstr "%s λέξεις"
+
+msgid "Hangman"
+msgstr "Κρεμάλα"
+
+msgid "Category"
+msgstr "Κατηγορία"
+
+msgid "Two players"
+msgstr "Δύο παίκτες"
+
+msgid "Type a word for a friend to guess"
+msgstr "Πληκτρολογήστε μια λέξη για να μαντέψει ένας φίλος σας"
+
+msgid "A word for your friend"
+msgstr "Μια λέξη για τον φίλο σου"
+
+msgid "Letters and spaces"
+msgstr "Γράμματα και κενά"
+
+msgid "Play"
+msgstr "Παίξτε"
+
+msgid "At least two letters"
+msgstr "Τουλάχιστον δύο γράμματα"
+
+msgid "Give up"
+msgstr "Παραδώσου"

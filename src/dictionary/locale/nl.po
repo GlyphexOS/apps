@@ -1,0 +1,311 @@
+# dictionary: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Also:"
+msgstr "Ook:"
+
+msgid "Did you mean?"
+msgstr "Bedoelde u?"
+
+msgid "Starts like it"
+msgstr "Het begint zo"
+
+msgid "“%s” is not in %s"
+msgstr "“%s” staat niet in %s"
+
+msgid "any dictionary: none is switched on."
+msgstr "any dictionary: geen woordenboek is ingeschakeld."
+
+msgid "your dictionaries"
+msgstr "uw woordenboeken"
+
+msgid "Added to favourites"
+msgstr "Toegevoegd aan favorieten"
+
+msgid "Removed from favourites"
+msgstr "Uit favorieten verwijderd"
+
+msgid "Random word"
+msgstr "Willekeurig woord"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Reset flashcard progress"
+msgstr "Reset flashcard voortgang"
+
+msgid "Card reset"
+msgstr "Kaart opnieuw instellen"
+
+msgid "   ·   “%s” is a form of “%s”"
+msgstr "   ·   “%s” is een vorm van “%s”"
+
+msgid "Type a word"
+msgstr "Typ een woord"
+
+msgid "recent"
+msgstr "recent"
+
+msgid "did you mean?"
+msgstr "bedoelde u?"
+
+msgid "No matches"
+msgstr "Geen match"
+
+msgid "Look up"
+msgstr "Opzoeken"
+
+msgid "box %s"
+msgstr "vak %s"
+
+msgid "Remove from favourites"
+msgstr "Verwijder uit favorieten"
+
+msgid "in %s"
+msgstr "in %s"
+
+msgid "Recent searches"
+msgstr "Recente zoekopdrachten"
+
+msgid "Favourites"
+msgstr "Favorieten"
+
+msgid "Words from your books"
+msgstr "Woorden uit je boeken"
+
+msgid "Words you look up appear here."
+msgstr "Woorden die je opzoekt, verschijnen hier."
+
+msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
+msgstr "Tik op de ster op een definitie om het woord hier te bewaren. Favorieten zijn ook je flitskaarten."
+
+msgid "Words you look up while reading in Lectern appear here, with the book they came from."
+msgstr "Woorden die je opzoekt tijdens het lezen in Lectern worden hier weergegeven, samen met het boek waaruit ze afkomstig zijn."
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "Clear recent searches?"
+msgstr "Recente zoekopdrachten wissen?"
+
+msgid "Forget words from your books?"
+msgstr "Ben je woorden uit je boeken vergeten?"
+
+msgid "The list of words you looked up while reading is cleared."
+msgstr "De lijst met woorden die je tijdens het lezen hebt opgezocht, wordt gewist."
+
+msgid "Flashcards"
+msgstr "Kaarten"
+
+msgid "Your flashcards are your favourite words%s. Star a word on its definition to add it."
+msgstr "Je flitskaarten zijn je favoriete woorden%s. Een sterretje op een woord om het toe te voegen aan de lijst met woorden."
+
+msgid " and the words you looked up while reading"
+msgstr " de woorden die je hebt opgezocht tijdens het lezen"
+
+msgid "OK"
+msgstr "Oké"
+
+msgid "All done"
+msgstr "Alles klaar"
+
+msgid "No card to review today (%s in your deck).%s"
+msgstr ""
+
+msgid ""
+"\n"
+"\n"
+"The next ones come back in %s day%s."
+msgstr ""
+"\n"
+"\n"
+"De volgende komen terug in %s dag%s."
+
+msgid "Review all anyway"
+msgstr "Bekijk alles toch"
+
+msgid "Done for today"
+msgstr "Klaar voor vandaag"
+
+msgid "%d remembered, %d to practise again"
+msgstr "%d herinnerde zich, %d om opnieuw te oefenen"
+
+msgid "box %s of 5"
+msgstr "vak %s van 5"
+
+msgid "new card"
+msgstr "nieuwe kaart"
+
+msgid "(no definition found)"
+msgstr "(geen definitie gevonden)"
+
+msgid "Do you know what it means?"
+msgstr "Weet je wat dat betekent?"
+
+msgid "Card %d of %d"
+msgstr "Kaart %d van %d"
+
+msgid "Finished"
+msgstr "Uit"
+
+msgid "Show the meaning"
+msgstr "Laat de betekenis zien"
+
+msgid "Again"
+msgstr "Nogmaals"
+
+msgid "I knew it"
+msgstr "Ik wist het"
+
+msgid "No dictionary is switched on"
+msgstr "Er is geen woordenboek ingeschakeld"
+
+msgid "Dictionary"
+msgstr "Woordenboek"
+
+msgid "Browse which dictionary?"
+msgstr "Welk woordenboek doorzoeken?"
+
+msgid "‹  Previous"
+msgstr "‹  Vorige"
+
+msgid "Next  ›"
+msgstr "Volgende ›"
+
+msgid "%s words%s"
+msgstr "%s woorden%s"
+
+msgid "  ·  your Dictionaries folder"
+msgstr "  ·  uw map Woordenboeken"
+
+msgid "  ·  included"
+msgstr "  ·  Inclusief"
+
+msgid "Move up"
+msgstr "Ga omhoog"
+
+msgid "About this dictionary"
+msgstr "Over dit woordenboek"
+
+msgid ""
+"%s\n"
+"\n"
+"%s entries\n"
+"%s"
+msgstr ""
+"%s\n"
+"\n"
+"%s items\n"
+"%s"
+
+msgid "No description."
+msgstr "Geen beschrijving."
+
+msgid "Dictionaries"
+msgstr "Woordenboeken"
+
+msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
+msgstr "Er is geen woordenboek geïnstalleerd. Kopieer een StarDict-woordenboek (.ifo, .idx en .dict of .dict.dz bestanden) naar de map Woordenboeken (/home/reader/Woordenboeken) via USB of FTP."
+
+msgid "Help"
+msgstr "Help"
+
+msgid "Adding dictionaries"
+msgstr "Woordenboeken toevoegen"
+
+msgid ""
+"GlyphexOS reads StarDict dictionaries: copy the .ifo, .idx and .dict (or .dict.dz) files, in a folder or loose, into Dictionaries on the card (/home/reader/Dictionaries) over USB or FTP, then tap Rescan.\n"
+"\n"
+"Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
+msgstr ""
+"GlyphexOS leest StarDict-woordenboeken: kopieer de .ifo-, .idx- en .dict (of .dict.dz)-bestanden, in een map of los, naar Woordenboeken op de kaart (/home/reader/Woordenboeken) via USB of FTP en tik vervolgens op Opnieuw scannen.\n"
+"\n"
+"Tik op een woordenboek om het in of uit te schakelen. Lectern gebruikt dezelfde woordenboeken."
+
+msgid "Rescan"
+msgstr "Rescan"
+
+msgid "%s dictionar%s found"
+msgstr "%s woordenboek%s gevonden"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Large"
+msgstr "Groot"
+
+msgid "Text size"
+msgstr "Tekstgrootte"
+
+msgid "Word of the day"
+msgstr "Woord van de dag"
+
+msgid "On the first screen"
+msgstr "Op het eerste scherm"
+
+msgid "Remember searches"
+msgstr "Zoekopdrachten onthouden"
+
+msgid "Keep a list of the words you look up"
+msgstr "Houd een lijst bij van de woorden die je opzoekt en houd deze bij"
+
+msgid "Words from your books in flashcards"
+msgstr "Woorden uit je boeken in flitskaarten"
+
+msgid "Not only favourites"
+msgstr "Niet alleen favorieten"
+
+msgid "Which to search, in which order"
+msgstr "Welke zoekopdracht, in welke volgorde"
+
+msgid "Reset all flashcards?"
+msgstr "Alle flitskaarten opnieuw instellen?"
+
+msgid "Every card starts again from the first box."
+msgstr "Elke kaart begint opnieuw vanaf het eerste vakje, dus elke keer vanaf het eerste vak."
+
+msgid "Reset"
+msgstr "Herstellen"
+
+msgid "Flashcards reset"
+msgstr "Flashcards opnieuw instellen"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Look up a word"
+msgstr "Zoek een woord op"
+
+msgid "WORD OF THE DAY"
+msgstr "WOORD VAN DE DAG"
+
+msgid "None yet"
+msgstr "Nog geen"
+
+msgid "Star words to keep them"
+msgstr "Sterwoorden om te bewaren"
+
+msgid "Looked up in Lectern"
+msgstr "Ik keek in het spreekgestoelte"
+
+msgid "%s to review today"
+msgstr "%s om vandaag te beoordelen"
+
+msgid "Nothing to review"
+msgstr "Niets om te beoordelen"
+
+msgid "Browse A–Z"
+msgstr "Blader door A–Z"
+
+msgid "Learn something new"
+msgstr "Leer iets nieuws"
+
+msgid "No dictionary"
+msgstr "Geen woordenboek"

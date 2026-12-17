@@ -1,0 +1,285 @@
+# catalogs: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "Çoğu İngilizce klasikler olmak üzere 75"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "Klasikler, dikkatlice basılmış ve sınanmıştır"
+
+msgid "Newest"
+msgstr "En yeni"
+
+msgid "Most popular"
+msgstr "En popüler"
+
+msgid "Fiction"
+msgstr "Kurgu"
+
+msgid "Science Fiction"
+msgstr "Bilim kurgu"
+
+msgid "Fantasy"
+msgstr "Fantezi"
+
+msgid "Mystery"
+msgstr "Gizem"
+
+msgid "Adventure"
+msgstr "Macera"
+
+msgid "Philosophy"
+msgstr "Felsefe"
+
+msgid "Poetry"
+msgstr "Şiir"
+
+msgid "Drama"
+msgstr "Drama"
+
+msgid "Short stories"
+msgstr "Kısa öyküler"
+
+msgid "Children's"
+msgstr "Çocuklar için"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "Milyonlarca taranan kitap, çizgi roman ve dergi"
+
+msgid "Most downloaded"
+msgstr "En çok indirilen"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Comics"
+msgstr "Çizgi romanlar"
+
+msgid "Pulp magazines"
+msgstr "Pulp dergileri"
+
+msgid "Cookbooks"
+msgstr "Yemek kitapları"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "Wikimedia kütüphanesinin metinleri, sizin dilinizde"
+
+msgid "Books under Creative Commons licences"
+msgstr "Creative Commons lisansları altında kitaplar"
+
+msgid "Research papers, as PDF"
+msgstr "Araştırma makaleleri, PDF olarak"
+
+msgid "Computer science"
+msgstr "Bilgisayar bilimi"
+
+msgid "Physics"
+msgstr "Fizik"
+
+msgid "Mathematics"
+msgstr "Matematik"
+
+msgid "Biology"
+msgstr "Biyoloji"
+
+msgid "Economics"
+msgstr "Ekonomi"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "Calibre'de: Bağlantı/paylaş > İçerik sunucusunu başlat"
+
+msgid "Your Calibre-Web address"
+msgstr "Calibre-Web adresiniz"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "Kavita hesabınızdaki ayarlardan OPDS adresi"
+
+msgid "Comics and manga server"
+msgstr "Comics ve manga sunucusu"
+
+msgid "calibre OPDS PHP server"
+msgstr "calibre OPDS PHP sunucusu"
+
+msgid "Another OPDS catalogue"
+msgstr "Bir başka OPDS kataloğu"
+
+msgid "By its address"
+msgstr "Adresine andolsun"
+
+msgid "In your library"
+msgstr "Kütüphanenizde"
+
+msgid "“%s” is in your library"
+msgstr "“%s” kütüphanenizde"
+
+msgid "Download failed"
+msgstr "İndirme başarısız oldu"
+
+msgid "Not loaded: %s"
+msgstr "Yüklenmemiş: %s"
+
+msgid "the server sent something else"
+msgstr "sunucu başka bir şey gönderdi"
+
+msgid "Loading “%s”"
+msgstr "“%s” yükleniyor"
+
+msgid "Read"
+msgstr "Oku"
+
+msgid "Looking…"
+msgstr "Bakıyor…"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Nothing to download"
+msgstr "İndirilecek bir şey yok"
+
+msgid "Other formats"
+msgstr "Diğer biçimler"
+
+msgid "Formats"
+msgstr "Formatlar"
+
+msgid "Search %s"
+msgstr "%s'i arayın"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "Kullanıcı adı ve parolayı ayarlamak için: sunucuyu ilk ekranda tutun."
+
+msgid "Nothing here"
+msgstr "Burada hiçbir şey yok"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "Wi-Fi kapalı. Üst çubukta aç."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Search the free libraries"
+msgstr "Özgür kütüphaneleri arayın"
+
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "User name"
+msgstr "Kullanıcı adı"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "Try it"
+msgstr "Dene"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "It works"
+msgstr "İşe yarıyor"
+
+msgid "No connection"
+msgstr "Bağlantı yok"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"Okuyucu ve bilgisayarın aynı Wi-Fi'ye bağlanmış olması gerekir. Adres bir tarayıcıda açılıyor mu?"
+
+msgid "Remove this server"
+msgstr "Bu sunucuyu kaldırın"
+
+msgid "New server"
+msgstr "Yeni sunucu"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Which kind of server?"
+msgstr "Ne tür bir sunucu?"
+
+msgid "Folder for books"
+msgstr "Kitaplar için bir klasör"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "Çizgi romanlar, serilerinin bir klasöründe Manga'ya gider"
+
+msgid "Folder inside Books"
+msgstr "Kitaplar içindeki bir klasör"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "The libraries on the first screen"
+msgstr "İlk ekranda kütüphaneler"
+
+msgid "Catalogs"
+msgstr "Kataloglar"
+
+msgid "Loading"
+msgstr "Yükleniyor"
+
+msgid "Your servers"
+msgstr "Sunucularınız"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "Kalibrenizi, Komga ya da Kavita'yı ekleyin"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "Ya da OPDS ile herhangi bir diğer katalog"
+
+msgid "Free libraries"
+msgstr "Özgür kütüphaneler"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "sunucu kullanıcı adı ve şifre ister (veya bunları reddedebilir)"
+
+msgid "the server answered %d"
+msgstr "sunucu %d cevabı verdi"
+
+msgid "not a catalogue"
+msgstr "bir katalog değil"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "bu bir katalog değildir (OPDS)"
+
+msgid "this catalogue has no search"
+msgstr "bu katalogda arama yok"

@@ -1,0 +1,69 @@
+# minesweeper: sv
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Nybörjare"
+
+msgid "Intermediate"
+msgstr "Medel"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Custom"
+msgstr "Egen"
+
+msgid "Cleared!"
+msgstr "Klar!"
+
+msgid "Boom!"
+msgstr "Boom!"
+
+msgid "Time %s s%s"
+msgstr "Tid %s s%s"
+
+msgid " · a new best time"
+msgstr " · en ny bästa tid"
+
+msgid "You opened a mine."
+msgstr "Du öppnade en gruva."
+
+msgid "Look"
+msgstr "Titta"
+
+msgid "New game"
+msgstr "Nytt spel"
+
+msgid "%s · %s mines left"
+msgstr "%s · %s minor kvar"
+
+msgid "  ·  best %s s"
+msgstr "  ·  bästa %s s"
+
+msgid "Flag: on"
+msgstr "Flagga: på"
+
+msgid "Flag: off"
+msgstr "Flagga: av"
+
+msgid "Level"
+msgstr "Nivå"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s minor%s"
+
+msgid " · best %s s"
+msgstr " · bästa %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s minor (tryck för att ändra)"
+
+msgid "Columns, rows, mines"
+msgstr "Kolumner, rader, gruvor"
+
+msgid "Play"
+msgstr "Spela"

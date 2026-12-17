@@ -1,0 +1,366 @@
+# downloads: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d KB/s"
+
+msgid "%s s left"
+msgstr "残り %s"
+
+msgid "%s min left"
+msgstr "残り %s 分です"
+
+msgid "%d h %02d left"
+msgstr "残り%d時%02d分"
+
+msgid "%s days left"
+msgstr "残り %s 日です"
+
+msgid "in your library"
+msgstr "図書館にあるんですよ"
+
+msgid "in %s"
+msgstr "%s にある"
+
+msgid "Downloads"
+msgstr "ダウンロード"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "完了  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "失敗: %s"
+
+msgid "Paused%s"
+msgstr "%s を一時停止しました"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr ""
+
+msgid "Waiting: %s"
+msgstr "待機中: %s"
+
+msgid "Waiting to start"
+msgstr "開始を待っています"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "ピアからファイルリストを取得中…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s のピア"
+
+msgid "Checking the data on the card…"
+msgstr "カードのデータをチェック中…"
+
+msgid "%s of %s"
+msgstr "%2$sの%1$s"
+
+msgid "%s peers%s"
+msgstr "%s ピーア %s"
+
+msgid " (%s seeds)"
+msgstr " (%s のシード)"
+
+msgid "That did not work"
+msgstr "でも効き目がなかった"
+
+msgid "Torrent added"
+msgstr "Torrentが追加された"
+
+msgid "Magnet link added: finding peers"
+msgstr "マグネットリンク追加: ピアを見つける"
+
+msgid "Download added"
+msgstr "ダウンロード追加"
+
+msgid "Try again"
+msgstr "もう一度"
+
+msgid "Resume"
+msgstr "続けてくれ"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Show in Files"
+msgstr "ファイルに表示する"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Remove from the list"
+msgstr "リストから削除します"
+
+msgid "Remove and delete the files"
+msgstr "ファイルを削除してください"
+
+msgid "Delete the files?"
+msgstr "ファイルを削除しますか？"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"ダウンロードしたデータはカードから削除されます。"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Nothing downloading"
+msgstr "ダウンロードはしない"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  リストに %s があります"
+
+msgid "%s active"
+msgstr "%s アクティブ"
+
+msgid "Nothing active"
+msgstr "何も起きていない"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Active"
+msgstr "活動的である"
+
+msgid "Finished"
+msgstr "読了"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"+をタップすると、リンク、マグネットリンクまたは.torrentファイルからファイルをダウンロードできます。\n"
+"\n"
+"ダウンロードはアプリを終了すると再開され、完了したら通知が表示されます。 本は直接図書館に届くので、本を読むのが楽しいです。\n"
+"\n"
+"ここでのTorrentはダウンロードのみであり、アップロードや共有は行われません。"
+
+msgid "The copied link"
+msgstr "コピーしたリンクです"
+
+msgid "A link or magnet link…"
+msgstr "リンクやマグネットリンク…"
+
+msgid "Download a link"
+msgstr "リンクをダウンロードしてください"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "A .torrent file…"
+msgstr ""
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "ダウンロードからもカードのどこからでも"
+
+msgid "Choose a torrent"
+msgstr "Torrentを選択します"
+
+msgid "Add a download"
+msgstr "ダウンロードを追加します"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "not known yet"
+msgstr "まだ分からない"
+
+msgid "Downloaded"
+msgstr "ダウンロード済み"
+
+msgid "Saved to"
+msgstr "それに"
+
+msgid "From"
+msgstr "出典"
+
+msgid "Pieces"
+msgstr "ピース"
+
+msgid "%d of %d  (%s each)"
+msgstr "%2$d のうち %1$d (%3$s 個)"
+
+msgid "Peers"
+msgstr "ピアーズ"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d が接続しました  ·  %d が知られている  ·  DHT %d ノード"
+
+msgid "Private"
+msgstr "私的なものだ"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "トラックラーのみ(DHTやピア交換は禁止)"
+
+msgid "Hash"
+msgstr "ハッシュ"
+
+msgid "Files"
+msgstr "ファイル"
+
+msgid "Trackers"
+msgstr "トラックラー"
+
+msgid "The file list comes from the peers first…"
+msgstr "ファイルリストはピアから先に来る…"
+
+msgid "  (seed)"
+msgstr "  （種） 種"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  %d%% を持っている  ·  %s は %s を受け取った"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  待ってるわ"
+
+msgid "No peer connected right now"
+msgstr "ピアが接続されていません"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d種目%d組"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  %sで再び"
+
+msgid "%s min"
+msgstr "%s分"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "トラックラーなし：ピアはDHTや他のピアから来る"
+
+msgid "No limit"
+msgstr "制限なし"
+
+msgid "100 KB/s"
+msgstr "100 KB/s"
+
+msgid "250 KB/s"
+msgstr "250 KB/s"
+
+msgid "500 KB/s"
+msgstr "500 KB/s"
+
+msgid "1 MB/s"
+msgstr "1MB/s"
+
+msgid "2 MB/s"
+msgstr "2MB/s"
+
+msgid "Save downloads in"
+msgstr "ダウンロードを保存する場所"
+
+msgid "Books/Downloads (the library)"
+msgstr "本/ダウンロード（図書館）"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Documents"
+msgstr "書類"
+
+msgid "Put books in the library"
+msgstr "図書館に本を置いておけ"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB、PDF、MOBI、コミックなどはBooks/Downloadsへ"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "When a download is done or fails"
+msgstr "ダウンロードが完了したり失敗したとき"
+
+msgid "Stay awake while downloading"
+msgstr "ダウンロード中は目を覚ましてください"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "Koboはスリープ状態にならない（Wi-Fiが停止する） 休止中のKoboは、Wi-Fiを使用できません"
+
+msgid "Files at the same time"
+msgstr "ファイルを同時に"
+
+msgid "Torrent connections"
+msgstr "トレント接続"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "多くの場合は速い可能性があり、Wi-Fiでは約12個の空間がある"
+
+msgid "%s peers"
+msgstr "%s のピア"
+
+msgid "Speed limit"
+msgstr "制限速度"
+
+msgid "%s KB/s"
+msgstr "%s KB/s"
+
+msgid "DHT"
+msgstr "DHT"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "多くのマグネットリンクに必要なトラッカーなしでピアを見つける"
+
+msgid "Peer exchange"
+msgstr "ピア交換"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "接続されているピアから、より多くのピアについて学ぶ"
+
+msgid "Clear finished downloads"
+msgstr "完了したダウンロードをクリアします"
+
+msgid "From the list (the files stay)"
+msgstr "リストから（ファイルは残る）"
+
+msgid "%s removed from the list"
+msgstr "%s がリストから削除されました"
+
+msgid "About"
+msgstr "情報"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "ダウンロードのみ: torrentsはアップロードもシードもしない"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"GlyphexOS用のダウンロードマネージャとBitTorrentクライアント。\n"
+"\n"
+"リンク：httpとhttps、継続可能。 トレント：.torrentファイルとマグネットリンク、HTTPおよびUDPトラッカー、DHT（読み取り専用）およびピア交換。 それぞれのピースはそのハッシュと比較され、チェックされる。\n"
+"\n"
+"ここでのTorrentはダウンロードのみであり、他のピアに何も提供されず、Torrentが完了すると接続が切れる。\n"
+"\n"
+"許可されたもののみをダウンロードしてください。"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Settings"
+msgstr "設定"

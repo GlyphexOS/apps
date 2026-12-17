@@ -1,0 +1,606 @@
+# mangadl: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "Not loaded: %s"
+msgstr "Не завантажено: %s"
+
+msgid "Wi-Fi is off."
+msgstr "Wi-Fi вимкнено."
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "%d download added"
+msgid_plural "%d downloads added"
+msgstr[0] "Додано %d завантаження"
+msgstr[1] "%d завантажень додано"
+msgstr[2] "%d завантажень додано"
+
+msgid "Added. It starts when Wi-Fi is on."
+msgstr "Додано. Він починає працювати, коли ввімкнено Wi-Fi."
+
+msgid "in the library"
+msgstr "в бібліотеці"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d глава"
+msgstr[1] "%d глави"
+msgstr[2] "%d розділів"
+
+msgid "Choose chapters"
+msgstr "Виберіть розділи"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "From chapter – to chapter"
+msgstr "Від глави – до глави"
+
+msgid "For example 1-20"
+msgstr "Наприклад"
+
+msgid "No such chapters"
+msgstr "Таких розділів немає"
+
+msgid "Still coming out"
+msgstr "Проте все ще виходить"
+
+msgid "Finished"
+msgstr "Прочитано"
+
+msgid "On hiatus"
+msgstr "- У нас перерва"
+
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "Download…"
+msgstr "Завантажити…"
+
+msgid "The chapters are on the publisher's own site only."
+msgstr "Розділи є тільки на сайті самого видавця."
+
+msgid "No chapters here."
+msgstr "Тут немає розділів."
+
+msgid "The next one (%s)"
+msgstr "Наступний (%s)"
+
+msgid "The next %d"
+msgid_plural "The next %d"
+msgstr[0] "Наступний %d"
+msgstr[1] "Наступні %d"
+msgstr[2] "Наступні %d"
+
+msgid "Everything not here yet (%d)"
+msgstr "Всього ще немає тут (%d)"
+
+msgid "Download %d chapters?"
+msgstr "Завантажити %d розділів?"
+
+msgid "That takes a while and some of the card. It goes on in the background."
+msgstr "Це займає деякий час і деякі з карти. Все відбувається у фоні."
+
+msgid "From … to …"
+msgstr "Від … до…"
+
+msgid "Choose…"
+msgstr "Виберіть…"
+
+msgid "Don't download new chapters by itself"
+msgstr "Не завантажуйте нові розділи самостійно"
+
+msgid "Download new chapters by itself"
+msgstr "Завантажити нові розділи самостійно"
+
+msgid "New chapters are downloaded when they come out."
+msgstr "Нові розділи завантажуються, як тільки вони виходять."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "Stop following"
+msgstr "Перестань слідкувати"
+
+msgid "Followed: you are told about new chapters."
+msgstr "За ним: вам розповідають про нові розділи."
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Read"
+msgstr "Читати"
+
+msgid "Download again"
+msgstr "Звантажити ще раз"
+
+msgid "Delete the file"
+msgstr "Вилучити файл"
+
+msgid "Already in the queue"
+msgstr "Вже в черзі"
+
+msgid "Following"
+msgstr "За мною"
+
+msgid "Follow"
+msgstr "Стежити"
+
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+msgid "Popular"
+msgstr "Популярне"
+
+msgid "New chapters"
+msgstr "Нові розділи"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Search %s"
+msgstr "Пошук %s"
+
+msgid "Languages"
+msgstr "Мови"
+
+msgid "Made with"
+msgstr "Виготовлено з"
+
+msgid "found out when first opened"
+msgstr "я дізнався"
+
+msgid "It is found out again the next time."
+msgstr "Це знову виявляється наступного разу."
+
+msgid "Several languages"
+msgstr "Кілька мов"
+
+msgid "Languages on MangaDex"
+msgstr "Мови на MangaDex"
+
+msgid "Searching…"
+msgstr "Пошук…"
+
+msgid "Search all sources"
+msgstr "Пошук у всіх джерелах"
+
+msgid "Sources"
+msgstr "Джерела"
+
+msgid "Tap to switch a source on"
+msgstr "Натисніть, щоб ввімкнути джерело"
+
+msgid "Nothing here for this language."
+msgstr "Тут немає нічого для цього мови."
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "All languages"
+msgstr "Всі мови"
+
+msgid "Loading the list of sources…"
+msgstr "Завантаження списку джерел…"
+
+msgid "Extension repository"
+msgstr "Сховище розширень"
+
+msgid "Address of the repository"
+msgstr "Адреса сховища"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Switch this source off"
+msgstr "Вимкніть це джерело"
+
+msgid "Sources of %s…"
+msgstr "Джерела %s…"
+
+msgid "%d source"
+msgid_plural "%d sources"
+msgstr[0] "%d джерело"
+msgstr[1] "%d джерела"
+msgstr[2] "%d джерел"
+
+msgid "Remove this repository"
+msgstr "Вилучити це сховище"
+
+msgid "Add an extension repository…"
+msgstr "Додати сховище розширень…"
+
+msgid "The address you use in Mihon or one of its forks"
+msgstr "Адреса, яку ви використовуєте в Mihon або одному з його форк"
+
+msgid "How sources work"
+msgstr "Як працюють джерела"
+
+msgid "<p>MangaDex is built in. More sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use; type one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those (Madara and MangaThemesia, and a careful guess for the rest). Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site, and only MangaDex is preset. Support the authors: buy what you love.</p>"
+msgstr ""
+
+msgid "Hold one to switch it off"
+msgstr "Натисніть один раз, щоб вимкнути"
+
+msgid "Stopped: %s"
+msgstr "Зупинено: %s"
+
+msgid "making the comic"
+msgstr "роблячи комікс"
+
+msgid "page %d of %d"
+msgstr "сторінка %d з %d"
+
+msgid "waiting"
+msgstr "чекання"
+
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+msgid "Do this one next"
+msgstr "Наступний раз зроби це"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Downloads"
+msgstr "Завантаження"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d файл"
+msgstr[1] "%d файли"
+msgstr[2] "%d файлів"
+
+msgid "Nothing is being downloaded."
+msgstr "Нічого не завантажується."
+
+msgid "Go on"
+msgstr "Давай"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Try all failed ones again"
+msgstr "Спробуйте всі невдалі ще раз"
+
+msgid "Empty the queue"
+msgstr "Спорожнити чергу"
+
+msgid "Empty the queue?"
+msgstr "Спорожнити чергу?"
+
+msgid "Empty"
+msgstr "Порожній"
+
+msgid "Best on this reader"
+msgstr "Найкраще на цьому читачі"
+
+msgid "Fixed layout, for other readers and apps too"
+msgstr "Виправлений макет, для інших читачів і додатків також"
+
+msgid "Nothing"
+msgstr "Нічого"
+
+msgid "Margins"
+msgstr "Поля"
+
+msgid "Margins and page numbers"
+msgstr "Поля і номери сторінок"
+
+msgid "Split"
+msgstr "Спліт"
+
+msgid "Two pages, the right one first for manga"
+msgstr "Дві сторінки, права спочатку для манги"
+
+msgid "Turn"
+msgstr "Повернись"
+
+msgid "One page, the reader held sideways"
+msgstr "Одну сторінку читач тримав вбок"
+
+msgid "Turn, then split"
+msgstr "Повернутися, потім розділитися"
+
+msgid "The whole picture first, then its halves"
+msgstr "Спочатку ціла картина, потім її половини"
+
+msgid "Leave as they are"
+msgstr "Залиште їх такими"
+
+msgid "Enlarge to the screen"
+msgstr "Збільшити до розміру екрана"
+
+msgid "Keeps the proportions"
+msgstr "Зберігає пропорції"
+
+msgid "Fill the screen"
+msgstr "Заповнити екран"
+
+msgid "Stretches a little, at most 6 %"
+msgstr "Розтягується трохи, максимум 6%"
+
+msgid "Never enlarge"
+msgstr "Ніколи не збільшуйте"
+
+msgid "Small pages stay small; large ones are always shrunk"
+msgstr "Маленькі сторінки залишаються малими, великі завжди зменшуються"
+
+msgid "Leave"
+msgstr "Йди"
+
+msgid "Close wide gaps between rows"
+msgstr "Заповнити широкі проміжки між рядами"
+
+msgid "Close them both ways"
+msgstr "Закрити їх в обидва боки"
+
+msgid "As the source says"
+msgstr "Як говорить джерело"
+
+msgid "Right to left for Japanese manga, and when it is not known"
+msgstr "Справа наліво для японської манги, а коли це невідомо"
+
+msgid "Right to left"
+msgstr "Зліва направо"
+
+msgid "Left to right"
+msgstr "Зліва направо"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "In the page's colour"
+msgstr "У кольорі сторінки"
+
+msgid "White"
+msgstr "Білий"
+
+msgid "Black"
+msgstr "Чорний"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Crop"
+msgstr "Обрізка"
+
+msgid "How boldly to crop"
+msgstr "Як сміливо обрізати"
+
+msgid "Only clean paper"
+msgstr "Тільки чистий папір"
+
+msgid "Normal"
+msgstr "Звичайний"
+
+msgid "Also over dirty scans"
+msgstr "Також над брудними сканами"
+
+msgid "Double pages"
+msgstr "Дві сторінки"
+
+msgid "Reading direction"
+msgstr "Порядок читання"
+
+msgid "Size"
+msgstr "Розмір"
+
+msgid "Gaps between panels"
+msgstr "Проміжки між панелями"
+
+msgid "Cut long strips into screens"
+msgstr "Зрізати довгі смужки на екрани"
+
+msgid "For webtoons; cut where the picture is calm"
+msgstr "Для веб-мультфільмів; вирізати там, де зображення спокійне"
+
+msgid "Gamma"
+msgstr "Гамма"
+
+msgid "1.0 leaves the gray tones alone; more is darker"
+msgstr "1"
+
+msgid "Deepen black and white"
+msgstr "Поглиблення чорного і білого"
+
+msgid "Pale scans get real blacks"
+msgstr "Бліді сканування отримують справжні чорні"
+
+msgid "Smooth screentones"
+msgstr "Плавні тональні відтінки"
+
+msgid "Against wavy patterns in dotted areas; a little softer"
+msgstr "Проти хвилястого візерунка в точкових областях; трохи м'якше"
+
+msgid "Sharpen"
+msgstr "Загострення"
+
+msgid "Borders"
+msgstr "Межі"
+
+msgid "To fill the screen around the page"
+msgstr "Щоб заповнити екран навколо сторінки"
+
+msgid "PNG with 16 grays"
+msgstr "PNG з 16 відтінками сірого"
+
+msgid "Exactly what the screen shows; larger files than JPEG"
+msgstr "Точно те, що показує екран; файли більші за JPEG"
+
+msgid "JPEG quality"
+msgstr "Якість JPEG"
+
+msgid "normal"
+msgstr "нормально"
+
+msgid "Screen"
+msgstr "Екран"
+
+msgid "For comics you want to take to another reader"
+msgstr "Для коміксів, які ви хочете взяти до іншого читача"
+
+msgid "Back to the usual settings"
+msgstr "Повернення до звичайних параметрів"
+
+msgid "How comics are made"
+msgstr "Як створюються комікси"
+
+msgid "Each chapter"
+msgstr "Кожна глава"
+
+msgid "A whole volume"
+msgstr "Цей том цілий"
+
+msgid "Where the source names volumes; other chapters on their own"
+msgstr "Де джерело називає томи; інші глави самостійно"
+
+msgid "Never"
+msgstr "Ніколи"
+
+msgid "Every 6 hours"
+msgstr "Кожні 6 годин"
+
+msgid "Every 12 hours"
+msgstr "Кожні 12 годин"
+
+msgid "Once a day"
+msgstr "Раз на день"
+
+msgid "Once a week"
+msgstr "Раз на тиждень"
+
+msgid "Cropping, double pages, size, gray tones, file format"
+msgstr "Обрізка, подвійні сторінки, розмір, відтінки сірого, формат файлу"
+
+msgid "Sites and extension repositories"
+msgstr "Сайти та сховища розширень"
+
+msgid "A file is"
+msgstr "Файл є"
+
+msgid "Go on in the background"
+msgstr "Продовжуйте працювати у фоновому режимі"
+
+msgid "Downloads keep running while you read or use other apps"
+msgstr "Завантаження продовжують виконуватися, поки ви читаєте або користуєтеся іншими програмами"
+
+msgid "Keep the reader awake while downloading"
+msgstr "Не вимикайте пристрій під час завантаження"
+
+msgid "Notifications"
+msgstr "Сповіщення"
+
+msgid "When downloads are done and when there are new chapters"
+msgstr "Коли завантаження завершено і коли є нові глави"
+
+msgid "Look for new chapters"
+msgstr "Пошук нових розділів"
+
+msgid "Delete chapters you have finished"
+msgstr "Вилучати розділи"
+
+msgid "Only files this app made"
+msgstr "Тільки файли"
+
+msgid "Smaller pictures from MangaDex"
+msgstr "Менші зображення з MangaDex"
+
+msgid "Faster, and good enough for this screen"
+msgstr "Швидше і достатньо добре для цього екрану"
+
+msgid "Show adult sources and manga"
+msgstr "Показувати джерела для дорослих і мангу"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Manga Downloads"
+msgstr "Manga Downloads"
+
+msgid "Follow a series first."
+msgstr "Спочатку слідкуйте за серіалом."
+
+msgid "Looking for new chapters…"
+msgstr "У пошуках нових розділів…"
+
+msgid "%d new chapter"
+msgid_plural "%d new chapters"
+msgstr[0] "%d новий розділ"
+msgstr[1] "%d нові глави"
+msgstr[2] "%d нових розділів"
+
+msgid "No new chapters"
+msgstr "Без нових розділів"
+
+msgid "Its source is switched off."
+msgstr "Його джерело виключено."
+
+msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
+msgstr "Знайти мангу за допомогою пункту Перегляд або пошуку, а потім завантажити глави або слідкувати за нею. Серії, за якими ви стежите, з'являться тут разом з кількістю нових розділів."
+
+msgid "Browse"
+msgstr "Перегляньте"
+
+msgid "Downloads (%d)"
+msgstr "Завантаження (%d)"
+
+msgid "Looked for new chapters %s"
+msgstr "Пошук нових розділів %s"
+
+msgid "this site checks for a real browser and does not let the reader in"
+msgstr "цей сайт перевіряє наявність реального браузера і не пропускає читача"
+
+msgid "the site answered %d"
+msgstr "сайт відповів %d"
+
+msgid "Many languages, translated by volunteer groups"
+msgstr "Багато мов, перекладені групами волонтерів"
+
+msgid "Chapter %s"
+msgstr "Розділ %s"
+
+msgid "One-shot"
+msgstr "Один вистріл"
+
+msgid "this chapter is encrypted by the site"
+msgstr "цей розділ закодований сайтом"
+
+msgid "no pages found"
+msgstr "сторінки не знайдені"
+
+msgid "not an extension repository"
+msgstr "не є репозиторієм розширень"
+
+msgid "no sources in it"
+msgstr "джерел в ньому немає"
+
+msgid "the server answered %d"
+msgstr "сервер відповів %d"
+
+msgid "Manga downloaded"
+msgstr "Манґа завантажена"
+
+msgid "%d file is in the library"
+msgid_plural "%d files are in the library"
+msgstr[0] "У бібліотеці є %d файл"
+msgstr[1] "У бібліотеці є %d файли"
+msgstr[2] "У бібліотеці є %d файлів"
+
+msgid "page %d: %s"
+msgstr "сторінка %d: %s"
+
+msgid "its source is gone"
+msgstr "Його джерела немає"

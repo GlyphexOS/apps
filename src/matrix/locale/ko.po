@@ -1,0 +1,720 @@
+# matrix: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
+msgstr "“%s”의 매트릭스 서버에 연결할 수 없습니다. 주소와 Wi-Fi를 확인하세요."
+
+msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
+msgstr "이 서버는 싱글 사인온만 허용합니다. 다른 기기에서 로그인하고, 거기서 로그인 토큰을 만들어(또는 \"토큰으로 로그인\"을 사용) 여기에 입력하십시오."
+
+msgid "GlyphexOS on Kobo Clara HD"
+msgstr "Kobo Clara HD에 GlyphexOS"
+
+msgid "Sign-in failed: %s"
+msgstr "로그인 실패: %s"
+
+msgid "Cannot reach that server."
+msgstr "서버에 연결할 수 없습니다."
+
+msgid "The server signed this device out."
+msgstr "서버가 이 장치에 사인 아웃했습니다."
+
+msgid "Invitation"
+msgstr "초대장입니다"
+
+msgid "Empty room"
+msgstr "방이 비어있다"
+
+msgid " and %s others"
+msgstr " 그리고 %s 다른 사람"
+
+msgid "Message deleted"
+msgstr "메시지가 삭제되었습니다"
+
+msgid "Waiting for the key to this message…"
+msgstr "이 메시지의 키를 기다리는 중…"
+
+msgid "%s is now %s"
+msgstr "%s은 이제 %s입니다"
+
+msgid "%s changed their picture"
+msgstr "%s 님이 사진을 변경했습니다"
+
+msgid " joined"
+msgstr " 합류"
+
+msgid " left"
+msgstr " 왼쪽"
+
+msgid " was invited"
+msgstr " 초대되었습니다"
+
+msgid " was banned"
+msgstr " 금지되었습니다"
+
+msgid " asked to join"
+msgstr " 참여를 요청했다"
+
+msgid "%s named the room “%s”"
+msgstr "%s 님이 방 이름을 “%s”로 지정했습니다"
+
+msgid "%s changed the topic"
+msgstr "%s 님이 주제를 바꿨습니다"
+
+msgid "Messages here are end-to-end encrypted"
+msgstr "여기에 메시지는 엔드 투 엔드 암호화됩니다"
+
+msgid "%s created the room"
+msgstr "%s 님이 방을 만들었습니다"
+
+msgid "%s changed the room picture"
+msgstr "%s 님이 방 사진을 변경했습니다"
+
+msgid "Sent before this device got the key: asking your other devices and the key backup…"
+msgstr "이 장치가 키를 받기 전에 보내짐: 다른 장치와 키 백업을 요청하는 중…"
+
+msgid "Unable to decrypt (%s)"
+msgstr "암호를 복호화할 수 없습니다 (%s)"
+
+msgid "You"
+msgstr "나"
+
+msgid "sent a picture"
+msgstr "사진을 보냈습니다"
+
+msgid "sent %s"
+msgstr "%s를 보냈습니다"
+
+msgid "a file"
+msgstr "파일"
+
+msgid "New message"
+msgstr "새 메시지입니다"
+
+msgid "Sent a picture"
+msgstr "사진 보냈어요"
+
+msgid "Sent a file"
+msgstr "파일을 보냈습니다"
+
+msgid "Encrypted message"
+msgstr "암호화된 메시지입니다"
+
+msgid "%s new messages · %s"
+msgstr "%s개의 새 메시지 · %s"
+
+msgid "%s invited you to %s"
+msgstr "%s 님이 %s 에 초대했습니다"
+
+msgid "no answer for 150 s"
+msgstr "150초 동안 대답이 없습니다"
+
+msgid "The file is gone."
+msgstr "파일이 사라졌어요."
+
+msgid "The file is larger than 50 MB."
+msgstr "파일 크기가 50MB 이상입니다."
+
+msgid "Cannot read the file."
+msgstr "파일을 읽을 수 없습니다."
+
+msgid "upload failed: %s"
+msgstr "업로드 실패: %s"
+
+msgid "Cannot read the picture"
+msgstr "그림을 읽을 수 없습니다"
+
+msgid "the file was changed"
+msgstr "파일이 변경되었습니다"
+
+msgid "no file"
+msgstr "파일이 없습니다"
+
+msgid "cannot write %s"
+msgstr "%s에 쓸 수 없습니다"
+
+msgid "could not decrypt: %s"
+msgstr "암호를 해독할 수 없음: %s"
+
+msgid "Matrix"
+msgstr "매트릭스"
+
+msgid "Sign in to your account"
+msgstr "계정에 로그인합니다"
+
+msgid "Homeserver"
+msgstr "홈서버"
+
+msgid "Login token"
+msgstr "로그인 토큰"
+
+msgid "From another signed-in device"
+msgstr "로그인한 다른 장치에서"
+
+msgid "User name"
+msgstr "사용자 이름"
+
+msgid "@name:matrix.org or name"
+msgstr "@name:matrix"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Sign in"
+msgstr "로그인"
+
+msgid "Sign in with a password instead"
+msgstr "대신 암호로 로그인하십시오"
+
+msgid "Sign in with a token (single sign-on servers)"
+msgstr "토큰으로 로그인(싱글 사인온 서버)"
+
+msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
+msgstr "이 장치에서 메시지는 엔드투엔드로 암호화됩니다. 로그인한 후에는 휴대폰이나 컴퓨터 또는 복구 키를 사용하여 확인하여 이전의 암호화된 메시지를 읽을 수 있습니다."
+
+msgid "Fill in every field first"
+msgstr "먼저 모든 필드를 작성하십시오"
+
+msgid "Signing in…"
+msgstr "로그인 중…"
+
+msgid "Could not sign in"
+msgstr "로그인할 수 없습니다"
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "This device is verified"
+msgstr "이 장치는 확인되었습니다"
+
+msgid "Could not sign this device: %s"
+msgstr "이 장치에 서명할 수 없습니다: %s"
+
+msgid "Restoring keys from the backup…"
+msgstr "백업에서 키를 복원하는 중…"
+
+msgid "%s room keys restored"
+msgstr "%s 방 키가 복원되었습니다"
+
+msgid "Recovery key or security passphrase"
+msgstr "복구 키 또는 보안 암호"
+
+msgid "EsTc …"
+msgstr "EsTc…"
+
+msgid "Unlock"
+msgstr "잠금 해제"
+
+msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
+msgstr "보안 백업을 설정할 때 저장한 복구 키(48자와 숫자로 이루어진 4개 그룹) 또는 보안 암호."
+
+msgid "Not unlocked"
+msgstr "잠금 해제되지 않았습니다"
+
+msgid "Unlocked, but nothing was stored there"
+msgstr "잠금이 해제되었지만, 아무것도 저장되어 있지 않았습니다"
+
+msgid "Unlocked: %s secrets"
+msgstr "잠금 해제: %s 비밀"
+
+msgid "Waiting for your account data…"
+msgstr "계정 데이터를 기다리는 중…"
+
+msgid "Verify this device"
+msgstr "이 장치를 확인하세요"
+
+msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
+msgstr "여기에서 암호화된 메시지를 읽고 다른 사람이 이 장치를 신뢰하도록 하려면 로그인한 다른 장치 또는 복구 키로 확인하십시오."
+
+msgid "Later"
+msgstr "나중에"
+
+msgid "Recovery key"
+msgstr "복구 키"
+
+msgid "Other device"
+msgstr "다른 장치"
+
+msgid "Cancelled on the Kobo"
+msgstr "코보에서 취소되었습니다"
+
+msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
+msgstr "휴대폰 또는 컴퓨터에서 Element(또는 다른 Matrix 앱)을 엽니다. 이 장치를 확인하라는 요청이 나타납니다."
+
+msgid "Waiting for your other device…"
+msgstr "다른 장치를 기다리는 중…"
+
+msgid "Your device “%s” wants to verify this one."
+msgstr "장치 “%s”가 이것을 확인하고 싶습니다."
+
+msgid "Not now"
+msgstr "나중에"
+
+msgid "Declined"
+msgstr "거절"
+
+msgid "Verify"
+msgstr "확인해 보세요"
+
+msgid "Connecting to your other device…"
+msgstr "다른 장치에 연결 중…"
+
+msgid "Check that your other device shows the same emoji, in the same order:"
+msgstr "다른 기기에서도 동일한 이모티콘이 같은 순서로 나타나는지 확인하세요:"
+
+msgid "Numbers: %s"
+msgstr "숫자: %s"
+
+msgid "They don't match"
+msgstr "일치하지 않아요"
+
+msgid "They match"
+msgstr "맞아요"
+
+msgid "Waiting for your other device to confirm…"
+msgstr "다른 장치의 확인을 기다리는 중…"
+
+msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
+msgstr "확인되었습니다. 이제 이 장치는 암호화된 메시지를 읽을 수 있으며 다른 장치에서 신뢰할 수 있습니다."
+
+msgid "Verification stopped%s"
+msgstr "%s 검증이 중단되었습니다"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Try again"
+msgstr "다시 시도"
+
+msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
+msgstr "로그인한 다른 장치(휴대폰 또는 컴퓨터)를 사용하여 이 장치를 확인하십시오. 몇 가지 이모티콘을 비교할 것입니다."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Start"
+msgstr "시작"
+
+msgid "Verification request"
+msgstr "검증 요청"
+
+msgid "Another of your devices wants to verify this Kobo."
+msgstr "다른 장치에서 이 Kobo를 인증하고 싶습니다."
+
+msgid "Offline: %s"
+msgstr "오프라인: %s"
+
+msgid "Connecting…"
+msgstr "연결 중…"
+
+msgid "This device is not verified yet"
+msgstr "이 장치는 아직 확인되지 않았습니다"
+
+msgid "Too many apps are running in the background: Matrix closes"
+msgstr "너무 많은 앱이 백그라운드에서 실행되고 있습니다"
+
+msgid "Chats"
+msgstr "채팅"
+
+msgid "New chat with…"
+msgstr "와 함께하는 새로운 채팅…"
+
+msgid "Start a chat with"
+msgstr "와 대화를 시작하세요"
+
+msgid "A Matrix ID looks like @name:server"
+msgstr "매트릭스 ID는 @name:server와 같습니다"
+
+msgid "Creating the chat…"
+msgstr "채팅 만들기…"
+
+msgid "Join a room…"
+msgstr "방에 참여하기…"
+
+msgid "#room:server"
+msgstr "#room:server"
+
+msgid "Room address"
+msgstr "방 주소"
+
+msgid "#room:matrix.org"
+msgstr "#room:matrix"
+
+msgid "Join"
+msgstr "가입해요"
+
+msgid "Joining…"
+msgstr "참여 중…"
+
+msgid "From %s"
+msgstr "%s 로부터"
+
+msgid "muted"
+msgstr "음소거"
+
+msgid "%s invited you."
+msgstr "%s 님이 당신을 초대했습니다."
+
+msgid "Decline"
+msgstr "거절합니다"
+
+msgid "No chats yet. Tap + to start one."
+msgstr "아직 채팅이 없습니다. +를 눌러서 시작하세요."
+
+msgid "Loading your chats…"
+msgstr "채팅을 로드 중…"
+
+msgid "That chat is not available"
+msgstr "해당 채팅을 사용할 수 없습니다"
+
+msgid "Encrypted · "
+msgstr "암호화 · "
+
+msgid "%s members"
+msgstr "%s 회원"
+
+msgid "Swipe right or tap here for older messages"
+msgstr "오래된 메시지를 보려면 오른쪽으로 쓸어넘기거나 여기를 탭하십시오"
+
+msgid "Beginning of the conversation"
+msgstr "대화의 시작"
+
+msgid "a message"
+msgstr "메시지"
+
+msgid "Sending…"
+msgstr "보내는 중…"
+
+msgid "Loading the picture…"
+msgstr "그림 로드 중…"
+
+msgid "file"
+msgstr "file"
+
+msgid "%stap to download"
+msgstr "다운로드할 %stap입니다"
+
+msgid "Not sent: %s (hold to retry)"
+msgstr "보내지 않음: %s (다시 시도하려면 누르기)"
+
+msgid "(edited)"
+msgstr "(편집)"
+
+msgid "Loading older messages…"
+msgstr "이전 메시지 로드 중…"
+
+msgid "Opening the picture…"
+msgstr "그림 열기…"
+
+msgid "Could not open: %s"
+msgstr "열 수 없음: %s"
+
+msgid "Picture from %s"
+msgstr "%s에서 가져온 그림입니다"
+
+msgid "Downloading %s…"
+msgstr "%s 다운로드 중…"
+
+msgid "the file"
+msgstr "파일"
+
+msgid "Download failed: %s"
+msgstr "다운로드 실패: %s"
+
+msgid "Download complete"
+msgstr "다운로드 완료"
+
+msgid "%s is in Downloads"
+msgstr "%s가 다운로드 목록에 있습니다"
+
+msgid "Edit message"
+msgstr "메시지를 편집합니다"
+
+msgid "Reply to %s"
+msgstr "%s 에게 답장합니다"
+
+msgid "Message"
+msgstr "메시지"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Send"
+msgstr "보내"
+
+msgid "Send again"
+msgstr "다시 보내"
+
+msgid "Reply"
+msgstr "응답해"
+
+msgid "React…"
+msgstr "반응…"
+
+msgid "React"
+msgstr "반응하라"
+
+msgid "👍  Thumbs up"
+msgstr "👍  엄지손가락을 들어"
+
+msgid "❤  Heart"
+msgstr "❤  하트"
+
+msgid "😂  Laugh"
+msgstr "😂  웃어"
+
+msgid "😮  Surprised"
+msgstr "😮  놀랐습니다"
+
+msgid "🎉  Party"
+msgstr "🎉 파티"
+
+msgid "😢  Sad"
+msgstr "슬프다"
+
+msgid "👎  Thumbs down"
+msgstr "👎  엄지손가락을 내려다보며"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Delete this message?"
+msgstr "이 메시지를 삭제하시겠습니까?"
+
+msgid "It is removed for everyone in the chat."
+msgstr "채팅에 있는 모든 사람에게서 제거됩니다."
+
+msgid "Details"
+msgstr "자세히"
+
+msgid "From: %s"
+msgstr "출처: %s"
+
+msgid "Sent: %s"
+msgstr "보낸 날짜: %s"
+
+msgid "Encrypted: not decrypted yet"
+msgstr "암호화: 아직 해독되지 않았습니다"
+
+msgid "Encrypted (end-to-end)"
+msgstr "암호화(엔드투엔드)"
+
+msgid "Event: %s"
+msgstr "이벤트: %s"
+
+msgid "Write an encrypted message…"
+msgstr "암호화된 메시지 작성…"
+
+msgid "Write a message…"
+msgstr "메시지를 작성하세요…"
+
+msgid "Send a file"
+msgstr "파일을 보내세요"
+
+msgid "Topic"
+msgstr "토픽"
+
+msgid "End-to-end encrypted"
+msgstr "엔드투엔드 암호화"
+
+msgid "Not encrypted"
+msgstr "암호화되지 않았습니다"
+
+msgid "Only the people here can read the messages"
+msgstr "이곳 사람들만이 메시지를 읽을 수 있습니다"
+
+msgid "The server can read the messages"
+msgstr "서버는 메시지를 읽을 수 있습니다"
+
+msgid "Notifications: off"
+msgstr "알림: 꺼짐"
+
+msgid "Notifications: on"
+msgstr "알림: 켜짐"
+
+msgid "Tap to turn them %s for this chat"
+msgstr "이 채팅에 대해 %s로 전환하려면 누르십시오"
+
+msgid "Members (%s%s)"
+msgstr ""
+
+msgid "Leave this chat"
+msgstr "이 채팅을 떠나세요"
+
+msgid "Leave “%s”?"
+msgstr "“%s”를 떠나시겠습니까?"
+
+msgid "You stop receiving its messages."
+msgstr "메시지를 받는 것도 그만두고."
+
+msgid "Leave"
+msgstr "가요"
+
+msgid "Chat"
+msgstr "채팅"
+
+msgid "On"
+msgstr "켬"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "%s  ·  tap to change your name"
+msgstr "%s  ·  이름을 변경하려면 탭합니다"
+
+msgid "Display name"
+msgstr "표시 이름"
+
+msgid "Name changed"
+msgstr "이름이 바뀌었다"
+
+msgid "Profile picture"
+msgstr "프로필 사진입니다"
+
+msgid "Choose a picture with the file manager"
+msgstr "파일 관리자에서 사진을 선택합니다"
+
+msgid "Your profile picture"
+msgstr "프로필 사진"
+
+msgid "Notifications"
+msgstr "알림"
+
+msgid "New messages in the system notifications"
+msgstr "시스템 알림에 새 메시지가 있습니다"
+
+msgid "Show message text in notifications"
+msgstr "알림에서 메시지 텍스트를 표시합니다"
+
+msgid "Keep running in the background"
+msgstr "백그라운드에서 계속 실행하세요"
+
+msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
+msgstr "앱을 닫으면 연결된 상태로 유지됩니다(알림용). 꺼짐: 나가면 닫힙니다."
+
+msgid "Send read receipts"
+msgstr "읽기 인증서를 보내고"
+
+msgid "Others see when you read their messages"
+msgstr "다른 사람들은 당신이 그들의 메시지를 읽을 때 보게 됩니다"
+
+msgid "This device: %s"
+msgstr "이 장치: %s"
+
+msgid "not verified"
+msgstr "검증되지 않음"
+
+msgid "Key %s…"
+msgstr "키 %s…"
+
+msgid "Verify with another device"
+msgstr "다른 장치로 확인하십시오"
+
+msgid "Compare emoji with your phone or computer"
+msgstr "이모티콘을 휴대폰이나 컴퓨터와 비교해 보세요"
+
+msgid "Use recovery key or passphrase"
+msgstr "복구 키 또는 비밀번호를 사용하십시오"
+
+msgid "Verifies this device and restores old messages"
+msgstr "이 장치를 확인하고 오래된 메시지를 복원합니다"
+
+msgid "Restore messages from key backup"
+msgstr "키 백업에서 메시지를 복원합니다"
+
+msgid "%s room keys on this device"
+msgstr "이 장치에 %s 룸 키가 있습니다"
+
+msgid "Sessions"
+msgstr "세션"
+
+msgid "Your signed-in devices: rename, sign out"
+msgstr "로그인한 장치: 이름 변경, 로그아웃"
+
+msgid "Loading your sessions…"
+msgstr "세션 로드 중…"
+
+msgid " (this device)"
+msgstr " (이 장치)"
+
+msgid "Rename"
+msgstr "이름 바꾸기"
+
+msgid "Session name"
+msgstr "세션 이름"
+
+msgid "Renamed"
+msgstr "이름을 바꾸었습니다"
+
+msgid "Sign out this session"
+msgstr "이 세션에서 로그아웃하십시오"
+
+msgid "Your password (to confirm)"
+msgstr "암호 (확인)"
+
+msgid "Sign out"
+msgstr "로그아웃"
+
+msgid "Signed out"
+msgstr "로그아웃했습니다"
+
+msgid "Encrypted messages are unreadable here afterwards unless you verify again"
+msgstr "암호화된 메시지는 다시 확인하지 않으면 나중에 여기서 읽을 수 없습니다"
+
+msgid "Sign out of %s?"
+msgstr "%s에서 로그아웃하시겠습니까?"
+
+msgid "This device's keys are deleted."
+msgstr "이 장치의 키가 삭제되었습니다."
+
+msgid "Signing out…"
+msgstr "로그아웃 중…"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Matrix client for GlyphexOS · encryption: libolm 3.2.16"
+msgstr "GlyphexOS용 매트릭스 클라이언트 · 암호화: libolm 3.2.16"
+
+msgid "Matrix for GlyphexOS"
+msgstr "GlyphexOS용 매트릭스"
+
+msgid ""
+"Server: %s\n"
+"Device: %s\n"
+"Identity key: %s"
+msgstr ""
+"서버: %s\n"
+"장치: %s\n"
+"신원 키: %s"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Uploading your picture…"
+msgstr "사진 업로드 중…"
+
+msgid "Profile picture changed"
+msgstr "프로필 사진이 변경되었습니다"
+
+msgid "Sending %s…"
+msgstr "%s 보내는 중…"
+
+msgid "Not sent: %s"
+msgstr "보내지 않음: %s"
+
+msgid "Wi-Fi connected"
+msgstr "Wi-Fi 연결"
+
+msgid "woke up"
+msgstr "깨어났다"

@@ -1,0 +1,171 @@
+# go: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Acemi"
+
+msgid "Easy"
+msgstr "Kolay"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Hard"
+msgstr "Zor"
+
+msgid "Expert"
+msgstr "Uzman"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr ""
+
+msgid "A draw"
+msgstr "Berabere"
+
+msgid "Black wins"
+msgstr "Siyah kazanır"
+
+msgid "White wins"
+msgstr "Beyaz kazanır"
+
+msgid "You win"
+msgstr "Kazandın"
+
+msgid "The computer wins"
+msgstr "Bilgisayar kazanır"
+
+msgid "By %d points."
+msgstr "%d puanla."
+
+msgid "By %s points."
+msgstr "%s puanla."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Alanı puanlama: Yaşayan taşlar ve etraflarındaki yerler. Tahtadaki küçük kareler kimin ne aldığını gösterir; diğer renkteki kareli taşlar ölü kabul edilir."
+
+msgid "The computer passes"
+msgstr "Bilgisayar geçer"
+
+msgid "The computer gives up."
+msgstr "Bilgisayar pes eder."
+
+msgid "Go"
+msgstr "Git"
+
+msgid "New game"
+msgstr "Yeni oyun"
+
+msgid "Thinking…"
+msgstr "Düşünüyor…"
+
+msgid "The game is over"
+msgstr "Oyun bitti"
+
+msgid "Tap again to play there"
+msgstr "Orada oynamak için tekrar dokun"
+
+msgid "Black to play"
+msgstr "Siyah oynar"
+
+msgid "White to play"
+msgstr "Beyaz oynar"
+
+msgid "Your turn"
+msgstr "Sıra sende"
+
+msgid "took %d"
+msgstr "%d"
+
+msgid "komi %s"
+msgstr "%s geldi"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: Önce başka bir yerde oyna"
+
+msgid "That stone would have no liberties"
+msgstr "O taş hiçbir özgürlüğü olmayacaktı"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "%d stones for Black"
+msgstr "Siyah için %d taş"
+
+msgid "Board"
+msgstr "Tahta"
+
+msgid "A quarter of an hour"
+msgstr "Bir çeyrek saat"
+
+msgid "Play against"
+msgstr "Karşısında oyna"
+
+msgid "The computer"
+msgstr "Bilgisayar"
+
+msgid "A friend, on this reader"
+msgstr "Bu okuyucu üzerinde bir arkadaşım var"
+
+msgid "Strength"
+msgstr "Güç"
+
+msgid "You are"
+msgstr "Sen öylesin"
+
+msgid "Black (begins)"
+msgstr "Siyah (başlar)"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "Handicap"
+msgstr "Handikap"
+
+msgid "Komi"
+msgstr "Hadi"
+
+msgid "Points White gets for playing second"
+msgstr "Beyaz ikinci oynadığında puan alır"
+
+msgid "Pass"
+msgstr "Geçti"
+
+msgid "Pass?"
+msgstr "- Geçtin mi?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Her ikisi de birbirinin ardından geçerse, oyun biter ve sayılmaya başlanır."
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Hint"
+msgstr "İpucu"
+
+msgid "Nothing left to gain: pass."
+msgstr "Kazanacak bir şey kalmadı: geç."
+
+msgid "Count"
+msgstr "Kont"
+
+msgid "Even"
+msgstr "Çift"
+
+msgid "Black leads by %s"
+msgstr ""
+
+msgid "White leads by %s"
+msgstr ""
+
+msgid "Rules"
+msgstr "Kurallar"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Oyuncular sırayla bir noktaya bir taş koyarak oyuna başlarlar. Yanlarında boş bir noktası olmayan bağlantılı taşlar alınır. Bir pozisyon birden tekrarlanamaz (ko). Kazanacak bir şey kalmadığında pas verin; iki pas sonrasında, beyaz komiyi üste alarak tahttan daha fazlasını elinde tutan kazanır."
+
+msgid "OK"
+msgstr "Tamam"

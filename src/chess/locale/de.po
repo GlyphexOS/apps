@@ -99,7 +99,7 @@ msgid "Search depth"
 msgstr "Suchtiefe"
 
 msgid "moves ahead it may look"
-msgstr "Die Welt bewegt sich vorwärts, so mag es aussehen"
+msgstr "Die Welt bewegt sich vorwärts"
 
 msgid "%s plies"
 msgstr "%s legt"
@@ -132,10 +132,10 @@ msgid "below 0 it is happy to draw, above 0 it plays on"
 msgstr "Unter 0 zieht er gerne, über 0 spielt er weiter"
 
 msgid "avoids (%s)"
-msgstr "avoids (%s"
+msgstr "avoids (%s)"
 
 msgid "accepts (%s)"
-msgstr "akzeptiert (%s"
+msgstr "akzeptiert (%s)"
 
 msgid "Piece activity"
 msgstr "Stückaktivität"
@@ -216,7 +216,7 @@ msgid "Thinking of a hint…"
 msgstr "Ich denke an einen Hinweis…"
 
 msgid "Hint: %s"
-msgstr "Hinweis: Tipp: Tipp: %s"
+msgstr "Hinweis: %s"
 
 msgid "Chess"
 msgstr "Schach"

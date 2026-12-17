@@ -1,0 +1,431 @@
+# clock: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sun"
+msgstr "일"
+
+msgid "Mon"
+msgstr "월"
+
+msgid "Tue"
+msgstr "화"
+
+msgid "Wed"
+msgstr "수"
+
+msgid "Thu"
+msgstr "목"
+
+msgid "Fri"
+msgstr "금"
+
+msgid "Sat"
+msgstr "토"
+
+msgid "Sunday"
+msgstr "일요일"
+
+msgid "Monday"
+msgstr "월요일"
+
+msgid "Tuesday"
+msgstr "화요일"
+
+msgid "Wednesday"
+msgstr "수요일"
+
+msgid "Thursday"
+msgstr "목요일"
+
+msgid "Friday"
+msgstr "금요일"
+
+msgid "Saturday"
+msgstr "토요일"
+
+msgid "January"
+msgstr "1월"
+
+msgid "February"
+msgstr "2월"
+
+msgid "March"
+msgstr "3월"
+
+msgid "April"
+msgstr "4월"
+
+msgid "May"
+msgstr "5월"
+
+msgid "June"
+msgstr "6월"
+
+msgid "July"
+msgstr "7월"
+
+msgid "August"
+msgstr "8월"
+
+msgid "September"
+msgstr "9월"
+
+msgid "October"
+msgstr "10월"
+
+msgid "November"
+msgstr "11월"
+
+msgid "December"
+msgstr "12월"
+
+msgid "Liberation Sans"
+msgstr "Liberation Sans"
+
+msgid "Noto Sans"
+msgstr "노토 산스"
+
+msgid "less than a minute"
+msgstr ""
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s일"
+
+msgid "%s min"
+msgstr "%s분"
+
+msgid "Once"
+msgstr "한 번"
+
+msgid "Every day"
+msgstr "매일"
+
+msgid "Weekdays"
+msgstr "평일"
+
+msgid "Weekends"
+msgstr "주말"
+
+msgid "Clock"
+msgstr "시계"
+
+msgid "Alarms"
+msgstr "알람"
+
+msgid "Timer"
+msgstr "타이머"
+
+msgid "Stopwatch"
+msgstr "스톱워치"
+
+msgid "Reading"
+msgstr "읽기"
+
+msgid "The clock is not set yet"
+msgstr "시계가 아직 설정되지 않았습니다"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "다음에 Wi-Fi가 연결될 때 설정됩니다."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "알람 설정 없음"
+
+msgid "WORLD CLOCKS"
+msgstr "세계 시계"
+
+msgid "+ Add city"
+msgstr "+ 도시 추가"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "친구, 가족, 여행지 등 도시를 추가하여 그들의 시간을 보세요."
+
+msgid "Tomorrow"
+msgstr "내일이야"
+
+msgid "Yesterday"
+msgstr "어제요"
+
+msgid "Today"
+msgstr "오늘"
+
+msgid "same time"
+msgstr "동시에"
+
+msgid "Add a city"
+msgstr "도시를 추가합니다"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr ""
+
+msgid "World clock"
+msgstr "세계시계"
+
+msgid "Move up"
+msgstr "올라가"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "No alarm is on"
+msgstr "알람이 켜져 있지 않습니다"
+
+msgid "Next alarm in %s"
+msgstr "%s에서 다음 알람입니다"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "독자는 알람을 위해 잠에서도 일어난다. 전방 표시등이 깜박입니다."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "아직 알람이 없습니다. \"새 알람\"을 눌러 코보로 깨우면 알람이 켜지고 해제하거나 일시 중지할 때까지 알람이 표시됩니다."
+
+msgid "+ New alarm"
+msgstr "+ 새 알람"
+
+msgid "Alarm in %s"
+msgstr "%s에서 알람"
+
+msgid "Alarm"
+msgstr "알람"
+
+msgid "Could not set the alarm: %s"
+msgstr "알람을 설정할 수 없습니다: %s"
+
+msgid "Edit alarm"
+msgstr "알람 편집"
+
+msgid "New alarm"
+msgstr "새 알람이야"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "−10 min"
+msgstr "-10분"
+
+msgid "+10 min"
+msgstr "+10분"
+
+msgid "REPEAT"
+msgstr "반복한다"
+
+msgid "Label"
+msgstr "라벨"
+
+msgid "Snooze"
+msgstr "잠깐"
+
+msgid "Flash the front light"
+msgstr "전방등이 깜박입니다"
+
+msgid "Delete this alarm"
+msgstr "이 알람을 삭제합니다"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Delete this alarm?"
+msgstr "이 알람을 삭제하시겠습니까?"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "%s is done"
+msgstr "%s가 완료되었습니다"
+
+msgid "%s timer"
+msgstr "%s 타이머"
+
+msgid "Paused"
+msgstr "일시 정지됨"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "다시 시작해"
+
+msgid "Pause"
+msgstr "일시 정지"
+
+msgid "+1 min"
+msgstr "+1분"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "−1 min"
+msgstr "-1분"
+
+msgid "QUICK"
+msgstr "빨리요"
+
+msgid "Name: %s"
+msgstr "이름: %s"
+
+msgid "none (tap to name it)"
+msgstr "없음(탭하여 이름 지정)"
+
+msgid "Start"
+msgstr "시작"
+
+msgid "Name this timer"
+msgstr "이 타이머에 이름을 지어주세요"
+
+msgid "Tea, laundry, nap…"
+msgstr "차, 세탁, 잠자리…"
+
+msgid "Lap %s  %s"
+msgstr "랩 %s  %s"
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "Continue"
+msgstr "계속"
+
+msgid "Lap"
+msgstr "노트"
+
+msgid "Reset"
+msgstr "초기화"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "여기에 라운드가 나타납니다. 스톱워치는 앱을 닫거나 리더가 잠자기 상태에 있을 때도 계속 작동합니다."
+
+msgid "LAP"
+msgstr "랩탑"
+
+msgid "LAP TIME"
+msgstr "랩타임"
+
+msgid "TOTAL"
+msgstr "총합"
+
+msgid " fastest"
+msgstr " 가장 빠른"
+
+msgid " slowest"
+msgstr " 가장 느리다"
+
+msgid "Lap %s"
+msgstr "%s를 반복합니다"
+
+msgid "Lectern did not accept this setting"
+msgstr "레크터는 이 설정을 받아들이지 않았습니다"
+
+msgid "time was up"
+msgstr "시간이 다 됐다"
+
+msgid "the reader slept"
+msgstr "독자는 자고 있었다"
+
+msgid "book closed"
+msgstr "책이 닫혔습니다"
+
+msgid "Sleepy cat"
+msgstr "잠자는 고양이"
+
+msgid "Moon and stars"
+msgstr "달과 별들"
+
+msgid "Cup of tea"
+msgstr "차 한잔 드리겠습니다"
+
+msgid "Bookworm"
+msgstr "북워머"
+
+msgid "Sunny day"
+msgstr "맑은 날입니다"
+
+msgid "Plain clock"
+msgstr "간단한 시계요"
+
+msgid "Lectern's reading timer"
+msgstr "강연대의 독서 타이머"
+
+msgid "timer this week"
+msgstr "이번주 타이머"
+
+msgid "timers this week"
+msgstr "이번주 타이머"
+
+msgid "read with a timer"
+msgstr "타이머로 읽기"
+
+msgid "average sitting"
+msgstr "평균 앉아"
+
+msgid "read until the end"
+msgstr "끝까지 읽어보세요"
+
+msgid "TIMER SETTINGS"
+msgstr "타이머 설정"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "Lectern(GlyphexOS 0.9 이상)이 설치되면 Lectern의 타이머 설정이 여기에 나타납니다."
+
+msgid "Usual length"
+msgstr "일반적인 길이"
+
+msgid "Picture when the time is up"
+msgstr "시간이 다 되었을 때 그림을 그리세요"
+
+msgid "Message"
+msgstr "메시지"
+
+msgid "Time for a break!"
+msgstr "휴식 시간이야!"
+
+msgid "Finish the page first"
+msgstr "먼저 페이지를 마치세요"
+
+msgid "On"
+msgstr "켬"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "HISTORY"
+msgstr "역사"
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "레크터에서 타이머를 사용할 때(읽기 메뉴 하단의 타이머), 모든 좌석이 여기에 나열됩니다."
+
+msgid "A book"
+msgstr "책이요"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d분 계획 · 읽기 %d분%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "%s페이지"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr "‹ %d / %d  ›   (스와이프)"
+
+msgid "Clear the timer history?"
+msgstr "타이머 기록을 지우시겠습니까?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "홈 화면의 독서 통계는 변경되지 않습니다."
+
+msgid "%s minutes"
+msgstr "%s 분"
+
+msgid "Picture"
+msgstr "사진"
+
+msgid "Message when the time is up"
+msgstr "시간이 다 되었을 때 메시지를 보내줍니다"

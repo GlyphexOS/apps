@@ -1,0 +1,148 @@
+# gomoku: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Easy"
+msgstr "쉬움"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Hard"
+msgstr "어려움"
+
+msgid "Custom"
+msgstr "사용자 지정"
+
+msgid "Two players"
+msgstr "플레이어 두 명"
+
+msgid "You (%s) vs computer · %s"
+msgstr "당신 (%s) 대 컴퓨터 · %s"
+
+msgid "Thinking…"
+msgstr "생각 중…"
+
+msgid "%s to play"
+msgstr "%s를 재생합니다"
+
+msgid "Black"
+msgstr "검은색"
+
+msgid "White"
+msgstr "흰색"
+
+msgid "Your move"
+msgstr "당신 차례야"
+
+msgid "Five or more in a row wins"
+msgstr ""
+
+msgid "Exactly five in a row wins"
+msgstr ""
+
+msgid "%s wins"
+msgstr "%s가 이겼습니다"
+
+msgid "You win!"
+msgstr "네가 이겼어!"
+
+msgid "The computer wins"
+msgstr "컴퓨터가 이긴다"
+
+msgid "Look"
+msgstr "보세요"
+
+msgid "New game"
+msgstr "새 게임"
+
+msgid "Draw: the board is full"
+msgstr "드로우: 보드가 가득 차 있습니다"
+
+msgid "Look ahead (at most)"
+msgstr "앞을 보라"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s수"
+
+msgid "Thinking time"
+msgstr "생각할 시간이야"
+
+msgid "%s s at most"
+msgstr "최대 %s s"
+
+msgid "Moves considered"
+msgstr "움직임을 고려해 보세요"
+
+msgid "Randomness"
+msgstr "무작위성"
+
+msgid "Attack or defence"
+msgstr "공격이나 방어"
+
+msgid "Custom computer"
+msgstr "맞춤형 컴퓨터"
+
+msgid "Gomoku"
+msgstr "고모쿠"
+
+msgid "five or more"
+msgstr "다섯 이상"
+
+msgid "exactly five"
+msgstr "정확히 다섯"
+
+msgid "Level"
+msgstr "단계"
+
+msgid "Thinks a few seconds"
+msgstr "몇 초만 생각해보세요"
+
+msgid "Opponent"
+msgstr "상대"
+
+msgid "The computer"
+msgstr "컴퓨터"
+
+msgid "A friend on this reader"
+msgstr "이 리더에 있는 친구"
+
+msgid "Who starts"
+msgstr "누가 시작하죠"
+
+msgid "You (black)"
+msgstr "당신이요"
+
+msgid "Random"
+msgstr "무작위"
+
+msgid "Rules"
+msgstr "규칙"
+
+msgid "Five or more in a row"
+msgstr ""
+
+msgid "Exactly five"
+msgstr "정확히 다섯 명이요"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "정확히 다섯 (오버라인은 이기지 않음)"
+
+msgid "Statistics"
+msgstr "통계"
+
+msgid "%s won, %s lost at %s"
+msgstr "%1$s이 %3$s에서 승리하고, %2$s가 패배했다"
+
+msgid "No games yet"
+msgstr "아직 게임이 없습니다"
+
+msgid "Undo"
+msgstr "실행 취소"
+
+msgid "Options"
+msgstr "옵션"

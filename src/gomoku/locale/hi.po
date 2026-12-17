@@ -1,0 +1,149 @@
+# gomoku: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "आसान"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Hard"
+msgstr "कठिन"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Two players"
+msgstr "दो खिलाड़ी"
+
+msgid "You (%s) vs computer · %s"
+msgstr "आप (%s) कंप्यूटर के खिलाफ · %s"
+
+msgid "Thinking…"
+msgstr "सोच रहा है…"
+
+msgid "%s to play"
+msgstr "खेलने के लिए %s"
+
+msgid "Black"
+msgstr "काला"
+
+msgid "White"
+msgstr "सफ़ेद"
+
+msgid "Your move"
+msgstr "आपकी चाल"
+
+msgid "Five or more in a row wins"
+msgstr "एक पंक्ति में पांच या अधिक जीतता है"
+
+msgid "Exactly five in a row wins"
+msgstr "एक पंक्ति में ठीक पांच जीतता है"
+
+msgid "%s wins"
+msgstr "%s जीता"
+
+msgid "You win!"
+msgstr "आप जीते!"
+
+msgid "The computer wins"
+msgstr "कंप्यूटर जीतता है"
+
+msgid "Look"
+msgstr "देखो"
+
+msgid "New game"
+msgstr "नया खेल"
+
+msgid "Draw: the board is full"
+msgstr "ड्रॉ: बोर्ड भर गया है"
+
+msgid "Look ahead (at most)"
+msgstr "आगे देखो (अधिकतम)"
+
+msgid "%s move"
+msgid_plural "%s moves"
+msgstr[0] "%s चाल"
+msgstr[1] "%s चालें"
+
+msgid "Thinking time"
+msgstr "सोचने का समय"
+
+msgid "%s s at most"
+msgstr "अधिकतम %s s"
+
+msgid "Moves considered"
+msgstr "चालों पर विचार किया गया"
+
+msgid "Randomness"
+msgstr "यादृच्छिकता"
+
+msgid "Attack or defence"
+msgstr "हमला या रक्षा"
+
+msgid "Custom computer"
+msgstr "कस्टम कंप्यूटर"
+
+msgid "Gomoku"
+msgstr "गोमोकु"
+
+msgid "five or more"
+msgstr "पांच या अधिक"
+
+msgid "exactly five"
+msgstr "ठीक पांच"
+
+msgid "Level"
+msgstr "स्तर"
+
+msgid "Thinks a few seconds"
+msgstr "कुछ सेकंड सोचता है"
+
+msgid "Opponent"
+msgstr "प्रतिद्वंद्वी"
+
+msgid "The computer"
+msgstr "कंप्यूटर"
+
+msgid "A friend on this reader"
+msgstr "इस पाठक पर एक दोस्त"
+
+msgid "Who starts"
+msgstr "कौन शुरू करता है"
+
+msgid "You (black)"
+msgstr "आप (काला)"
+
+msgid "Random"
+msgstr "यादृच्छिक"
+
+msgid "Rules"
+msgstr "नियम"
+
+msgid "Five or more in a row"
+msgstr "एक पंक्ति में पांच या अधिक"
+
+msgid "Exactly five"
+msgstr "ठीक पांच"
+
+msgid "Exactly five (overlines do not win)"
+msgstr "ठीक पांच (ओवरलाइन नहीं जीतती है)"
+
+msgid "Statistics"
+msgstr "आँकड़े"
+
+msgid "%s won, %s lost at %s"
+msgstr ""
+
+msgid "No games yet"
+msgstr "अभी तक कोई खेल नहीं"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Options"
+msgstr "विकल्प"

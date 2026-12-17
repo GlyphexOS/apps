@@ -1,0 +1,84 @@
+# hangman: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "קל"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Hard"
+msgstr "קשה"
+
+msgid "All"
+msgstr "הכול"
+
+msgid "Your friend's word"
+msgstr "מילה של חברך"
+
+msgid "%d won · %d lost · streak %d (best %d)"
+msgstr "%d ניצחונות · %d הפסדים · רצף של %d (%d הטובים ביותר)"
+
+msgid "%s wrong %s left"
+msgstr "%s שגוי %s נותר"
+
+msgid "Not in the word: %s"
+msgstr "לא במילה: %s"
+
+msgid "No wrong guesses yet"
+msgstr "עדיין אין ניחושים שגויים"
+
+msgid "You got it!"
+msgstr "יש לך את זה!"
+
+msgid "The word was:"
+msgstr "המילה הייתה:"
+
+msgid "Next word"
+msgstr "המילה הבאה"
+
+msgid "Hint"
+msgstr "רמז"
+
+msgid "Options"
+msgstr "אפשרויות"
+
+msgid "No guess left to pay for a hint"
+msgstr "לא נשאר שום ניחוש לשלם על רמז"
+
+msgid "All categories"
+msgstr "כל הקטגוריות"
+
+msgid "%s words"
+msgstr "%s מילים"
+
+msgid "Hangman"
+msgstr "תלי"
+
+msgid "Category"
+msgstr "קטגוריה"
+
+msgid "Two players"
+msgstr "שני שחקנים"
+
+msgid "Type a word for a friend to guess"
+msgstr "הקלידו מילה כדי שחברה תנחש אותה"
+
+msgid "A word for your friend"
+msgstr "מילה לחבר שלך"
+
+msgid "Letters and spaces"
+msgstr "אותיות וריק"
+
+msgid "Play"
+msgstr "נגינה"
+
+msgid "At least two letters"
+msgstr "לפחות שתי אותיות"
+
+msgid "Give up"
+msgstr "תתני"

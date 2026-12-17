@@ -1,0 +1,564 @@
+# anilist: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "AniList asks to wait a minute; try again shortly."
+msgstr "AniList просить зачекати хвилину; спробуйте ще раз незабаром."
+
+msgid "The sign-in has run out. Sign in again in Settings."
+msgstr "Термін реєстрації закінчився. Знову увійдіть в систему через Параметри."
+
+msgid "no such user"
+msgstr "такого користувача немає"
+
+msgid "Reading"
+msgstr "Читання"
+
+msgid "Plan to read"
+msgstr "План читання"
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "Paused"
+msgstr "Призупинено"
+
+msgid "Dropped"
+msgstr "Пішов"
+
+msgid "Rereading"
+msgstr "Перечитую"
+
+msgid "Not signed in"
+msgstr "Ви не ввійшли до системи"
+
+msgid "no connection"
+msgstr "немає з'єднання"
+
+msgid "Not synced: %s"
+msgstr "Не синхронізовано: %s"
+
+msgid "%d change sent"
+msgid_plural "%d changes sent"
+msgstr[0] "%d зміна відправлено"
+msgstr[1] "%d зміни відправлені"
+msgstr[2] "%d змін відправлено"
+
+msgid "chapter %d"
+msgstr "розділ %d"
+
+msgid "volume %d"
+msgstr "том %d"
+
+msgid "%s is %s"
+msgstr "%s є %s"
+
+msgid "%s was not found on AniList: choose it under Your series"
+msgstr "%s не знайдено в AniList: виберіть його у розділі Ваша серія"
+
+msgid "Action"
+msgstr ""
+
+msgid "Adventure"
+msgstr "Пригоди"
+
+msgid "Comedy"
+msgstr ""
+
+msgid "Drama"
+msgstr "Драма"
+
+msgid "Fantasy"
+msgstr "Фантазія"
+
+msgid "Horror"
+msgstr ""
+
+msgid "Mahou Shoujo"
+msgstr ""
+
+msgid "Mecha"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Mystery"
+msgstr "Таємниця"
+
+msgid "Psychological"
+msgstr ""
+
+msgid "Romance"
+msgstr ""
+
+msgid "Sci-Fi"
+msgstr ""
+
+msgid "Slice of Life"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Supernatural"
+msgstr ""
+
+msgid "Thriller"
+msgstr ""
+
+msgid "Syncing…"
+msgstr "Синхронізація…"
+
+msgid "Everything is up to date"
+msgstr "Все є в наявності"
+
+msgid "Manga"
+msgstr "Манга"
+
+msgid "Novel"
+msgstr "Роман"
+
+msgid "One-shot"
+msgstr "Один вистріл"
+
+msgid "Manhwa"
+msgstr "Манха"
+
+msgid "Manhua"
+msgstr "Манґа"
+
+msgid "vol. %s"
+msgstr "vol. %s"
+
+msgid "ch. %s"
+msgstr "х. %s"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "Not loaded: %s"
+msgstr "Не завантажено: %s"
+
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+msgid "Sign in first"
+msgstr "Спочатку ввійдіть у систему"
+
+msgid "Changing your lists needs a sign-in: Settings > Account."
+msgstr "Для зміни списків потрібно увійти в систему: Налаштування > Обліковий запис."
+
+msgid "OK"
+msgstr "Гаразд"
+
+msgid "Saving…"
+msgstr "Збереження…"
+
+msgid "Saved"
+msgstr "Збережено"
+
+msgid "Not saved: %s"
+msgstr "Не збережено: %s"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "A number, please"
+msgstr "Номер, будь ласка"
+
+msgid "Status"
+msgstr "Стан"
+
+msgid "not in your lists"
+msgstr "не в ваших списках"
+
+msgid "Chapters read"
+msgstr "Розділи читаються"
+
+msgid "Volumes read"
+msgstr "Томи читаються"
+
+msgid "Score"
+msgstr "Рахунок"
+
+msgid "No score"
+msgstr "Без забитого м'яча"
+
+msgid "Times reread"
+msgstr "Перечитайте «Таймс"
+
+msgid "Notes"
+msgstr "Нотатки"
+
+msgid "Private"
+msgstr "Приватний"
+
+msgid "Only you see it on AniList"
+msgstr "Тільки ви бачите його на AniList"
+
+msgid "Remove from my lists"
+msgstr "Вилучити з моїх списків"
+
+msgid "Remove %s?"
+msgstr "Вилучити %s?"
+
+msgid "Progress, score and notes on AniList are deleted."
+msgstr "Поступ, результати та нотатки на AniList будуть вилучені."
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Removed"
+msgstr "Вилучено"
+
+msgid "Adaptation"
+msgstr "Адаптация"
+
+msgid "Prequel"
+msgstr "Приквел"
+
+msgid "Sequel"
+msgstr "Продовження"
+
+msgid "Side story"
+msgstr "Друга частина"
+
+msgid "Spin-off"
+msgstr "Спіно-офф"
+
+msgid "Alternative"
+msgstr "Альтернатива"
+
+msgid "Main story"
+msgstr "Головна історія"
+
+msgid "Same characters"
+msgstr "Ті ж самі персонажі"
+
+msgid "Source"
+msgstr "Джерело"
+
+msgid "Related"
+msgstr "Схоже"
+
+msgid "Summary"
+msgstr "Резюме"
+
+msgid "Compilation"
+msgstr "Збірка"
+
+msgid "Contains"
+msgstr "Зміщує"
+
+msgid "Finished"
+msgstr "Прочитано"
+
+msgid "Still coming out"
+msgstr "Проте все ще виходить"
+
+msgid "Not out yet"
+msgstr "Ще не вийшов"
+
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "On hiatus"
+msgstr "- У нас перерва"
+
+msgid "Length"
+msgstr "Довжина"
+
+msgid "%d volume"
+msgid_plural "%d volumes"
+msgstr[0] "%d том"
+msgstr[1] "%d томи"
+msgstr[2] "%d томів"
+
+msgid "%d chapter"
+msgid_plural "%d chapters"
+msgstr[0] "%d глава"
+msgstr[1] "%d глави"
+msgstr[2] "%d розділів"
+
+msgid "By"
+msgstr "Б"
+
+msgid "Genres"
+msgstr "Жанри"
+
+msgid "You"
+msgstr "Ви"
+
+msgid "Change"
+msgstr "Змінити"
+
+msgid "Add to a list"
+msgstr "Додати до списку"
+
+msgid "Read ch. %d"
+msgstr "Прочитайте розд. %d"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
+msgstr "Встановіть Manga Downloads з App Store, щоб завантажити глави на пристрій."
+
+msgid "spoiler"
+msgstr "спойлер"
+
+msgid "Readers also like"
+msgstr "Читачам також подобається"
+
+msgid "Find it on AniList"
+msgstr "Знайти його на AniList"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Searching…"
+msgstr "Пошук…"
+
+msgid "read to chapter %d"
+msgstr "читання до глави %d"
+
+msgid "read to volume %d"
+msgstr "читання до тома %d"
+
+msgid "started"
+msgstr "початок"
+
+msgid "not read yet"
+msgstr "ще не прочитано"
+
+msgid "not found on AniList, tap to choose"
+msgstr "не знайдено в AniList, натисніть, щоб вибрати"
+
+msgid "not synced"
+msgstr "не синхронізовано"
+
+msgid "matched at the next sync"
+msgstr "відповідатимуть при наступній синхронізації"
+
+msgid "Show on AniList"
+msgstr "Показати на AniList"
+
+msgid "Choose another…"
+msgstr "Виберіть інший…"
+
+msgid "Choose the manga…"
+msgstr "Виберіть мангу…"
+
+msgid "Sync this series"
+msgstr "Синхронізувати цю серію"
+
+msgid "Never sync this series"
+msgstr "Ніколи не синхронізувати цю серію"
+
+msgid "Your series"
+msgstr "Ваша серія"
+
+msgid "The comics of your library and what they are on AniList"
+msgstr "Комікси з вашої бібліотеки і те, що вони є на AniList"
+
+msgid "No comic series in the library yet."
+msgstr "У бібліотеці ще немає серій коміксів."
+
+msgid "Sync"
+msgstr "Синхронізація"
+
+msgid "Signing in…"
+msgstr "Вхід…"
+
+msgid ""
+"AniList answered: %s\n"
+"\n"
+"Copy the whole token; it is about a thousand characters long."
+msgstr ""
+"AniList відповів: %s\n"
+"\n"
+"Скопіюйте весь символ; він має довжину близько тисячі символів."
+
+msgid "Signed in as %s"
+msgstr "Вхід здійснено як %s"
+
+msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
+msgstr "Реєстрація в AniList відбувається на телефоні або комп'ютері; тільки токен, який він дає вам, потрапляє на пристрій читання."
+
+msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
+msgstr "1.  Один раз: відкрийте anilist.co/settings/developer і створіть нового клієнта. Будь-яка назва; як адресу переспрямування введіть https://anilist.co/api/v2/oauth/pin. Він показує ідентифікатор, коротке число: введіть його нижче."
+
+msgid "2.  On the phone or computer open:"
+msgstr "2"
+
+msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
+msgstr ""
+
+msgid "The token is kept on this reader only and is good for a year."
+msgstr "Токен зберігається тільки на цьому пристрої і має термін дії один рік."
+
+msgid "Account"
+msgstr "Обліковий запис"
+
+msgid "Looking at the public lists of %s"
+msgstr "Перегляд публічних списків %s"
+
+msgid "Type the client ID"
+msgstr "Введіть ІД клієнта"
+
+msgid "Client ID"
+msgstr "ІД клієнта"
+
+msgid "Paste the token"
+msgstr "Вставте цей символ"
+
+msgid "Which one is the token?"
+msgstr "Який із них є жетоном?"
+
+msgid "Token from a file"
+msgstr "Токен з файлу"
+
+msgid "The file with the token"
+msgstr "Файл з токеном"
+
+msgid "Only a user name"
+msgstr "Тільки ім'я користувача"
+
+msgid "AniList user name"
+msgstr "Ім'я користувача AniList"
+
+msgid "Show"
+msgstr "Показати"
+
+msgid "Not found: %s"
+msgstr "Не знайдено: %s"
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "Sign out?"
+msgstr "Вихід?"
+
+msgid "The token and the lists are deleted from the reader; AniList keeps everything."
+msgstr "Токен і списки вилучаються з пристрою читання; AniList зберігає все."
+
+msgid "As in my AniList settings"
+msgstr "Як і в моїх параметрах AniList"
+
+msgid "English"
+msgstr "Англійською"
+
+msgid "Romaji"
+msgstr "Ромаджи"
+
+msgid "Native"
+msgstr "Рідний"
+
+msgid "not signed in"
+msgstr "ви не ввійшли до системи"
+
+msgid "Sync in the background"
+msgstr "Синхронізація у фоновому режимі"
+
+msgid "What you read moves your progress on AniList by itself"
+msgstr "Те, що ви читаєте, само по собі рухає ваш прогрес на AniList"
+
+msgid "How often"
+msgstr "Як часто"
+
+msgid "every %s"
+msgstr "кожні %s"
+
+msgid "Match new series by themselves"
+msgstr "Самі порівнюють нові серії"
+
+msgid "Only when the name fits; otherwise choose under Your series"
+msgstr "Тільки якщо назва відповідає; інакше виберіть в розділі Ваша серія"
+
+msgid "Add new entries as private"
+msgstr "Додати нові записи як приватні"
+
+msgid "Titles"
+msgstr "Заголовки"
+
+msgid "Show adult manga"
+msgstr "Показ манги для дорослих"
+
+msgid "What was synced"
+msgstr "Що було синхронізовано"
+
+msgid "Nothing yet."
+msgstr "Поки що нічого."
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Trending now"
+msgstr "Тренд зараз"
+
+msgid "Most popular"
+msgstr "Найпопулярніші"
+
+msgid "Top rated"
+msgstr "Найкращі оцінки"
+
+msgid "New this year"
+msgstr "Новинка цього року"
+
+msgid "Finished series"
+msgstr "Завершена серія"
+
+msgid "Manhwa (Korea)"
+msgstr "Манхва (Корея)"
+
+msgid "Manhua (China)"
+msgstr "Манхуа (Китай)"
+
+msgid "Light novels"
+msgstr "Лайт-новели"
+
+msgid "By genre…"
+msgstr "За жанром…"
+
+msgid "Discover"
+msgstr "Огляд"
+
+msgid "Search manga"
+msgstr "Пошук манги"
+
+msgid "%d manga"
+msgid_plural "%d manga"
+msgstr[0] "%d манґа"
+msgstr[1] "%d манги"
+msgstr[2] "%d манґа"
+
+msgid "Mean score %s"
+msgstr "Середній бал %s"
+
+msgid "Years"
+msgstr "Років"
+
+msgid "%s on AniList"
+msgstr "%s на AniList"
+
+msgid "Loaded"
+msgstr "Завантажено"
+
+msgid "This list is empty."
+msgstr "Цей список порожній."
+
+msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
+msgstr "Увійдіть або покажіть публічні списки імені користувача: Налаштування > Обліковий запис. Відкривайте та шукайте роботи без облікового запису."
+
+msgid "Statistics"
+msgstr "Статистика"
+
+msgid "synced %s"
+msgstr "синхронізовано %s"
+
+msgid "only looking"
+msgstr "тільки дивлюся"

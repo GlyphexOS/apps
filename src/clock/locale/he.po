@@ -1,0 +1,433 @@
+# clock: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sun"
+msgstr "יום א׳"
+
+msgid "Mon"
+msgstr "יום ב׳"
+
+msgid "Tue"
+msgstr "יום ג׳"
+
+msgid "Wed"
+msgstr "יום ד׳"
+
+msgid "Thu"
+msgstr "יום ה׳"
+
+msgid "Fri"
+msgstr "יום ו׳"
+
+msgid "Sat"
+msgstr "שבת"
+
+msgid "Sunday"
+msgstr "יום ראשון"
+
+msgid "Monday"
+msgstr "יום שני"
+
+msgid "Tuesday"
+msgstr "יום שלישי"
+
+msgid "Wednesday"
+msgstr "יום רביעי"
+
+msgid "Thursday"
+msgstr "יום חמישי"
+
+msgid "Friday"
+msgstr "יום שישי"
+
+msgid "Saturday"
+msgstr "יום שבת"
+
+msgid "January"
+msgstr "ינואר"
+
+msgid "February"
+msgstr "פברואר"
+
+msgid "March"
+msgstr "מרץ"
+
+msgid "April"
+msgstr "אפריל"
+
+msgid "May"
+msgstr "מאי"
+
+msgid "June"
+msgstr "יוני"
+
+msgid "July"
+msgstr "יולי"
+
+msgid "August"
+msgstr "אוגוסט"
+
+msgid "September"
+msgstr "ספטמבר"
+
+msgid "October"
+msgstr "אוקטובר"
+
+msgid "November"
+msgstr "נובמבר"
+
+msgid "December"
+msgstr "דצמבר"
+
+msgid "Liberation Sans"
+msgstr "סנס של שחרור"
+
+msgid "Noto Sans"
+msgstr "נוטו סנס"
+
+msgid "less than a minute"
+msgstr "פחות מדקה"
+
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "יום אחד"
+msgstr[1] "%s ימים"
+
+msgid "%s min"
+msgstr "%s דק׳"
+
+msgid "Once"
+msgstr "פעם אחת"
+
+msgid "Every day"
+msgstr "כל יום"
+
+msgid "Weekdays"
+msgstr "בימי חול"
+
+msgid "Weekends"
+msgstr "בסופי שבוע"
+
+msgid "Clock"
+msgstr "שעון"
+
+msgid "Alarms"
+msgstr "אזעקות"
+
+msgid "Timer"
+msgstr "טיימר"
+
+msgid "Stopwatch"
+msgstr "שעון תנועה"
+
+msgid "Reading"
+msgstr "קריאה"
+
+msgid "The clock is not set yet"
+msgstr "השעון עדיין לא נקבע"
+
+msgid "It is set the next time Wi-Fi connects."
+msgstr "הוא נקבע בפעם הבאה שה-Wi-Fi מתחבר."
+
+msgid "Next alarm %s%s · in %s"
+msgstr ""
+
+msgid "No alarm set"
+msgstr "אין אזעקה"
+
+msgid "WORLD CLOCKS"
+msgstr "שעוני עולם"
+
+msgid "+ Add city"
+msgstr "+ הוסף עיר"
+
+msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
+msgstr "הוסיפו ערים כדי לראות את הזמן שלהם ליד שלך: חברים, משפחה, המקומות אליהם אתם נוסעים."
+
+msgid "Tomorrow"
+msgstr "מחר"
+
+msgid "Yesterday"
+msgstr "אתמול"
+
+msgid "Today"
+msgstr "היום"
+
+msgid "same time"
+msgstr "באותו זמן"
+
+msgid "Add a city"
+msgstr "הוספת עיר"
+
+msgid "Up to five cities: hold one to remove it"
+msgstr "עד חמש ערים: החזיקו אחת כדי להסיר אותה"
+
+msgid "World clock"
+msgstr "שעון עולם"
+
+msgid "Move up"
+msgstr "קדימה"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "No alarm is on"
+msgstr "אין אזעקה"
+
+msgid "Next alarm in %s"
+msgstr "התרעה הבאה ב-%s"
+
+msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
+msgstr "הקוראים מתעוררים לצלצולי האזעקה שלו, אפילו מהשינה. האור הקדמאי מבהיב."
+
+msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
+msgstr "עדיין אין אזעקות. לוחץ על \"הזהרה החדשה\" כדי להתעורר עם קובו שלך: הוא נדלק ומציג את ההזעקה עד שתסיים או תניח אותו."
+
+msgid "+ New alarm"
+msgstr "+ אזעקה חדשה"
+
+msgid "Alarm in %s"
+msgstr "אזעקה ב %s"
+
+msgid "Alarm"
+msgstr "שעון מעורר"
+
+msgid "Could not set the alarm: %s"
+msgstr "לא ניתן להגדיר את ההזהרה: %s"
+
+msgid "Edit alarm"
+msgstr "עריכת התרעה"
+
+msgid "New alarm"
+msgstr "אזעקה חדשה"
+
+msgid "Save"
+msgstr "שמירה"
+
+msgid "−10 min"
+msgstr "-10 דקות"
+
+msgid "+10 min"
+msgstr "+10 דקות"
+
+msgid "REPEAT"
+msgstr "חוזר"
+
+msgid "Label"
+msgstr "תג"
+
+msgid "Snooze"
+msgstr "תנועה"
+
+msgid "Flash the front light"
+msgstr "האור הקדמאי מנצנץ"
+
+msgid "Delete this alarm"
+msgstr "מחק את התרעה הזו"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "Delete this alarm?"
+msgstr "מחק את התרעה הזו?"
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "%s is done"
+msgstr "%s נעשה"
+
+msgid "%s timer"
+msgstr "%s שעון"
+
+msgid "Paused"
+msgstr "בשיחה"
+
+msgid "Rings at %s%s · even if you close the app or the reader sleeps"
+msgstr ""
+
+msgid "Resume"
+msgstr "חזרי לעבוד"
+
+msgid "Pause"
+msgstr "השהיה"
+
+msgid "+1 min"
+msgstr "דקה אחת נוספת"
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "−1 min"
+msgstr "דקה אחת"
+
+msgid "QUICK"
+msgstr "מהר"
+
+msgid "Name: %s"
+msgstr "שם: %s"
+
+msgid "none (tap to name it)"
+msgstr "אף אחד (לחץ כדי לתת לו שם)"
+
+msgid "Start"
+msgstr "התחלה"
+
+msgid "Name this timer"
+msgstr "תנו לזה שם"
+
+msgid "Tea, laundry, nap…"
+msgstr "תה, כביסה, שינה…"
+
+msgid "Lap %s  %s"
+msgstr "פס %s  %s"
+
+msgid "Stop"
+msgstr "עצירה"
+
+msgid "Continue"
+msgstr "המשך"
+
+msgid "Lap"
+msgstr "כתב יד"
+
+msgid "Reset"
+msgstr "איפוס"
+
+msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
+msgstr "הגלגול מופיע כאן. שעון הסטופ נשאר פעיל גם כשאתם סוגרים את האפליקציה או שהקורא נמצא בשינה."
+
+msgid "LAP"
+msgstr "מחשב נייד"
+
+msgid "LAP TIME"
+msgstr "זמן סיבוב"
+
+msgid "TOTAL"
+msgstr "סך הכל"
+
+msgid " fastest"
+msgstr " מהיר ביותר"
+
+msgid " slowest"
+msgstr " האיטי ביותר"
+
+msgid "Lap %s"
+msgstr "סיבוב %s"
+
+msgid "Lectern did not accept this setting"
+msgstr "לקטרן לא קיבל את ההגדרה הזו"
+
+msgid "time was up"
+msgstr "הזמן נגמר"
+
+msgid "the reader slept"
+msgstr "הקוראים ישנו"
+
+msgid "book closed"
+msgstr "ספר סגור"
+
+msgid "Sleepy cat"
+msgstr "חתול ישן"
+
+msgid "Moon and stars"
+msgstr "ירח וכוכבים"
+
+msgid "Cup of tea"
+msgstr "כוס תה"
+
+msgid "Bookworm"
+msgstr "תולעת ספרים"
+
+msgid "Sunny day"
+msgstr "יום שמש"
+
+msgid "Plain clock"
+msgstr "שעון פשוט"
+
+msgid "Lectern's reading timer"
+msgstr "שעון הקריאה של המרצה"
+
+msgid "timer this week"
+msgstr "שעון השבוע"
+
+msgid "timers this week"
+msgstr "תאימות השבוע"
+
+msgid "read with a timer"
+msgstr "קרוא עם שעון"
+
+msgid "average sitting"
+msgstr "ישיבה ממוצעת"
+
+msgid "read until the end"
+msgstr "לקרוא עד הסוף"
+
+msgid "TIMER SETTINGS"
+msgstr "הגדרות התראה"
+
+msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
+msgstr "הגדרות התאוצה של Lectern מופיעות כאן ברגע שהתקנתם את Lectern (GlyphexOS 0.9 או חדש יותר)."
+
+msgid "Usual length"
+msgstr "אורך רגיל"
+
+msgid "Picture when the time is up"
+msgstr "תדמיינו כאשר הזמן יעבור, תראו איך זה יהיה"
+
+msgid "Message"
+msgstr "הודעה"
+
+msgid "Time for a break!"
+msgstr "הגיע הזמן להפסקה!"
+
+msgid "Finish the page first"
+msgstr "סיים את הדף קודם"
+
+msgid "On"
+msgstr "פועל"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "HISTORY"
+msgstr "היסטוריה"
+
+msgid "Clear"
+msgstr "ניקוי"
+
+msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
+msgstr "כאשר משתמשים בזמן הישיבה ב-Lectern (הזמן נמצא בחלקו התחתון של תפריט הקריאה), כל ישיבה מופיעה כאן."
+
+msgid "A book"
+msgstr "ספר"
+
+msgid "%d min planned · read %d min%s · %s"
+msgstr "%d דקות מתוכננות · קריאה %d דקות%s · %s"
+
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] "עמוד %s"
+msgstr[1] "%s עמודים"
+
+msgid "‹  %d / %d  ›   (swipe)"
+msgstr ""
+
+msgid "Clear the timer history?"
+msgstr "ממילא?"
+
+msgid "Your reading statistics in the home screen are not touched."
+msgstr "סטטיסטיקות הקריאה שלך במסך הבית לא נגע."
+
+msgid "%s minutes"
+msgstr "%s דקות"
+
+msgid "Picture"
+msgstr "תמונה"
+
+msgid "Message when the time is up"
+msgstr "הודעה כשהזמן נגמר"

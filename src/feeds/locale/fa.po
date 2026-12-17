@@ -1,0 +1,290 @@
+# feeds: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "اخبار جهان"
+
+msgid "Technology"
+msgstr "فناوری"
+
+msgid "Science"
+msgstr "علوم"
+
+msgid "Books and culture"
+msgstr "کتاب و فرهنگ"
+
+msgid "E-readers and manga"
+msgstr "کتابخوان‌های الکترونیکی و مانگا"
+
+msgid "Comics"
+msgstr "کمیک‌ها"
+
+msgid "Essays and long reads"
+msgstr "مقالات و کتاب‌های طولانی"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "وای‌فای خاموش است. برای دریافت اخبار، آن را در نوار بالایی فعال کنید."
+
+msgid "Looking for news…"
+msgstr "به دنبال اخبار…"
+
+msgid "Nothing new"
+msgstr "چیز جدیدی نیست"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d تغذیه پاسخ نداد"
+msgstr[1] "%d منبع پاسخ نداد"
+
+msgid "Open in the Browser"
+msgstr "در مرورگر باز کنید"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "برای باز کردن صفحات وب، مرورگر را از اپ استور نصب کنید. آدرس رونوشت شد."
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "این تغذیه فقط تیتر را ارسال می‌کند. به وسط صفحه ضربه بزنید، سپس متن کامل را انتخاب کنید."
+
+msgid "Loading the whole article…"
+msgstr "در حال بارگذاری کل مقاله…"
+
+msgid "Not loaded: %s"
+msgstr "بار نشده: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "هیچ متن مقاله ای در این صفحه پیدا نشد. مرورگر می تواند آن را نشان دهد."
+
+msgid "The last article"
+msgstr "آخرین مقاله"
+
+msgid "The first article"
+msgstr "اولین مقاله"
+
+msgid "Copy the address"
+msgstr "آدرس رو رونوشت کن"
+
+msgid "Copied"
+msgstr "کپی شد"
+
+msgid "Starred"
+msgstr "ستاره دار"
+
+msgid "Star"
+msgstr "ستاره"
+
+msgid "Kept under Starred"
+msgstr "در دسته بندی ستاره دار نگه داشته شد"
+
+msgid "No longer starred"
+msgstr "دیگر ستاره نیست"
+
+msgid "Full text"
+msgstr "متن کامل"
+
+msgid "Browser"
+msgstr "مرورگر"
+
+msgid "Text"
+msgstr "متن"
+
+msgid "Text size"
+msgstr "اندازهٔ متن"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "All"
+msgstr "همه"
+
+msgid "Unread"
+msgstr "خوانده‌نشده"
+
+msgid "Mark everything here as read?"
+msgstr "علامت زدن همه چیز در اینجا را به عنوان خوانده شده؟"
+
+msgid "Mark as read"
+msgstr "علامت بعنوان خوانده"
+
+msgid "Nothing unread."
+msgstr "هیچ چیز نخوانده ای نیست."
+
+msgid "Nothing here yet."
+msgstr "هنوز چیزی اینجا نیست."
+
+msgid "Add a feed"
+msgstr "فید اضافه کنید"
+
+msgid "The address of a feed or a website"
+msgstr "آدرس یک تغذیه یا وب سایت"
+
+msgid "Add"
+msgstr "افزودن"
+
+msgid "Looking for feeds…"
+msgstr "در حال جستجو برای تغذیه ها…"
+
+msgid "No feed was found there."
+msgstr "هیچ تغذیه ای در آنجا پیدا نشد."
+
+msgid "%s added"
+msgstr "%s اضافه شد"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "اضافه شده اما هنوز بارگذاری نشده است: %s"
+
+msgid "Which one?"
+msgstr "کدوم يکي؟"
+
+msgid "Tap to switch on or off"
+msgstr "برای روشن یا خاموش کردن آن را لمس کنید"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d تغذیه"
+msgstr[1] "%d تغذیه"
+
+msgid "%d on"
+msgstr "%d در"
+
+msgid "Another feed…"
+msgstr "یک تغذیه دیگر…"
+
+msgid "By the address of the feed or the website"
+msgstr "با آدرس تغذیه یا وب سایت"
+
+msgid "Import an OPML file…"
+msgstr "واردات یک پرونده OPML…"
+
+msgid "The list of feeds from another reader"
+msgstr "فهرست تغذیه از خواننده دیگری"
+
+msgid "Choose an OPML file"
+msgstr "یک پرونده OPML انتخاب کنید"
+
+msgid "Add feeds"
+msgstr "فیدها را اضافه کنید"
+
+msgid "Don't notify about new articles"
+msgstr "در مورد مقالات جدید اطلاع رسانی نکنید"
+
+msgid "Notify about new articles"
+msgstr "در مورد مقالات جدید اطلاع دهید"
+
+msgid "Looking for news in the background is now on."
+msgstr "اکنون جستجو برای اخبار در پس زمینه فعال شده است."
+
+msgid "Show what the feed sends"
+msgstr "نشان دادن آنچه که تغذیه ارسال می‌کند"
+
+msgid "Always load the whole article"
+msgstr "همیشه کل مقاله را بارگذاری کنید"
+
+msgid "Folder…"
+msgstr "پوشه…"
+
+msgid "Folder"
+msgstr "پوشه"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Rename…"
+msgstr "تغییر نام…"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Remove"
+msgstr "برداشتن"
+
+msgid "Remove %s?"
+msgstr "حذف %s؟"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "مقالات آن حذف می‌شوند، حتی آنهایی که ستاره دارند."
+
+msgid "Look for news in the background"
+msgstr "در پس زمینه به دنبال اخبار بگردید"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "در حالی که خواننده بیدار است و روی وای-فای است. از باتری کوچکی استفاده می کند."
+
+msgid "How often"
+msgstr "هر چند وقت"
+
+msgid "every %s"
+msgstr "هر %s"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "برای فیدهایی که انتخاب کردید: یک فید را روی صفحه اول نگه دارید"
+
+msgid "Pictures"
+msgstr "تصاویر"
+
+msgid "Export the list of feeds"
+msgstr "صادرات فهرست تغذیه ها"
+
+msgid "As an OPML file in Documents"
+msgstr "به عنوان یک فایل OPML در Documents"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "ذخیره شده به عنوان Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "تصاویر بارگذاری شده را حذف کنید"
+
+msgid "Deleted"
+msgstr "حذف شد"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Feeds"
+msgstr "تغذیه"
+
+msgid "Choose feeds"
+msgstr "تغذیه ها را انتخاب کنید"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "اخبار، علم، کتاب‌ها، کمیک‌های به بسیاری از زبان‌ها؛ یا هر وب‌سایت"
+
+msgid "All articles"
+msgstr "تمام مقالات"
+
+msgid "Checked %s"
+msgstr "%s چک شد"
+
+msgid "Not loaded yet"
+msgstr "هنوز بارگذاری نشده است"
+
+msgid "Last look: %s"
+msgstr "آخرین نگاه: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "not a feed"
+msgstr "تغذیه نیست"
+
+msgid "the server answered %d"
+msgstr "سرور %d را پاسخ داد"
+
+msgid "the feed could not be read"
+msgstr "تغذیه را نمی‌توان خواند"

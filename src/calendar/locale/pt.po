@@ -1,0 +1,328 @@
+# calendar: pt
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "(no title)"
+msgstr "(sem título)"
+
+msgid "All day"
+msgstr "O dia todo"
+
+msgid "the server answered %d"
+msgstr "o servidor respondeu %d"
+
+msgid "not a calendar"
+msgstr "não é um calendário"
+
+msgid "Does not repeat"
+msgstr "Não se repete"
+
+msgid "Every day"
+msgstr "Todos os dias"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "Todos os dias da semana (de segunda a sexta-feira)"
+
+msgid "Every week"
+msgstr "Todas as semanas"
+
+msgid "Every two weeks"
+msgstr "A cada duas semanas"
+
+msgid "Every month, on this date"
+msgstr "Todos os meses, nesta data"
+
+msgid "Every month, on this weekday"
+msgstr "Todos os meses, neste dia da semana"
+
+msgid "Every year"
+msgstr "Todos os anos"
+
+msgid "until %s"
+msgstr "até %s"
+
+msgid "Repeats"
+msgstr "Repete"
+
+msgid "None"
+msgstr "Nenhum"
+
+msgid "When it starts"
+msgstr "Quando começar"
+
+msgid "5 minutes before"
+msgstr "5 minutos antes"
+
+msgid "10 minutes before"
+msgstr "10 minutos antes"
+
+msgid "30 minutes before"
+msgstr "30 minutos antes"
+
+msgid "1 hour before"
+msgstr "1 hora antes"
+
+msgid "2 hours before"
+msgstr "2 horas antes"
+
+msgid "1 day before"
+msgstr "1 dia antes"
+
+msgid "2 days before"
+msgstr "2 dias antes"
+
+msgid "%d minutes before"
+msgstr "%d minutos antes"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Hour"
+msgstr "Hora"
+
+msgid "Minutes"
+msgstr "Minutos"
+
+msgid "What is it?"
+msgstr "O que é?"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Starts"
+msgstr "Começa"
+
+msgid "At"
+msgstr "At"
+
+msgid "Ends"
+msgstr "Termina"
+
+msgid "Until and including"
+msgstr "Até e inclusive"
+
+msgid "Repeat"
+msgstr "Repita"
+
+msgid "Repeat until"
+msgstr "Repita até"
+
+msgid "for ever"
+msgstr "para sempre"
+
+msgid "For ever"
+msgstr "Para sempre"
+
+msgid "Choose a day…"
+msgstr "Escolha um dia…"
+
+msgid "Reminder"
+msgstr "Lembrete"
+
+msgid "Place"
+msgstr "Lugar"
+
+msgid "Note"
+msgstr "Nota"
+
+msgid "New event"
+msgstr "Novo evento"
+
+msgid "Change the event"
+msgstr "Altere o evento"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Reminder: %s"
+msgstr "Lembrete: %s"
+
+msgid "From the calendar “%s”"
+msgstr "Do calendário “%s”"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Only this day"
+msgstr "Só hoje"
+
+msgid "This and all later ones"
+msgstr "Este e todos os posteriores"
+
+msgid "The whole series"
+msgstr "Toda a série"
+
+msgid "Delete “%s”?"
+msgstr "Excluir “%s”?"
+
+msgid "Change"
+msgstr "Alterar"
+
+msgid "Copy to mine"
+msgstr "Copia para o meu"
+
+msgid "Copied to your own events"
+msgstr "Copiado para seus próprios eventos"
+
+msgid "Event"
+msgstr "Evento"
+
+msgid "read %s"
+msgstr "ler %s"
+
+msgid "finished %s"
+msgstr "%s concluído"
+
+msgid "Nothing planned"
+msgstr "Nada planejado"
+
+msgid "and %d more"
+msgstr "e %d mais"
+
+msgid "What comes next"
+msgstr "O que vem a seguir"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "Nada planejado para o próximo ano. Toque em + para adicionar algo."
+
+msgid "today"
+msgstr "hoje"
+
+msgid "tomorrow"
+msgstr "amanhã"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "em %s dia"
+msgstr[1] "em %s dias"
+
+msgid "Address of the calendar"
+msgstr "Endereço do calendário"
+
+msgid "Add"
+msgstr "Adicionar"
+
+msgid "Loading the calendar…"
+msgstr "Carregando o calendário…"
+
+msgid "Not added"
+msgstr "Não adicionado"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"Use o endereço que termina em .ics: no Google Calendar é o “Endereço secreto no formato iCal” das configurações do calendário; na Nextcloud é o “Copiar link de assinatura”."
+
+msgid "%s added"
+msgstr "%s adicionado"
+
+msgid "Jewish holidays"
+msgstr "Feriados judaicos"
+
+msgid "Muslim holidays"
+msgstr "Feriados muçulmanos"
+
+msgid "Christian holidays"
+msgstr "Feriados cristãos"
+
+msgid "Hindu holidays"
+msgstr "Feriados hindus"
+
+msgid "Holidays"
+msgstr "Férias"
+
+msgid "Not loaded: %s"
+msgstr "Não carregado: %s"
+
+msgid "Loaded %s"
+msgstr "Carregando %s"
+
+msgid "Rename…"
+msgstr "Renomear…"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Add a calendar by its address…"
+msgstr "Adicionar um calendário pelo seu endereço…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "Google, Nextcloud, iCloud, qualquer endereço .ics. Só mostrado aqui, não alterado."
+
+msgid "Add holidays…"
+msgstr "Adicionar feriados…"
+
+msgid "Of a country or a religion"
+msgstr "De um país ou de uma religião"
+
+msgid "Load the calendars again"
+msgstr "Carregue os calendários novamente"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "Faz-se por si só quando você abre o aplicativo e um dia se passou"
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "Show how much I read"
+msgstr "Mostre o quanto eu leio"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "Um pequeno bar no mês, e os livros terminaram em um dia"
+
+msgid "Import an .ics file…"
+msgstr "Importar um arquivo"
+
+msgid "Choose a calendar file"
+msgstr "Escolha um arquivo de calendário"
+
+msgid "Export my events"
+msgstr "Exportar meus eventos"
+
+msgid "As Documents/Calendar.ics"
+msgstr "Como Documentos/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "Salvado como Documentos/Calendar"
+
+msgid "Calendars"
+msgstr "Calendários"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "Toque para mostrar ou ocultar, mantenha pressionado para renomear ou remover"
+
+msgid "Week"
+msgstr "Semana"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Month"
+msgstr "Mês"
+
+msgid "Calendar"
+msgstr "Calendário"
+
+msgid "Today"
+msgstr "Hoje"
+
+msgid "No events in that file."
+msgstr "Nenhum evento neste arquivo."
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "Adicionar %d evento?"
+msgstr[1] "Adicionar %d eventos?"

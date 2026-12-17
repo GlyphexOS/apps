@@ -1,0 +1,615 @@
+# hardcover: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "your goal could not be created on Hardcover: %s"
+msgstr "не вдалося створити вашу мету on Hardcover: %s"
+
+msgid "No “Hardcover client id.txt” in your home folder."
+msgstr "Немає файлу “Hardcover client id.txt” у вашій домашній теці."
+
+msgid "Type the Client ID of your Hardcover app."
+msgstr "Введіть ІД клієнта вашого додатку з жорсткою обкладинкою."
+
+msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
+msgstr "Це не виглядає як ІД клієнта: скопіюйте той, який показано під вашим додатком у hardcover.app/account/developer-apps."
+
+msgid "no connection"
+msgstr "немає з'єднання"
+
+msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
+msgstr "Hardcover не знає цього ідентифікатора клієнта. Перевірте його у вашій програмі на hardcover.app/account/developer-apps, а потім натисніть «Змінити», щоб ввести його знову."
+
+msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
+msgstr "Ваша програма Hardcover не дозволяє входити за допомогою коду. Відредагуйте його на hardcover.app/account/developer-apps і ввімкніть «Надання авторизації пристрою»."
+
+msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
+msgstr "У вашій програмі Hardcover відсутні права доступу. Відредагуйте його на hardcover %s."
+
+msgid "no answer"
+msgstr "відповідь відсутня"
+
+msgid "Type the Client ID of your Hardcover app first."
+msgstr "Спочатку введіть ІД клієнта вашої програми Hardcover."
+
+msgid "No “Hardcover token.txt” in your home folder."
+msgstr "Немає “Hardcover token.txt” у вашій домашній теці."
+
+msgid "Type the token."
+msgstr "Введіть знак."
+
+msgid "Hardcover did not accept this token. Make a new one at %s."
+msgstr "Твердий переклад не прийняв цей знак. Створити нову в %s."
+
+msgid "Hardcover answered %s"
+msgstr "Hardcover відповів %s"
+
+msgid "not signed in"
+msgstr "ви не ввійшли до системи"
+
+msgid "the %d requests Hardcover allows this month are used up"
+msgstr "%d запитів, які Hardcover дозволяє цього місяця, використано"
+
+msgid "Hardcover signed this reader out: sign in again"
+msgstr "Hardcover виписала цю книгу з читання: зареєструйтеся знову"
+
+msgid "signed out by Hardcover"
+msgstr "підписано Hardcover"
+
+msgid "The token was not accepted (expired or revoked)"
+msgstr "Токен не був прийнятий (застарів або відкликаний)"
+
+msgid "no user"
+msgstr "no user"
+
+msgid "Want to read"
+msgstr "Хочу читати"
+
+msgid "Currently reading"
+msgstr "Зараз читається"
+
+msgid "Read"
+msgstr "Читати"
+
+msgid "Paused"
+msgstr "Призупинено"
+
+msgid "Did not finish"
+msgstr "Не закінчив"
+
+msgid "Ignored"
+msgstr "Ігнорується"
+
+msgid "no results"
+msgstr "результатів немає"
+
+msgid "just now"
+msgstr "щойно"
+
+msgid "%s min ago"
+msgstr "%s хв тому"
+
+msgid "%s h ago"
+msgstr ""
+
+msgid "%s d ago"
+msgstr "%s днів тому"
+
+msgid "Library"
+msgstr "Бібліотека"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Lists"
+msgstr "Списки"
+
+msgid "Goals"
+msgstr "Цілі"
+
+msgid "Sync"
+msgstr "Синхронізація"
+
+msgid "Sign in to Hardcover"
+msgstr "Вхід в Hardcover"
+
+msgid "On your phone or computer, open"
+msgstr "На телефоні або комп'ютері відкрийте"
+
+msgid "and enter this code:"
+msgstr "і введіть цей код:"
+
+msgid "Waiting for you to approve your Hardcover app…"
+msgstr "Очікування на затвердження вашого додатку Hardcover…"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Personal token"
+msgstr "Особистий знак"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
+msgstr "На телефоні або комп'ютері ввійдіть до Hardcover і відкрийте %s, щоб створити токен. Надати йому такі права: %s."
+
+msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
+msgstr "Введіть тут токен або збережіть його як «Hardcover token.txt» в домашній папці цього пристрою для читання (через USB або FTP) і прочитайте його з файлу . Файл вилучається, як тільки токен працює."
+
+msgid "Type the token"
+msgstr "Введіть знак"
+
+msgid "Read “Hardcover token.txt”"
+msgstr "Прочитайте «Hardcover token"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Hardcover"
+msgstr "Тверді обкладинки"
+
+msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
+msgstr "Відстежуйте, що ви читаєте, оцінювати і оглядати книги, дотримуватися цілей читання. Поки ви читаєте на цьому Kobo, ваш прогрес переходить до Hardcover сам по собі."
+
+msgid "Connect your own Hardcover app (once)"
+msgstr "Підключіть власне застосування для обкладинок (один раз)"
+
+msgid "On a phone or computer, sign in to Hardcover and open %s."
+msgstr "На телефоні або комп'ютері увійдіть до Hardcover і відкрийте %s."
+
+msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
+msgstr "Виберіть «Мобільний, настільний або CLI», будь-яку назву (наприклад, «Mobile, desktop or CLI») «Мій Kobo»), залиште позначку у полі «Надання авторизації пристрою» і позначте: %s. Зберегти."
+
+msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
+msgstr "Введіть тут ідентифікатор клієнта програми. Вона належить тільки вам: те, що ви робите, залишається в межах ваших власних можливостей."
+
+msgid "Type the Client ID"
+msgstr "Введіть ІД клієнта"
+
+msgid "Read “Hardcover client id.txt”"
+msgstr "Прочитайте “Hardcover client id"
+
+msgid "Sign in with a code"
+msgstr "Ввійдіть за кодом"
+
+msgid "You approve on your phone or computer: no password is typed on the Kobo."
+msgstr "Ви затверджуєте на своєму телефоні або комп'ютері: пароль не вводиться на Kobo."
+
+msgid "Your Hardcover app: %s"
+msgstr "Ваша програма з твердою обкладинкою: %s"
+
+msgid "Change"
+msgstr "Змінити"
+
+msgid "Use a personal token instead"
+msgstr "Замість цього використовуйте особистий токен"
+
+msgid "Signed in as %s"
+msgstr "Вхід здійснено як %s"
+
+msgid "Signed in, but your profile could not be read: %s"
+msgstr "Ви увійшли в систему, але не вдалося прочитати ваш профіль: %s"
+
+msgid "The code expired. Try again."
+msgstr "Код застарів. Спробуйте ще раз."
+
+msgid "Sign-in was declined on Hardcover."
+msgstr "Вхід був відхилений на Hardcover."
+
+msgid "Sign-in failed: %s"
+msgstr "Помилка входу: %s"
+
+msgid "Signed in"
+msgstr "Вхід здійснений"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Спочатку підключіть до Wi-Fi"
+
+msgid "Checking the token…"
+msgstr "Перевірка токена…"
+
+msgid "Client ID saved: now sign in with a code"
+msgstr "ІД клієнта збережено: тепер увійдіть за кодом"
+
+msgid "Asking Hardcover for a code…"
+msgstr "Запит коду для Hardcover…"
+
+msgid "Client ID of your Hardcover app"
+msgstr "ІД клієнта вашого додатку Hardcover"
+
+msgid "From hardcover.app/account/developer-apps"
+msgstr "З hardcover"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Your Hardcover token"
+msgstr "Ваш жетон з твердою обкладинкою"
+
+msgid "Paste or type the whole token"
+msgstr "Вставте або введіть весь символ"
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Reading"
+msgstr "Читання"
+
+msgid "Reading all your shelves…"
+msgstr "Читаю всі твої полиці…"
+
+msgid "Looking for changes…"
+msgstr "Пошук змін…"
+
+msgid "Could not load: %s"
+msgstr "Не вдалося завантажити: %s"
+
+msgid "Loading your books…"
+msgstr "Завантаження книг…"
+
+msgid "Connect to Wi-Fi to see your books."
+msgstr "Підключіться до Wi-Fi, щоб переглянути свої книги."
+
+msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
+msgstr "На цій полиці ще нічого немає. Знайдіть книгу в Пошуку або почайте читати її на цьому Kobo."
+
+msgid "%s pages%s"
+msgstr "%s сторінок%s"
+
+msgid "‹  Page %d of %d  ›"
+msgstr "‹  Сторінка %d з %d  ›"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Title, author, series or ISBN"
+msgstr "Назва, автор, серія або ISBN"
+
+msgid "Search failed: %s"
+msgstr "Пошук зазнав невдачі: %s"
+
+msgid "Searching Hardcover…"
+msgstr "Пошук твердої обкладинки…"
+
+msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
+msgstr "Знайдіть будь-яку книгу в твердій обкладинці, а потім встановліть її стан, оцініть її або додайте до списку."
+
+msgid "No books found."
+msgstr "Книг не знайдено."
+
+msgid "%s book"
+msgid_plural "%s books"
+msgstr[0] "%s книга"
+msgstr[1] "%s книги"
+msgstr[2] "%s книг"
+
+msgid "%s pages"
+msgstr "%s сторінок"
+
+msgid "%s readers"
+msgstr "%s читачі"
+
+msgid "Search Hardcover"
+msgstr "Hardcover"
+
+msgid "Everyone"
+msgstr "Всі"
+
+msgid "Followers"
+msgstr "Послідовники"
+
+msgid "Only me"
+msgstr "Тільки я"
+
+msgid "Book"
+msgstr "Книга"
+
+msgid "Hardcover: ★ %.2f (%s ratings)"
+msgstr "Тверді обкладинки: ★ %.2f (%s рейтингів)"
+
+msgid "YOUR SHELF"
+msgstr "ВАША ПОЛИЦЯ"
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "YOUR RATING"
+msgstr "ВАШ РЕЙТИНГ"
+
+msgid "PROGRESS"
+msgstr "ПРОГРЕС"
+
+msgid "page %d of %d"
+msgstr "сторінка %d з %d"
+
+msgid "page %s"
+msgstr "сторінка %s"
+
+msgid "Update"
+msgstr "Оновити"
+
+msgid "Journal"
+msgstr "Журнал"
+
+msgid "Add to list"
+msgstr "Додати до списку"
+
+msgid "Review"
+msgstr "Перегляд"
+
+msgid "On this Kobo: %s · synced"
+msgstr "На цьому Kobo: %s · синхронізовано"
+
+msgid "Put it on a shelf first"
+msgstr "Покладіть його спочатку на полицю"
+
+msgid "Not changed: %s"
+msgstr "Не змінено: %s"
+
+msgid "Remove from your shelves?"
+msgstr "Видалити з ваших полиць?"
+
+msgid "Your rating, review and reads of this book on Hardcover are deleted."
+msgstr "Ваші оцінки, рецензії та прочитані книги з цієї книги в Hardcover будуть вилучені."
+
+msgid "Page you are on"
+msgstr "Ви знаходитесь на сторінці"
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "A page number, please"
+msgstr "Номер сторінки, будь ласка"
+
+msgid "+ Add a note"
+msgstr "+ Додати нотатку"
+
+msgid "Note about %s"
+msgstr "Зауваження щодо %s"
+
+msgid "this book"
+msgstr "цю книгу"
+
+msgid "Your thoughts…"
+msgstr "Ваші думки…"
+
+msgid "Who can see it?"
+msgstr "Хто може бачити?"
+
+msgid "Note saved"
+msgstr "Заметка збережена"
+
+msgid "+ Add a quote"
+msgstr "+ Додати цитату"
+
+msgid "Quote from %s"
+msgstr "Цитата з %s"
+
+msgid "The line you want to remember"
+msgstr "Рядок, який ви хочете запам'ятати"
+
+msgid "Quote saved"
+msgstr "Цитата збережена"
+
+msgid "Could not load the journal"
+msgstr "Не вдалося завантажити журнал"
+
+msgid "Reading journal"
+msgstr "Журнал читання"
+
+msgid "%s books"
+msgstr "%s книги"
+
+msgid "Added to %s"
+msgstr "Додано до %s"
+
+msgid "Add to a list"
+msgstr "Додати до списку"
+
+msgid "You have no lists yet: make one on hardcover.app."
+msgstr "У вас ще немає списків: створіть їх на hardcover.app."
+
+msgid "Your review"
+msgstr "Ваша рецензія"
+
+msgid "What did you think?"
+msgstr "Що ти думаєш?"
+
+msgid "Publish"
+msgstr "Опубліковано"
+
+msgid "Spoilers?"
+msgstr "Спойлери?"
+
+msgid "Does your review reveal the plot?"
+msgstr "Чи розкриває ваша рецензія сюжет?"
+
+msgid "No"
+msgstr "Ні"
+
+msgid "Review saved"
+msgstr "Рецензія збережена"
+
+msgid "Yes"
+msgstr "Так"
+
+msgid "Your lists"
+msgstr "Ваші списки"
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "No lists yet. Lists you make on hardcover.app appear here."
+msgstr "Поки що немає списків. Тут з'являються списки, які ви створюєте на hardcover.app."
+
+msgid "This list is empty."
+msgstr "Цей список порожній."
+
+msgid "Refreshing…"
+msgstr "Освіжаючий…"
+
+msgid "You"
+msgstr "Ви"
+
+msgid " · %s books"
+msgstr " · %s книги"
+
+msgid "READING GOALS"
+msgstr "ЧИТАННЯ МЕТИ"
+
+msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
+msgstr "Поки що немає мети читання. Встановіть одну на hardcover.app (наприклад: 24 книги цього року) і стежте за нею тут."
+
+msgid "%d of %d %s · %s to %s"
+msgstr "%d з %d %s · від %s до %s"
+
+msgid "while you read, every 15 minutes"
+msgstr "поки ви читаєте, кожні 15 хв"
+
+msgid "while you read, every half hour"
+msgstr "поки ви читаєте, кожні півгодини"
+
+msgid "while you read, every hour"
+msgstr "поки ви читаєте, кожну годину"
+
+msgid "while you read, every 3 hours"
+msgstr "поки ви читаєте, кожні 3 години"
+
+msgid "Sync from this Kobo"
+msgstr "Синхронізувати з цього Kobo"
+
+msgid "Syncing now…"
+msgstr "Синхронізація зараз…"
+
+msgid "Last sync %s"
+msgstr "Остання синхронізація %s"
+
+msgid "Not synced yet"
+msgstr "Ще не синхронізовано"
+
+msgid "%s book linked"
+msgid_plural "%s books linked"
+msgstr[0] "%s книга пов'язана"
+msgstr[1] "%s книги пов'язані"
+msgstr[2] "%s книг пов'язані"
+
+msgid "Sync now"
+msgstr "Синхронізувати зараз"
+
+msgid "Sync in the background"
+msgstr "Синхронізація у фоновому режимі"
+
+msgid "Link books by themselves"
+msgstr "Книги поєднуються самі собою"
+
+msgid "when the title and an author clearly match"
+msgstr "коли заголовок і автор чітко збігаються"
+
+msgid "Mark books as read"
+msgstr "Позначити книги як прочитані"
+
+msgid "when you finish them on this Kobo"
+msgstr "коли ви закінчите їх на цьому Kobo"
+
+msgid "Share reading goals"
+msgstr "Поділитися читацькими цілями"
+
+msgid "yearly goals here and on Hardcover are kept the same"
+msgstr "щорічні цілі тут і на Hardcover залишаються тими ж"
+
+msgid "Share highlights as quotes"
+msgstr "Поділитися підсвічуванням як цитатами"
+
+msgid "new highlights go to your reading journal (%s)"
+msgstr "нові підсвічування переходять до вашого журналу читання (%s)"
+
+msgid "%d of %d requests used this month"
+msgstr "%d з %d запитів використано цього місяця"
+
+msgid "NEEDS A MATCH (%s)"
+msgstr "ПОТРІБНО ЗВ'ЯЗОК (%s)"
+
+msgid "Tap to choose the Hardcover book"
+msgstr "Натисніть, щоб вибрати книгу з твердими обкладинками"
+
+msgid "WHAT WAS SENT"
+msgstr "ЩО БУЛО ВІДПРАВЛЕНО"
+
+msgid "Nothing yet."
+msgstr "Поки що нічого."
+
+msgid "Sign out%s"
+msgstr "Вихід%s"
+
+msgid " · %s pages"
+msgstr " · %s сторінок"
+
+msgid "Linked"
+msgstr "Поєднано"
+
+msgid "Search Hardcover…"
+msgstr "Хардкорний фільм…"
+
+msgid "Search for %s"
+msgstr "Пошук %s"
+
+msgid "It is not on Hardcover"
+msgstr "Книга не в твердій обкладинці"
+
+msgid "Never sync this book"
+msgstr "Ніколи не синхронізувати цю книгу"
+
+msgid "Which book is “%s”?"
+msgstr "Яка книга це «%s»?"
+
+msgid "Synced"
+msgstr "Sync"
+
+msgid "Requests"
+msgstr "Запити"
+
+msgid "Free member: 5,000 a month"
+msgstr "Безкоштовний член: 5 000 на місяць"
+
+msgid "Supporter: 50,000 a month"
+msgstr "Прихильник: 50,000 на місяць"
+
+msgid "Who can see the quotes?"
+msgstr "Хто може бачити цитати?"
+
+msgid "Sign out of Hardcover?"
+msgstr "Вихід з Hardcover?"
+
+msgid "This reader stops syncing. Your data on Hardcover stays."
+msgstr "Цей пристрій перестає синхронізуватися. Ваші дані на Hardcover залишаються."
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "not sent: %s"
+msgstr "не надіслано: %s"
+
+msgid "Hardcover refused a change: %s"
+msgstr "Тверді обкладинки відмовилися змінювати: %s"
+
+msgid "already syncing"
+msgstr "вже синхронізується"
+
+msgid "waiting for Wi-Fi"
+msgstr "очікування на Wi-Fi"
+
+msgid "saving requests for later this month"
+msgstr "зберігання запитів на пізніше цього місяця"
+
+msgid "could not read your shelves: %s"
+msgstr "не вдалося прочитати ваші полиці: %s"
+
+msgid "linked “%s” to Hardcover"
+msgstr "посилання «%s» на Hardcover"
+
+msgid "search for “%s” failed: %s"
+msgstr "пошук «%s» зазнав невдачі: %s"
+
+msgid "“%s”: please choose the Hardcover book"
+msgstr "“%s”: будь ласка, оберіть книгу з жорсткими обкладинками"

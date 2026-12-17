@@ -1,0 +1,150 @@
+# notes: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Untitled note"
+msgstr "제목 없는 노트"
+
+msgid "Could not save: %s"
+msgstr "저장할 수 없음: %s"
+
+msgid "Saved"
+msgstr "저장됨"
+
+msgid "Today %s"
+msgstr "오늘 %s"
+
+msgid "Page %d of %d  ·  "
+msgstr "%d / %d쪽  ·  "
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Delete “%s”?"
+msgstr "“%s”를 삭제하시겠습니까?"
+
+msgid "The note is deleted from the SD card."
+msgstr "메모가 SD 카드에서 삭제됩니다."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Note deleted"
+msgstr "메모 삭제"
+
+msgid "New note"
+msgstr "새 노트"
+
+msgid "The first line is the title…"
+msgstr "첫 번째 줄은 제목입니다…"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "The book is no longer in the library"
+msgstr "이 책은 더 이상 도서관에 없습니다"
+
+msgid "Cannot open the book"
+msgstr "책을 열 수 없습니다"
+
+msgid "Bookmark: %s"
+msgstr "북마크: %s"
+
+msgid "Favourite chapter: %s"
+msgstr "좋아하는 장: %s"
+
+msgid "%s note%s"
+msgstr "%s 노트%s"
+
+msgid "Open book"
+msgstr "책을 펼쳐라"
+
+msgid "Edit note"
+msgstr "노트 편집"
+
+msgid "Add note"
+msgstr "메모 추가"
+
+msgid "Note"
+msgstr "메모"
+
+msgid "Delete this %s?"
+msgstr "이 %s를 삭제하시겠습니까?"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Book"
+msgstr "책"
+
+msgid "note"
+msgstr "참고"
+
+msgid "All"
+msgstr "모두"
+
+msgid "Highlights"
+msgstr "하이라이트"
+
+msgid "Notes"
+msgstr "메모"
+
+msgid "Bookmarks"
+msgstr "북마크"
+
+msgid "Favourites"
+msgstr "즐겨찾기"
+
+msgid "Nothing here."
+msgstr "아무것도 없어요."
+
+msgid "Add a note about this book"
+msgstr "이 책에 대한 노트를 추가하세요"
+
+msgid "Note on %s"
+msgstr "%s에 대한 주석"
+
+msgid "the book"
+msgstr "책"
+
+msgid "No book notes yet. While reading, hold a word to highlight it or add a note; hold the top-right corner of a page to bookmark it."
+msgstr "아직 책 노트가 없습니다. 읽는 동안 단어를 길게 누르면 강조하거나 메모를 추가할 수 있으며, 페이지의 오른쪽 상단을 누르면 책갈피에 추가할 수 있습니다."
+
+msgid "No favourites yet. Select text in a book and tap the star, or hold a chapter in the table of contents."
+msgstr "아직 즐겨찾기가 없습니다. 책에서 텍스트를 선택하고 별을 살짝 누르거나 차례표에서 장을 길게 누릅니다."
+
+msgid "My notes"
+msgstr "내 노트"
+
+msgid "Book notes"
+msgstr "책 노트"
+
+msgid "(empty)"
+msgstr "(비어 있습니다)"
+
+msgid "%s highlight"
+msgid_plural "%s highlights"
+msgstr[0] "%s 하이라이트"
+
+msgid "%s note"
+msgid_plural "%s notes"
+msgstr[0] "%s개의 노트"
+
+msgid "%s bookmark"
+msgid_plural "%s bookmarks"
+msgstr[0] "%s개의 북마크"
+
+msgid "%s favourite%s"
+msgstr "%s 즐겨찾기%s"
+
+msgid "Rename"
+msgstr "이름 바꾸기"
+
+msgid "Rename note"
+msgstr "노트 이름을 바꾸기"

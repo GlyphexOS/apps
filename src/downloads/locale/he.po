@@ -1,0 +1,366 @@
+# downloads: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%.1f MB/s"
+msgstr ""
+
+msgid "%d KB/s"
+msgstr "%d קילו-בייט לשנייה"
+
+msgid "%s s left"
+msgstr "נשאר %s"
+
+msgid "%s min left"
+msgstr "נשאר %s דקות"
+
+msgid "%d h %02d left"
+msgstr ""
+
+msgid "%s days left"
+msgstr "נשאר %s ימים"
+
+msgid "in your library"
+msgstr "בספרייה שלך"
+
+msgid "in %s"
+msgstr "ב %s"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "Done  ·  %s  ·  %s"
+msgstr "סיום  ·  %s  ·  %s"
+
+msgid "Failed: %s"
+msgstr "כשלון: %s"
+
+msgid "Paused%s"
+msgstr "%s בשיחה"
+
+msgid "  ·  %d%%  ·  %s of %s"
+msgstr "  ·  %d%%  ·  %s מתוך %s"
+
+msgid "Waiting: %s"
+msgstr "במתנה: %s"
+
+msgid "Waiting to start"
+msgstr "מחכה להתחיל"
+
+msgid "Connecting…"
+msgstr "מתחבר…"
+
+msgid "Getting the file list from peers…%s"
+msgstr "מקבלים את רשימת הקבצים מהעמיתים…%s"
+
+msgid "  ·  %s peers"
+msgstr "  ·  %s עמיתים"
+
+msgid "Checking the data on the card…"
+msgstr "בדקתי את הנתונים על הכרטיס…"
+
+msgid "%s of %s"
+msgstr "%s מתוך %s"
+
+msgid "%s peers%s"
+msgstr "%s עמיתים%s"
+
+msgid " (%s seeds)"
+msgstr " (%s זרעים)"
+
+msgid "That did not work"
+msgstr "זה לא עבד"
+
+msgid "Torrent added"
+msgstr "הוסף טורן"
+
+msgid "Magnet link added: finding peers"
+msgstr "קישור מגנט הוסף: finding peers"
+
+msgid "Download added"
+msgstr "הווספה הורדה"
+
+msgid "Try again"
+msgstr "נסו שוב"
+
+msgid "Resume"
+msgstr "חזרי לעבוד"
+
+msgid "Pause"
+msgstr "השהיה"
+
+msgid "Open"
+msgstr "פתיחה"
+
+msgid "Show in Files"
+msgstr "הראה בקבצים"
+
+msgid "Details"
+msgstr "פרטים"
+
+msgid "Remove from the list"
+msgstr "הסר מהרשימה"
+
+msgid "Remove and delete the files"
+msgstr "הסר ומחק את הקבצים"
+
+msgid "Delete the files?"
+msgstr "למחוק את הקבצים?"
+
+msgid ""
+"%s\n"
+"\n"
+"The downloaded data is deleted from the card."
+msgstr ""
+"%s\n"
+"\n"
+"הנתונים המוורדים נמחקים מהכרטיס."
+
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Nothing downloading"
+msgstr "אין הורדה של כלום"
+
+msgid "%s  ·  %s in the list"
+msgstr "%s  ·  %s ברשימה"
+
+msgid "%s active"
+msgstr "%s פעיל"
+
+msgid "Nothing active"
+msgstr "שום דבר לא פעיל"
+
+msgid "All"
+msgstr "הכול"
+
+msgid "Active"
+msgstr "פעיל"
+
+msgid "Finished"
+msgstr "הסתיים"
+
+msgid ""
+"Tap + to download a file from a link, a magnet link or a .torrent file.\n"
+"\n"
+"Downloads go on when you leave the app; you get a notification when one is done. Books go straight into your library.\n"
+"\n"
+"Torrents here only download: nothing is uploaded or shared back."
+msgstr ""
+"לחץ על + כדי להוריד קובץ מקישורים, קישורי מגנטים או קבצי טורט.\n"
+"\n"
+"הורדות ממשיכות כשאתה עוזב את היישום; אתה מקבל הודעת תזכורת כאשר אחת מהן נגמרה. הספרים הולכים ישר לספרייה שלך, ספרים הולכים ישר לספריה שלך.\n"
+"\n"
+"טורים כאן רק להוריד: שום דבר לא מופץ או משויך בחזרה."
+
+msgid "The copied link"
+msgstr "הקישור שהעתקנו"
+
+msgid "A link or magnet link…"
+msgstr "קישור או קישור מגנט…"
+
+msgid "Download a link"
+msgstr "הורדת קישור"
+
+msgid "Download"
+msgstr "הורדה"
+
+msgid "A .torrent file…"
+msgstr "קובץ"
+
+msgid "From your Downloads or anywhere on the card"
+msgstr "מתוך ההורדות שלך או בכל מקום אחר על הכרטיס"
+
+msgid "Choose a torrent"
+msgstr "בחר טורנט"
+
+msgid "Add a download"
+msgstr "הוסף הורדה"
+
+msgid "Size"
+msgstr "גודל"
+
+msgid "not known yet"
+msgstr "עדיין לא ידוע"
+
+msgid "Downloaded"
+msgstr "הורדתי"
+
+msgid "Saved to"
+msgstr "שומרת לזה"
+
+msgid "From"
+msgstr "מ"
+
+msgid "Pieces"
+msgstr "חתיכות"
+
+msgid "%d of %d  (%s each)"
+msgstr "%d מתוך %d (%s כל אחד)"
+
+msgid "Peers"
+msgstr "עמיתים"
+
+msgid "%d connected  ·  %d known  ·  DHT %d nodes"
+msgstr "%d מחוברים  ·  %d ידוע  ·  DHT %d צמתים"
+
+msgid "Private"
+msgstr "פרטי"
+
+msgid "trackers only (no DHT or peer exchange)"
+msgstr "רק מעקב אחרי תנועה (לא DHT או חילופי עמיתים)"
+
+msgid "Hash"
+msgstr "האש"
+
+msgid "Files"
+msgstr "קבצים"
+
+msgid "Trackers"
+msgstr "מעקב"
+
+msgid "The file list comes from the peers first…"
+msgstr "רשימת הקבצים מגיעה מהעמיתים קודם כל…"
+
+msgid "  (seed)"
+msgstr "  (זרע)"
+
+msgid "%s  ·  has %d%%  ·  %s received%s"
+msgstr "%s  ·  יש לו %d%%  ·  %s קיבל%s"
+
+msgid "  ·  waiting for its turn"
+msgstr "  ·  מחכה לתורה שלו"
+
+msgid "No peer connected right now"
+msgstr "אין עמיתים מחוברים כרגע"
+
+msgid "  ·  %d seeds, %d peers"
+msgstr "  ·  %d זרעים, %d עמים"
+
+msgid "%s  ·  again in %s"
+msgstr "%s  ·  שוב ב %s"
+
+msgid "%s min"
+msgstr "%s דק׳"
+
+msgid "No trackers: peers come from the DHT and other peers"
+msgstr "אין מעקב: העמיתים מגיעים מה-DHT ועמיתים אחרים"
+
+msgid "No limit"
+msgstr "אין גבול"
+
+msgid "100 KB/s"
+msgstr "100 קילו-ביט לשנייה"
+
+msgid "250 KB/s"
+msgstr "250 קילו-ביט לשנייה"
+
+msgid "500 KB/s"
+msgstr "500 קילו-ביט לשנייה"
+
+msgid "1 MB/s"
+msgstr "1 MB/s"
+
+msgid "2 MB/s"
+msgstr "2 מגה-בייט לשנייה"
+
+msgid "Save downloads in"
+msgstr "שמור הורדות ב"
+
+msgid "Books/Downloads (the library)"
+msgstr "ספרים/הורדות (הספרייה)"
+
+msgid "Home"
+msgstr "בית"
+
+msgid "Documents"
+msgstr "מסמכים"
+
+msgid "Put books in the library"
+msgstr "שים ספרים בספרייה"
+
+msgid "EPUB, PDF, MOBI, comics… go to Books/Downloads"
+msgstr "EPUB, PDF, MOBI, קומיקסים… לכו לספרים/הורדות"
+
+msgid "Notifications"
+msgstr "התראות"
+
+msgid "When a download is done or fails"
+msgstr "כאשר ההורדה נעשית או כשלה"
+
+msgid "Stay awake while downloading"
+msgstr "הישאר ער בזמן ההורדה"
+
+msgid "The Kobo does not fall asleep (Wi-Fi stops when it sleeps)"
+msgstr "הקובו לא נרדם (ה-Wi-Fi עוצר כשהוא ישן)"
+
+msgid "Files at the same time"
+msgstr "קבצים בו-זמנית"
+
+msgid "Torrent connections"
+msgstr "חיבורי טורנטים"
+
+msgid "More can be faster; Wi-Fi has room for about 12"
+msgstr "יותר יכול להיות מהיר יותר; ב-Wi-Fi יש מקום ל-12"
+
+msgid "%s peers"
+msgstr "%s עמיתים"
+
+msgid "Speed limit"
+msgstr "הגבלת מהירות"
+
+msgid "%s KB/s"
+msgstr "%s קילו-בייט לשנייה"
+
+msgid "DHT"
+msgstr "דיה"
+
+msgid "Find peers without trackers (needed by many magnet links)"
+msgstr "למצוא עמיתים ללא מעקב (נדרש על ידי קישורי מגנט רבים)"
+
+msgid "Peer exchange"
+msgstr "חילופי עמיתות"
+
+msgid "Learn about more peers from the connected ones"
+msgstr "למד על עוד עמיתים מהחברים המחוברים"
+
+msgid "Clear finished downloads"
+msgstr "מסנן הורדות שסתיימו"
+
+msgid "From the list (the files stay)"
+msgstr "מהרשימה (הקבצים נשארים)"
+
+msgid "%s removed from the list"
+msgstr "%s הוסר מהרשימה"
+
+msgid "About"
+msgstr "אודות"
+
+msgid "Download only: torrents never upload or seed"
+msgstr "הורדה בלבד: טורטנטים לעולם לא מעלים או מזרעים"
+
+msgid ""
+"A download manager and BitTorrent client for GlyphexOS.\n"
+"\n"
+"Links: http and https, resumable. Torrents: .torrent files and magnet links, HTTP and UDP trackers, the DHT (read-only) and peer exchange. Every piece is checked against its hash.\n"
+"\n"
+"Torrents here only download: nothing is offered to other peers, and when a torrent is complete its connections close.\n"
+"\n"
+"Only download what you are allowed to."
+msgstr ""
+"מנהל הורדות ולקוח BitTorrent עבור GlyphexOS.\n"
+"\n"
+"קישורים: http ו-https, ניתנים להמשך. טורטנים: קבצי .torrent וקישוריות מגנט, מעקב HTTP ו-UDP, DHT (קריאה בלבד) וחילופי עמיתות. כל פיסה נבדקת מול ה-hash שלה, וכל פיסה נבחנת מול ה-hash של הפיסת הקוד שלה.\n"
+"\n"
+"טורים כאן רק להוריד: שום דבר לא מציע לעמיתים אחרים, וכאשר הטורנט הוא מלא החיבורים שלו סגור.\n"
+"\n"
+"רק מה שאתה יכול להוריד, אתה יכול להוריד את מה שאתה רשאי להוריד."
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Settings"
+msgstr "הגדרות"

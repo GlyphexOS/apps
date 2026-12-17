@@ -1,0 +1,186 @@
+# texteditor: nl
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Could not save: %s"
+msgstr "Kan niet opslaan: %s"
+
+msgid "Saved"
+msgstr "Opgeslagen"
+
+msgid "New text"
+msgstr "Nieuwe tekst"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · binair bestand (alleen weergeven)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Tik op een lijn om deze te bewerken  ·  veeg of tik op de zijkanten om pagina's om te slaan"
+
+msgid "End of the file"
+msgstr "Einde van het bestand"
+
+msgid "Line %s"
+msgstr "Regel %s"
+
+msgid "Edit from here"
+msgstr "Bewerk vanaf hier"
+
+msgid "Insert a line above"
+msgstr "Een regel hierboven invoegen"
+
+msgid "Insert a line below"
+msgstr "Voeg hieronder een regel in"
+
+msgid "Duplicate line"
+msgstr "Dubbele lijn"
+
+msgid "Delete line"
+msgstr "Verwijder de regel"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Dit is een binair bestand: het bewerken ervan zou het beschadigen"
+
+msgid "Lines %d–%d"
+msgstr "Lijnen %d-%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Het bestand is groot: bewerk het deel voor deel (tik op een regel)"
+
+msgid "Continued from the top"
+msgstr "Vanaf de bovenkant verder"
+
+msgid "“%s” not found"
+msgstr "“%s” niet gevonden"
+
+msgid "Find"
+msgstr "Vinden"
+
+msgid "Save as"
+msgstr "Opslaan als"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Replace %s?"
+msgstr "%s vervangen?"
+
+msgid "A file with that name exists there."
+msgstr "Er bestaat daar een bestand met die naam."
+
+msgid "Replace"
+msgstr "Vervangen"
+
+msgid "Save changes to %s?"
+msgstr "Wijzigingen opslaan naar %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "Anders gaan uw wijzigingen verloren."
+
+msgid "Don't save"
+msgstr "Niet sparen"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Save as…"
+msgstr "Opslaan als…"
+
+msgid "Edit the whole file"
+msgstr "Bewerk het hele bestand"
+
+msgid "Go to line…"
+msgstr "Ga naar regel…"
+
+msgid "Go to line (1–%s)"
+msgstr "Ga naar regel (1–%s)"
+
+msgid "Go"
+msgstr "Ga"
+
+msgid "Find next"
+msgstr "Zoek volgende"
+
+msgid "Don't wrap long lines"
+msgstr "Wikkel geen lange lijnen"
+
+msgid "Wrap long lines"
+msgstr "Wikkel lange lijnen"
+
+msgid "Proportional font"
+msgstr "Proportioneel lettertype"
+
+msgid "Monospace font"
+msgstr "Monospace lettertype"
+
+msgid "Text size…"
+msgstr "Tekstgrootte…"
+
+msgid "Text size"
+msgstr "Tekstgrootte"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Large"
+msgstr "Groot"
+
+msgid "Extra large"
+msgstr "Extra groot"
+
+msgid "Hide line numbers"
+msgstr "Regelnummers verbergen"
+
+msgid "Show line numbers"
+msgstr "Regelnummers weergeven"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Gebruik Unix-regeleinden (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Gebruik Windows regeleinden (CRLF)"
+
+msgid "Format JSON"
+msgstr "JSON-indeling"
+
+msgid "Reload from the card"
+msgstr "Herladen van de kaart"
+
+msgid "Text Editor"
+msgstr "Teksteditor"
+
+msgid "Edit page"
+msgstr "Pagina bewerken"
+
+msgid "Cannot open %s: %s"
+msgstr "Kan %s niet openen: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Dit lijkt op een binair bestand: alleen-lezen weergegeven"
+
+msgid "Start an empty file"
+msgstr "Start een leeg bestand"
+
+msgid "Open a file…"
+msgstr "Open een bestand…"
+
+msgid "Choose with the file manager"
+msgstr "Kies met de bestandsbeheerder"
+
+msgid "Open a text file"
+msgstr "Open een tekstbestand"

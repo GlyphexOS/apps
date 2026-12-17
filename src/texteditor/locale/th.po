@@ -1,0 +1,186 @@
+# texteditor: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "ไม่สามารถบันทึกได้: %s"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "New text"
+msgstr "ข้อความใหม่"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · แฟ้มไบนารี (ดูได้เท่านั้น)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr ""
+
+msgid "End of the file"
+msgstr "สุดของแฟ้ม หมดไฟล์แล้ว"
+
+msgid "Line %s"
+msgstr "บรรทัด %s"
+
+msgid "Edit from here"
+msgstr "แก้ไขจากที่นี่"
+
+msgid "Insert a line above"
+msgstr "แทรกบรรทัดขึ้นไปด้านบน แทรกบรรทัดที่อยู่เหนือสุด"
+
+msgid "Insert a line below"
+msgstr "แทรกบรรทัดใต้"
+
+msgid "Duplicate line"
+msgstr "ทำซ้ำบรรทัด"
+
+msgid "Delete line"
+msgstr "ลบบรรทัด"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "นี่คือแฟ้มไบนารี: การแก้ไขมันจะทำให้มันเสียหาย นี่เป็นแฟ้มที่ใช้ได้กับโปรแกรมอื่นๆ"
+
+msgid "Lines %d–%d"
+msgstr "หน้า %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "แฟ้มใหญ่เกินไป : แก้ไขมันส่วนต่อส่วน (คลิกที่บรรทัด)"
+
+msgid "Continued from the top"
+msgstr "ต่อจากด้านบนไปเรื่อยๆ เริ่มจากข้างบน"
+
+msgid "“%s” not found"
+msgstr "ไม่พบ “%s” หาไม่ได้"
+
+msgid "Find"
+msgstr "ค้นหา"
+
+msgid "Save as"
+msgstr "บันทึกเป็น"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Replace %s?"
+msgstr "แทนที่ %s?"
+
+msgid "A file with that name exists there."
+msgstr "มีแฟ้มชื่อนั้นอยู่แล้ว มันอยู่ในที่นั่น"
+
+msgid "Replace"
+msgstr "เปลี่ยนใหม่"
+
+msgid "Save changes to %s?"
+msgstr "บันทึกการเปลี่ยนแปลงไปยัง %s หรือไม่?"
+
+msgid "Your changes are lost otherwise."
+msgstr "การเปลี่ยนแปลงของคุณจะสูญหายไป มิฉะนั้น"
+
+msgid "Don't save"
+msgstr "อย่าออมนะ อย่าออม"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Save as…"
+msgstr "บันทึกเป็น…"
+
+msgid "Edit the whole file"
+msgstr "แก้ไขแฟ้มทั้งหมดได้เลย แก้ไขได้ทุกที่"
+
+msgid "Go to line…"
+msgstr "ไปที่บรรทัด…"
+
+msgid "Go to line (1–%s)"
+msgstr "ไปที่บรรทัด (1–%s)"
+
+msgid "Go"
+msgstr "ไป"
+
+msgid "Find next"
+msgstr "ค้นหาต่อไป หาต่อไป"
+
+msgid "Don't wrap long lines"
+msgstr "อย่าล้อมแถวที่ยาวๆ นะคะ อย่าล้อมแถวที่ยาวๆ"
+
+msgid "Wrap long lines"
+msgstr "คลุมสายยาวๆ เข้าไป ปิดสายยาวๆ ออกไป"
+
+msgid "Proportional font"
+msgstr "แบบอักษรสัดส่วน ตัวอักษรขนาดใหญ่"
+
+msgid "Monospace font"
+msgstr "แบบอักษร Monospace"
+
+msgid "Text size…"
+msgstr "ขนาดตัวอักษร…"
+
+msgid "Text size"
+msgstr "ขนาดตัวอักษร"
+
+msgid "Small"
+msgstr "เล็ก"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Normal"
+msgstr "ปกติ"
+
+msgid "Large"
+msgstr "ใหญ่"
+
+msgid "Extra large"
+msgstr "ใหญ่มากๆ ขนาดใหญ่มาก"
+
+msgid "Hide line numbers"
+msgstr "ซ่อนหมายเลขบรรทัด"
+
+msgid "Show line numbers"
+msgstr "แสดงหมายเลขบรรทัด แสดงตัวอักษรที่อยู่บนบรรทัด"
+
+msgid "Use Unix line endings (LF)"
+msgstr "ใช้การจบบรรทัดแบบยูนิกซ์ (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "ใช้การจบบรรทัดของวินโดวส์ (CRLF) ใช้ CRLF ใน Windows"
+
+msgid "Format JSON"
+msgstr "รูปแบบ JSON"
+
+msgid "Reload from the card"
+msgstr "เติมเงินจากบัตรใหม่ เติมเงินจากบัตรเดิม"
+
+msgid "Text Editor"
+msgstr "เครื่องมือแก้ไขข้อความ"
+
+msgid "Edit page"
+msgstr "แก้ไขหน้า"
+
+msgid "Cannot open %s: %s"
+msgstr "ไม่สามารถเปิด %s ได้: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "นี่ดูเหมือนแฟ้มไบนารี: แสดงเป็นอ่านได้เท่านั้น"
+
+msgid "Start an empty file"
+msgstr "เริ่มต้นแฟ้มว่าง เริ่มจากแฟ้มที่ว่างอยู่"
+
+msgid "Open a file…"
+msgstr "เปิดแฟ้ม…"
+
+msgid "Choose with the file manager"
+msgstr "เลือกด้วยโปรแกรมจัดการไฟล์"
+
+msgid "Open a text file"
+msgstr "เปิดแฟ้มข้อความ"

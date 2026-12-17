@@ -1,0 +1,273 @@
+# greyscale: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%d מתוך %d"
+
+msgid "One moment"
+msgstr "חכה רגע"
+
+msgid "Page or file %d of %d"
+msgstr "עמוד או קובץ %d מתוך %d"
+
+msgid "%s saved so far"
+msgstr "%s נשמר עד כה"
+
+msgid "Making it grey"
+msgstr "הופך אותו לאפור"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "קומיקס ארוך לוקח כמה דקות, אבל קומיקס קצר לוקח כמה שעות. אתה יכול לעצור בכל עת: מה שסיים נשאר, והקובץ שבו אתה עובד שומרים על צבעי."
+
+msgid "Stop"
+msgstr "עצירה"
+
+msgid "not enough free space on the card"
+msgstr "אין מספיק מקום פנוי על הכרטיס"
+
+msgid "%s (grey)"
+msgstr "%s (אפור)"
+
+msgid "%s grey now (%s)."
+msgstr "%s אפור עכשיו (%s)."
+
+msgid "file is"
+msgstr "הקובץ הוא"
+
+msgid "files are"
+msgstr "קבצים הם"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s הפך ל%s: %s%% פחות."
+
+msgid "%s grey already."
+msgstr "%s כבר אפור."
+
+msgid "file was"
+msgstr "הקובץ היה"
+
+msgid "files were"
+msgstr "קבצים היו"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s נשאר כפי שהוא (פורמט שלא ניתן לכתוב בו, או שבור)."
+
+msgid "picture was"
+msgstr "התמונה הייתה"
+
+msgid "pictures were"
+msgstr "תמונות היו"
+
+msgid "Stopped: the rest was not changed."
+msgstr "עצרו: השאר לא השתנה."
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "שום דבר לא השתנה."
+
+msgid "Show"
+msgstr "הצגה"
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Not converted"
+msgstr "לא עברה"
+
+msgid "Done"
+msgstr "סיום"
+
+msgid "Nothing to do"
+msgstr "אין מה לעשות"
+
+msgid "%s selected"
+msgstr "%s נבחר"
+
+msgid "%s · tap to select"
+msgstr "%s · לחץ כדי לבחור"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "המקוריים מוחלפים: הצבעים נעלמים לנצח."
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "העתק האפורים הולכים ל\"תמונות/קנה מידה אפור\"; המקוריים נשארים."
+
+msgid "Convert"
+msgstr "המיר"
+
+msgid "Pictures"
+msgstr "תמונות"
+
+msgid "All"
+msgstr "הכול"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "עדיין אין תמונות. הורידו חלק מהם עם הדפדפן או עם יישום ההורדות, או העתקתם אותם דרך USB, FTP או KDE Connect, ואז חזור לכאן."
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"רק התמונות משתנות; הטקסט, ההערות והמקום שלך בספר נשארים.\n"
+"\n"
+"החלף: הגרסה האפורה לוקחת את מקומו של הספר. שמור על שניהם: הוא מופיע ליד זה כ- \"."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s שוב בעמוד 1."
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "קובץ CBR הופך לקובץ CBZ ומתחיל"
+
+msgid "CBR files become CBZ files and start"
+msgstr "קבצי CBR הופכים לקובצי CBZ והתחלה"
+
+msgid "book or comic"
+msgstr "ספר או קומיקס"
+
+msgid "books and comics"
+msgstr "ספרים וקומיקס"
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Keep both"
+msgstr "תשמרי על שניהם"
+
+msgid "Replace"
+msgstr "תחליף"
+
+msgid "Search: “%s”"
+msgstr "חיפוש: “%s”"
+
+msgid "Search…"
+msgstr "חיפוש…"
+
+msgid "Title, author or series"
+msgstr "כותרת, מחבר או סדרה"
+
+msgid "Search books"
+msgstr "חיפוש ספרים"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Show everything"
+msgstr "תראה הכל"
+
+msgid "Show books only"
+msgstr "להראות רק ספרים"
+
+msgid "Show comics only"
+msgstr "להראות רק קומיקסים"
+
+msgid "Select all shown"
+msgstr "בחר את כל מה שמוצג"
+
+msgid "For a whole series: search for it first"
+msgstr "עבור סדרה שלמה: חפשו את זה קודם"
+
+msgid "Select none"
+msgstr "בחר אף אחד"
+
+msgid "Books & comics"
+msgstr "ספרים וקומיקס"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "עדיין אין קבצי EPUB, CBZ או CBR בספרייה. (ספרים בפורמט PDF ו-MOBI אינם יכולים להשתנות"
+
+msgid "Nothing matches."
+msgstr "שום דבר לא מתאים."
+
+msgid "High"
+msgstr "גבוה"
+
+msgid "Largest files"
+msgstr "הקבצים הגדולים ביותר"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "No visible difference on this screen"
+msgstr "אין הבדל נראה על המסך הזה"
+
+msgid "Small"
+msgstr "קטן"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "הקובצים הקטנים ביותר; דפוסים עדינים מאבדים מעט"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "מקבצים הורודים, תמונות ותיקיות אחרות שלך"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "תמונות בתוך קובצי EPUB, CBZ ו-CBR"
+
+msgid "Keep the original pictures"
+msgstr "שמור את התמונות המקוריות"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "כבה: התמונה האפורה לוקחת את מקומה של התמונה המקורית"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "על: עותקים באפור הולכים ל-Photos/Greyscale"
+
+msgid "Shrink to the screen"
+msgstr "התכווצו למסך"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "גדול מ-%s × %s: נפתח במהירות, אך עם פחות פרטים להזזה"
+
+msgid "Stronger contrast"
+msgstr "ניגודיות חזקה יותר"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "האפור הכהה ביותר הופך לשחור, והלבן הבהיר ביותר ללבן"
+
+msgid "Quality of JPEG pictures"
+msgstr "איכות תמונות JPEG"
+
+msgid "That file is gone"
+msgstr "הקובץ הזה נעלם"
+
+msgid "Make its pictures grey?"
+msgstr "תעשה את התמונות שלה אפורות?"
+
+msgid "Grey already"
+msgstr "כבר גריי"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "ל-%s אין צבע. אין מה לעשות."
+
+msgid "Make this picture grey?"
+msgstr "תעשה את התמונה הזו אפורה?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"העתק זה ילך ל-Photos/Grayscale, והעתק זה יתאים ל-Pictures/Grayscale."
+
+msgid "Make a copy"
+msgstr "תעשה עותק"
+
+msgid "Greyscale"
+msgstr "בגווני אפור"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "המסך הזה מראה גוונים של אפור. ללא צבע, קבצים הם קטנים יותר ונפתחים מהר יותר."

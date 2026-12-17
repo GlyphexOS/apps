@@ -1,0 +1,326 @@
+# calendar: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "(no title)"
+msgstr "(无标题 )"
+
+msgid "All day"
+msgstr "全天"
+
+msgid "the server answered %d"
+msgstr "服务器回复了 %d"
+
+msgid "not a calendar"
+msgstr "不是日历"
+
+msgid "Does not repeat"
+msgstr "不重复"
+
+msgid "Every day"
+msgstr "每天"
+
+msgid "Every weekday (Monday to Friday)"
+msgstr "每个工作日(周一至周五)"
+
+msgid "Every week"
+msgstr "每周一次"
+
+msgid "Every two weeks"
+msgstr "每两周一次"
+
+msgid "Every month, on this date"
+msgstr "每月的这个日子，每个月都有这一天"
+
+msgid "Every month, on this weekday"
+msgstr "每个月的这个工作日"
+
+msgid "Every year"
+msgstr "每年都会"
+
+msgid "until %s"
+msgstr "直到 %s"
+
+msgid "Repeats"
+msgstr "重复"
+
+msgid "None"
+msgstr "无"
+
+msgid "When it starts"
+msgstr "当它开始时"
+
+msgid "5 minutes before"
+msgstr "5分钟前"
+
+msgid "10 minutes before"
+msgstr "10分钟前"
+
+msgid "30 minutes before"
+msgstr "30分钟前"
+
+msgid "1 hour before"
+msgstr "1小时前"
+
+msgid "2 hours before"
+msgstr "2小时前"
+
+msgid "1 day before"
+msgstr "1天前"
+
+msgid "2 days before"
+msgstr "2天前"
+
+msgid "%d minutes before"
+msgstr "%d 分钟前"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Hour"
+msgstr "小时"
+
+msgid "Minutes"
+msgstr "会议记录"
+
+msgid "What is it?"
+msgstr "什么是？"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Starts"
+msgstr "开始"
+
+msgid "At"
+msgstr "阿特"
+
+msgid "Ends"
+msgstr "结束"
+
+msgid "Until and including"
+msgstr "至并包括"
+
+msgid "Repeat"
+msgstr "重复"
+
+msgid "Repeat until"
+msgstr "重复直到"
+
+msgid "for ever"
+msgstr "永远"
+
+msgid "For ever"
+msgstr "永远"
+
+msgid "Choose a day…"
+msgstr "选择一天…"
+
+msgid "Reminder"
+msgstr "提醒"
+
+msgid "Place"
+msgstr "地点"
+
+msgid "Note"
+msgstr "笔记"
+
+msgid "New event"
+msgstr "新事件"
+
+msgid "Change the event"
+msgstr "更改活动"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Reminder: %s"
+msgstr "提醒: %s"
+
+msgid "From the calendar “%s”"
+msgstr "来自日历 “ %s ”"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Only this day"
+msgstr "只有今天"
+
+msgid "This and all later ones"
+msgstr "这一条和以后的所有条款"
+
+msgid "The whole series"
+msgstr "整个系列"
+
+msgid "Delete “%s”?"
+msgstr "删除 “ %s ”？"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Copy to mine"
+msgstr "复制到我的"
+
+msgid "Copied to your own events"
+msgstr "复制到您自己的活动中"
+
+msgid "Event"
+msgstr "事件"
+
+msgid "read %s"
+msgstr "读取 %s"
+
+msgid "finished %s"
+msgstr "完成 %s"
+
+msgid "Nothing planned"
+msgstr "暂无安排"
+
+msgid "and %d more"
+msgstr "并且 %d 更多"
+
+msgid "What comes next"
+msgstr "接下来会发生什么"
+
+msgid "Nothing planned in the next year. Tap + to add something."
+msgstr "明年没有计划。 点击+按钮可添加内容。"
+
+msgid "today"
+msgstr "今天"
+
+msgid "tomorrow"
+msgstr "明天"
+
+msgid "in %s day"
+msgid_plural "in %s days"
+msgstr[0] "在%s天"
+
+msgid "Address of the calendar"
+msgstr "日历的地址"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Loading the calendar…"
+msgstr "加载日历…"
+
+msgid "Not added"
+msgstr "未添加"
+
+msgid ""
+"%s\n"
+"\n"
+"Use the address that ends in .ics: in Google Calendar it is the “Secret address in iCal format” of the calendar's settings; in Nextcloud “Copy subscription link”."
+msgstr ""
+"%s\n"
+"\n"
+"使用以.ics结尾的地址:在Google日历中,它是日历设置中的“iCal格式的秘密地址 ” ; 在Nextcloud中,它是“复制订阅链接 ” 。"
+
+msgid "%s added"
+msgstr "%s 已添加"
+
+msgid "Jewish holidays"
+msgstr "犹太节日"
+
+msgid "Muslim holidays"
+msgstr "穆斯林节日"
+
+msgid "Christian holidays"
+msgstr "基督教节日"
+
+msgid "Hindu holidays"
+msgstr "印度教节日"
+
+msgid "Holidays"
+msgstr "假期"
+
+msgid "Not loaded: %s"
+msgstr "未装载: %s"
+
+msgid "Loaded %s"
+msgstr "加载了 %s"
+
+msgid "Rename…"
+msgstr "重命名…"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Add a calendar by its address…"
+msgstr "通过地址添加日历…"
+
+msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
+msgstr "谷歌、Nextcloud、iCloud、任何.ics地址。 仅在此显示,未更改。"
+
+msgid "Add holidays…"
+msgstr "添加假日…"
+
+msgid "Of a country or a religion"
+msgstr "一个国家或宗教的"
+
+msgid "Load the calendars again"
+msgstr "重新加载日历"
+
+msgid "Done by itself when you open the app and a day has passed"
+msgstr "当你打开应用程序,一天过去了,它就会自动完成"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Show how much I read"
+msgstr "显示我读了多少"
+
+msgid "A small bar in the month, and the books finished on a day"
+msgstr "一个月里有一个小酒吧,书在一天内都写完了"
+
+msgid "Import an .ics file…"
+msgstr "导入一个"
+
+msgid "Choose a calendar file"
+msgstr "选择日历文件"
+
+msgid "Export my events"
+msgstr "导出我的活动"
+
+msgid "As Documents/Calendar.ics"
+msgstr "如Documents/Calendar"
+
+msgid "Saved as Documents/Calendar.ics"
+msgstr "保存为Documents/Calendar"
+
+msgid "Calendars"
+msgstr "日历"
+
+msgid "Tap to show or hide, hold to rename or remove"
+msgstr "点击显示或隐藏,按住重命名或删除"
+
+msgid "Week"
+msgstr "周"
+
+msgid "List"
+msgstr "列表"
+
+msgid "Month"
+msgstr "月"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Today"
+msgstr "今天"
+
+msgid "No events in that file."
+msgstr "该文件中没有事件。"
+
+msgid "Add %d event?"
+msgid_plural "Add %d events?"
+msgstr[0] "添加%d个活动？"

@@ -1,0 +1,290 @@
+# feeds: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "World news"
+msgstr "विश्व समाचार"
+
+msgid "Technology"
+msgstr "प्रौद्योगिकी"
+
+msgid "Science"
+msgstr "विज्ञान"
+
+msgid "Books and culture"
+msgstr "पुस्तकें और संस्कृति"
+
+msgid "E-readers and manga"
+msgstr "ई-रिडर और मंगा"
+
+msgid "Comics"
+msgstr "कॉमिक्स"
+
+msgid "Essays and long reads"
+msgstr "निबंध और लंबे पढ़ने"
+
+msgid "%d new article"
+msgid_plural "%d new articles"
+msgstr[0] "%d नया लेख"
+msgstr[1] "%dनए लेख"
+
+msgid "Wi-Fi is off. Switch it on in the top bar to get the news."
+msgstr "वाई-फाई बंद है। समाचार पाने के लिए शीर्ष पट्टी में इसे चालू करें।"
+
+msgid "Looking for news…"
+msgstr "खबरों की तलाश में…"
+
+msgid "Nothing new"
+msgstr "नया कुछ नहीं"
+
+msgid "%d feed did not answer"
+msgid_plural "%d feeds did not answer"
+msgstr[0] "%d फीड ने जवाब नहीं दिया"
+msgstr[1] "%d फीड ने जवाब नहीं दिया"
+
+msgid "Open in the Browser"
+msgstr "ब्राउज़र में खोलें"
+
+msgid "Install the Browser from the App Store to open web pages. The address was copied."
+msgstr "वेब पेज खोलने के लिए एप्पल स्टोर से ब्राउज़र स्थापित करें। पता की नक़ल कर ली गई है।"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
+msgstr "यह फीड केवल शीर्षक भेजता है। पृष्ठ के बीच में टैप करें, फिर पूरा पाठ।"
+
+msgid "Loading the whole article…"
+msgstr "पूरा लेख लोड हो रहा है…"
+
+msgid "Not loaded: %s"
+msgstr "लोड नहीं: %s"
+
+msgid "No article text was found on the page. The Browser can show it."
+msgstr "इस पृष्ठ पर कोई लेख पाठ नहीं मिला। ब्राउज़र इसे दिखा सकता है।"
+
+msgid "The last article"
+msgstr "आखिरी लेख"
+
+msgid "The first article"
+msgstr "पहला लेख"
+
+msgid "Copy the address"
+msgstr "पता की नक़ल करें"
+
+msgid "Copied"
+msgstr "कॉपी हुआ"
+
+msgid "Starred"
+msgstr "स्टारर"
+
+msgid "Star"
+msgstr "स्टार"
+
+msgid "Kept under Starred"
+msgstr "स्टार्ड के तहत रखा गया"
+
+msgid "No longer starred"
+msgstr "अब स्टार नहीं है"
+
+msgid "Full text"
+msgstr "पूरा पाठ"
+
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgid "Text"
+msgstr "पाठ"
+
+msgid "Text size"
+msgstr "पाठ का आकार"
+
+msgid "Next"
+msgstr "आगे"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Unread"
+msgstr "अपठित"
+
+msgid "Mark everything here as read?"
+msgstr "यहाँ सब कुछ पढ़ा चिह्नित करें?"
+
+msgid "Mark as read"
+msgstr "पढ़ा चिह्नित करें"
+
+msgid "Nothing unread."
+msgstr "कुछ भी नहीं."
+
+msgid "Nothing here yet."
+msgstr "अभी यहाँ कुछ नहीं है।"
+
+msgid "Add a feed"
+msgstr "एक फीड जोड़ें"
+
+msgid "The address of a feed or a website"
+msgstr "एक फ़ीड या वेबसाइट का पता"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Looking for feeds…"
+msgstr "फीड्स की तलाश कर रहा है…"
+
+msgid "No feed was found there."
+msgstr "वहां कोई फीड नहीं मिला।"
+
+msgid "%s added"
+msgstr "%s जोड़ा गया"
+
+msgid "Added, but not loaded yet: %s"
+msgstr "जोड़ा गया, लेकिन अभी लोड नहीं किया गया: %s"
+
+msgid "Which one?"
+msgstr "कौन सा?"
+
+msgid "Tap to switch on or off"
+msgstr "चालू या बंद करने के लिए टैप करें"
+
+msgid "%d feed"
+msgid_plural "%d feeds"
+msgstr[0] "%d फीड"
+msgstr[1] "%d फीड"
+
+msgid "%d on"
+msgstr "%d पर"
+
+msgid "Another feed…"
+msgstr "एक और फीड…"
+
+msgid "By the address of the feed or the website"
+msgstr "फ़ीड या वेबसाइट के पता से"
+
+msgid "Import an OPML file…"
+msgstr "एक OPML फ़ाइल आयात करें…"
+
+msgid "The list of feeds from another reader"
+msgstr "अन्य रीडर से फ़ीड की सूची"
+
+msgid "Choose an OPML file"
+msgstr "एक OPML फ़ाइल चुनें"
+
+msgid "Add feeds"
+msgstr "फ़ीड जोड़ें"
+
+msgid "Don't notify about new articles"
+msgstr "नए लेखों के बारे में सूचित न करें"
+
+msgid "Notify about new articles"
+msgstr "नए लेखों के बारे में सूचित करें"
+
+msgid "Looking for news in the background is now on."
+msgstr "अब पृष्ठभूमि में समाचारों की तलाश चल रही है।"
+
+msgid "Show what the feed sends"
+msgstr "दिखाएँ कि फ़ीड क्या भेजता है"
+
+msgid "Always load the whole article"
+msgstr "हमेशा पूरा लेख लोड करें"
+
+msgid "Folder…"
+msgstr "फ़ोल्डर…"
+
+msgid "Folder"
+msgstr "फ़ोल्डर"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Rename…"
+msgstr "नाम बदलें…"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Remove"
+msgstr "निकालें"
+
+msgid "Remove %s?"
+msgstr "%s को हटाएँ?"
+
+msgid "Its articles are deleted, starred ones too."
+msgstr "इसके लेख मिटाए जाते हैं, स्टारेड भी।"
+
+msgid "Look for news in the background"
+msgstr "पृष्ठभूमि में समाचारों के लिए देखो"
+
+msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
+msgstr "जबकि रीडर जागता है और वाई-फाई पर है। एक छोटी सी बैटरी का उपयोग करता है।"
+
+msgid "How often"
+msgstr "कितनी बार"
+
+msgid "every %s"
+msgstr "हर %s"
+
+msgid "Notifications"
+msgstr "सूचनाएँ"
+
+msgid "For the feeds you chose: hold a feed on the first screen"
+msgstr "आपके द्वारा चुने गए फीड के लिए: पहले स्क्रीन पर एक फीड को पकड़े रखें"
+
+msgid "Pictures"
+msgstr "चित्र"
+
+msgid "Export the list of feeds"
+msgstr "फ़ीडों की सूची निर्यात करें"
+
+msgid "As an OPML file in Documents"
+msgstr "दस्तावेजों में एक ओपीएमएल फ़ाइल के रूप में"
+
+msgid "Saved as Documents/Feeds.opml"
+msgstr "इस रूप में सहेजा गया Documents/Feeds"
+
+msgid "Delete loaded pictures"
+msgstr "लोड की गई छवियों को मिटाएँ"
+
+msgid "Deleted"
+msgstr "हटाया गया"
+
+msgid "Settings"
+msgstr "सेटिंग"
+
+msgid "Feeds"
+msgstr "फीड्स"
+
+msgid "Choose feeds"
+msgstr "फ़ीड चुनें"
+
+msgid "News, science, books, comics, in many languages; or any website"
+msgstr "समाचार, विज्ञान, किताबें, कॉमिक बुक, कई भाषाओं में; या किसी भी वेबसाइट"
+
+msgid "All articles"
+msgstr "सभी लेख"
+
+msgid "Checked %s"
+msgstr "%s चेक किया गया"
+
+msgid "Not loaded yet"
+msgstr "अभी लोड नहीं हुआ है"
+
+msgid "Last look: %s"
+msgstr "आखिरी नज़र: %s"
+
+msgid "%d feed added"
+msgid_plural "%d feeds added"
+msgstr[0] "%d फीड जोड़ा गया"
+msgstr[1] "%d फीड जोड़े गए"
+
+msgid "not a feed"
+msgstr "एक फीड नहीं है"
+
+msgid "the server answered %d"
+msgstr "सर्वर ने जवाब दिया %d"
+
+msgid "the feed could not be read"
+msgstr "फ़ीड पढ़ा नहीं जा सका"

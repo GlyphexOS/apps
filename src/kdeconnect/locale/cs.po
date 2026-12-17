@@ -1,0 +1,168 @@
+# kdeconnect: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Kobo Clara HD"
+msgstr "Kobo Clara HD"
+
+msgid "Wants to pair with this reader"
+msgstr "Chce se spárovat s touto čtečkou"
+
+msgid "Waiting: accept the request on the computer"
+msgstr "Čekání: přijmout požadavek na počítači"
+
+msgid "Paired · connected%s"
+msgstr "Spárováno · připojeno%s"
+
+msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
+msgstr "Spárováno · nyní nedostupné (stejná Wi-Fi? KDE Connect běží?"
+
+msgid "Found in your network · not paired"
+msgstr "Nalezeno ve vaší síti · nespárováno"
+
+msgid "Connecting…"
+msgstr "Připojování…"
+
+msgid "Seen in your network"
+msgstr "Viděno ve vaší síti"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Not running: %s"
+msgstr "Neběží: %s"
+
+msgid "unknown error"
+msgstr "neznámá chyba"
+
+msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
+msgstr "Wi-Fi je vypnuté nebo není připojeno: počítače mohou najít čtečku pouze v síti Wi-Fi."
+
+msgid "Visible as “%s” in KDE Connect%s"
+msgstr "Viditelné jako „%s“ v KDE Connect%s"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Search again"
+msgstr "Zkuste hledat znovu"
+
+msgid "Clipboard…"
+msgstr "Schránka…"
+
+msgid "Devices"
+msgstr "Zařízení"
+
+msgid ""
+"No computer found yet.\n"
+"\n"
+"Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
+msgstr ""
+"Zatím nebyl nalezen žádný počítač.\n"
+"\n"
+"Nainstalujte si do počítače KDE Connect (Linux: balíček kdeconnect; Windows a macOS: kdeconnect.kde.org; GNOME: rozšíření GSConnect) a připojte jej ke stejné síti Wi-Fi jako čtečku. Čtečka se pak objeví v seznamu zařízení jako „%s“: spárujte ji odtud nebo zde."
+
+msgid "Accept"
+msgstr "Přijmout"
+
+msgid "Decline"
+msgstr "Zamítnuto"
+
+msgid "Send file"
+msgstr "Odeslat soubor"
+
+msgid "More"
+msgstr "Další"
+
+msgid "Pair"
+msgstr "Pár"
+
+msgid "Files"
+msgstr "Soubory"
+
+msgid "from %s"
+msgstr "od %s"
+
+msgid "to %s"
+msgstr "to %s"
+
+msgid "failed: %s"
+msgstr "selhalo: %s"
+
+msgid "Pair with %s?"
+msgstr "Spárovat s %s?"
+
+msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
+msgstr "Počítač pak může odesílat soubory a svou schránku do této čtečky a získá to, co sem zkopírujete. Soubory cookie přijmeme pouze v případě, že jste o ně požádali na tomto počítači."
+
+msgid "Paired with %s"
+msgstr "Spárováno s %s"
+
+msgid "Send to %s"
+msgstr "Odeslat na %s"
+
+msgid "No file manager"
+msgstr "Žádný správce souborů"
+
+msgid "Send the clipboard"
+msgstr "Odeslat schránku"
+
+msgid "What you copied last on the reader"
+msgstr "Co jste naposledy zkopírovali do čtečky"
+
+msgid "Sent"
+msgstr "Posl"
+
+msgid "Ping"
+msgstr "Ping"
+
+msgid "A notification on the computer"
+msgstr "Oznámení na počítači"
+
+msgid "Pinged"
+msgstr "Pingováno"
+
+msgid "Unpair"
+msgstr "Oddělit"
+
+msgid "Forget this computer"
+msgstr "Zapomeňte na tento počítač"
+
+msgid "Unpair %s?"
+msgstr "Zrušit párování %s?"
+
+msgid "It can no longer send anything until you pair again."
+msgstr "Nemůže již nic posílat, dokud se znovu nespárujete."
+
+msgid "Name of this reader"
+msgstr "Název této čtečky"
+
+msgid "How the reader appears in KDE Connect on your computers."
+msgstr "Jak se čtečka zobrazuje v KDE Connect na vašich počítačích."
+
+msgid "Looking for computers…"
+msgstr "Hledám počítače…"
+
+msgid "Clipboard"
+msgstr "Schránka"
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Paired"
+msgstr "Spárované"
+
+msgid "Accept the request on the computer"
+msgstr "Přijměte požadavek v počítači"
+
+msgid "The pairing request has expired: pair again from the computer"
+msgstr "Platnost požadavku na párování vypršela: znovu proveďte párování z počítače"
+
+msgid "Sending…"
+msgstr "Odesílání…"
+
+msgid "Sending %s files…"
+msgstr "Odesílání souborů %s…"

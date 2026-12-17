@@ -1,0 +1,69 @@
+# minesweeper: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Beginner"
+msgstr "Acemi"
+
+msgid "Intermediate"
+msgstr "Orta düzeyde"
+
+msgid "Expert"
+msgstr "Uzman"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Cleared!"
+msgstr "Temiz!"
+
+msgid "Boom!"
+msgstr "Boom!"
+
+msgid "Time %s s%s"
+msgstr "Zaman %s s%s"
+
+msgid " · a new best time"
+msgstr " · yeni en iyi zaman"
+
+msgid "You opened a mine."
+msgstr "Bir maden açtın."
+
+msgid "Look"
+msgstr "Bak"
+
+msgid "New game"
+msgstr "Yeni oyun"
+
+msgid "%s · %s mines left"
+msgstr "Geride %s · %s mayın kaldı"
+
+msgid "  ·  best %s s"
+msgstr "  ·  en iyi %s s"
+
+msgid "Flag: on"
+msgstr "Bayrak: açar"
+
+msgid "Flag: off"
+msgstr "Bayrak: kapalı"
+
+msgid "Level"
+msgstr "Seviye"
+
+msgid "%s x %s, %s mines%s"
+msgstr "%s x %s, %s mayın%s"
+
+msgid " · best %s s"
+msgstr " · en iyi %s s"
+
+msgid "%s x %s, %s mines (tap to change)"
+msgstr "%s x %s, %s mayın (değiştirmek için dokun)"
+
+msgid "Columns, rows, mines"
+msgstr "Sütunlar, sıralar, madenler"
+
+msgid "Play"
+msgstr "Oyna"

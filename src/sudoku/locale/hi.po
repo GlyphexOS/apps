@@ -1,0 +1,101 @@
+# sudoku: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Easy"
+msgstr "आसान"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Hard"
+msgstr "कठिन"
+
+msgid "Expert"
+msgstr "विशेषज्ञ"
+
+msgid "%s hint"
+msgid_plural "%s hints"
+msgstr[0] "%s इशारा"
+msgstr[1] "%s संकेत"
+
+msgid "  ·  best %s"
+msgstr "  ·  सर्वश्रेष्ठ %s"
+
+msgid "Solved!"
+msgstr "हल!"
+
+msgid "Time %s%s%s"
+msgstr ""
+
+msgid " with %s hints"
+msgstr " %s संकेतों के साथ"
+
+msgid ""
+"\n"
+"A new best time."
+msgstr ""
+"\n"
+"एक नया सर्वश्रेष्ठ समय।"
+
+msgid "Look"
+msgstr "देखो"
+
+msgid "New puzzle"
+msgstr "नया पहेली"
+
+msgid "Notes: on"
+msgstr "नोट: पर"
+
+msgid "Notes: off"
+msgstr "नोट: ऑफ"
+
+msgid "Erase"
+msgstr "मिटा दो"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Hint"
+msgstr "संकेत"
+
+msgid "More"
+msgstr "और"
+
+msgid "Sudoku"
+msgstr "सुडोकू"
+
+msgid "Mistakes: shown at once"
+msgstr "त्रुटियाँ: एक साथ दिखाई देती हैं"
+
+msgid "Mistakes: hidden"
+msgstr "त्रुटियां: छिपी हुई"
+
+msgid "Tap to change"
+msgstr "बदलने के लिए टैप करें"
+
+msgid "Check the board"
+msgstr "बोर्ड पर देखो"
+
+msgid "No mistakes so far"
+msgstr "अभी तक कोई त्रुटि नहीं हुई है"
+
+msgid "%s wrong"
+msgstr "%s गलत है"
+
+msgid "%s square is"
+msgid_plural "%s squares are"
+msgstr[0] "%s वर्ग है"
+msgstr[1] "%sवर्ग हैं"
+
+msgid "Start this puzzle again"
+msgstr "इस पहेली को फिर से शुरू करें"
+
+msgid "Best times"
+msgstr "सबसे अच्छे समय"
+
+msgid "None yet"
+msgstr "अभी तक कोई नहीं"

@@ -1,0 +1,273 @@
+# greyscale: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d of %d"
+msgstr "%2$d में से %1$d"
+
+msgid "One moment"
+msgstr "एक मिनट रुको"
+
+msgid "Page or file %d of %d"
+msgstr "पृष्ठ या फ़ाइल %d / %d"
+
+msgid "%s saved so far"
+msgstr "%s अब तक सहेजा गया है"
+
+msgid "Making it grey"
+msgstr "इसे धूसर बना रहा है"
+
+msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
+msgstr "एक लंबी कॉमिक में कुछ मिनट लगते हैं। आप किसी भी समय रोक सकते हैं: जो काम पूरा हो गया है वह रहता है और जिस फ़ाइल पर काम किया जा रहा है उसका रंग बना रहता है।"
+
+msgid "Stop"
+msgstr "बंद करें"
+
+msgid "not enough free space on the card"
+msgstr "कार्ड पर पर्याप्त खाली जगह नहीं है"
+
+msgid "%s (grey)"
+msgstr "%s (भूरा)"
+
+msgid "%s grey now (%s)."
+msgstr "%s अब धूसर है (%s)।"
+
+msgid "file is"
+msgstr "फ़ाइल है"
+
+msgid "files are"
+msgstr "फ़ाइलें हैं"
+
+msgid "%s became %s: %s %% less."
+msgstr "%s बन गया %s: %s%% कम।"
+
+msgid "%s grey already."
+msgstr "%s पहले से ही धूसर है।"
+
+msgid "file was"
+msgstr "फ़ाइल थी"
+
+msgid "files were"
+msgstr "फ़ाइलें थीं"
+
+msgid "%s left as they are (a format this cannot write, or damaged)."
+msgstr "%s को वैसा ही छोड़ दिया गया जैसा है (एक प्रारूप जो लिख नहीं सकता है या क्षतिग्रस्त है)।"
+
+msgid "picture was"
+msgstr "तस्वीर थी"
+
+msgid "pictures were"
+msgstr "तस्वीरें थीं"
+
+msgid "Stopped: the rest was not changed."
+msgstr "रोक दिया गया: बाकी कुछ नहीं बदला था।"
+
+msgid "… and %s more"
+msgstr ""
+
+msgid "Nothing was changed."
+msgstr "कुछ भी नहीं बदला था।"
+
+msgid "Show"
+msgstr "दिखाएँ"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Not converted"
+msgstr "परिवर्तित नहीं किया गया"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Nothing to do"
+msgstr "कुछ भी नहीं करना है"
+
+msgid "%s selected"
+msgstr "%s चुना गया"
+
+msgid "%s · tap to select"
+msgstr "%s · चुनने के लिए टैप करें"
+
+msgid "The originals are replaced: the colours are gone for good."
+msgstr "मूल प्रतिस्थापन किया जाता है: रंग हमेशा के लिए चले गए हैं।"
+
+msgid "The grey copies go to Pictures/Greyscale; the originals stay."
+msgstr "ग्रे कॉपी Pictures/Greyscale में जाती हैं; मूल शेष रहते हैं।"
+
+msgid "Convert"
+msgstr "बदलें"
+
+msgid "Pictures"
+msgstr "चित्र"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
+msgstr "अभी तक कोई तस्वीर नहीं है। ब्राउज़र या डाउनलोड्स ऐप के साथ कुछ डाउनलोड करें, या उन्हें यूएसबी, एफटीपी या केडीई कनेक्ट पर कॉपी करें, फिर यहां वापस आएं।"
+
+msgid ""
+"Only the pictures change; text, notes and your place in the book stay.\n"
+"\n"
+"Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
+msgstr ""
+"सिर्फ तस्वीरें बदलती हैं; पाठ, नोट्स और किताब में आपका स्थान बना रहता है।\n"
+"\n"
+"बदलना: ग्रे संस्करण पुस्तक की जगह लेता है। दोनों को रखें: यह इसके बगल में \"."
+
+msgid ""
+"%s\n"
+"\n"
+"%s again at page 1."
+msgstr ""
+"%s\n"
+"\n"
+"%s फिर से पृष्ठ 1 पर।"
+
+msgid "CBR file becomes a CBZ file and starts"
+msgstr "CBR फ़ाइल एक CBZ फ़ाइल बन जाती है और शुरू होती है"
+
+msgid "CBR files become CBZ files and start"
+msgstr "CBR फ़ाइलें CBZ फ़ाइलें बन जाती हैं और शुरू होती हैं"
+
+msgid "book or comic"
+msgstr "पुस्तक या कॉमिक"
+
+msgid "books and comics"
+msgstr "पुस्तकें और कॉमिक बुक"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Keep both"
+msgstr "दोनों रख लो"
+
+msgid "Replace"
+msgstr "बदलो"
+
+msgid "Search: “%s”"
+msgstr "खोज: “%s”"
+
+msgid "Search…"
+msgstr "खोजें…"
+
+msgid "Title, author or series"
+msgstr "शीर्षक, लेखक या श्रृंखला"
+
+msgid "Search books"
+msgstr "किताबें खोजें"
+
+msgid "Search"
+msgstr "खोजें"
+
+msgid "Show everything"
+msgstr "सब कुछ दिखाओ"
+
+msgid "Show books only"
+msgstr "केवल किताबें दिखाएँ"
+
+msgid "Show comics only"
+msgstr "सिर्फ कॉमिक दिखाएँ"
+
+msgid "Select all shown"
+msgstr "दिखाए गए सभी को चुनें"
+
+msgid "For a whole series: search for it first"
+msgstr "पूरी श्रृंखला के लिए: पहले इसे ढूंढें"
+
+msgid "Select none"
+msgstr "कुछ भी न चुनें"
+
+msgid "Books & comics"
+msgstr "पुस्तकें और कॉमिक बुक"
+
+msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
+msgstr "अभी तक लाइब्रेरी में कोई ईपीयूबी, सीबीजेड या सीबीआर फ़ाइलें नहीं हैं। (पीडीएफ और एमओबी किताबें बदली नहीं जा सकती हैं"
+
+msgid "Nothing matches."
+msgstr "कुछ भी नहीं मिला।"
+
+msgid "High"
+msgstr "उच्च"
+
+msgid "Largest files"
+msgstr "सबसे बड़ी फ़ाइलें"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "No visible difference on this screen"
+msgstr "इस स्क्रीन पर कोई स्पष्ट अंतर नहीं है"
+
+msgid "Small"
+msgstr "छोटा"
+
+msgid "Smallest files; fine patterns lose a little"
+msgstr "सबसे छोटी फ़ाइलें; अच्छे पैटर्न थोड़ा खो जाते हैं"
+
+msgid "From Downloads, Pictures and your other folders"
+msgstr "डाउनलोड्स, तस्वीरें और आपके अन्य फ़ोल्डर से"
+
+msgid "The pictures inside EPUB, CBZ and CBR files"
+msgstr "EPUB, CBZ और CBR फ़ाइलों के अंदर की तस्वीरें"
+
+msgid "Keep the original pictures"
+msgstr "मूल तस्वीरें रखें"
+
+msgid "Off: the grey picture takes the place of the original"
+msgstr "बंद: मूल छवि की जगह धूसर छवि लेती है"
+
+msgid "On: grey copies go to Pictures/Greyscale"
+msgstr "चालू: धूसर प्रतियां Pictures/Greyscale में जाती हैं"
+
+msgid "Shrink to the screen"
+msgstr "स्क्रीन पर छोटा करें"
+
+msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
+msgstr "%s × %s से बड़ा: सबसे तेज़ खुलता है, लेकिन ज़ूम करने के लिए कम विवरण"
+
+msgid "Stronger contrast"
+msgstr "अधिक मजबूत अंतर"
+
+msgid "The darkest grey becomes black, the lightest white"
+msgstr "सबसे गहरा भूरा काला हो जाता है, सबसे हल्का सफेद"
+
+msgid "Quality of JPEG pictures"
+msgstr "JPEG छवियों की गुणवत्ता"
+
+msgid "That file is gone"
+msgstr "वह फ़ाइल चली गई है"
+
+msgid "Make its pictures grey?"
+msgstr "इसकी तस्वीरें धूसर करें?"
+
+msgid "Grey already"
+msgstr "पहले से ही ग्रे"
+
+msgid "%s has no colour in it. Nothing to do."
+msgstr "%s में कोई रंग नहीं है। कुछ भी नहीं करना है."
+
+msgid "Make this picture grey?"
+msgstr "इस छवि को धूसर करें?"
+
+msgid ""
+"%s%s · %s\n"
+"\n"
+"The copy would go to Pictures/Greyscale."
+msgstr ""
+"%s%s · %s\n"
+"\n"
+"यह प्रतिलिपि Pictures/Greyscale में जाएगी।"
+
+msgid "Make a copy"
+msgstr "एक प्रति बनाओ"
+
+msgid "Greyscale"
+msgstr "ग्रेस्केल"
+
+msgid "This screen shows greys. Without colour, files are smaller and open faster."
+msgstr "इस स्क्रीन पर ग्रे स्केल दिखाई दे रहे हैं। रंग के बिना, फ़ाइलें छोटी होती हैं और तेज़ी से खुलती हैं।"

@@ -1,0 +1,186 @@
+# texteditor: uk
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Не вдалося зберегти: %s"
+
+msgid "Saved"
+msgstr "Збережено"
+
+msgid "New text"
+msgstr "Новий текст"
+
+msgid "Lines %d–%d of %d%s%s"
+msgstr ""
+
+msgid " · CRLF"
+msgstr " · CRLF"
+
+msgid " · binary file (view only)"
+msgstr " · двійковий файл (тільки для перегляду)"
+
+msgid "Tap a line to edit it  ·  swipe or tap the sides to turn pages"
+msgstr "Натисніть рядок, щоб його редагувати  ·  перетягніть або натисніть на боки, щоб перегорнути сторінки"
+
+msgid "End of the file"
+msgstr "Кінець файлу"
+
+msgid "Line %s"
+msgstr "Рядок %s"
+
+msgid "Edit from here"
+msgstr "Редагувати тут"
+
+msgid "Insert a line above"
+msgstr "Вставити рядок вище"
+
+msgid "Insert a line below"
+msgstr "Вставити рядок нижче"
+
+msgid "Duplicate line"
+msgstr "Дублікат рядка"
+
+msgid "Delete line"
+msgstr "Вилучити рядок"
+
+msgid "This is a binary file: editing it would damage it"
+msgstr "Це двійковий файл: редагування його пошкодить його"
+
+msgid "Lines %d–%d"
+msgstr "Рядки %d–%d"
+
+msgid "The file is large: edit it part by part (tap a line)"
+msgstr "Файл великий: редагуйте його частину за частиною (натисніть на рядок)"
+
+msgid "Continued from the top"
+msgstr "Продовжується з верхньої частини"
+
+msgid "“%s” not found"
+msgstr "«%s» не знайдено"
+
+msgid "Find"
+msgstr "Знайти"
+
+msgid "Save as"
+msgstr "Зберегти як"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Replace %s?"
+msgstr "Замінити %s?"
+
+msgid "A file with that name exists there."
+msgstr "Там вже існує файл з такою назвою."
+
+msgid "Replace"
+msgstr "Замінити"
+
+msgid "Save changes to %s?"
+msgstr "Зберегти зміни до %s?"
+
+msgid "Your changes are lost otherwise."
+msgstr "В іншому випадку ваші зміни будуть втрачені."
+
+msgid "Don't save"
+msgstr "Не збирай"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Save as…"
+msgstr "Зберегти як…"
+
+msgid "Edit the whole file"
+msgstr "Редагувати весь файл"
+
+msgid "Go to line…"
+msgstr "Перейти до рядка…"
+
+msgid "Go to line (1–%s)"
+msgstr "Перейти до рядка (1–%s)"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Find next"
+msgstr "Знайти наступний"
+
+msgid "Don't wrap long lines"
+msgstr "Не обмотуйте довгі рядки"
+
+msgid "Wrap long lines"
+msgstr "Обгортати довгі лінії"
+
+msgid "Proportional font"
+msgstr "Пропорційний шрифт"
+
+msgid "Monospace font"
+msgstr "Шрифт однорозмірний"
+
+msgid "Text size…"
+msgstr "Розмір тексту…"
+
+msgid "Text size"
+msgstr "Розмір тексту"
+
+msgid "Small"
+msgstr "Малий"
+
+msgid "Medium"
+msgstr "Середній"
+
+msgid "Normal"
+msgstr "Звичайний"
+
+msgid "Large"
+msgstr "Великий"
+
+msgid "Extra large"
+msgstr "Дуже великий"
+
+msgid "Hide line numbers"
+msgstr "Сховати номери рядків"
+
+msgid "Show line numbers"
+msgstr "Показувати номери рядків"
+
+msgid "Use Unix line endings (LF)"
+msgstr "Використовувати кінці рядків Unix (LF)"
+
+msgid "Use Windows line endings (CRLF)"
+msgstr "Використовувати кінці рядків Windows (CRLF)"
+
+msgid "Format JSON"
+msgstr "Формат JSON"
+
+msgid "Reload from the card"
+msgstr "Перезавантажте карту"
+
+msgid "Text Editor"
+msgstr "Текстовий редактор"
+
+msgid "Edit page"
+msgstr "Редагувати сторінку"
+
+msgid "Cannot open %s: %s"
+msgstr "Неможливо відкрити %s: %s"
+
+msgid "This looks like a binary file: shown read-only"
+msgstr "Це виглядає як бінарний файл: показано тільки для читання"
+
+msgid "Start an empty file"
+msgstr "Почати з порожнього файлу"
+
+msgid "Open a file…"
+msgstr "Відкрити файл…"
+
+msgid "Choose with the file manager"
+msgstr "Виберіть за допомогою менеджера файлів"
+
+msgid "Open a text file"
+msgstr "Відкрити текстовий файл"

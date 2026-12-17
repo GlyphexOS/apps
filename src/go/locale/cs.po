@@ -1,0 +1,171 @@
+# go: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Beginner"
+msgstr "Začátečník"
+
+msgid "Easy"
+msgstr "Snadné"
+
+msgid "Medium"
+msgstr "Střední"
+
+msgid "Hard"
+msgstr "Těžké"
+
+msgid "Expert"
+msgstr "Expert"
+
+msgid "Thinks up to twelve seconds a move"
+msgstr "Přemýšlí až dvanáct sekund na tah"
+
+msgid "A draw"
+msgstr "Remíza"
+
+msgid "Black wins"
+msgstr "Černý vyhrává"
+
+msgid "White wins"
+msgstr "Bílý vyhrává"
+
+msgid "You win"
+msgstr "Vyhráli jste"
+
+msgid "The computer wins"
+msgstr "Počítač vyhrává"
+
+msgid "By %d points."
+msgstr "O %d bodů."
+
+msgid "By %s points."
+msgstr "O %s bodů."
+
+msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
+msgstr "Oblastní bodování: živé kameny a místa, která je obklopují. Malé čtverečky na hrací ploše ukazují, kdo co dostane; kameny s polem odlišné barvy jsou považovány za mrtvé."
+
+msgid "The computer passes"
+msgstr "Počítač projde"
+
+msgid "The computer gives up."
+msgstr "Počítač to vzdá."
+
+msgid "Go"
+msgstr "Přejít"
+
+msgid "New game"
+msgstr "Nová hra"
+
+msgid "Thinking…"
+msgstr "Přemýšlí…"
+
+msgid "The game is over"
+msgstr "Hra je u konce"
+
+msgid "Tap again to play there"
+msgstr "Klepnutím na něj znovu spustíte přehrávání"
+
+msgid "Black to play"
+msgstr "Černý hrát"
+
+msgid "White to play"
+msgstr "Bílý má na řadě"
+
+msgid "Your turn"
+msgstr "Jste na tahu"
+
+msgid "took %d"
+msgstr "trvalo %d"
+
+msgid "komi %s"
+msgstr "přijďte %s"
+
+msgid "Ko: play somewhere else first"
+msgstr "Ko: nejdřív si zahraj někde jinde"
+
+msgid "That stone would have no liberties"
+msgstr "Ten kámen by neměl žádné svobody"
+
+msgid "None"
+msgstr "Žádné"
+
+msgid "%d stones for Black"
+msgstr "%d kamenů pro černého"
+
+msgid "Board"
+msgstr "Deska"
+
+msgid "A quarter of an hour"
+msgstr "Čtvrt hodiny"
+
+msgid "Play against"
+msgstr "Hrát proti"
+
+msgid "The computer"
+msgstr "Počítač"
+
+msgid "A friend, on this reader"
+msgstr "Přítel, na této čtečce"
+
+msgid "Strength"
+msgstr "Síla"
+
+msgid "You are"
+msgstr "Jsi"
+
+msgid "Black (begins)"
+msgstr "Černý (začíná)"
+
+msgid "White"
+msgstr "Bílá"
+
+msgid "Handicap"
+msgstr "Handicap"
+
+msgid "Komi"
+msgstr "Komi"
+
+msgid "Points White gets for playing second"
+msgstr "Body bílý získává za hru jako druhý"
+
+msgid "Pass"
+msgstr "Prošel"
+
+msgid "Pass?"
+msgstr "- Prošel?"
+
+msgid "When both pass one after the other, the game ends and is counted."
+msgstr "Když oba projdou jeden po druhém, hra končí a počítá se."
+
+msgid "Undo"
+msgstr "Zpět"
+
+msgid "Hint"
+msgstr "Nápověda"
+
+msgid "Nothing left to gain: pass."
+msgstr "Nezbývá nic."
+
+msgid "Count"
+msgstr "Hrabě"
+
+msgid "Even"
+msgstr "Rovný"
+
+msgid "Black leads by %s"
+msgstr "Černý vede o %s"
+
+msgid "White leads by %s"
+msgstr "Bílý vede o %s"
+
+msgid "Rules"
+msgstr "Pravidla"
+
+msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
+msgstr "Hráči se střídají v umísťování kamene na bod. Spojené kameny bez prázdného bodu vedle sebe jsou odstraněny a nahrazeny jinými. Poloha se nesmí opakovat najednou (ko), ale musí být provedena v určitém pořadí. Pass, když už není co získat; po dvou pasech vyhrává ten, kdo drží více šachovnice a bílý dostane komi na vrchol."
+
+msgid "OK"
+msgstr "Dobře"

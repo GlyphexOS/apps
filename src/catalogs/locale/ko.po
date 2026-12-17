@@ -1,0 +1,285 @@
+# catalogs: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "75,000 free books, mostly English classics"
+msgstr "75,000권의 무료 도서가 있으며 대부분 영어 고전이다"
+
+msgid "Classics, carefully typeset and proofread"
+msgstr "신중하게 타이포세팅과 교정을 한 고전"
+
+msgid "Newest"
+msgstr "최신"
+
+msgid "Most popular"
+msgstr "가장 인기가 많습니다"
+
+msgid "Fiction"
+msgstr "소설"
+
+msgid "Science Fiction"
+msgstr "공상 과학 소설"
+
+msgid "Fantasy"
+msgstr "판타지"
+
+msgid "Mystery"
+msgstr "신비"
+
+msgid "Adventure"
+msgstr "모험"
+
+msgid "Philosophy"
+msgstr "철학"
+
+msgid "Poetry"
+msgstr "시"
+
+msgid "Drama"
+msgstr "드라마"
+
+msgid "Short stories"
+msgstr "단편소설"
+
+msgid "Children's"
+msgstr "어린이"
+
+msgid "Millions of scanned books, also comics and magazines"
+msgstr "수백만권의 스캔된 책, 만화책과 잡지도 있습니다"
+
+msgid "Most downloaded"
+msgstr "가장 많이 다운로드된 앱입니다"
+
+msgid "History"
+msgstr "기록"
+
+msgid "Comics"
+msgstr "만화"
+
+msgid "Pulp magazines"
+msgstr "펄프 잡지"
+
+msgid "Cookbooks"
+msgstr "요리책"
+
+msgid "Texts of the Wikimedia library, in your language"
+msgstr "위키미디어 도서관의 텍스트, 당신의 언어로"
+
+msgid "Books under Creative Commons licences"
+msgstr "크리에이티브 커먼즈 라이선스로 출판된 책"
+
+msgid "Research papers, as PDF"
+msgstr "연구 논문, PDF로"
+
+msgid "Computer science"
+msgstr "컴퓨터 과학"
+
+msgid "Physics"
+msgstr "물리학"
+
+msgid "Mathematics"
+msgstr "수학"
+
+msgid "Biology"
+msgstr "생물학"
+
+msgid "Economics"
+msgstr "경제학"
+
+msgid "In calibre: Connect/share > Start content server"
+msgstr "칼리버에서: 연결/공유 > 콘텐츠 서버 시작"
+
+msgid "Your Calibre-Web address"
+msgstr "귀하의 캘리브레 웹 주소입니다"
+
+msgid "The OPDS address from your Kavita account settings"
+msgstr "Kavita 계정 설정에서 OPDS 주소를 입력합니다"
+
+msgid "Comics and manga server"
+msgstr "만화 서버"
+
+msgid "calibre OPDS PHP server"
+msgstr "캘리버 OPDS PHP 서버"
+
+msgid "Another OPDS catalogue"
+msgstr "또 다른 OPDS 카탈로그입니다"
+
+msgid "By its address"
+msgstr "주소로 표시해주세요"
+
+msgid "In your library"
+msgstr "도서관에 있어요"
+
+msgid "“%s” is in your library"
+msgstr "“%s”가 라이브러리에 있습니다"
+
+msgid "Download failed"
+msgstr "다운로드에 실패했습니다"
+
+msgid "Not loaded: %s"
+msgstr "로드되지 않음: %s"
+
+msgid "the server sent something else"
+msgstr "서버가 다른 것을 보냈습니다"
+
+msgid "Loading “%s”"
+msgstr "“%s”를 불러오는 중입니다"
+
+msgid "Read"
+msgstr "읽기"
+
+msgid "Looking…"
+msgstr "찾고 있습니다…"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid "Nothing to download"
+msgstr "다운로드할 것이 없습니다"
+
+msgid "Other formats"
+msgstr "기타 형식"
+
+msgid "Formats"
+msgstr "형식"
+
+msgid "Search %s"
+msgstr "%s 검색"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+msgid "Set the user name and password: hold the server on the first screen."
+msgstr "사용자 이름과 암호를 설정하려면 첫 번째 화면에서 서버를 누르십시오."
+
+msgid "Nothing here"
+msgstr "아무것도 없어요"
+
+msgid "Filter"
+msgstr "필터"
+
+msgid "Wi-Fi is off. Switch it on in the top bar."
+msgstr "Wi-Fi가 꺼져 있습니다. 상단 막대에서 켜십시오."
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Search the free libraries"
+msgstr "자유 도서관을 검색하세요"
+
+msgid "Searching…"
+msgstr "검색 중…"
+
+msgid "Nothing found"
+msgstr "찾은 항목 없음"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Address"
+msgstr "주소"
+
+msgid "User name"
+msgstr "사용자 이름"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Try it"
+msgstr "한번 해보세요"
+
+msgid "Connecting…"
+msgstr "연결 중…"
+
+msgid "It works"
+msgstr "효과가 있어요"
+
+msgid "No connection"
+msgstr "연결이 안되어요"
+
+msgid ""
+"%s\n"
+"\n"
+"The reader and the computer must be on the same Wi-Fi. Does the address open in a browser?"
+msgstr ""
+"%s\n"
+"\n"
+"리더와 컴퓨터가 동일한 Wi-Fi에 연결되어 있어야 합니다. 주소가 브라우저에서 열리나요?"
+
+msgid "Remove this server"
+msgstr "이 서버를 제거합니다"
+
+msgid "New server"
+msgstr "새 서버"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "Which kind of server?"
+msgstr "어떤 종류의 서버?"
+
+msgid "Folder for books"
+msgstr "책을위한 폴더"
+
+msgid "Comics go to Manga, in a folder of their series"
+msgstr "만화는 그들의 시리즈의 폴더에서 만화로 이동합니다"
+
+msgid "Folder inside Books"
+msgstr "책 안에 있는 폴더입니다"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "The libraries on the first screen"
+msgstr "첫 번째 화면에 있는 라이브러리"
+
+msgid "Catalogs"
+msgstr "카탈로그"
+
+msgid "Loading"
+msgstr "로딩 중입니다"
+
+msgid "Your servers"
+msgstr "귀하의 서버"
+
+msgid "Add your calibre, Komga or Kavita"
+msgstr "칼리버, Komga 또는 Kavita를 추가하세요"
+
+msgid "Or any other catalogue with OPDS"
+msgstr "또는 OPDS를 사용하는 다른 카탈로그"
+
+msgid "Free libraries"
+msgstr "무료 도서관"
+
+msgid "the server wants a user name and password (or refuses these)"
+msgstr "서버가 사용자 이름과 암호를 요청하거나 거부합니다"
+
+msgid "the server answered %d"
+msgstr "서버가 %d 답변을 보냈습니다"
+
+msgid "not a catalogue"
+msgstr "카탈로그가 아닙니다"
+
+msgid "Show"
+msgstr "보기"
+
+msgid "this is not a catalogue (OPDS)"
+msgstr "이것은 카탈로그(OPDS)가 아닙니다"
+
+msgid "this catalogue has no search"
+msgstr "이 카탈로그에는 검색이 없습니다"

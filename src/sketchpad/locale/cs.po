@@ -1,0 +1,75 @@
+# sketchpad: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Could not save: %s"
+msgstr "Nelze uložit: %s"
+
+msgid "Saved “%s”"
+msgstr "„%s“ byl uložen”"
+
+msgid "Sketch %04d-%02d-%02d %02d.%02d"
+msgstr ""
+
+msgid "Sketch"
+msgstr "Sketch"
+
+msgid "Name this sketch"
+msgstr "Pojmenujte tuto skicu"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Please type a name"
+msgstr "Zadejte prosím jméno"
+
+msgid "A sketch with this name exists"
+msgstr "Náčrt s tímto názvem existuje"
+
+msgid "Save your changes?"
+msgstr "Uložit změny?"
+
+msgid "“%s” was changed."
+msgstr "„%s“ byl změněn."
+
+msgid "This sketch has not been saved."
+msgstr "Tento náčrt nebyl uložen."
+
+msgid "Discard"
+msgstr "Vyhoďte"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Clear the page?"
+msgstr "Vymazat stránku?"
+
+msgid "Undo brings the drawing back."
+msgstr "Undo vrátí kresbu zpět."
+
+msgid "Clear"
+msgstr "Vymazat"
+
+msgid "Sketchpad"
+msgstr "Skicák"
+
+msgid "New sketch"
+msgstr "Nová skica"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Rename sketch"
+msgstr "Přejmenovat skicu"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete “%s”?"
+msgstr "Smazat „%s“?"
+
+msgid "Close"
+msgstr "Zavřít"
