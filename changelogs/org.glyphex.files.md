@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.1.1 (2026-12-17)
+
+- The arrow beside the folder name goes to the folder above; in your home folder it is gone, Back in
+  the top bar closes the app.
+- Translations: missing texts added and wrong words corrected in all languages.
+
+## 1.1.0 (2026-12-17)
+
+- In 24 languages, right-to-left ones too (Settings > Language & time).
+
+## 1.0.0 (2026-12-10)
+
+- First version: browse, open, copy, move, rename and delete, open with any app.
