@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.4.0 (2026-12-18)
+
+- **DuckDuckGo**'s home page shows everything below the search box again (the
+  sections about the app, the comparison table, questions and answers).
+- **GitHub** and other sites built from web components work: their parts are started
+  as in other browsers, instead of staying empty or showing a black screen.
+- Sites built with React, Vue and similar now take over the page they were sent instead of
+  throwing it away and building it again (faster, and nothing goes missing).
+- Rounded corners, round pictures and buttons, and soft shadows (drawn as a fine
+  outline, so cards and search fields stand out on the gray page).
+- Decorations sites put before or after text (badges, separators between links, icons,
+  "required" stars) have their own size, spacing, borders and backgrounds.
+- Sites that hide their page until it is ready, or that add their styles bit by bit,
+  showed nothing or lost styles (only the first 44 style sheets were kept).
+- Things made invisible by a site (fully transparent) are no longer drawn.
+- Big pages built with React no longer stop with "stack overflow".
+- Sites that load parts of themselves later (with their own styles) finish loading
+  instead of showing a spinner forever.
+- Items a site puts in another order than in its text (`order`) appear in that order.
+- More sites that use modern script modules (import maps) run their scripts.
+- Pages behind Cloudflare's "Just a moment…" check (Stack Overflow, for example) still
+  cannot be opened.
+
 ## 1.3.0 (2026-12-18)
 
 - **Scrolling** follows the finger smoothly: only the newest position is drawn, with the quick
