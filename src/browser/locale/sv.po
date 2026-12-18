@@ -50,6 +50,12 @@ msgstr "Helsida (format, bilder)"
 msgid "Light mode (text only, faster)"
 msgstr "Ljusläge (endast text, snabbare)"
 
+msgid "Read page by page"
+msgstr "Läs sida för sida"
+
+msgid "Scroll instead of turning pages"
+msgstr "Rulla i stället för att vända sidor"
+
 msgid "Text size…"
 msgstr "Textstorlek…"
 
@@ -343,6 +349,12 @@ msgstr "Alltid serif"
 msgid "Search engine"
 msgstr "Sökmotor"
 
+msgid "Scrolling"
+msgstr "Rullning"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Dra sidorna upp och ner i stället för att vända dem. Även med knappen i fältet längst ner."
+
 msgid "Private browsing"
 msgstr "Privat surfning"
 
@@ -451,6 +463,9 @@ msgstr "Denna länk kräver JavaScript (aktiverat i webbläsarens inställningar
 msgid "Email and phone links cannot be opened here"
 msgstr "Länkar till e-post och telefon kan inte öppnas här"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google behöver sina skript för att söka: resultaten visas via Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Installera appen Nedladdningar för att öppna magnetlänkar"
 
@@ -523,6 +538,12 @@ msgstr "Text"
 msgid "Done"
 msgstr "Klart"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Rullning: dra sidan upp och ner"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Sida för sida: tryck på kanterna eller svep"
+
 msgid "End of the page"
 msgstr "Slut på sidan"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s annonser blockerade"
 msgid "%sPrivate"
 msgstr "%sPrivat"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo ville ha en robotkontroll: laddar de enkla resultaten i stället"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Webbplatsens skript misslyckades här: sidan visas utan dem"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (grundläggande)"
+msgid "Google results (through Startpage)"
+msgstr "Google-resultat (via Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Telefon (Chrome på Android)"

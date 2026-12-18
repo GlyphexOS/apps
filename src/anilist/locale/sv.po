@@ -389,8 +389,11 @@ msgstr "%s är kopierad. Med KDE Connect finns den också i din telefon eller da
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Inloggning på AniList sker på en telefon eller dator."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  En gång: öppna anilist.co/settings/developer och skapa en ny klient. Valfritt namn; som omdirigeringsadress skriv https://anilist.co/api/v2/oauth/pin. Det visar ett ID, ett kort nummer: skriv det nedan."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  En gång: öppna anilist.co/settings/developer och skapa en ny klient med valfritt namn. Klistra in den här som omdirigeringsadress (tryck på den för att kopiera):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniList visar sedan ett ID, ett kort nummer: skriv in det nedan."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  Öppna på telefonen eller datorn:"
@@ -407,6 +410,9 @@ msgstr "Konto"
 msgid "Looking at the public lists of %s"
 msgstr "Tittar på de publika listorna för %s"
 
+msgid "The redirect address"
+msgstr "Omdirigeringsadressen"
+
 msgid "The sign-in address"
 msgstr "Inloggningsadressen"
 
@@ -415,6 +421,9 @@ msgstr "Ange klient-ID"
 
 msgid "Client ID"
 msgstr "Kund-ID"
+
+msgid "Copy the redirect address"
+msgstr "Kopiera omdirigeringsadressen"
 
 msgid "Copy the sign-in address"
 msgstr "Kopiera inloggningsadressen"

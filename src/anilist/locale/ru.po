@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "Завершено"
 
 msgid "Paused"
-msgstr "На паузе"
+msgstr "Приостановлено"
 
 msgid "Dropped"
 msgstr "Брошено"
@@ -392,8 +392,11 @@ msgstr "Скопировано: %s. С KDE Connect это есть и на те�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Вход в AniList происходит на телефоне или компьютере; только токен, который он дает вам, попадает на считывающее устройство."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  Один раз: откройте anilist.co/settings/developer и создайте новый клиент. Любое имя; в качестве адреса перенаправления напишите https://anilist.co/api/v2/oauth/pin. На нем отображается идентификатор, короткий номер: введите его ниже."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  Один раз: откройте anilist.co/settings/developer и создайте новый клиент с любым именем. В качестве адреса перенаправления вставьте этот (нажмите, чтобы скопировать):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniList покажет ID — короткое число: введите его ниже."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  Откройте на телефоне или компьютере:"
@@ -410,6 +413,9 @@ msgstr "Счет"
 msgid "Looking at the public lists of %s"
 msgstr "Просмотр открытых списков %s"
 
+msgid "The redirect address"
+msgstr "Адрес перенаправления"
+
 msgid "The sign-in address"
 msgstr "Адрес для входа"
 
@@ -418,6 +424,9 @@ msgstr "Введите идентификатор клиента"
 
 msgid "Client ID"
 msgstr "ID клиента"
+
+msgid "Copy the redirect address"
+msgstr "Скопировать адрес перенаправления"
 
 msgid "Copy the sign-in address"
 msgstr "Копировать адрес для входа"

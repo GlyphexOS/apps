@@ -50,6 +50,12 @@ msgstr "Page complète (styles, images)"
 msgid "Light mode (text only, faster)"
 msgstr "Mode léger (texte uniquement, plus rapide)"
 
+msgid "Read page by page"
+msgstr "Lire page par page"
+
+msgid "Scroll instead of turning pages"
+msgstr "Faire défiler au lieu de tourner les pages"
+
 msgid "Text size…"
 msgstr "Taille du texte…"
 
@@ -343,6 +349,12 @@ msgstr "Toujours serif"
 msgid "Search engine"
 msgstr "Moteur de recherche"
 
+msgid "Scrolling"
+msgstr "Défilement"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Faire glisser les pages vers le haut et le bas au lieu de les tourner. Aussi avec le bouton de la barre du bas."
+
 msgid "Private browsing"
 msgstr "Navigation privée"
 
@@ -451,6 +463,9 @@ msgstr "Ce lien nécessite JavaScript (désactivé dans les paramètres du navig
 msgid "Email and phone links cannot be opened here"
 msgstr "Les liens de courriel et de téléphone ne peuvent pas être ouverts ici"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google a besoin de ses scripts pour chercher : ses résultats s'affichent via Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Installez l'application Téléchargements pour ouvrir les liens magnétiques"
 
@@ -523,6 +538,12 @@ msgstr "Texte"
 msgid "Done"
 msgstr "Terminé"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Défilement : faites glisser la page vers le haut et le bas"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Page par page : touchez les bords ou balayez"
+
 msgid "End of the page"
 msgstr "Fin de la page"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s annonces bloquées"
 msgid "%sPrivate"
 msgstr "%sPrivé"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo a demandé de prouver qu'on n'est pas un robot : chargement de ses résultats simples à la place"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Les scripts de ce site ont échoué ici : la page est affichée sans eux"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (de base)"
+msgid "Google results (through Startpage)"
+msgstr "Résultats Google (via Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Téléphone (Chrome sur Android)"

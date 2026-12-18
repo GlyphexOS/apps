@@ -74,8 +74,71 @@ msgstr "χρώμα %s%% θερμό"
 msgid "System Monitor"
 msgstr "Παρακολούθηση Συστήματος"
 
-msgid "Busiest tasks"
-msgstr "Πιο ενεργές διεργασίες"
+msgid "Tasks"
+msgstr "Εργασίες"
+
+msgid "Apps"
+msgstr "Εφαρμογές"
 
 msgid "Hardware"
 msgstr "Υλικό"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Δεν έχει μετρηθεί τίποτα από την τελευταία φόρτιση"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Από την τελευταία φόρτιση: %s με μπαταρία, %s σε αναστολή"
+
+msgid "Screen"
+msgstr "Οθόνη"
+
+msgid "Processor"
+msgstr "Επεξεργαστής"
+
+msgid "Touch screen"
+msgstr "Οθόνη αφής"
+
+msgid "Status light"
+msgstr "Λυχνία κατάστασης"
+
+msgid "Sleep"
+msgstr "Αναστολή"
+
+msgid "Standby base"
+msgstr "Βασική κατανάλωση"
+
+msgid "Apps and services"
+msgstr "Εφαρμογές και υπηρεσίες"
+
+msgid "Waiting"
+msgstr "Σε αναμονή"
+
+msgid "Ready to run"
+msgstr "Έτοιμη"
+
+msgid "Running"
+msgstr "Σε λειτουργία"
+
+msgid "Paused"
+msgstr "Σε παύση"
+
+msgid "In front"
+msgstr "Μπροστά"
+
+msgid "Open behind it"
+msgstr "Ανοιχτή από πίσω"
+
+msgid "In the background"
+msgstr "Στο παρασκήνιο"
+
+msgid "battery %d%%"
+msgstr "μπαταρία %d%%"
+
+msgid "Stop"
+msgstr "Διακοπή"
+
+msgid "Stop %s?"
+msgstr "Διακοπή της εφαρμογής %s;"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Κλείνει τώρα. Ό,τι έκανε στο παρασκήνιο σταματά μέχρι να την ανοίξετε ξανά."

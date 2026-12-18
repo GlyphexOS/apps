@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "完了"
 
 msgid "Paused"
-msgstr "一時停止中"
+msgstr "一時停止"
 
 msgid "Dropped"
 msgstr "中止"
@@ -386,8 +386,11 @@ msgstr "%sをコピーしました。KDE Connectがあればスマートフォ�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "AniListにログインするには携帯電話やコンピュータを使う必要があり、リーダーに入力されるのはそれによって得られたトークンだけです。"
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  一度：anilist.co/settings/developerを開き、新しいクライアントを作成。 任意の名前;リダイレクトアドレスとしてhttps://anilist.co/api/v2/oauth/pin.を書く。 短い番号のIDが表示されます。"
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  最初に一度だけ：anilist.co/settings/developer を開き、好きな名前で新しいクライアントを作ります。リダイレクトアドレスにはこれを貼り付けてください（タップでコピー）："
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniListにID（短い数字）が表示されます。下に入力してください。"
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  スマートフォンかパソコンで開く:"
@@ -404,6 +407,9 @@ msgstr "口座"
 msgid "Looking at the public lists of %s"
 msgstr "%s の公開リストを見ています"
 
+msgid "The redirect address"
+msgstr "リダイレクトアドレス"
+
 msgid "The sign-in address"
 msgstr "サインイン用アドレス"
 
@@ -412,6 +418,9 @@ msgstr "クライアントIDを入力してください"
 
 msgid "Client ID"
 msgstr "クライアントID"
+
+msgid "Copy the redirect address"
+msgstr "リダイレクトアドレスをコピー"
 
 msgid "Copy the sign-in address"
 msgstr "サインイン用アドレスをコピー"

@@ -74,8 +74,71 @@ msgstr "رنگ %s%% گرم"
 msgid "System Monitor"
 msgstr "مانیتور سیستم"
 
-msgid "Busiest tasks"
-msgstr "پرکارترین فرایندها"
+msgid "Tasks"
+msgstr "کارها"
+
+msgid "Apps"
+msgstr "برنامه‌ها"
 
 msgid "Hardware"
 msgstr "سخت افزار"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "از آخرین شارژ هنوز چیزی اندازه گرفته نشده"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "از آخرین شارژ: %s با باتری، %s در خواب"
+
+msgid "Screen"
+msgstr "صفحه‌نمایش"
+
+msgid "Processor"
+msgstr "پردازنده"
+
+msgid "Touch screen"
+msgstr "صفحهٔ لمسی"
+
+msgid "Status light"
+msgstr "چراغ وضعیت"
+
+msgid "Sleep"
+msgstr "خواب"
+
+msgid "Standby base"
+msgstr "مصرف پایه"
+
+msgid "Apps and services"
+msgstr "برنامه‌ها و سرویس‌ها"
+
+msgid "Waiting"
+msgstr "در انتظار"
+
+msgid "Ready to run"
+msgstr "آماده"
+
+msgid "Running"
+msgstr "در حال کار"
+
+msgid "Paused"
+msgstr "مکث شده"
+
+msgid "In front"
+msgstr "جلو"
+
+msgid "Open behind it"
+msgstr "باز در پشت"
+
+msgid "In the background"
+msgstr "در پس‌زمینه"
+
+msgid "battery %d%%"
+msgstr "باتری %d%%"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Stop %s?"
+msgstr "%s متوقف شود؟"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "اکنون بسته می‌شود. کاری که در پس‌زمینه می‌کرد تا وقتی دوباره بازش کنید متوقف می‌ماند."

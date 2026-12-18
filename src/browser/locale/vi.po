@@ -50,6 +50,12 @@ msgstr "Toàn trang (kiểu dáng, hình ảnh)"
 msgid "Light mode (text only, faster)"
 msgstr "Chế độ nhẹ (chỉ văn bản, nhanh hơn)"
 
+msgid "Read page by page"
+msgstr "Đọc từng trang"
+
+msgid "Scroll instead of turning pages"
+msgstr "Cuộn thay vì lật trang"
+
 msgid "Text size…"
 msgstr "Cỡ chữ…"
 
@@ -343,6 +349,12 @@ msgstr "Luôn dùng chữ có chân"
 msgid "Search engine"
 msgstr "Công cụ tìm kiếm"
 
+msgid "Scrolling"
+msgstr "Cuộn"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Kéo trang lên xuống thay vì lật. Cũng có thể dùng nút ở thanh dưới cùng."
+
 msgid "Private browsing"
 msgstr "Tìm kiếm riêng tư"
 
@@ -451,6 +463,9 @@ msgstr "Link này cần JavaScript (bật trong cài đặt trình duyệt)"
 msgid "Email and phone links cannot be opened here"
 msgstr "Các liên kết email và điện thoại không thể mở ở đây"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google cần các tập lệnh của mình để tìm kiếm: kết quả được hiển thị qua Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Cài đặt ứng dụng Downloads để mở các liên kết magnet"
 
@@ -523,6 +538,12 @@ msgstr "Văn bản"
 msgid "Done"
 msgstr "Xong"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Cuộn: kéo trang lên và xuống"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Từng trang: chạm vào hai bên hoặc vuốt"
+
 msgid "End of the page"
 msgstr "Cuối trang"
 
@@ -542,14 +563,23 @@ msgstr[0] "%s quảng cáo bị chặn"
 msgid "%sPrivate"
 msgstr "%sRiêng tư"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo yêu cầu kiểm tra robot: thay vào đó đang tải kết quả đơn giản"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Tập lệnh của trang này bị lỗi ở đây: trang được hiển thị không có chúng"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (cơ bản)"
+msgid "Google results (through Startpage)"
+msgstr "Kết quả Google (qua Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Điện thoại (Chrome trên Android)"

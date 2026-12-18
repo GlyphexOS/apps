@@ -106,6 +106,7 @@ struct http_req {
     const char *headers;         /* extra request headers ("Name: value\r\n"...), scripts' fetch/XHR */
     bool        script;          /* made by a page script (fetch/XHR): CORS-mode Sec-Fetch headers */
     bool        no_redirect;     /* fetch(..., {redirect: "manual"}) */
+    const char *user_agent;      /* NULL = the setting (1.2) */
     void (*progress)(void *ctx, size_t got, size_t total);
     void *ctx;
 };
@@ -252,11 +253,21 @@ struct style {
     float   gap_row, gap_col;
     int8_t  grid_span;           /* grid-column: 0/1 = one track, n = span n, -1 = the whole row */
     uint8_t masked;              /* mask-image: the background is an icon shape, not a box */
+    uint8_t border_clear;        /* bit per side: transparent (takes room, never drawn) (1.2) */
+    uint8_t bg_size;             /* background-size: 0 auto, 1 contain, 2 cover, 3 given (1.2) */
+    const char *bg_url;          /* background-image / mask-image url(), absolute (1.2) */
+    struct len bg_w, bg_h;       /* background-size lengths */
     bool    has_bg_image;
     struct custom_prop *vars;    /* custom properties (inherited) */
 };
 
 struct custom_prop { const char *name; const char *value; struct custom_prop *next; };
+
+/* svg.c (1.2) */
+bool svg_looks_like(const char *body, size_t len, const char *url, const char *content_type);
+bool svg_size(const char *body, size_t len, int *w, int *h);
+struct gfx_image *svg_rasterize(const char *body, size_t len, int want_w, int want_h, float scale, int *nat_w, int *nat_h);
+char *svg_markup(const struct node *n, uint8_t gray, size_t *len);
 
 struct sheet;
 struct sheet *css_parse(struct dom *d, const char *text, size_t n, const char *base_url, int origin,

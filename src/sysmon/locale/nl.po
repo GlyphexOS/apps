@@ -74,8 +74,71 @@ msgstr "kleur %s%% warm"
 msgid "System Monitor"
 msgstr "Systeemmonitor"
 
-msgid "Busiest tasks"
-msgstr "Drukste taken"
+msgid "Tasks"
+msgstr "Taken"
+
+msgid "Apps"
+msgstr "Apps"
 
 msgid "Hardware"
 msgstr "Hardware"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Sinds de laatste keer opladen nog niets gemeten"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Sinds de laatste keer opladen: %s op batterij, %s in slaapstand"
+
+msgid "Screen"
+msgstr "Scherm"
+
+msgid "Processor"
+msgstr "Processor"
+
+msgid "Touch screen"
+msgstr "Aanraakscherm"
+
+msgid "Status light"
+msgstr "Statuslampje"
+
+msgid "Sleep"
+msgstr "Slaapstand"
+
+msgid "Standby base"
+msgstr "Basisverbruik"
+
+msgid "Apps and services"
+msgstr "Apps en diensten"
+
+msgid "Waiting"
+msgstr "Wacht"
+
+msgid "Ready to run"
+msgstr "Klaar"
+
+msgid "Running"
+msgstr "Loopt"
+
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgid "In front"
+msgstr "Vooraan"
+
+msgid "Open behind it"
+msgstr "Erachter geopend"
+
+msgid "In the background"
+msgstr "Op de achtergrond"
+
+msgid "battery %d%%"
+msgstr "batterij %d%%"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Stop %s?"
+msgstr "%s stoppen?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Hij sluit nu. Wat hij op de achtergrond deed, stopt tot u hem weer opent."

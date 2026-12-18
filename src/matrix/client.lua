@@ -156,6 +156,25 @@ end
 
 function K.room_name(r) r.name = compute_name(r) return r.name end
 
+--- A person's picture (mxc) in a room: their member event, your own profile,
+--- or their profile (asked for once, lazily loaded members have none). nil:
+--- draw the initial.
+function K.user_avatar(uid, room_id)
+  local r = room_id and K.rooms[room_id]
+  local m = r and r.members and r.members[uid]
+  if m and m.avatar and m.avatar ~= "" then return m.avatar end
+  if uid == K.me then return K.profile and K.profile.avatar_url or nil end
+  K.profiles = K.profiles or {}
+  local p = K.profiles[uid]
+  if p == nil then
+    K.profiles[uid] = false
+    api.call("GET", "/_matrix/client/v3/profile/" .. enc(uid), nil, function(ok, data)
+      if ok and type(data) == "table" then K.profiles[uid] = data; changed("rooms") end
+    end)
+  end
+  return p and p.avatar_url or nil
+end
+
 --- The picture of a room for lists and headers: its own avatar, or for a
 --- direct chat (or a room with one other person) that person's picture,
 --- like other Matrix clients. nil = draw the initial.

@@ -69,7 +69,7 @@ msgid "It rings at that time, also when the reader sleeps. Open the app every fe
 msgstr "Nó sẽ rung vào lúc đó, cũng như khi người đọc đang ngủ. Mở ứng dụng mỗi vài ngày: thời gian chuyển động theo mùa."
 
 msgid "Place"
-msgstr "Địa điểm"
+msgstr "Nơi"
 
 msgid "Method"
 msgstr "Phương pháp"
@@ -450,6 +450,12 @@ msgstr "Hiển thị dưới mỗi câu và ở lại trên máy đọc"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Tối đa ba dòng dưới mỗi câu; nhấn một để loại bỏ nó"
+
+msgid "Loading a translation in your language: %s…"
+msgstr "Đang tải bản dịch bằng ngôn ngữ của bạn: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s đã sẵn sàng. Bản khác: Cài đặt > Văn bản > Bản dịch."
 
 msgid "Verse by verse with translation"
 msgstr "Từ câu đến câu với bản dịch"

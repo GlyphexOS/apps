@@ -74,8 +74,71 @@ msgstr "màu %s%% ấm"
 msgid "System Monitor"
 msgstr "Hệ thống giám sát"
 
-msgid "Busiest tasks"
-msgstr "Tác vụ bận nhất"
+msgid "Tasks"
+msgstr "Tác vụ"
+
+msgid "Apps"
+msgstr "Ứng dụng"
 
 msgid "Hardware"
 msgstr "Phần cứng"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Chưa đo được gì từ lần sạc cuối"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Từ lần sạc cuối: %s dùng pin, %s ngủ"
+
+msgid "Screen"
+msgstr "Màn hình"
+
+msgid "Processor"
+msgstr "Bộ xử lý"
+
+msgid "Touch screen"
+msgstr "Màn hình cảm ứng"
+
+msgid "Status light"
+msgstr "Đèn trạng thái"
+
+msgid "Sleep"
+msgstr "Ngủ"
+
+msgid "Standby base"
+msgstr "Mức tiêu thụ nền"
+
+msgid "Apps and services"
+msgstr "Ứng dụng và dịch vụ"
+
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgid "Ready to run"
+msgstr "Sẵn sàng"
+
+msgid "Running"
+msgstr "Đang chạy"
+
+msgid "Paused"
+msgstr "Tạm dừng"
+
+msgid "In front"
+msgstr "Ở phía trước"
+
+msgid "Open behind it"
+msgstr "Đang mở phía sau"
+
+msgid "In the background"
+msgstr "Chạy nền"
+
+msgid "battery %d%%"
+msgstr "pin %d%%"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Stop %s?"
+msgstr "Dừng %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Ứng dụng sẽ đóng ngay. Những gì nó đang làm ở chế độ nền sẽ dừng cho đến khi bạn mở lại."

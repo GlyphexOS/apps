@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "पूरा हुआ"
 
 msgid "Paused"
-msgstr "ठहरा हुआ"
+msgstr "रुका हुआ"
 
 msgid "Dropped"
 msgstr "छोड़ दी"
@@ -389,8 +389,11 @@ msgstr "%s कॉपी हुआ। KDE Connect के साथ यह आप�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "एनीलिस्ट पर लॉगइन फोन या कंप्यूटर पर होता है; केवल वह टोकन जो यह आपको देता है, रीडर पर आता है।"
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1. एक बार: anilist.co/settings/developer खोलें और एक नया क्लाइंट बनाएं। कोई भी नाम; रीडायरेक्ट पता के रूप में लिखें https://anilist.co/api/v2/oauth/pin. यह एक आईडी, एक छोटी संख्या दिखाता है: इसे नीचे टाइप करें।"
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  एक बार: anilist.co/settings/developer खोलें और किसी भी नाम से नया क्लाइंट बनाएँ। रीडायरेक्ट पते के रूप में यह पेस्ट करें (कॉपी करने के लिए टैप करें):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "फिर AniList एक ID, यानी छोटी संख्या दिखाता है: उसे नीचे लिखें।"
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  फ़ोन या कंप्यूटर पर खोलें:"
@@ -407,6 +410,9 @@ msgstr "खाता"
 msgid "Looking at the public lists of %s"
 msgstr "%s की सार्वजनिक सूची को देखा जा रहा है"
 
+msgid "The redirect address"
+msgstr "रीडायरेक्ट पता"
+
 msgid "The sign-in address"
 msgstr "साइन-इन पता"
 
@@ -415,6 +421,9 @@ msgstr "क्लाइंट आईडी टाइप करें"
 
 msgid "Client ID"
 msgstr "क्लाइंट आईडी"
+
+msgid "Copy the redirect address"
+msgstr "रीडायरेक्ट पता कॉपी करें"
 
 msgid "Copy the sign-in address"
 msgstr "साइन-इन पता कॉपी करें"

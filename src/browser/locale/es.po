@@ -50,6 +50,12 @@ msgstr "Página completa (estilos, imágenes)"
 msgid "Light mode (text only, faster)"
 msgstr "Modo ligero (solo texto, más rápido)"
 
+msgid "Read page by page"
+msgstr "Leer página a página"
+
+msgid "Scroll instead of turning pages"
+msgstr "Desplazar en lugar de pasar páginas"
+
 msgid "Text size…"
 msgstr "Tamaño del texto…"
 
@@ -343,6 +349,12 @@ msgstr "Siempre serif"
 msgid "Search engine"
 msgstr "Motor de búsqueda"
 
+msgid "Scrolling"
+msgstr "Desplazamiento"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Arrastra las páginas arriba y abajo en lugar de pasarlas. También con el botón de la barra inferior."
+
 msgid "Private browsing"
 msgstr "Navegación privada"
 
@@ -451,6 +463,9 @@ msgstr "Este enlace requiere JavaScript (desactivado en la configuración del na
 msgid "Email and phone links cannot be opened here"
 msgstr "Los enlaces de correo electrónico y teléfono no se pueden abrir aquí"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google necesita sus scripts para buscar: se muestran sus resultados a través de Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Instale la aplicación Descargas para abrir los enlaces magnéticos"
 
@@ -523,6 +538,12 @@ msgstr "Texto"
 msgid "Done"
 msgstr "Hecho"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Desplazamiento: arrastra la página arriba y abajo"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Página a página: toca los lados o desliza"
+
 msgid "End of the page"
 msgstr "Fin de la página"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s anuncios bloqueados"
 msgid "%sPrivate"
 msgstr "%sPrivado"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo pidió una comprobación anti-robot: se cargan sus resultados sencillos"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Los scripts de este sitio han fallado aquí: se muestra la página sin ellos"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Búsqueda rápida"
 
-msgid "Google (basic)"
-msgstr "Google (básico)"
+msgid "Google results (through Startpage)"
+msgstr "Resultados de Google (a través de Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Teléfono (Chrome en Android)"

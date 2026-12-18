@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "הושלם"
 
 msgid "Paused"
-msgstr "בשיחה"
+msgstr "מושהית"
 
 msgid "Dropped"
 msgstr "ננטש"
@@ -389,8 +389,11 @@ msgstr "%s הועתק. עם KDE Connect זה נמצא גם בטלפון או ב�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "ההרשמה ל-AniList מתבצעת בטלפון או במחשב; רק הטוקבקים שהיא נותנת לך מגיעים אל הקריאה."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "פעם אחת: פתחו את anilist.co/settings/developer ויצרו לקוח חדש. כל שם; ככתובת הפניה כתוב https://anilist.co/api/v2/oauth/pin. הוא מראה זיהוי, מספר קצר: הקלידו אותו למטה."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  פעם אחת: פתחו את anilist.co/settings/developer וצרו לקוח חדש בכל שם. ככתובת הפניה הדביקו את זו (הקישו עליה כדי להעתיק):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "אחר כך AniList מציג מזהה, מספר קצר: הקלידו אותו למטה."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  בטלפון או במחשב פתחו:"
@@ -407,6 +410,9 @@ msgstr "חשבון"
 msgid "Looking at the public lists of %s"
 msgstr "מסתכלת ברשימת הציבור של %s"
 
+msgid "The redirect address"
+msgstr "כתובת ההפניה"
+
 msgid "The sign-in address"
 msgstr "כתובת הכניסה"
 
@@ -415,6 +421,9 @@ msgstr "הקלידו את מזהה הלקוח"
 
 msgid "Client ID"
 msgstr "לקוח ID"
+
+msgid "Copy the redirect address"
+msgstr "העתקת כתובת ההפניה"
 
 msgid "Copy the sign-in address"
 msgstr "העתקת כתובת הכניסה"

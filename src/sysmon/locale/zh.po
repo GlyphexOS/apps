@@ -74,8 +74,71 @@ msgstr "颜色 %s%% 温暖"
 msgid "System Monitor"
 msgstr "系统监视器"
 
-msgid "Busiest tasks"
-msgstr "最忙的任务"
+msgid "Tasks"
+msgstr "任务"
+
+msgid "Apps"
+msgstr "应用"
 
 msgid "Hardware"
 msgstr "硬件"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "自上次充电以来还没有测量到数据"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "自上次充电以来：用电池 %s，休眠 %s"
+
+msgid "Screen"
+msgstr "屏幕"
+
+msgid "Processor"
+msgstr "处理器"
+
+msgid "Touch screen"
+msgstr "触摸屏"
+
+msgid "Status light"
+msgstr "状态灯"
+
+msgid "Sleep"
+msgstr "休眠"
+
+msgid "Standby base"
+msgstr "基础耗电"
+
+msgid "Apps and services"
+msgstr "应用和服务"
+
+msgid "Waiting"
+msgstr "等待中"
+
+msgid "Ready to run"
+msgstr "就绪"
+
+msgid "Running"
+msgstr "运行中"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "In front"
+msgstr "在前台"
+
+msgid "Open behind it"
+msgstr "在后面打开"
+
+msgid "In the background"
+msgstr "在后台"
+
+msgid "battery %d%%"
+msgstr "电池 %d%%"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stop %s?"
+msgstr "停止 %s？"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "它会立即关闭。它在后台做的事会暂停，直到你再次打开它。"

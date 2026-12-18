@@ -50,6 +50,12 @@ msgstr "Volledige pagina (stijlen, afbeeldingen)"
 msgid "Light mode (text only, faster)"
 msgstr "Lichte modus (alleen tekst, sneller)"
 
+msgid "Read page by page"
+msgstr "Pagina voor pagina lezen"
+
+msgid "Scroll instead of turning pages"
+msgstr "Scrollen in plaats van bladeren"
+
 msgid "Text size…"
 msgstr "Tekstgrootte…"
 
@@ -343,6 +349,12 @@ msgstr "Altijd serif"
 msgid "Search engine"
 msgstr "Zoekmachine"
 
+msgid "Scrolling"
+msgstr "Scrollen"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Pagina's omhoog en omlaag slepen in plaats van om te slaan. Ook met de knop in de balk onderaan."
+
 msgid "Private browsing"
 msgstr "Privé browsen"
 
@@ -451,6 +463,9 @@ msgstr "Voor deze link is JavaScript nodig (uitgeschakeld in de browserinstellin
 msgid "Email and phone links cannot be opened here"
 msgstr "E-mail en telefoon links kunnen hier niet worden geopend"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google heeft zijn scripts nodig om te zoeken: de resultaten komen via Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Installeer de Downloads-app om magneetlinks te openen en downloads te beheren"
 
@@ -523,6 +538,12 @@ msgstr "Tekst"
 msgid "Done"
 msgstr "Klaar"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Scrollen: sleep de pagina omhoog en omlaag"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Pagina voor pagina: tik op de zijkanten of veeg"
+
 msgid "End of the page"
 msgstr "Einde van de pagina"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s advertenties geblokkeerd"
 msgid "%sPrivate"
 msgstr "%sPrivé"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo vroeg om een robotcontrole: in plaats daarvan worden de eenvoudige resultaten geladen"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "De scripts van deze site werken hier niet: de pagina wordt zonder ze getoond"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (basis)"
+msgid "Google results (through Startpage)"
+msgstr "Google-resultaten (via Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Telefoon (Chrome op Android)"

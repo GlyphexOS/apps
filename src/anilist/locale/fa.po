@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "کامل شد"
 
 msgid "Paused"
-msgstr "متوقف شده"
+msgstr "مکث شده"
 
 msgid "Dropped"
 msgstr "رهاشده"
@@ -389,8 +389,11 @@ msgstr "%s کپی شد. با KDE Connect در تلفن یا رایانهٔ شم�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "ورود به AniList از طریق تلفن یا کامپیوتر انجام می‌شود؛ تنها توکن که آن را به شما می‌دهد بر روی خواننده قرار می‌گیرد."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  یکبار: anilist.co/settings/developer را باز کنید و یک مشتری جدید ایجاد کنید. هر نامی؛ به عنوان آدرس بازگردانی https://anilist.co/api/v2/oauth/pin. این یک شناسه، یک عدد کوتاه را نشان می‌دهد: آن را در زیر تایپ کنید."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  فقط یک بار: anilist.co/settings/developer را باز کنید و با هر نامی یک کلاینت تازه بسازید. به‌عنوان نشانی بازگشت این را بچسبانید (برای کپی بزنید):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "سپس AniList یک شناسه، یعنی عددی کوتاه، نشان می‌دهد: آن را پایین وارد کنید."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  روی گوشی یا رایانه باز کنید:"
@@ -407,6 +410,9 @@ msgstr "حساب"
 msgid "Looking at the public lists of %s"
 msgstr "در حال نگاه کردن به فهرست‌های عمومی %s"
 
+msgid "The redirect address"
+msgstr "نشانی بازگشت"
+
 msgid "The sign-in address"
 msgstr "نشانی ورود"
 
@@ -415,6 +421,9 @@ msgstr "شناسه مشتری را تایپ کنید"
 
 msgid "Client ID"
 msgstr "شناسه مشتری"
+
+msgid "Copy the redirect address"
+msgstr "کپی نشانی بازگشت"
 
 msgid "Copy the sign-in address"
 msgstr "کپی نشانی ورود"

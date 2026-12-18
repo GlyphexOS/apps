@@ -1,0 +1,180 @@
+# ipcheck: ja
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "インターネットに接続されていません"
+
+msgid "no answer"
+msgstr "応答なし"
+
+msgid "Connect to Wi-Fi first"
+msgstr "まずWi-Fiに接続してください"
+
+msgid "Asking the test tracker…"
+msgstr "テスト用トラッカーに問い合わせ中…"
+
+msgid "the tracker gave no address"
+msgstr "トラッカーからアドレスが返ってきませんでした"
+
+msgid "Downloads is not installed"
+msgstr "Downloadsがインストールされていません"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "本番のテストではDownloadsアプリ（App Storeから）を使います。簡易テストはなくても動きます。"
+
+msgid "OK"
+msgstr "わかった"
+
+msgid "Test with Downloads?"
+msgstr "Downloadsでテストしますか？"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloadsはipleak.netから何もダウンロードしないマグネットリンクを受け取ります。そのトラッカーは、あなたのトレントが他人に見せるアドレスを記録するだけです。1分ほどしたらここに戻ってください。結果は下に表示されます。そのあとDownloadsの「ipleak.net torrent detection」を削除してください。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Start the test"
+msgstr "テストを開始"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "On your network"
+msgstr "あなたのネットワーク"
+
+msgid "Wi-Fi"
+msgstr "ワイヤレスLAN"
+
+msgid "signal %d%%, channel %d"
+msgstr "信号 %d%%、チャンネル %d"
+
+msgid "This reader's address"
+msgstr "この本体のアドレス"
+
+msgid "Router"
+msgstr "ルーター"
+
+msgid "Name server (DNS)"
+msgstr "ネームサーバー（DNS）"
+
+msgid "MAC address"
+msgstr "MACアドレス"
+
+msgid "Connected for"
+msgstr "接続時間"
+
+msgid "Not connected"
+msgstr "接続していません"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "On the internet"
+msgstr "インターネット上"
+
+msgid "Public address"
+msgstr "公開アドレス"
+
+msgid "Asking…"
+msgstr "問い合わせ中…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "%s から見たもの、応答 %d ms"
+
+msgid "Place"
+msgstr "場所"
+
+msgid "Provider"
+msgstr "プロバイダ"
+
+msgid "Host name"
+msgstr "ホスト名"
+
+msgid "Not checked yet"
+msgstr "未確認"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Server"
+msgstr "サーバー"
+
+msgid "Address in the tunnel"
+msgstr "トンネル内のアドレス"
+
+msgid "What goes through it"
+msgstr "経由するもの"
+
+msgid "Everything"
+msgstr "すべて"
+
+msgid "IP Check goes through it"
+msgstr "IP Checkが経由"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "VPNのアドレスをここで見るには、設定 > Wi-FiとFTP > VPN でIP Checkを追加してください"
+
+msgid "Downloads goes through it"
+msgstr "Downloadsが経由"
+
+msgid "Nothing"
+msgstr "なし"
+
+msgid "What torrent peers see"
+msgstr "トレントの相手に見えるもの"
+
+msgid "Tracker sees (this app)"
+msgstr "トラッカーに見えるもの（このアプリ）"
+
+msgid "the same as your public address"
+msgstr "公開アドレスと同じ"
+
+msgid "Tracker sees (Downloads)"
+msgstr "トラッカーに見えるもの（Downloads）"
+
+msgid "your real address: torrents are not hidden"
+msgstr "実際のアドレスです：トレントは隠れていません"
+
+msgid "port %s"
+msgstr "ポート %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Downloadsを待っています…"
+
+msgid "Checked every 10 seconds"
+msgstr "10秒ごとに確認"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "本体が持つアドレスと、インターネットから見えるアドレスを表示します。公開アドレスはipinfo.io（またはifconfig.co）に、トレントのテストはipleak.netに、アプリを開いたときかボタンをタップしたときだけ問い合わせます。これらのサービスとは関係ありません。"
+
+msgid "Copied: %s"
+msgstr "コピーしました：%s"
+
+msgid "Quick torrent test"
+msgstr "簡易トレントテスト"
+
+msgid "Test with Downloads"
+msgstr "Downloadsでテスト"

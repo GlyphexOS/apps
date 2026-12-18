@@ -439,7 +439,11 @@ function show_rooms()
         } }
       end },
     { icon = "bell", badge = gx.notify and gx.notify.unread() or 0, fn = function(r) ui.notifications_panel(r) end },
-    { icon = "settings", fn = function() settings_screen() end },
+    -- your own picture opens your account and the settings (1.5; the gear before)
+    { draw = function(x, y, w, h)
+        local sz = math.min(w, h) - 4
+        draw_avatar(K.profile and K.profile.avatar_url, K.profile and K.profile.displayname or K.me, x + (w - sz) // 2, y + (h - sz) // 2, sz, rooms_view)
+      end, fn = function() settings_screen() end },
   } })
   rooms_view.header = header
   local pager = rooms_view:add(ui.Pager{ x = 0, y = TOP, w = W, h = H - TOP, item_h = 140, items = sorted_rooms(), footer = true,
@@ -543,6 +547,32 @@ function open_room(id)
   local Timeline = ui.class(ui.View)
   local tl_h = H - TOP - COMPOSER
 
+  -- A message longer than a page is cut into pieces that each fit one page
+  -- (1.5: the rest of a long message was drawn below the page and lost).
+  -- Cuts fall between words; the pieces are kept per message and width.
+  local LH = f:height() + 4
+  local piece_cache = setmetatable({}, { __mode = "k" })
+  local function pieces(it, text, max_lines)
+    local c = piece_cache[it]
+    if c and c.text == text and c.max == max_lines then return c.parts end
+    local parts, rest = {}, text
+    while #rest > 0 and f:lines(rest, body_w, max_lines + 1) > max_lines do
+      local lo, hi, best = 1, #rest, nil
+      while lo <= hi do
+        local mid = (lo + hi) // 2
+        local cut = rest:sub(1, mid):match("^.*()[ \n]") or mid
+        while cut > 1 and (rest:byte(cut + 1) or 0) >= 0x80 and (rest:byte(cut + 1) or 0) < 0xC0 do cut = cut - 1 end   -- UTF-8
+        if f:lines(rest:sub(1, cut), body_w, max_lines + 1) <= max_lines then best = cut; lo = mid + 1 else hi = mid - 1 end
+      end
+      if not best or best < 1 then best = math.max(1, #rest // 2) end
+      parts[#parts + 1] = (rest:sub(1, best):gsub("[ \n]+$", ""))
+      rest = rest:sub(best + 1):gsub("^[ \n]+", "")
+    end
+    if #rest > 0 or #parts == 0 then parts[#parts + 1] = rest end
+    piece_cache[it] = { text = text, max = max_lines, parts = parts }
+    return parts
+  end
+
   -- layout: blocks with heights
   local function blocks()
     local out = {}
@@ -550,12 +580,17 @@ function open_room(id)
     for _, it in ipairs(r.timeline) do
       if it.kind ~= "reaction" then
         local b = { it = it }
+        local split
         if it.kind == "state" then
           b.h = fs:lines(it.body or "", body_w, 3) * (fs:height() + 2) + 24
         else
           b.head = not prev or prev.sender ~= it.sender or (it.ts - (prev.ts or 0)) > 300000 or prev.kind == "state"
-          local h = b.head and (fb:height() + 14) or 4
+          local head_h = b.head and (fb:height() + 14) or 4
+          local h = head_h
           if it.reply_to then h = h + fs:height() + 10 end
+          local tail = 0
+          if it.reactions then tail = tail + fs:height() + 10 end
+          if it.pending or it.failed or it.edited then tail = tail + fs:height() + 4 end
           if it.kind == "image" then
             local info = it.content and it.content.info or {}
             local iw, ih = info.w or 400, info.h or 300
@@ -564,14 +599,31 @@ function open_room(id)
             h = h + b.img_h + 12
           elseif it.kind == "file" then h = h + 90
           else
-            local lines = f:lines(it.kind == "emote" and ("* " .. K.display_name(it.sender, id) .. " " .. (it.body or "")) or (it.body or ""), body_w, 200)
-            h = h + lines * (f:height() + 4) + 6
+            local text = it.kind == "emote" and ("* " .. K.display_name(it.sender, id) .. " " .. (it.body or "")) or (it.body or "")
+            local lines = f:lines(text, body_w, 2000)
+            local room = tl_h - 40 - (fb:height() + 14) - (fs:height() + 10) - tail - 16
+            local max_lines = math.max(3, room // LH)
+            if lines > max_lines then
+              split = pieces(it, text, max_lines)
+            else
+              h = h + lines * LH + 6
+            end
           end
-          if it.reactions then h = h + fs:height() + 10 end
-          if it.pending or it.failed or it.edited then h = h + fs:height() + 4 end
-          b.h = h + 10
+          if split then
+            for k, part in ipairs(split) do
+              local pb = { it = it, text = part, part = k, nparts = #split, head = k == 1 and b.head or k > 1 }
+              local ph = pb.head and (fb:height() + 14) or 4
+              if k == 1 and it.reply_to then ph = ph + fs:height() + 10 end
+              ph = ph + f:lines(part, body_w, 2000) * LH + 6
+              if k == #split then ph = ph + tail end
+              pb.h = ph + 10
+              out[#out + 1] = pb
+            end
+          else
+            b.h = h + tail + 10
+          end
         end
-        out[#out + 1] = b
+        if not split then out[#out + 1] = b end
         prev = it
       end
     end
@@ -619,14 +671,15 @@ function open_room(id)
         local x = M + 80
         local cy = y
         if b.head then
-          local m = K.member(id, it.sender) or {}
-          draw_avatar(m.avatar, K.display_name(it.sender, id), M, y + 4, 60, scr)
+          draw_avatar(K.user_avatar(it.sender, id), K.display_name(it.sender, id), M, y + 4, 60, scr)
           local name = K.display_name(it.sender, id)
           S.text(x, cy, name, fb)
-          S.text(x + fb:width(name) + 16, cy + 4, time_text(it.ts), fs, ui.GRAY)
+          local when = time_text(it.ts)
+          if b.part then when = when .. string.format("  ·  %d/%d", b.part, b.nparts) end
+          S.text(x + fb:width(name) + 16, cy + 4, when, fs, ui.GRAY)
           cy = cy + fb:height() + 10
         end
-        if it.reply_to then
+        if it.reply_to and (b.part or 1) == 1 then
           local orig
           for _, o in ipairs(r.timeline) do if o.id == it.reply_to then orig = o end end
           local q = orig and (K.display_name(orig.sender, id) .. ": " .. (orig.body or "")) or tr("a message")
@@ -658,19 +711,22 @@ function open_room(id)
           rect.file = true
           cy = cy + 90
         else
-          local text = it.kind == "emote" and ("* " .. K.display_name(it.sender, id) .. " " .. (it.body or "")) or (it.body or "")
+          local text = b.text or (it.kind == "emote" and ("* " .. K.display_name(it.sender, id) .. " " .. (it.body or "")) or (it.body or ""))
           local gray = (it.kind == "encrypted" or it.kind == "redacted" or it.kind == "notice") and ui.DARK or ui.BLACK
-          local n = S.text_wrap(x, cy, text, it.kind == "encrypted" and ui.font(26) or f, body_w, 200, 4, gray)
+          local n = S.text_wrap(x, cy, text, it.kind == "encrypted" and ui.font(26) or f, body_w, 2000, 4, gray)
           cy = cy + (n or 1) * (f:height() + 4) + 6
         end
-        if it.reactions then
+        if b.part and b.part < b.nparts then
+          -- more of this message on the next page: nothing else below it
+        elseif it.reactions then
           local parts = {}
           for k, v in pairs(it.reactions) do parts[#parts + 1] = reaction_label(k) .. " " .. v end
           table.sort(parts)
           S.text(x, cy, table.concat(parts, "   "), fs, ui.DARK)
           cy = cy + fs:height() + 10
         end
-        if it.failed then S.text(x, cy, trf("Not sent: %s (hold to retry)", it.failed), fs, ui.BLACK)
+        if b.part and b.part < b.nparts then
+        elseif it.failed then S.text(x, cy, trf("Not sent: %s (hold to retry)", it.failed), fs, ui.BLACK)
         elseif it.pending then S.text(x, cy, tr("Sending…"), fs, ui.GRAY)
         elseif it.edited then S.text(x, cy, tr("(edited)"), fs, ui.GRAY) end
       end
@@ -867,6 +923,20 @@ end
 
 -- ---------------------------------------------------------------- settings
 
+-- your own picture as an image for lists (nil until it is loaded; done() when it is)
+local own_requested
+local function own_avatar_image(done)
+  local mxc = K.profile and K.profile.avatar_url
+  if not mxc then return nil end
+  local img = K.thumb_now(mxc, 128)
+  if img then return img:fit(72, 72) end
+  if not own_requested then
+    own_requested = true
+    K.thumbnail(mxc, 128, function(i) own_requested = false; if i and done then done() end end)
+  end
+  return nil
+end
+
 function settings_screen()
   local scr
   local s = K.settings()
@@ -875,7 +945,7 @@ function settings_screen()
     local verified = crypto.is_verified()
     local st = crypto.stats()
     return {
-      { title = K.profile.displayname or K.me, sub = trf("%s  ·  tap to change your name", K.me), icon = "person", bold = true, fn = function()
+      { title = K.profile.displayname or K.me, sub = trf("%s  ·  tap to change your name", K.me), icon = own_avatar_image(function() if scr then scr.again() end end) or "person", bold = true, fn = function()
           ui.ask_text{ title = tr("Display name"), text = K.profile.displayname or "", done_label = tr("Save"), on_done = function(n)
             K.set_display_name(n, function(ok, e) ui.toast(ok and tr("Name changed") or tostring(e)); scr.again() end)
           end }

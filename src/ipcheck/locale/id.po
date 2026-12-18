@@ -1,0 +1,180 @@
+# ipcheck: id
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "Tidak terhubung ke internet"
+
+msgid "no answer"
+msgstr "tidak ada jawaban"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Pertama-tama"
+
+msgid "Asking the test tracker…"
+msgstr "Menanyai tracker uji…"
+
+msgid "the tracker gave no address"
+msgstr "tracker tidak memberikan alamat"
+
+msgid "Downloads is not installed"
+msgstr "Downloads belum dipasang"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Uji sungguhan memakai aplikasi Downloads (dari App Store). Uji cepat berjalan tanpanya."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Test with Downloads?"
+msgstr "Uji dengan Downloads?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads menerima tautan magnet dari ipleak.net yang tidak mengunduh apa pun: tracker-nya hanya mencatat alamat yang ditunjukkan torrent Anda ke orang lain. Kembali ke sini setelah semenit; hasilnya muncul di bawah. Setelah itu hapus entri “ipleak.net torrent detection” di Downloads."
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Start the test"
+msgstr "Mulai uji"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "On your network"
+msgstr "Di jaringan Anda"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "sinyal %d%%, saluran %d"
+
+msgid "This reader's address"
+msgstr "Alamat pembaca ini"
+
+msgid "Router"
+msgstr "Router"
+
+msgid "Name server (DNS)"
+msgstr "Server nama (DNS)"
+
+msgid "MAC address"
+msgstr "Alamat MAC"
+
+msgid "Connected for"
+msgstr "Terhubung selama"
+
+msgid "Not connected"
+msgstr "Tidak terhubung"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "On the internet"
+msgstr "Di internet"
+
+msgid "Public address"
+msgstr "Alamat publik"
+
+msgid "Asking…"
+msgstr "Bertanya…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "dilihat oleh %s, jawaban dalam %d ms"
+
+msgid "Place"
+msgstr "Tempat"
+
+msgid "Provider"
+msgstr "Penyedia"
+
+msgid "Host name"
+msgstr "Nama host"
+
+msgid "Not checked yet"
+msgstr "Belum diperiksa"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Menghubungkan…"
+
+msgid "Connected"
+msgstr "Terhubung"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Address in the tunnel"
+msgstr "Alamat di dalam terowongan"
+
+msgid "What goes through it"
+msgstr "Yang lewat VPN"
+
+msgid "Everything"
+msgstr "Semuanya"
+
+msgid "IP Check goes through it"
+msgstr "IP Check lewat VPN"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "Tambahkan IP Check di Pengaturan > Wi-Fi & FTP > VPN untuk melihat alamat VPN di sini"
+
+msgid "Downloads goes through it"
+msgstr "Downloads lewat VPN"
+
+msgid "Nothing"
+msgstr "Tidak ada"
+
+msgid "What torrent peers see"
+msgstr "Yang dilihat peer torrent"
+
+msgid "Tracker sees (this app)"
+msgstr "Tracker melihat (aplikasi ini)"
+
+msgid "the same as your public address"
+msgstr "sama dengan alamat publik Anda"
+
+msgid "Tracker sees (Downloads)"
+msgstr "Tracker melihat (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "alamat asli Anda: torrent tidak tersembunyi"
+
+msgid "port %s"
+msgstr "port %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Menunggu Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "Diperiksa setiap 10 detik"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Menampilkan alamat yang dimiliki pembaca dan alamat yang dilihat internet. Menanyakan alamat publik Anda ke ipinfo.io (atau ifconfig.co) dan ke ipleak.net untuk uji torrent, hanya saat Anda membuka aplikasi atau mengetuk tombol. Tidak berafiliasi dengan layanan ini."
+
+msgid "Copied: %s"
+msgstr "Disalin: %s"
+
+msgid "Quick torrent test"
+msgstr "Uji torrent cepat"
+
+msgid "Test with Downloads"
+msgstr "Uji dengan Downloads"

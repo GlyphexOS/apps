@@ -50,12 +50,27 @@ package. Since 0.6.0 it runs JavaScript (below).
   column counts on this screen), absolute positioning, overflow clipping,
   `::before/::after` text. Fixed and sticky bars (cookie banners, app
   headers) are hidden by default.
-- **Images**: JPEG, PNG, GIF, BMP and WebP, including `srcset`, `<picture>` and the
-  usual lazy-loading attributes (`data-src`, ...). They load after the text,
-  nearest-to-the-top first.
+- **Images**: JPEG, PNG, GIF, BMP, WebP and SVG (1.2: nanosvg, `native/svg.c`; `<img>`,
+  `data:image/svg+xml` and inline `<svg>`, written back to markup with the
+  names the HTML parser lowercased and `currentColor` as the element's colour),
+  including `srcset`, `<picture>` and the usual lazy-loading attributes
+  (`data-src`, ...). They load after the text, nearest-to-the-top first.
+  CSS `background-image` and `mask-image` pictures of icon-sized boxes (up to
+  96 CSS px: menu, search, share buttons) are drawn too, masks in the text
+  colour; bigger backgrounds (photos behind text) are left out on purpose.
 - **Forms**: text fields, passwords, search boxes, text areas, checkboxes,
   radio buttons, selects, submit buttons; GET and POST. Search fields and
-  password fields submit when you press Go.
+  password fields submit when you press Go. Controls take percentages of
+  their own block (1.1 took them of the screen, so `width:100%` ran out of
+  forms), follow the page's background, border, text colour and padding, and a
+  button without room for its words shows a magnifier (submit) or an arrow.
+- **Searching**: DuckDuckGo's HTML pages sometimes answer with a robot check
+  (`202`, "anomaly"); the same search is then loaded with a text-browser user
+  agent, which gets its plain results (`St.LYNX`, per page: `web.open{user_agent}`).
+  Google has answered only browsers that run its scripts since 2025: "Google
+  results" use Startpage, and typed Google search addresses go there too.
+- **Pages whose scripts crash here** (Next.js "Application error") are loaded
+  again without scripts (`web.open{no_js}`), as the server sent them.
 - **Downloads**: EPUB, KEPUB, MOBI, AZW3, FB2, PDF, CBZ, CBR, TXT and RTF
   files are saved to `Books/Downloads` and appear in the library at once.
   Other files go to `/home/reader/Downloads`. A notification says when a
@@ -76,6 +91,9 @@ package. Since 0.6.0 it runs JavaScript (below).
 
 ## Reading features
 
+- **Scrolling** (1.2): the button in the bar at the bottom (or the menu, or the
+  settings) switches to dragging pages up and down; the page follows the finger
+  with the fast update and is drawn cleanly when it is let go.
 - **Page turning**: tap the right two thirds or swipe left for the next
   page, tap the left third or swipe right for the previous one. A line of
   text is never cut in half by a page edge. Tap the status bar to jump
@@ -153,7 +171,8 @@ site's own `/.well-known/ddos-guard/ddgc`, you type the letters, the answer
 goes to `/ddgcr` exactly as the iframe would send it, and the page reloads
 (js_prelude.js, "site compatibility"). Tested against a local mock of these
 endpoints; not yet against the live site.
-- **AVIF images** are not decoded; SVG is not drawn.
+- **AVIF images** are not decoded. SVG filters, text on paths and `<use>` of
+  other files are not drawn (nanosvg's limits).
 - No video, audio, web fonts, CSS transforms, animations or `position:
   sticky` behaviour.
 

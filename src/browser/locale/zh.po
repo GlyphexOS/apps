@@ -50,6 +50,12 @@ msgstr "全页(样式、图片 )"
 msgid "Light mode (text only, faster)"
 msgstr "轻型模式(仅文本,更快 )"
 
+msgid "Read page by page"
+msgstr "逐页阅读"
+
+msgid "Scroll instead of turning pages"
+msgstr "滚动而不是翻页"
+
 msgid "Text size…"
 msgstr "文本大小…"
 
@@ -343,6 +349,12 @@ msgstr "总是塞里夫字体"
 msgid "Search engine"
 msgstr "搜索引擎"
 
+msgid "Scrolling"
+msgstr "滚动"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "上下拖动页面而不是翻页。也可以用底部栏里的按钮。"
+
 msgid "Private browsing"
 msgstr "私人浏览"
 
@@ -451,6 +463,9 @@ msgstr "此链接需要 JavaScript(在浏览器设置中关闭 )"
 msgid "Email and phone links cannot be opened here"
 msgstr "电子邮件和电话链接无法在这里打开"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google 搜索需要它的脚本：改为通过 Startpage 显示其结果"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "安装下载应用程序以打开磁铁链接"
 
@@ -523,6 +538,12 @@ msgstr "文本"
 msgid "Done"
 msgstr "完成"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "滚动：上下拖动页面"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "逐页：点按两侧或滑动"
+
 msgid "End of the page"
 msgstr "页面结束"
 
@@ -542,14 +563,23 @@ msgstr[0] "%s个广告被阻止"
 msgid "%sPrivate"
 msgstr "%s隐私"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo 要求进行机器人验证：改为加载它的简洁结果"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "此网站的脚本在这里出错：页面不带脚本显示"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo 简体版"
 
 msgid "Brave Search"
 msgstr "勇敢搜索"
 
-msgid "Google (basic)"
-msgstr "谷歌(基础 )"
+msgid "Google results (through Startpage)"
+msgstr "Google 结果（通过 Startpage）"
 
 msgid "Phone (Chrome on Android)"
 msgstr "手机(安卓系统上的Chrome浏览器 )"

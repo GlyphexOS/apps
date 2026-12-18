@@ -40,12 +40,12 @@ enum {
     PR_LETTER_SPACING, PR_WORD_SPACING, PR_OPACITY, PR_FLEX_DIRECTION, PR_FLEX_WRAP, PR_FLEX_FLOW, PR_FLEX,
     PR_FLEX_GROW, PR_FLEX_SHRINK, PR_FLEX_BASIS, PR_JUSTIFY, PR_ALIGN_ITEMS, PR_Z_INDEX, PR_CONTENT, PR_GRID_COLS,
     PR_GAP, PR_ROW_GAP, PR_COL_GAP, PR_MARGIN_INLINE, PR_MARGIN_BLOCK, PR_PADDING_INLINE, PR_PADDING_BLOCK,
-    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_COUNT
+    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_BG_SIZE, PR_COUNT
 };
 
 static const struct { const char *name; uint8_t id; } props[] = {
     { "align-items", PR_ALIGN_ITEMS }, { "background", PR_BG }, { "background-color", PR_BG_COLOR },
-    { "background-image", PR_BG_IMAGE }, { "border", PR_BORDER }, { "border-bottom", PR_BB },
+    { "background-image", PR_BG_IMAGE }, { "background-size", PR_BG_SIZE }, { "border", PR_BORDER }, { "border-bottom", PR_BB },
     { "border-bottom-color", PR_BBC }, { "border-bottom-style", PR_BBS }, { "border-bottom-width", PR_BBW },
     { "border-color", PR_BORDER_COLOR }, { "border-left", PR_BL }, { "border-left-color", PR_BLC },
     { "border-left-style", PR_BLS }, { "border-left-width", PR_BLW }, { "border-right", PR_BR },
@@ -546,6 +546,66 @@ static void add_selector(struct ctx *c, const char *s, const char *e, struct rul
 
 /* ------------------------------------------------------------ declarations */
 
+/* background / mask values: url() made absolute against the sheet (1.2), so
+ * the cascade can use it without knowing where the rule came from */
+static const char *abs_urls(struct ctx *c, const char *v, size_t n)
+{
+    const char *u = NULL;
+    for (size_t i = 0; i + 4 <= n; i++) if (!strncasecmp(v + i, "url(", 4)) { u = v + i; break; }
+    if (!u) return ar_strndup(&c->d->ar, v, n);
+    const char *p = u + 4, *end = v + n;
+    while (p < end && isspace((unsigned char)*p)) p++;
+    const char *a, *b, *after;
+    if (p < end && (*p == '"' || *p == '\'')) {
+        char q = *p++;
+        a = p;
+        while (p < end && *p != q) p++;
+        b = p;
+        after = p < end ? p + 1 : p;
+        while (after < end && *after != ')') after++;
+        if (after < end) after++;
+    } else {
+        a = p;
+        while (p < end && *p != ')') p++;
+        b = p;
+        while (b > a && isspace((unsigned char)b[-1])) b--;
+        after = p < end ? p + 1 : p;
+    }
+    size_t ul = (size_t)(b - a);
+    char *rel = malloc(ul + 1), *full = malloc(4096 + ul);
+    if (!rel || !full) { free(rel); free(full); return ar_strndup(&c->d->ar, v, n); }
+    memcpy(rel, a, ul);
+    rel[ul] = 0;
+    const char *base = c->base ? c->base : c->d->base;
+    if (!strncmp(rel, "data:", 5) || !base || !*base) snprintf(full, 4096 + ul, "%s", rel);
+    else url_resolve(base, rel, full, 4096);
+    struct buf o = { 0 };
+    buf_add(&o, v, (size_t)(u - v));
+    buf_adds(&o, "url(\x01");                    /* \x01: already absolute, quotes removed */
+    buf_adds(&o, full);
+    buf_adds(&o, ")");
+    buf_add(&o, after, (size_t)(end - after));
+    free(rel);
+    free(full);
+    const char *r = ar_strndup(&c->d->ar, o.p ? o.p : "", o.len);
+    free(o.p);
+    return r;
+}
+
+/* the url of an abs_urls() value, copied into the DOM's arena */
+static const char *url_of(struct dom *d, const char *v)
+{
+    const char *u = strstr(v, "url(\x01");
+    if (!u) return NULL;
+    u += 5;
+    const char *e = u;
+    if (!strncmp(u, "data:", 5)) e = u + strlen(u) - 1;      /* data: may hold ')' itself: up to the last one */
+    else while (*e && *e != ')') e++;
+    while (e > u && *e != ')') e--;
+    if (e <= u) return NULL;
+    return ar_strndup(&d->ar, u, (size_t)(e - u));
+}
+
 static int parse_decls(struct ctx *c, const char *s, const char *e, struct decl *out, int max)
 {
     int n = 0;
@@ -596,7 +656,8 @@ static int parse_decls(struct ctx *c, const char *s, const char *e, struct decl 
                 if (id) {
                     out[n].prop = id;
                     out[n].name = NULL;
-                    out[n].value = ar_strndup(&c->d->ar, v, (size_t)(vend - v));
+                    out[n].value = (id == PR_BG || id == PR_BG_IMAGE || id == PR_MASK) ? abs_urls(c, v, (size_t)(vend - v))
+                                                                                     : ar_strndup(&c->d->ar, v, (size_t)(vend - v));
                     out[n].important = imp;
                     n++;
                 }
@@ -1220,14 +1281,14 @@ static void border_short(struct style *st, int side, const char *v, const struct
     int n = split_ws(v, t, 4);
     float w = 3;
     uint8_t s = 0, g = st->color, a;
-    bool any = false;
+    bool any = false, clear = false;
     for (int i = 0; i < n; i++) {
         bool ok;
         uint8_t bs = border_style_of(t[i], &ok);
         if (ok) { s = bs; any = true; continue; }
         float bw = border_width_of(t[i], vc, &ok);
         if (ok) { w = bw; continue; }
-        if (parse_color(t[i], &g, &a)) { if (a < 40) g = 255; continue; }
+        if (parse_color(t[i], &g, &a)) { if (a < 40) { g = 255; clear = true; } continue; }
     }
     if (kw(v, "none") || kw(v, "0")) { s = 0; any = true; }
     (void)any;
@@ -1235,6 +1296,7 @@ static void border_short(struct style *st, int side, const char *v, const struct
         st->border_style[i] = s;
         st->border[i] = s ? w : 0;
         st->border_color[i] = g;
+        if (clear) st->border_clear |= (uint8_t)(1u << i); else st->border_clear &= (uint8_t)~(1u << i);
     }
 }
 
@@ -1437,8 +1499,10 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
     case PR_COLOR: if (inherit) st->color = ps->color; else if (kw(v, "currentcolor")) {} else if (parse_color(v, &g, &al)) st->color = al < 60 ? st->color : g; break;
     case PR_BG_COLOR: if (parse_color(v, &g, &al)) { st->bg = g; st->bg_alpha = al; } break;
     case PR_BG: {
-        if (kw(v, "none") || kw(v, "transparent")) { st->bg_alpha = 0; st->has_bg_image = false; break; }
+        if (kw(v, "none") || kw(v, "transparent")) { st->bg_alpha = 0; st->has_bg_image = false; st->bg_url = NULL; break; }
         if (ci_str(v, "url(") || ci_str(v, "gradient(")) st->has_bg_image = true;
+        if (strstr(v, "url(\x01") && a->d) st->bg_url = url_of(a->d, v);
+        if (ci_str(v, "contain")) st->bg_size = 1; else if (ci_str(v, "cover")) st->bg_size = 2;
         char t[10][128];
         int n = split_ws(v, t, 10);
         for (int i = 0; i < n; i++) if (parse_color(t[i], &g, &al)) { st->bg = g; st->bg_alpha = al; }
@@ -1453,7 +1517,23 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
         }
         break;
     }
-    case PR_BG_IMAGE: st->has_bg_image = !kw(v, "none"); break;
+    case PR_BG_IMAGE:
+        st->has_bg_image = !kw(v, "none");
+        st->bg_url = st->has_bg_image && a->d ? url_of(a->d, v) : NULL;
+        break;
+    case PR_BG_SIZE: {
+        if (ci_str(v, "contain")) st->bg_size = 1;
+        else if (ci_str(v, "cover")) st->bg_size = 2;
+        else {
+            char t[2][128];
+            int k = split_ws(v, t, 2);
+            st->bg_size = 0;
+            if (k >= 1 && !kw(t[0], "auto")) { apply_len(&st->bg_w, t[0], vc); st->bg_size = 3; }
+            if (k >= 2 && !kw(t[1], "auto")) { apply_len(&st->bg_h, t[1], vc); st->bg_size = 3; }
+            else st->bg_h.u = U_AUTO;
+        }
+        break;
+    }
     case PR_MARGIN: if (!inherit) box4(st->margin, v, vc); break;
     case PR_MT: apply_len(&st->margin[0], v, vc); break;
     case PR_MR: apply_len(&st->margin[1], v, vc); break;
@@ -1480,10 +1560,17 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
     case PR_BORDER_STYLE: { char t[4][128]; int n = split_ws(v, t, 4); uint8_t s[4]; for (int i = 0; i < n; i++) s[i] = border_style_of(t[i], &ok);
         if (n == 1) s[1] = s[2] = s[3] = s[0]; else if (n == 2) { s[2] = s[0]; s[3] = s[1]; } else if (n == 3) s[3] = s[1];
         for (int i = 0; i < 4 && n; i++) { if (s[i] && !st->border_style[i] && !st->border[i]) st->border[i] = 3; st->border_style[i] = s[i]; if (!s[i]) st->border[i] = 0; } break; }
-    case PR_BORDER_COLOR: if (parse_color(v, &g, &al)) for (int i = 0; i < 4; i++) st->border_color[i] = al < 40 ? 255 : g; break;
+    case PR_BORDER_COLOR: if (parse_color(v, &g, &al)) for (int i = 0; i < 4; i++) {
+            st->border_color[i] = al < 40 ? 255 : g;
+            if (al < 40) st->border_clear |= (uint8_t)(1u << i); else st->border_clear &= (uint8_t)~(1u << i);
+        } break;
     case PR_BTW: case PR_BRW: case PR_BBW: case PR_BLW: { float w = border_width_of(v, vc, &ok); if (ok) st->border[prop - PR_BTW] = w; break; }
     case PR_BTS: case PR_BRS: case PR_BBS: case PR_BLS: { uint8_t s = border_style_of(v, &ok); if (ok) { int i = prop - PR_BTS; if (s && !st->border_style[i] && !st->border[i]) st->border[i] = 3; st->border_style[i] = s; if (!s) st->border[i] = 0; } break; }
-    case PR_BTC: case PR_BRC: case PR_BBC: case PR_BLC: if (parse_color(v, &g, &al)) st->border_color[prop - PR_BTC] = al < 40 ? 255 : g; break;
+    case PR_BTC: case PR_BRC: case PR_BBC: case PR_BLC: if (parse_color(v, &g, &al)) {
+            int sd = prop - PR_BTC;
+            st->border_color[sd] = al < 40 ? 255 : g;
+            if (al < 40) st->border_clear |= (uint8_t)(1u << sd); else st->border_clear &= (uint8_t)~(1u << sd);
+        } break;
     case PR_WIDTH: apply_len(&st->width, v, vc); break;
     case PR_HEIGHT: apply_len(&st->height, v, vc); break;
     case PR_MIN_WIDTH: apply_len(&st->min_width, v, vc); if (st->min_width.u == U_AUTO) st->min_width = (struct len){ 0, 0, U_LEN }; break;
@@ -1595,7 +1682,11 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
         } else if (sp) st->grid_span = (int8_t)atoi(sp + 4);
         break;
     }
-    case PR_MASK: st->masked = !kw(v, "none"); break;
+    case PR_MASK:
+        st->masked = !kw(v, "none");
+        if (st->masked && a->d) { const char *mu = url_of(a->d, v); if (mu) st->bg_url = mu; }
+        if (ci_str(v, "contain")) st->bg_size = 1;
+        break;
     case PR_GAP: { char t[2][128]; int n = split_ws(v, t, 2); struct len l; if (n && apply_len(&l, t[0], vc)) { st->gap_row = l.px; st->gap_col = l.px; }
         if (n == 2 && apply_len(&l, t[1], vc)) st->gap_col = l.px;
         break; }
@@ -1877,9 +1968,9 @@ const char g_ua_css[] =
     "html,address,blockquote,body,dd,div,dl,dt,fieldset,form,frame,frameset,h1,h2,h3,h4,h5,h6,noframes,ol,p,ul,"
     "center,dir,hr,menu,pre,article,aside,footer,header,hgroup,main,nav,section,figure,figcaption,details,summary,"
     "legend,dialog,search,address,listing,xmp,plaintext,optgroup{display:block}"
-    "head,script,style,link,meta,title,template,noembed,noframes,param,datalist,area,base,svg,canvas,video,audio,"
+    "head,script,style,link,meta,title,template,noembed,noframes,param,datalist,area,base,canvas,video,audio,"
     "object,embed,iframe,map,source,track,dialog:not([open]),input[type=hidden],[hidden],picture>source{display:none}"
-    "li{display:list-item}table{display:table;border-collapse:separate;border-spacing:2px;text-align:left}caption{display:table-caption;text-align:center}"
+    "svg{display:inline-block}svg *{display:none}li{display:list-item}table{display:table;border-collapse:separate;border-spacing:2px;text-align:left}caption{display:table-caption;text-align:center}"
     "thead,tbody,tfoot{display:table-row-group}tr{display:table-row}td,th{display:table-cell;padding:1px 4px}"
     "th{font-weight:bold;text-align:center}col,colgroup{display:table-column}"
     "body{margin:8px;line-height:1.4}p{margin:1em 0}h1{font-size:2em;margin:.67em 0;font-weight:bold;line-height:1.2}"

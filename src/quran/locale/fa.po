@@ -453,6 +453,12 @@ msgstr "زیر هر آیه نشان داده می‌شود و در دستگاه 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "تا سه آیه زیر هر آیه؛ یکی را نگه دارید تا حذف شود"
 
+msgid "Loading a translation in your language: %s…"
+msgstr "بارگیری ترجمه‌ای به زبان شما: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s آماده است. بقیه: تنظیمات > متن > ترجمه‌ها و آوانویسی."
+
 msgid "Verse by verse with translation"
 msgstr "آیه به آیه با ترجمه"
 
@@ -469,7 +475,7 @@ msgid "Text size"
 msgstr "اندازهٔ متن"
 
 msgid "Translations and transliteration"
-msgstr "ترجمه و رونویسی"
+msgstr "ترجمه‌ها و آوانویسی"
 
 msgid "none"
 msgstr "هیچ"

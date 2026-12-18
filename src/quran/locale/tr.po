@@ -69,7 +69,7 @@ msgid "It rings at that time, also when the reader sleeps. Open the app every fe
 msgstr "Okuyucu uyuduğunda da o saatte çalar. Uygulamayı birkaç günde bir açın: saatler mevsimle birlikte değişiyor."
 
 msgid "Place"
-msgstr "Yer"
+msgstr "Konum"
 
 msgid "Method"
 msgstr "Metod"
@@ -452,6 +452,12 @@ msgstr "Her ayetin altında gösterilir ve okuyucuda kalır"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "Her ayetin altında üçe kadar; bir tanesini kaldırmak için tuşuna basın"
+
+msgid "Loading a translation in your language: %s…"
+msgstr "Dilinizde bir çeviri yükleniyor: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s hazır. Diğerleri: Ayarlar > Metin > Çeviriler."
 
 msgid "Verse by verse with translation"
 msgstr "Ayet ayet, mealiyle"

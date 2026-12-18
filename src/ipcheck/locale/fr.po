@@ -1,0 +1,180 @@
+# ipcheck: fr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "Pas connecté à Internet"
+
+msgid "no answer"
+msgstr "pas de réponse"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Connectez-vous au Wi-Fi en premier"
+
+msgid "Asking the test tracker…"
+msgstr "Interrogation du tracker de test…"
+
+msgid "the tracker gave no address"
+msgstr "le tracker n'a donné aucune adresse"
+
+msgid "Downloads is not installed"
+msgstr "Downloads n'est pas installé"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Le vrai test utilise l'application Downloads (de l'App Store). Le test rapide fonctionne sans elle."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Test with Downloads?"
+msgstr "Tester avec Downloads ?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads reçoit d'ipleak.net un lien magnet qui ne télécharge rien : son tracker note seulement l'adresse que vos torrents montrent aux autres. Revenez ici après une minute ; le résultat apparaît en dessous. Supprimez ensuite l'entrée « ipleak.net torrent detection » dans Downloads."
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Start the test"
+msgstr "Lancer le test"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "On your network"
+msgstr "Sur votre réseau"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "signal %d%%, canal %d"
+
+msgid "This reader's address"
+msgstr "Adresse de cette liseuse"
+
+msgid "Router"
+msgstr "Routeur"
+
+msgid "Name server (DNS)"
+msgstr "Serveur de noms (DNS)"
+
+msgid "MAC address"
+msgstr "Adresse MAC"
+
+msgid "Connected for"
+msgstr "Connecté depuis"
+
+msgid "Not connected"
+msgstr "Pas connecté"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "On the internet"
+msgstr "Sur Internet"
+
+msgid "Public address"
+msgstr "Adresse publique"
+
+msgid "Asking…"
+msgstr "Interrogation…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "vue par %s, réponse en %d ms"
+
+msgid "Place"
+msgstr "Lieu"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Host name"
+msgstr "Nom d'hôte"
+
+msgid "Not checked yet"
+msgstr "Pas encore vérifié"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Connexion…"
+
+msgid "Connected"
+msgstr "Connecté"
+
+msgid "Status"
+msgstr "État"
+
+msgid "Server"
+msgstr "Serveur"
+
+msgid "Address in the tunnel"
+msgstr "Adresse dans le tunnel"
+
+msgid "What goes through it"
+msgstr "Ce qui passe par lui"
+
+msgid "Everything"
+msgstr "Tout"
+
+msgid "IP Check goes through it"
+msgstr "IP Check passe par lui"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "Ajoutez IP Check dans Réglages > Wi-Fi et FTP > VPN pour voir ici l'adresse du VPN"
+
+msgid "Downloads goes through it"
+msgstr "Downloads passe par lui"
+
+msgid "Nothing"
+msgstr "Rien"
+
+msgid "What torrent peers see"
+msgstr "Ce que voient les pairs torrent"
+
+msgid "Tracker sees (this app)"
+msgstr "Le tracker voit (cette application)"
+
+msgid "the same as your public address"
+msgstr "la même que votre adresse publique"
+
+msgid "Tracker sees (Downloads)"
+msgstr "Le tracker voit (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "votre vraie adresse : les torrents ne sont pas cachés"
+
+msgid "port %s"
+msgstr "port %s"
+
+msgid "Waiting for Downloads…"
+msgstr "En attente de Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "Vérifié toutes les 10 secondes"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Montre les adresses de la liseuse et celle que voit Internet. Demande votre adresse publique à ipinfo.io (ou ifconfig.co) et le test torrent à ipleak.net, seulement quand vous ouvrez l'application ou touchez un bouton. Sans lien avec ces services."
+
+msgid "Copied: %s"
+msgstr "Copié : %s"
+
+msgid "Quick torrent test"
+msgstr "Test torrent rapide"
+
+msgid "Test with Downloads"
+msgstr "Tester avec Downloads"

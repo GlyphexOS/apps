@@ -15,7 +15,8 @@ St.ENGINES = {
   { id = "startpage", name = "Startpage", url = "https://www.startpage.com/sp/search?query=" },
   { id = "brave", name = tr("Brave Search"), url = "https://search.brave.com/search?q=" },
   { id = "wikipedia", name = "Wikipedia", url = "https://en.m.wikipedia.org/w/index.php?search=" },
-  { id = "google", name = tr("Google (basic)"), url = "https://www.google.com/search?gbv=1&q=" },
+  -- Google answers only browsers that run its scripts (since 2025): its results through Startpage
+  { id = "google", name = tr("Google results (through Startpage)"), url = "https://www.startpage.com/sp/search?query=" },
   { id = "bing", name = "Bing", url = "https://www.bing.com/search?q=" },
 }
 
@@ -36,7 +37,7 @@ St.ZOOMS = { 1.8, 2.1, 2.5, 2.9, 3.3, 3.8 }
 local DEFAULTS = {
   engine = "duckduckgo", agent = "mobile", zoom = 3, images = true, adblock = true, hide_fixed = true,
   font = 0, private = false, dnt = true, third_party = true, cookies = true, https = true, light = false, javascript = true,
-  reader_auto = false,
+  reader_auto = false, scroll = false,
 }
 
 St.prefs = {}
@@ -161,6 +162,17 @@ end
 St.urlencode = urlencode
 
 --- What the user typed -> an address. Returns url, is_search.
+-- Search pages that send a robot check (or a "turn on JavaScript" page) to
+-- this browser: the same search again in a form they answer (1.2).
+-- DuckDuckGo gives text browsers its plain results; Google sends every
+-- browser without its scripts away, so its searches go to Startpage.
+St.LYNX = "Lynx/2.9.2 libwww-FM/2.14 SSL-MM/1.4.1 OpenSSL/3.0"
+function St.search_redirect(url)
+  local q = url:match("^https?://www%.google%.[%a.]+/search%?.-[?&]q=([^&#]*)") or url:match("^https?://www%.google%.[%a.]+/search%?q=([^&#]*)")
+  if q then return "https://www.startpage.com/sp/search?query=" .. q end
+end
+function St.is_search(url) return url:match("^https?://[%w.]*duckduckgo%.com/") ~= nil end
+
 function St.to_url(text)
   local t = text:gsub("^%s+", ""):gsub("%s+$", "")
   if t == "" then return nil end

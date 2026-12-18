@@ -50,6 +50,12 @@ msgstr "تمام صفحه (استایل‌ها، تصاویر)"
 msgid "Light mode (text only, faster)"
 msgstr "حالت روشن (تنها متن، سریعتر)"
 
+msgid "Read page by page"
+msgstr "صفحه به صفحه بخوانید"
+
+msgid "Scroll instead of turning pages"
+msgstr "پیمایش به جای ورق زدن"
+
 msgid "Text size…"
 msgstr "اندازه متن…"
 
@@ -343,6 +349,12 @@ msgstr "همیشه سریف"
 msgid "Search engine"
 msgstr "موتور جستجو"
 
+msgid "Scrolling"
+msgstr "پیمایش"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "صفحه‌ها را به جای ورق زدن بالا و پایین بکشید. با دکمهٔ نوار پایین هم می‌شود."
+
 msgid "Private browsing"
 msgstr "مرور خصوصی"
 
@@ -451,6 +463,9 @@ msgstr "این لینک نیازمند جاوااسکریپت است (در تن�
 msgid "Email and phone links cannot be opened here"
 msgstr "لینک‌های ایمیل و تلفن را نمی‌توان اینجا باز کرد"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google برای جست‌وجو به اسکریپت‌هایش نیاز دارد: نتیجه‌هایش از راه Startpage نشان داده می‌شود"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "برای باز کردن لینک‌های مغناطیسی، برنامه دانلودها را نصب کنید"
 
@@ -523,6 +538,12 @@ msgstr "متن"
 msgid "Done"
 msgstr "تمام"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "پیمایش: صفحه را بالا و پایین بکشید"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "صفحه به صفحه: کناره‌ها را بزنید یا بکشید"
+
 msgid "End of the page"
 msgstr "پایان صفحه"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s تبلیغ مسدود شد"
 msgid "%sPrivate"
 msgstr "%sخصوصی"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo آزمون ربات خواست: به جای آن نتیجه‌های ساده‌اش بارگیری می‌شود"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "اسکریپت‌های این وب‌گاه اینجا کار نکردند: صفحه بدون آن‌ها نشان داده می‌شود"
+
 msgid "DuckDuckGo Lite"
 msgstr "DackDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "جستجو شجاعانه"
 
-msgid "Google (basic)"
-msgstr "Google (basic)"
+msgid "Google results (through Startpage)"
+msgstr "نتیجه‌های Google (از راه Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "تلفن (کروم در اندروید)"

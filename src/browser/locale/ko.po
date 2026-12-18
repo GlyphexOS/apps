@@ -50,6 +50,12 @@ msgstr "전체 페이지(스타일, 그림)"
 msgid "Light mode (text only, faster)"
 msgstr "가벼운 모드(텍스트만, 더 빠름)"
 
+msgid "Read page by page"
+msgstr "한 쪽씩 읽기"
+
+msgid "Scroll instead of turning pages"
+msgstr "페이지를 넘기는 대신 스크롤"
+
 msgid "Text size…"
 msgstr "텍스트 크기…"
 
@@ -343,6 +349,12 @@ msgstr "항상 세리프"
 msgid "Search engine"
 msgstr "검색엔진"
 
+msgid "Scrolling"
+msgstr "스크롤"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "페이지를 넘기는 대신 위아래로 끌어 보세요. 아래 막대의 버튼으로도 바꿀 수 있습니다."
+
 msgid "Private browsing"
 msgstr "비공개 브라우징"
 
@@ -451,6 +463,9 @@ msgstr "이 링크는 자바스크립트가 필요합니다(브라우저 설정�
 msgid "Email and phone links cannot be opened here"
 msgstr "이메일과 전화 링크는 여기서 열 수 없습니다"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google은 검색에 스크립트가 필요합니다: 결과를 Startpage를 거쳐 보여 줍니다"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "다운로드 앱을 설치하여 마그넷 링크를 열 수 있습니다"
 
@@ -523,6 +538,12 @@ msgstr "텍스트"
 msgid "Done"
 msgstr "완료"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "스크롤: 페이지를 위아래로 끌기"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "한 쪽씩: 가장자리를 누르거나 밀기"
+
 msgid "End of the page"
 msgstr "페이지의 끝"
 
@@ -542,14 +563,23 @@ msgstr[0] "%s개의 광고가 차단되었습니다"
 msgid "%sPrivate"
 msgstr "%s비공개"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo가 로봇 확인을 요구했습니다: 대신 간단한 결과를 불러옵니다"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "이 사이트의 스크립트가 여기서 실패했습니다: 스크립트 없이 보여 줍니다"
+
 msgid "DuckDuckGo Lite"
 msgstr "덕덕고 라이트"
 
 msgid "Brave Search"
 msgstr "브레이브 검색"
 
-msgid "Google (basic)"
-msgstr "구글 (기본)"
+msgid "Google results (through Startpage)"
+msgstr "Google 결과(Startpage를 거쳐)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "휴대폰(안드로이드용 Chrome)"

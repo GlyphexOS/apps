@@ -33,7 +33,7 @@ NATIVE_CFLAGS  := $(CPUFLAGS) -std=gnu11 -O2 -fPIC -fvisibility=hidden -ffunctio
 NATIVE_LDFLAGS := $(CPUFLAGS) -shared -nostdlib -Wl,--gc-sections -Wl,-z,max-page-size=4096 \
                   -Wl,--hash-style=sysv -Wl,-z,noexecstack
 
-APP_CFLAGS := -Isrc/browser/native -Isrc/matrix/native -Isrc/downloads/native -Ithird_party/quickjs \
+APP_CFLAGS := -Isrc/browser/native -Isrc/matrix/native -Isrc/downloads/native -Ithird_party/quickjs -Ithird_party/nanosvg \
               -Ithird_party/olm/include -DMBEDTLS_CONFIG_FILE='<mbedtls_config.h>'
 MBEDTLS    := $(patsubst $(G)/%.c,$(BUILD)/native/glyphex/%.o,$(wildcard $(G)/third_party/mbedtls/library/*.c))
 

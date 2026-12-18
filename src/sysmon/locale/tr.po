@@ -74,8 +74,71 @@ msgstr "renk %s%% sıcak"
 msgid "System Monitor"
 msgstr "Sistem monitörü"
 
-msgid "Busiest tasks"
-msgstr "En yoğun görevler"
+msgid "Tasks"
+msgstr "Görevler"
+
+msgid "Apps"
+msgstr "Uygulamalar"
 
 msgid "Hardware"
 msgstr "Donanım"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Son şarjdan beri henüz bir şey ölçülmedi"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Son şarjdan beri: %s pille, %s uykuda"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgid "Processor"
+msgstr "İşlemci"
+
+msgid "Touch screen"
+msgstr "Dokunmatik ekran"
+
+msgid "Status light"
+msgstr "Durum ışığı"
+
+msgid "Sleep"
+msgstr "Uyku"
+
+msgid "Standby base"
+msgstr "Temel tüketim"
+
+msgid "Apps and services"
+msgstr "Uygulamalar ve hizmetler"
+
+msgid "Waiting"
+msgstr "Bekliyor"
+
+msgid "Ready to run"
+msgstr "Hazır"
+
+msgid "Running"
+msgstr "Çalışıyor"
+
+msgid "Paused"
+msgstr "Duraklatıldı"
+
+msgid "In front"
+msgstr "Önde"
+
+msgid "Open behind it"
+msgstr "Arkada açık"
+
+msgid "In the background"
+msgstr "Arka planda"
+
+msgid "battery %d%%"
+msgstr "pil %%%d"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Stop %s?"
+msgstr "%s durdurulsun mu?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Şimdi kapanır. Arka planda yaptıkları, onu yeniden açana kadar durur."

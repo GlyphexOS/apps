@@ -355,20 +355,29 @@ static void load_images(struct web_page *p, const char *host)
         struct web_image *im = list[i];
         im->requested = true;
         if (p->opt.adblock && adblock_url_blocked(im->url, host)) { im->failed = true; p->blocked++; continue; }
-        const char *ext = strrchr(im->url, '.');
-        if (ext && (ci_eqn(ext, ".svg", 4))) { im->failed = im->svg = true; continue; }
-        struct http_req rq = { .url = im->url, .accept = "image/jpeg,image/png,image/gif,image/*;q=0.8,*/*;q=0.5",
+        if (!strncmp(im->url, "inline-svg:", 11)) continue;          /* drawn by the layout */
+        struct http_req rq = { .url = im->url, .accept = "image/jpeg,image/png,image/gif,image/svg+xml,image/*;q=0.8,*/*;q=0.5",
                                .referer = p->url, .top_host = host, .cancel = &p->cancel, .max_bytes = 6u << 20 };
         struct http_resp rs;
         struct gfx_image *img = NULL;
+        int sw = 0, sh = 0;
         if (http_fetch(&rq, &rs) == 0 && rs.status == 200 && rs.len) {
             p->bytes += rs.len;
             char err[96];
-            img = gfx_image_decode(rs.body, rs.len, err, sizeof(err));
+            if (svg_looks_like(rs.body, rs.len, im->url, rs.content_type)) {
+                /* 1.2: SVG logos and icons, drawn at the size the layout gave
+                 * them (3x their own size until that is known) */
+                int want = im->want_w > 0 ? im->want_w : 0;
+                if (want > p->width) want = p->width;
+                img = svg_rasterize(rs.body, rs.len, want, 0, 3.0f, &sw, &sh);
+                im->svg = true;
+            } else {
+                img = gfx_image_decode(rs.body, rs.len, err, sizeof(err));
+            }
         }
         http_resp_free(&rs);
         if (!img) { im->failed = true; p->images_failed++; continue; }
-        int nat_w = img->w, nat_h = img->h;
+        int nat_w = im->svg && sw > 0 ? sw : img->w, nat_h = im->svg && sh > 0 ? sh : img->h;
         /* keep memory in check: nothing needs more than the screen width */
         int maxw = im->want_w > 0 ? im->want_w : p->width;
         if (maxw > p->width) maxw = p->width;
@@ -410,7 +419,7 @@ static void load(struct web_page *p)
     p->state = WEB_LOADING;
     struct http_req rq = { .url = p->url, .method = p->opt.method, .body = p->opt.body, .body_len = p->opt.body_len,
                            .content_type = p->opt.content_type, .referer = p->opt.referer, .cancel = &p->cancel,
-                           .progress = progress, .ctx = p, .max_bytes = 96u << 20 };
+                           .progress = progress, .ctx = p, .max_bytes = 96u << 20, .user_agent = p->opt.user_agent };
     char host[256];
     url_host(p->url, host, sizeof(host));
     rq.top_host = host;
@@ -522,7 +531,7 @@ static void load(struct web_page *p)
     uint32_t t2 = now_ms();
     do_layout(p);
     /* scripts: run them before the page is shown (they may build it) */
-    p->js_on = g_prefs.javascript && !p->opt.light && !p->opt.reader && strncmp(p->doc.content_type, "image/", 6) &&
+    p->js_on = g_prefs.javascript && !p->opt.no_js && !p->opt.light && !p->opt.reader && strncmp(p->doc.content_type, "image/", 6) &&
                strcmp(p->doc.content_type, "text/plain");
     if (p->js_on && p->nscripts > 0 && !p->cancel) {
         js_page_start(p);
@@ -566,6 +575,7 @@ static void page_free(struct web_page *p)
     free((void *)p->opt.content_type);
     free((void *)p->opt.referer);
     free((void *)p->opt.method);
+    free((void *)p->opt.user_agent);
     free(p);
 }
 
@@ -596,6 +606,7 @@ struct web_page *web_open(const char *url, const struct web_open_opts *o, void *
     p->opt.content_type = o->content_type ? strdup(o->content_type) : NULL;
     p->opt.referer = o->referer ? strdup(o->referer) : NULL;
     p->opt.method = o->method ? strdup(o->method) : NULL;
+    p->opt.user_agent = o->user_agent && *o->user_agent ? strdup(o->user_agent) : NULL;
     p->width = o->width > 100 ? o->width : 1072;
     p->height = o->height > 100 ? o->height : 1200;
     p->zoom = o->zoom > 0.5f ? o->zoom : 2.5f;

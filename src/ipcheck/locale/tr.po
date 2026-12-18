@@ -1,0 +1,180 @@
+# ipcheck: tr
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "İnternete bağlı değil"
+
+msgid "no answer"
+msgstr "yanıt yok"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Önce Wi-Fi'ye bağlanın"
+
+msgid "Asking the test tracker…"
+msgstr "Test izleyicisine soruluyor…"
+
+msgid "the tracker gave no address"
+msgstr "izleyici bir adres vermedi"
+
+msgid "Downloads is not installed"
+msgstr "Downloads yüklü değil"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Gerçek test Downloads uygulamasını kullanır (App Store'dan). Hızlı test onsuz da çalışır."
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Test with Downloads?"
+msgstr "Downloads ile test edilsin mi?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads, ipleak.net'ten hiçbir şey indirmeyen bir magnet bağlantısı alır: izleyicisi yalnızca torrentlerinizin başkalarına gösterdiği adresi not eder. Bir dakika sonra buraya dönün; sonuç aşağıda görünür. Ardından Downloads'taki “ipleak.net torrent detection” girdisini kaldırın."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Start the test"
+msgstr "Testi başlat"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "On your network"
+msgstr "Ağınızda"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "sinyal %%%d, kanal %d"
+
+msgid "This reader's address"
+msgstr "Bu okuyucunun adresi"
+
+msgid "Router"
+msgstr "Router"
+
+msgid "Name server (DNS)"
+msgstr "Ad sunucusu (DNS)"
+
+msgid "MAC address"
+msgstr "MAC adresi"
+
+msgid "Connected for"
+msgstr "Bağlantı süresi"
+
+msgid "Not connected"
+msgstr "Bağlanmadı"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "On the internet"
+msgstr "İnternette"
+
+msgid "Public address"
+msgstr "Genel adres"
+
+msgid "Asking…"
+msgstr "Soruluyor…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "%s tarafından görülen, yanıt %d ms"
+
+msgid "Place"
+msgstr "Konum"
+
+msgid "Provider"
+msgstr "Sağlayıcı"
+
+msgid "Host name"
+msgstr "Ana makine adı"
+
+msgid "Not checked yet"
+msgstr "Henüz denetlenmedi"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Server"
+msgstr "Sunucu"
+
+msgid "Address in the tunnel"
+msgstr "Tüneldeki adres"
+
+msgid "What goes through it"
+msgstr "İçinden geçenler"
+
+msgid "Everything"
+msgstr "Her şey"
+
+msgid "IP Check goes through it"
+msgstr "IP Check içinden geçiyor"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "VPN'in adresini burada görmek için IP Check'i Ayarlar > Wi-Fi ve FTP > VPN bölümünde ekleyin"
+
+msgid "Downloads goes through it"
+msgstr "Downloads içinden geçiyor"
+
+msgid "Nothing"
+msgstr "Hiçbir şey"
+
+msgid "What torrent peers see"
+msgstr "Torrent eşlerinin gördüğü"
+
+msgid "Tracker sees (this app)"
+msgstr "İzleyicinin gördüğü (bu uygulama)"
+
+msgid "the same as your public address"
+msgstr "genel adresinizle aynı"
+
+msgid "Tracker sees (Downloads)"
+msgstr "İzleyicinin gördüğü (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "gerçek adresiniz: torrentler gizli değil"
+
+msgid "port %s"
+msgstr "port %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Downloads bekleniyor…"
+
+msgid "Checked every 10 seconds"
+msgstr "Her 10 saniyede denetlenir"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Okuyucunun hangi adreslere sahip olduğunu ve internetin hangisini gördüğünü gösterir. Genel adresinizi ipinfo.io'ya (ya da ifconfig.co'ya), torrent testini ipleak.net'e sorar; yalnızca uygulamayı açtığınızda ya da bir düğmeye dokunduğunuzda. Bu hizmetlerle bağlantılı değildir."
+
+msgid "Copied: %s"
+msgstr "Kopyalandı: %s"
+
+msgid "Quick torrent test"
+msgstr "Hızlı torrent testi"
+
+msgid "Test with Downloads"
+msgstr "Downloads ile test et"

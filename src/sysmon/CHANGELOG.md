@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 (2026-12-17)
+
+- Four lists below the cards: **Tasks** (every one, with the app it works for, its share and its
+  total processor time), **Apps** (what runs, in front or in the background, with memory,
+  processor and battery share; tap one to stop it), **Battery** (what used the battery since the
+  last charge) and **Hardware**.
+- Smaller cards, so the lists have room.
+
 ## 1.1.1 (2026-12-17)
 
 - Translations: missing texts added and wrong words corrected in all languages.

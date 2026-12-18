@@ -74,8 +74,71 @@ msgstr "اللون %s%% دافئ"
 msgid "System Monitor"
 msgstr "راصد النظام"
 
-msgid "Busiest tasks"
-msgstr "أكثر المهام نشاطًا"
+msgid "Tasks"
+msgstr "المهام"
+
+msgid "Apps"
+msgstr "التطبيقات"
 
 msgid "Hardware"
 msgstr "معدات الحاسوب"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "لم يُقس شيء منذ آخر شحن بعد"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "منذ آخر شحن: %s على البطارية، %s في السكون"
+
+msgid "Screen"
+msgstr "الشاشة"
+
+msgid "Processor"
+msgstr "المعالج"
+
+msgid "Touch screen"
+msgstr "شاشة اللمس"
+
+msgid "Status light"
+msgstr "ضوء الحالة"
+
+msgid "Sleep"
+msgstr "سكون"
+
+msgid "Standby base"
+msgstr "الاستهلاك الأساسي"
+
+msgid "Apps and services"
+msgstr "التطبيقات والخدمات"
+
+msgid "Waiting"
+msgstr "في الانتظار"
+
+msgid "Ready to run"
+msgstr "جاهز"
+
+msgid "Running"
+msgstr "يعمل"
+
+msgid "Paused"
+msgstr "متوقف مؤقتًا"
+
+msgid "In front"
+msgstr "في المقدمة"
+
+msgid "Open behind it"
+msgstr "مفتوح خلفه"
+
+msgid "In the background"
+msgstr "في الخلفية"
+
+msgid "battery %d%%"
+msgstr "البطارية %d%%"
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "Stop %s?"
+msgstr "إيقاف %s؟"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "سيُغلق الآن. ما كان يفعله في الخلفية يتوقف حتى تفتحه مرة أخرى."

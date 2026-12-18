@@ -74,8 +74,71 @@ msgstr "สี %s%% อบอุ่น"
 msgid "System Monitor"
 msgstr "ระบบตรวจจับ"
 
-msgid "Busiest tasks"
-msgstr "งานที่ใช้เครื่องมากที่สุด"
+msgid "Tasks"
+msgstr "งาน"
+
+msgid "Apps"
+msgstr "แอป"
 
 msgid "Hardware"
 msgstr "ฮาร์ดแวร์ อุปกรณ์เสริม"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "ยังไม่ได้วัดอะไรตั้งแต่ชาร์จครั้งล่าสุด"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "ตั้งแต่ชาร์จครั้งล่าสุด: ใช้แบตเตอรี่ %s พักเครื่อง %s"
+
+msgid "Screen"
+msgstr "หน้าจอ"
+
+msgid "Processor"
+msgstr "หน่วยประมวลผล"
+
+msgid "Touch screen"
+msgstr "หน้าจอสัมผัส"
+
+msgid "Status light"
+msgstr "ไฟสถานะ"
+
+msgid "Sleep"
+msgstr "พักเครื่อง"
+
+msgid "Standby base"
+msgstr "การใช้พลังงานพื้นฐาน"
+
+msgid "Apps and services"
+msgstr "แอปและบริการ"
+
+msgid "Waiting"
+msgstr "รออยู่"
+
+msgid "Ready to run"
+msgstr "พร้อมทำงาน"
+
+msgid "Running"
+msgstr "กำลังทำงาน"
+
+msgid "Paused"
+msgstr "หยุดชั่วคราว"
+
+msgid "In front"
+msgstr "อยู่ด้านหน้า"
+
+msgid "Open behind it"
+msgstr "เปิดอยู่ด้านหลัง"
+
+msgid "In the background"
+msgstr "เบื้องหลัง"
+
+msgid "battery %d%%"
+msgstr "แบตเตอรี่ %d%%"
+
+msgid "Stop"
+msgstr "หยุด"
+
+msgid "Stop %s?"
+msgstr "หยุด %s ไหม"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "แอปจะปิดทันที สิ่งที่ทำอยู่เบื้องหลังจะหยุดจนกว่าคุณจะเปิดอีกครั้ง"

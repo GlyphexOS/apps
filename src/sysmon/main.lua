@@ -2,12 +2,14 @@
 System Monitor - a GlyphexOS app.
 
 Live view of the device: battery and power draw, CPU load, memory, storage,
-Wi-Fi, front light and how long the system has been running, plus the busiest
-tasks and the hardware bring-up results. Values update every 2 seconds
-(only the cards whose text changed are redrawn, so the screen stays calm).
+Wi-Fi, front light and how long the system has been running. Below them four
+lists: every task (with the app it works for), the apps that run (memory,
+processor, battery use; stop them), battery usage since the last charge
+(parts of the reader and apps) and the hardware bring-up results. Values
+update every 2 seconds (only what changed is redrawn, so the screen stays calm).
 
-Also an example of: gx.system.load(), gx.power.battery_stats(), gx.wifi,
-timers (ui.every) and partial redraws.
+Also an example of: gx.system.load(), gx.system.processes(), gx.power.usage(),
+gx.power.battery_stats(), gx.wifi, timers (ui.every) and partial redraws.
 ]]
 
 local ui = require("ui")
@@ -15,7 +17,7 @@ local S = gx.screen
 local W, H = ui.W, ui.H
 local M = 32
 local TOP = 112
-local CW, CH = (W - 3 * M) // 2, 196
+local CW, CH = (W - 3 * M) // 2, 142
 local tab = "tasks"
 
 local function card_values()
@@ -59,9 +61,10 @@ function Card:draw_self()
   if not c then return end
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
   S.rrect_outline(self.x, self.y, self.w, self.h, 20, 3, ui.BLACK)
-  S.text(self.x + 26, self.y + 18, c[1], ui.font(24, true), ui.DARK)
-  S.text_ellipsis(self.x + 26, self.y + 54, c[2], ui.font(48, true), self.w - 52)
-  S.text_ellipsis(self.x + 26, self.y + self.h - 46, c[3] or "", ui.font(22), self.w - 52, ui.DARK)
+  local fv = ui.font(40, true)
+  S.text(self.x + 22, self.y + 12, c[1], ui.font(22, true), ui.DARK)
+  S.text_ellipsis(self.x + 22, self.y + 42, c[2], fv, self.w - 44)
+  S.text_ellipsis(self.x + 22, self.y + self.h - 38, c[3] or "", ui.font(21), self.w - 44, ui.DARK)
 end
 
 local root = ui.View{ x = 0, y = 0, w = W, h = H, bg = ui.WHITE }
@@ -71,50 +74,147 @@ root:add(Top{ x = 0, y = 0, w = W, h = TOP })
 local cards = {}
 for i = 1, 8 do
   local col, row = (i - 1) % 2, (i - 1) // 2
-  cards[i] = root:add(Card{ x = M + col * (CW + M), y = TOP + 24 + row * (CH + 20), w = CW, h = CH })
+  cards[i] = root:add(Card{ x = M + col * (CW + M), y = TOP + 20 + row * (CH + 14), w = CW, h = CH })
 end
-local list_y = TOP + 24 + 4 * (CH + 20) + 4
+local list_y = TOP + 20 + 4 * (CH + 14) + 4
 
--- tabs: busiest tasks / hardware
+-- tabs: tasks / apps / battery / hardware
+local TABS = { { "tasks", tr("Tasks") }, { "apps", tr("Apps") }, { "battery", tr("Battery") }, { "hw", tr("Hardware") } }
 local Tabs = ui.class(ui.View)
 function Tabs:draw_self()
   S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
-  local names = { { "tasks", tr("Busiest tasks") }, { "hw", tr("Hardware") } }
-  local tw = W // 2
-  for i, t in ipairs(names) do
+  local tw = W // #TABS
+  for i, t in ipairs(TABS) do
     local on = t[1] == tab
     local f = ui.font(28, on)
     S.text((i - 1) * tw + (tw - f:width(t[2])) // 2, self.y + (self.h - f:height()) // 2, t[2], f, on and ui.BLACK or ui.DARK)
-    if on then S.fill((i - 1) * tw + 60, self.y + self.h - 8, tw - 120, 6, ui.BLACK) end
+    if on then S.fill((i - 1) * tw + 30, self.y + self.h - 8, tw - 60, 6, ui.BLACK) end
   end
 end
 local list
+local prev_cpu, prev_t = {}, 0          -- apps: processor time at the previous update
+local app_cpu = {}
+
+local function app_name(id)
+  if not id then return "" end
+  local p = gx.packages.get(id)
+  return p and p.name or id
+end
+
+local function items_for(t)
+  if t == "hw" then return gx.system.hardware() end
+  if t == "tasks" then
+    local load = gx.system.load and gx.system.load() or { tasks = {} }
+    local tasks = {}
+    for _, x in ipairs(load.tasks or {}) do tasks[#tasks + 1] = x end
+    table.sort(tasks, function(a, b) if a.cpu ~= b.cpu then return a.cpu > b.cpu end return (a.cpu_s or 0) > (b.cpu_s or 0) end)
+    return tasks
+  end
+  if t == "apps" then
+    local procs = gx.system.processes and gx.system.processes() or {}
+    local u = gx.power.usage and gx.power.usage() or { who = {}, total_mwh = 0 }
+    local use = {}
+    for _, w in ipairs(u.who or {}) do use[w.id] = w end
+    local now = gx.uptime()
+    for _, p in ipairs(procs) do
+      local before = prev_cpu[p.id]
+      if before and now > prev_t then app_cpu[p.id] = math.max(0, (p.cpu_ms - before) * 100 / (now - prev_t)) end
+      prev_cpu[p.id] = p.cpu_ms
+      p.cpu = app_cpu[p.id] or 0
+      p.share = use[p.id] and u.total_mwh > 0 and math.floor(use[p.id].mwh * 100 / u.total_mwh + 0.5) or nil
+    end
+    prev_t = now
+    return procs
+  end
+  -- battery: the parts, then who used it
+  local u = gx.power.usage and gx.power.usage()
+  if not u or (u.total_mwh or 0) < 0.5 then return { { head = tr("Nothing measured since the last charge yet") } } end
+  local out = { { head = trf("Since the last charge: %s on battery, %s asleep", ui.duration_text(u.on_battery_s), ui.duration_text(u.asleep_s)) } }
+  local PART = { screen = tr("Screen"), light = tr("Front light"), wifi = tr("Wi-Fi"), cpu = tr("Processor"), touch = tr("Touch screen"),
+                 led = tr("Status light"), sleep = tr("Sleep"), base = tr("Standby base") }
+  local parts = {}
+  for k, v in pairs(u.parts) do if v >= 0.5 then parts[#parts + 1] = { name = PART[k] or k, mwh = v } end end
+  table.sort(parts, function(a, b) return a.mwh > b.mwh end)
+  for _, p in ipairs(parts) do p.pct = math.floor(p.mwh * 100 / u.total_mwh + 0.5); out[#out + 1] = p end
+  out[#out + 1] = { head = tr("Apps and services") }
+  for _, w in ipairs(u.who) do
+    if w.mwh >= 0.5 then out[#out + 1] = { name = w.name, mwh = w.mwh, pct = math.floor(w.mwh * 100 / u.total_mwh + 0.5) } end
+  end
+  return out
+end
+
 function Tabs:on_tap(x)
-  local t = x < W // 2 and "tasks" or "hw"
-  if t ~= tab then tab = t; list.page = 1; list:set_items(tab == "hw" and gx.system.hardware() or {}); ui.redraw_all("text") end
+  local i = math.max(1, math.min(#TABS, x // (W // #TABS) + 1))
+  local t = TABS[i][1]
+  if t ~= tab then tab = t; list.page = 1; list:set_items(items_for(tab)); ui.redraw_all("text") end
 end
 root:add(Tabs{ x = 0, y = list_y, w = W, h = 72 })
 
-list = root:add(ui.Pager{ x = 0, y = list_y + 76, w = W, h = H - list_y - 76, item_h = 56, items = {},
+local STATE = { blocked = tr("Waiting"), ready = tr("Ready to run"), running = tr("Running"), suspended = tr("Paused") }
+
+local function bar(x, y, w, h, pct)
+  S.rrect_outline(x, y, w, h, 8, 2, ui.DARK)
+  local bw = math.floor(w * math.min(100, pct) / 100)
+  if bw > 0 then S.rrect(x, y, math.max(bw, 6), h, 8, ui.BLACK) end
+end
+
+local function mwh_text(v) return v >= 1000 and string.format("%.1f Wh", v / 1000) or string.format("%d mWh", math.floor(v + 0.5)) end
+
+list = root:add(ui.Pager{ x = 0, y = list_y + 76, w = W, h = H - list_y - 76, item_h = 78, items = {},
   draw_item = function(_, it, x, y, w, h)
     S.fill(x, y, w, h, ui.WHITE)
-    local f = ui.font(24, true)
+    local f, fs = ui.font(24, true), ui.font(20)
+    local mid = y + (h - f:height()) // 2
     if tab == "tasks" then
-      S.text_ellipsis(M, y + (h - f:height()) // 2, it.name, f, 320)
-      local bw = math.floor((w - M - 560) * math.min(100, it.cpu) / 100)
-      S.rrect_outline(M + 340, y + 14, w - M - 560, h - 28, 8, 2, ui.DARK)
-      if bw > 0 then S.rrect(M + 340, y + 14, bw, h - 28, 8, ui.BLACK) end
+      S.text_ellipsis(M, y + 6, it.name, f, 300)
+      local sub = it.app and app_name(it.app) or STATE[it.state] or STATE.suspended
+      S.text_ellipsis(M, y + 10 + f:height(), sub or "", fs, 300, ui.DARK)
+      bar(M + 330, y + 18, w - M - 330 - 300, h - 36, it.cpu)
       local t = string.format("%.1f%%", it.cpu)
-      S.text(w - M - f:width(t), y + (h - f:height()) // 2, t, f)
+      S.text(w - M - 150 - f:width(t), mid, t, f)
+      local cs = it.cpu_s and ui.duration_text(it.cpu_s, true) or ""
+      S.text_ellipsis(w - M - 136, mid + 2, cs, fs, 136, ui.DARK)
+    elseif tab == "apps" then
+      S.text_ellipsis(M, y + 6, it.name, f, 360)
+      local where = it.where == "front" and tr("In front") or it.where == "behind" and tr("Open behind it") or tr("In the background")
+      S.text_ellipsis(M, y + 10 + f:height(), where .. " · " .. ui.size_text(it.memory or 0), fs, 360, ui.DARK)
+      local t = string.format("%.1f%%", it.cpu or 0)
+      S.text(M + 380, mid, t, f)
+      if it.share then S.text(M + 520, mid, trf("battery %d%%", it.share), fs, ui.DARK) end
+      if not it.home and it.id ~= gx.package.id then
+        local bl = tr("Stop")
+        local bw = f:width(bl) + 36
+        S.rrect_outline(w - M - bw, y + 8, bw, h - 16, 14, 3, ui.BLACK)
+        S.text(w - M - bw + 18, mid, bl, f)
+      end
+    elseif tab == "battery" then
+      if it.head then
+        S.text_ellipsis(M, mid, it.head, f, w - 2 * M, ui.DARK)
+      else
+        S.text_ellipsis(M, mid, it.name, f, 420)
+        bar(M + 440, y + 20, w - M - 440 - 300, h - 40, it.pct)
+        local t = it.pct .. "%"
+        S.text(w - M - 170 - f:width(t), mid, t, f)
+        S.text_ellipsis(w - M - 150, mid + 2, mwh_text(it.mwh), fs, 150, ui.DARK)
+      end
     else
-      S.text(M, y + (h - f:height()) // 2, it.state, f)
-      S.text_ellipsis(M + 100, y + (h - f:height()) // 2, it.name, f, 280)
-      S.text_ellipsis(M + 400, y + (h - f:height()) // 2, it.detail, ui.font(22), w - M - 400 - M, ui.DARK)
+      S.text(M, mid, it.state, f)
+      S.text_ellipsis(M + 100, mid, it.name, f, 280)
+      S.text_ellipsis(M + 400, mid, it.detail, ui.font(22), w - M - 400 - M, ui.DARK)
     end
+  end,
+  on_item = function(_, it)
+    if tab ~= "apps" or it.home or it.id == gx.package.id then return end
+    ui.confirm{ title = trf("Stop %s?", it.name), ok = tr("Stop"), text = tr("It closes now. Anything it was doing in the background stops until you open it again."),
+      on_ok = function()
+        local ok, err = gx.system.stop(it.id)
+        if not ok then ui.toast(tostring(err), 3000) end
+        ui.after(900, function() list:set_items(items_for(tab)); list:draw(); ui.request_refresh("text") end)
+      end }
   end })
 
 local function update(kind)
-  local values, load = card_values()
+  local values = card_values()
   local changed = false
   for i, c in ipairs(cards) do
     local v = values[i]
@@ -124,12 +224,8 @@ local function update(kind)
       changed = true
     end
   end
-  if tab == "tasks" then
-    local tasks = {}
-    for _, t in ipairs(load.tasks or {}) do tasks[#tasks + 1] = t end
-    table.sort(tasks, function(a, b) return a.cpu > b.cpu end)
-    while #tasks > 8 do table.remove(tasks) end
-    list:set_items(tasks)
+  if tab ~= "hw" then
+    list:set_items(items_for(tab))
     list:draw()
     changed = true
   end

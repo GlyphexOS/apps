@@ -1,0 +1,180 @@
+# ipcheck: he
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: he\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "אין חיבור לאינטרנט"
+
+msgid "no answer"
+msgstr "אין תשובה"
+
+msgid "Connect to Wi-Fi first"
+msgstr "תחילה"
+
+msgid "Asking the test tracker…"
+msgstr "שואל את עוקב הבדיקה…"
+
+msgid "the tracker gave no address"
+msgstr "העוקב לא מסר כתובת"
+
+msgid "Downloads is not installed"
+msgstr "Downloads לא מותקנת"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "הבדיקה האמיתית משתמשת באפליקציה Downloads (מה-App Store). הבדיקה המהירה עובדת בלעדיה."
+
+msgid "OK"
+msgstr "בסדר"
+
+msgid "Test with Downloads?"
+msgstr "לבדוק עם Downloads?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads מקבלת מ-ipleak.net קישור מגנט שלא מוריד דבר: העוקב שלו רק רושם את הכתובת שהטורנטים שלכם מראים לאחרים. חזרו לכאן אחרי דקה; התוצאה תופיע למטה. אחר כך מחקו ב-Downloads את הפריט \"ipleak.net torrent detection\"."
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Start the test"
+msgstr "התחלת הבדיקה"
+
+msgid "Yes"
+msgstr "כן"
+
+msgid "No"
+msgstr "לא"
+
+msgid "On your network"
+msgstr "ברשת שלכם"
+
+msgid "Wi-Fi"
+msgstr "חיבור אלחוטי לאינטרנט"
+
+msgid "signal %d%%, channel %d"
+msgstr "אות %d%%, ערוץ %d"
+
+msgid "This reader's address"
+msgstr "הכתובת של הקורא הזה"
+
+msgid "Router"
+msgstr "נתב"
+
+msgid "Name server (DNS)"
+msgstr "שרת שמות (DNS)"
+
+msgid "MAC address"
+msgstr "כתובת MAC"
+
+msgid "Connected for"
+msgstr "מחובר כבר"
+
+msgid "Not connected"
+msgstr "לא מחובר"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "On the internet"
+msgstr "באינטרנט"
+
+msgid "Public address"
+msgstr "כתובת ציבורית"
+
+msgid "Asking…"
+msgstr "שואל…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "כפי ש-%s רואה, תשובה תוך %d מ\"ש"
+
+msgid "Place"
+msgstr "מקום"
+
+msgid "Provider"
+msgstr "ספק"
+
+msgid "Host name"
+msgstr "שם מארח"
+
+msgid "Not checked yet"
+msgstr "עוד לא נבדק"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "מתחבר…"
+
+msgid "Connected"
+msgstr "מחובר"
+
+msgid "Status"
+msgstr "מצב"
+
+msgid "Server"
+msgstr "שרת"
+
+msgid "Address in the tunnel"
+msgstr "כתובת במנהרה"
+
+msgid "What goes through it"
+msgstr "מה עובר דרכו"
+
+msgid "Everything"
+msgstr "הכול"
+
+msgid "IP Check goes through it"
+msgstr "IP Check עוברת דרכו"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "הוסיפו את IP Check בהגדרות > Wi-Fi ו-FTP > VPN כדי לראות כאן את כתובת ה-VPN"
+
+msgid "Downloads goes through it"
+msgstr "Downloads עוברת דרכו"
+
+msgid "Nothing"
+msgstr "כלום"
+
+msgid "What torrent peers see"
+msgstr "מה רואים שותפי הטורנט"
+
+msgid "Tracker sees (this app)"
+msgstr "העוקב רואה (האפליקציה הזו)"
+
+msgid "the same as your public address"
+msgstr "זהה לכתובת הציבורית שלכם"
+
+msgid "Tracker sees (Downloads)"
+msgstr "העוקב רואה (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "הכתובת האמיתית שלכם: הטורנטים לא מוסתרים"
+
+msgid "port %s"
+msgstr "פורט %s"
+
+msgid "Waiting for Downloads…"
+msgstr "ממתין ל-Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "נבדק כל 10 שניות"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "מציגה אילו כתובות יש לקורא ואיזו כתובת האינטרנט רואה. שואלת את ipinfo.io (או ifconfig.co) על הכתובת הציבורית שלכם ואת ipleak.net לבדיקת הטורנט, רק כשפותחים את האפליקציה או מקישים על לחצן. ללא קשר לשירותים האלה."
+
+msgid "Copied: %s"
+msgstr "הועתק: %s"
+
+msgid "Quick torrent test"
+msgstr "בדיקת טורנט מהירה"
+
+msgid "Test with Downloads"
+msgstr "בדיקה עם Downloads"

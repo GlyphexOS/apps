@@ -875,8 +875,8 @@ static bool is_chrome_ua(void) { return strstr(g_prefs.user_agent, "Chrome/") !=
 static void add_header_block(struct buf *h, const struct http_req *rq, const struct url *u, bool https,
                              bool navigate, bool third)
 {
-    const char *ua = g_prefs.user_agent;
-    bool chrome = is_chrome_ua();
+    const char *ua = rq->user_agent && *rq->user_agent ? rq->user_agent : g_prefs.user_agent;
+    bool chrome = strstr(ua, "Chrome/") != NULL;
     bool mobile = strstr(ua, "Mobile") != NULL;
     if (chrome) {
         const char *v = strstr(ua, "Chrome/");

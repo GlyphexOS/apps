@@ -74,8 +74,71 @@ msgstr "färg %s%% varm"
 msgid "System Monitor"
 msgstr "Systemövervakare"
 
-msgid "Busiest tasks"
-msgstr "Mest aktiva processer"
+msgid "Tasks"
+msgstr "Uppgifter"
+
+msgid "Apps"
+msgstr "Appar"
 
 msgid "Hardware"
 msgstr "Hårdvara"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Inget uppmätt sedan senaste laddningen"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Sedan senaste laddningen: %s på batteri, %s i viloläge"
+
+msgid "Screen"
+msgstr "Skärm"
+
+msgid "Processor"
+msgstr "Processor"
+
+msgid "Touch screen"
+msgstr "Pekskärm"
+
+msgid "Status light"
+msgstr "Statuslampa"
+
+msgid "Sleep"
+msgstr "Viloläge"
+
+msgid "Standby base"
+msgstr "Grundförbrukning"
+
+msgid "Apps and services"
+msgstr "Appar och tjänster"
+
+msgid "Waiting"
+msgstr "Väntar"
+
+msgid "Ready to run"
+msgstr "Redo"
+
+msgid "Running"
+msgstr "Pågår"
+
+msgid "Paused"
+msgstr "Pausad"
+
+msgid "In front"
+msgstr "Framme"
+
+msgid "Open behind it"
+msgstr "Öppen bakom"
+
+msgid "In the background"
+msgstr "I bakgrunden"
+
+msgid "battery %d%%"
+msgstr "batteri %d%%"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "Stop %s?"
+msgstr "Stoppa %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Den stängs nu. Det den gjorde i bakgrunden stoppas tills du öppnar den igen."

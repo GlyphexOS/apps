@@ -39,6 +39,8 @@ struct web_open_opts {
     bool  adblock;               /* block ads and trackers on this page */
     bool  hide_fixed;            /* hide fixed / sticky bars (cookie banners, headers) */
     int   font;                  /* 0 = the site's, 1 = sans, 2 = serif */
+    const char *user_agent;      /* this page only (search engines that refuse the usual one), NULL = the setting (1.2) */
+    bool  no_js;                 /* this page without its scripts (1.2: a site whose scripts break it) */
 };
 
 struct web_prefs {

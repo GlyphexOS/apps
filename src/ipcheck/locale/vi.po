@@ -1,0 +1,180 @@
+# ipcheck: vi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "Không kết nối internet"
+
+msgid "no answer"
+msgstr "không có trả lời"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Đầu tiên"
+
+msgid "Asking the test tracker…"
+msgstr "Đang hỏi tracker thử nghiệm…"
+
+msgid "the tracker gave no address"
+msgstr "tracker không cho địa chỉ nào"
+
+msgid "Downloads is not installed"
+msgstr "Downloads chưa được cài"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Bài thử thật dùng ứng dụng Downloads (từ App Store). Bài thử nhanh chạy được mà không cần nó."
+
+msgid "OK"
+msgstr "Được rồi"
+
+msgid "Test with Downloads?"
+msgstr "Thử với Downloads?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads nhận từ ipleak.net một liên kết magnet không tải gì cả: tracker của nó chỉ ghi lại địa chỉ mà torrent của bạn cho người khác thấy. Quay lại đây sau một phút; kết quả hiện bên dưới. Sau đó hãy xóa mục “ipleak.net torrent detection” trong Downloads."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Start the test"
+msgstr "Bắt đầu thử"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "No"
+msgstr "Không"
+
+msgid "On your network"
+msgstr "Trong mạng của bạn"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "tín hiệu %d%%, kênh %d"
+
+msgid "This reader's address"
+msgstr "Địa chỉ của máy đọc này"
+
+msgid "Router"
+msgstr "Router"
+
+msgid "Name server (DNS)"
+msgstr "Máy chủ tên (DNS)"
+
+msgid "MAC address"
+msgstr "Địa chỉ MAC"
+
+msgid "Connected for"
+msgstr "Đã kết nối được"
+
+msgid "Not connected"
+msgstr "Không kết nối"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "On the internet"
+msgstr "Trên internet"
+
+msgid "Public address"
+msgstr "Địa chỉ công khai"
+
+msgid "Asking…"
+msgstr "Đang hỏi…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "theo %s, trả lời sau %d ms"
+
+msgid "Place"
+msgstr "Nơi"
+
+msgid "Provider"
+msgstr "Nhà cung cấp"
+
+msgid "Host name"
+msgstr "Tên máy chủ"
+
+msgid "Not checked yet"
+msgstr "Chưa kiểm tra"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Server"
+msgstr "Máy chủ"
+
+msgid "Address in the tunnel"
+msgstr "Địa chỉ trong đường hầm"
+
+msgid "What goes through it"
+msgstr "Những gì đi qua nó"
+
+msgid "Everything"
+msgstr "Mọi thứ"
+
+msgid "IP Check goes through it"
+msgstr "IP Check đi qua nó"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "Thêm IP Check trong Cài đặt > Wi-Fi và FTP > VPN để xem địa chỉ VPN ở đây"
+
+msgid "Downloads goes through it"
+msgstr "Downloads đi qua nó"
+
+msgid "Nothing"
+msgstr "Không có gì"
+
+msgid "What torrent peers see"
+msgstr "Những gì người dùng torrent khác thấy"
+
+msgid "Tracker sees (this app)"
+msgstr "Tracker thấy (ứng dụng này)"
+
+msgid "the same as your public address"
+msgstr "giống với địa chỉ công khai của bạn"
+
+msgid "Tracker sees (Downloads)"
+msgstr "Tracker thấy (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "địa chỉ thật của bạn: torrent không được che giấu"
+
+msgid "port %s"
+msgstr "cổng %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Đang chờ Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "Kiểm tra mỗi 10 giây"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Cho biết máy đọc có những địa chỉ nào và internet thấy địa chỉ nào. Hỏi ipinfo.io (hoặc ifconfig.co) địa chỉ công khai của bạn và hỏi ipleak.net cho bài thử torrent, chỉ khi bạn mở ứng dụng hoặc chạm vào một nút. Không liên kết với các dịch vụ này."
+
+msgid "Copied: %s"
+msgstr "Đã sao chép: %s"
+
+msgid "Quick torrent test"
+msgstr "Thử torrent nhanh"
+
+msgid "Test with Downloads"
+msgstr "Thử với Downloads"

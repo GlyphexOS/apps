@@ -461,6 +461,12 @@ msgstr "تظهر تحت كل آية وتبقى على القارئ"
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "ما يصل إلى ثلاثة أسطر تحت كل آية؛ واحتفظ بواحدة لإزالتها"
 
+msgid "Loading a translation in your language: %s…"
+msgstr "جارٍ تحميل ترجمة بلغتك: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s جاهزة. غيرها: الإعدادات > نص > الترجمات والنقل الحرفي."
+
 msgid "Verse by verse with translation"
 msgstr "آية بآية مع الترجمة"
 
@@ -477,7 +483,7 @@ msgid "Text size"
 msgstr "حجم النص"
 
 msgid "Translations and transliteration"
-msgstr "الترجمات والتحرير"
+msgstr "الترجمات والنقل الحرفي"
 
 msgid "none"
 msgstr "لا شيء"

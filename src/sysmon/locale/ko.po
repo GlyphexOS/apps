@@ -74,8 +74,71 @@ msgstr "색상 %s%% 따뜻합니다"
 msgid "System Monitor"
 msgstr "시스템 모니터"
 
-msgid "Busiest tasks"
-msgstr "가장 바쁜 작업"
+msgid "Tasks"
+msgstr "작업"
+
+msgid "Apps"
+msgstr "앱"
 
 msgid "Hardware"
 msgstr "하드웨어"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "마지막 충전 뒤 아직 측정한 것이 없습니다"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "마지막 충전 뒤: 배터리로 %s, 절전 %s"
+
+msgid "Screen"
+msgstr "화면"
+
+msgid "Processor"
+msgstr "프로세서"
+
+msgid "Touch screen"
+msgstr "터치스크린"
+
+msgid "Status light"
+msgstr "상태 표시등"
+
+msgid "Sleep"
+msgstr "절전"
+
+msgid "Standby base"
+msgstr "기본 소모"
+
+msgid "Apps and services"
+msgstr "앱과 서비스"
+
+msgid "Waiting"
+msgstr "대기 중"
+
+msgid "Ready to run"
+msgstr "실행 대기"
+
+msgid "Running"
+msgstr "작동 중"
+
+msgid "Paused"
+msgstr "일시 정지"
+
+msgid "In front"
+msgstr "앞에 있음"
+
+msgid "Open behind it"
+msgstr "뒤에 열려 있음"
+
+msgid "In the background"
+msgstr "백그라운드"
+
+msgid "battery %d%%"
+msgstr "배터리 %d%%"
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "Stop %s?"
+msgstr "%s을(를) 중지할까요?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "지금 닫힙니다. 백그라운드에서 하던 일은 다시 열 때까지 멈춥니다."

@@ -69,7 +69,7 @@ msgid "It rings at that time, also when the reader sleeps. Open the app every fe
 msgstr "当读者睡觉时，它也会响起。 每隔几天打开应用程序:时间随着季节而变化。"
 
 msgid "Place"
-msgstr "地点"
+msgstr "位置"
 
 msgid "Method"
 msgstr "方法"
@@ -450,6 +450,12 @@ msgstr "显示在每节经文下方，并保存在阅读器上"
 
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "每节经文下最多三个;按住一个可移除"
+
+msgid "Loading a translation in your language: %s…"
+msgstr "正在加载你所用语言的译本：%s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s 已就绪。其他翻译：设置 > 文本 > 翻译和音译。"
 
 msgid "Verse by verse with translation"
 msgstr "逐节翻译"

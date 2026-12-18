@@ -74,8 +74,71 @@ msgstr "रंग %s%% गर्म"
 msgid "System Monitor"
 msgstr "सिस्टम मॉनीटर"
 
-msgid "Busiest tasks"
-msgstr "सबसे व्यस्त कार्य"
+msgid "Tasks"
+msgstr "कार्य"
+
+msgid "Apps"
+msgstr "ऐप्स"
 
 msgid "Hardware"
 msgstr "हार्डवेयर"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "पिछली बार चार्ज के बाद से अभी कुछ नहीं मापा गया"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "पिछली बार चार्ज के बाद से: बैटरी पर %s, स्लीप में %s"
+
+msgid "Screen"
+msgstr "स्क्रीन"
+
+msgid "Processor"
+msgstr "प्रोसेसर"
+
+msgid "Touch screen"
+msgstr "टच स्क्रीन"
+
+msgid "Status light"
+msgstr "स्थिति लाइट"
+
+msgid "Sleep"
+msgstr "स्लीप"
+
+msgid "Standby base"
+msgstr "बुनियादी खपत"
+
+msgid "Apps and services"
+msgstr "ऐप्स और सेवाएँ"
+
+msgid "Waiting"
+msgstr "प्रतीक्षा में"
+
+msgid "Ready to run"
+msgstr "तैयार"
+
+msgid "Running"
+msgstr "चल रहा है"
+
+msgid "Paused"
+msgstr "रुका हुआ"
+
+msgid "In front"
+msgstr "सामने"
+
+msgid "Open behind it"
+msgstr "पीछे खुला"
+
+msgid "In the background"
+msgstr "बैकग्राउंड में"
+
+msgid "battery %d%%"
+msgstr "बैटरी %d%%"
+
+msgid "Stop"
+msgstr "बंद करें"
+
+msgid "Stop %s?"
+msgstr "%s बंद करें?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "यह अभी बंद हो जाएगा। बैकग्राउंड में जो कर रहा था, वह फिर से खोलने तक रुका रहेगा।"

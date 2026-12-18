@@ -50,6 +50,12 @@ msgstr "Celá stránka (styly, obrázky)"
 msgid "Light mode (text only, faster)"
 msgstr "Režim Light (pouze text, rychlejší)"
 
+msgid "Read page by page"
+msgstr "Číst stránku po stránce"
+
+msgid "Scroll instead of turning pages"
+msgstr "Posouvat místo otáčení stránek"
+
 msgid "Text size…"
 msgstr "Velikost textu…"
 
@@ -343,6 +349,12 @@ msgstr "Vždy serif"
 msgid "Search engine"
 msgstr "Vyhledávač"
 
+msgid "Scrolling"
+msgstr "Posouvání"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Táhněte stránky nahoru a dolů místo otáčení. Také tlačítkem v liště dole."
+
 msgid "Private browsing"
 msgstr "Soukromé prohlížení"
 
@@ -451,6 +463,9 @@ msgstr "Tento odkaz vyžaduje JavaScript (vypnutý v nastavení prohlížeče)"
 msgid "Email and phone links cannot be opened here"
 msgstr "E-mailové a telefonní odkazy zde nelze otevřít"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google ke hledání potřebuje své skripty: jeho výsledky se zobrazí přes Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Nainstalujte si aplikaci Stahování, abyste mohli otevírat magnetické odkazy"
 
@@ -523,6 +538,12 @@ msgstr "Text"
 msgid "Done"
 msgstr "Hotovo"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Posouvání: táhněte stránku nahoru a dolů"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Stránku po stránce: klepněte na okraje nebo přejeďte"
+
 msgid "End of the page"
 msgstr "Konec stránky"
 
@@ -544,14 +565,23 @@ msgstr[2] "%s reklam blokováno"
 msgid "%sPrivate"
 msgstr "%sSoukromé"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo chtěl ověření, že nejste robot: načítají se místo toho jednoduché výsledky"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Skripty tohoto webu tu selhaly: stránka se zobrazí bez nich"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (základní)"
+msgid "Google results (through Startpage)"
+msgstr "Výsledky Google (přes Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Telefon (Chrome na Androidu)"

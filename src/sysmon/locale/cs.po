@@ -74,8 +74,71 @@ msgstr "barva %s%% teplá"
 msgid "System Monitor"
 msgstr "Monitor systému"
 
-msgid "Busiest tasks"
-msgstr "Nejvytíženější úlohy"
+msgid "Tasks"
+msgstr "Úlohy"
+
+msgid "Apps"
+msgstr "Aplikace"
 
 msgid "Hardware"
 msgstr "Hardware"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Od posledního nabití zatím nic nezměřeno"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Od posledního nabití: %s na baterii, %s spánku"
+
+msgid "Screen"
+msgstr "Obrazovka"
+
+msgid "Processor"
+msgstr "Procesor"
+
+msgid "Touch screen"
+msgstr "Dotyková obrazovka"
+
+msgid "Status light"
+msgstr "Stavová kontrolka"
+
+msgid "Sleep"
+msgstr "Spánek"
+
+msgid "Standby base"
+msgstr "Základní spotřeba"
+
+msgid "Apps and services"
+msgstr "Aplikace a služby"
+
+msgid "Waiting"
+msgstr "Čeká"
+
+msgid "Ready to run"
+msgstr "Připravena"
+
+msgid "Running"
+msgstr "Běží"
+
+msgid "Paused"
+msgstr "Pozastavena"
+
+msgid "In front"
+msgstr "Vpředu"
+
+msgid "Open behind it"
+msgstr "Otevřená za ní"
+
+msgid "In the background"
+msgstr "Na pozadí"
+
+msgid "battery %d%%"
+msgstr "baterie %d%%"
+
+msgid "Stop"
+msgstr "Zastavit"
+
+msgid "Stop %s?"
+msgstr "Zastavit %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Teď se zavře. Co dělala na pozadí, se zastaví, dokud ji znovu neotevřete."

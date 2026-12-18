@@ -1,0 +1,180 @@
+# ipcheck: th
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "ไม่ได้เชื่อมต่ออินเทอร์เน็ต"
+
+msgid "no answer"
+msgstr "ไม่มีคำตอบ"
+
+msgid "Connect to Wi-Fi first"
+msgstr "เชื่อมต่อกับ Wi-Fi ก่อน"
+
+msgid "Asking the test tracker…"
+msgstr "กำลังถามแทร็กเกอร์ทดสอบ…"
+
+msgid "the tracker gave no address"
+msgstr "แทร็กเกอร์ไม่ได้ให้ที่อยู่"
+
+msgid "Downloads is not installed"
+msgstr "ยังไม่ได้ติดตั้ง Downloads"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "การทดสอบจริงใช้แอป Downloads (จาก App Store) การทดสอบแบบเร็วไม่ต้องใช้"
+
+msgid "OK"
+msgstr "โอเค เอาล่ะ"
+
+msgid "Test with Downloads?"
+msgstr "ทดสอบด้วย Downloads ไหม"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads จะได้รับลิงก์แม่เหล็กจาก ipleak.net ที่ไม่ดาวน์โหลดอะไรเลย แทร็กเกอร์ของมันจดเพียงที่อยู่ที่ทอร์เรนต์ของคุณแสดงให้ผู้อื่นเห็น กลับมาที่นี่หลังหนึ่งนาที ผลลัพธ์จะปรากฏด้านล่าง จากนั้นให้ลบรายการ “ipleak.net torrent detection” ใน Downloads"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Start the test"
+msgstr "เริ่มทดสอบ"
+
+msgid "Yes"
+msgstr "ใช่"
+
+msgid "No"
+msgstr "ไม่"
+
+msgid "On your network"
+msgstr "ในเครือข่ายของคุณ"
+
+msgid "Wi-Fi"
+msgstr "ไวไฟ"
+
+msgid "signal %d%%, channel %d"
+msgstr "สัญญาณ %d%% ช่อง %d"
+
+msgid "This reader's address"
+msgstr "ที่อยู่ของเครื่องอ่านนี้"
+
+msgid "Router"
+msgstr "ไร้ท์เตอร์"
+
+msgid "Name server (DNS)"
+msgstr "เซิร์ฟเวอร์ชื่อ (DNS)"
+
+msgid "MAC address"
+msgstr "ที่อยู่ MAC"
+
+msgid "Connected for"
+msgstr "เชื่อมต่อมาแล้ว"
+
+msgid "Not connected"
+msgstr "ยังไม่เชื่อมต่อ ไม่ได้เชื่อมต่อ"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "On the internet"
+msgstr "บนอินเทอร์เน็ต"
+
+msgid "Public address"
+msgstr "ที่อยู่สาธารณะ"
+
+msgid "Asking…"
+msgstr "กำลังถาม…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "ตามที่ %s เห็น ตอบใน %d ms"
+
+msgid "Place"
+msgstr "สถานที่"
+
+msgid "Provider"
+msgstr "ผู้ให้บริการ"
+
+msgid "Host name"
+msgstr "ชื่อโฮสต์"
+
+msgid "Not checked yet"
+msgstr "ยังไม่ได้ตรวจ"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "กำลังเชื่อมต่อ…"
+
+msgid "Connected"
+msgstr "เชื่อมต่อแล้ว"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "Server"
+msgstr "เซิร์ฟเวอร์"
+
+msgid "Address in the tunnel"
+msgstr "ที่อยู่ในอุโมงค์"
+
+msgid "What goes through it"
+msgstr "สิ่งที่ผ่าน VPN"
+
+msgid "Everything"
+msgstr "ทุกอย่าง"
+
+msgid "IP Check goes through it"
+msgstr "IP Check ผ่าน VPN"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "เพิ่ม IP Check ใน การตั้งค่า > Wi-Fi และ FTP > VPN เพื่อดูที่อยู่ของ VPN ที่นี่"
+
+msgid "Downloads goes through it"
+msgstr "Downloads ผ่าน VPN"
+
+msgid "Nothing"
+msgstr "ไม่มี"
+
+msgid "What torrent peers see"
+msgstr "สิ่งที่ผู้ใช้ทอร์เรนต์คนอื่นเห็น"
+
+msgid "Tracker sees (this app)"
+msgstr "แทร็กเกอร์เห็น (แอปนี้)"
+
+msgid "the same as your public address"
+msgstr "เหมือนกับที่อยู่สาธารณะของคุณ"
+
+msgid "Tracker sees (Downloads)"
+msgstr "แทร็กเกอร์เห็น (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "ที่อยู่จริงของคุณ: ทอร์เรนต์ไม่ได้ถูกซ่อน"
+
+msgid "port %s"
+msgstr "พอร์ต %s"
+
+msgid "Waiting for Downloads…"
+msgstr "กำลังรอ Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "ตรวจทุก 10 วินาที"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "แสดงว่าเครื่องอ่านมีที่อยู่ใดบ้าง และอินเทอร์เน็ตเห็นที่อยู่ใด ถาม ipinfo.io (หรือ ifconfig.co) เรื่องที่อยู่สาธารณะของคุณ และถาม ipleak.net สำหรับการทดสอบทอร์เรนต์ เฉพาะเมื่อคุณเปิดแอปหรือแตะปุ่ม ไม่ได้เกี่ยวข้องกับบริการเหล่านี้"
+
+msgid "Copied: %s"
+msgstr "คัดลอกแล้ว: %s"
+
+msgid "Quick torrent test"
+msgstr "ทดสอบทอร์เรนต์แบบเร็ว"
+
+msgid "Test with Downloads"
+msgstr "ทดสอบด้วย Downloads"

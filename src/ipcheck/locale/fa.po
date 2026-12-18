@@ -1,0 +1,180 @@
+# ipcheck: fa
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "به اینترنت وصل نیست"
+
+msgid "no answer"
+msgstr "پاسخی نیامد"
+
+msgid "Connect to Wi-Fi first"
+msgstr "ابتدا به وای-فای متصل شوید"
+
+msgid "Asking the test tracker…"
+msgstr "پرسیدن از ردیاب آزمایشی…"
+
+msgid "the tracker gave no address"
+msgstr "ردیاب نشانی‌ای نداد"
+
+msgid "Downloads is not installed"
+msgstr "Downloads نصب نیست"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "آزمون واقعی از برنامهٔ Downloads (از App Store) استفاده می‌کند. آزمون سریع بدون آن کار می‌کند."
+
+msgid "OK"
+msgstr "باشه"
+
+msgid "Test with Downloads?"
+msgstr "با Downloads آزموده شود؟"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads از ipleak.net پیوند مگنتی می‌گیرد که هیچ چیزی دانلود نمی‌کند: ردیاب آن فقط نشانی‌ای را که تورنت‌های شما به دیگران نشان می‌دهند یادداشت می‌کند. پس از یک دقیقه به اینجا برگردید؛ نتیجه پایین نشان داده می‌شود. سپس مورد «ipleak.net torrent detection» را در Downloads پاک کنید."
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Start the test"
+msgstr "شروع آزمون"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "No"
+msgstr "نه"
+
+msgid "On your network"
+msgstr "در شبکهٔ شما"
+
+msgid "Wi-Fi"
+msgstr "وای-فای"
+
+msgid "signal %d%%, channel %d"
+msgstr "سیگنال %d%%، کانال %d"
+
+msgid "This reader's address"
+msgstr "نشانی این خواننده"
+
+msgid "Router"
+msgstr "روتر"
+
+msgid "Name server (DNS)"
+msgstr "کارگزار نام (DNS)"
+
+msgid "MAC address"
+msgstr "آدرس MAC"
+
+msgid "Connected for"
+msgstr "مدت اتصال"
+
+msgid "Not connected"
+msgstr "متصل نیست"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "On the internet"
+msgstr "در اینترنت"
+
+msgid "Public address"
+msgstr "نشانی عمومی"
+
+msgid "Asking…"
+msgstr "در حال پرسش…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "به دید %s، پاسخ در %d میلی‌ثانیه"
+
+msgid "Place"
+msgstr "مکان"
+
+msgid "Provider"
+msgstr "فراهم‌کننده"
+
+msgid "Host name"
+msgstr "نام میزبان"
+
+msgid "Not checked yet"
+msgstr "هنوز بررسی نشده"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "در حال اتصال…"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Server"
+msgstr "کارگزار"
+
+msgid "Address in the tunnel"
+msgstr "نشانی در تونل"
+
+msgid "What goes through it"
+msgstr "آنچه از آن می‌گذرد"
+
+msgid "Everything"
+msgstr "همه‌چیز"
+
+msgid "IP Check goes through it"
+msgstr "IP Check از آن می‌گذرد"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "برای دیدن نشانی VPN در اینجا، IP Check را در تنظیمات > وای‌فای و FTP > VPN اضافه کنید"
+
+msgid "Downloads goes through it"
+msgstr "Downloads از آن می‌گذرد"
+
+msgid "Nothing"
+msgstr "هیچ‌چیز"
+
+msgid "What torrent peers see"
+msgstr "آنچه هم‌تاهای تورنت می‌بینند"
+
+msgid "Tracker sees (this app)"
+msgstr "ردیاب می‌بیند (این برنامه)"
+
+msgid "the same as your public address"
+msgstr "همان نشانی عمومی شما"
+
+msgid "Tracker sees (Downloads)"
+msgstr "ردیاب می‌بیند (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "نشانی واقعی شما: تورنت‌ها پنهان نیستند"
+
+msgid "port %s"
+msgstr "درگاه %s"
+
+msgid "Waiting for Downloads…"
+msgstr "در انتظار Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "هر ۱۰ ثانیه بررسی می‌شود"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "نشان می‌دهد خواننده چه نشانی‌هایی دارد و اینترنت کدام را می‌بیند. نشانی عمومی شما را از ipinfo.io (یا ifconfig.co) و آزمون تورنت را از ipleak.net می‌پرسد، فقط وقتی برنامه را باز کنید یا دکمه‌ای را بزنید. وابسته به این سرویس‌ها نیست."
+
+msgid "Copied: %s"
+msgstr "کپی شد: %s"
+
+msgid "Quick torrent test"
+msgstr "آزمون سریع تورنت"
+
+msgid "Test with Downloads"
+msgstr "آزمون با Downloads"

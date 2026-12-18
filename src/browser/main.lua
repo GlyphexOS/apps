@@ -81,7 +81,7 @@ function load_entry(e, keep_scroll)
   local opts = {
     zoom = St.zoom(), width = W, height = CONTENT_H, reader = e.reader or false, light = light,
     images = St.prefs.images and not light, adblock = St.prefs.adblock, hide_fixed = St.prefs.hide_fixed,
-    font = St.prefs.font, referer = e.referer,
+    font = St.prefs.font, referer = e.referer, user_agent = e.user_agent, no_js = e.no_js or false,
   }
   if e.post then opts.method = e.method or "POST"; opts.body = e.post; opts.content_type = e.content_type or "application/x-www-form-urlencoded" end
   e.loaded_at = gx.uptime()
@@ -102,6 +102,11 @@ function B.go(url, opts)
     return
   end
   if url:match("^mailto:") or url:match("^tel:") then ui.toast(tr("Email and phone links cannot be opened here")); return end
+  local sp = St.search_redirect(url)
+  if sp then
+    ui.toast(tr("Google needs its scripts for searches: showing its results through Startpage"), 3500)
+    url = sp
+  end
   -- torrents: the Downloads app
   if url:match("^magnet:") then
     if gx.packages.get("org.glyphex.downloads") then gx.packages.launch("org.glyphex.downloads", "add:" .. url)
@@ -415,6 +420,7 @@ function Content:on_tap(x, y)
       return
     end
     if h and h.kind == "control" then edit_control(h); return end
+    if St.prefs.scroll then return end                -- scrolling: a tap on text does nothing
     if x < W // 3 then B.page_turn(-1) else B.page_turn(1) end
   end
   -- scripts first: the page may handle the tap (menus, buttons); taps on plain
@@ -427,6 +433,45 @@ function Content:on_tap(x, y)
     return
   end
   default_action()
+end
+
+-- Scrolling (1.2, a setting and the button in the status bar): the page
+-- follows the finger, drawn with the fast update while it moves and cleanly
+-- when it is let go.
+function Content:on_drag(phase, x, y)
+  if not St.prefs.scroll then return end
+  local e = entry()
+  local p = e and e.page
+  if not p then return end
+  if phase == "down" then self.drag_y, self.drag_s, self.drag_t, self.dragging = y, cur.scroll, 0, false; return end
+  if not self.drag_y then return end
+  local st = p:status()
+  local maxs = math.max(0, (st.height or 0) - CONTENT_H)
+  local ns = math.max(0, math.min(maxs, self.drag_s + (self.drag_y - y)))
+  if phase == "move" then
+    if math.abs(self.drag_y - y) > 24 then self.dragging = true end
+    if self.dragging and ns ~= cur.scroll and gx.uptime() - self.drag_t > 120 then
+      cur.scroll = ns
+      self.drag_t = gx.uptime()
+      content:draw(); statusbar:draw()
+      ui.request_refresh("fast")
+    end
+  elseif phase == "up" then
+    if self.dragging then
+      cur.scroll = ns
+      content:draw(); statusbar:draw()
+      ui.request_refresh("text")
+    end
+    self.drag_y = nil
+  end
+end
+
+function B.toggle_scroll()
+  St.prefs.scroll = not St.prefs.scroll
+  St.save_prefs()
+  ui.toast(St.prefs.scroll and tr("Scrolling: drag the page up and down") or tr("Page by page: tap the sides or swipe"), 2000)
+  statusbar:draw()
+  ui.request_refresh("text")
 end
 
 function Content:on_long_press(x, y)
@@ -490,9 +535,17 @@ function Status:draw_self()
   if st.blocked > 0 then right = trn("%s ad blocked", "%s ads blocked", st.blocked) end
   if St.prefs.private then right = trf("%sPrivate", (right ~= "" and right .. " · " or "")) end
   local ty = y0 + (BOT_H - f:height()) // 2
+  if St.prefs.scroll and (st.state == "ready" or st.state == "done") then
+    left = trf("%d%%", math.floor(math.min(1, (cur.scroll + CONTENT_H) / math.max(1, st.height or 1)) * 100))
+  end
   S.text(M, ty, left, f)
   S.text((W - f:width(mid)) // 2, ty, mid, f, ui.DARK)
-  S.text(W - M - f:width(right), ty, right, f, ui.DARK)
+  -- the quick switch: page by page / scrolling
+  local bw, bx = 92, W - M - 92
+  S.rrect_outline(bx, y0 + 10, bw, BOT_H - 18, 14, 2, ui.BLACK)
+  ui.draw_icon(St.prefs.scroll and "scroll" or "pages", bx, y0 + 10, bw, BOT_H - 18, 32, ui.BLACK, false)
+  self.r_mode = { x = bx - 10, w = bw + 20 }
+  S.text(bx - 16 - f:width(right), ty, right, f, ui.DARK)
   -- progress line through the page
   if st.height and st.height > CONTENT_H then
     local frac = math.min(1, (cur.scroll + CONTENT_H) / st.height)
@@ -501,6 +554,7 @@ function Status:draw_self()
 end
 
 function Status:on_tap(x)
+  if self.r_mode and x >= self.r_mode.x and x < self.r_mode.x + self.r_mode.w then B.toggle_scroll() return end
   local p = page()
   if not p then return end
   local st = p:status()
@@ -535,6 +589,21 @@ local function on_web(ev)
       local frag = te.url:match("#(.+)$")
       if visible and frag then local y = te.page:anchor(frag); if y then cur.scroll = math.max(0, y - 20) end end
       if visible and te.scroll and te.scroll > 0 then cur.scroll = te.scroll end
+    end
+    -- 1.2: pages that refuse or break this browser, tried again in a way that works
+    if ev.what == "ready" and St.is_search(te.url) and not te.user_agent and
+       (te.page:find("bots use DuckDuckGo", 0) or te.page:find("Select all squares", 0) or te.page:find("anomaly", 0)) then
+      te.user_agent = St.LYNX                        -- its plain results for text browsers
+      if visible then ui.toast(tr("DuckDuckGo asked for a robot check: loading its plain results instead"), 3000) end
+      load_entry(te)
+      return
+    end
+    if (ev.what == "ready" or ev.what == "done") and st.js and not te.no_js and
+       (te.page:find("Application error: a client-side exception", 0) or te.page:find("Something went wrong. Wait a moment", 0)) then
+      te.no_js = true                                -- its scripts broke the page: the page as the server sent it
+      if visible then ui.toast(tr("This site's scripts failed here: showing the page without them"), 3000) end
+      load_entry(te, true)
+      return
     end
     if ev.what == "error" and st.error and te.url:match("^https://") and te.auto_https and not te.retried_http then
       te.retried_http = true
@@ -594,6 +663,7 @@ ui.run{
   on_swipe = function(dir)
     local e = entry()
     if not e or e.url == "about:start" then return end
+    if St.prefs.scroll and (dir == "up" or dir == "down") then return end      -- the drag did it
     if dir == "left" or dir == "up" then B.page_turn(1) elseif dir == "right" or dir == "down" then B.page_turn(-1) end
   end,
   on_resume = function() redraw("full") end,

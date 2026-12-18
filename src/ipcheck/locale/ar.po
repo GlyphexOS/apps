@@ -1,0 +1,180 @@
+# ipcheck: ar
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "غير متصل بالإنترنت"
+
+msgid "no answer"
+msgstr "لا رد"
+
+msgid "Connect to Wi-Fi first"
+msgstr "اتصل بشبكة الواي فاي أولا -"
+
+msgid "Asking the test tracker…"
+msgstr "جارٍ سؤال متتبّع الاختبار…"
+
+msgid "the tracker gave no address"
+msgstr "لم يعطِ المتتبّع أي عنوان"
+
+msgid "Downloads is not installed"
+msgstr "تطبيق Downloads غير مثبّت"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "الاختبار الحقيقي يستخدم تطبيق Downloads (من App Store). الاختبار السريع يعمل دونه."
+
+msgid "OK"
+msgstr "حسنا"
+
+msgid "Test with Downloads?"
+msgstr "أتختبر باستخدام Downloads؟"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "يتلقى Downloads من ipleak.net رابط مغناطيس لا ينزّل شيئًا: متتبّعه يسجّل فقط العنوان الذي تُظهره ملفات التورنت لديك للآخرين. ارجع إلى هنا بعد دقيقة، وستظهر النتيجة أدناه. بعدها احذف العنصر «ipleak.net torrent detection» في Downloads."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Start the test"
+msgstr "ابدأ الاختبار"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "No"
+msgstr "لا"
+
+msgid "On your network"
+msgstr "في شبكتك"
+
+msgid "Wi-Fi"
+msgstr "واي فاي"
+
+msgid "signal %d%%, channel %d"
+msgstr "الإشارة %d%%، القناة %d"
+
+msgid "This reader's address"
+msgstr "عنوان هذا القارئ"
+
+msgid "Router"
+msgstr "جهاز توجيه"
+
+msgid "Name server (DNS)"
+msgstr "خادم الأسماء (DNS)"
+
+msgid "MAC address"
+msgstr "عنوان MAC"
+
+msgid "Connected for"
+msgstr "متصل منذ"
+
+msgid "Not connected"
+msgstr "غير متصل"
+
+msgid "Off"
+msgstr "متوقف"
+
+msgid "On the internet"
+msgstr "على الإنترنت"
+
+msgid "Public address"
+msgstr "العنوان العام"
+
+msgid "Asking…"
+msgstr "جارٍ السؤال…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "كما يراه %s، الرد خلال %d ملي ثانية"
+
+msgid "Place"
+msgstr "المكان"
+
+msgid "Provider"
+msgstr "المزوّد"
+
+msgid "Host name"
+msgstr "اسم المضيف"
+
+msgid "Not checked yet"
+msgstr "لم يُفحص بعد"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "جارٍ الاتصال…"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Server"
+msgstr "الخادم"
+
+msgid "Address in the tunnel"
+msgstr "العنوان داخل النفق"
+
+msgid "What goes through it"
+msgstr "ما يمر عبره"
+
+msgid "Everything"
+msgstr "كل شيء"
+
+msgid "IP Check goes through it"
+msgstr "يمر IP Check عبره"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "أضف IP Check في الإعدادات > واي فاي وFTP > VPN لترى عنوان VPN هنا"
+
+msgid "Downloads goes through it"
+msgstr "يمر Downloads عبره"
+
+msgid "Nothing"
+msgstr "لا شيء"
+
+msgid "What torrent peers see"
+msgstr "ما يراه نظراء التورنت"
+
+msgid "Tracker sees (this app)"
+msgstr "ما يراه المتتبّع (هذا التطبيق)"
+
+msgid "the same as your public address"
+msgstr "مطابق لعنوانك العام"
+
+msgid "Tracker sees (Downloads)"
+msgstr "ما يراه المتتبّع (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "عنوانك الحقيقي: التورنت غير مخفي"
+
+msgid "port %s"
+msgstr "المنفذ %s"
+
+msgid "Waiting for Downloads…"
+msgstr "بانتظار Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "يُفحص كل 10 ثوانٍ"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "يعرض عناوين القارئ والعنوان الذي يراه الإنترنت. يسأل ipinfo.io (أو ifconfig.co) عن عنوانك العام وipleak.net لاختبار التورنت، فقط حين تفتح التطبيق أو تنقر زرًا. لا صلة له بهذه الخدمات."
+
+msgid "Copied: %s"
+msgstr "نُسخ: %s"
+
+msgid "Quick torrent test"
+msgstr "اختبار تورنت سريع"
+
+msgid "Test with Downloads"
+msgstr "الاختبار باستخدام Downloads"

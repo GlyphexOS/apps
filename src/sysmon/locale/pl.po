@@ -74,8 +74,71 @@ msgstr "kolor %s%% ciepły"
 msgid "System Monitor"
 msgstr "Monitor systemu"
 
-msgid "Busiest tasks"
-msgstr "Najbardziej zajęte procesy"
+msgid "Tasks"
+msgstr "Zadania"
+
+msgid "Apps"
+msgstr "Aplikacje"
 
 msgid "Hardware"
 msgstr "Sprzęt"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Od ostatniego ładowania nic jeszcze nie zmierzono"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Od ostatniego ładowania: %s na baterii, %s uśpienia"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgid "Processor"
+msgstr "Procesor"
+
+msgid "Touch screen"
+msgstr "Ekran dotykowy"
+
+msgid "Status light"
+msgstr "Dioda stanu"
+
+msgid "Sleep"
+msgstr "Uśpienie"
+
+msgid "Standby base"
+msgstr "Zużycie podstawowe"
+
+msgid "Apps and services"
+msgstr "Aplikacje i usługi"
+
+msgid "Waiting"
+msgstr "Czeka"
+
+msgid "Ready to run"
+msgstr "Gotowe"
+
+msgid "Running"
+msgstr "Działa"
+
+msgid "Paused"
+msgstr "Wstrzymane"
+
+msgid "In front"
+msgstr "Na wierzchu"
+
+msgid "Open behind it"
+msgstr "Otwarta pod spodem"
+
+msgid "In the background"
+msgstr "W tle"
+
+msgid "battery %d%%"
+msgstr "bateria %d%%"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Stop %s?"
+msgstr "Zatrzymać %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Zamknie się teraz. To, co robiła w tle, zatrzyma się, dopóki jej znów nie otworzysz."

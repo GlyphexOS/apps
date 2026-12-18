@@ -74,8 +74,71 @@ msgstr "צבע %s%% חם"
 msgid "System Monitor"
 msgstr "מערכת הניטור"
 
-msgid "Busiest tasks"
-msgstr "המשימות הפעילות ביותר"
+msgid "Tasks"
+msgstr "משימות"
+
+msgid "Apps"
+msgstr "אפליקציות"
 
 msgid "Hardware"
 msgstr "חומרה"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "מאז הטעינה האחרונה עוד לא נמדד דבר"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "מאז הטעינה האחרונה: %s על סוללה, %s בשינה"
+
+msgid "Screen"
+msgstr "מסך"
+
+msgid "Processor"
+msgstr "מעבד"
+
+msgid "Touch screen"
+msgstr "מסך מגע"
+
+msgid "Status light"
+msgstr "נורית מצב"
+
+msgid "Sleep"
+msgstr "שינה"
+
+msgid "Standby base"
+msgstr "צריכה בסיסית"
+
+msgid "Apps and services"
+msgstr "אפליקציות ושירותים"
+
+msgid "Waiting"
+msgstr "בהמתנה"
+
+msgid "Ready to run"
+msgstr "מוכנה"
+
+msgid "Running"
+msgstr "פועל"
+
+msgid "Paused"
+msgstr "מושהית"
+
+msgid "In front"
+msgstr "בחזית"
+
+msgid "Open behind it"
+msgstr "פתוחה מאחור"
+
+msgid "In the background"
+msgstr "ברקע"
+
+msgid "battery %d%%"
+msgstr "סוללה %d%%"
+
+msgid "Stop"
+msgstr "עצירה"
+
+msgid "Stop %s?"
+msgstr "לעצור את %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "היא נסגרת עכשיו. מה שעשתה ברקע ייעצר עד שתפתחו אותה שוב."

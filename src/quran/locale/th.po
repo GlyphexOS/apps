@@ -451,6 +451,12 @@ msgstr "แสดงใต้แต่ละโองการและเก็
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "สูงสุดสามครั้ง ใต้แต่ละประโยค กดปุ่มหนึ่งครั้งเพื่อลบมันออกไป"
 
+msgid "Loading a translation in your language: %s…"
+msgstr "กำลังโหลดคำแปลในภาษาของคุณ: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s พร้อมแล้ว อื่น ๆ: การตั้งค่า > ข้อความ > คำแปลและการถอดเสียง"
+
 msgid "Verse by verse with translation"
 msgstr "บทละบท พร้อมแปล บทต่อบท พร้อมแปล"
 
@@ -467,7 +473,7 @@ msgid "Text size"
 msgstr "ขนาดตัวอักษร"
 
 msgid "Translations and transliteration"
-msgstr "การแปลและอักษรย่อ บริการแปลภาษา และแปลคำศัพท์"
+msgstr "คำแปลและการถอดเสียง"
 
 msgid "none"
 msgstr "ไม่มี"

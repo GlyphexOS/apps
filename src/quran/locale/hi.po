@@ -69,7 +69,7 @@ msgid "It rings at that time, also when the reader sleeps. Open the app every fe
 msgstr "यह उस समय भी बजता है, जब पाठक सो रहा होता है। हर कुछ दिनों में ऐप खोलें: समय मौसम के साथ बदलता है।"
 
 msgid "Place"
-msgstr "स्थान"
+msgstr "जगह"
 
 msgid "Method"
 msgstr "विधि"
@@ -453,6 +453,12 @@ msgstr "यह हर आयत के नीचे दिखता है औ�
 msgid "Up to three under each verse; hold one to remove it"
 msgstr "प्रत्येक पद के नीचे तीन तक; इसे हटाने के लिए एक दबाएं"
 
+msgid "Loading a translation in your language: %s…"
+msgstr "आपकी भाषा में अनुवाद लोड हो रहा है: %s…"
+
+msgid "%s is ready. Others: Settings > Text > Translations."
+msgstr "%s तैयार है। दूसरे: सेटिंग > पाठ > अनुवाद और लिप्यंतरण।"
+
 msgid "Verse by verse with translation"
 msgstr "अनुवाद के साथ आयत दर आयत"
 
@@ -469,7 +475,7 @@ msgid "Text size"
 msgstr "पाठ का आकार"
 
 msgid "Translations and transliteration"
-msgstr "अनुवाद और अनुकरण"
+msgstr "अनुवाद और लिप्यंतरण"
 
 msgid "none"
 msgstr "कोई नहीं"

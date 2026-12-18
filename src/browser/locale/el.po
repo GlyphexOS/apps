@@ -50,6 +50,12 @@ msgstr "Πλήρης σελίδα (στυλ, εικόνες)"
 msgid "Light mode (text only, faster)"
 msgstr "Ελαφριά λειτουργία (μόνο κείμενο, πιο γρήγορα)"
 
+msgid "Read page by page"
+msgstr "Ανάγνωση σελίδα προς σελίδα"
+
+msgid "Scroll instead of turning pages"
+msgstr "Κύλιση αντί για αλλαγή σελίδας"
+
 msgid "Text size…"
 msgstr "Μέγεθος κειμένου…"
 
@@ -343,6 +349,12 @@ msgstr "Πάντα σερίφ"
 msgid "Search engine"
 msgstr "Μηχανή αναζήτησης"
 
+msgid "Scrolling"
+msgstr "Κύλιση"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Σύρετε τις σελίδες πάνω και κάτω αντί να τις γυρίζετε. Επίσης με το κουμπί στη γραμμή κάτω."
+
 msgid "Private browsing"
 msgstr "Ιδιωτική περιήγηση"
 
@@ -451,6 +463,9 @@ msgstr "Αυτός ο σύνδεσμος απαιτεί απενεργοποιη
 msgid "Email and phone links cannot be opened here"
 msgstr "Οι σύνδεσμοι ηλεκτρονικού ταχυδρομείου και τηλεφώνου δεν μπορούν να ανοίξουν εδώ"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Η Google χρειάζεται τα σενάριά της για αναζήτηση: τα αποτελέσματα εμφανίζονται μέσω Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Εγκαταστήστε την εφαρμογή Λήψεις για να ανοίγετε συνδέσμους μαγνήτη"
 
@@ -523,6 +538,12 @@ msgstr "Κείμενο"
 msgid "Done"
 msgstr "Τέλος"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Κύλιση: σύρετε τη σελίδα πάνω και κάτω"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Σελίδα προς σελίδα: πατήστε στις άκρες ή σαρώστε"
+
 msgid "End of the page"
 msgstr "Τέλος σελίδας"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s διαφημίσεις αποκλείστηκαν"
 msgid "%sPrivate"
 msgstr "%sΙδιωτικά"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "Το DuckDuckGo ζήτησε έλεγχο ρομπότ: φορτώνονται αντί γι' αυτό τα απλά αποτελέσματα"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Τα σενάρια αυτού του ιστότοπου απέτυχαν εδώ: η σελίδα εμφανίζεται χωρίς αυτά"
+
 msgid "DuckDuckGo Lite"
 msgstr "Αναζήτηση με βάση το ιστορικό περιήγησης"
 
 msgid "Brave Search"
 msgstr "Γενναιόδωρη αναζήτηση"
 
-msgid "Google (basic)"
-msgstr "(βασικά)"
+msgid "Google results (through Startpage)"
+msgstr "Αποτελέσματα Google (μέσω Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Τηλέφωνο (Chrome σε Android)"

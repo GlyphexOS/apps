@@ -29,7 +29,7 @@ depends on their licences and on where you live.
 |---|---|
 | `src/<app>/` | the source of each app: `manifest.ini`, Lua, icon, `native/` for C, `locale/` for translations |
 | `data/` | texts that apps load when you ask for them (public domain scriptures) |
-| `third_party/` | QuickJS (for the Browser) and libolm (for Matrix) |
+| `third_party/` | QuickJS and nanosvg (zlib licence, SVG pictures) for the Browser, libolm for Matrix |
 | `tools/` | scripts that make lists and data files |
 | `docs/` | making and publishing apps; how the Browser and the manga sources work |
 | `index.ini`, `apps/`, `icons/`, `changelogs/` | what readers download. Generated, don't edit |

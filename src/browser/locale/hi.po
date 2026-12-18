@@ -50,6 +50,12 @@ msgstr "पूरा पृष्ठ (शैली, तस्वीरें)"
 msgid "Light mode (text only, faster)"
 msgstr "प्रकाश मोड (सिर्फ पाठ, तेज)"
 
+msgid "Read page by page"
+msgstr "पन्ना-दर-पन्ना पढ़ें"
+
+msgid "Scroll instead of turning pages"
+msgstr "पन्ने पलटने के बजाय स्क्रॉल करें"
+
 msgid "Text size…"
 msgstr "पाठ आकार…"
 
@@ -343,6 +349,12 @@ msgstr "हमेशा सेरिफ"
 msgid "Search engine"
 msgstr "खोज इंजन"
 
+msgid "Scrolling"
+msgstr "स्क्रॉल"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "पन्ने पलटने के बजाय ऊपर-नीचे खींचें। नीचे की पट्टी के बटन से भी।"
+
 msgid "Private browsing"
 msgstr "निजी ब्राउज़िंग"
 
@@ -451,6 +463,9 @@ msgstr "इस लिंक को जावास्क्रिप्ट क�
 msgid "Email and phone links cannot be opened here"
 msgstr "ईमेल और फोन लिंक यहाँ खोले नहीं जा सकते हैं"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google को खोज के लिए अपनी स्क्रिप्ट चाहिए: इसके परिणाम Startpage के ज़रिए दिखाए जा रहे हैं"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "मैग्नेट लिंक खोलने के लिए डाउनलोड्स ऐप स्थापित करें"
 
@@ -523,6 +538,12 @@ msgstr "पाठ"
 msgid "Done"
 msgstr "हो गया"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "स्क्रॉल: पन्ने को ऊपर-नीचे खींचें"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "पन्ना-दर-पन्ना: किनारों पर टैप करें या स्वाइप करें"
+
 msgid "End of the page"
 msgstr "पृष्ठ का अंत"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s विज्ञापनों को ब्लॉक किया
 msgid "%sPrivate"
 msgstr "%sनिजी"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo ने रोबोट जाँच माँगी: इसके बजाय इसके सादे परिणाम लोड हो रहे हैं"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "इस साइट की स्क्रिप्ट यहाँ नहीं चलीं: पन्ना उनके बिना दिखाया गया है"
+
 msgid "DuckDuckGo Lite"
 msgstr "डैकडॉकगो लाइट"
 
 msgid "Brave Search"
 msgstr "बहादुर खोज"
 
-msgid "Google (basic)"
-msgstr "गूगल (मूल)"
+msgid "Google results (through Startpage)"
+msgstr "Google परिणाम (Startpage के ज़रिए)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "फोन (एंड्रॉयड पर क्रोम)"

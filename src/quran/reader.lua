@@ -272,19 +272,61 @@ function R.translations_screen(after, first)
   end
   local actions = { { label = tr("Language"), fn = function()
     choose_language(all, lang, function(id) lang = id; scr.pager.page = 1; refresh() end, "Transliteration") end } }
-  if first then actions[#actions + 1] = { label = tr("Arabic only"), fn = function() store.state.mode = "arabic"; store.save(); leave() end } end
+  if first then actions[#actions + 1] = { label = tr("Arabic only"), fn = function() store.state.mode = "arabic"; store.state.arabic_only = true; store.save(); leave() end } end
   scr = ui.list_screen{ title = first and tr("Which translation?") or tr("Translations"),
     subtitle = first and tr("It is shown under each verse and stays on the reader") or tr("Up to three under each verse; hold one to remove it"),
     items = items(), item_h = 104, actions = actions, on_back = leave }
 end
 
 --- The first time: ask which translation to load, in the reader's language.
+-- the translation loaded by itself on the first start, per language (else the
+-- first of that language that is not an academic one)
+local DEFAULT = { English = "eng-ummmuhammad", German = "deu-asfbubenheimand", French = "fra-muhammadhamidul",
+                  Russian = "rus-elmirkuliev", Indonesian = "ind-indonesianislam", Urdu = "urd-fatehmuhammadja",
+                  Turkish = "tur-diyanetisleri", ["Chinese(simplified)"] = "zho-majian" }
+
+function R.default_edition()
+  local all = store.editions()
+  local _, own = languages_of(all, "Transliteration")
+  local lang = own or "English"
+  if DEFAULT[lang] and all[DEFAULT[lang]] then return all[DEFAULT[lang]] end
+  local pick
+  for _, e in ipairs(all) do
+    if e.language == lang and not e.academic and (not pick or e.name < pick.name) then pick = e end
+  end
+  return pick
+end
+
+--- Until a translation is chosen (or "Arabic only"): the translation in the
+--- reader's language is loaded by itself (1.2; 1.1 asked once, and leaving
+--- that screen left the app without any translation for good).
 function R.first_time(after)
   local st = store.state
-  if st.asked_translation or #st.translations > 0 then return end
-  st.asked_translation, st.asked = true, true
-  if gx.i18n.code == "ar" then st.mode = "arabic"; store.save() return end       -- the text itself is in the reader's language
-  store.save()
+  if #st.translations > 0 or st.arabic_only then return end
+  if gx.i18n.code == "ar" then st.mode = "arabic"; st.arabic_only = true; store.save() return end
+  local e = R.default_edition()
+  if e and store.has_edition(e.id) then
+    st.translations = { e.id }
+    store.save()
+    if after then after() end
+    return
+  end
+  if e and gx.net.online() then
+    local name = KNOWN[e.id] or e.name
+    ui.toast(trf("Loading a translation in your language: %s…", name), 30000)
+    store.get_edition(e.id, function(ok)
+      if ok and #st.translations == 0 then
+        st.translations = { e.id }
+        if st.mode == "arabic" then st.mode = "translation" end
+        store.save()
+        ui.toast(trf("%s is ready. Others: Settings > Text > Translations.", name), 4500)
+        if after then after() end
+      elseif not ok then
+        R.translations_screen(after, true)
+      end
+    end)
+    return
+  end
   R.translations_screen(after, true)
 end
 

@@ -50,6 +50,12 @@ msgstr "全ページ（スタイル、画像）"
 msgid "Light mode (text only, faster)"
 msgstr "ライトモード（テキストのみ、より速い）"
 
+msgid "Read page by page"
+msgstr "1ページずつ読む"
+
+msgid "Scroll instead of turning pages"
+msgstr "ページをめくらずにスクロール"
+
 msgid "Text size…"
 msgstr "テキストサイズ…"
 
@@ -343,6 +349,12 @@ msgstr "いつもセリフで"
 msgid "Search engine"
 msgstr "検索エンジン"
 
+msgid "Scrolling"
+msgstr "スクロール"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "ページをめくる代わりに上下にドラッグします。下のバーのボタンでも切り替えられます。"
+
 msgid "Private browsing"
 msgstr "プライベートブラウジング"
 
@@ -451,6 +463,9 @@ msgstr "このリンクにはJavaScriptが必要です（ブラウザの設定�
 msgid "Email and phone links cannot be opened here"
 msgstr "メールや電話のリンクはここでは開けません"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Googleは検索にスクリプトが必要です：結果をStartpage経由で表示します"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "ダウンロードアプリをインストールしてマグネットリンクを開くことができます"
 
@@ -523,6 +538,12 @@ msgstr "テキスト"
 msgid "Done"
 msgstr "完了"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "スクロール：ページを上下にドラッグ"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "1ページずつ：端をタップするかスワイプ"
+
 msgid "End of the page"
 msgstr "ページの終わりです"
 
@@ -542,14 +563,23 @@ msgstr[0] "%sつのアドブロック"
 msgid "%sPrivate"
 msgstr "%sプライベート"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGoがロボット確認を求めました：代わりにシンプルな結果を読み込みます"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "このサイトのスクリプトはここで動きませんでした：スクリプトなしで表示します"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "ブラヴ・サーチ"
 
-msgid "Google (basic)"
-msgstr "Google（ベーシック）"
+msgid "Google results (through Startpage)"
+msgstr "Googleの結果（Startpage経由）"
 
 msgid "Phone (Chrome on Android)"
 msgstr "電話（AndroidのChrome）"

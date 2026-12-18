@@ -50,6 +50,12 @@ msgstr "Tam sayfa (stil, resimler)"
 msgid "Light mode (text only, faster)"
 msgstr "Işık modu (yalnızca metin, daha hızlı)"
 
+msgid "Read page by page"
+msgstr "Sayfa sayfa oku"
+
+msgid "Scroll instead of turning pages"
+msgstr "Sayfa çevirmek yerine kaydır"
+
 msgid "Text size…"
 msgstr "Metin büyüklüğü…"
 
@@ -343,6 +349,12 @@ msgstr "Her zaman serif"
 msgid "Search engine"
 msgstr "Arama motoru"
 
+msgid "Scrolling"
+msgstr "Kaydırma"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Sayfaları çevirmek yerine yukarı ve aşağı sürükleyin. Alttaki çubuktaki düğmeyle de olur."
+
 msgid "Private browsing"
 msgstr "Gizli tarayıcı"
 
@@ -451,6 +463,9 @@ msgstr "Bu bağlantı için JavaScript gerekiyor (tarayıcı ayarlarında kapal�
 msgid "Email and phone links cannot be opened here"
 msgstr "E-posta ve telefon bağlantıları burada açılamaz"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google aramalar için betiklerine ihtiyaç duyuyor: sonuçları Startpage üzerinden gösteriliyor"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Manyetik bağlantıları açmak için İndirmeler uygulamasını yükleyin"
 
@@ -523,6 +538,12 @@ msgstr "Metin"
 msgid "Done"
 msgstr "Bitti"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Kaydırma: sayfayı yukarı ve aşağı sürükleyin"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Sayfa sayfa: kenarlara dokunun ya da kaydırın"
+
 msgid "End of the page"
 msgstr "Sayfanın sonu"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s reklam engellendi"
 msgid "%sPrivate"
 msgstr "%sGizli"
 
+msgid "%d%%"
+msgstr "%%%d"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo robot denetimi istedi: bunun yerine sade sonuçları yükleniyor"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Bu sitenin betikleri burada çalışmadı: sayfa onlarsız gösteriliyor"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Cesur Arama"
 
-msgid "Google (basic)"
-msgstr "Google (basic)"
+msgid "Google results (through Startpage)"
+msgstr "Google sonuçları (Startpage üzerinden)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Telefon (Android'de Chrome)"

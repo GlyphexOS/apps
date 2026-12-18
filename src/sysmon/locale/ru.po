@@ -74,8 +74,71 @@ msgstr "цвет %s%% теплый"
 msgid "System Monitor"
 msgstr "Системный монитор"
 
-msgid "Busiest tasks"
-msgstr "Самые активные задачи"
+msgid "Tasks"
+msgstr "Задачи"
+
+msgid "Apps"
+msgstr "Приложения"
 
 msgid "Hardware"
 msgstr "Аппаратное обеспечение"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "С последней зарядки пока ничего не измерено"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "С последней зарядки: %s от батареи, %s во сне"
+
+msgid "Screen"
+msgstr "Экран"
+
+msgid "Processor"
+msgstr "Процессор"
+
+msgid "Touch screen"
+msgstr "Сенсорный экран"
+
+msgid "Status light"
+msgstr "Индикатор"
+
+msgid "Sleep"
+msgstr "Сон"
+
+msgid "Standby base"
+msgstr "Базовый расход"
+
+msgid "Apps and services"
+msgstr "Приложения и службы"
+
+msgid "Waiting"
+msgstr "Ожидает"
+
+msgid "Ready to run"
+msgstr "Готово"
+
+msgid "Running"
+msgstr "Работает"
+
+msgid "Paused"
+msgstr "Приостановлено"
+
+msgid "In front"
+msgstr "Впереди"
+
+msgid "Open behind it"
+msgstr "Открыто позади"
+
+msgid "In the background"
+msgstr "В фоне"
+
+msgid "battery %d%%"
+msgstr "батарея %d%%"
+
+msgid "Stop"
+msgstr "Стоп"
+
+msgid "Stop %s?"
+msgstr "Остановить %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Приложение сейчас закроется. То, что оно делало в фоне, остановится, пока вы не откроете его снова."

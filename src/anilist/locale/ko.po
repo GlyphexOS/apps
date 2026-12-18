@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "완료"
 
 msgid "Paused"
-msgstr "일시 정지됨"
+msgstr "일시 정지"
 
 msgid "Dropped"
 msgstr "그만둠"
@@ -386,8 +386,11 @@ msgstr "%s이(가) 복사되었습니다. KDE Connect를 쓰면 휴대폰이나 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "AniList에 로그인하는 것은 전화기나 컴퓨터에서 이루어지며, 리더기에 들어오는 것은 해당 토큰뿐입니다."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  한번: anilist.co/settings/developer를 열고 새 클라이언트를 만듭니다. 리디렉션 주소로 https://anilist.co/api/v2/oauth/pin.을 입력하십시오. 짧은 ID 번호가 나타납니다."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  처음 한 번: anilist.co/settings/developer를 열고 아무 이름으로 새 클라이언트를 만드세요. 리디렉션 주소에는 이것을 붙여 넣으세요(눌러서 복사):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "그러면 AniList가 짧은 숫자인 ID를 보여 줍니다. 아래에 입력하세요."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  휴대전화나 컴퓨터에서 여세요:"
@@ -404,6 +407,9 @@ msgstr "계정"
 msgid "Looking at the public lists of %s"
 msgstr "%s 의 공개 리스트를 보고 있습니다"
 
+msgid "The redirect address"
+msgstr "리디렉션 주소"
+
 msgid "The sign-in address"
 msgstr "로그인 주소"
 
@@ -412,6 +418,9 @@ msgstr "클라이언트 ID를 입력합니다"
 
 msgid "Client ID"
 msgstr "클라이언트 ID"
+
+msgid "Copy the redirect address"
+msgstr "리디렉션 주소 복사"
 
 msgid "Copy the sign-in address"
 msgstr "로그인 주소 복사"

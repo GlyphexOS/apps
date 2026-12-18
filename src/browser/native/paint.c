@@ -59,6 +59,7 @@ static void draw_image(struct web_page *p, const struct ditem *d, int dx, int dy
     struct web_image *im = d->u.image.im;
     int x = d->x + dx, y = d->y + dy;
     if (!im || !im->img) {
+        if (d->deco & 8) return;                  /* a background picture: nothing until it is there */
         uint8_t g = im && im->failed ? 0xEE : 0xDD;
         fb_fill_rect(x, y, d->w, d->h, g);
         fb_rect(x, y, d->w, d->h, 1, 0xAA);
@@ -70,7 +71,10 @@ static void draw_image(struct web_page *p, const struct ditem *d, int dx, int dy
         im->scaled_w = d->w;
         im->scaled_h = d->h;
     }
-    if (im->scaled) gfx_image_draw(im->scaled, x, y);
+    if (im->scaled) {
+        if (d->deco & 4) gfx_image_draw_tinted(im->scaled, x, y, d->gray);    /* mask-image: the shape in the text colour */
+        else gfx_image_draw(im->scaled, x, y);
+    }
     (void)p;
 }
 
@@ -96,8 +100,10 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
         break;
     case CT_SUBMIT: case CT_BUTTON: case CT_RESET: case CT_IMAGE_SUBMIT: {
         bool iframe = node_is(f->node, "iframe");
+        const struct style *st = f->node->st;
         const char *label = f->value && *f->value ? f->value : f->type == CT_SUBMIT ? "Submit" : "";
         char lb[300];
+        uint8_t fg = 0;
         if (iframe) {
             char host[128];
             url_host(node_attr(f->node, "src") ? node_attr(f->node, "src") : "", host, sizeof(host));
@@ -107,15 +113,38 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
             fb_fill_rect(x, y, w, h, 0xEE);
             fb_rect(x, y, w, h, 2, 0x88);
         } else {
-            fb_fill_rect(x, y, w, h, 0xEE);
-            gfx_rrect(x, y, w, h, h / 4, 3, 0);
+            /* 1.2: the page's own look where it gives one (dark buttons with
+             * light text, outlines), a rounded gray button otherwise */
+            bool styled = st && st->bg_alpha > 60;
+            uint8_t bg = styled ? st->bg : 0xEE;
+            int bw = st ? (int)(st->border[0] + 0.5f) : 0;
+            int r = h / 4 < 24 ? h / 4 : 24;
+            gfx_fill_rrect(x, y, w, h, r, bg);
+            if (bw > 0 && st->border_style[0]) gfx_rrect(x, y, w, h, r, bw > 4 ? 4 : bw * 2, st->border_color[0]);
+            else if (!styled || bg > 0xD0) gfx_rrect(x, y, w, h, r, 2, 0x66);
+            fg = st ? st->color : 0;
+            if (abs((int)fg - (int)bg) < 90) fg = bg < 0x80 ? 0xFF : 0;          /* keep it readable */
         }
         if (font) {
             int tw = (int)ttf_width(font, label, strlen(label));
-            float tx = (float)(x + (w - tw) / 2);
-            if (tw > w - 12) tx = (float)x + 6;
-            fb_set_clip(x, y, w, h);
-            ttf_draw(font, tx, y + (h - fa) / 2, label, strlen(label), 0);
+            bool icon = st && (st->has_bg_image || st->masked);
+            if (!iframe && (tw > w - 12 || (icon && !*label) || !*label)) {
+                /* no room for the words (an icon button: the page draws a
+                 * picture there): a magnifier for searches, an arrow else */
+                int cx = x + w / 2, cy = y + h / 2, rr = (h < w ? h : w) / 5;
+                if (rr < 6) rr = 6;
+                if (f->type == CT_SUBMIT || f->type == CT_IMAGE_SUBMIT) {
+                    fb_circle(cx - rr / 3, cy - rr / 3, rr, 3, fg);
+                    gfx_line(cx + rr / 3, cy + rr / 3, cx + rr, cy + rr, 4, fg);
+                } else {
+                    gfx_line(cx - rr / 2, cy - rr, cx + rr / 2, cy, 4, fg);
+                    gfx_line(cx + rr / 2, cy, cx - rr / 2, cy + rr, 4, fg);
+                }
+            } else {
+                float tx = (float)(x + (w - tw) / 2);
+                fb_set_clip(x, y, w, h);
+                ttf_draw(font, tx, y + (h - fa) / 2, label, strlen(label), fg);
+            }
         }
         break;
     }
@@ -129,15 +158,25 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
     }
     case CT_HIDDEN: break;
     default: {
-        fb_fill_rect(x, y, w, h, 0xFF);
-        fb_rect(x, y, w, h, 2, 0x33);
+        const struct style *st = f->node->st;
+        int bw = st ? (int)(st->border[2] + 0.5f) : 0;
+        uint8_t bg = st && st->bg_alpha > 60 ? st->bg : 0xFF;
+        int r = st && st->border[0] == 0 && st->border[2] > 0 ? 0 : 10;      /* an underlined field stays a line */
+        fb_fill_rect(x, y, w, h, bg);
+        if (st && st->border[0] == 0 && st->border[2] > 0) fb_fill_rect(x, y + h - 3, w, 3, st->border_color[2]);
+        else gfx_rrect(x, y, w, h, r, bw > 2 ? 3 : 2, 0x44);
         const char *v = f->value ? f->value : "";
         char dots[128];
         if (f->type == CT_PASSWORD) { size_t n = strlen(v); if (n > 40) n = 40; size_t k = 0; for (size_t i = 0; i < n; i++) { memcpy(dots + k, "\xE2\x80\xA2", 3); k += 3; } dots[k] = 0; v = dots; }
         uint8_t g = 0;
         if (!*v) { v = node_attr(f->node, "placeholder"); g = 0x88; if (!v) v = ""; }
         if (font) {
-            ttf_draw(font, (float)x + 8, f->type == CT_TEXTAREA ? y + 6 : y + (h - fa) / 2, v, strlen(v), g);
+            fb_set_clip(x + 2, y, w - 4, h);
+            /* a long value: its end, where one types */
+            float tw = ttf_width(font, v, strlen(v));
+            float tx = (float)x + 12;
+            if (f->type != CT_TEXTAREA && tw > w - 24 && g == 0) tx = (float)(x + w - 12) - tw;
+            ttf_draw(font, tx, f->type == CT_TEXTAREA ? y + 8 : y + (h - fa) / 2, v, strlen(v), g);
         }
         break;
     }

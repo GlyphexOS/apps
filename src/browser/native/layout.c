@@ -90,6 +90,7 @@ struct lctx {
     int depth;
     int font_override;            /* 0 site, 1 sans, 2 serif */
     bool reader;
+    int line_w;                   /* width of the block whose inline content is being collected (1.2) */
 };
 
 #define Z(c, v) ((int)lroundf((v) * (c)->Z))
@@ -215,7 +216,7 @@ static bool replaced(const struct node *n)
 {
     const char *t = n->tag;
     return t && (!strcmp(t, "img") || !strcmp(t, "input") || !strcmp(t, "select") || !strcmp(t, "textarea") ||
-                 !strcmp(t, "iframe"));
+                 !strcmp(t, "iframe") || !strcmp(t, "svg"));
 }
 
 static bool inline_level(const struct node *n)
@@ -235,14 +236,14 @@ static bool is_atom(const struct node *n)
     if (n->type != N_ELEM) return false;
     const char *t = n->tag;
     if (!strcmp(t, "img") || !strcmp(t, "input") || !strcmp(t, "select") || !strcmp(t, "textarea") ||
-        !strcmp(t, "iframe") || !strcmp(t, "br") || !strcmp(t, "wbr")) return true;
+        !strcmp(t, "iframe") || !strcmp(t, "br") || !strcmp(t, "wbr") || !strcmp(t, "svg")) return true;
     uint8_t d = n->st->display;
     return d == D_INLINE_BLOCK || d == D_INLINE_TABLE || d == D_INLINE_FLEX || !strcmp(t, "button");
 }
 
 /* ------------------------------------------------------------ images */
 
-static bool skip_type(const char *ty) { return ty && (strstr(ty, "webp") || strstr(ty, "avif") || strstr(ty, "jxl") || strstr(ty, "svg")); }
+static bool skip_type(const char *ty) { return ty && (strstr(ty, "avif") || strstr(ty, "jxl")); }
 
 /* best candidate of a srcset for 'want' device px */
 static const char *from_srcset(struct lctx *c, const char *ss, int want, char *out, size_t n)
@@ -363,6 +364,33 @@ __attribute__((noinline)) static int image_width(struct lctx *c, struct node *n)
     return w > c->vw ? c->vw : w;
 }
 
+/* An inline <svg>: its box (CSS, then width/height attributes, then the
+ * viewBox, then 1.5em as icons are) in device px. */
+static void svg_box(struct lctx *c, struct node *n, int cw, int *pw, int *ph)
+{
+    const struct style *st = n->st;
+    float vb_w = 0, vb_h = 0;
+    const char *vb = node_attr(n, "viewbox");
+    if (vb) { float a, b2; if (sscanf(vb, "%f%*[ ,]%f%*[ ,]%f%*[ ,]%f", &a, &b2, &vb_w, &vb_h) != 4) vb_w = vb_h = 0; }
+    int w = 0, h = 0;
+    if (st->width.u == U_LEN) w = L(c, st->width, cw);
+    if (st->height.u == U_LEN) h = L(c, st->height, 0);
+    const char *aw = node_attr(n, "width"), *ah = node_attr(n, "height");
+    if (!w && aw && !strchr(aw, '%')) w = Z(c, (float)atof(aw));
+    if (!h && ah && !strchr(ah, '%')) h = Z(c, (float)atof(ah));
+    if (!w && aw && strchr(aw, '%')) w = cw * atoi(aw) / 100;
+    if (w && !h) h = vb_w > 0 ? (int)(w * vb_h / vb_w) : w;
+    if (h && !w) w = vb_h > 0 ? (int)(h * vb_w / vb_h) : h;
+    if (!w && !h) {
+        float em = st->font_size * 1.5f;
+        if (vb_w > 0 && vb_h > 0 && vb_w > 64) { w = Z(c, vb_w); h = Z(c, vb_h); }
+        else { w = h = Z(c, em); if (vb_w > 0 && vb_h > 0) w = (int)(h * vb_w / vb_h); }
+    }
+    if (w > cw && cw > 0) { h = (int)((float)h * cw / w); w = cw; }
+    *pw = w;
+    *ph = h;
+}
+
 static void measure(struct lctx *c, struct node *n, const struct style *pst, int *mn, int *mx)
 {
     *mn = *mx = 0;
@@ -380,6 +408,10 @@ static void measure(struct lctx *c, struct node *n, const struct style *pst, int
         *mn = *mx = w;
     } else if (node_is(n, "img")) {
         *mn = *mx = image_width(c, n);
+    } else if (node_is(n, "svg")) {
+        int h;
+        svg_box(c, n, c->vw, mx, &h);
+        *mn = *mx;
     } else if (node_is(n, "input") || node_is(n, "select") || node_is(n, "textarea")) {
         *mn = *mx = Z(c, st->font_size * 8);
     } else if (st->display == D_TABLE || st->display == D_INLINE_TABLE || st->display == D_ROW || st->display == D_ROW_GROUP) {
@@ -471,15 +503,64 @@ static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, c
 static int new_ctl(struct lctx *c, struct node *n, uint8_t type);
 static void queue_abs(struct lctx *c, struct node *n, int sx, int sy);
 
+/* Background and mask pictures of icon-sized boxes (1.2): the menu, search,
+ * share and close buttons of today's sites are CSS pictures, often SVG.
+ * Big backgrounds (photos behind text) are left out on purpose: text on a
+ * picture is hard to read in 16 grays. */
+static void bg_picture(struct lctx *c, const struct style *st, int x, int y, int w, int h)
+{
+    if (!st->bg_url || !c->p->opt.images || w < 4 || h < 4) return;
+    int lim = Z(c, 96);
+    if (w > lim && h > lim) return;
+    struct web_image *im = page_image(c->p, st->bg_url);
+    if (!im || im->failed) return;
+    if (!im->nat_w || !im->img) {                 /* not loaded yet: loaded, then laid out again */
+        im->unsized = true;
+        if (im->want_w < w) im->want_w = w;
+        return;
+    }
+    float nw = (float)Z(c, im->nat_w), nh = (float)Z(c, im->nat_h);
+    if (nw < 1 || nh < 1) return;
+    float iw = nw, ih = nh;
+    if (st->bg_size == 3) {
+        iw = st->bg_w.u == U_LEN ? (float)L(c, st->bg_w, w) : 0;
+        ih = st->bg_h.u == U_LEN ? (float)L(c, st->bg_h, h) : 0;
+        if (iw <= 0 && ih <= 0) { iw = nw; ih = nh; }
+        else if (iw <= 0) iw = ih * nw / nh;
+        else if (ih <= 0) ih = iw * nh / nw;
+    } else if (st->bg_size == 1 || st->bg_size == 2 || st->masked || im->svg) {
+        float s = (float)w / nw < (float)h / nh ? (float)w / nw : (float)h / nh;
+        if (!st->bg_size && s > 1 && !st->masked) s = 1;          /* auto: never bigger than it is */
+        iw = nw * s; ih = nh * s;
+    } else if (nw > w * 1.5f || nh > h * 1.5f) {
+        return;                                    /* a sprite sheet: without background-position it would be a jumble */
+    }
+    if (iw > w) { ih = ih * w / iw; iw = (float)w; }
+    if (ih > h) { iw = iw * h / ih; ih = (float)h; }
+    if (iw < 2 || ih < 2) return;
+    struct ditem *d = emit(c, DI_IMAGE);
+    if (!d) return;
+    d->x = (int16_t)(x + (w - (int)iw) / 2);
+    d->y = y + (h - (int)ih) / 2;
+    d->w = (int)iw;
+    d->h = (int)ih;
+    d->u.image.im = im;
+    d->deco = (uint8_t)(8 | (st->masked ? 4 : 0));     /* 8: a background (no placeholder), 4: drawn in the text colour */
+    d->gray = st->color;
+    d->link = NULL;
+}
+
 static void draw_box_decor(struct lctx *c, const struct style *st, int x, int y, int w, int h, bool no_bg)
 {
     if (st->visibility) return;
-    if (!no_bg && st->bg_alpha > 60 && st->bg != c->bg && h > 0 && w > 0) {
+    if (!no_bg && st->bg_alpha > 60 && st->bg != c->bg && h > 0 && w > 0 && !st->masked) {
         struct ditem *d = emit(c, DI_RECT);
         if (d) { d->x = (int16_t)x; d->y = y; d->w = w; d->h = h; d->gray = st->bg; d->link = NULL; }
     }
+    bg_picture(c, st, x, y, w, h);
     for (int s = 0; s < 4; s++) {
         if (!st->border_style[s] || st->border[s] <= 0) continue;
+        if (st->border_clear & (1u << s)) continue;         /* transparent: room only (1.2: gray boxes on Wikipedia) */
         int t = Z(c, st->border[s]);
         if (t < 1) t = 1;
         if (t > 12) t = 12;
@@ -666,7 +747,7 @@ static void add_text(struct lctx *c, struct iline *l, const char *s, size_t n, c
     }
 }
 
-static void control_atom(struct lctx *c, struct iline *l, struct node *n, const struct style *st);
+static void control_atom(struct lctx *c, struct iline *l, struct node *n, const struct style *st, int cw);
 static int new_ctl(struct lctx *c, struct node *n, uint8_t type);
 static void collect(struct lctx *c, struct iline *l, struct node *n, const struct style *pst);
 
@@ -721,6 +802,25 @@ static void atom_box(struct lctx *c, struct iline *l, struct node *n, int cw)
     int w = 0, h = 0;
     if (node_is(n, "img")) {
         if (!image_atom(c, l, n, cw, &w, &h)) return;
+    } else if (node_is(n, "svg")) {
+        /* 1.2: drawn from its own markup (svg.c), once per size */
+        svg_box(c, n, cw, &w, &h);
+        if (w < 2 || h < 2 || st->visibility) return;
+        char key[96];
+        snprintf(key, sizeof(key), "inline-svg:%p:%dx%d:%u", (void *)n, w, h, st->color);
+        struct web_image *im = page_image(c->p, key);
+        if (im && !im->img && !im->failed) {
+            size_t len = 0;
+            char *mk = svg_markup(n, st->color, &len);
+            im->img = mk ? svg_rasterize(mk, len, w, h, 1.0f, &im->nat_w, &im->nat_h) : NULL;
+            free(mk);
+            im->requested = im->svg = true;
+            if (!im->img) im->failed = true;
+        }
+        if (im && im->img) {
+            struct ditem *d = emit(c, DI_IMAGE);
+            if (d) { d->x = 0; d->y = 0; d->w = w; d->h = h; d->u.image.im = im; d->src = n; }
+        }
     } else if (node_is(n, "br")) {
         struct tfont *f = font_of(c, st);
         struct iitem *it = iadd(l);
@@ -730,7 +830,7 @@ static void atom_box(struct lctx *c, struct iline *l, struct node *n, int cw)
     } else if (node_is(n, "wbr")) {
         return;
     } else if (node_is(n, "input") || node_is(n, "select") || node_is(n, "textarea") || node_is(n, "iframe")) {
-        control_atom(c, l, n, st);
+        control_atom(c, l, n, st, cw);
         return;
     } else {
         /* inline-block / button / inline-table / inline-flex */
@@ -792,7 +892,7 @@ static void collect(struct lctx *c, struct iline *l, struct node *n, const struc
         struct iitem *it = iadd(l);              /* zero-width marker for anchors */
         if (it) { it->kind = IT_TEXT; it->s = ""; it->n = 0; it->owner = n; it->f = font_of(c, st); it->asc = it->desc = 0; it->nowrap = 2; }
     }
-    if (is_atom(n)) { atom_box(c, l, n, c->vw); c->link = ol; return; }
+    if (is_atom(n)) { atom_box(c, l, n, c->line_w > 0 ? c->line_w : c->vw); c->link = ol; return; }
     if (st->display == D_INLINE && (st->padding[3].px > 0 || st->margin[3].px > 0 || st->border[3] > 0)) {
         int pl = L(c, st->padding[3], 0) + (st->margin[3].u == U_LEN ? L(c, st->margin[3], 0) : 0) + Z(c, st->border[3]);
         if (pl > 0) { struct iitem *it = iadd(l); if (it) { it->kind = IT_TEXT; it->s = ""; it->w = (float)pl; it->nowrap = 2; it->f = font_of(c, st); } }
@@ -1077,8 +1177,9 @@ int select_option_count(struct node *sel)
     return k;
 }
 
-static void control_atom(struct lctx *c, struct iline *l, struct node *n, const struct style *st)
+static void control_atom(struct lctx *c, struct iline *l, struct node *n, const struct style *st, int cw_box)
 {
+    if (cw_box <= 0 || cw_box > c->vw) cw_box = c->vw;
     struct tfont *f = font_of(c, st);
     if (!f) return;
     int fh = ttf_ascent(f) + ttf_descent(f);
@@ -1097,7 +1198,7 @@ static void control_atom(struct lctx *c, struct iline *l, struct node *n, const 
         int rows = node_attr(n, "rows") ? atoi(node_attr(n, "rows")) : 3;
         if (rows < 2) rows = 2;
         if (rows > 8) rows = 8;
-        w = c->vw - Z(c, 20);
+        w = cw_box - Z(c, 8);
         h = fh * rows + Z(c, 10);
     } else {
         const char *t = node_attr(n, "type");
@@ -1120,11 +1221,21 @@ static void control_atom(struct lctx *c, struct iline *l, struct node *n, const 
         if (sz && (type == CT_TEXT || type == CT_PASSWORD || type == CT_SEARCH)) w = (int)(atoi(sz) * ttf_width(f, "n", 1)) + Z(c, 12);
     }
     if (st->width.u == U_LEN && type != CT_CHECKBOX && type != CT_RADIO) {
-        int cw = L(c, st->width, c->vw);
+        int cw = L(c, st->width, cw_box);
         if (cw > Z(c, 10)) w = cw;
+    } else if (st->min_width.u == U_LEN && type != CT_CHECKBOX && type != CT_RADIO) {
+        int mw = L(c, st->min_width, cw_box);
+        if (mw > w) w = mw;
+    }
+    if (st->max_width.u == U_LEN && type != CT_CHECKBOX && type != CT_RADIO) { int mw = L(c, st->max_width, cw_box); if (mw > 0 && w > mw) w = mw; }
+    /* the page's padding makes the box taller (buttons and search fields of today's sites) */
+    if (type != CT_CHECKBOX && type != CT_RADIO && type != CT_TEXTAREA) {
+        int pv = L(c, st->padding[0], cw_box) + L(c, st->padding[2], cw_box);
+        if (pv > 0 && fh + pv > h) h = fh + pv;
     }
     if (st->height.u == U_LEN && type != CT_CHECKBOX && type != CT_RADIO) { int ch = L(c, st->height, 0); if (ch > fh) h = ch; }
-    if (w > c->vw - Z(c, 16)) w = c->vw - Z(c, 16);
+    if (w > cw_box - Z(c, 4)) w = cw_box - Z(c, 4);
+    if (w < Z(c, 8)) w = Z(c, 8);
     int ctl = new_ctl(c, n, type);
     if (ctl < 0) return;
     struct mark m = mark_now(c);
@@ -1594,6 +1705,12 @@ static void list_marker(struct lctx *c, struct node *li, int x, struct mark m)
 /* a floated / positioned / flex-item image or control: one atom on its own line */
 __attribute__((noinline)) static int replaced_box(struct lctx *c, struct node *n, int x, int y, int w)
 {
+    /* hidden controls of CSS menus (opacity 0, or 1 px "visually hidden"):
+     * 1.1 drew them as stray squares (Wikipedia's menu and search) */
+    const struct style *hs = n->st;
+    if (!node_is(n, "img") && !node_is(n, "svg") &&
+        (hs->opacity < 0.05f || (hs->width.u == U_LEN && hs->width.px <= 1.5f && !hs->width.pct) ||
+         (hs->height.u == U_LEN && hs->height.px <= 1.5f && !hs->height.pct))) return 0;
     struct iline l = { 0 };
     l.last_space = true;
     atom_box(c, &l, n, w);
@@ -1774,7 +1891,16 @@ static int flow_children(struct lctx *c, struct node *n, int x, int y, int w)
             run_open = false;
         }
         if (!k) break;
-        if (inl) { collect(c, &l, k, st); run_open = true; continue; }
+        if (inl) {
+            /* percentages of inline boxes are of this block, not of the screen
+             * (1.2: a search box of width:100% ran out of its form) */
+            int olw = c->line_w;
+            c->line_w = w;
+            collect(c, &l, k, st);
+            c->line_w = olw;
+            run_open = true;
+            continue;
+        }
         if (k->type != N_ELEM || !k->st || k->st->display == D_NONE) continue;
         const struct style *ks = k->st;
         if (ks->display == D_CONTENTS) {

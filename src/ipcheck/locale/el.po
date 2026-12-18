@@ -1,0 +1,180 @@
+# ipcheck: el
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "Χωρίς σύνδεση στο διαδίκτυο"
+
+msgid "no answer"
+msgstr "καμία απάντηση"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Συνδεθείτε πρώτα σε Wi-Fi"
+
+msgid "Asking the test tracker…"
+msgstr "Ερώτηση στον δοκιμαστικό tracker…"
+
+msgid "the tracker gave no address"
+msgstr "ο tracker δεν έδωσε διεύθυνση"
+
+msgid "Downloads is not installed"
+msgstr "Το Downloads δεν είναι εγκατεστημένο"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Η πραγματική δοκιμή χρησιμοποιεί την εφαρμογή Downloads (από το App Store). Η γρήγορη δοκιμή λειτουργεί χωρίς αυτήν."
+
+msgid "OK"
+msgstr "Εντάξει"
+
+msgid "Test with Downloads?"
+msgstr "Δοκιμή με το Downloads;"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Το Downloads παίρνει από το ipleak.net έναν σύνδεσμο magnet που δεν κατεβάζει τίποτα: ο tracker του σημειώνει μόνο τη διεύθυνση που δείχνουν τα torrent σας στους άλλους. Επιστρέψτε εδώ σε ένα λεπτό· το αποτέλεσμα εμφανίζεται παρακάτω. Μετά διαγράψτε την καταχώριση «ipleak.net torrent detection» στο Downloads."
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Start the test"
+msgstr "Έναρξη δοκιμής"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "On your network"
+msgstr "Στο δίκτυό σας"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "σήμα %d%%, κανάλι %d"
+
+msgid "This reader's address"
+msgstr "Διεύθυνση αυτής της συσκευής"
+
+msgid "Router"
+msgstr "Δρομολογητής"
+
+msgid "Name server (DNS)"
+msgstr "Διακομιστής ονομάτων (DNS)"
+
+msgid "MAC address"
+msgstr "Διεύθυνση ΜΑΚ"
+
+msgid "Connected for"
+msgstr "Συνδεδεμένο εδώ και"
+
+msgid "Not connected"
+msgstr "Δεν έχετε συνδεθεί"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "On the internet"
+msgstr "Στο διαδίκτυο"
+
+msgid "Public address"
+msgstr "Δημόσια διεύθυνση"
+
+msgid "Asking…"
+msgstr "Ερώτηση…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "όπως τη βλέπει το %s, απάντηση σε %d ms"
+
+msgid "Place"
+msgstr "Τοποθεσία"
+
+msgid "Provider"
+msgstr "Πάροχος"
+
+msgid "Host name"
+msgstr "Όνομα κεντρικού υπολογιστή"
+
+msgid "Not checked yet"
+msgstr "Δεν ελέγχθηκε ακόμη"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Σύνδεση…"
+
+msgid "Connected"
+msgstr "Συνδεδεμένο"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Server"
+msgstr "Διακομιστής"
+
+msgid "Address in the tunnel"
+msgstr "Διεύθυνση στη σήραγγα"
+
+msgid "What goes through it"
+msgstr "Τι περνά από αυτό"
+
+msgid "Everything"
+msgstr "Όλα"
+
+msgid "IP Check goes through it"
+msgstr "Το IP Check περνά από αυτό"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "Προσθέστε το IP Check στις Ρυθμίσεις > Wi-Fi και FTP > VPN για να βλέπετε εδώ τη διεύθυνση του VPN"
+
+msgid "Downloads goes through it"
+msgstr "Το Downloads περνά από αυτό"
+
+msgid "Nothing"
+msgstr "Τίποτα"
+
+msgid "What torrent peers see"
+msgstr "Τι βλέπουν οι άλλοι στα torrent"
+
+msgid "Tracker sees (this app)"
+msgstr "Ο tracker βλέπει (αυτή η εφαρμογή)"
+
+msgid "the same as your public address"
+msgstr "η ίδια με τη δημόσια διεύθυνσή σας"
+
+msgid "Tracker sees (Downloads)"
+msgstr "Ο tracker βλέπει (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "η πραγματική σας διεύθυνση: τα torrent δεν είναι κρυμμένα"
+
+msgid "port %s"
+msgstr "θύρα %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Αναμονή για το Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "Έλεγχος κάθε 10 δευτερόλεπτα"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Δείχνει ποιες διευθύνσεις έχει η συσκευή και ποια βλέπει το διαδίκτυο. Ρωτά το ipinfo.io (ή το ifconfig.co) για τη δημόσια διεύθυνσή σας και το ipleak.net για τη δοκιμή torrent, μόνο όταν ανοίγετε την εφαρμογή ή πατάτε ένα κουμπί. Δεν σχετίζεται με αυτές τις υπηρεσίες."
+
+msgid "Copied: %s"
+msgstr "Αντιγράφηκε: %s"
+
+msgid "Quick torrent test"
+msgstr "Γρήγορη δοκιμή torrent"
+
+msgid "Test with Downloads"
+msgstr "Δοκιμή με το Downloads"

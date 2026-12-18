@@ -1,0 +1,180 @@
+# ipcheck: hi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not connected to the internet"
+msgstr "इंटरनेट से नहीं जुड़ा"
+
+msgid "no answer"
+msgstr "कोई जवाब नहीं"
+
+msgid "Connect to Wi-Fi first"
+msgstr "पहले वाई-फाई से कनेक्ट करें"
+
+msgid "Asking the test tracker…"
+msgstr "टेस्ट ट्रैकर से पूछा जा रहा है…"
+
+msgid "the tracker gave no address"
+msgstr "ट्रैकर ने कोई पता नहीं दिया"
+
+msgid "Downloads is not installed"
+msgstr "Downloads इंस्टॉल नहीं है"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "असली टेस्ट Downloads ऐप (App Store से) का इस्तेमाल करता है। तेज़ टेस्ट इसके बिना भी चलता है।"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Test with Downloads?"
+msgstr "Downloads से टेस्ट करें?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads को ipleak.net से एक मैग्नेट लिंक मिलता है जो कुछ भी डाउनलोड नहीं करता: उसका ट्रैकर बस वह पता लिखता है जो आपके टॉरेंट दूसरों को दिखाते हैं। एक मिनट बाद यहाँ लौटें; नतीजा नीचे दिखेगा। उसके बाद Downloads में “ipleak.net torrent detection” प्रविष्टि हटा दें।"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Start the test"
+msgstr "टेस्ट शुरू करें"
+
+msgid "Yes"
+msgstr "हाँ"
+
+msgid "No"
+msgstr "नहीं"
+
+msgid "On your network"
+msgstr "आपके नेटवर्क में"
+
+msgid "Wi-Fi"
+msgstr "वाई-फाई"
+
+msgid "signal %d%%, channel %d"
+msgstr "सिग्नल %d%%, चैनल %d"
+
+msgid "This reader's address"
+msgstr "इस रीडर का पता"
+
+msgid "Router"
+msgstr "राउटर"
+
+msgid "Name server (DNS)"
+msgstr "नेम सर्वर (DNS)"
+
+msgid "MAC address"
+msgstr "मैक पता"
+
+msgid "Connected for"
+msgstr "जुड़े हुए"
+
+msgid "Not connected"
+msgstr "कनेक्ट नहीं है"
+
+msgid "Off"
+msgstr "बंद"
+
+msgid "On the internet"
+msgstr "इंटरनेट पर"
+
+msgid "Public address"
+msgstr "सार्वजनिक पता"
+
+msgid "Asking…"
+msgstr "पूछा जा रहा है…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "%s के अनुसार, जवाब %d ms में"
+
+msgid "Place"
+msgstr "जगह"
+
+msgid "Provider"
+msgstr "प्रदाता"
+
+msgid "Host name"
+msgstr "होस्ट नाम"
+
+msgid "Not checked yet"
+msgstr "अभी जाँचा नहीं"
+
+msgid "VPN"
+msgstr "वीपीएन"
+
+msgid "Connecting…"
+msgstr "कनेक्ट हो रहा है…"
+
+msgid "Connected"
+msgstr "कनेक्टेड"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Server"
+msgstr "सर्वर"
+
+msgid "Address in the tunnel"
+msgstr "टनल में पता"
+
+msgid "What goes through it"
+msgstr "इससे क्या गुज़रता है"
+
+msgid "Everything"
+msgstr "सब कुछ"
+
+msgid "IP Check goes through it"
+msgstr "IP Check इससे गुज़रता है"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "VPN का पता यहाँ देखने के लिए सेटिंग > वाई-फ़ाई और FTP > VPN में IP Check जोड़ें"
+
+msgid "Downloads goes through it"
+msgstr "Downloads इससे गुज़रता है"
+
+msgid "Nothing"
+msgstr "कुछ नहीं"
+
+msgid "What torrent peers see"
+msgstr "टॉरेंट साथियों को क्या दिखता है"
+
+msgid "Tracker sees (this app)"
+msgstr "ट्रैकर को दिखता है (यह ऐप)"
+
+msgid "the same as your public address"
+msgstr "आपके सार्वजनिक पते जैसा ही"
+
+msgid "Tracker sees (Downloads)"
+msgstr "ट्रैकर को दिखता है (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "आपका असली पता: टॉरेंट छिपे नहीं हैं"
+
+msgid "port %s"
+msgstr "पोर्ट %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Downloads का इंतज़ार…"
+
+msgid "Checked every 10 seconds"
+msgstr "हर 10 सेकंड में जाँचा जाता है"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "दिखाता है कि रीडर के कौन-से पते हैं और इंटरनेट कौन-सा देखता है। आपका सार्वजनिक पता ipinfo.io (या ifconfig.co) से और टॉरेंट टेस्ट ipleak.net से पूछता है, सिर्फ़ जब आप ऐप खोलें या कोई बटन टैप करें। इन सेवाओं से जुड़ा नहीं है।"
+
+msgid "Copied: %s"
+msgstr "कॉपी हुआ: %s"
+
+msgid "Quick torrent test"
+msgstr "तेज़ टॉरेंट टेस्ट"
+
+msgid "Test with Downloads"
+msgstr "Downloads से टेस्ट करें"

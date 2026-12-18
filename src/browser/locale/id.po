@@ -50,6 +50,12 @@ msgstr "Halaman penuh (gaya, gambar)"
 msgid "Light mode (text only, faster)"
 msgstr "Mode ringan (hanya teks, lebih cepat)"
 
+msgid "Read page by page"
+msgstr "Baca per halaman"
+
+msgid "Scroll instead of turning pages"
+msgstr "Gulir alih-alih membalik halaman"
+
 msgid "Text size…"
 msgstr "Ukuran teks…"
 
@@ -343,6 +349,12 @@ msgstr "Selalu serif"
 msgid "Search engine"
 msgstr "Mesin pencari"
 
+msgid "Scrolling"
+msgstr "Gulir"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "Seret halaman ke atas dan ke bawah alih-alih membaliknya. Juga dengan tombol di bilah bawah."
+
 msgid "Private browsing"
 msgstr "Berlayar secara pribadi"
 
@@ -451,6 +463,9 @@ msgstr "Link ini membutuhkan JavaScript (dimatikan di pengaturan browser)"
 msgid "Email and phone links cannot be opened here"
 msgstr "Saran email dan telepon tidak dapat dibuka di sini"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google memerlukan skripnya untuk mencari: hasilnya ditampilkan lewat Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "Pasang aplikasi Downloads untuk membuka tautan magnet"
 
@@ -523,6 +538,12 @@ msgstr "Teks"
 msgid "Done"
 msgstr "Selesai"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "Gulir: seret halaman ke atas dan ke bawah"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "Per halaman: ketuk sisi atau usap"
+
 msgid "End of the page"
 msgstr "Akhir halaman"
 
@@ -542,14 +563,23 @@ msgstr[0] "%s iklan terblokir"
 msgid "%sPrivate"
 msgstr "%sPrivat"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo meminta pemeriksaan robot: sebagai gantinya memuat hasil sederhananya"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "Skrip situs ini gagal di sini: halaman ditampilkan tanpanya"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "Brave Search"
 
-msgid "Google (basic)"
-msgstr "Google (dasar)"
+msgid "Google results (through Startpage)"
+msgstr "Hasil Google (lewat Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "Phone (Chrome pada Android)"

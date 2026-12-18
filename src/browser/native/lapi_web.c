@@ -87,6 +87,8 @@ static int w_open(lua_State *L)
         o.body = opts(L, 2, "body", &o.body_len);
         o.content_type = opts(L, 2, "content_type", NULL);
         o.referer = opts(L, 2, "referer", NULL);
+        o.user_agent = opts(L, 2, "user_agent", NULL);
+        o.no_js = optb(L, 2, "no_js", false);
     }
     struct lpage *lp = lua_newuserdatauv(L, sizeof(*lp), 0);
     lp->id = next_id++;

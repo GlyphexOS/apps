@@ -130,6 +130,7 @@ function L.menu(B, anchor)
       e.light = not was
       B.load_entry(e, true)
     end)
+    add(St.prefs.scroll and tr("Read page by page") or tr("Scroll instead of turning pages"), function() B.toggle_scroll() end)
     add(tr("Text size…"), function() L.text_size(B) end)
     add(tr("Find in page…"), function() L.find(B) end)
     local host = web.host(url)
@@ -504,6 +505,7 @@ function L.settings(B)
   local items = {
     { title = tr("Search engine"), sub = St.engine().name, fn = function()
         choose(tr("Search engine"), St.ENGINES, p.engine, function(id) p.engine = id; St.save_prefs(); ui.pop_screen(); L.settings(B) end) end },
+    { title = tr("Scrolling"), sub = tr("Drag pages up and down instead of turning them. Also the button in the bar at the bottom."), right = onoff(p.scroll), fn = toggle("scroll") },
     { title = tr("Private browsing"), sub = tr("No history; cookies forgotten when the browser closes"), right = onoff(p.private), fn = toggle("private") },
     { title = tr("Block ads and trackers"), sub = tr("Turn off for one site from the page menu"), right = onoff(p.adblock), fn = toggle("adblock") },
     { title = tr("Hide sticky bars and cookie banners"), sub = tr("Fixed headers, pop-ups and consent banners"), right = onoff(p.hide_fixed), fn = toggle("hide_fixed") },

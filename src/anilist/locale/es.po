@@ -389,8 +389,11 @@ msgstr "%s está copiada. Con KDE Connect también está en tu teléfono u orden
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Iniciar sesión en AniList se hace desde un teléfono o una computadora; solo el token que te da entra al lector."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1. Una vez: abre anilist.co/settings/developer y crea un nuevo cliente. Cualquier nombre; como dirección de redirección escriba https://anilist.co/api/v2/oauth/pin. Muestra un ID, un número corto: escríbelo abajo."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  Una sola vez: abre anilist.co/settings/developer y crea un cliente nuevo con cualquier nombre. Como dirección de redirección pega esta (tócala para copiarla):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniList muestra entonces un ID, un número corto: escríbelo abajo."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  En el teléfono o el ordenador abre:"
@@ -407,6 +410,9 @@ msgstr "Cuenta"
 msgid "Looking at the public lists of %s"
 msgstr "Buscando en las listas públicas de %s"
 
+msgid "The redirect address"
+msgstr "La dirección de redirección"
+
 msgid "The sign-in address"
 msgstr "La dirección de acceso"
 
@@ -415,6 +421,9 @@ msgstr "Escriba el ID del cliente"
 
 msgid "Client ID"
 msgstr "ID"
+
+msgid "Copy the redirect address"
+msgstr "Copiar la dirección de redirección"
 
 msgid "Copy the sign-in address"
 msgstr "Copiar la dirección de acceso"

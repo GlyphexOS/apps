@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "Đã hoàn thành"
 
 msgid "Paused"
-msgstr "Ngừng"
+msgstr "Tạm dừng"
 
 msgid "Dropped"
 msgstr "Đã bỏ"
@@ -386,8 +386,11 @@ msgstr "Đã chép %s. Với KDE Connect, nó cũng có trên điện thoại ho
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "Đăng nhập vào AniList được thực hiện trên điện thoại hoặc máy tính; chỉ có mã mà nó cung cấp cho bạn sẽ xuất hiện trên thiết bị đọc."
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1.  Một lần: mở anilist.co/settings/developer và tạo một client mới. Tên bất kỳ; như địa chỉ chuyển hướng viết https://anilist.co/api/v2/oauth/pin. Nó hiển thị một ID, một số ngắn: gõ nó vào dưới đây."
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  Một lần duy nhất: mở anilist.co/settings/developer và tạo một client mới với tên bất kỳ. Làm địa chỉ chuyển hướng, hãy dán địa chỉ này (chạm để sao chép):"
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniList sau đó hiện một ID, là một số ngắn: nhập vào bên dưới."
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  Trên điện thoại hoặc máy tính, mở:"
@@ -404,6 +407,9 @@ msgstr "Tài khoản"
 msgid "Looking at the public lists of %s"
 msgstr "Đang xem danh sách công cộng của %s"
 
+msgid "The redirect address"
+msgstr "Địa chỉ chuyển hướng"
+
 msgid "The sign-in address"
 msgstr "Địa chỉ đăng nhập"
 
@@ -412,6 +418,9 @@ msgstr "Nhập ID khách hàng"
 
 msgid "Client ID"
 msgstr "Mã số khách hàng"
+
+msgid "Copy the redirect address"
+msgstr "Sao chép địa chỉ chuyển hướng"
 
 msgid "Copy the sign-in address"
 msgstr "Chép địa chỉ đăng nhập"

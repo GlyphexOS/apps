@@ -50,6 +50,12 @@ msgstr "דף שלם (סגנונות, תמונות)"
 msgid "Light mode (text only, faster)"
 msgstr "מצב קל (רק טקסט, מהיר יותר)"
 
+msgid "Read page by page"
+msgstr "קריאה דף אחר דף"
+
+msgid "Scroll instead of turning pages"
+msgstr "גלילה במקום דפדוף"
+
 msgid "Text size…"
 msgstr "גודל הטקסט…"
 
@@ -343,6 +349,12 @@ msgstr "תמיד סריף"
 msgid "Search engine"
 msgstr "מנוע חיפוש"
 
+msgid "Scrolling"
+msgstr "גלילה"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "גררו את הדפים למעלה ולמטה במקום לדפדף. גם בלחצן שבסרגל התחתון."
+
 msgid "Private browsing"
 msgstr "דפדפן פרטי"
 
@@ -451,6 +463,9 @@ msgstr "הקישור הזה דורש JavaScript (כבה בהגדרות הדפד�
 msgid "Email and phone links cannot be opened here"
 msgstr "לא ניתן לפתוח כאן קישורים לדוא\"ל ולטלפון"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "Google צריך את הסקריפטים שלו כדי לחפש: התוצאות שלו מוצגות דרך Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "התקן את אפליקציית ההורדות כדי לפתוח קישורים מגנטיים"
 
@@ -523,6 +538,12 @@ msgstr "טקסט"
 msgid "Done"
 msgstr "סיום"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "גלילה: גררו את הדף למעלה ולמטה"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "דף אחר דף: הקישו בצדדים או החליקו"
+
 msgid "End of the page"
 msgstr "סוף העמוד"
 
@@ -543,14 +564,23 @@ msgstr[1] "%s פרסומות נחסמו"
 msgid "%sPrivate"
 msgstr "%sפרטי"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "DuckDuckGo ביקש בדיקת רובוט: במקום זאת נטענות התוצאות הפשוטות שלו"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "הסקריפטים של האתר הזה נכשלו כאן: הדף מוצג בלעדיהם"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "חיפוש אמיץ"
 
-msgid "Google (basic)"
-msgstr "גוגל (בסיסי)"
+msgid "Google results (through Startpage)"
+msgstr "תוצאות Google (דרך Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "טלפון (כרום באנדרואיד)"

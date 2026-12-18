@@ -74,8 +74,71 @@ msgstr "warna %s%% hangat"
 msgid "System Monitor"
 msgstr "Monitor Sistem"
 
-msgid "Busiest tasks"
-msgstr "Tugas tersibuk"
+msgid "Tasks"
+msgstr "Tugas"
+
+msgid "Apps"
+msgstr "Aplikasi"
 
 msgid "Hardware"
 msgstr "Perangkat keras"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "Belum ada yang diukur sejak terakhir diisi"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "Sejak terakhir diisi: %s dengan baterai, %s tidur"
+
+msgid "Screen"
+msgstr "Layar"
+
+msgid "Processor"
+msgstr "Prosesor"
+
+msgid "Touch screen"
+msgstr "Layar sentuh"
+
+msgid "Status light"
+msgstr "Lampu status"
+
+msgid "Sleep"
+msgstr "Tidur"
+
+msgid "Standby base"
+msgstr "Pemakaian dasar"
+
+msgid "Apps and services"
+msgstr "Aplikasi dan layanan"
+
+msgid "Waiting"
+msgstr "Menunggu"
+
+msgid "Ready to run"
+msgstr "Siap"
+
+msgid "Running"
+msgstr "Berjalan"
+
+msgid "Paused"
+msgstr "Dijeda"
+
+msgid "In front"
+msgstr "Di depan"
+
+msgid "Open behind it"
+msgstr "Terbuka di belakang"
+
+msgid "In the background"
+msgstr "Di latar belakang"
+
+msgid "battery %d%%"
+msgstr "baterai %d%%"
+
+msgid "Stop"
+msgstr "Berhenti"
+
+msgid "Stop %s?"
+msgstr "Hentikan %s?"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "Aplikasi ditutup sekarang. Yang dikerjakannya di latar belakang berhenti sampai Anda membukanya lagi."

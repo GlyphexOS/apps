@@ -1,0 +1,180 @@
+# ipcheck: zh
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "未连接到互联网"
+
+msgid "no answer"
+msgstr "没有回应"
+
+msgid "Connect to Wi-Fi first"
+msgstr "首先连接到Wi-Fi"
+
+msgid "Asking the test tracker…"
+msgstr "正在询问测试 tracker…"
+
+msgid "the tracker gave no address"
+msgstr "tracker 没有给出地址"
+
+msgid "Downloads is not installed"
+msgstr "未安装 Downloads"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "真正的测试使用 Downloads 应用（来自应用商店）。快速测试不需要它。"
+
+msgid "OK"
+msgstr "好了"
+
+msgid "Test with Downloads?"
+msgstr "用 Downloads 测试？"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads 会从 ipleak.net 收到一个不下载任何东西的磁力链接：它的 tracker 只记下你的种子向别人显示的地址。一分钟后回到这里，结果会显示在下方。之后请在 Downloads 中删除“ipleak.net torrent detection”这一项。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Start the test"
+msgstr "开始测试"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "On your network"
+msgstr "在你的网络中"
+
+msgid "Wi-Fi"
+msgstr "无线网络"
+
+msgid "signal %d%%, channel %d"
+msgstr "信号 %d%%，信道 %d"
+
+msgid "This reader's address"
+msgstr "这台阅读器的地址"
+
+msgid "Router"
+msgstr "路由器"
+
+msgid "Name server (DNS)"
+msgstr "域名服务器（DNS）"
+
+msgid "MAC address"
+msgstr "MAC地址"
+
+msgid "Connected for"
+msgstr "已连接"
+
+msgid "Not connected"
+msgstr "未连接"
+
+msgid "Off"
+msgstr "关"
+
+msgid "On the internet"
+msgstr "在互联网上"
+
+msgid "Public address"
+msgstr "公网地址"
+
+msgid "Asking…"
+msgstr "正在询问…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "%s 看到的，%d 毫秒回应"
+
+msgid "Place"
+msgstr "位置"
+
+msgid "Provider"
+msgstr "服务商"
+
+msgid "Host name"
+msgstr "主机名"
+
+msgid "Not checked yet"
+msgstr "尚未检查"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Server"
+msgstr "服务器"
+
+msgid "Address in the tunnel"
+msgstr "隧道中的地址"
+
+msgid "What goes through it"
+msgstr "经过它的内容"
+
+msgid "Everything"
+msgstr "所有内容"
+
+msgid "IP Check goes through it"
+msgstr "IP Check 经过它"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "在 设置 > Wi-Fi 与 FTP > VPN 中添加 IP Check，就能在这里看到 VPN 的地址"
+
+msgid "Downloads goes through it"
+msgstr "Downloads 经过它"
+
+msgid "Nothing"
+msgstr "无"
+
+msgid "What torrent peers see"
+msgstr "种子用户看到的"
+
+msgid "Tracker sees (this app)"
+msgstr "tracker 看到的（本应用）"
+
+msgid "the same as your public address"
+msgstr "与你的公网地址相同"
+
+msgid "Tracker sees (Downloads)"
+msgstr "tracker 看到的（Downloads）"
+
+msgid "your real address: torrents are not hidden"
+msgstr "你的真实地址：种子没有被隐藏"
+
+msgid "port %s"
+msgstr "端口 %s"
+
+msgid "Waiting for Downloads…"
+msgstr "正在等待 Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "每 10 秒检查一次"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "显示阅读器有哪些地址，以及互联网看到的是哪个。仅在你打开应用或点按按钮时，向 ipinfo.io（或 ifconfig.co）询问你的公网地址，向 ipleak.net 进行种子测试。与这些服务无关。"
+
+msgid "Copied: %s"
+msgstr "已复制：%s"
+
+msgid "Quick torrent test"
+msgstr "快速种子测试"
+
+msgid "Test with Downloads"
+msgstr "用 Downloads 测试"

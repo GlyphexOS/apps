@@ -74,8 +74,71 @@ msgstr "色 %s%% 暖かい"
 msgid "System Monitor"
 msgstr "システムモニター"
 
-msgid "Busiest tasks"
-msgstr "負荷の高いタスク"
+msgid "Tasks"
+msgstr "タスク"
+
+msgid "Apps"
+msgstr "アプリ"
 
 msgid "Hardware"
 msgstr "ハードウェア"
+
+msgid "Nothing measured since the last charge yet"
+msgstr "前回の充電以降、まだ何も測っていません"
+
+msgid "Since the last charge: %s on battery, %s asleep"
+msgstr "前回の充電以降：バッテリーで %s、スリープ %s"
+
+msgid "Screen"
+msgstr "画面"
+
+msgid "Processor"
+msgstr "プロセッサ"
+
+msgid "Touch screen"
+msgstr "タッチ画面"
+
+msgid "Status light"
+msgstr "状態ランプ"
+
+msgid "Sleep"
+msgstr "スリープ"
+
+msgid "Standby base"
+msgstr "基本の消費"
+
+msgid "Apps and services"
+msgstr "アプリとサービス"
+
+msgid "Waiting"
+msgstr "待機中"
+
+msgid "Ready to run"
+msgstr "実行待ち"
+
+msgid "Running"
+msgstr "作動中"
+
+msgid "Paused"
+msgstr "一時停止"
+
+msgid "In front"
+msgstr "前面"
+
+msgid "Open behind it"
+msgstr "後ろで開いています"
+
+msgid "In the background"
+msgstr "バックグラウンド"
+
+msgid "battery %d%%"
+msgstr "バッテリー %d%%"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stop %s?"
+msgstr "%s を停止しますか？"
+
+msgid "It closes now. Anything it was doing in the background stops until you open it again."
+msgstr "今すぐ閉じます。バックグラウンドでしていたことは、もう一度開くまで止まります。"

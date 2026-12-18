@@ -50,6 +50,12 @@ msgstr "صفحة كاملة (أساليب، صور)"
 msgid "Light mode (text only, faster)"
 msgstr "الوضع الخفيف (النص فقط، أسرع)"
 
+msgid "Read page by page"
+msgstr "القراءة صفحة صفحة"
+
+msgid "Scroll instead of turning pages"
+msgstr "التمرير بدل قلب الصفحات"
+
 msgid "Text size…"
 msgstr "حجم النص…"
 
@@ -343,6 +349,12 @@ msgstr "دائما خط شيريف"
 msgid "Search engine"
 msgstr "محرك بحث"
 
+msgid "Scrolling"
+msgstr "التمرير"
+
+msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
+msgstr "اسحب الصفحات إلى الأعلى والأسفل بدل قلبها. وكذلك بالزر في الشريط السفلي."
+
 msgid "Private browsing"
 msgstr "التصفح الخاص"
 
@@ -451,6 +463,9 @@ msgstr "يتطلب هذا الرابط تشغيل جافا سكريبت (مطف�
 msgid "Email and phone links cannot be opened here"
 msgstr "لا يمكن فتح الروابط الخاصة بالبريد الإلكتروني والهاتف هنا"
 
+msgid "Google needs its scripts for searches: showing its results through Startpage"
+msgstr "يحتاج Google إلى نصوصه البرمجية للبحث: تُعرض نتائجه عبر Startpage"
+
 msgid "Install the Downloads app to open magnet links"
 msgstr "قم بتثبيت تطبيق التنزيلات لفتح الروابط المغناطيسية"
 
@@ -523,6 +538,12 @@ msgstr "نص"
 msgid "Done"
 msgstr "تم"
 
+msgid "Scrolling: drag the page up and down"
+msgstr "التمرير: اسحب الصفحة إلى الأعلى والأسفل"
+
+msgid "Page by page: tap the sides or swipe"
+msgstr "صفحة صفحة: انقر على الجانبين أو اسحب"
+
 msgid "End of the page"
 msgstr "نهاية الصفحة"
 
@@ -547,14 +568,23 @@ msgstr[5] "تم حجب %s إعلان"
 msgid "%sPrivate"
 msgstr "%sخاص"
 
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
+msgstr "طلب DuckDuckGo التحقق من أنك لست روبوتًا: تُحمَّل نتائجه البسيطة بدلًا من ذلك"
+
+msgid "This site's scripts failed here: showing the page without them"
+msgstr "فشلت النصوص البرمجية لهذا الموقع هنا: تُعرض الصفحة دونها"
+
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"
 
 msgid "Brave Search"
 msgstr "البحث الشجاع"
 
-msgid "Google (basic)"
-msgstr "جوجل (أساسي)"
+msgid "Google results (through Startpage)"
+msgstr "نتائج Google (عبر Startpage)"
 
 msgid "Phone (Chrome on Android)"
 msgstr "هاتف (كروم على أندرويد)"

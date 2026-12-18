@@ -1,0 +1,180 @@
+# ipcheck: ko
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "인터넷에 연결되지 않음"
+
+msgid "no answer"
+msgstr "응답 없음"
+
+msgid "Connect to Wi-Fi first"
+msgstr "먼저 Wi-Fi에 연결하세요"
+
+msgid "Asking the test tracker…"
+msgstr "테스트 트래커에 묻는 중…"
+
+msgid "the tracker gave no address"
+msgstr "트래커가 주소를 알려 주지 않았습니다"
+
+msgid "Downloads is not installed"
+msgstr "Downloads가 설치되어 있지 않습니다"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "실제 테스트에는 Downloads 앱(App Store)이 필요합니다. 빠른 테스트는 없어도 됩니다."
+
+msgid "OK"
+msgstr "좋아요"
+
+msgid "Test with Downloads?"
+msgstr "Downloads로 테스트할까요?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads가 ipleak.net에서 아무것도 내려받지 않는 마그넷 링크를 받습니다. 그 트래커는 내 토렌트가 다른 사람에게 보여 주는 주소만 기록합니다. 1분 뒤 여기로 돌아오면 아래에 결과가 나옵니다. 그 뒤 Downloads에서 “ipleak.net torrent detection” 항목을 지우세요."
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Start the test"
+msgstr "테스트 시작"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "On your network"
+msgstr "내 네트워크"
+
+msgid "Wi-Fi"
+msgstr "와이파이"
+
+msgid "signal %d%%, channel %d"
+msgstr "신호 %d%%, 채널 %d"
+
+msgid "This reader's address"
+msgstr "이 리더의 주소"
+
+msgid "Router"
+msgstr "라우터"
+
+msgid "Name server (DNS)"
+msgstr "네임 서버(DNS)"
+
+msgid "MAC address"
+msgstr "MAC 주소"
+
+msgid "Connected for"
+msgstr "연결 시간"
+
+msgid "Not connected"
+msgstr "연결되지 않았습니다"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "On the internet"
+msgstr "인터넷에서"
+
+msgid "Public address"
+msgstr "공인 주소"
+
+msgid "Asking…"
+msgstr "묻는 중…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "%s 기준, 응답 %d ms"
+
+msgid "Place"
+msgstr "위치"
+
+msgid "Provider"
+msgstr "제공자"
+
+msgid "Host name"
+msgstr "호스트 이름"
+
+msgid "Not checked yet"
+msgstr "아직 확인하지 않음"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "연결 중…"
+
+msgid "Connected"
+msgstr "연결됨"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Server"
+msgstr "서버"
+
+msgid "Address in the tunnel"
+msgstr "터널 안의 주소"
+
+msgid "What goes through it"
+msgstr "거쳐 가는 것"
+
+msgid "Everything"
+msgstr "전부"
+
+msgid "IP Check goes through it"
+msgstr "IP Check가 거쳐 감"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "VPN 주소를 여기서 보려면 설정 > Wi-Fi 및 FTP > VPN에서 IP Check를 추가하세요"
+
+msgid "Downloads goes through it"
+msgstr "Downloads가 거쳐 감"
+
+msgid "Nothing"
+msgstr "없음"
+
+msgid "What torrent peers see"
+msgstr "토렌트 상대에게 보이는 것"
+
+msgid "Tracker sees (this app)"
+msgstr "트래커에 보이는 것(이 앱)"
+
+msgid "the same as your public address"
+msgstr "공인 주소와 같음"
+
+msgid "Tracker sees (Downloads)"
+msgstr "트래커에 보이는 것(Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "실제 주소입니다: 토렌트가 숨겨져 있지 않습니다"
+
+msgid "port %s"
+msgstr "포트 %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Downloads를 기다리는 중…"
+
+msgid "Checked every 10 seconds"
+msgstr "10초마다 확인"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "리더가 가진 주소와 인터넷에서 보이는 주소를 보여 줍니다. 앱을 열거나 버튼을 누를 때만 ipinfo.io(또는 ifconfig.co)에 공인 주소를, ipleak.net에 토렌트 테스트를 묻습니다. 이 서비스들과는 관계가 없습니다."
+
+msgid "Copied: %s"
+msgstr "복사함: %s"
+
+msgid "Quick torrent test"
+msgstr "빠른 토렌트 테스트"
+
+msgid "Test with Downloads"
+msgstr "Downloads로 테스트"

@@ -24,7 +24,7 @@ msgid "Completed"
 msgstr "已完成"
 
 msgid "Paused"
-msgstr "暂停"
+msgstr "已暂停"
 
 msgid "Dropped"
 msgstr "已弃"
@@ -386,8 +386,11 @@ msgstr "已复制%s。通过 KDE Connect，它也会出现在你的手机或电�
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
 msgstr "登录AniList可以在手机或电脑上进行;只有它给你的令牌才会进入读卡器。"
 
-msgid "1.  Once: open anilist.co/settings/developer and create a new client. Any name; as redirect address write https://anilist.co/api/v2/oauth/pin. It shows an ID, a short number: type it below."
-msgstr "1. 一次:打开anilist.co/settings/developer并创建一个新的客户端。 任何名称;作为重定向地址写入https : / /anilist.co/api/v2/oauth/pin。 它显示一个ID,一个短的数字:在下面键入它。"
+msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
+msgstr "1.  只需一次：打开 anilist.co/settings/developer，用任意名称创建一个新客户端。重定向地址请粘贴这个（点按即可复制）："
+
+msgid "AniList then shows an ID, a short number: type it below."
+msgstr "AniList 随后会显示一个 ID，是个短数字：在下面输入。"
 
 msgid "2.  On the phone or computer open:"
 msgstr "2.  在手机或电脑上打开："
@@ -404,6 +407,9 @@ msgstr "帐户"
 msgid "Looking at the public lists of %s"
 msgstr "查看 %s 的公共列表"
 
+msgid "The redirect address"
+msgstr "重定向地址"
+
 msgid "The sign-in address"
 msgstr "登录地址"
 
@@ -412,6 +418,9 @@ msgstr "输入客户端ID"
 
 msgid "Client ID"
 msgstr "客户ID"
+
+msgid "Copy the redirect address"
+msgstr "复制重定向地址"
 
 msgid "Copy the sign-in address"
 msgstr "复制登录地址"

@@ -1,0 +1,180 @@
+# ipcheck: cs
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=3; plural=0;\n"
+
+msgid "Not connected to the internet"
+msgstr "Bez připojení k internetu"
+
+msgid "no answer"
+msgstr "bez odpovědi"
+
+msgid "Connect to Wi-Fi first"
+msgstr "Nejprve se připojte k síti Wi-Fi"
+
+msgid "Asking the test tracker…"
+msgstr "Ptám se testovacího trackeru…"
+
+msgid "the tracker gave no address"
+msgstr "tracker nesdělil žádnou adresu"
+
+msgid "Downloads is not installed"
+msgstr "Downloads není nainstalována"
+
+msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
+msgstr "Skutečný test používá aplikaci Downloads (z App Store). Rychlý test funguje i bez ní."
+
+msgid "OK"
+msgstr "Dobře"
+
+msgid "Test with Downloads?"
+msgstr "Testovat s Downloads?"
+
+msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
+msgstr "Downloads dostane od ipleak.net magnet odkaz, který nic nestahuje: jeho tracker si jen zapíše adresu, kterou vaše torrenty ukazují ostatním. Vraťte se sem za minutu; výsledek se objeví níže. Potom v Downloads smažte položku „ipleak.net torrent detection“."
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Start the test"
+msgstr "Spustit test"
+
+msgid "Yes"
+msgstr "Ano"
+
+msgid "No"
+msgstr "Ne"
+
+msgid "On your network"
+msgstr "Ve vaší síti"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "signal %d%%, channel %d"
+msgstr "signál %d%%, kanál %d"
+
+msgid "This reader's address"
+msgstr "Adresa této čtečky"
+
+msgid "Router"
+msgstr "Router"
+
+msgid "Name server (DNS)"
+msgstr "Jmenný server (DNS)"
+
+msgid "MAC address"
+msgstr "MAC adresa"
+
+msgid "Connected for"
+msgstr "Připojeno"
+
+msgid "Not connected"
+msgstr "Není připojen"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "On the internet"
+msgstr "Na internetu"
+
+msgid "Public address"
+msgstr "Veřejná adresa"
+
+msgid "Asking…"
+msgstr "Ptám se…"
+
+msgid "as seen by %s, answer in %d ms"
+msgstr "z pohledu %s, odpověď za %d ms"
+
+msgid "Place"
+msgstr "Místo"
+
+msgid "Provider"
+msgstr "Poskytovatel"
+
+msgid "Host name"
+msgstr "Název hostitele"
+
+msgid "Not checked yet"
+msgstr "Zatím nezkontrolováno"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Connecting…"
+msgstr "Připojování…"
+
+msgid "Connected"
+msgstr "Připojeno"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Address in the tunnel"
+msgstr "Adresa v tunelu"
+
+msgid "What goes through it"
+msgstr "Co jím prochází"
+
+msgid "Everything"
+msgstr "Všechno"
+
+msgid "IP Check goes through it"
+msgstr "IP Check jím prochází"
+
+msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
+msgstr "Přidejte IP Check v Nastavení > Wi-Fi a FTP > VPN, abyste tu viděli adresu VPN"
+
+msgid "Downloads goes through it"
+msgstr "Downloads jím prochází"
+
+msgid "Nothing"
+msgstr "Nic"
+
+msgid "What torrent peers see"
+msgstr "Co vidí ostatní v torrentech"
+
+msgid "Tracker sees (this app)"
+msgstr "Tracker vidí (tato aplikace)"
+
+msgid "the same as your public address"
+msgstr "stejná jako vaše veřejná adresa"
+
+msgid "Tracker sees (Downloads)"
+msgstr "Tracker vidí (Downloads)"
+
+msgid "your real address: torrents are not hidden"
+msgstr "vaše skutečná adresa: torrenty nejsou skryté"
+
+msgid "port %s"
+msgstr "port %s"
+
+msgid "Waiting for Downloads…"
+msgstr "Čekám na Downloads…"
+
+msgid "Checked every 10 seconds"
+msgstr "Kontrolováno každých 10 sekund"
+
+msgid "IP Check"
+msgstr "IP Check"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
+msgstr "Ukazuje, jaké adresy má čtečka a kterou vidí internet. Ptá se ipinfo.io (nebo ifconfig.co) na vaši veřejnou adresu a ipleak.net na test torrentů, jen když aplikaci otevřete nebo klepnete na tlačítko. Bez vztahu k těmto službám."
+
+msgid "Copied: %s"
+msgstr "Zkopírováno: %s"
+
+msgid "Quick torrent test"
+msgstr "Rychlý test torrentů"
+
+msgid "Test with Downloads"
+msgstr "Testovat s Downloads"
