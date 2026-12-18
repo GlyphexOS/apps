@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "下载"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "从App Store安装Manga Downloads,将各章加载到阅读器上。"
+msgstr "请从 App Store 安装 Manga Downloads，以便把章节载入阅读器。"
 
 msgid "spoiler"
 msgstr "剧透"
@@ -373,21 +373,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList 回答: %s\n"
+"AniList 的回复：%s\n"
 "\n"
-"复制整个令牌;它大约长一千个字符。"
+"请复制完整的令牌；它大约有一千个字符。"
 
 msgid "Signed in as %s"
 msgstr "已以 %s 登录"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "已复制%s。通过 KDE Connect，它也会出现在你的手机或电脑上。"
+msgstr "%s 已复制。通过 KDE Connect，它也会出现在你的手机或电脑上。"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "登录AniList可以在手机或电脑上进行;只有它给你的令牌才会进入读卡器。"
+msgstr "AniList 的登录在手机或电脑上完成；只有它给你的令牌会传到阅读器上。"
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  只需一次：打开 anilist.co/settings/developer，用任意名称创建一个新客户端。重定向地址请粘贴这个（点按即可复制）："
+msgstr "1.  只需一次：打开 anilist.co/settings/developer，用任意名称创建一个新的客户端。重定向地址请粘贴下面这个（点按即可复制）："
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList 随后会显示一个 ID，是个短数字：在下面输入。"
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  在手机或电脑上打开："
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3. 批准并复制长令牌。 将它带到这里:在KDE Connect链接时复制(然后粘贴)或作为文本文件保存并通过FTP或USB放入文档。"
+msgstr "3.  批准后，复制那个很长的令牌。把它带到这里：在 KDE Connect 已连接时复制（然后点“粘贴”），或存成文本文件，再用 FTP 或 USB 放进 Documents。"
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "令牌只保存在该读卡器上,有效期为一年。"
+msgstr "令牌只保存在这台阅读器上，有效期一年。"
 
 msgid "Account"
 msgstr "帐户"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "先填写客户端 ID"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "登录地址包含你的客户端 ID。请在 AniList 的开发者页面创建客户端，然后在这里输入它的 ID。"
+msgstr "登录地址中包含你的客户端 ID。请在 AniList 的开发者页面创建客户端，然后在这里输入它的 ID。"
 
 msgid "Cancel"
 msgstr "取消"
@@ -471,7 +471,7 @@ msgid "Sign out?"
 msgstr "已退出？"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "令牌和列表从读取器中删除;AniList保留所有内容。"
+msgstr "令牌和列表会从阅读器中删除；AniList 上的内容全部保留。"
 
 msgid "As in my AniList settings"
 msgstr "如同我的AniList设置"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "您的购物车内没有商品。"
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "登录或显示用户名的公共列表:设置 > 帐户。 无需帐户即可发现和搜索作品。"
+msgstr "登录，或显示某个用户名的公开列表：设置 > 账户。“发现”和搜索无需账户即可使用。"
 
 msgid "Statistics"
 msgstr "统计"

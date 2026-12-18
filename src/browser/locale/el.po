@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Αναζητήστε με %s ή γράψτε διεύθυνση"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Ιδιωτική περιήγηση: δεν διατηρείται ιστορικό και τα ξεχνιούνται όταν κλείνετε το πρόγραμμα περιήγησης."
+msgstr "Ιδιωτική περιήγηση: δεν κρατιέται ιστορικό και τα cookies ξεχνιούνται όταν κλείσετε το πρόγραμμα περιήγησης."
 
 msgid "Recently visited"
 msgstr "Πρόσφατη επίσκεψη"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Δεν υπάρχει σύνδεση στο Διαδίκτυο"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Το δίκτυο είναι %s. Συνδεθείτε σε ένα δίκτυο στις Ρυθμίσεις > και στη συνέχεια πατήστε Δοκιμάστε ξανά."
+msgstr "Το Wi-Fi είναι %s. Συνδεθείτε σε ένα δίκτυο στις Ρυθμίσεις > Wi-Fi και FTP και μετά πατήστε Νέα προσπάθεια."
 
 msgid "on but not connected"
 msgstr "είναι ενεργοποιημένη αλλά δεν είναι συνδεδεμένη"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Κάποιος θα μπορούσε να προσποιείται ότι είναι αυτός ο ιστότοπος. Αν την εμπιστεύεστε (για παράδειγμα μια συσκευή στο δικό σας δίκτυο), μπορείτε να συνεχίσετε όπως και να έχει."
+"Κάποιος μπορεί να προσποιείται αυτόν τον ιστότοπο. Αν τον εμπιστεύεστε (για παράδειγμα μια συσκευή στο δικό σας δίκτυο), μπορείτε παρ’ όλα αυτά να συνεχίσετε."
 
 msgid "Site not found"
 msgstr "Η σελίδα δε βρέθηκε"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Ο ιστότοπος ελέγχει για ένα πλήρες πρόγραμμα περιήγησης"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Αυτός ο ιστότοπος ελέγχει το πρόγραμμα περιήγησης πριν ανοίξει. Ο έλεγχος εκτελείται εδώ και συνήθως διαρκεί μερικά δευτερόλεπτα."
+msgstr "Αυτός ο ιστότοπος ελέγχει το πρόγραμμα περιήγησης πριν ανοίξει. Ο έλεγχος εκτελείται εδώ και συνήθως διαρκεί λίγα δευτερόλεπτα· αν επανέρχεται συνεχώς, ο ιστότοπος δεν δέχεται αυτό το πρόγραμμα περιήγησης."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Αυτός ο ιστότοπος ελέγχει το πρόγραμμα περιήγησης με το οποίο είναι απενεργοποιημένο στις ρυθμίσεις του προγράμματος περιήγησης."
+msgstr "Αυτός ο ιστότοπος ελέγχει το πρόγραμμα περιήγησης με JavaScript, που είναι απενεργοποιημένη στις ρυθμίσεις του προγράμματος περιήγησης."
 
 msgid "This page is still building itself"
 msgstr "Αυτή η σελίδα είναι ακόμα υπό κατασκευή"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Αυτή η σελίδα μπορεί να απαιτεί"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Τα σενάριά του εκτελούνται. Αν δεν εμφανιστεί τίποτα, δοκιμάστε την προβολή αναγνώστη ή ένα αρχειοθετημένο αντίγραφο."
+msgstr "Τα σενάρια του εκτελούνται. Αν δεν εμφανιστεί τίποτα, δοκιμάστε την προβολή ανάγνωσης ή ένα αρχειοθετημένο αντίγραφο."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Λίγο περιεχόμενο έφτασε χωρίς σενάρια. Ενεργοποιήστε το στις ρυθμίσεις του προγράμματος περιήγησης ή δοκιμάστε την Προβολή Αναγνώστη."
+msgstr "Χωρίς σενάρια ήρθε λίγο περιεχόμενο. Ενεργοποιήστε τη JavaScript στις ρυθμίσεις του προγράμματος περιήγησης ή δοκιμάστε την προβολή ανάγνωσης."
 
 msgid "Archived copy"
 msgstr "Αρχειοθετημένη αντιγραφή"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Το “Λήψεις” το ανακτά στο παρασκήνιο και μπορεί να συνεχίσει (οι σύνδεσμοι που απαιτούν να συνδεθείτε λειτουργούν μόνο με την Αποθήκευση)."
+"Οι «Λήψεις» το φέρνουν στο παρασκήνιο και μπορούν να το συνεχίσουν (οι σύνδεσμοι που απαιτούν σύνδεση λειτουργούν μόνο με Αποθήκευση)."
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Σελιδοδείκτες (κρατήστε πατημένο για να αφαιρέσετε)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Δεν υπάρχουν σελιδοδείκτες ακόμα. Ανοίξτε το μενού σε μια σελίδα και επιλέξτε «Σελιδοδείκτης αυτής της σελίδας»."
+msgstr "Δεν υπάρχουν ακόμη σελιδοδείκτες. Ανοίξτε το μενού σε μια σελίδα και επιλέξτε «Προσθέστε αυτή τη σελίδα στους σελιδοδείκτες σας»."
 
 msgid "Clear"
 msgstr "Εκκαθάριση"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Κύλιση"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Σύρετε τις σελίδες πάνω και κάτω αντί να τις γυρίζετε. Επίσης με το κουμπί στη γραμμή κάτω."
+msgstr "Σύρετε τις σελίδες πάνω-κάτω αντί να τις γυρίζετε. Το ίδιο κάνει και το κουμπί στην κάτω γραμμή."
 
 msgid "Private browsing"
 msgstr "Ιδιωτική περιήγηση"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Χρειάζεται να παραμείνει συνδεδεμένος"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Απαιτείται από πολλούς ιστότοπους και ελέγχους του προγράμματος περιήγησης"
+msgstr "Χρειάζεται σε πολλούς ιστότοπους και ελέγχους του προγράμματος περιήγησης· απενεργοποιημένο: πιο γρήγορες, πιο ήσυχες σελίδες"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Πρώτα ασφαλείς συνδέσεις (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"Η μηχανή ιστού του ίδιου του GlyphexOS: HTML, CSS (με flexbox, media queries και μεταβλητές), εικόνες (JPEG, PNG, GIF), ασφαλείς συνδέσεις (TLS 1.2), cookies, φόρμες, αποκλεισμός διαφημίσεων και προβολή ανάγνωσης.\n"
+"Η δική του μηχανή ιστού του GlyphexOS: HTML, CSS (με flexbox, ερωτήματα πολυμέσων και μεταβλητές), εικόνες (JPEG, PNG, GIF), ασφαλείς συνδέσεις (TLS 1.2), cookies, φόρμες, αποκλεισμός διαφημίσεων και προβολή ανάγνωσης.\n"
 "\n"
-"Εκτελεί JavaScript (QuickJS: σύγχρονη JavaScript, DOM, fetch, WebSockets, canvas, αποθήκευση), οπότε οι περισσότεροι ιστότοποι και έλεγχοι περιηγητή λειτουργούν. Δεν υπάρχει WebGL, βίντεο ή ήχος, και οι σελίδες ξανασχεδιάζονται το πολύ δύο φορές το δευτερόλεπτο στο E Ink. Απενεργοποιήστε τη JavaScript σε αυτές τις ρυθμίσεις για πιο γρήγορη και ήσυχη ανάγνωση."
+"Εκτελεί JavaScript (QuickJS: σύγχρονη JavaScript, DOM, fetch, WebSockets, canvas, αποθήκευση), οπότε λειτουργούν οι περισσότεροι ιστότοποι και έλεγχοι του προγράμματος περιήγησης. Δεν υπάρχουν WebGL, βίντεο ή ήχος, και οι σελίδες ξαναζωγραφίζονται το πολύ δύο φορές το δευτερόλεπτο σε E Ink. Απενεργοποιήστε τη JavaScript σε αυτές τις ρυθμίσεις για πιο γρήγορη, πιο ήσυχη ανάγνωση."
 
 msgid "Browser settings"
 msgstr "Ρυθμίσεις προγράμματος περιήγησης"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Αυτός ο σύνδεσμος απαιτεί απενεργοποιημένο στις ρυθμίσεις του προγράμματος περιήγησης"
+msgstr "Αυτός ο σύνδεσμος χρειάζεται JavaScript (απενεργοποιημένη στις ρυθμίσεις του προγράμματος περιήγησης)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Οι σύνδεσμοι ηλεκτρονικού ταχυδρομείου και τηλεφώνου δεν μπορούν να ανοίξουν εδώ"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Η Google χρειάζεται τα σενάριά της για αναζήτηση: τα αποτελέσματα εμφανίζονται μέσω Startpage"
+msgstr "Η Google χρειάζεται τα σενάριά της για τις αναζητήσεις: εμφανίζονται τα αποτελέσματά της μέσω Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Εγκαταστήστε την εφαρμογή Λήψεις για να ανοίγετε συνδέσμους μαγνήτη"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Μετάβαση"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Γράψτε λέξεις για αναζήτηση με %s ή μια διεύθυνση όπως gutenberg.org."
+msgstr "Πληκτρολογήστε λέξεις για αναζήτηση με το %s ή μια διεύθυνση όπως gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Αναζήτηση ή εισάγετε τη διεύθυνση"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Αυτό το κουμπί δεν κάνει τίποτα εδώ"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Αυτό το κουμπί χρειάζεται JavaScript (ανενεργή στις ρυθμίσεις του περιηγητή)"
+msgstr "Αυτό το κουμπί χρειάζεται JavaScript (απενεργοποιημένη στις ρυθμίσεις του προγράμματος περιήγησης)"
 
 msgid "Password"
 msgstr "Κωδικός"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "Το DuckDuckGo ζήτησε έλεγχο ρομπότ: φορτώνονται αντί γι' αυτό τα απλά αποτελέσματα"
+msgstr "Το DuckDuckGo ζήτησε έλεγχο ρομπότ: φορτώνονται αντί γι’ αυτό τα απλά αποτελέσματά του"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Τα σενάρια αυτού του ιστότοπου απέτυχαν εδώ: η σελίδα εμφανίζεται χωρίς αυτά"
+msgstr "Τα σενάρια αυτού του ιστότοπου απέτυχαν εδώ: εμφανίζεται η σελίδα χωρίς αυτά"
 
 msgid "DuckDuckGo Lite"
 msgstr "Αναζήτηση με βάση το ιστορικό περιήγησης"

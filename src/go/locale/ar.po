@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "بـ %s نقاط."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "تسجيل نقاط المنطقة: الأحجار الحية والأماكن المحيطة بها. تبين المربعات الصغيرة على اللوح من يحصل على ماذا؛ وتعتبر الأحجار التي بها مربع اللون الآخر ميتة."
+msgstr "احتساب بالمساحة: الأحجار الحيّة والنقاط التي تحيط بها. تُظهر المربعات الصغيرة على اللوح من يحصل على ماذا؛ وتُزال الأحجار التي عليها مربّع اللون الآخر لأنها ميتة."
 
 msgid "The computer passes"
 msgstr "مرّر الحاسوب دوره"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "تمرير الدور؟"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "وعندما يمر كلاهما تلو الآخر، تنتهي اللعبة ويتم العد."
+msgstr "عندما يمرّر اللاعبان تباعًا تنتهي اللعبة وتُحتسب النتيجة."
 
 msgid "Undo"
 msgstr "تراجع"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "القواعد"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "يتناوب اللاعبون على وضع حجر على نقطة. وتُزال الأحجار المتصلة التي لا توجد نقطة فارغة بجانبها. لا يجوز تكرار وضع ما في وقت واحد (كو). تمر عندما لا يبقى شيء لكسب؛ وبعد مرتين، يفوز من يحتفظ بأكثر من اللوح، ويحصل الأبيض على كومي في القمة."
+msgstr "يضع اللاعبان بالتناوب حجرًا على نقطة. تُزال الأحجار المتصلة التي لا نقطة فارغة بجانبها. لا يجوز تكرار وضع فورًا (كو). مرّر عندما لا يبقى شيء تكسبه؛ وبعد تمريرتين يفوز من يملك مساحة أكبر من اللوح، ويحصل الأبيض على الكومي إضافة إلى ذلك."
 
 msgid "OK"
 msgstr "حسنا"

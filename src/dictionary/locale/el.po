@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Εδώ εμφανίζονται οι λέξεις που αναζητάτε."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Πατήστε το αστέρι σε έναν ορισμό για να κρατήσετε τη λέξη εδώ. Τα αγαπημένα είναι επίσης οι κάρτες σας."
+msgstr "Πατήστε το αστέρι σε έναν ορισμό για να κρατήσετε τη λέξη εδώ. Τα αγαπημένα είναι και οι κάρτες μελέτης σας."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Οι λέξεις που αναζητάτε ενώ διαβάζετε στο Άλσος εμφανίζονται εδώ, μαζί με το βιβλίο από το οποίο προήλθαν."
+msgstr "Οι λέξεις που αναζητάτε διαβάζοντας στο Lectern εμφανίζονται εδώ, με το βιβλίο από το οποίο προέρχονται."
 
 msgid "Clear"
 msgstr "Εκκαθάριση"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Κάρτες"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Οι κάρτες σας είναι οι αγαπημένες σας λέξεις και όσες αναζητήσατε διαβάζοντας. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
+msgstr "Οι κάρτες μελέτης σας είναι οι αγαπημένες λέξεις και οι λέξεις που αναζητήσατε διαβάζοντας. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Οι κάρτες σας είναι οι αγαπημένες σας λέξεις. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
+msgstr "Οι κάρτες μελέτης σας είναι οι αγαπημένες λέξεις. Βάλτε αστέρι σε μια λέξη στον ορισμό της για να την προσθέσετε."
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Λεξικά"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Δεν έχει εγκατασταθεί λεξικό. Αντιγράψτε ένα λεξικό StarDict (αρχεία .ifo, .idx και .dict ή .dict.dz) στον φάκελο Dictionaries (/home/reader/Dictionaries) με USB ή FTP."
+msgstr "Δεν έχει εγκατασταθεί λεξικό. Αντιγράψτε ένα λεξικό StarDict (αρχεία .ifo, .idx και .dict ή .dict.dz) στον φάκελο Dictionaries (/home/reader/Dictionaries) μέσω USB ή FTP."
 
 msgid "Help"
 msgstr "Βοήθεια"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"Το GlyphexOS διαβάζει λεξικά StarDict: αντιγράψτε τα αρχεία .ifo, .idx και .dict (ή .dict.dz), σε φάκελο ή σκόρπια, στον φάκελο Dictionaries της κάρτας (/home/reader/Dictionaries) με USB ή FTP και πατήστε «Νέα σάρωση».\n"
+"Το GlyphexOS διαβάζει λεξικά StarDict: αντιγράψτε τα αρχεία .ifo, .idx και .dict (ή .dict.dz), σε φάκελο ή χύμα, στο Dictionaries της κάρτας (/home/reader/Dictionaries) μέσω USB ή FTP και μετά πατήστε Νέα σάρωση.\n"
 "\n"
-"Πατήστε ένα λεξικό για να το ενεργοποιήσετε ή απενεργοποιήσετε· κρατήστε το για να ανέβει (τα αποτελέσματα εμφανίζονται με αυτή τη σειρά). Το Lectern χρησιμοποιεί τα ίδια λεξικά."
+"Πατήστε ένα λεξικό για να το ενεργοποιήσετε ή να το απενεργοποιήσετε· πατήστε το παρατεταμένα για να το ανεβάσετε (τα αποτελέσματα εμφανίζονται με αυτή τη σειρά). Το Lectern χρησιμοποιεί τα ίδια λεξικά."
 
 msgid "Rescan"
 msgstr "Νέα σάρωση"

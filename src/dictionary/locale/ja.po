@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "ここに検索した単語が表示されます。"
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "定義の星をタップすると、この場所に保存されます。 フラッシュカードもお気に入りに登録できます。"
+msgstr "定義の星をタップすると、その語がここに保存されます。お気に入りは単語カードにもなります。"
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "レクターンで読んでいる間に見つけた単語は、その本の出典と共にここに表示されます。"
+msgstr "Lecternで読んでいるときに調べた語が、元の本とともにここに表示されます。"
 
 msgid "Clear"
 msgstr "消去"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "フラッシュカード"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "単語カードは、お気に入りの単語と読書中に調べた単語です。追加するには、定義の画面で単語に星を付けてください。"
+msgstr "単語カードは、お気に入りの語と、読書中に調べた語です。定義の画面で語に星を付けると追加されます。"
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "単語カードは、お気に入りの単語です。追加するには、定義の画面で単語に星を付けてください。"
+msgstr "単語カードは、お気に入りの語です。定義の画面で語に星を付けると追加されます。"
 
 msgid "OK"
 msgstr "わかった"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "辞書"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "辞書がインストールされていません。 USBまたはFTPを使ってStarDict辞書（.ifo、.idx、.dictまたは.dict.dzファイル）をDictionaryフォルダ（/home/reader/Dictionaries）にコピーします。"
+msgstr "辞書がインストールされていません。StarDict辞書（.ifo、.idx、.dictまたは.dict.dzファイル）を、USBまたはFTPでDictionariesフォルダ（/home/reader/Dictionaries）にコピーしてください。"
 
 msgid "Help"
 msgstr "助けてくれ"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-".ifo、.idx、.dict（または.dict.dz）ファイルをフォルダ内かローラでUSBまたはFTP上でカードのDictionaryにコピーし（/home/reader/Dictionary）、Rescanをタップします。\n"
+"GlyphexOSはStarDict辞書を読み込みます。.ifo、.idx、.dict（または.dict.dz）ファイルを、フォルダごとでもばらばらでも、USBまたはFTPでカード上のDictionaries（/home/reader/Dictionaries）にコピーし、「再スキャン」をタップしてください。\n"
 "\n"
-"辞書をタップしてオン/オフにする;タップし続けて上へ移動する(結果はこの順番で表示される)。 Lecternは同じ辞書を使っている。"
+"辞書をタップするとオン／オフが切り替わり、長押しすると上に移動します（結果はこの順で表示されます）。Lecternも同じ辞書を使います。"
 
 msgid "Rescan"
 msgstr "再スキャン"

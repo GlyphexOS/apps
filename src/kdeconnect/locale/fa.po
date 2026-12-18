@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "جفت شده · متصل"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "جفت شده · در حال حاضر قابل دسترسی نیست (وی-فای یکسان؟ (KDE Connect running؟)"
+msgstr "جفت‌شده · اکنون در دسترس نیست (همان وای‌فای؟ KDE Connect در حال اجراست؟)"
 
 msgid "Found in your network · not paired"
 msgstr "در شبکه شما پیدا شد · جفت نشده است"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "خطای ناشناخته"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "وای-فای خاموش است یا متصل نیست: کامپیوترها فقط می‌توانند خواننده را در وای-فای پیدا کنند."
+msgstr "وای‌فای خاموش یا متصل‌نشده است: رایانه‌ها فقط روی وای‌فای می‌توانند خواننده را پیدا کنند."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "در KDE Connect با نام «%s» دیده می‌شود"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"هنوز هیچ رایانه ای پیدا نشده است.\n"
+"هنوز رایانه‌ای پیدا نشده است.\n"
 "\n"
-"برنامه KDE Connect را در کامپیوتر خود نصب کنید (لینوکس: بسته kdeconnect؛ ویندوز و مک‌اواس: kdeconnect.kde.org؛ گنوم: افزونه GSConnect) و آن را در همان شبکه وای-فای که خواننده قرار داده شده نگه دارید. سپس خواننده در فهرست دستگاه‌های خود به عنوان “%s” ظاهر می‌شود: از آنجا یا از اینجا آن را جفت‌بندی کنید."
+"KDE Connect را روی رایانه نصب کنید (Linux: بستهٔ kdeconnect؛ Windows و macOS: kdeconnect.kde.org؛ GNOME: افزونهٔ GSConnect) و آن را روی همان وای‌فای خواننده نگه دارید. آن‌گاه خواننده در فهرست دستگاه‌هایش با نام «%s» ظاهر می‌شود: از آنجا یا از اینجا جفتش کنید."
 
 msgid "Accept"
 msgstr "پذیرش"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "با %s زوج شویم؟"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "سپس کامپیوتر می‌تواند فایل‌ها و تخته یادداشت خود را به این خواننده بفرستد، و آنچه را که اینجا کپی می‌کنید دریافت می‌کند. فقط اگر در آن کامپیوتر درخواست داده باشید، پذیرفته می‌شود."
+msgstr "آن‌گاه رایانه می‌تواند فایل‌ها و کلیپ‌بوردش را به این خواننده بفرستد و آنچه را اینجا کپی می‌کنید دریافت کند. فقط اگر خودتان آن را روی آن رایانه درخواست کرده‌اید بپذیرید."
 
 msgid "Paired with %s"
 msgstr "با %s جفت شد"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "درخواست را در کامپیوتر بپذیرید"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "درخواست جفت‌شدن به پایان رسیده است: از کامپیوتر مجدداً جفت‌سازی کنید"
+msgstr "درخواست جفت‌سازی منقضی شد: دوباره از رایانه جفت کنید"
 
 msgid "Sending…"
 msgstr "در حال ارسال…"

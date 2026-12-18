@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads chưa được cài"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Bài thử thật dùng ứng dụng Downloads (từ App Store). Bài thử nhanh chạy được mà không cần nó."
+msgstr "Phép thử thật dùng ứng dụng Tải xuống (từ App Store). Phép thử nhanh hoạt động mà không cần nó."
 
 msgid "OK"
 msgstr "Được rồi"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Thử với Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads nhận từ ipleak.net một liên kết magnet không tải gì cả: tracker của nó chỉ ghi lại địa chỉ mà torrent của bạn cho người khác thấy. Quay lại đây sau một phút; kết quả hiện bên dưới. Sau đó hãy xóa mục “ipleak.net torrent detection” trong Downloads."
+msgstr "Tải xuống lấy từ ipleak.net một liên kết magnet không tải gì cả: tracker của nó chỉ ghi lại địa chỉ mà các torrent của bạn hiện cho người khác. Hãy quay lại đây sau một phút; kết quả hiện bên dưới. Sau đó xóa mục “ipleak.net torrent detection” trong Tải xuống."
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check đi qua nó"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "Thêm IP Check trong Cài đặt > Wi-Fi và FTP > VPN để xem địa chỉ VPN ở đây"
+msgstr "Thêm IP Check trong Cài đặt > Wi-Fi và FTP > VPN để xem địa chỉ của VPN ở đây"
 
 msgid "Downloads goes through it"
 msgstr "Downloads đi qua nó"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Đóng"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Cho biết máy đọc có những địa chỉ nào và internet thấy địa chỉ nào. Hỏi ipinfo.io (hoặc ifconfig.co) địa chỉ công khai của bạn và hỏi ipleak.net cho bài thử torrent, chỉ khi bạn mở ứng dụng hoặc chạm vào một nút. Không liên kết với các dịch vụ này."
+msgstr "Cho biết máy đọc có những địa chỉ nào và địa chỉ nào internet nhìn thấy. Hỏi ipinfo.io (hoặc ifconfig.co) địa chỉ công khai của bạn và ipleak.net về phép thử torrent, chỉ khi bạn mở ứng dụng hoặc nhấn một nút. Không liên kết với các dịch vụ này."
 
 msgid "Copied: %s"
 msgstr "Đã sao chép: %s"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Dengan %s poin."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Area scoring: batu hidup dan tempat-tempat yang mereka kunjungi. Kotak-kotak kecil di papan menunjukkan siapa yang mendapatkan apa; batu dengan kotak warna lain dianggap mati."
+msgstr "Penghitungan area: batu hidup dan titik yang mereka kelilingi. Kotak kecil di papan menunjukkan siapa mendapat apa; batu dengan kotak warna lawan diambil sebagai mati."
 
 msgid "The computer passes"
 msgstr "Komputer melewatkan giliran"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Lewati giliran?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Ketika keduanya melewati satu demi satu, permainan berakhir dan dihitung."
+msgstr "Saat kedua pemain pas berturut-turut, permainan berakhir dan dihitung."
 
 msgid "Undo"
 msgstr "Urungkan"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Aturan"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Pemain berturut-turut meletakkan batu di titik tertentu. Batu-batu yang terhubung tanpa titik kosong di sebelahnya akan diambil. Sebuah posisi tidak boleh diulang secara bersamaan (ko). Berikan ketika tidak ada lagi yang bisa diperoleh; setelah dua kali memberikan, siapapun yang memiliki lebih banyak papan menang, Putih mendapatkan komi di atas."
+msgstr "Pemain bergiliran menaruh batu di sebuah titik. Batu yang terhubung tanpa titik kosong di sampingnya diambil. Posisi tidak boleh langsung diulang (ko). Pas jika tidak ada lagi yang bisa didapat; setelah dua pas, siapa yang menguasai lebih banyak papan menang, dan Putih mendapat komi tambahan."
 
 msgid "OK"
 msgstr "OK"

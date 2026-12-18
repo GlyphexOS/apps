@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Berpasangan · terhubung"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Terpasang · tidak dapat dijangkau sekarang (Wi-Fi yang sama? KDE Connect running?"
+msgstr "Dipasangkan · tidak terjangkau sekarang (Wi-Fi yang sama? KDE Connect berjalan?)"
 
 msgid "Found in your network · not paired"
 msgstr "Ditemukan di jaringan Anda · tidak terpasang"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "kesalahan tidak diketahui"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi dimatikan atau tidak terhubung: komputer hanya dapat menemukan pembaca pada Wi-Fi."
+msgstr "Wi-Fi mati atau tidak tersambung: komputer hanya dapat menemukan pembaca di Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Tampak sebagai “%s” di KDE Connect"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"Belum ditemukan komputer.\n"
+"Belum ada komputer ditemukan.\n"
 "\n"
-"Pasang KDE Connect pada komputer Anda (Linux: paket kdeconnect; Windows dan macOS: kdeconnect.kde.org; GNOME: ekstensi GSConnect) dan simpan di Wi-Fi yang sama dengan pembaca. Pembaca kemudian muncul dalam daftar perangkatnya sebagai “%s”: pasangkan dari sana atau dari sini."
+"Instal KDE Connect di komputer Anda (Linux: paket kdeconnect; Windows dan macOS: kdeconnect.kde.org; GNOME: ekstensi GSConnect) dan pertahankan di Wi-Fi yang sama dengan pembaca. Pembaca lalu muncul di daftar perangkatnya sebagai “%s”: pasangkan dari sana atau dari sini."
 
 msgid "Accept"
 msgstr "Terima"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Sepasang dengan %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Komputer kemudian dapat mengirimkan berkas dan papan klipnya ke pembaca ini, dan mendapatkan apa yang Anda salin di sini. Hanya menerima jika Anda memintanya pada komputer itu."
+msgstr "Komputer kemudian dapat mengirim file dan papan kliknya ke pembaca ini, dan menerima yang Anda salin di sini. Terima hanya jika Anda memintanya di komputer itu."
 
 msgid "Paired with %s"
 msgstr "Dipasang dengan %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Terima permintaan pada komputer"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Permintaan pairing telah habis masa berlakunya: pasang lagi dari komputer"
+msgstr "Permintaan pemasangan sudah kedaluwarsa: pasangkan lagi dari komputer"
 
 msgid "Sending…"
 msgstr "Mengirim…"

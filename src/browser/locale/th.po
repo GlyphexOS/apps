@@ -30,7 +30,7 @@ msgid "Remove bookmark"
 msgstr "ลบที่คั่นหน้าออก"
 
 msgid "Bookmark this page"
-msgstr "คั่นหน้านี้ไว้ในคั่นหน้า เก็บไว้ในคั่นหน้า"
+msgstr "คั่นหน้านี้"
 
 msgid "Bookmarked"
 msgstr "ทำคั่นหน้าไว้แล้ว"
@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "ค้นหาด้วย %s หรือพิมพ์ที่อยู่ คลิกที่นี่"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "การค้นหาส่วนตัว: ไม่มีประวัติการค้นหาจะถูกเก็บไว้ และคุกกี้จะถูกลืมเมื่อคุณปิดเบราว์เซอร์"
+msgstr "การเรียกดูแบบส่วนตัว: ไม่เก็บประวัติ และลืมคุกกี้เมื่อคุณปิดเบราว์เซอร์"
 
 msgid "Recently visited"
 msgstr "เข้าเยี่ยมชมเมื่อเร็ว ๆ นี้"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "ไม่มีการเชื่อมต่ออินเทอร์เน็ต"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "เครือข่ายไร้สายคือ %s เชื่อมต่อกับเครือข่ายใน ตั้งค่า > ไวไฟและ FTP จากนั้นกดที่ ลองใหม่"
+msgstr "Wi-Fi %s เชื่อมต่อเครือข่ายใน การตั้งค่า > Wi-Fi และ FTP แล้วแตะ ลองอีกครั้ง"
 
 msgid "on but not connected"
 msgstr "เปิด แต่ยังไม่เชื่อมต่อ ปิด แต่ยังไม่เชื่อมต่อ"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"บางคนอาจจะแกล้งทำเป็นว่าเป็นเว็บไซต์นี้ หากคุณไว้ใจมัน (เช่น อุปกรณ์ในเครือข่ายของคุณเอง) คุณก็สามารถทำต่อไปได้"
+"อาจมีคนแอบอ้างเป็นเว็บไซต์นี้ หากคุณเชื่อถือ (เช่น อุปกรณ์ในเครือข่ายของคุณเอง) ก็ยังดำเนินการต่อได้"
 
 msgid "Site not found"
 msgstr "ไม่พบเว็บไซต์ หาไม่เจอ"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "เว็บไซต์นี้กำลังตรวจสอบว่ามีเบราว์เซอร์ที่รองรับทั้งหมดหรือไม่"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "เว็บไซต์นี้จะตรวจสอบเบราว์เซอร์ก่อนที่จะเปิด. การตรวจสอบจะทำงานที่นี่และโดยทั่วไปใช้เวลาไม่กี่วินาที หากมันกลับมาอีกครั้ง เว็บไซต์นั้นจะไม่ยอมรับเบราว์เซอร์นี้"
+msgstr "เว็บไซต์นี้ตรวจสอบเบราว์เซอร์ก่อนเปิด การตรวจสอบทำงานที่นี่และมักใช้เวลาไม่กี่วินาที หากเกิดซ้ำไปเรื่อย ๆ แปลว่าเว็บไซต์ไม่รับเบราว์เซอร์นี้"
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "เว็บไซต์นี้ตรวจสอบเบราว์เซอร์ด้วยจาวาสคริปต์ ซึ่งถูกปิดการใช้งานในตัวเลือกการตั้งค่าของเบราว์เซอร์"
+msgstr "เว็บไซต์นี้ตรวจสอบเบราว์เซอร์ด้วย JavaScript ซึ่งปิดอยู่ในการตั้งค่าเบราว์เซอร์"
 
 msgid "This page is still building itself"
 msgstr "หน้านี้ยังคงสร้างตัวเองอยู่ ตอนนี้ยังไม่ได้เปิดให้เข้าชม"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "หน้านี้อาจจะต้องใช้จาวาสคริปต์ จึงจะใช้งานได้"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "สคริปต์ของมันกำลังทำงานอยู่ มันกำลังทำงานอยู่ หากไม่มีอะไรปรากฏขึ้น ลองใช้มุมมองผู้อ่าน หรือสำเนาที่เก็บไว้ในแฟ้มสำรองข้อมูล"
+msgstr "สคริปต์ของเว็บไซต์กำลังทำงาน หากไม่มีอะไรปรากฏ ให้ลองมุมมองการอ่านหรือสำเนาที่เก็บถาวร"
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "เนื้อหาน้อยมากที่มาโดยไม่มีสคริปต์ บางครั้งอาจจะไม่สามารถเข้าถึงได้ เปิดใช้งานจาวาสคริปต์ในการตั้งค่าเบราว์เซอร์ หรือลองใช้มุมมองผู้อ่าน"
+msgstr "เมื่อไม่มีสคริปต์ เนื้อหามาถึงน้อยมาก เปิด JavaScript ในการตั้งค่าเบราว์เซอร์ หรือลองมุมมองการอ่าน"
 
 msgid "Archived copy"
 msgstr "ในแฟ้มเก็บถาวร"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“ดาวน์โหลด” ดึงมันในพื้นหลังและสามารถทำต่อได้ (ลิงก์ที่คุณต้องเซ็นเข้าใช้งานได้เฉพาะกับ Save)"
+"“ดาวน์โหลด” ดึงไฟล์เบื้องหลังและทำต่อได้ (ลิงก์ที่ต้องลงชื่อเข้าใช้ใช้ได้เฉพาะกับ บันทึก)"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "คั่นหน้า (กดเพื่อลบ)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "ยังไม่มีการคั่นหน้า ยังไม่มีเลย เปิดเมนูบนหน้าเว็บ และเลือก “Bookmark this page” เพิ่มที่คั่นหน้านี้ไว้ในลิสต์ค้นหา"
+msgstr "ยังไม่มีที่คั่นหน้า เปิดเมนูในหน้าเว็บแล้วเลือก “คั่นหน้านี้”"
 
 msgid "Clear"
 msgstr "ล้าง"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "การเลื่อน"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "ลากหน้าขึ้นลงแทนการพลิก ใช้ปุ่มในแถบด้านล่างได้ด้วย"
+msgstr "ลากหน้าขึ้นลงแทนการพลิกหน้า ปุ่มในแถบด้านล่างก็ใช้ได้เหมือนกัน"
 
 msgid "Private browsing"
 msgstr "ท่องเว็บแบบส่วนตัว"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "จำเป็นต้องล็อกอินอยู่ตลอดเวลา"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "จำเป็นต่อเว็บไซต์และการตรวจสอบเบราว์เซอร์หลายแห่ง; ปิด: หน้าที่เร็วขึ้นและเงียบกว่า"
+msgstr "หลายเว็บไซต์และการตรวจสอบเบราว์เซอร์ต้องใช้ ปิด: หน้าเร็วขึ้นและเงียบขึ้น"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "ใช้การเชื่อมต่อที่ปลอดภัยก่อน (HTTPS) ใช้ HTTPS ก่อน"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"เครื่องมือเว็บของ GlyphexOS: HTML, CSS (รวมถึง flexobox, media queries และ variables), ภาพ (JPEG, PNG, GIF), การเชื่อมต่อที่ปลอดภัย (TLS 1.2), คุกกี้, ฟอร์ม, บล็อคโฆษณาและมุมมองผู้อ่าน\n"
+"เอนจินเว็บของ GlyphexOS เอง: HTML, CSS (รวมถึง flexbox, media queries และตัวแปร), รูปภาพ (JPEG, PNG, GIF), การเชื่อมต่อที่ปลอดภัย (TLS 1.2), คุกกี้, แบบฟอร์ม, การบล็อกโฆษณา และมุมมองการอ่าน\n"
 "\n"
-"มันทำงานกับ JavaScript (QuickJS: JavaScript สมัยใหม่, DOM, fetch, WebSockets, canvas, storage) ดังนั้นเว็บไซต์ส่วนใหญ่และการตรวจสอบเบราว์เซอร์จะทำงานได้ ไม่มี WebGL วิดีโอหรือเสียง และหน้าจะถูกวาดใหม่มากสุดสองครั้งต่อวินาทีบน E Ink. ปิดการใช้งานจาวาสคริปต์ในตัวตั้งค่าเหล่านี้เพื่ออ่านที่เร็วขึ้นและเงียบลง"
+"รัน JavaScript (QuickJS: JavaScript สมัยใหม่, DOM, fetch, WebSockets, canvas, ที่เก็บข้อมูล) จึงใช้งานเว็บไซต์และการตรวจสอบเบราว์เซอร์ได้เป็นส่วนใหญ่ ไม่มี WebGL วิดีโอ หรือเสียง และบน E Ink หน้าเว็บวาดใหม่ได้สูงสุดวินาทีละสองครั้ง ปิด JavaScript ในการตั้งค่านี้เพื่ออ่านให้เร็วและเงียบขึ้น"
 
 msgid "Browser settings"
 msgstr "ตั้งค่าเบราว์เซอร์ ตั้งค่าโปรแกรมค้นหา"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "ลิงก์นี้ต้องการจาวาสคริปต์ (ปิดการใช้งานในตัวเลือกของเบราว์เซอร์)"
+msgstr "ลิงก์นี้ต้องใช้ JavaScript (ปิดอยู่ในการตั้งค่าเบราว์เซอร์)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "ลิงก์อีเมลและโทรศัพท์ไม่สามารถเปิดได้ที่นี่ ขออภัยครับ"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google ต้องใช้สคริปต์ของตนในการค้นหา: แสดงผลลัพธ์ผ่าน Startpage แทน"
+msgstr "Google ต้องใช้สคริปต์ของตัวเองสำหรับการค้นหา: กำลังแสดงผลลัพธ์ผ่าน Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "ติดตั้งแอพพลิเคชั่นดาวน์โหลดเพื่อเปิดลิงก์แมกนีต"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "ไป"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "พิมพ์คำที่จะค้นหาด้วย %s หรือที่อยู่เช่น gutenberg.org"
+msgstr "พิมพ์คำเพื่อค้นหาด้วย %s หรือที่อยู่ เช่น gutenberg.org"
 
 msgid "Search or enter address"
 msgstr "ค้นหาหรือป้อนที่อยู่ คลิกที่นี่"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "ปุ่มนี้ไม่ได้ทำอะไรเลย นี่มันปุ่มที่ไม่มีประโยชน์อะไรเลย"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "ปุ่มนี้ต้องการจาวาสคริปต์ (ปิดการใช้งานในตัวตั้งเบราว์เซอร์)"
+msgstr "ปุ่มนี้ต้องใช้ JavaScript (ปิดอยู่ในการตั้งค่าเบราว์เซอร์)"
 
 msgid "Password"
 msgstr "รหัสผ่าน"
@@ -567,10 +567,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo ขอให้ยืนยันว่าไม่ใช่โรบอต: โหลดผลลัพธ์แบบเรียบง่ายแทน"
+msgstr "DuckDuckGo ขอให้ตรวจสอบว่าไม่ใช่หุ่นยนต์: กำลังโหลดผลลัพธ์แบบเรียบง่ายแทน"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "สคริปต์ของเว็บนี้ทำงานไม่ได้ที่นี่: แสดงหน้าโดยไม่มีสคริปต์"
+msgstr "สคริปต์ของเว็บไซต์นี้ล้มเหลวที่นี่: กำลังแสดงหน้าโดยไม่ใช้สคริปต์"
 
 msgid "DuckDuckGo Lite"
 msgstr "ดักดักโก ลิตต์"

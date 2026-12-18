@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "Λήψη %d κεφαλαίων;"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Αυτό παίρνει λίγο καιρό και μερικά από την κάρτα. Συνεχίζεται στο παρασκήνιο."
+msgstr "Αυτό παίρνει λίγο χρόνο και λίγο χώρο στην κάρτα. Συνεχίζεται στο παρασκήνιο."
 
 msgid "From … to …"
 msgstr "Από … έως…"
@@ -225,11 +225,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Αυτή η εφαρμογή δεν περιέχει πηγές. Η κοινότητα διατηρεί κατάλογο αποθετηρίων επεκτάσεων στο:\n"
+"Αυτή η εφαρμογή έρχεται χωρίς πηγές. Η κοινότητα κρατά μια λίστα αποθετηρίων επεκτάσεων στη διεύθυνση:\n"
 "\n"
 "%s\n"
 "\n"
-"Αντιγράψτε από εκεί τη διεύθυνση ενός αποθετηρίου και προσθέστε την εδώ. Το GlyphexOS δεν έχει σχέση με αυτούς τους ιστότοπους και δεν τους ελέγχει."
+"Αντιγράψτε εκεί τη διεύθυνση ενός αποθετηρίου και προσθέστε την εδώ. Το GlyphexOS δεν έχει καμία σχέση με αυτούς τους ιστότοπους και δεν τους ελέγχει."
 
 msgid "Switch this source off"
 msgstr "Απενεργοποιήστε αυτήν την πηγή"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "Πώς λειτουργούν οι πηγές"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Αυτή η εφαρμογή δεν περιέχει πηγές. Οι ιστότοποι προέρχονται από <b>αποθετήρια επεκτάσεων</b>, τις ίδιες διευθύνσεις που χρησιμοποιούν το Mihon και οι παραλλαγές του: προσθέστε ένα εδώ και ενεργοποιήστε τους ιστότοπους που θέλετε.</p><p>Οι ίδιες οι επεκτάσεις είναι προγράμματα Android και δεν εκτελούνται σε αυτή τη συσκευή. Οι περισσότερες όμως καλύπτουν εκατοντάδες ιστότοπους φτιαγμένους με τα ίδια λίγα συστήματα, και αυτή η εφαρμογή τα καταλαβαίνει. Μερικοί δεν θα λειτουργήσουν: όσοι δέχονται μόνο πλήρεις περιηγητές και όσοι κρύβουν επίτηδες τις σελίδες τους.</p><p>Μπορείτε να γράψετε μόνοι σας μια πηγή σε Lua και να τη βάλετε στον φάκελο <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>Το GlyphexOS δεν έχει σχέση με κανέναν ιστότοπο ή αποθετήριο. Κατεβάστε μόνο ό,τι επιτρέπεται και στηρίξτε τους δημιουργούς: αγοράστε αυτά που αγαπάτε.</p>"
+msgstr "<p>Αυτή η εφαρμογή έρχεται χωρίς πηγές. Οι ιστότοποι προέρχονται από <b>αποθετήρια επεκτάσεων</b>, τις ίδιες διευθύνσεις που χρησιμοποιεί το Mihon και τα forks του: προσθέστε ένα εδώ και ενεργοποιήστε τους ιστότοπους που θέλετε.</p><p>Οι ίδιες οι επεκτάσεις είναι προγράμματα Android και δεν εκτελούνται σε αυτή τη συσκευή. Όμως οι περισσότερες καλύπτουν εκατοντάδες ιστότοπους φτιαγμένους με τα ίδια λίγα συστήματα και αυτή η εφαρμογή τα καταλαβαίνει. Κάποιοι ιστότοποι δεν θα λειτουργήσουν: όσοι αφήνουν να μπουν μόνο πλήρη προγράμματα περιήγησης και όσοι κρύβουν επίτηδες τις σελίδες τους.</p><p>Μπορείτε να γράψετε μόνοι σας μια πηγή σε Lua και να τη βάλετε στον φάκελο <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>Το GlyphexOS δεν έχει καμία σχέση με κανέναν ιστότοπο ή αποθετήριο. Φορτώνετε μόνο ό,τι σας επιτρέπεται και υποστηρίξτε τους δημιουργούς: αγοράστε ό,τι αγαπάτε.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Κρατήστε πατημένο το ένα για να το απενεργοποιήσετε"
@@ -577,13 +577,13 @@ msgid "Its source is switched off."
 msgstr "Η πηγή του είναι απενεργοποιημένη."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Αυτή η εφαρμογή δεν περιέχει πηγές. Πατήστε Περιήγηση για να προσθέσετε αποθετήριο επεκτάσεων, όπως του Mihon, και επιλέξτε τους ιστότοπους που θέλετε."
+msgstr "Αυτή η εφαρμογή έρχεται χωρίς πηγές. Πατήστε Περιήγηση για να προσθέσετε ένα αποθετήριο επεκτάσεων, του είδους που χρησιμοποιεί το Mihon, και επιλέξτε τους ιστότοπους που θέλετε."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Βρείτε ένα μάνγκα στην περιοχή Περιήγηση ή με την αναζήτηση, στη συνέχεια κατεβάστε κεφάλαια ή ακολουθήστε το. Οι σειρές που παρακολουθείτε εμφανίζονται εδώ, με τον αριθμό των νέων κεφαλαίων."
+msgstr "Βρείτε ένα manga στην Περιήγηση ή με την αναζήτηση και μετά κατεβάστε κεφάλαια ή παρακολουθήστε το. Οι σειρές που παρακολουθείτε εμφανίζονται εδώ, με τον αριθμό των νέων κεφαλαίων."
 
 msgid "Browse"
-msgstr "Περιηγηθείτε"
+msgstr "Περιήγηση"
 
 msgid "Downloads (%d)"
 msgstr "Λήψεις (%d)"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "Αναζήτηση νέων κεφαλαίων %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "αυτός ο ιστότοπος ελέγχει για ένα πραγματικό πρόγραμμα περιήγησης και δεν επιτρέπει στον αναγνώστη να εισέλθει"
+msgstr "αυτός ο ιστότοπος ελέγχει για πραγματικό πρόγραμμα περιήγησης και δεν αφήνει τη συσκευή να μπει"
 
 msgid "the site answered %d"
 msgstr "ο ιστότοπος απάντησε %d"

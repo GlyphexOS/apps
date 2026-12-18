@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "הקלידו את מזהה הלקוח של יישומי העטיפה הקשה שלכם."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "זה לא נראה כמו מזהה לקוח: העתק את המזהה המופיע בתוך התוכנית שלך ב-hardcover.app/account/developer-apps."
+msgstr "זה לא נראה כמו Client ID: העתק את זה שמוצג מתחת לאפליקציה שלך ב-hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "אין חיבור"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover לא מכיר את מזהה הלקוח הזה. בדוק אותו תחת היישום שלך ב-hardcover.app/account/developer-apps, ולאחר מכן לחץ על \"שינוי\" כדי להקליד אותו שוב."
+msgstr "Hardcover לא מכירה את ה-Client ID הזה. בדוק אותו מתחת לאפליקציה שלך ב-hardcover.app/account/developer-apps ואז הקש על “שינוי” כדי להקליד אותו מחדש."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "אפליקציית Hardcover שלך לא מאפשרת לך להתחבר עם קוד. ערוך אותו ב-hardcover.app/account/developer-apps והפעל את \"הענקת אישור התקן\"."
+msgstr "אפליקציית Hardcover שלך אינה מתירה התחברות בקוד. ערוך אותה ב-hardcover.app/account/developer-apps והפעל את “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "לאפליקציית Hardcover שלך חסרות הרשאות. ערכו אותה ב-hardcover.app/account/developer-apps וסמנו: %s."
+msgstr "באפליקציית Hardcover שלך חסרות הרשאות. ערוך אותה ב-hardcover.app/account/developer-apps וסמן: %s."
 
 msgid "no answer"
 msgstr "אין תשובה"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "תוסף אישי"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "בטלפון או במחשב, כנסו ל-Hardcover ופתחו את %s כדי ליצור תו. תן לו את הרשות הבאה: %s."
+msgstr "בטלפון או במחשב, התחבר ל-Hardcover ופתח את %s כדי ליצור אסימון. תן לו את ההרשאות האלה: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "הקלידו את התג כאן, או שמור אותו כ-\"Hardcover token.txt\" בתיקיית הבית של הקורא הזה (על ידי USB או FTP) וקרא אותו מהקובץ. הקובץ נמחק ברגע שהטוקון עובד."
+msgstr "הקלד את האסימון כאן, או שמור אותו בשם “Hardcover token.txt” בתיקיית הבית של הקורא הזה (דרך USB או FTP) וקרא אותו מהקובץ. הקובץ נמחק ברגע שהאסימון עובד."
 
 msgid "Type the token"
 msgstr "הקלדת האסימון"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "עקוב אחר מה שאתה קורא, דירוג וביקורת ספרים, להמשיך לקרוא יעדים. בזמן שאתה קורא על קובו, ההתקדמות שלך הולכת לכריכה הקשה מעצמה."
+msgstr "עקוב אחר מה שאתה קורא, דרג וכתוב ביקורות על ספרים, שמור יעדי קריאה. בזמן שאתה קורא ב-Kobo הזה, ההתקדמות שלך נשלחת ל-Hardcover מעצמה."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "חיבר את אפליקציית Hardcover שלך (פעם אחת)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "בטלפון או במחשב, כנסו ל-Hardcover ופתחו את %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "בחר \"נוי, שולחן עבודה או CLI\", כל שם (למשל, נייד, שולחן עבודה או CLI). “My Kobo”), השאר את “הענקת אישור התקן” מותקן וסמוך: %s. חסוך."
+msgstr "בחר “Mobile, desktop, or CLI”, שם כלשהו (למשל “My Kobo”), השאר את “Device Authorization Grant” פעיל וסמן: %s. שמור."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "הקלידו כאן את מזהה הלקוח של היישום. זה שלך בלבד: מה שאתה עושה נשאר בתוך הגבולות שלך."
+msgstr "הקלד כאן את ה-Client ID של האפליקציה. הוא שלך בלבד: מה שאתה עושה נשאר במסגרת החשבון שלך ב-Hardcover."
 
 msgid "Type the Client ID"
 msgstr "הזן את מזהה הלקוח"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "כנס עם קוד"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "אתה מאשר בטלפון או במחשב שלך: לא תוקלף סיסמה על הקובו."
+msgstr "אתה מאשר בטלפון או במחשב: אף סיסמה לא מוקלדת ב-Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "אפליקציית העטיפה הקשיחה שלך: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "התחבר ל-Wi-Fi כדי לראות את הספרים שלך."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "עדיין אין שום דבר על המדף הזה. מצא ספרים בחיפוש, או התחיל לקרוא אחד בקובו הזה."
+msgstr "אין עדיין דבר במדף הזה. מצא ספרים בחיפוש, או התחל לקרוא אחד ב-Kobo הזה."
 
 msgid "%s pages"
 msgstr "%s עמודים"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "מחפש ב-Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "מצא כל ספר בכריכה קשה, ואז הגדירו את מעמדו, דירגו אותו או הוספתם לרשימה."
+msgstr "מצא ספר כלשהו ב-Hardcover, ואז קבע את הסטטוס שלו, דרג אותו או הוסף אותו לרשימה."
 
 msgid "No books found."
 msgstr "לא נמצאו ספרים."
@@ -347,7 +347,7 @@ msgid "Remove from your shelves?"
 msgstr "להוריד אותם מהמדפים?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "הדרגתך, ביקורתך והקריאות שלך של הספר הזה בכריכה קשה נמחקו."
+msgstr "הדירוג, הביקורת והקריאות שלך בספר הזה ב-Hardcover נמחקים."
 
 msgid "Page you are on"
 msgstr "עמוד שאתם נמצאים עליו"
@@ -455,7 +455,7 @@ msgid "READING GOALS"
 msgstr "קריאת שערים"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "עדיין אין מטרת קריאה. הגדירו אחד ב-hardcover.app (לדוגמה: 24 ספרים השנה) ועקבו אחריו כאן."
+msgstr "אין עדיין יעד קריאה. קבע אחד ב-hardcover.app (למשל: 24 ספרים השנה) ועקוב אחריו כאן."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d מתוך %d %s · %s עד %s"

@@ -145,7 +145,7 @@ msgid "+ Add city"
 msgstr "+ 添加城市"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "添加城市,以查看他们的时间与你的时间相邻:朋友、家人、你旅行的地方。"
+msgstr "添加城市，就能在自己的时间旁边看到那里的时间：朋友、家人、你要去的地方。"
 
 msgid "Tomorrow"
 msgstr "明天"
@@ -181,10 +181,10 @@ msgid "Next alarm in %s"
 msgstr "%s 中的下一个闹钟"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "读者甚至从睡眠中醒来,听到它的警报。 前灯闪烁。"
+msgstr "阅读器会为闹钟而唤醒，即使在休眠中。前光会闪烁。"
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "还没有报警。 点击“新闹钟”以唤醒你的Kobo:它会亮起并显示闹钟,直到你取消或延迟它。"
+msgstr "还没有闹钟。点按“新建闹钟”，就能被 Kobo 唤醒：它会亮起并显示闹钟，直到你关闭或延后。"
 
 msgid "+ New alarm"
 msgstr "+ 新闹钟"
@@ -202,7 +202,7 @@ msgid "Edit alarm"
 msgstr "编辑闹钟"
 
 msgid "New alarm"
-msgstr "新的报警"
+msgstr "新建闹钟"
 
 msgid "Save"
 msgstr "保存"
@@ -247,7 +247,7 @@ msgid "Paused"
 msgstr "暂停"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "%s 响铃 · 即使关闭应用或阅读器休眠"
+msgstr "在 %s 响铃 · 即使你关闭了应用或阅读器正在休眠"
 
 msgid "Resume"
 msgstr "继续"
@@ -298,7 +298,7 @@ msgid "Reset"
 msgstr "重置"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "圈数会在这里显示。 当您关闭应用程序或读卡器进入睡眠状态时,秒表仍会继续运行。"
+msgstr "计次会显示在这里。关闭应用或阅读器休眠时，秒表仍会继续运行。"
 
 msgid "LAP"
 msgstr "计圈"
@@ -370,7 +370,7 @@ msgid "TIMER SETTINGS"
 msgstr "计时器设置"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "一旦安装了Lectern(GlyphexOS 0.9或更高版本)后,Lectern的计时器设置将出现在这里。"
+msgstr "安装 Lectern（GlyphexOS 0.9 或更高版本）后，Lectern 的计时器设置会显示在这里。"
 
 msgid "Usual length"
 msgstr "通常的长度"
@@ -400,7 +400,7 @@ msgid "Clear"
 msgstr "清除"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "当您在讲台中使用计时器(阅读菜单底部的计时器)时,每次坐席都会列在这里。"
+msgstr "使用 Lectern 中的计时器（阅读菜单底部的“计时器”）后，每次阅读都会列在这里。"
 
 msgid "A book"
 msgstr "一本书"

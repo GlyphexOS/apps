@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "לא ניתן להגיע לשרת Matrix ב-\"%s\". בדוק את הכתובת ואת ה-WiFi."
+msgstr "אי אפשר להגיע לשרת Matrix ב-“%s”. בדוק את הכתובת ואת ה-Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "השרת הזה מאפשר רק כניסה בודדת. היכנסו למכשיר אחר, יצרו שם תואם התחברות (או השתמשו ב\"התחברות עם תואם\"), והכניסו אותו כאן."
+msgstr "השרת הזה מתיר רק כניסה יחידה (SSO). התחבר במכשיר אחר, צור שם אסימון כניסה (או השתמש ב-“התחבר עם אסימון”) והזן אותו כאן."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS על Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s שינה את תמונה החדר"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "נשלח לפני שהמכשיר הזה קיבל את המפתח: שואלת את המכשירים האחרים שלך ואת גיבוי המפתח…"
+msgstr "נשלח לפני שלמכשיר הזה היה המפתח: מבקש ממכשירים אחרים שלך ומגיבוי המפתחות…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "לא ניתן לפענח (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "כניסה עם סימן (שרתים של הכניסה היחידה)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "הודעות מוצפנות מסוף לסוף במכשיר זה. לאחר ההרשמה, ניתן לאמת את החשבון עם הטלפון או המחשב, או עם מפתח השיקום שלך, כדי לקרוא הודעות מוצפנות ישנות יותר."
+msgstr "ההודעות מוצפנות מקצה לקצה במכשיר הזה. לאחר ההתחברות אפשר לאמת אותו עם הטלפון או המחשב שלך, או עם מפתח השחזור, כדי לקרוא הודעות מוצפנות ישנות יותר."
 
 msgid "Fill in every field first"
 msgstr "מלא את כל השדות קודם"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "פתיחת הנעילה"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "מפתח ההחזר ששמרתם כאשר הקמתם גיבוי אמין (48 אותיות ומספרים בקבוצות של 4), או ביטוי הסיסמה האבטחה שלכם."
+msgstr "מפתח השחזור ששמרת בעת הגדרת הגיבוי המאובטח (48 אותיות וספרות בקבוצות של 4), או ביטוי האבטחה שלך."
 
 msgid "Not unlocked"
 msgstr "לא נפתח"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "תבדוק את המכשיר הזה"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "כדי לקרוא את ההודעות המוצפן כאן ולתת לאחרים לבטוח במכשיר זה, אימות אותו עם מכשיר אחר שבו אתה מחובר, או עם מפתח ההחזר שלך."
+msgstr "כדי לקרוא כאן את ההודעות המוצפנות שלך ולאפשר לאחרים לסמוך על המכשיר הזה, אמת אותו עם מכשיר אחר שמחובר, או עם מפתח השחזור."
 
 msgid "Later"
 msgstr "מאוחר יותר"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "בוטלה על הקובו"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "פתחו את האלמנט (או אפליקציה אחרת של מטריקס) בטלפון או במחשב. שם מופיעה בקשה לאמת את המכשיר הזה: קבלו אותה."
+msgstr "פתח את Element (או אפליקציית Matrix אחרת) בטלפון או במחשב. שם תופיע בקשה לאמת את המכשיר הזה: אשר אותה."
 
 msgid "Waiting for your other device…"
 msgstr "מחכה למכשיר האחר שלך…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "מתחבר למכשיר האחר שלך…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "בדוק שהמכשיר השני שלך מראה את אותו אמוג'י, באותו סדר:"
+msgstr "בדוק שהמכשיר האחר שלך מציג את אותם אמוג׳י באותו סדר:"
 
 msgid "Numbers: %s"
 msgstr "מספרים: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "מחכה למכשיר האחר שלך לאשר… אני מחכה למכשיר האחר שלך לאשר…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "אושר. המכשיר הזה יכול עכשיו לקרוא את ההודעות המוצפן שלך והוא מוסמך על ידי המכשירים האחרים שלך."
+msgstr "אומת. המכשיר הזה יכול עכשיו לקרוא את ההודעות המוצפנות שלך, והמכשירים האחרים שלך סומכים עליו."
 
 msgid "Verification stopped: %s"
 msgstr "האימות נעצר: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "לנסות שוב"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "וודאו את המכשיר הזה עם מכשיר אחר אליו אתם מחוברים (טלפון או מחשב). תשווה כמה אמוג'ים."
+msgstr "אמת את המכשיר הזה עם מכשיר אחר שמחובר (טלפון או מחשב). תשווה כמה אמוג׳י."
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "תמשיך לרוץ ברקע"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "עזיבה של האפליקציה שומרת עליה מחוברת (לצורכי תזכורות). כבה: היציאה סוגרת אותו."
+msgstr "יציאה מהאפליקציה משאירה אותה מחוברת (בשביל התראות). כבוי: יציאה סוגרת אותה."
 
 msgid "Send read receipts"
 msgstr "לשלוח אישור קריאה"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "יוצאת"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "הודעות מוצפנות אינן ניתנות לקריאה כאן לאחר מכן אלא אם כן אתה מאשר אותן שוב"
+msgstr "לאחר מכן הודעות מוצפנות לא יהיו קריאות כאן אלא אם תאמת שוב"
 
 msgid "Sign out of %s?"
 msgstr "יוצאת מ-%s?"

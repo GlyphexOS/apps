@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads इंस्टॉल नहीं है"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "असली टेस्ट Downloads ऐप (App Store से) का इस्तेमाल करता है। तेज़ टेस्ट इसके बिना भी चलता है।"
+msgstr "असली जाँच डाउनलोड ऐप (App Store से) इस्तेमाल करती है। तेज़ जाँच उसके बिना भी काम करती है।"
 
 msgid "OK"
 msgstr "ठीक है"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Downloads से टेस्ट करें?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads को ipleak.net से एक मैग्नेट लिंक मिलता है जो कुछ भी डाउनलोड नहीं करता: उसका ट्रैकर बस वह पता लिखता है जो आपके टॉरेंट दूसरों को दिखाते हैं। एक मिनट बाद यहाँ लौटें; नतीजा नीचे दिखेगा। उसके बाद Downloads में “ipleak.net torrent detection” प्रविष्टि हटा दें।"
+msgstr "डाउनलोड ऐप ipleak.net से एक मैग्नेट लिंक लेता है जो कुछ डाउनलोड नहीं करता: उसका ट्रैकर केवल वह पता नोट करता है जो आपके टोरेंट दूसरों को दिखाते हैं। एक मिनट बाद यहाँ लौटें; नतीजा नीचे दिखेगा। उसके बाद डाउनलोड ऐप में “ipleak.net torrent detection” प्रविष्टि हटा दें।"
 
 msgid "Cancel"
 msgstr "रद्द करें"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "बंद करें"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "दिखाता है कि रीडर के कौन-से पते हैं और इंटरनेट कौन-सा देखता है। आपका सार्वजनिक पता ipinfo.io (या ifconfig.co) से और टॉरेंट टेस्ट ipleak.net से पूछता है, सिर्फ़ जब आप ऐप खोलें या कोई बटन टैप करें। इन सेवाओं से जुड़ा नहीं है।"
+msgstr "दिखाता है कि रीडर के पास कौन-से पते हैं और इंटरनेट को कौन-सा दिखता है। आपका सार्वजनिक पता ipinfo.io (या ifconfig.co) से और टोरेंट जाँच ipleak.net से पूछता है, केवल तब जब आप ऐप खोलें या कोई बटन दबाएँ। इन सेवाओं से कोई संबंध नहीं।"
 
 msgid "Copied: %s"
 msgstr "कॉपी हुआ: %s"

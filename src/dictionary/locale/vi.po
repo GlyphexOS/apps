@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Từ bạn tìm kiếm sẽ xuất hiện ở đây."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Nhấn vào ngôi sao trên một định nghĩa để giữ từ ở đây. Những thứ ưa thích cũng là thẻ ghi nhớ của bạn."
+msgstr "Nhấn vào ngôi sao trên một định nghĩa để giữ từ ở đây. Mục yêu thích cũng là thẻ ghi nhớ của bạn."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Từ mà bạn tìm kiếm khi đọc trong Lectern xuất hiện ở đây, cùng với cuốn sách chúng đến."
+msgstr "Những từ bạn tra khi đọc trong Lectern hiện ở đây, kèm cuốn sách chứa chúng."
 
 msgid "Clear"
 msgstr "Xóa sạch"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Tấm nhớ"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Thẻ học của bạn là các từ yêu thích và các từ bạn đã tra khi đọc. Đánh dấu sao cho một từ ở phần định nghĩa để thêm nó."
+msgstr "Thẻ ghi nhớ của bạn là các từ yêu thích và những từ bạn đã tra khi đọc. Gắn sao cho một từ ở phần định nghĩa để thêm nó."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Thẻ học của bạn là các từ yêu thích. Đánh dấu sao cho một từ ở phần định nghĩa để thêm nó."
+msgstr "Thẻ ghi nhớ của bạn là các từ yêu thích. Gắn sao cho một từ ở phần định nghĩa để thêm nó."
 
 msgid "OK"
 msgstr "Được rồi"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "Từ điển"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Không có từ điển nào được cài đặt. Sao chép một từ điển StarDict (tập tin .ifo, .idx và .dict hoặc .dict.dz) vào thư mục Dictionaries (/home/reader/Dictionary) qua USB hoặc FTP."
+msgstr "Chưa cài từ điển nào. Chép một từ điển StarDict (tệp .ifo, .idx và .dict hoặc .dict.dz) vào thư mục Dictionaries (/home/reader/Dictionaries) qua USB hoặc FTP."
 
 msgid "Help"
 msgstr "Cứu tôi với"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS đọc từ điển StarDict: sao chép các tập tin .ifo, .idx và .dict (hoặc .dict.dz), trong một thư mục hoặc lỏng, vào Từ điển trên thẻ (/home/reader/Dictionary) qua USB hoặc FTP, sau đó nhấn Sử dụng lại.\n"
+"GlyphexOS đọc các từ điển StarDict: chép các tệp .ifo, .idx và .dict (hoặc .dict.dz), trong một thư mục hoặc để rời, vào Dictionaries trên thẻ (/home/reader/Dictionaries) qua USB hoặc FTP, rồi nhấn Quét lại.\n"
 "\n"
-"Nhấn vào một từ điển để bật hoặc tắt nó; giữ nó để di chuyển lên (kết quả được hiển thị theo thứ tự này). Lectern sử dụng cùng một từ điển."
+"Nhấn vào một từ điển để bật hoặc tắt; nhấn giữ để đẩy lên trên (kết quả hiện theo thứ tự này). Lectern dùng cùng các từ điển."
 
 msgid "Rescan"
 msgstr "Quét lại"

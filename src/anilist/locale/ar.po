@@ -315,7 +315,7 @@ msgid "Download"
 msgstr "تنزيل"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "قم بتثبيت مانغا تنزيلات من متجر التطبيقات لتحميل الفصول على قارئ."
+msgstr "ثبّت Manga Downloads من متجر التطبيقات لتحميل الفصول على القارئ."
 
 msgid "spoiler"
 msgstr "حرق للأحداث"
@@ -388,21 +388,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"أجابت AniList: %s\n"
+"ردّ AniList: %s\n"
 "\n"
-"نسخ الرموز بالكامل؛ فهي تبلغ في طولها حوالي ألف حرف."
+"انسخ الرمز المميّز كاملًا؛ طوله نحو ألف حرف."
 
 msgid "Signed in as %s"
 msgstr "تم التسجيل باسم %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "تم نسخ %s. ومع KDE Connect ستجده على هاتفك أو حاسوبك أيضًا."
+msgstr "نُسخ %s. وبواسطة KDE Connect يصبح موجودًا على هاتفك أو حاسوبك أيضًا."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "يحدث التسجيل في AniList على هاتف أو حاسوب؛ لا تظهر على القارئ إلا الرموز التي تعطيها لك."
+msgstr "يتم تسجيل الدخول إلى AniList على هاتف أو حاسوب؛ ولا ينتقل إلى القارئ إلا الرمز المميّز الذي تحصل عليه."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  مرة واحدة: افتح anilist.co/settings/developer وأنشئ عميلًا جديدًا بأي اسم. والصق هذا عنوانًا لإعادة التوجيه (انقر عليه لنسخه):"
+msgstr "1.  مرة واحدة: افتح anilist.co/settings/developer وأنشئ عميلًا جديدًا بأي اسم. ألصق هذا العنوان بوصفه عنوان إعادة التوجيه (انقر عليه لنسخه):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "بعدها يعرض AniList معرّفًا، وهو رقم قصير: اكتبه أدناه."
@@ -411,10 +411,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  افتح على الهاتف أو الحاسوب:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3- الموافقة على الرموز الطويلة ونسخها. أحضره هنا: نسخه بينما KDE Connect مرتبط (ثم لصقه)، أو حفظه كملف نصي ووضعه في المستندات باستخدام FTP أو USB."
+msgstr "3.  وافق ثم انسخ الرمز المميّز الطويل. أحضره إلى هنا: انسخه أثناء ربط KDE Connect (ثم الصق)، أو احفظه ملفًّا نصيًّا وضعه في Documents عبر FTP أو USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "ويتم الاحتفاظ بالرمز على هذا القارئ فقط وهو صالح لمدة سنة."
+msgstr "يُحفظ الرمز المميّز على هذا القارئ فقط وصالح لمدة سنة."
 
 msgid "Account"
 msgstr "الحساب"
@@ -444,7 +444,7 @@ msgid "The client ID comes first"
 msgstr "معرّف العميل أولًا"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "يحتوي عنوان تسجيل الدخول على معرّف العميل الخاص بك. أنشئ العميل في صفحة المطورين على AniList ثم اكتب معرّفه هنا."
+msgstr "يحتوي عنوان تسجيل الدخول على معرّف العميل الخاص بك. أنشئ العميل في صفحة المطوّرين على AniList ثم اكتب معرّفه هنا."
 
 msgid "Cancel"
 msgstr "إلغاء"
@@ -486,7 +486,7 @@ msgid "Sign out?"
 msgstr "هل تريد الخروج؟"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "ويتم حذف الرموز والقوائم من القارئ؛ وتحتفظ AniList بكل شيء."
+msgstr "يُحذف الرمز المميّز والقوائم من القارئ؛ ويحتفظ AniList بكل شيء."
 
 msgid "As in my AniList settings"
 msgstr "كما هو الحال في إعدادات AniList الخاصة بي"
@@ -597,7 +597,7 @@ msgid "This list is empty."
 msgstr "هذه القائمة فارغة."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "تسجيل الدخول، أو عرض القوائم العامة لأسماء المستخدمين: الإعدادات > الحساب. اكتشف الأعمال وبحث عنها دون إنشاء حساب."
+msgstr "سجّل الدخول، أو اعرض القوائم العامة لاسم مستخدم: الإعدادات > الحساب. الاستكشاف والبحث يعملان بلا حساب."
 
 msgid "Statistics"
 msgstr "الإحصاءات"

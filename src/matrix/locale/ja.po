@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "“%s” の Matrix サーバに接続できません。 住所とWi-Fiを確認してください。"
+msgstr "「%s」のMatrixサーバーに接続できません。アドレスとWi-Fiを確認してください。"
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "このサーバはシングルサインオンのみを許可しています。 他のデバイスでログインし、そこでログイントークンを作成（または「トークンでログイン」を使用）して、ここに入力します。"
+msgstr "このサーバーはシングルサインオンのみ対応です。別のデバイスでサインインし、そこでログイン用トークンを作成して（または「トークンでサインイン」を使って）、ここに入力してください。"
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HDにGlyphexOSを搭載"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%sが部屋の画像を変更しました"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "このデバイスが鍵を受け取る前に送信: 他のデバイスとキーバックアップを確認する…"
+msgstr "このデバイスが鍵を持つ前に送信されました：他のデバイスと鍵のバックアップに問い合わせています…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "復号できませんでした (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "トークンでログイン（シングルサインオンサーバ）"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "このデバイスではメッセージはエンドツーエンド暗号化されています。 ログイン後は、携帯電話やコンピュータで確認したり、復旧キーを使って古い暗号化メッセージを読むことができます。"
+msgstr "メッセージはこのデバイス上でエンドツーエンド暗号化されます。サインイン後、スマートフォンまたはコンピュータ、あるいは復旧キーでこのデバイスを認証すると、以前の暗号化メッセージを読めます。"
 
 msgid "Fill in every field first"
 msgstr "まずはすべてのフィールドを入力してください"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "ロック解除"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "セキュリティバックアップを設定したときに保存した復元鍵（48文字と数字の4つのグループ）またはセキュリティパスフレーズ。"
+msgstr "安全なバックアップを設定したときに保存した復旧キー（4文字ごとのグループで48文字の英数字）、またはセキュリティのパスフレーズ。"
 
 msgid "Not unlocked"
 msgstr "ロックを解除できませんでした"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "このデバイスを確認してください"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "ここで暗号化されたメッセージを読み、他人がこのデバイスを信頼できるようにするには、ログインしている別のデバイスまたは復旧鍵で確認してください。"
+msgstr "暗号化メッセージをここで読み、他の人にこのデバイスを信頼してもらうには、サインイン中の別のデバイスか復旧キーでこのデバイスを認証してください。"
 
 msgid "Later"
 msgstr "あとで"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "こぼのキャンセルです"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "携帯電話やコンピュータでElement（または他のMatrixアプリ）を開きます。 このデバイスを確認するよう要求されます。"
+msgstr "スマートフォンまたはコンピュータでElement（または他のMatrixアプリ）を開いてください。このデバイスを認証するリクエストが表示されるので、承認してください。"
 
 msgid "Waiting for your other device…"
 msgstr "もう一台のデバイスを待っています…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "他のデバイスに接続中…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "もう一方のデバイスが同じイメージを表示しているかどうか、また同じ順序で表示されているかどうかを確認してください:"
+msgstr "もう一方のデバイスに、同じ絵文字が同じ順番で表示されているか確認してください："
 
 msgid "Numbers: %s"
 msgstr "数字: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "他のデバイスからの確認を待っています…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "確認済みです。 このデバイスは、暗号化されたメッセージを読み取ることができ、他のデバイスから信頼されています。"
+msgstr "認証されました。このデバイスで暗号化メッセージを読めるようになり、他のデバイスからも信頼されます。"
 
 msgid "Verification stopped: %s"
 msgstr "検証を中止しました: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "もう一度試す"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "ログインしている他のデバイス（携帯電話またはコンピュータ）でこのデバイスを確認してください。 いくつかのイメージを比較する。"
+msgstr "サインイン中の別のデバイス（スマートフォンまたはコンピュータ）でこのデバイスを認証してください。いくつかの絵文字を見比べます。"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "バックグラウンドで動作し続ける"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "アプリを終了すると、通知のために接続が維持されます。 オフ: 終了すると閉じる。"
+msgstr "アプリを離れても接続を保ちます（通知のため）。オフ：離れると閉じます。"
 
 msgid "Send read receipts"
 msgstr "読み取りリクエストを送信します"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "ログアウトしました"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "暗号化されたメッセージは、もう一度確認しない限り読み取れません"
+msgstr "その後は、再度認証しない限り、暗号化メッセージをここで読めなくなります"
 
 msgid "Sign out of %s?"
 msgstr "%s からログアウトしますか？"

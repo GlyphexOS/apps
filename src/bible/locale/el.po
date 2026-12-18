@@ -24,7 +24,7 @@ msgid "Apocrypha"
 msgstr "Απόκρυφα"
 
 msgid "Tobit, Judith, Wisdom, Sirach, Baruch, Maccabees… Part of Catholic and Orthodox Bibles"
-msgstr "Τωβίτ, Ιουδήθ, Σοφία, Συράχ, Βαρούχ, Μακκαβαίοι… Μέρος της Καθολικής και Ορθόδοξης Βίβλου"
+msgstr "Τωβίτ, Ιουδήθ, Σοφία Σολομώντος, Σοφία Σειράχ, Βαρούχ, Μακκαβαίοι… Μέρος των καθολικών και ορθόδοξων Βίβλων"
 
 msgid "Other ancient books"
 msgstr "Άλλα αρχαία βιβλία"
@@ -33,7 +33,7 @@ msgid "Ancient"
 msgstr "Αρχαία κείμενα"
 
 msgid "Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs…"
-msgstr "Ενώχ, Ιωβηλαία, Ιασέρ, οι Διαθήκες των Δώδεκα Πατριαρχών…"
+msgstr "Ενώχ, Ιωβηλαίων, Ιασάρ, Διαθήκες των Δώδεκα Πατριαρχών…"
 
 msgid "Early Christian writings"
 msgstr "Πρώιμα χριστιανικά γραπτά"
@@ -51,7 +51,7 @@ msgid "Latter-day Saint"
 msgstr "Άγιος των Τελευταίων Ημερών"
 
 msgid "The Book of Mormon, Doctrine and Covenants, Pearl of Great Price"
-msgstr "Το Βιβλίο του Μόρμον, Δοξασία και Διαθήκες, Πολύτιμο Μαργαριτάρι, Το Βιβλίο του Μόρμον, Δοξασία και Διαθήκες, Πολύτιμο Μαργα"
+msgstr "Το Βιβλίο του Μόρμον, Δόγμα και Διαθήκες, Πολύτιμο Μαργαριτάρι"
 
 msgid "The Bible"
 msgstr "Η Αγία Γραφή"
@@ -153,7 +153,7 @@ msgid "Public domain translations from eBible.org"
 msgstr "Μεταφράσεις κοινού κτήματος από το eBible.org"
 
 msgid "None in %s is in the public domain at eBible.org: these are in English"
-msgstr "Στο eBible.org δεν υπάρχει καμία ελεύθερη στη γλώσσα %s: αυτές είναι στα αγγλικά"
+msgstr "Καμία στα %s δεν είναι κοινό κτήμα στο eBible.org: αυτές είναι στα αγγλικά"
 
 msgid "Language"
 msgstr "Γλώσσα"
@@ -187,7 +187,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Αυτή η έκδοση έχει τους αριθμούς του Στρονγκ στις λέξεις της: πατήστε μια λέξη για να δείτε το εβραϊκό ή το ελληνικό πίσω από αυτήν."
+"Αυτή η έκδοση έχει αριθμούς Strong στις λέξεις: πατήστε μια λέξη για να δείτε την εβραϊκή ή ελληνική λέξη πίσω της."
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -208,7 +208,7 @@ msgid "Cross references"
 msgstr "Παραπομπές"
 
 msgid "Installed  ·  openbible.info, CC BY (from the Treasury of Scripture Knowledge)"
-msgstr "Εγκατεστημένο  ·  openbible.info, CC BY (από το Treasury of Scripture Knowledge)"
+msgstr "Εγκαταστάθηκε  ·  openbible.info, CC BY (από το Treasury of Scripture Knowledge)"
 
 msgid "About 340,000 links between verses, ranked by votes. 2 MB."
 msgstr "Περίπου 340.000 συνδέσεις μεταξύ στίχων, ταξινομημένο με βάση τις ψήφους. 2 ΜΒ."
@@ -244,7 +244,7 @@ msgid "King James Version with Strong's numbers"
 msgstr "Έκδοση Βασιλιά Ιακώβου με τους αριθμούς του Στρονγκ"
 
 msgid "Tap any word to see its Hebrew or Greek; find every use of a word."
-msgstr "Πατήστε οποιαδήποτε λέξη για να δείτε την εβραϊκή ή ελληνική της έννοια."
+msgstr "Πατήστε οποιαδήποτε λέξη για να δείτε το εβραϊκό ή ελληνικό πρωτότυπό της· βρείτε κάθε χρήση μιας λέξης."
 
 msgid "Study tools"
 msgstr "Εργαλεία μελέτης"
@@ -253,7 +253,7 @@ msgid "More scriptures"
 msgstr "Περισσότερες γραφές"
 
 msgid "Books outside most Bibles, in old public-domain English translations"
-msgstr "Βιβλία εκτός των περισσότερων Αγίων Γραφών, σε παλιές αγγλικές μεταφράσεις κοινού τομέα"
+msgstr "Βιβλία που λείπουν από τις περισσότερες Βίβλους, σε παλιές αγγλικές μεταφράσεις που είναι κοινό κτήμα"
 
 msgid "Where they go"
 msgstr "Πού πηγαίνουν"
@@ -325,7 +325,7 @@ msgid "More scriptures…"
 msgstr "Περισσότερα εδάφια…"
 
 msgid "Apocrypha, Enoch, Jubilees, early Christian writings, Book of Mormon…"
-msgstr "Απόκρυφα, Ενώχ, Ιωβηλαία, πρώιμα χριστιανικά γραπτά, Βιβλίο του Μόρμον…"
+msgstr "Απόκρυφα, Ενώχ, Ιωβηλαίων, πρωτοχριστιανικά κείμενα, Βιβλίο του Μόρμον…"
 
 msgid "%d installed"
 msgstr "%d εγκατεστημένες"
@@ -334,7 +334,7 @@ msgid "Main books and other scriptures…"
 msgstr "Κύρια βιβλία και άλλες γραφές…"
 
 msgid "Which books count as the Bible, which have a section of their own"
-msgstr "Ποια βιβλία μετράνε ως η Αγία Γραφή, ποια έχουν δικό τους τμήμα και ποια δεν έχουν"
+msgstr "Ποια βιβλία θεωρούνται Βίβλος και ποια έχουν δική τους ενότητα"
 
 msgid "Study tools…"
 msgstr "Εργαλεία μελέτης…"
@@ -433,7 +433,7 @@ msgid "Size, spacing, font, layout, italics, parallel"
 msgstr "Μέγεθος, απόσταση, γραμματοσειρά, διάταξη, πλάγια γραφή, παράλληλη"
 
 msgid "Apocrypha, Enoch, Book of Mormon…: part of the Bible, a section of their own, or hidden"
-msgstr "Απόκρυφα, Ενώχ, Βιβλίο του Μόρμον…: μέρος της Βίβλου, δική τους ενότητα ή κρυφά"
+msgstr "Απόκρυφα, Ενώχ, Βιβλίο του Μόρμον…: μέρος της Βίβλου, δική τους ενότητα ή κρυμμένα"
 
 msgid "Cross references to show"
 msgstr "Παραπομπές για να εμφανιστούν"
@@ -481,13 +481,13 @@ msgid ""
 msgstr ""
 "Κείμενα της Βίβλου: κοινό κτήμα, από το eBible.org.\n"
 "\n"
-"Περισσότερες γραφές: παλιές μεταφράσεις κοινού κτήματος που συγκέντρωσαν το έργο Scrollmapper και το έργο scriptures-json του bcbooks.\n"
+"Περισσότερες γραφές: παλιές μεταφράσεις που είναι κοινό κτήμα, συγκεντρωμένες από το έργο Scrollmapper και το έργο bcbooks scriptures-json.\n"
 "\n"
 "Λεξικά Strong: Open Scriptures (CC BY-SA), από τα λεξικά του James Strong του 1890/1894.\n"
 "\n"
 "Παραπομπές: openbible.info (CC BY), κυρίως από το Treasury of Scripture Knowledge.\n"
 "\n"
-"Το Βρετανικό Στέμμα κατέχει δικαιώματα στη King James Version στο Ηνωμένο Βασίλειο."
+"Η Βρετανική Κορώνα διατηρεί δικαιώματα στην King James Version στο Ηνωμένο Βασίλειο."
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -496,7 +496,7 @@ msgid "Settings"
 msgstr "Ρυθμίσεις"
 
 msgid "Welcome. Download a Bible to begin: over 100 public-domain translations in many languages, among them the King James Version (also with Strong's numbers), the World English Bible, the American Standard Version, Luther 1912, the Chinese Union Version and the Reina-Valera."
-msgstr "Καλώς ήρθατε. Κατεβάστε μια Αγία Γραφή για να ξεκινήσετε: πάνω από 100 μεταφράσεις κοινού τομέα σε πολλές γλώσσες, μεταξύ των οποίων η Έκδοση Βασιλιά Ιακώβου (επίσης με τους αριθμούς του Στρονγκ), η Παγκόσμια Αγγλική Βίβλος, η Αμερικανική Τυποποιημένη Έκδοση, η Έκδοση του Λούθηρου του 1912, η Έκδοση της Κινεζικής Ένωσης και η Έκδοση."
+msgstr "Καλώς ήρθατε. Κατεβάστε μια Βίβλο για να ξεκινήσετε: πάνω από 100 μεταφράσεις που είναι κοινό κτήμα σε πολλές γλώσσες, μεταξύ αυτών η King James Version (και με αριθμούς Strong), η World English Bible, η American Standard Version, η Luther 1912, η Chinese Union Version και η Reina-Valera."
 
 msgid "CONTINUE READING"
 msgstr "ΣΥΝΕΧΕΙΑ ΑΝΑΓΝΩΣΗΣ"
@@ -555,7 +555,7 @@ msgid "Reading %d of %d today"
 msgstr "Διαβάζετε %d από %d σήμερα"
 
 msgid "%s %s is not in this translation. Tap the middle of the page and choose another one."
-msgstr "Το %s %s δεν υπάρχει σε αυτή τη μετάφραση. Πατήστε στο μέσο της σελίδας και επιλέξτε άλλη."
+msgstr "Το %s %s δεν υπάρχει σε αυτή τη μετάφραση. Πατήστε στη μέση της σελίδας και επιλέξτε άλλη."
 
 msgid "Day %s done"
 msgstr "Ημέρα %s ολοκληρώθηκε"
@@ -836,7 +836,7 @@ msgid "In"
 msgstr "Αναζήτηση σε"
 
 msgid "Try: “love one another”, “faith hope charity”, “G26” (agapē), “H7225”"
-msgstr "Δοκιμάστε: «αγάπη ο ένας τον άλλον», «πίστη ελπίδα αγάπη», ΑΓ26 (αγάπης), Η7225"
+msgstr "Δοκιμάστε: «love one another», «faith hope charity», «G26» (agapē), «H7225»"
 
 msgid "Words or a phrase"
 msgstr "Λέξεις ή φράσεις"
@@ -851,7 +851,7 @@ msgid "In every translation you have"
 msgstr "Σε κάθε μετάφραση που έχετε"
 
 msgid "Cross references are not downloaded yet: Library > Study tools > Cross references (about 2 MB)."
-msgstr "Οι παραπομπές δεν έχουν μεταφορτωθεί ακόμα: Βιβλιοθήκη > Εργαλεία μελέτης > Παραπομπές (περίπου 2 ΜΒ)."
+msgstr "Οι παραπομπές δεν έχουν ληφθεί ακόμη: Βιβλιοθήκη > Εργαλεία μελέτης > Παραπομπές (περίπου 2 MB)."
 
 msgid "Later"
 msgstr "Αργότερα"
@@ -878,7 +878,7 @@ msgid "Strong's dictionary"
 msgstr "Λεξικό του Στρονγκ"
 
 msgid "The Strong's dictionaries are not downloaded yet: Library > Study tools > Strong's (about 3 MB)."
-msgstr "Τα λεξικά του δεν έχουν μεταφορτωθεί ακόμα: Βιβλιοθήκη > Εργαλεία μελέτης > του (περίπου 3 ΜΒ)."
+msgstr "Τα λεξικά Strong δεν έχουν ληφθεί ακόμη: Βιβλιοθήκη > Εργαλεία μελέτης > Strong (περίπου 3 MB)."
 
 msgid "No entry for %s"
 msgstr "Δεν υπάρχει καταχώρηση για το %s"
@@ -905,7 +905,7 @@ msgid "Every verse with %s"
 msgstr "Κάθε στίχος με %s"
 
 msgid "Download “King James Version” (with Strong's numbers) in the Library"
-msgstr "Κατεβάστε την “Εκδοχή Βασιλιά Ιακώβου” (με τους αριθμούς του Στρονγκ) στη Βιβλιοθήκη"
+msgstr "Κατεβάστε την «King James Version» (με αριθμούς Strong) στη Βιβλιοθήκη"
 
 msgid "Not found"
 msgstr "Δεν βρέθηκε"

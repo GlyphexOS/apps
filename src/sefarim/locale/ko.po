@@ -91,7 +91,7 @@ msgid "Bookmarks and notes"
 msgstr "북마크와 노트"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "책갈피를 추가하거나 메모를 작성하기 위해 읽는 동안 구절을 길게 누르십시오."
+msgstr "읽는 동안 구절을 길게 누르면 북마크하거나 메모를 쓸 수 있습니다."
 
 msgid "History"
 msgstr "기록"
@@ -141,9 +141,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"본문, 번역 및 연결은 유대인의 본문을 수집하는 비영리 도서관인 Sefaria.org에서 가져왔습니다. 각 텍스트는 끝에 나타난 자체 라이선스를 가지고 있습니다.\n"
+"본문, 번역, 연결은 유대 문헌의 비영리 도서관인 Sefaria.org에서 가져왔습니다. 각 본문에는 고유한 라이선스가 있으며, 본문 끝에 표시됩니다.\n"
 "\n"
-"Hebrew 글꼴: Noto Serif Hebrew (SIL Open Font License)."
+"히브리어 글꼴: Noto Serif Hebrew(SIL Open Font License)."
 
 msgid "OK"
 msgstr "좋아요"
@@ -158,7 +158,7 @@ msgid "TODAY'S LEARNING"
 msgstr "오늘의 학습"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Wi-Fi를 켜면 주간 포스트, 다프 요미 등을 볼 수 있습니다."
+msgstr "주간 낭독 부분, 다프 요미 등을 보려면 Wi-Fi를 켜십시오."
 
 msgid "Loading…"
 msgstr "불러오는 중…"
@@ -260,7 +260,7 @@ msgid "This text could not be loaded: %s"
 msgstr "이 텍스트를 불러올 수 없습니다: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi가 꺼져 있습니다. 이전에 읽거나 저장한 텍스트는 그것 없이도 열 수 있습니다."
+msgstr "Wi-Fi가 꺼져 있습니다. 이전에 읽었거나 저장한 본문은 Wi-Fi 없이 열립니다."
 
 msgid "This is the beginning"
 msgstr "이것이 시작입니다"
@@ -287,7 +287,7 @@ msgid "Connections"
 msgstr "연결"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "주석, 사전 및 메모에 대한 구절을 보관하십시오. 가운데를 눌러 메뉴를 엽니다."
+msgstr "구절을 길게 누르면 주석, 사전, 메모가 표시됩니다. 가운데를 탭하면 메뉴가 열립니다."
 
 msgid "The contents could not be loaded: %s"
 msgstr "콘텐츠를 불러올 수 없습니다: %s"
@@ -296,7 +296,7 @@ msgid "Save %s on the reader?"
 msgstr "리더에 %s를 저장하시겠습니까?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "각 부분은 한 번만 로드되므로 Wi-Fi 없이도 전체 책을 읽을 수 있습니다."
+msgstr "각 부분은 한 번만 불러오므로 책 전체를 Wi-Fi 없이 읽을 수 있습니다."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "이미 저장되어 있습니다. 빠진 부분만 불러옵니다."

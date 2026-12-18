@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "“%s” पर मैट्रिक्स सर्वर तक नहीं पहुंच सका। पता और वाई-फाई जाँचें।"
+msgstr "“%s” पर Matrix सर्वर तक नहीं पहुँचा जा सका। पता और वाई-फ़ाई जाँचें।"
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "यह सर्वर केवल एकल साइन-इन की अनुमति देता है। दूसरे उपकरण पर लॉग इन करें, वहां एक लॉगिन टोकन बनाएं (या “टोकन के साथ लॉग इन” का उपयोग करें), और इसे यहाँ प्रविष्ट करें।"
+msgstr "यह सर्वर केवल सिंगल साइन-ऑन की अनुमति देता है। किसी दूसरे डिवाइस पर साइन इन करें, वहाँ एक लॉगिन टोकन बनाएँ (या “टोकन से साइन इन करें” इस्तेमाल करें) और उसे यहाँ दर्ज करें।"
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "कोबो क्लारा एचडी पर ग्लिफ़ेक्सओएस"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s ने कमरे की तस्वीर बदल दी है"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "इस उपकरण को कुंजी मिलने से पहले भेजा गया: अपने अन्य उपकरणों और कुंजी बैकअप के बारे में पूछ रहा है…"
+msgstr "इस डिवाइस के पास कुंजी आने से पहले भेजा गया: आपके दूसरे डिवाइसों और कुंजी बैकअप से माँगा जा रहा है…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "(%s) को डिक्रिप्ट करने में अक्षम"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "टोकन के साथ लॉग इन करें (एकल साइन-इन सर्वर)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "इस उपकरण पर संदेश अंत-से-अंत एन्क्रिप्टेड होते हैं। लॉगइन करने के बाद आप इसे अपने फोन या कंप्यूटर से, या अपनी रिकवरी कुंजी के साथ सत्यापित कर सकते हैं, पुराने एनक्रिप्टेड संदेशों को पढ़ने के लिए।"
+msgstr "संदेश इस डिवाइस पर एंड-टू-एंड एन्क्रिप्टेड हैं। साइन इन के बाद आप इसे अपने फ़ोन या कंप्यूटर से, या रिकवरी कुंजी से सत्यापित कर सकते हैं, ताकि पुराने एन्क्रिप्टेड संदेश पढ़ सकें।"
 
 msgid "Fill in every field first"
 msgstr "पहले हर क्षेत्र को भरें"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "अनलॉक करें"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "रिकवरी कुंजी जिसे आपने सुरक्षित बैकअप सेटअप करने के दौरान सहेजा था (48 अक्षर और अंकों को4के समूह में), या आपका सुरक्षा पासफ्रेज।"
+msgstr "वह रिकवरी कुंजी जो आपने सुरक्षित बैकअप सेट करते समय सहेजी थी (4-4 के समूहों में 48 अक्षर और अंक), या आपका सुरक्षा पासफ़्रेज़।"
 
 msgid "Not unlocked"
 msgstr "अनलॉक नहीं हुआ"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "इस उपकरण की सत्यापित करें"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "अपने एनक्रिप्टेड संदेशों को यहाँ पढ़ने और अन्य लोगों को इस उपकरण पर भरोसा करने के लिए, इसे किसी दूसरे उपकरण से सत्यापित करें जिसमें आप लॉग इन हैं या अपनी रिकवरी कुंजी के साथ।"
+msgstr "अपने एन्क्रिप्टेड संदेश यहाँ पढ़ने के लिए और दूसरों को इस डिवाइस पर भरोसा करने देने के लिए, इसे किसी ऐसे दूसरे डिवाइस से सत्यापित करें जिस पर आप साइन इन हैं, या रिकवरी कुंजी से।"
 
 msgid "Later"
 msgstr "बाद में"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "कोबो पर रद्द"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "अपने फोन या कंप्यूटर पर एलिमेंट (या कोई और मैट्रिक्स ऐप) खोलें। इस उपकरण की पुष्टि करने के लिए एक अनुरोध वहां दिखाई देता है: इसे स्वीकार करें।"
+msgstr "अपने फ़ोन या कंप्यूटर पर Element (या कोई दूसरा Matrix ऐप) खोलें। वहाँ इस डिवाइस को सत्यापित करने का अनुरोध दिखेगा: उसे स्वीकार करें।"
 
 msgid "Waiting for your other device…"
 msgstr "अपने अन्य उपकरण के लिए इंतज़ार कर रहा है…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "अपने अन्य उपकरण से जुड़ रहा है…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "जाँचें कि क्या आपके दूसरे उपकरण में भी वही इमोजीज दिखाई दे रहे हैं, उसी क्रम में:"
+msgstr "जाँचें कि आपका दूसरा डिवाइस वही इमोजी उसी क्रम में दिखा रहा है:"
 
 msgid "Numbers: %s"
 msgstr "संख्याएँ: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "अपने अन्य उपकरण की पुष्टि के लिए इंतज़ार कर रहा है…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "सत्यापित। यह उपकरण अब आपके एनक्रिप्टेड संदेशों को पढ़ सकता है और आपके अन्य उपकरणों द्वारा भरोसा किया जाता है।"
+msgstr "सत्यापित। यह डिवाइस अब आपके एन्क्रिप्टेड संदेश पढ़ सकता है और आपके दूसरे डिवाइस इस पर भरोसा करते हैं।"
 
 msgid "Verification stopped: %s"
 msgstr "सत्यापन रुक गया: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "फिर कोशिश करें"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "इस उपकरण की सत्यापन के लिए किसी अन्य उपकरण का उपयोग करें जिसमें आप लॉग इन हैं (फोन या कंप्यूटर)। आप कुछ इमॉजि की तुलना करेंगे।"
+msgstr "इस डिवाइस को किसी ऐसे दूसरे डिवाइस (फ़ोन या कंप्यूटर) से सत्यापित करें जिस पर आप साइन इन हैं। आप कुछ इमोजी का मिलान करेंगे।"
 
 msgid "Cancel"
 msgstr "रद्द करें"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "पृष्ठभूमि में चलना जारी रखें"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "ऐप को छोड़ने से यह (सूचनाओं के लिए) जुड़ा रहता है। बंद: बाहर निकलने पर इसे बंद कर देता है।"
+msgstr "ऐप छोड़ने पर वह जुड़ा रहता है (सूचनाओं के लिए)। बंद: छोड़ने पर वह बंद हो जाता है।"
 
 msgid "Send read receipts"
 msgstr "पढ़ने की पुष्टि भेजें"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "साइन आउट"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "जब तक आप फिर से सत्यापित नहीं करते, तब तक यहाँ गुप्त संदेश पढ़ने योग्य नहीं होते हैं"
+msgstr "इसके बाद एन्क्रिप्टेड संदेश यहाँ तब तक नहीं पढ़े जा सकेंगे जब तक आप फिर से सत्यापित न करें"
 
 msgid "Sign out of %s?"
 msgstr "%s से लॉग आउट करें?"

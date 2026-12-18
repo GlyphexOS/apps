@@ -91,7 +91,7 @@ msgid "Bookmarks and notes"
 msgstr "书签和笔记"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "读时按住某段文字,以便将其标记为书签或写笔记。"
+msgstr "阅读时长按一段文字，可添加书签或写笔记。"
 
 msgid "History"
 msgstr "历史记录"
@@ -141,9 +141,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"文本、翻译和链接来自 Sefaria.org,一个非营利性的犹太文本图书馆。 每个文本都有自己的许可证，在文本末尾显示。\n"
+"文本、译本和关联来自 Sefaria.org，这是一个非营利的犹太文献图书馆。每篇文本都带有自己的许可，显示在文末。\n"
 "\n"
-"希伯来字体: Noto Serif Hebrew (SIL开放字体许可证 )。"
+"希伯来文字体：Noto Serif Hebrew（SIL Open Font License）。"
 
 msgid "OK"
 msgstr "好了"
@@ -158,7 +158,7 @@ msgid "TODAY'S LEARNING"
 msgstr "今天的学习"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "打开Wi-Fi,查看每周节目、Daf Yomi等。"
+msgstr "打开 Wi-Fi，就能看到每周经文段、Daf Yomi 等内容。"
 
 msgid "Loading…"
 msgstr "正在加载…"
@@ -260,7 +260,7 @@ msgid "This text could not be loaded: %s"
 msgstr "无法加载模块: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi已关闭。 您之前读过的文本,或保存,打开没有它。"
+msgstr "Wi-Fi 已关闭。你以前读过或保存过的文本，无需 Wi-Fi 也能打开。"
 
 msgid "This is the beginning"
 msgstr "这是开始"
@@ -287,7 +287,7 @@ msgid "Connections"
 msgstr "连接"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "保持一个段落的评注,字典和注释。 点击中间的菜单。"
+msgstr "长按一段文字，可查看注释、词典和笔记。点按中间打开菜单。"
 
 msgid "The contents could not be loaded: %s"
 msgstr "无法加载模块: %s"
@@ -296,7 +296,7 @@ msgid "Save %s on the reader?"
 msgstr "将 %s 保存在读卡器上？"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "每个部分只需加载一次,因此无需Wi-Fi即可阅读整本书。"
+msgstr "每个部分只载入一次，因此整本书无需 Wi-Fi 也能阅读。"
 
 msgid "It is already saved; this loads what is missing."
 msgstr "已经保存；这只会加载缺少的部分。"

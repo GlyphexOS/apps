@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "%d अध्याय डाउनलोड करें?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "कि कुछ समय लेता है और कार्ड के कुछ। यह सब पीछे की तरफ चलता रहता है।"
+msgstr "इसमें कुछ समय लगता है और कार्ड की थोड़ी जगह लगती है। यह पृष्ठभूमि में चलता रहता है।"
 
 msgid "From … to …"
 msgstr "यहाँ से … यहाँ तक"
@@ -225,11 +225,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"इस ऐप में कोई स्रोत शामिल नहीं है। समुदाय एक्सटेंशन रिपॉज़िटरी की सूची यहाँ रखता है:\n"
+"यह ऐप बिना स्रोतों के आता है। समुदाय एक्सटेंशन रिपॉज़िटरी की सूची यहाँ रखता है:\n"
 "\n"
 "%s\n"
 "\n"
-"वहाँ से किसी रिपॉज़िटरी का पता कॉपी करें और यहाँ जोड़ें। GlyphexOS का इन साइटों से कोई संबंध नहीं है और वह इनकी जाँच नहीं करता।"
+"वहाँ से किसी रिपॉज़िटरी का पता कॉपी करें, फिर उसे यहाँ जोड़ें। GlyphexOS का इन साइटों से कोई संबंध नहीं है और वह इन्हें जाँचता नहीं।"
 
 msgid "Switch this source off"
 msgstr "इस स्रोत को बंद कर दें"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "स्रोत कैसे काम करते हैं"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>इस ऐप में कोई स्रोत शामिल नहीं है। साइटें <b>एक्सटेंशन रिपॉज़िटरी</b> से आती हैं, वही पते जो Mihon और उससे बने ऐप इस्तेमाल करते हैं: यहाँ एक जोड़ें और मनचाही साइटें चालू करें।</p><p>एक्सटेंशन खुद Android प्रोग्राम हैं और इस रीडर पर नहीं चलते। पर इनमें से अधिकतर उन सैकड़ों साइटों के लिए हैं जो कुछ ही एक जैसी प्रणालियों से बनी हैं, और यह ऐप उन्हें समझता है। कुछ साइटें नहीं चलेंगी: जो केवल पूरे ब्राउज़र को आने देती हैं, और जो जानबूझकर अपने पन्ने छिपाती हैं।</p><p>आप खुद Lua में स्रोत लिखकर <i>.local/share/org.glyphex.mangadl/sources</i> फ़ोल्डर में रख सकते हैं।</p><p>GlyphexOS का किसी साइट या रिपॉज़िटरी से कोई लेना-देना नहीं है। केवल वही डाउनलोड करें जिसकी अनुमति है, और लेखकों का साथ दें: जो पसंद हो उसे खरीदें।</p>"
+msgstr "<p>यह ऐप बिना स्रोतों के आता है। साइटें <b>एक्सटेंशन रिपॉज़िटरी</b> से आती हैं, वही पते जो Mihon और उसके फ़ोर्क इस्तेमाल करते हैं: यहाँ एक जोड़ें और अपनी पसंद की साइटें चालू करें।</p><p>एक्सटेंशन खुद Android प्रोग्राम हैं और इस रीडर पर नहीं चलते। लेकिन उनमें से ज़्यादातर उन्हीं कुछ सिस्टमों से बनी सैकड़ों साइटों को कवर करते हैं, और यह ऐप उन्हें समझता है। कुछ साइटें काम नहीं करेंगी: जो केवल पूरे ब्राउज़र को अंदर आने देती हैं, और जो अपने पेज जानबूझकर छिपाती हैं।</p><p>आप खुद Lua में एक स्रोत लिखकर <i>.local/share/org.glyphex.mangadl/sources</i> फ़ोल्डर में रख सकते हैं।</p><p>GlyphexOS का किसी साइट या रिपॉज़िटरी से कोई लेना-देना नहीं है। केवल वही लोड करें जिसकी आपको अनुमति है, और लेखकों का साथ दें: जो पसंद हो उसे खरीदें।</p>"
 
 msgid "Hold one to switch it off"
 msgstr "इसे बंद करने के लिए एक को पकड़े रखें"
@@ -577,10 +577,10 @@ msgid "Its source is switched off."
 msgstr "इसका स्रोत बंद हो गया है।"
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "इस ऐप में कोई स्रोत शामिल नहीं है। Mihon जैसी एक्सटेंशन रिपॉज़िटरी जोड़ने के लिए ब्राउज़ करें दबाएँ और मनचाही साइटें चुनें।"
+msgstr "यह ऐप बिना स्रोतों के आता है। Mihon जैसी एक्सटेंशन रिपॉज़िटरी जोड़ने के लिए ब्राउज़ करें पर टैप करें और अपनी पसंद की साइटें चुनें।"
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "ब्राउज़ के तहत या खोज के साथ एक मंगा ढूंढें, फिर अध्याय डाउनलोड करें या इसे फॉलो करें। जो श्रृंखला आप देखते हैं, वह यहाँ दिखाई देती है, साथ ही नए अध्यायों की संख्या भी।"
+msgstr "ब्राउज़ करें में या खोज से कोई मंगा ढूँढें, फिर अध्याय डाउनलोड करें या उसे फ़ॉलो करें। आप जिन शृंखलाओं को फ़ॉलो करते हैं वे नए अध्यायों की संख्या के साथ यहाँ दिखती हैं।"
 
 msgid "Browse"
 msgstr "ब्राउज़ करें"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "नए अध्यायों के लिए खोजा गया %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "यह साइट एक वास्तविक ब्राउज़र के लिए जांच करती है और पाठक को अंदर नहीं आने देती है"
+msgstr "यह साइट असली ब्राउज़र की जाँच करती है और रीडर को अंदर नहीं आने देती"
 
 msgid "the site answered %d"
 msgstr "साइट ने जवाब दिया %d"

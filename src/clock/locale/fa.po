@@ -146,7 +146,7 @@ msgid "+ Add city"
 msgstr "+ اضافه کردن شهر"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "شهرهایی را اضافه کنید تا زمان آنها را در کنار شما ببینید: دوستان، خانواده، مکان‌هایی که به آنجا سفر می‌کنید."
+msgstr "شهرها را اضافه کنید تا ساعتشان را کنار ساعت خودتان ببینید: دوستان، خانواده، جاهایی که به آن‌ها سفر می‌کنید."
 
 msgid "Tomorrow"
 msgstr "فردا"
@@ -182,10 +182,10 @@ msgid "Next alarm in %s"
 msgstr "هشدار بعدی در %s است"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "خواننده برای آژیرهای آن، حتی از خواب بیدار می‌شود. چراغ جلویی چشمک می‌زند."
+msgstr "خواننده برای زنگ‌ها بیدار می‌شود، حتی از خواب. نور صفحه چشمک می‌زند."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "هنوز زنگ هشدار نیست. برای بیدار شدن با کوبو خود به “آواتار جدید” ضربه بزنید: این روشن می‌شود و آواتار را نشان می‌دهد تا زمانی که آن را لغو یا تعلیق کنید."
+msgstr "هنوز زنگی نیست. روی «زنگ هشدار جدید» ضربه بزنید تا با Kobo بیدار شوید: روشن می‌شود و زنگ را نشان می‌دهد تا آن را ببندید یا به تعویق بیندازید."
 
 msgid "+ New alarm"
 msgstr "+ هشدار جدید"
@@ -248,7 +248,7 @@ msgid "Paused"
 msgstr "متوقف شده"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "ساعت %s زنگ می‌زند · حتی اگر برنامه را ببندید یا دستگاه خواب باشد"
+msgstr "در %s زنگ می‌زند · حتی اگر برنامه را ببندید یا خواننده در خواب باشد"
 
 msgid "Resume"
 msgstr "ادامه"
@@ -299,7 +299,7 @@ msgid "Reset"
 msgstr "بازنشانی"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "دورها در اینجا ظاهر می‌شوند. ساعت زمانی وقتی که شما برنامه را ببندید یا خواننده به خواب برود، همچنان کار می‌کند."
+msgstr "دورها اینجا ظاهر می‌شوند. وقتی برنامه را می‌بندید یا خواننده به خواب می‌رود، کرنومتر به کار خود ادامه می‌دهد."
 
 msgid "LAP"
 msgstr "دور"
@@ -371,7 +371,7 @@ msgid "TIMER SETTINGS"
 msgstr "تنظیمات زمان‌سنج"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "تنظیمات تایمر لسترن در اینجا ظاهر می‌شود وقتی که لسترن (GlyphexOS 0.9 یا جدیدتر) نصب شده باشد."
+msgstr "وقتی Lectern (GlyphexOS 0.9 یا جدیدتر) نصب شود، تنظیمات زمان‌سنج Lectern اینجا ظاهر می‌شود."
 
 msgid "Usual length"
 msgstr "طول معمول"
@@ -401,7 +401,7 @@ msgid "Clear"
 msgstr "پاک کردن"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "هنگامی که از تایمر در لیسترن استفاده می‌کنید (تایمر در پایین منوی خواندن)، هر جلسه در اینجا فهرست می‌شود."
+msgstr "وقتی از زمان‌سنج در Lectern (زمان‌سنج در پایین منوی مطالعه) استفاده می‌کنید، هر نشست اینجا فهرست می‌شود."
 
 msgid "A book"
 msgstr "یک کتاب"

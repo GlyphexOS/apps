@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "键入您的 Hardcover 应用程序的 Client ID。"
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "这看起来不像客户端ID:复制在hardcover.app/account/developer-apps."
+msgstr "这看起来不像 Client ID：请复制 hardcover.app/account/developer-apps 上你的应用下方显示的那个。"
 
 msgid "no connection"
 msgstr "没有连接"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover 不知道此客户端 ID。 在 hardcover.app/account/developer-apps 下的应用中检查它,然后点击“更改”重新键入。"
+msgstr "Hardcover 不认识这个 Client ID。请在 hardcover.app/account/developer-apps 上你的应用下方核对，然后点按“更改”重新输入。"
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "您的 Hardcover 应用不允许使用代码登录。 在 hardcover.app/account/developer-apps 上编辑它,并打开“设备授权授予 ” 。"
+msgstr "你的 Hardcover 应用不允许用代码登录。请在 hardcover.app/account/developer-apps 编辑它，并打开“Device Authorization Grant”。"
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "你的 Hardcover 应用缺少权限。请在 hardcover.app/account/developer-apps 编辑并勾选：%s。"
+msgstr "你的 Hardcover 应用缺少权限。请在 hardcover.app/account/developer-apps 编辑它，并勾选：%s。"
 
 msgid "no answer"
 msgstr "没有回答"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "个人代币"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "在手机或电脑上,登录到Hardcover并打开 %s 以创建令牌。 给它这些权限: %s."
+msgstr "在手机或电脑上登录 Hardcover，打开 %s 来创建令牌。给它这些权限：%s。"
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "在这里键入令牌,或将其保存为“Hardcover token.txt”在此阅读器的主文件夹(通过USB或FTP)并从该文件中读取。 令牌一旦起作用,文件就会被删除。"
+msgstr "在这里输入令牌，或把它以“Hardcover token.txt”为名保存到这台阅读器的主文件夹（通过 USB 或 FTP），再从文件读取。令牌生效后，文件会被删除。"
 
 msgid "Type the token"
 msgstr "输入令牌"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "跟踪你读过的书,评分和评论书籍,保持阅读目标。 在这本Kobo上阅读时,您的进度会自动转到硬皮书。"
+msgstr "记录你读过的书，给书打分和写书评，设定阅读目标。在这台 Kobo 上阅读时，你的进度会自动同步到 Hardcover。"
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "连接您自己的硬皮应用程序(一次 )"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "在手机或电脑上,登录到Hardcover并打开 %s。"
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "选择“移动、桌面或CLI ” , 任意名称(例如,移动、桌面或CLI) 请在“我的Kobo ” ) ,保持“设备授权授予”打开并勾选: %s. 保存."
+msgstr "选择“Mobile, desktop, or CLI”，名称任意（例如“My Kobo”），保持“Device Authorization Grant”开启，并勾选：%s。保存。"
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "在此键入应用的客户端 ID。 只有你自己:你做的事情都在自己的限制范围之内。"
+msgstr "在这里输入应用的 Client ID。它只属于你：你的操作只在你自己的 Hardcover 范围之内。"
 
 msgid "Type the Client ID"
 msgstr "输入客户端ID"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "使用代码登录"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "您在手机或电脑上进行批准:不需要在Kobo上输入密码。"
+msgstr "你在手机或电脑上批准：不会在 Kobo 上输入任何密码。"
 
 msgid "Your Hardcover app: %s"
 msgstr "您的硬皮应用程序: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "连接到Wi-Fi网络即可查看您的图书。"
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "这个货架上还没有任何东西。 搜索中找到图书,或在Kobo上开始阅读。"
+msgstr "这个书架上还没有东西。在“搜索”中找书，或在这台 Kobo 上开始读一本。"
 
 msgid "%s pages"
 msgstr "%s 页"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "正在搜索 Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "查找任何硬皮书籍,然后设置其状态、评分或添加到列表中。"
+msgstr "在 Hardcover 上找到任意一本书，然后设置它的状态、给它打分或把它加入书单。"
 
 msgid "No books found."
 msgstr "没有找到任何书籍。"
@@ -346,7 +346,7 @@ msgid "Remove from your shelves?"
 msgstr "从货架上拿走？"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "您对此书的评分、评论和阅读量将被删除。"
+msgstr "你在 Hardcover 上对这本书的评分、书评和阅读记录将被删除。"
 
 msgid "Page you are on"
 msgstr "您正在浏览的页面不存在"
@@ -454,7 +454,7 @@ msgid "READING GOALS"
 msgstr "阅读目标"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "还没有阅读目标。 在hardcover.app上设置一个(例如:今年24本书)并在这里跟踪它。"
+msgstr "还没有阅读目标。在 hardcover.app 上设置一个（例如：今年读 24 本书），并在这里跟踪。"
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%2$d 个中的第 %1$d 个 %3$s · %4$s 到 %5$s"

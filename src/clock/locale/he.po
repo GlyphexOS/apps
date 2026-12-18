@@ -146,7 +146,7 @@ msgid "+ Add city"
 msgstr "+ הוסף עיר"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "הוסיפו ערים כדי לראות את הזמן שלהם ליד שלך: חברים, משפחה, המקומות אליהם אתם נוסעים."
+msgstr "הוסף ערים כדי לראות את השעה שלהן לצד שלך: חברים, משפחה, מקומות שאתה מטייל בהם."
 
 msgid "Tomorrow"
 msgstr "מחר"
@@ -182,10 +182,10 @@ msgid "Next alarm in %s"
 msgstr "התרעה הבאה ב-%s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "הקוראים מתעוררים לצלצולי האזעקה שלו, אפילו מהשינה. האור הקדמאי מבהיב."
+msgstr "הקורא מתעורר בשביל השעונים המעוררים, גם משינה. התאורה הקדמית מהבהבת."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "עדיין אין אזעקות. לוחץ על \"הזהרה החדשה\" כדי להתעורר עם קובו שלך: הוא נדלק ומציג את ההזעקה עד שתסיים או תניח אותו."
+msgstr "אין עדיין שעונים מעוררים. הקש על “שעון מעורר חדש” כדי להתעורר עם ה-Kobo: הוא נדלק ומציג את ההתראה עד שתבטל או תדחה."
 
 msgid "+ New alarm"
 msgstr "+ אזעקה חדשה"
@@ -203,7 +203,7 @@ msgid "Edit alarm"
 msgstr "עריכת התרעה"
 
 msgid "New alarm"
-msgstr "אזעקה חדשה"
+msgstr "שעון מעורר חדש"
 
 msgid "Save"
 msgstr "שמירה"
@@ -248,7 +248,7 @@ msgid "Paused"
 msgstr "בשיחה"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "יצלצל ב-%s · גם אם תסגרו את האפליקציה או שהקורא ישן"
+msgstr "מצלצל ב-%s · גם אם תסגור את האפליקציה או שהקורא בשינה"
 
 msgid "Resume"
 msgstr "המשך"
@@ -299,7 +299,7 @@ msgid "Reset"
 msgstr "איפוס"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "הגלגול מופיע כאן. שעון הסטופ נשאר פעיל גם כשאתם סוגרים את האפליקציה או שהקורא נמצא בשינה."
+msgstr "הקפות מופיעות כאן. שעון העצר ממשיך לפעול כשסוגרים את האפליקציה או כשהקורא נכנס לשינה."
 
 msgid "LAP"
 msgstr "הקפה"
@@ -371,7 +371,7 @@ msgid "TIMER SETTINGS"
 msgstr "הגדרות התראה"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "הגדרות התאוצה של Lectern מופיעות כאן ברגע שהתקנתם את Lectern (GlyphexOS 0.9 או חדש יותר)."
+msgstr "הגדרות הטיימר של Lectern יופיעו כאן לאחר התקנת Lectern (GlyphexOS 0.9 ומעלה)."
 
 msgid "Usual length"
 msgstr "אורך רגיל"
@@ -401,7 +401,7 @@ msgid "Clear"
 msgstr "ניקוי"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "כאשר משתמשים בזמן הישיבה ב-Lectern (הזמן נמצא בחלקו התחתון של תפריט הקריאה), כל ישיבה מופיעה כאן."
+msgstr "כשאתה משתמש בטיימר ב-Lectern (טיימר בתחתית תפריט הקריאה), כל מפגש מופיע ברשימה כאן."
 
 msgid "A book"
 msgstr "ספר"

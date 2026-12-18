@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads belum dipasang"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Uji sungguhan memakai aplikasi Downloads (dari App Store). Uji cepat berjalan tanpanya."
+msgstr "Uji sebenarnya memakai aplikasi Unduhan (dari App Store). Uji cepat berfungsi tanpanya."
 
 msgid "OK"
 msgstr "OK"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Uji dengan Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads menerima tautan magnet dari ipleak.net yang tidak mengunduh apa pun: tracker-nya hanya mencatat alamat yang ditunjukkan torrent Anda ke orang lain. Kembali ke sini setelah semenit; hasilnya muncul di bawah. Setelah itu hapus entri “ipleak.net torrent detection” di Downloads."
+msgstr "Unduhan mendapat tautan magnet dari ipleak.net yang tidak mengunduh apa pun: tracker-nya hanya mencatat alamat yang ditunjukkan torrent Anda kepada orang lain. Kembali ke sini setelah semenit; hasilnya muncul di bawah. Setelah itu hapus entri “ipleak.net torrent detection” di Unduhan."
 
 msgid "Cancel"
 msgstr "Batal"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Tutup"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Menampilkan alamat yang dimiliki pembaca dan alamat yang dilihat internet. Menanyakan alamat publik Anda ke ipinfo.io (atau ifconfig.co) dan ke ipleak.net untuk uji torrent, hanya saat Anda membuka aplikasi atau mengetuk tombol. Tidak berafiliasi dengan layanan ini."
+msgstr "Menunjukkan alamat apa yang dimiliki pembaca dan alamat mana yang dilihat internet. Menanyakan ipinfo.io (atau ifconfig.co) alamat publik Anda dan ipleak.net untuk uji torrent, hanya saat Anda membuka aplikasi atau mengetuk tombol. Tidak berafiliasi dengan layanan ini."
 
 msgid "Copied: %s"
 msgstr "Disalin: %s"

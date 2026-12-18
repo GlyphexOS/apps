@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Không thể tiếp cận máy chủ Matrix tại “%s”. Kiểm tra địa chỉ và Wi-Fi."
+msgstr "Không thể kết nối tới máy chủ Matrix tại “%s”. Hãy kiểm tra địa chỉ và Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Máy chủ này chỉ cho phép đăng nhập đơn. Truy cập vào một thiết bị khác, tạo một mã đăng nhập ở đó (hoặc sử dụng “Truy cập với một mã”), và nhập nó vào đây."
+msgstr "Máy chủ này chỉ cho phép đăng nhập một lần (SSO). Hãy đăng nhập trên thiết bị khác, tạo ở đó một token đăng nhập (hoặc dùng “Đăng nhập bằng token”) và nhập vào đây."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS trên Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s đã thay đổi hình ảnh phòng"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Gửi trước khi thiết bị này có chìa khóa: hỏi các thiết bị khác của bạn và bản sao lưu chìa khóa…"
+msgstr "Đã gửi trước khi thiết bị này có khóa: đang hỏi các thiết bị khác của bạn và bản sao lưu khóa…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Không thể giải mã (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Truy cập với một token (máy chủ đăng nhập đơn lẻ)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Thông điệp được mã hóa từ đầu đến cuối trên thiết bị này. Sau khi đăng nhập, bạn có thể xác nhận nó với điện thoại hoặc máy tính của mình, hoặc với chìa khóa khôi phục của bạn, để đọc các tin nhắn đã mã hóa cũ."
+msgstr "Tin nhắn được mã hóa đầu cuối trên thiết bị này. Sau khi đăng nhập, bạn có thể xác minh nó bằng điện thoại hoặc máy tính, hoặc bằng khóa khôi phục, để đọc các tin nhắn mã hóa cũ hơn."
 
 msgid "Fill in every field first"
 msgstr "Đầu tiên điền đầy đủ các ô"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Mở khóa"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Chìa khóa khôi phục mà bạn đã lưu khi thiết lập sao lưu an toàn (48 chữ cái và số trong nhóm 4), hoặc mật khẩu bảo mật của bạn."
+msgstr "Khóa khôi phục bạn đã lưu khi thiết lập sao lưu an toàn (48 chữ cái và chữ số theo nhóm 4), hoặc cụm mật khẩu bảo mật của bạn."
 
 msgid "Not unlocked"
 msgstr "Chưa mở khóa"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Kiểm tra thiết bị này"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Để đọc các tin nhắn mã hóa của bạn ở đây và để người khác tin tưởng thiết bị này, hãy xác thực nó với một thiết bị khác mà bạn đã đăng nhập hoặc với chìa khóa khôi phục."
+msgstr "Để đọc tin nhắn mã hóa của bạn ở đây và để người khác tin thiết bị này, hãy xác minh nó bằng một thiết bị khác đang đăng nhập hoặc bằng khóa khôi phục của bạn."
 
 msgid "Later"
 msgstr "Để sau"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Hủy trên Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Mở Element (hoặc một ứng dụng Matrix khác) trên điện thoại hoặc máy tính. Một yêu cầu xác thực thiết bị này xuất hiện ở đó: chấp nhận nó."
+msgstr "Mở Element (hoặc ứng dụng Matrix khác) trên điện thoại hoặc máy tính. Một yêu cầu xác minh thiết bị này sẽ hiện ở đó: hãy chấp nhận."
 
 msgid "Waiting for your other device…"
 msgstr "Đang chờ thiết bị khác của bạn…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Đang kết nối với thiết bị khác của bạn…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Kiểm tra xem thiết bị khác của bạn có hiển thị cùng một biểu tượng emoji, theo thứ tự tương tự:"
+msgstr "Kiểm tra xem thiết bị kia có hiện cùng các biểu tượng cảm xúc, theo cùng thứ tự không:"
 
 msgid "Numbers: %s"
 msgstr "Số: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Đang chờ thiết bị khác của bạn xác nhận…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Kiểm tra lại. Thiết bị này giờ đây có thể đọc các tin nhắn được mã hóa của bạn và được các thiết bị khác của bạn tin tưởng."
+msgstr "Đã xác minh. Thiết bị này giờ có thể đọc tin nhắn mã hóa của bạn và được các thiết bị khác của bạn tin cậy."
 
 msgid "Verification stopped: %s"
 msgstr "Đã dừng xác minh: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Thử lại"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Xác nhận thiết bị này với một thiết bị khác mà bạn đã đăng nhập (điện thoại hoặc máy tính). Bạn sẽ so sánh một vài emoji."
+msgstr "Hãy xác minh thiết bị này bằng một thiết bị khác đang đăng nhập (điện thoại hoặc máy tính). Bạn sẽ so sánh vài biểu tượng cảm xúc."
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "Tiếp tục chạy ở nền"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Rời ứng dụng sẽ giữ nó được kết nối (cho thông báo). Tắt: khi rời khỏi."
+msgstr "Rời ứng dụng sẽ giữ nó vẫn kết nối (để nhận thông báo). Tắt: rời ứng dụng sẽ đóng nó."
 
 msgid "Send read receipts"
 msgstr "Gửi xác nhận đọc"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "Đã đăng xuất"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Thông điệp được mã hóa không thể đọc ở đây sau đó trừ khi bạn xác thực lại"
+msgstr "Sau đó các tin nhắn mã hóa không đọc được ở đây trừ khi bạn xác minh lại"
 
 msgid "Sign out of %s?"
 msgstr "Ra khỏi %s?"

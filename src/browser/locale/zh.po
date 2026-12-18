@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "使用 %s 搜索或键入地址"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "私人浏览:不保留历史记录,并且在关闭浏览器时会忘记cookie。"
+msgstr "隐私浏览：不保留历史记录，关闭浏览器后 Cookie 会被清除。"
 
 msgid "Recently visited"
 msgstr "最近访问过"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "没有互联网连接"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi 是 %s。 在“设置”>“Wi-Fi与FTP”中连接到网络,然后轻点“重试 ”。"
+msgstr "Wi-Fi %s。请在“设置 > Wi-Fi 与 FTP”中连接网络，然后点按“重试”。"
 
 msgid "on but not connected"
 msgstr "开启但未连接"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"有人可能在假装是这个网站。 如果您信任它(例如,在您自己的网络上的设备 ) , 那么您可以继续。"
+"可能有人在冒充这个网站。如果你信任它（例如你自己网络中的设备），仍然可以继续。"
 
 msgid "Site not found"
 msgstr "网站未找到"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "网站正在检查完整版浏览器"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "此网站在打开之前会检查浏览器。 检查在这里运行,通常需要几秒钟;如果它不断返回,则表示网站不接受该浏览器。"
+msgstr "这个网站在打开之前会检查浏览器。检查在这里运行，通常需要几秒钟；如果它一直重复出现，说明该网站不接受这个浏览器。"
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "此网站使用JavaScript检查浏览器,在浏览器设置中关闭。"
+msgstr "这个网站用 JavaScript 检查浏览器，而 JavaScript 在浏览器设置中已关闭。"
 
 msgid "This page is still building itself"
 msgstr "此页面仍在建设中,请稍后再来"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "此页面可能需要 JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "它的脚本正在运行. 如果没有显示任何内容,请尝试阅读器视图或存档副本。"
+msgstr "它的脚本正在运行。如果什么都没出现，请试试阅读视图或存档副本。"
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "没有脚本的内容很少。 在浏览器设置中打开JavaScript,或者尝试阅读器视图。"
+msgstr "没有脚本时只收到很少的内容。请在浏览器设置中打开 JavaScript，或试试阅读视图。"
 
 msgid "Archived copy"
 msgstr "存档副本"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“下载”在后台检索它,并可以恢复(需要您登录的链接只能使用 Save )。"
+"“下载”会在后台获取，并且可以续传（需要登录的链接只能用“保存”）。"
 
 msgid "Cancel"
 msgstr "取消"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "书签(按住可移除 )"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "还没有书签。 打开网页上的菜单,选择“将此页面加入书签 ”。"
+msgstr "还没有书签。在页面上打开菜单，选择“将此页面加入书签”。"
 
 msgid "Clear"
 msgstr "清除"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "滚动"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "上下拖动页面而不是翻页。也可以用底部栏里的按钮。"
+msgstr "上下拖动页面，而不是翻页。底部栏里的按钮也可以切换。"
 
 msgid "Private browsing"
 msgstr "私人浏览"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "需要保持登录状态"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "许多网站和浏览器检查都需要;关闭:更快、更安静的页面"
+msgstr "许多网站和浏览器检查都需要它；关闭后页面更快、更安静"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "首先使用安全连接(HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"GlyphexOS自己的网页引擎:HTML、CSS(包括flexbox、媒体查询和变量 ) 、 图片(JPEG、PNG、GIF ) 、 安全连接(TLS 1.2 ) 、 Cookie、表单、广告拦截和读者视图。\n"
+"GlyphexOS 自己的网页引擎：HTML、CSS（包括 flexbox、媒体查询和变量）、图片（JPEG、PNG、GIF）、安全连接（TLS 1.2）、Cookie、表单、广告拦截和阅读视图。\n"
 "\n"
-"它运行JavaScript(QuickJS:现代JavaScript、DOM、fetch、WebSockets、canvas、存储 ) , 因此大多数网站和浏览器检查都能正常工作。 没有WebGL、视频或音频,E Ink上最多每秒重绘两次页面。 在这些设置中关闭JavaScript,以便读取更快、更安静。"
+"它运行 JavaScript（QuickJS：现代 JavaScript、DOM、fetch、WebSocket、canvas、存储），因此大多数网站和浏览器检查都能工作。没有 WebGL、视频和音频，在电子墨水屏上页面每秒最多重绘两次。要更快更安静地阅读，请在这些设置中关闭 JavaScript。"
 
 msgid "Browser settings"
 msgstr "浏览器设置"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "此链接需要 JavaScript(在浏览器设置中关闭 )"
+msgstr "这个链接需要 JavaScript（已在浏览器设置中关闭）"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "电子邮件和电话链接无法在这里打开"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google 搜索需要它的脚本：改为通过 Startpage 显示其结果"
+msgstr "Google 的搜索需要它自己的脚本：正在通过 Startpage 显示其结果"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "安装下载应用程序以打开磁铁链接"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "前往"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "键入要搜索的词语,使用 %s 或地址(如 gutenberg.org.cn)进行搜索。"
+msgstr "输入要用 %s 搜索的词，或输入像 gutenberg.org 这样的地址。"
 
 msgid "Search or enter address"
 msgstr "搜索或输入地址"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "这个按钮在这里什么都不做"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "此按钮需要JavaScript(在浏览器设置中关闭 )"
+msgstr "这个按钮需要 JavaScript（已在浏览器设置中关闭）"
 
 msgid "Password"
 msgstr "密码"
@@ -567,10 +567,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo 要求进行机器人验证：改为加载它的简洁结果"
+msgstr "DuckDuckGo 要求进行机器人检查：改为加载它的简易结果"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "此网站的脚本在这里出错：页面不带脚本显示"
+msgstr "这个网站的脚本在这里失败了：正在不带脚本地显示页面"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo 简体版"

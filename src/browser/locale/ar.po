@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "ابحث باستخدام %s أو أدخل عنوانا"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "التصفح الخاص: لا يتم الاحتفاظ بالتاريخ ويتم نسيان ملفات تعريف الارتباط عندما تغلق المتصفح."
+msgstr "التصفح الخاص: لا يُحفظ أي سجل وتُنسى ملفات تعريف الارتباط عند إغلاق المتصفح."
 
 msgid "Recently visited"
 msgstr "تمت زيارتها مؤخرا"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "لا اتصال بالإنترنت"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "الشبكة اللاسلكية هي %s. اتصال بشبكة في الإعدادات > الواي فاي و FTP، ثم انقر على محاولة مرة أخرى."
+msgstr "واي فاي %s. اتصل بشبكة من الإعدادات > واي فاي وFTP ثم انقر على إعادة المحاولة."
 
 msgid "on but not connected"
 msgstr "يعمل ولكنه غير موصول"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"قد يتظاهر شخص ما بأنه هذا الموقع، فمن الممكن أن يكون هناك أشخاص يحاولون اختراقه. وإذا كنت تثق به (على سبيل المثال، جهاز على شبكتك الخاصة)، يمكنك الاستمرار على أي حال."
+"قد ينتحل أحدهم صفة هذا الموقع. إن كنت تثق به (مثل جهاز في شبكتك أنت) فيمكنك المتابعة رغم ذلك."
 
 msgid "Site not found"
 msgstr "لم يُعثر على الموقع"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "يقوم الموقع بالتحقق من وجود متصفح كامل"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "يتحقق هذا الموقع من المتصفح قبل أن يفتحه. يجري التحقق هنا وعادة ما يستغرق بضعة ثوان؛ إذا استمر في العودة، فإن الموقع لا يقبل هذا المتصفح."
+msgstr "يفحص هذا الموقع المتصفح قبل أن يُفتح. يعمل الفحص هنا وغالبًا يستغرق بضع ثوانٍ؛ وإن ظل يتكرر فالموقع لا يقبل هذا المتصفح."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "يتحقق هذا الموقع من المتصفح باستخدام جافا سكريبت، الذي تم تعطيله في إعدادات المتصفح."
+msgstr "يفحص هذا الموقع المتصفح بواسطة JavaScript، وهي متوقفة في إعدادات المتصفح."
 
 msgid "This page is still building itself"
 msgstr "لا تزال هذه الصفحة في طور البناء، ولا تزال قيد التطوير"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "قد تتطلب هذه الصفحة جافا سكريبت"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "وبرامجه النصية قيد التشغيل. إذا لم يظهر شيء، حاول عرض قارئ أو نسخة محفوظة."
+msgstr "سكربتات الموقع قيد التشغيل. إن لم يظهر شيء فجرّب وضع القراءة أو نسخة مؤرشفة."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "لم يصل سوى القليل من المحتوى دون النصوص. شغل جافا سكريبت في إعدادات المتصفح، أو جرب عرض القارئ."
+msgstr "وصل محتوى قليل بدون السكربتات. شغّل JavaScript في إعدادات المتصفح أو جرّب وضع القراءة."
 
 msgid "Archived copy"
 msgstr "نسخة مؤرشفة"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"\"التنزيل\" يأخذه في الخلفية ويمكن أن يستأنفه (الروابط التي تحتاج إلى أن تكون قد وقعت فقط تعمل مع حفظ)."
+"تنزّله «التنزيلات» في الخلفية ويمكنها استئنافه (الروابط التي تحتاج إلى تسجيل دخول لا تعمل إلا مع حفظ)."
 
 msgid "Cancel"
 msgstr "إلغاء"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "علامات التبويب (احمل لإزالتها)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "لا توجد علامات بعد. افتح القائمة على صفحة واختر \"إضافة علامة إلى هذه الصفحة\"."
+msgstr "لا توجد علامات مرجعية بعد. افتح القائمة في صفحة واختر «ضع علامة على هذه الصفحة»."
 
 msgid "Clear"
 msgstr "مسح"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "التمرير"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "اسحب الصفحات إلى الأعلى والأسفل بدل قلبها. وكذلك بالزر في الشريط السفلي."
+msgstr "اسحب الصفحات للأعلى والأسفل بدل تقليبها. وكذلك الزر في الشريط السفلي."
 
 msgid "Private browsing"
 msgstr "التصفح الخاص"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "يلزم أن تبقى متصلاً"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "مطلوب من قبل العديد من المواقع وتحققات المتصفح؛ غير متوفر: صفحات أسرع وأكثر هدوءا"
+msgstr "تحتاجه مواقع كثيرة وفحوص المتصفح؛ إيقاف: صفحات أسرع وأهدأ"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "استخدم الاتصالات الآمنة أولا (HTTPS) - استخدم اتصالات آمنة أولاً (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"محرك الويب الخاص بنظام غليفكس أو إس: HTML، CSS (بما في ذلك المربع المرن، واستفسارات الوسائط والمتغيرات)، والصور (JPEG، PNG، GIF)، والاتصالات الآمنة (TLS 1.2)، وملفات تعريف الارتباط، والنماذج، وحظر الإعلانات، وعرض قارئ.\n"
+"محرّك الويب الخاص بـ GlyphexOS: HTML وCSS (بما في ذلك flexbox واستعلامات الوسائط والمتغيرات) والصور (JPEG وPNG وGIF) والاتصالات الآمنة (TLS 1.2) وملفات تعريف الارتباط والنماذج وحظر الإعلانات ووضع القراءة.\n"
 "\n"
-"وهو يقوم بتشغيل جافا سكريبت (QuickJS: جافا سكريبت الحديثة، وDOM، والحصول على، وصناديق الويب، والقماش، والتخزين)، وبالتالي فإن معظم المواقع ومراجعات المتصفح تعمل. ولا توجد تقنية WebGL أو فيديو أو صوت، وتعيد الصفحات رسمها مرتين في الثانية على الأكثر على E Ink. قم بإيقاف تشغيل JavaScript في هذه الإعدادات من أجل قراءة أسرع وأكثر هدوءا."
+"يشغّل JavaScript (QuickJS: JavaScript حديثة وDOM وfetch وWebSockets وcanvas والتخزين)، فتعمل معظم المواقع وفحوص المتصفح. لا يوجد WebGL ولا فيديو ولا صوت، وتُعاد رسم الصفحات على الحبر الإلكتروني مرتين في الثانية على الأكثر. أوقف JavaScript في هذه الإعدادات لقراءة أسرع وأهدأ."
 
 msgid "Browser settings"
 msgstr "إعدادات المتصفح"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "يتطلب هذا الرابط تشغيل جافا سكريبت (مطفأ في إعدادات المتصفح)"
+msgstr "يحتاج هذا الرابط إلى JavaScript (متوقفة في إعدادات المتصفح)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "لا يمكن فتح الروابط الخاصة بالبريد الإلكتروني والهاتف هنا"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "يحتاج Google إلى نصوصه البرمجية للبحث: تُعرض نتائجه عبر Startpage"
+msgstr "يحتاج Google إلى سكربتاته لعمليات البحث: تُعرض نتائجه عبر Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "قم بتثبيت تطبيق التنزيلات لفتح الروابط المغناطيسية"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "انتقال"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "اكتب الكلمات التي تريد البحث عنها باستخدام %s، أو عنوان مثل gutenberg.org."
+msgstr "اكتب كلمات للبحث بواسطة %s، أو عنوانًا مثل gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "البحث أو إدخال العنوان"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "لا يقوم هذا الزر بأي شيء هنا"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "يتطلب هذا الزر جافا سكريبت (مطفأ في إعدادات المتصفح)"
+msgstr "يحتاج هذا الزر إلى JavaScript (متوقفة في إعدادات المتصفح)"
 
 msgid "Password"
 msgstr "كلمة المرور"
@@ -572,10 +572,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "طلب DuckDuckGo التحقق من أنك لست روبوتًا: تُحمَّل نتائجه البسيطة بدلًا من ذلك"
+msgstr "طلب DuckDuckGo فحصًا للتحقق من أنك لست روبوتًا: تُحمَّل نتائجه البسيطة بدلًا من ذلك"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "فشلت النصوص البرمجية لهذا الموقع هنا: تُعرض الصفحة دونها"
+msgstr "فشلت سكربتات هذا الموقع هنا: تُعرض الصفحة بدونها"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "התאחד · מחובר"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "· לא ניתן להגיע אליו כעת (אותו Wi-Fi? (האם ניתן להשתמש ב-KDE Connect?"
+msgstr "מצומד · לא זמין כרגע (אותו Wi-Fi? האם KDE Connect פועל?)"
 
 msgid "Found in your network · not paired"
 msgstr "נמצא ברשת שלך · לא זוהה"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "שגיאה לא ידועה"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "ה-Wi-Fi כבוי או לא מחובר: המחשבים יכולים למצוא את הקרן רק ברשת Wi-Fi."
+msgstr "ה-Wi-Fi כבוי או לא מחובר: מחשבים מוצאים את הקורא רק ב-Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "נראה כ-\"%s\" ב-KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "עדיין לא נמצא מחשב.\n"
 "\n"
-"התקן את KDE Connect במחשב שלך (לינוקס: חבילת kdeconnect; חלונות ומוקוס: kdeconnect.kde.org; גנוום: הרחבה GSConnect) ושמור אותו באותו Wi-Fi כמו הקריא. לאחר מכן, הקריאה מופיעה ברשימת המכשירים שלה כ\"%s\": התאימו אותה משם או מכאן."
+"התקן את KDE Connect במחשב (Linux: החבילה kdeconnect; ‏Windows ו-macOS: ‏kdeconnect.kde.org; ‏GNOME: ההרחבה GSConnect) והשאר אותו באותה רשת Wi-Fi כמו הקורא. הקורא יופיע אז ברשימת ההתקנים שלו בשם “%s”: צמד משם או מכאן."
 
 msgid "Accept"
 msgstr "אישור"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "לזיין את %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "המחשב יכול אז לשלוח קבצים ומקלדת לקריאה זו, ויודע מה אתה עותק כאן. ניתן לקבל רק אם ביקשתם זאת על המחשב הזה, אבל זה לא אומר שזה לא אפשרי."
+msgstr "אז המחשב יכול לשלוח קבצים ואת הלוח שלו אל הקורא הזה, ולקבל את מה שתעתיק כאן. אשר רק אם ביקשת זאת במחשב ההוא."
 
 msgid "Paired with %s"
 msgstr "התאמן עם %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "לקבל את הבקשה על המחשב"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "בקשה לזיוף עברה את הזמן המוגדר: הזיז מחדש מהמחשב"
+msgstr "בקשת הצימוד פגה: צמד שוב מהמחשב"
 
 msgid "Sending…"
 msgstr "שליחה…"

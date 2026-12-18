@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Nhập ID Khách hàng của ứng dụng Hardcover."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Trông nó không giống với ID Khách hàng: sao chép cái được hiển thị dưới ứng dụng của bạn tại hardcover.app/account/developer-apps."
+msgstr "Đó không giống Client ID: hãy sao chép cái hiện bên dưới ứng dụng của bạn tại hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "không có kết nối"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Kiểm tra nó dưới ứng dụng của bạn tại hardcover.app/account/developer-apps, sau đó nhấn “Change” để nhập lại. Hardcover không biết ID Khách hàng này."
+msgstr "Hardcover không nhận ra Client ID này. Hãy kiểm tra nó bên dưới ứng dụng của bạn tại hardcover.app/account/developer-apps, rồi nhấn “Thay đổi” để nhập lại."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Ứng dụng Hardcover của bạn không cho phép đăng nhập bằng mã. Sửa nó tại hardcover.app/account/developer-apps và bật “Device Authorization Grant”."
+msgstr "Ứng dụng Hardcover của bạn không cho phép đăng nhập bằng mã. Hãy sửa nó tại hardcover.app/account/developer-apps và bật “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Ứng dụng Hardcover của bạn thiếu quyền. Hãy sửa tại hardcover.app/account/developer-apps và đánh dấu: %s."
+msgstr "Ứng dụng Hardcover của bạn thiếu quyền. Hãy sửa nó tại hardcover.app/account/developer-apps và đánh dấu: %s."
 
 msgid "no answer"
 msgstr "không trả lời"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Mã số cá nhân"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Trên điện thoại hoặc máy tính, đăng nhập vào Hardcover và mở %s để tạo một token. Cho phép các quyền như sau: %s."
+msgstr "Trên điện thoại hoặc máy tính, đăng nhập Hardcover và mở %s để tạo token. Cấp cho nó các quyền sau: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Nhập mã token ở đây, hoặc lưu nó với tên “Hardcover token.txt” trong thư mục chủ của máy đọc (bằng USB hoặc FTP) và đọc từ file. Tập tin sẽ bị xóa khi token hoạt động."
+msgstr "Nhập token vào đây, hoặc lưu thành “Hardcover token.txt” trong thư mục chính của máy đọc này (qua USB hoặc FTP) và đọc từ tệp. Tệp bị xóa ngay khi token hoạt động."
 
 msgid "Type the token"
 msgstr "Nhập mã token"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Theo dõi những gì bạn đọc, đánh giá và bình luận sách, giữ mục tiêu đọc. Trong khi bạn đọc trên Kobo này, tiến độ của bạn sẽ tự động chuyển sang Hardcover."
+msgstr "Theo dõi những gì bạn đọc, chấm điểm và đánh giá sách, đặt mục tiêu đọc. Khi bạn đọc trên chiếc Kobo này, tiến độ của bạn tự động được gửi tới Hardcover."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Kết nối ứng dụng Hardcover của riêng bạn (một lần)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Trên điện thoại hoặc máy tính, đăng nhập vào Hardcover và mở %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Chọn “Mobile, desktop, or CLI”, bất kỳ tên nào (ví dụ như Mobile, desktop, or CLI). “My Kobo”), giữ “Device Authorization Grant” bật và đánh dấu: %s. Giữ lại."
+msgstr "Chọn “Mobile, desktop, or CLI”, một tên bất kỳ (ví dụ “My Kobo”), để “Device Authorization Grant” bật và đánh dấu: %s. Lưu lại."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Nhập ID Client của ứng dụng ở đây. Nó chỉ thuộc về bạn: những gì bạn làm vẫn nằm trong giới hạn của mình."
+msgstr "Nhập Client ID của ứng dụng vào đây. Nó chỉ của riêng bạn: những gì bạn làm nằm trong giới hạn Hardcover của chính bạn."
 
 msgid "Type the Client ID"
 msgstr "Nhập ID Khách hàng"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Đăng nhập bằng mã"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Bạn chấp thuận trên điện thoại hoặc máy tính: không có mật khẩu nào được gõ lên Kobo."
+msgstr "Bạn chấp thuận trên điện thoại hoặc máy tính: không có mật khẩu nào được nhập trên Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Ứng dụng Hardcover của bạn: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Kết nối với Wi-Fi để xem sách của bạn."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Chưa có gì trên kệ này. Tìm sách trong Tìm kiếm, hoặc bắt đầu đọc một cuốn sách trên Kobo này."
+msgstr "Kệ này chưa có gì. Tìm sách trong Tìm kiếm, hoặc bắt đầu đọc một cuốn trên chiếc Kobo này."
 
 msgid "%s pages"
 msgstr "%s trang"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Đang tìm trên Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Tìm bất kỳ cuốn sách nào trên Hardcover, sau đó đặt trạng thái của nó, đánh giá nó hoặc thêm vào danh sách."
+msgstr "Tìm bất kỳ cuốn sách nào trên Hardcover, rồi đặt trạng thái, chấm điểm hoặc thêm nó vào một danh sách."
 
 msgid "No books found."
 msgstr "Không tìm thấy sách nào."
@@ -346,7 +346,7 @@ msgid "Remove from your shelves?"
 msgstr "- Lấy khỏi kệ hàng của anh?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Xếp hạng, nhận xét và các lần đọc cuốn sách này của bạn trên Hardcover sẽ bị xóa."
+msgstr "Điểm, đánh giá và các lần đọc cuốn sách này của bạn trên Hardcover bị xóa."
 
 msgid "Page you are on"
 msgstr "Trang bạn đang xem"
@@ -454,7 +454,7 @@ msgid "READING GOALS"
 msgstr "ĐỌC CÁC BÀN THẮNG"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Vẫn chưa có mục tiêu đọc. Đặt một trong số đó trên hardcover.app (ví dụ: 24 cuốn sách năm nay) và theo dõi nó ở đây."
+msgstr "Chưa có mục tiêu đọc. Đặt một mục tiêu tại hardcover.app (ví dụ: 24 cuốn trong năm nay) và theo dõi nó ở đây."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d trong %d %s · %s đến %s"

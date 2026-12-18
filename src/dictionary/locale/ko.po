@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "여기에 검색한 단어가 나타납니다."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "정의에 별을 눌러서 단어를 여기에 보관하십시오. 즐겨찾기는 또한 플래시카드입니다."
+msgstr "정의에서 별을 탭하면 그 단어가 여기에 저장됩니다. 즐겨찾기는 단어 카드이기도 합니다."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "레크터에서 읽는 동안 찾아본 단어가 여기에 나타나며, 그 단어가 나온 책도 함께 나타납니다."
+msgstr "Lectern에서 읽다가 찾아본 단어가 출처 책과 함께 여기에 나타납니다."
 
 msgid "Clear"
 msgstr "지우기"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "플래시카드"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "단어 카드는 즐겨찾기한 단어와 읽으면서 찾아본 단어입니다. 추가하려면 뜻풀이에서 단어에 별표를 하세요."
+msgstr "단어 카드는 즐겨찾는 단어와 읽는 중에 찾아본 단어입니다. 정의 화면에서 단어에 별을 달면 추가됩니다."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "단어 카드는 즐겨찾기한 단어입니다. 추가하려면 뜻풀이에서 단어에 별표를 하세요."
+msgstr "단어 카드는 즐겨찾는 단어입니다. 정의 화면에서 단어에 별을 달면 추가됩니다."
 
 msgid "OK"
 msgstr "좋아요"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "사전"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "사전이 설치되지 않았습니다. USB 또는 FTP를 통해 StarDict 사전(.ifo, .idx 및 .dict 또는 .dict.dz 파일)을 Dictionaries 폴더(/home/reader/Dictionaries)에 복사합니다."
+msgstr "설치된 사전이 없습니다. StarDict 사전(.ifo, .idx, .dict 또는 .dict.dz 파일)을 USB나 FTP로 Dictionaries 폴더(/home/reader/Dictionaries)에 복사하십시오."
 
 msgid "Help"
 msgstr "도와줘요"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS는 StarDict 사전을 읽습니다.\n"
+"GlyphexOS는 StarDict 사전을 읽습니다. .ifo, .idx, .dict(또는 .dict.dz) 파일을 폴더째로 또는 낱개로 USB나 FTP를 통해 카드의 Dictionaries(/home/reader/Dictionaries)에 복사한 다음 “다시 검색”을 탭하십시오.\n"
 "\n"
-"사전을 탭하여 켜거나 끄고, 길게 눌러 위로 이동합니다(결과는 이 순서대로 표시됨). 레크터는 같은 사전을 사용한다."
+"사전을 탭하면 켜고 끌 수 있고, 길게 누르면 위로 올라갑니다(결과는 이 순서로 표시됩니다). Lectern도 같은 사전을 사용합니다."
 
 msgid "Rescan"
 msgstr "다시 검색"

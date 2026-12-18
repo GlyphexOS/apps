@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "पसंदीदा और नोट्स"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "इसे पसंदीदा बनाने या एक नोट लिखने के लिए पढ़ते समय किसी पद को पकड़े रखें।"
+msgstr "पढ़ते समय बुकमार्क करने या नोट लिखने के लिए किसी अंश को देर तक दबाएँ।"
 
 msgid "History"
 msgstr "इतिहास"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"ये पाठ, अनुवाद और संदर्भ Sefaria.org से आते हैं जो यहूदी पाठों का एक गैर-लाभकारी पुस्तकालय है। प्रत्येक पाठ में अपनी लाइसेंस होती है, जो अंत में दिखाई देती है।\n"
+"पाठ, अनुवाद और संबंध Sefaria.org से आते हैं, जो यहूदी ग्रंथों का एक गैर-लाभकारी पुस्तकालय है। हर पाठ का अपना लाइसेंस है, जो उसके अंत में दिखता है।\n"
 "\n"
-"हिब्रू फ़ॉन्ट: नोटो सेरिफ़ हिब्रू (एसआईएल ओपन फ़ॉन्ट लाइसेंस)।"
+"इब्रानी फ़ॉन्ट: Noto Serif Hebrew (SIL Open Font License)।"
 
 msgid "OK"
 msgstr "ठीक है"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "आज की सीख"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "साप्ताहिक भाग, दफ योमी और अधिक देखने के लिए वाई-फाई पर स्विच करें।"
+msgstr "साप्ताहिक अंश, दफ़ योमी और बहुत कुछ देखने के लिए वाई-फ़ाई चालू करें।"
 
 msgid "Loading…"
 msgstr "लोड हो रहा है…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "यह पाठ लोड नहीं किया जा सका: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "वाई-फाई बंद है। जो पाठ आपने पहले पढ़ा है या सहेजा है, उन्हें बिना इसकी मदद के खोलें।"
+msgstr "वाई-फ़ाई बंद है। जो पाठ आपने पहले पढ़े या सहेजे हैं वे उसके बिना खुलते हैं।"
 
 msgid "This is the beginning"
 msgstr "यह तो शुरुआत है"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "कनेक्शन"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "अपने टिप्पणियों, शब्दकोश और नोट्स के लिए एक पद रखें। मेन्यू के लिए बीच में टैप करें।"
+msgstr "टीकाओं, शब्दकोश और नोट के लिए किसी अंश को देर तक दबाएँ। मेनू के लिए बीच में टैप करें।"
 
 msgid "The contents could not be loaded: %s"
 msgstr "विषयवस्तु लोड नहीं की जा सकी: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "%s को रीडर पर सहेजें?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "हर भाग एक बार लोड किया जाता है, इसलिए पूरी किताब को वाई-फाई के बिना पढ़ा जा सकता है।"
+msgstr "हर हिस्सा एक बार लोड होता है, इसलिए पूरी किताब वाई-फ़ाई के बिना पढ़ी जा सकती है।"
 
 msgid "It is already saved; this loads what is missing."
 msgstr "यह पहले से सहेजा है; इससे केवल बाकी हिस्सा लोड होगा।"

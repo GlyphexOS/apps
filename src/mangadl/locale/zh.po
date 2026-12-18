@@ -81,7 +81,7 @@ msgid "Download %d chapters?"
 msgstr "下载 %d 章节？"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "这需要一段时间,一些卡。 它在后台运行，并且会继续。"
+msgstr "这需要一些时间，也会占用一点存储卡空间。它会在后台继续。"
 
 msgid "From … to …"
 msgstr "从…"
@@ -222,11 +222,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"本应用不附带任何来源。社区在此维护扩展仓库列表：\n"
+"这个应用不带任何来源。社区在下面这个地址维护着扩展仓库的列表：\n"
 "\n"
 "%s\n"
 "\n"
-"在那里复制仓库地址，然后添加到这里。GlyphexOS 与这些网站没有关系，也不对其进行审核。"
+"请在那里复制一个仓库的地址，再添加到这里。GlyphexOS 与这些网站没有任何关系，也不检查它们。"
 
 msgid "Switch this source off"
 msgstr "关闭此源"
@@ -254,7 +254,7 @@ msgid "How sources work"
 msgstr "来源如何工作"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>本应用不附带任何来源。网站来自<b>扩展仓库</b>，也就是 Mihon 及其衍生应用使用的地址：在这里添加一个，然后开启你想要的网站。</p><p>扩展本身是 Android 程序，无法在本阅读器上运行。但大多数扩展对应的是用少数几种相同系统搭建的数百个网站，而本应用能识别这些系统。有些网站无法使用：只允许完整浏览器访问的，以及故意隐藏页面的。</p><p>你可以用 Lua 自己编写来源，放入 <i>.local/share/org.glyphex.mangadl/sources</i> 文件夹。</p><p>GlyphexOS 与任何网站或仓库都没有关系。请只下载允许你下载的内容，并支持作者：购买你喜爱的作品。</p>"
+msgstr "<p>这个应用不带任何来源。网站来自<b>扩展仓库</b>，也就是 Mihon 及其衍生版本使用的同样地址：在这里添加一个，再打开想要的网站。</p><p>扩展本身是 Android 程序，不能在这台阅读器上运行。但其中大多数覆盖了用同样几种系统搭建的数百个网站，而这个应用能识别它们。有些网站无法使用：只放行完整浏览器的，以及故意隐藏页面的。</p><p>你也可以用 Lua 自己写一个来源，放进 <i>.local/share/org.glyphex.mangadl/sources</i> 文件夹。</p><p>GlyphexOS 与任何网站或仓库都没有关系。只加载你有权加载的内容，并支持作者：喜欢的作品请购买。</p>"
 
 msgid "Hold one to switch it off"
 msgstr "按住一个键可关机"
@@ -571,10 +571,10 @@ msgid "Its source is switched off."
 msgstr "电源关闭."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "本应用不附带任何来源。点按“浏览”添加 Mihon 所用的那种扩展仓库，并选择你想要的网站。"
+msgstr "这个应用不带任何来源。点按“浏览”来添加扩展仓库（Mihon 使用的那种），并选择想要的网站。"
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "在浏览或搜索下找到漫画,然后下载章节或关注它。 您关注的系列会在这里显示,并且有新章节数量。"
+msgstr "在“浏览”中或用搜索找到一部漫画，然后下载章节或关注它。你关注的系列会显示在这里，并带有新章节的数量。"
 
 msgid "Browse"
 msgstr "浏览"
@@ -586,7 +586,7 @@ msgid "Looked for new chapters %s"
 msgstr "查找新章节 %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "此网站检查是否有真正的浏览器,并且不会让读者进入"
+msgstr "这个网站会检查是否是真正的浏览器，不让阅读器进入"
 
 msgid "the site answered %d"
 msgstr "该网站回答 %d"

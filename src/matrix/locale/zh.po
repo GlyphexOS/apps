@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "无法在 “ %s” 上访问 Matrix 服务器。 检查地址和Wi-Fi。"
+msgstr "无法连接到“%s”上的 Matrix 服务器。请检查地址和 Wi-Fi。"
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "此服务器仅允许单点登录。 登录另一台设备,在那里创建一个登录令牌(或使用“使用令牌登录 ” ) ,然后在这里输入。"
+msgstr "这个服务器只允许单点登录。请在另一台设备上登录，在那里创建一个登录令牌（或使用“用令牌登录”），然后在这里输入。"
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HD上的GlyphexOS"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s 更改了房间图片"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "在该设备获得密钥之前发送:询问您的其他设备和密钥备份…"
+msgstr "在这台设备拿到密钥之前发送的：正在向你的其他设备和密钥备份请求…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "无法解密 ( %s )"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "使用令牌登录(单点登录服务器 )"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "消息在此设备上进行端到端加密。 登录后,您可以使用手机或计算机或者恢复密钥验证它,以阅读旧的加密消息。"
+msgstr "消息在这台设备上经过端到端加密。登录后，可以用手机或电脑，或用恢复密钥来验证它，这样就能读取较早的加密消息。"
 
 msgid "Fill in every field first"
 msgstr "首先填写每个字段"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "解锁"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "您在设置安全备份时保存的恢复密钥(48个字母和数字,每组4个)或您的安全密码。"
+msgstr "你设置安全备份时保存的恢复密钥（48 个字母和数字，每 4 个一组），或你的安全口令。"
 
 msgid "Not unlocked"
 msgstr "未解锁"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "验证此设备"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "要在此读取您的加密消息并让他人信任该设备,请使用您登录的另一台设备或恢复密钥对其进行验证。"
+msgstr "要在这里读取加密消息，并让其他人信任这台设备，请用已登录的另一台设备或恢复密钥来验证它。"
 
 msgid "Later"
 msgstr "稍后"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "取消在Kobo上"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "在手机或电脑上打开Element(或其他Matrix应用程序 )。 会出现验证此设备的请求:接受。"
+msgstr "在手机或电脑上打开 Element（或其他 Matrix 应用）。那里会出现验证这台设备的请求：请接受。"
 
 msgid "Waiting for your other device…"
 msgstr "正在等待您的其他设备…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "正在连接到您的其他设备…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "检查您的另一台设备是否按相同顺序显示相同的表情符号:"
+msgstr "请核对你的另一台设备显示的表情符号是否相同、顺序是否一致："
 
 msgid "Numbers: %s"
 msgstr "数字: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "正在等待您的其他设备确认…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "已核实。 此设备现在可以读取您的加密消息,并且被其他设备信任。"
+msgstr "已验证。这台设备现在可以读取你的加密消息，并受到你其他设备的信任。"
 
 msgid "Verification stopped: %s"
 msgstr "验证已停止：%s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "重试"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "使用您登录的另一台设备(手机或计算机)验证此设备。 您将比较几个表情符号。"
+msgstr "请用已登录的另一台设备（手机或电脑）来验证这台设备。你要比对几个表情符号。"
 
 msgid "Cancel"
 msgstr "取消"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "继续在后台运行"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "离开应用程序将使其保持连接(用于通知 )。 关闭:离开将关闭它。"
+msgstr "离开应用后它保持连接（用于通知）。关闭：离开时会关闭它。"
 
 msgid "Send read receipts"
 msgstr "发送阅读回执"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "已退出"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "加密的消息在此之后无法读取,除非您再次验证"
+msgstr "之后除非重新验证，否则这里将无法读取加密消息"
 
 msgid "Sign out of %s?"
 msgstr "注销 %s？"

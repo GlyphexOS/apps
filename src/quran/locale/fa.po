@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "برای یادآوری ضربه بزنید"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "در این زمان زنگ می‌زند، حتی وقتی که خواننده خواب است. هر چند روز یک بار برنامه را باز کنید: زمان با فصل تغییر می‌کند."
+msgstr "در آن زمان زنگ می‌زند، حتی وقتی خواننده در خواب است. هر چند روز برنامه را باز کنید: زمان‌ها با فصل جابه‌جا می‌شوند."
 
 msgid "Place"
 msgstr "مکان"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "با خورشید روبرو شوید، سپس %d° به سمت چپ بچرخید."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "خورشید غروب کرده است: از قطب نما استفاده کنید و از شمال به سمت فلش بروید."
+msgstr "خورشید غروب کرده است: قطب‌نما به کار ببرید و از شمال به سمت پیکان بچرخید."
 
 msgid "Adjust"
 msgstr "تنظیم کنيد"
@@ -221,7 +221,7 @@ msgid "Searching…"
 msgstr "در حال جستجو…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "چیزی پیدا نشد. برای جستجو در زبان خود، یک ترجمه را بارگذاری کنید."
+msgstr "چیزی پیدا نشد. یک ترجمه بارگذاری کنید تا به زبان خودتان جستجو کنید."
 
 msgid "Nothing found."
 msgstr "چیزی پیدا نشد."
@@ -327,9 +327,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"متن عربی: پروژه تنزل (tanzil.net)، عثمان، بدون تغییر. ترجمه‌ها، تفاسیر و حدیث: مجموعه‌های باز قرآن-آپی و حدیث-آپی توسط fawazahmed0 و تفاسیر_آپی توسط spa5k. Adhkar: Seen-Arabic (MIT). Cities: GeoNames (cc by). قلم: امیری قرآن (مجوز قلم باز SIL).\n"
+"متن عربی: Tanzil Project (tanzil.net)، عثمانی، بدون تغییر. ترجمه‌ها، تفسیرها و حدیث‌ها: مجموعه‌های باز quran-api و hadith-api از fawazahmed0 و tafsir_api از spa5k. اذکار: Seen-Arabic (MIT). شهرها: GeoNames (CC BY). قلم: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"نمازها و هجرت‌ها به وقت معیّن است، پس هر جا که اختلاف کردند قبله خود را تغییر دهید."
+"اوقات نماز و تقویم هجری محاسبه شده‌اند؛ هرجا تفاوت دارند، از مسجد خود پیروی کنید."
 
 msgid "CONTINUE READING"
 msgstr "ادامهٔ خواندن"

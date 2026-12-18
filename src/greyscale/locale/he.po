@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "הופך אותו לאפור"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "קומיקס ארוך לוקח כמה דקות, אבל קומיקס קצר לוקח כמה שעות. אתה יכול לעצור בכל עת: מה שסיים נשאר, והקובץ שבו אתה עובד שומרים על צבעי."
+msgstr "קומיקס ארוך לוקח כמה דקות. אפשר לעצור בכל רגע: מה שהסתיים נשאר, והקובץ שעובדים עליו שומר על הצבעים."
 
 msgid "Stop"
 msgstr "עצירה"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "קבצים"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s נשאר כפי שהוא (פורמט שלא ניתן לכתוב בו, או שבור)."
+msgstr "%s הושארו כפי שהם (פורמט שאי אפשר לכתוב, או פגומים)."
 
 msgid "picture was"
 msgstr "תמונה"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "המקוריים מוחלפים: הצבעים נעלמים לנצח."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "העתק האפורים הולכים ל\"תמונות/קנה מידה אפור\"; המקוריים נשארים."
+msgstr "העותקים האפורים נכנסים ל-Pictures/Greyscale; המקוריים נשארים."
 
 msgid "Convert"
 msgstr "המרה"
@@ -108,7 +108,7 @@ msgid "All"
 msgstr "הכול"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "עדיין אין תמונות. הורידו חלק מהם עם הדפדפן או עם יישום ההורדות, או העתקתם אותם דרך USB, FTP או KDE Connect, ואז חזור לכאן."
+msgstr "אין עדיין תמונות. הורד כמה עם הדפדפן או אפליקציית ההורדות, או העתק דרך USB, FTP או KDE Connect ואז חזור לכאן."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 "רק התמונות משתנות; הטקסט, ההערות והמקום שלך בספר נשארים.\n"
 "\n"
-"החלף: הגרסה האפורה לוקחת את מקומו של הספר. שמור על שניהם: הוא מופיע ליד זה כ- \"."
+"החלפה: הגרסה האפורה תופסת את מקום הספר. שמירת שניהם: היא מתווספת לצידו בשם “… (grey)”."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "ספרים וקומיקס"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "עדיין אין קבצי EPUB, CBZ או CBR בספרייה. (ספרים בפורמט PDF ו-MOBI אינם יכולים להשתנות"
+msgstr "אין עדיין קובצי EPUB, CBZ או CBR בספרייה. (ספרי PDF ו-MOBI אי אפשר לשנות.)"
 
 msgid "Nothing matches."
 msgstr "אין התאמות."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "התכווצו למסך"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "גדול מ-%s × %s: נפתח במהירות, אך עם פחות פרטים להזזה"
+msgstr "גדול מ-%s × %s: נפתח הכי מהר, אבל עם פחות פרטים להגדלה"
 
 msgid "Stronger contrast"
 msgstr "ניגודיות חזקה יותר"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "בגווני אפור"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "המסך הזה מראה גוונים של אפור. ללא צבע, קבצים הם קטנים יותר ונפתחים מהר יותר."
+msgstr "המסך הזה מציג גווני אפור. בלי צבע הקבצים קטנים יותר ונפתחים מהר יותר."

@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "点击以提醒"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "当读者睡觉时，它也会响起。 每隔几天打开应用程序:时间随着季节而变化。"
+msgstr "在那个时间响铃，阅读器休眠时也一样。每隔几天打开一次应用：时间会随季节变化。"
 
 msgid "Place"
 msgstr "位置"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "面对太阳,然后向左转 %d°。"
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "太阳下山了:用指南针从北向箭头转."
+msgstr "太阳已经落山：请用指南针，从北方转向箭头所指的方向。"
 
 msgid "Adjust"
 msgstr "调整"
@@ -220,7 +220,7 @@ msgid "Searching…"
 msgstr "正在搜索…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "没有找到任何内容。 上传翻译以搜索您的语言。"
+msgstr "没有找到任何内容。请载入一个译本，以便用你的语言搜索。"
 
 msgid "Nothing found."
 msgstr "没有找到任何内容。"
@@ -326,9 +326,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"阿拉伯文本：Tanzil项目 (tanzil.net)，Uthmani，未更改。 翻译、解释和圣训: fawazahmed0 的 quran-api 和 hadith-api 开放集合以及 spa5k。 Adhkar: 阿拉伯语(MIT)。 城市:地理名称 (CC BY )。 字体: Amiri Quran (SIL开放字体许可证 )。\n"
+"阿拉伯文本：Tanzil Project（tanzil.net），奥斯曼体，未作改动。译本、经注和圣训：fawazahmed0 的开放集合 quran-api 和 hadith-api，以及 spa5k 的 tafsir_api。赞词：Seen-Arabic（MIT）。城市：GeoNames（CC BY）。字体：Amiri Quran（SIL Open Font License）。\n"
 "\n"
-"礼拜时间和回历日历是计算的；在它们不同的地方，请遵循你的清真寺。"
+"礼拜时间和伊斯兰历是计算得出的；如有出入，请以你所在清真寺为准。"
 
 msgid "CONTINUE READING"
 msgstr "继续阅读"

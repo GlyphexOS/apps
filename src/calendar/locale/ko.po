@@ -217,7 +217,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-".ics로 끝나는 주소를 사용하십시오: Google 캘린더에서는 캘린더 설정의 \"iCal 형식의 비밀 주소\"입니다; Nextcloud에서는 \"구독 링크 복사\"."
+".ics로 끝나는 주소를 사용하십시오. Google 캘린더에서는 캘린더 설정의 “iCal 형식의 비공개 주소”이고, Nextcloud에서는 “구독 링크 복사”입니다."
 
 msgid "%s added"
 msgstr "%s가 추가되었습니다"
@@ -256,7 +256,7 @@ msgid "Add a calendar by its address…"
 msgstr "주소로 달력 추가하기…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "구글, 넥스트클라우드, 아이클라우드, 모든 .ics 주소. 여기에만 보여지고, 변경되지 않았습니다."
+msgstr "Google, Nextcloud, iCloud 등 모든 .ics 주소. 여기서는 표시만 하며 변경하지 않습니다."
 
 msgid "Add holidays…"
 msgstr "휴일 추가…"

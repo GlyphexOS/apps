@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "Σελιδοδείκτες και σημειώσεις"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Κρατήστε ένα απόσπασμα ενώ το διαβάζετε για να το προσθέσετε στους σελιδοδείκτες σας ή να γράψετε μια σημείωση."
+msgstr "Πατήστε παρατεταμένα ένα απόσπασμα όσο διαβάζετε για να βάλετε σελιδοδείκτη ή να γράψετε σημείωση."
 
 msgid "History"
 msgstr "Ιστορικό"
@@ -143,7 +143,7 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Τα κείμενα, οι μεταφράσεις και οι συνδέσεις προέρχονται από το Sefaria.org, μια μη κερδοσκοπική βιβλιοθήκη εβραϊκών κειμένων. Κάθε κείμενο έχει τη δική του άδεια, που φαίνεται στο τέλος του.\n"
+"Τα κείμενα, οι μεταφράσεις και οι συνδέσεις προέρχονται από το Sefaria.org, μια μη κερδοσκοπική βιβλιοθήκη εβραϊκών κειμένων. Κάθε κείμενο έχει τη δική του άδεια, που εμφανίζεται στο τέλος του.\n"
 "\n"
 "Εβραϊκή γραμματοσειρά: Noto Serif Hebrew (SIL Open Font License)."
 
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "Η ΣΗΜΕΡΙΝΉ ΜΆΘΗΣΗ"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Ενεργοποιήστε το για να δείτε την εβδομαδιαία μερίδα, και πολλά άλλα."
+msgstr "Ενεργοποιήστε το Wi-Fi για να δείτε την εβδομαδιαία περικοπή, το Daf Yomi και άλλα."
 
 msgid "Loading…"
 msgstr "Φόρτωση…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Αυτό το κείμενο δεν μπόρεσε να φορτωθεί: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Το είναι απενεργοποιημένο. Τα κείμενα που έχετε διαβάσει στο παρελθόν, ή αποθηκεύσει, ανοίξτε χωρίς αυτό."
+msgstr "Το Wi-Fi είναι απενεργοποιημένο. Τα κείμενα που διαβάσατε ή αποθηκεύσατε παλαιότερα ανοίγουν χωρίς αυτό."
 
 msgid "This is the beginning"
 msgstr "Αυτή είναι η αρχή"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "Συνδέσεις"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Κρατήστε ένα απόσπασμα για τα σχόλια, το λεξικό και τις σημειώσεις του. Πατήστε το μεσαίο για το μενού."
+msgstr "Πατήστε παρατεταμένα ένα απόσπασμα για σχόλια, το λεξικό και σημειώσεις. Πατήστε στη μέση για το μενού."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Δεν ήταν δυνατή η φόρτωση του περιεχομένου: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "Αποθήκευση %s στο πρόγραμμα ανάγνωσης;"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Κάθε μέρος φορτώνεται μία φορά, ώστε όλο το βιβλίο να διαβάζεται χωρίς Wi-Fi."
+msgstr "Κάθε μέρος φορτώνεται μία φορά, ώστε ολόκληρο το βιβλίο να διαβάζεται χωρίς Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Είναι ήδη αποθηκευμένο· φορτώνεται μόνο ό,τι λείπει."

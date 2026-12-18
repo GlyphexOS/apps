@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "%sポイントで。"
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "地域スコア：生きた石とその周りの場所。 ボード上の小さな四角は誰が何を取るかを示し、他の色の四角の石は死んだとみなされる。"
+msgstr "地を数える方式：生きている石と、それが囲む点。盤上の小さな四角は、誰が何を得るかを示します。相手の色の四角が付いた石は死に石として取り除かれます。"
 
 msgid "The computer passes"
 msgstr "コンピューターはパスしました"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "パスしますか?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "両者が次々に通過するとゲームは終了し、カウントされる。"
+msgstr "両者が続けてパスすると、対局は終了し、計数されます。"
 
 msgid "Undo"
 msgstr "元に戻す"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "ルール"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "交代で交点に石を置きます。つながった石の隣に空いた点がなくなると、その石は取られます。直前と同じ形にすぐ戻すことはできません(コウ)。もう得るものがなければパスします。パスが2回続くと終わりで、盤を多く占めた方が勝ちです。白にはコミが加わります。"
+msgstr "対局者は交互に、交点に石を置きます。隣に空き点のない連結した石は取り除かれます。同じ局面をすぐに繰り返すことはできません（コウ）。得るものがなくなったらパスします。2回パスした後は、盤上でより多くを占めた方が勝ちで、白にはコミが加算されます。"
 
 msgid "OK"
 msgstr "わかった"

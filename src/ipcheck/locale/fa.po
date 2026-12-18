@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads نصب نیست"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "آزمون واقعی از برنامهٔ Downloads (از App Store) استفاده می‌کند. آزمون سریع بدون آن کار می‌کند."
+msgstr "آزمایش واقعی از برنامهٔ دانلودها (از اپ‌استور) استفاده می‌کند. آزمایش سریع بدون آن کار می‌کند."
 
 msgid "OK"
 msgstr "باشه"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "با Downloads آزموده شود؟"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads از ipleak.net پیوند مگنتی می‌گیرد که هیچ چیزی دانلود نمی‌کند: ردیاب آن فقط نشانی‌ای را که تورنت‌های شما به دیگران نشان می‌دهند یادداشت می‌کند. پس از یک دقیقه به اینجا برگردید؛ نتیجه پایین نشان داده می‌شود. سپس مورد «ipleak.net torrent detection» را در Downloads پاک کنید."
+msgstr "برنامهٔ دانلودها از ipleak.net پیوند magnetی می‌گیرد که چیزی دانلود نمی‌کند: ردیاب آن فقط نشانیای را یادداشت می‌کند که تورنت‌های شما به دیگران نشان می‌دهند. پس از یک دقیقه به اینجا برگردید؛ نتیجه پایین ظاهر می‌شود. سپس مورد «ipleak.net torrent detection» را در دانلودها حذف کنید."
 
 msgid "Cancel"
 msgstr "لغو"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check از آن می‌گذرد"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "برای دیدن نشانی VPN در اینجا، IP Check را در تنظیمات > وای‌فای و FTP > VPN اضافه کنید"
+msgstr "در تنظیمات > وای‌فای و FTP > VPN برنامهٔ IP Check را اضافه کنید تا نشانی VPN را اینجا ببینید"
 
 msgid "Downloads goes through it"
 msgstr "Downloads از آن می‌گذرد"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "بستن"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "نشان می‌دهد خواننده چه نشانی‌هایی دارد و اینترنت کدام را می‌بیند. نشانی عمومی شما را از ipinfo.io (یا ifconfig.co) و آزمون تورنت را از ipleak.net می‌پرسد، فقط وقتی برنامه را باز کنید یا دکمه‌ای را بزنید. وابسته به این سرویس‌ها نیست."
+msgstr "نشان می‌دهد خواننده چه نشانی‌هایی دارد و اینترنت کدام را می‌بیند. فقط وقتی برنامه را باز می‌کنید یا دکمه‌ای می‌زنید، نشانی عمومی شما را از ipinfo.io (یا ifconfig.co) و آزمایش تورنت را از ipleak.net می‌پرسد. وابسته به این سرویس‌ها نیست."
 
 msgid "Copied: %s"
 msgstr "کپی شد: %s"

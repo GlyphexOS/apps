@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "%d فصل را دانلود کنید؟"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "این کار زمان زیادی می برد و مقداری از کارت را هم می گیرد. این کار در پس زمینه انجام می شود."
+msgstr "این کار مدتی طول می‌کشد و کمی از فضای کارت را می‌گیرد. در پس‌زمینه ادامه می‌یابد."
 
 msgid "From … to …"
 msgstr "از … تا…"
@@ -225,7 +225,7 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"این برنامه بدون منبع است. جامعهٔ کاربران فهرستی از مخزن‌های افزونه در اینجا دارد:\n"
+"این برنامه بدون منبع می‌آید. جامعه فهرستی از مخزن‌های افزونه را در این نشانی نگه می‌دارد:\n"
 "\n"
 "%s\n"
 "\n"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "چگونه منابع کار می‌کنند"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>این برنامه بدون منبع است. سایت‌ها از <b>مخزن‌های افزونه</b> می‌آیند، همان نشانی‌هایی که Mihon و شاخه‌هایش به کار می‌برند: یکی را اینجا بیفزایید و سایت‌های دلخواه را روشن کنید.</p><p>خود افزونه‌ها برنامهٔ اندروید هستند و روی این دستگاه اجرا نمی‌شوند. اما بیشترشان صدها سایت را پوشش می‌دهند که با همان چند سامانه ساخته شده‌اند و این برنامه آن‌ها را می‌فهمد. بعضی سایت‌ها کار نمی‌کنند: آن‌هایی که فقط مرورگر کامل را راه می‌دهند و آن‌هایی که عمداً صفحه‌هایشان را پنهان می‌کنند.</p><p>می‌توانید خودتان منبعی به زبان Lua بنویسید و در پوشهٔ <i>.local/share/org.glyphex.mangadl/sources</i> بگذارید.</p><p>GlyphexOS با هیچ سایت یا مخزنی ارتباط ندارد. فقط چیزی را بارگیری کنید که اجازه دارید و از پدیدآورندگان حمایت کنید: آنچه را دوست دارید بخرید.</p>"
+msgstr "<p>این برنامه بدون منبع می‌آید. سایت‌ها از <b>مخزن‌های افزونه</b> می‌آیند، همان نشانی‌هایی که Mihon و شاخه‌هایش به کار می‌برند: یکی را اینجا اضافه کنید و سایت‌های دلخواه را روشن کنید.</p><p>خود افزونه‌ها برنامه‌های اندروید هستند و روی این خواننده اجرا نمی‌شوند. اما بیشترشان صدها سایت را پوشش می‌دهند که با همان چند سامانهٔ مشترک ساخته شده‌اند و این برنامه آن‌ها را می‌فهمد. بعضی سایت‌ها کار نمی‌کنند: آن‌هایی که فقط مرورگر کامل را راه می‌دهند و آن‌هایی که صفحه‌هایشان را عمداً پنهان می‌کنند.</p><p>می‌توانید خودتان با Lua یک منبع بنویسید و در پوشهٔ <i>.local/share/org.glyphex.mangadl/sources</i> بگذارید.</p><p>GlyphexOS هیچ ربطی به هیچ سایت یا مخزنی ندارد. فقط چیزی را بارگذاری کنید که اجازه دارید، و از پدیدآورندگان حمایت کنید: آنچه را دوست دارید بخرید.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "برای خاموش کردن آن، یکی از آنها را نگه دارید"
@@ -577,13 +577,13 @@ msgid "Its source is switched off."
 msgstr "منبع آن خاموش است."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "این برنامه بدون منبع است. روی «مرور» بزنید تا مخزن افزونه‌ای از نوع Mihon اضافه کنید و سایت‌های دلخواه را برگزینید."
+msgstr "این برنامه بدون منبع می‌آید. روی «مرور» ضربه بزنید تا مخزن افزونه‌ای از نوعی که Mihon به کار می‌برد اضافه کنید و سایت‌های دلخواه را برگزینید."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "یک مانگا را در بخش مرور یا با جستجو پیدا کنید، سپس فصل‌ها را دانلود کنید یا دنبالش کنید. سریال‌هایی که دنبال می‌کنید در اینجا با تعداد فصل‌های جدید نمایش داده می‌شوند."
+msgstr "در «مرور» یا با جستجو یک مانگا پیدا کنید، سپس فصل‌ها را دانلود کنید یا دنبالش کنید. مجموعه‌هایی که دنبال می‌کنید اینجا با تعداد فصل‌های تازه ظاهر می‌شوند."
 
 msgid "Browse"
-msgstr "مرور کنيد"
+msgstr "مرور"
 
 msgid "Downloads (%d)"
 msgstr "بارگیری‌ها (%d)"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "به دنبال فصل‌های جدید %s بودم"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "این سایت برای یک مرورگر واقعی بررسی می‌کند و اجازه نمی‌دهد که خواننده وارد شود"
+msgstr "این سایت بررسی می‌کند مرورگر واقعی باشد و خواننده را راه نمی‌دهد"
 
 msgid "the site answered %d"
 msgstr "سایت پاسخ داد %d"

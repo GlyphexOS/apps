@@ -146,7 +146,7 @@ msgid "+ Add city"
 msgstr "+ शहर जोड़ें"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "अपने समय के साथ उनके समय को देखने के लिए शहरों को जोड़ें: दोस्त, परिवार, वे जगहें जहां आप यात्रा करते हैं।"
+msgstr "शहर जोड़ें ताकि आपके समय के बगल में उनका समय दिखे: मित्र, परिवार, वे जगहें जहाँ आप जाते हैं।"
 
 msgid "Tomorrow"
 msgstr "कल"
@@ -182,10 +182,10 @@ msgid "Next alarm in %s"
 msgstr "%s में अगला अलार्म"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "पाठक अपने अलार्म के लिए जागता है, यहां तक कि नींद से भी। सामने की रोशनी चमकती है।"
+msgstr "रीडर अलार्म के लिए जाग जाता है, स्लीप से भी। फ्रंट लाइट झपकती है।"
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "अभी तक कोई अलार्म नहीं है। अपने कोबो से जागने के लिए “नई अलार्म” पर टैप करें: यह चमकता है और जब तक आप इसे नष्ट या निलंबित नहीं करते तब तक अलार्म दिखाता है।"
+msgstr "अभी कोई अलार्म नहीं है। अपने Kobo से जागने के लिए “नया अलार्म” पर टैप करें: यह जल उठता है और अलार्म तब तक दिखाता है जब तक आप उसे बंद या स्नूज़ न करें।"
 
 msgid "+ New alarm"
 msgstr "+ नया अलार्म"
@@ -248,7 +248,7 @@ msgid "Paused"
 msgstr "ठहरा हुआ"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "%s पर बजेगा · ऐप बंद हो या रीडर सो रहा हो तब भी"
+msgstr "%s पर बजता है · चाहे आप ऐप बंद कर दें या रीडर सो रहा हो"
 
 msgid "Resume"
 msgstr "जारी रखें"
@@ -299,7 +299,7 @@ msgid "Reset"
 msgstr "रीसेट करें"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "राउंड यहाँ दिखाई देते हैं। जब आप ऐप बंद करते हैं या रीडर सो जाता है तो स्टॉपवॉच चलती रहती है।"
+msgstr "लैप यहाँ दिखते हैं। ऐप बंद करने या रीडर के सोने पर भी स्टॉपवॉच चलती रहती है।"
 
 msgid "LAP"
 msgstr "लैप"
@@ -371,7 +371,7 @@ msgid "TIMER SETTINGS"
 msgstr "टाइमर सेटिंग्स"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "एक बार जब लेक्टर्न (ग्लाइफिक्सओएस 0.9 या नवीनतम) स्थापित हो जाता है, तो लेक्टर्न की टाइमर सेटिंग्स यहां दिखाई देती हैं।"
+msgstr "Lectern (GlyphexOS 0.9 या नया) इंस्टॉल होने पर Lectern की टाइमर सेटिंग यहाँ दिखेंगी।"
 
 msgid "Usual length"
 msgstr "सामान्य लंबाई"
@@ -401,7 +401,7 @@ msgid "Clear"
 msgstr "साफ़ करें"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "जब आप लेक्चरर में टाइमर का उपयोग करते हैं (पढ़ने के मेन्यू के नीचे टाइमर), तो हर बैठक यहाँ सूचीबद्ध है।"
+msgstr "जब आप Lectern में टाइमर इस्तेमाल करते हैं (पठन मेनू के नीचे टाइमर), तो हर बैठक यहाँ सूचीबद्ध होती है।"
 
 msgid "A book"
 msgstr "एक किताब"

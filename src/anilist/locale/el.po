@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "Λήψη"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Εγκαταστήστε το από το για να φορτώσετε κεφάλαια στον αναγνώστη."
+msgstr "Εγκαταστήστε το Manga Downloads από το App Store για να φορτώνετε κεφάλαια στη συσκευή."
 
 msgid "spoiler"
 msgstr "σπόιλερ"
@@ -376,21 +376,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"απάντησε: %s\n"
+"Το AniList απάντησε: %s\n"
 "\n"
-"Αντιγράψτε ολόκληρο το διακριτικό."
+"Αντιγράψτε ολόκληρο το διακριτικό· έχει μήκος περίπου χίλιους χαρακτήρες."
 
 msgid "Signed in as %s"
 msgstr "Σύνδεση ως %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "Αντιγράφηκε: %s. Με το KDE Connect υπάρχει και στο τηλέφωνο ή στον υπολογιστή σας."
+msgstr "Το %s αντιγράφηκε. Με το KDE Connect βρίσκεται και στο τηλέφωνο ή στον υπολογιστή σας."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Η σύνδεση στο γίνεται από ένα τηλέφωνο ή έναν υπολογιστή."
+msgstr "Η σύνδεση στο AniList γίνεται σε τηλέφωνο ή υπολογιστή· στη συσκευή έρχεται μόνο το διακριτικό που σας δίνει."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Μία φορά: ανοίξτε το anilist.co/settings/developer και δημιουργήστε νέο client με όποιο όνομα θέλετε. Ως διεύθυνση ανακατεύθυνσης επικολλήστε αυτήν (πατήστε την για αντιγραφή):"
+msgstr "1.  Μία φορά: ανοίξτε το anilist.co/settings/developer και δημιουργήστε έναν νέο πελάτη με όποιο όνομα θέλετε. Ως διεύθυνση ανακατεύθυνσης επικολλήστε αυτήν (πατήστε την για να αντιγραφεί):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "Το AniList δείχνει τότε ένα ID, έναν σύντομο αριθμό: πληκτρολογήστε τον παρακάτω."
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Στο τηλέφωνο ή τον υπολογιστή ανοίξτε:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Εγκρίνετε και αντιγράψτε το μεγάλο διακριτικό. Φέρτε το εδώ: αντιγράψτε το όσο είναι συνδεδεμένο το KDE Connect (μετά Επικόλληση) ή αποθηκεύστε το ως αρχείο κειμένου στον φάκελο Documents με FTP ή USB."
+msgstr "3.  Εγκρίνετε και αντιγράψτε το μακρύ διακριτικό. Φέρτε το εδώ: αντιγράψτε το όσο το KDE Connect είναι συνδεδεμένο (μετά Επικόλληση) ή αποθηκεύστε το ως αρχείο κειμένου και βάλτε το στο Documents με FTP ή USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Το διατηρείται μόνο σε αυτόν τον αναγνώστη και είναι έγκυρο για ένα χρόνο."
+msgstr "Το διακριτικό φυλάσσεται μόνο σε αυτή τη συσκευή και ισχύει για ένα έτος."
 
 msgid "Account"
 msgstr "Λογαριασμός"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "Πρώτα το αναγνωριστικό πελάτη"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Η διεύθυνση σύνδεσης περιέχει το αναγνωριστικό πελάτη σας. Δημιουργήστε τον πελάτη στη σελίδα προγραμματιστών του AniList και γράψτε εδώ το αναγνωριστικό του."
+msgstr "Η διεύθυνση σύνδεσης περιέχει το αναγνωριστικό του πελάτη σας. Δημιουργήστε τον πελάτη στη σελίδα προγραμματιστών του AniList και πληκτρολογήστε εδώ το αναγνωριστικό του."
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "Έχετε αποσυνδεθεί;"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Το διακριτικό και οι λίστες διαγράφονται από τον αναγνώστη."
+msgstr "Το διακριτικό και οι λίστες διαγράφονται από τη συσκευή· το AniList κρατά τα πάντα."
 
 msgid "As in my AniList settings"
 msgstr "Όπως και στις ρυθμίσεις μου"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "Αυτή η λίστα είναι κενή."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Συνδεθείτε ή εμφανίστε τις δημόσιες λίστες ενός ονόματος χρήστη: Ρυθμίσεις > Λογαριασμός. Ανακαλύψτε και αναζητήστε εργασία χωρίς λογαριασμό."
+msgstr "Συνδεθείτε ή δείτε τις δημόσιες λίστες ενός ονόματος χρήστη: Ρυθμίσεις > Λογαριασμός. Η εξερεύνηση και η αναζήτηση λειτουργούν χωρίς λογαριασμό."
 
 msgid "Statistics"
 msgstr "Στατιστικά"

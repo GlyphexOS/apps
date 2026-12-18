@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "Unduh"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Pasang Manga Downloads dari App Store untuk memuat bab-bab ke dalam pembaca."
+msgstr "Instal Manga Downloads dari App Store untuk memuat bab ke pembaca."
 
 msgid "spoiler"
 msgstr "bocoran cerita"
@@ -381,13 +381,13 @@ msgid "Signed in as %s"
 msgstr "Terdaftar sebagai %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s disalin. Dengan KDE Connect, juga ada di ponsel atau komputer Anda."
+msgstr "%s sudah disalin. Dengan KDE Connect, itu juga ada di ponsel atau komputer Anda."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Memasukkan data ke AniList dilakukan di telepon atau komputer; hanya token yang diberikan akan masuk ke pembaca."
+msgstr "Masuk ke AniList dilakukan di ponsel atau komputer; hanya token yang Anda dapat yang masuk ke pembaca."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Sekali saja: buka anilist.co/settings/developer dan buat klien baru dengan nama apa saja. Sebagai alamat pengalihan tempelkan alamat ini (ketuk untuk menyalin):"
+msgstr "1.  Sekali saja: buka anilist.co/settings/developer dan buat klien baru dengan nama bebas. Sebagai alamat pengalihan, tempel yang ini (ketuk untuk menyalinnya):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList lalu menampilkan ID, sebuah angka pendek: ketik di bawah."
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Di ponsel atau komputer, buka:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Setujui, lalu salin token yang panjang. Bawa ke sini: salin saat KDE Connect tersambung (lalu Tempel), atau simpan sebagai file teks di folder Documents lewat FTP atau USB."
+msgstr "3.  Setujui, lalu salin token yang panjang. Bawa ke sini: salin saat KDE Connect tertaut (lalu Tempel), atau simpan sebagai file teks dan taruh di Documents lewat FTP atau USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Token hanya disimpan pada pembaca ini dan berlaku selama satu tahun."
+msgstr "Token hanya disimpan di pembaca ini dan berlaku setahun."
 
 msgid "Account"
 msgstr "Akun"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "ID klien dulu"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Alamat masuk memuat ID klien Anda. Buat klien di halaman pengembang AniList, lalu ketik ID-nya di sini."
+msgstr "Alamat masuk berisi ID klien Anda. Buat klien di halaman pengembang AniList, lalu ketik ID-nya di sini."
 
 msgid "Cancel"
 msgstr "Batal"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "Daftar ini kosong."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Log masuk, atau tunjukkan daftar publik nama pengguna: Pengaturan > Akun. Temukan dan cari karya tanpa akun."
+msgstr "Masuk, atau tampilkan daftar publik sebuah nama pengguna: Pengaturan > Akun. Temukan dan cari bekerja tanpa akun."
 
 msgid "Statistics"
 msgstr "Statistik"

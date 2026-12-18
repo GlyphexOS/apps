@@ -145,7 +145,7 @@ msgid "+ Add city"
 msgstr "+ Thêm thành phố"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "Thêm thành phố để xem giờ của họ cạnh giờ của bạn: bạn bè, gia đình, những nơi bạn đến."
+msgstr "Thêm các thành phố để xem giờ của chúng cạnh giờ của bạn: bạn bè, gia đình, những nơi bạn đi tới."
 
 msgid "Tomorrow"
 msgstr "Ngày mai"
@@ -181,10 +181,10 @@ msgid "Next alarm in %s"
 msgstr "Sóng báo tiếp theo trong %s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "Người đọc thức dậy để nghe báo động của nó, thậm chí từ giấc ngủ. Đèn trước nhấp nháy."
+msgstr "Máy đọc thức dậy vì báo thức, kể cả từ chế độ ngủ. Đèn nền nháy."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "Vẫn chưa có báo động. Nhấn vào “Ký hiệu báo thức mới” để được gọi lên bởi Kobo: nó sẽ sáng và hiển thị cảnh báo cho đến khi bạn bỏ qua hoặc ngắt."
+msgstr "Chưa có báo thức nào. Nhấn “Báo thức mới” để thức dậy cùng Kobo: nó sáng lên và hiện báo thức cho đến khi bạn tắt hoặc báo lại."
 
 msgid "+ New alarm"
 msgstr "+ Sóng báo mới"
@@ -202,7 +202,7 @@ msgid "Edit alarm"
 msgstr "Sửa báo động"
 
 msgid "New alarm"
-msgstr "Sóng báo mới"
+msgstr "Báo thức mới"
 
 msgid "Save"
 msgstr "Lưu"
@@ -247,7 +247,7 @@ msgid "Paused"
 msgstr "Ngừng"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "Đổ chuông lúc %s · kể cả khi bạn đóng ứng dụng hoặc máy đang ngủ"
+msgstr "Reo lúc %s · kể cả khi bạn đóng ứng dụng hoặc máy đọc đang ngủ"
 
 msgid "Resume"
 msgstr "Tiếp tục"
@@ -298,7 +298,7 @@ msgid "Reset"
 msgstr "Đặt lại"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "Lượt đi xuất hiện ở đây. Thời gian vẫn tiếp tục chạy khi bạn đóng ứng dụng hoặc máy đọc đang ngủ."
+msgstr "Các vòng hiện ở đây. Đồng hồ bấm giờ vẫn chạy khi bạn đóng ứng dụng hoặc máy đọc ngủ."
 
 msgid "LAP"
 msgstr "VÒNG"
@@ -370,7 +370,7 @@ msgid "TIMER SETTINGS"
 msgstr "THIẾT LẬP ĐỒNG HỒ"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "Các cài đặt đồng hồ của Lectern xuất hiện ở đây sau khi Lectern (GlyphexOS 0.9 hoặc mới hơn) được cài đặt."
+msgstr "Cài đặt hẹn giờ của Lectern sẽ hiện ở đây khi đã cài Lectern (GlyphexOS 0.9 trở lên)."
 
 msgid "Usual length"
 msgstr "Chiều dài bình thường"
@@ -400,7 +400,7 @@ msgid "Clear"
 msgstr "Xóa sạch"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "Khi bạn sử dụng đồng hồ trong Lectern (Đồng hồ ở cuối thực đơn đọc), mỗi lần ngồi đều được liệt kê ở đây."
+msgstr "Khi bạn dùng bộ hẹn giờ trong Lectern (Hẹn giờ ở cuối menu đọc), mỗi phiên đọc được liệt kê ở đây."
 
 msgid "A book"
 msgstr "Một cuốn sách"

@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Kata-kata yang Anda cari akan muncul di sini."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Tekan bintang pada definisi untuk menyimpan kata di sini. Favorit juga adalah kartu memori Anda."
+msgstr "Ketuk bintang pada sebuah definisi untuk menyimpan kata itu di sini. Favorit juga menjadi kartu belajar Anda."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Kata-kata yang Anda cari saat membaca di Lectern muncul di sini, dengan buku dari mana mereka berasal."
+msgstr "Kata yang Anda cari saat membaca di Lectern muncul di sini, beserta buku asalnya."
 
 msgid "Clear"
 msgstr "Bersihkan"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Kartu-kartu flash"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Kartu Anda berisi kata favorit dan kata yang Anda cari saat membaca. Beri bintang pada kata di definisinya untuk menambahkannya."
+msgstr "Kartu belajar Anda adalah kata favorit dan kata yang Anda cari saat membaca. Beri bintang pada sebuah kata di definisinya untuk menambahkannya."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Kartu Anda berisi kata favorit. Beri bintang pada kata di definisinya untuk menambahkannya."
+msgstr "Kartu belajar Anda adalah kata favorit. Beri bintang pada sebuah kata di definisinya untuk menambahkannya."
 
 msgid "OK"
 msgstr "OK"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "Kamus"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Tidak ada kamus yang terinstal. Salin kamus StarDict (berkas .ifo, .idx dan .dict atau .dict.dz) ke folder Kamus (/home/reader/Dictionaries) melalui USB atau FTP."
+msgstr "Belum ada kamus terpasang. Salin kamus StarDict (file .ifo, .idx, dan .dict atau .dict.dz) ke folder Dictionaries (/home/reader/Dictionaries) lewat USB atau FTP."
 
 msgid "Help"
 msgstr "Tolong"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS membaca kamus StarDict: salin berkas .ifo, .idx dan .dict (atau .dict.dz), dalam folder atau terpisah-pisah, ke dalam Kamus pada kartu (/home/reader/Dictionaries) melalui USB atau FTP, lalu tekan Scan ulang.\n"
+"GlyphexOS membaca kamus StarDict: salin file .ifo, .idx, dan .dict (atau .dict.dz), dalam folder atau lepas, ke Dictionaries di kartu (/home/reader/Dictionaries) lewat USB atau FTP, lalu ketuk Pindai ulang.\n"
 "\n"
-"Sentuh kamus untuk menyalakan atau mematikannya; tahan untuk menaikkan (hasil ditampilkan dalam urutan ini). Lectern menggunakan kamus yang sama."
+"Ketuk kamus untuk menyalakan atau mematikannya; tekan lama untuk memindahkannya ke atas (hasil ditampilkan dalam urutan ini). Lectern memakai kamus yang sama."
 
 msgid "Rescan"
 msgstr "Pindai ulang"

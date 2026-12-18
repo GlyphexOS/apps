@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "覚え書きをタップすると"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "読者が眠っている時でも、その時間に鳴る。 数日ごとにアプリを開けば、季節によって時間が変わる。"
+msgstr "その時刻に、本体がスリープ中でも鳴ります。時刻は季節で変わるので、数日おきにアプリを開いてください。"
 
 msgid "Place"
 msgstr "場所"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "太陽を向き、 %d°左に曲がる。"
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "日が沈んでいる：コンパスを使って北から矢印に向かう。"
+msgstr "日が沈みました：コンパスを使い、北から矢印の方向へ体を向けてください。"
 
 msgid "Adjust"
 msgstr "調整して"
@@ -220,7 +220,7 @@ msgid "Searching…"
 msgstr "検索中…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "何も見つかりませんでした。 翻訳をロードして、自分の言語で検索します。"
+msgstr "見つかりませんでした。自分の言語で検索するには、翻訳を読み込んでください。"
 
 msgid "Nothing found."
 msgstr "何も見つかりませんでした。"
@@ -326,9 +326,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"アラビア語文：Tanzil Project (tanzil.net)、Uthmani、変更なし。 翻訳、タフシール、ハディース：オープンコレクション fawazahmed0 による quran-api と hadith-api と spa5k。 アズカール：シーン・アラビア語（MIT）。 都市：GeoNames (CC BY)。 フォント: Amiri Quran (SIL Open Font License)。\n"
+"アラビア語テキスト：Tanzil Project（tanzil.net）、ウスマーン版、変更なし。翻訳、タフシール、ハディース：fawazahmed0のオープンコレクションquran-apiとhadith-api、およびspa5kのtafsir_api。アズカール：Seen-Arabic（MIT）。都市：GeoNames（CC BY）。フォント：Amiri Quran（SIL Open Font License）。\n"
 "\n"
-"礼拝の時刻とヒジュラ暦は計算に基づいている。"
+"礼拝時刻とヒジュラ暦は計算によるものです。異なる場合は、お近くのモスクに従ってください。"
 
 msgid "CONTINUE READING"
 msgstr "続きを読む"

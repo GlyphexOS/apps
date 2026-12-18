@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Membuatnya kelabu"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Komik panjang membutuhkan waktu beberapa menit. Anda dapat menghentikannya kapan saja: apa yang sudah selesai tetap ada, dan berkas yang sedang dikerjakan tetap memiliki warna."
+msgstr "Komik panjang butuh beberapa menit. Anda dapat berhenti kapan saja: yang sudah selesai tetap ada, dan file yang sedang dikerjakan mempertahankan warnanya."
 
 msgid "Stop"
 msgstr "Berhenti"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "file"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s dibiarkan seperti sekarang (format yang tidak dapat ditulis, atau rusak)."
+msgstr "%s dibiarkan apa adanya (format yang tidak dapat ditulis, atau rusak)."
 
 msgid "picture was"
 msgstr "gambar"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Warna aslinya digantikan: warna-warna itu hilang untuk selamanya."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "Salinan abu-abu akan pergi ke Pictures/Grayscale; aslinya tetap ada."
+msgstr "Salinan abu-abu masuk ke Pictures/Greyscale; aslinya tetap."
 
 msgid "Convert"
 msgstr "Ubah"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Semua"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Belum ada gambar. Unduh beberapa dengan Browser atau aplikasi Downloads, atau salin mereka melalui USB, FTP atau KDE Connect, lalu kembali ke sini."
+msgstr "Belum ada gambar. Unduh beberapa dengan Peramban atau aplikasi Unduhan, atau salin lewat USB, FTP, atau KDE Connect, lalu kembali ke sini."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Hanya gambar yang berubah; teks, catatan dan tempat Anda di buku tetap sama.\n"
+"Hanya gambar yang berubah; teks, catatan, dan posisi Anda di buku tetap.\n"
 "\n"
-"Pengganti: versi abu-abu mengambil tempat buku. Simpan keduanya: ia ditambahkan di sebelahnya sebagai “… (kelabu)”."
+"Ganti: versi abu-abu menggantikan buku. Simpan keduanya: ditambahkan di sebelahnya sebagai “… (grey)”."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Buku & komik"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "Belum ada berkas EPUB, CBZ atau CBR di perpustakaan. (Buku PDF dan MOBI tidak dapat diubah"
+msgstr "Belum ada file EPUB, CBZ, atau CBR di perpustakaan. (Buku PDF dan MOBI tidak dapat diubah.)"
 
 msgid "Nothing matches."
 msgstr "Tidak ada yang cocok."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Kecilkan ke layar"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Lebih besar dari %s × %s: membuka paling cepat, tetapi kurang detail untuk dizoom"
+msgstr "Lebih besar dari %s × %s: terbuka paling cepat, tetapi detail untuk diperbesar lebih sedikit"
 
 msgid "Stronger contrast"
 msgstr "Kontras yang lebih kuat"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Skala abu-abu"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Layar ini menunjukkan warna abu-abu. Tanpa warna, berkas menjadi lebih kecil dan dibuka lebih cepat."
+msgstr "Layar ini menampilkan abu-abu. Tanpa warna, file lebih kecil dan terbuka lebih cepat."

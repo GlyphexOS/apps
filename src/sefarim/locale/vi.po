@@ -91,7 +91,7 @@ msgid "Bookmarks and notes"
 msgstr "Đánh dấu và ghi chú"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Cầm một đoạn văn trong khi đọc để lưu nó vào sách hoặc viết ghi chú."
+msgstr "Nhấn giữ một đoạn khi đọc để đặt dấu trang hoặc viết ghi chú."
 
 msgid "History"
 msgstr "Lịch sử"
@@ -141,9 +141,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Văn bản, bản dịch và liên kết đến từ Sefaria.org, một thư viện phi lợi nhuận về văn bản Do Thái. Mỗi văn bản có giấy phép riêng, hiển thị ở cuối.\n"
+"Các văn bản, bản dịch và mối liên hệ đến từ Sefaria.org, một thư viện phi lợi nhuận về các văn bản Do Thái. Mỗi văn bản mang giấy phép riêng, hiện ở cuối văn bản.\n"
 "\n"
-"Phông chữ Hebrew: Noto Serif Hebrew (SIL Open Font License)."
+"Phông chữ Hê-bơ-rơ: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Được rồi"
@@ -158,7 +158,7 @@ msgid "TODAY'S LEARNING"
 msgstr "VIỆC HỌC HÔM NAY"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Bật Wi-Fi để xem phần hàng tuần, Daf Yomi và nhiều hơn nữa."
+msgstr "Bật Wi-Fi để xem phần đọc hằng tuần, Daf Yomi và nhiều hơn nữa."
 
 msgid "Loading…"
 msgstr "Đang tải…"
@@ -260,7 +260,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Không thể tải văn bản này: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi đã tắt. Các văn bản bạn đã đọc trước đó, hoặc lưu trữ, mở mà không cần nó."
+msgstr "Wi-Fi đang tắt. Các văn bản bạn đã đọc hoặc đã lưu vẫn mở được mà không cần nó."
 
 msgid "This is the beginning"
 msgstr "Đây là sự khởi đầu"
@@ -287,7 +287,7 @@ msgid "Connections"
 msgstr "Mối liên kết"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Giữ một đoạn văn cho các bình luận, từ điển và ghi chú. Nhấn vào giữa để mở menu."
+msgstr "Nhấn giữ một đoạn để xem chú giải, từ điển và ghi chú. Nhấn vào giữa để mở menu."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Không thể tải nội dung: %s"
@@ -296,7 +296,7 @@ msgid "Save %s on the reader?"
 msgstr "Lưu %s trên đọc?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Mỗi phần được tải một lần, vì vậy toàn bộ cuốn sách có thể đọc mà không cần Wi-Fi."
+msgstr "Mỗi phần chỉ tải một lần, nên có thể đọc cả cuốn sách mà không cần Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Đã lưu rồi; việc này chỉ tải phần còn thiếu."

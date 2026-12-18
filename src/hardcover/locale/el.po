@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Πληκτρολογήστε το Αναγνωριστικό πελάτη της εφαρμογής σας με σκληρό εξώφυλλο."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Αυτό δεν μοιάζει με αναγνωριστικό πελάτη: αντιγράψτε αυτό που εμφανίζεται κάτω από την εφαρμογή σας στη διεύθυνση Λογαριασμός/εφαρμογές-προγραμματιστών."
+msgstr "Αυτό δεν μοιάζει με Client ID: αντιγράψτε αυτό που εμφανίζεται κάτω από την εφαρμογή σας στο hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "χωρίς σύνδεση"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Το δεν γνωρίζει αυτό το Αναγνωριστικό πελάτη. Ελέγξτε το στην εφαρμογή σας στη διεύθυνση και, στη συνέχεια, πατήστε \"Αλλαγή\" για να το πληκτρολογήσετε ξανά."
+msgstr "Το Hardcover δεν αναγνωρίζει αυτό το Client ID. Ελέγξτε το κάτω από την εφαρμογή σας στο hardcover.app/account/developer-apps και μετά πατήστε «Αλλαγή» για να το πληκτρολογήσετε ξανά."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Η εφαρμογή σκληρού εξώφυλλου δεν επιτρέπει την είσοδο με κωδικό. Επεξεργαστείτε το στη διεύθυνση και ενεργοποιήστε την επιλογή «Χορήγηση εξουσιοδότησης συσκευής» (Εκχώρηση εξουσιοδότησης συσκευής»)."
+msgstr "Η εφαρμογή σας στο Hardcover δεν επιτρέπει σύνδεση με κωδικό. Επεξεργαστείτε την στο hardcover.app/account/developer-apps και ενεργοποιήστε το «Device Authorization Grant»."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Από την εφαρμογή σας στο Hardcover λείπουν άδειες. Επεξεργαστείτε την στο hardcover.app/account/developer-apps και επιλέξτε: %s."
+msgstr "Στην εφαρμογή σας στο Hardcover λείπουν δικαιώματα. Επεξεργαστείτε την στο hardcover.app/account/developer-apps και επιλέξτε: %s."
 
 msgid "no answer"
 msgstr "καμία απάντηση"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Προσωπικό διακριτικό"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Σε τηλέφωνο ή υπολογιστή, συνδεθείτε στο Hardcover και ανοίξτε το %s για να φτιάξετε ένα διακριτικό. Δώστε του αυτές τις άδειες: %s."
+msgstr "Σε τηλέφωνο ή υπολογιστή, συνδεθείτε στο Hardcover και ανοίξτε το %s για να δημιουργήσετε ένα διακριτικό. Δώστε του αυτά τα δικαιώματα: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Γράψτε εδώ το διακριτικό ή αποθηκεύστε το ως «Hardcover token.txt» στον προσωπικό φάκελο της συσκευής (με USB ή FTP) και διαβάστε το από το αρχείο. Το αρχείο διαγράφεται μόλις το διακριτικό λειτουργήσει."
+msgstr "Πληκτρολογήστε το διακριτικό εδώ ή αποθηκεύστε το ως «Hardcover token.txt» στον αρχικό φάκελο αυτής της συσκευής (μέσω USB ή FTP) και διαβάστε το από το αρχείο. Το αρχείο διαγράφεται μόλις το διακριτικό λειτουργήσει."
 
 msgid "Type the token"
 msgstr "Γράψτε το διακριτικό"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Παρακολουθήστε τι διαβάζετε, βαθμολογήστε και αξιολογήστε βιβλία, διατηρήστε τους στόχους ανάγνωσης. Καθώς διαβάζετε σε αυτό το η πρόοδό σας μεταβαίνει στο σκληρό εξώφυλλο από μόνη της."
+msgstr "Παρακολουθήστε τι διαβάζετε, βαθμολογήστε και κρίνετε βιβλία, κρατήστε στόχους ανάγνωσης. Όσο διαβάζετε σε αυτό το Kobo, η πρόοδός σας πηγαίνει μόνη της στο Hardcover."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Συνδέστε τη δική σας εφαρμογή σκληρού εξώφυλλου (μία φορά)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Σε τηλέφωνο ή υπολογιστή, συνδεθείτε στο Hardcover και ανοίξτε το %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Επιλέξτε οποιοδήποτε όνομα (π.χ. Διατηρήστε την επιλογή \"Χορήγηση εξουσιοδότησης συσκευής\" ενεργοποιημένη και επιλέξτε: %s. Αποθήκευση."
+msgstr "Επιλέξτε «Mobile, desktop, or CLI», οποιοδήποτε όνομα (π.χ. «My Kobo»), αφήστε ενεργό το «Device Authorization Grant» και επιλέξτε: %s. Αποθηκεύστε."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Πληκτρολογήστε εδώ το αναγνωριστικό πελάτη της εφαρμογής. Είναι μόνο δικό σας: αυτό που κάνετε παραμένει εντός των δικών σας ορίων."
+msgstr "Πληκτρολογήστε εδώ το Client ID της εφαρμογής. Είναι μόνο δικό σας: ό,τι κάνετε μένει μέσα στα δικά σας όρια του Hardcover."
 
 msgid "Type the Client ID"
 msgstr "Πληκτρολογήστε το Αναγνωριστικό πελάτη"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Συνδεθείτε με έναν κωδικό"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Η έγκριση γίνεται στο τηλέφωνο ή τον υπολογιστή σας: δεν γράφετε κωδικό στο Kobo."
+msgstr "Εγκρίνετε στο τηλέφωνο ή στον υπολογιστή σας: δεν πληκτρολογείται κωδικός στο Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Η εφαρμογή σας με σκληρό εξώφυλλο: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Συνδεθείτε σε δίκτυο για να δείτε τα βιβλία σας."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Τίποτα σε αυτό το ράφι ακόμα. Βρείτε βιβλία στην Αναζήτηση ή ξεκινήστε να διαβάζετε ένα σε αυτό το Κόμπο."
+msgstr "Τίποτα ακόμη σε αυτό το ράφι. Βρείτε βιβλία στην Αναζήτηση ή αρχίστε να διαβάζετε ένα σε αυτό το Kobo."
 
 msgid "%s pages"
 msgstr "%s σελίδες"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Γίνεται αναζήτηση στο Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Βρείτε οποιοδήποτε βιβλίο σε σκληρό εξώφυλλο, στη συνέχεια ορίστε την κατάστασή του, βαθμολογήστε το ή προσθέστε το σε μια λίστα."
+msgstr "Βρείτε οποιοδήποτε βιβλίο στο Hardcover και μετά ορίστε την κατάστασή του, βαθμολογήστε το ή προσθέστε το σε μια λίστα."
 
 msgid "No books found."
 msgstr "Δεν βρέθηκαν βιβλία."
@@ -347,7 +347,7 @@ msgid "Remove from your shelves?"
 msgstr "Αφαιρέστε από τα ράφια σας;?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Η βαθμολογία, η κριτική και οι αναγνώσεις σας για αυτό το βιβλίο σε σκληρό εξώφυλλο διαγράφονται."
+msgstr "Η βαθμολογία, η κριτική και οι αναγνώσεις σας για αυτό το βιβλίο στο Hardcover διαγράφονται."
 
 msgid "Page you are on"
 msgstr "Βρίσκεστε στη σελίδα"

@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "灰色にする"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "長い漫画は数分で終わる。 いつでも止めることができ、完成したものは残り、作業中のファイルは色を保持します。"
+msgstr "長いマンガは数分かかります。いつでも止められます。終わった分は残り、作業中のファイルは色を保ちます。"
 
 msgid "Stop"
 msgstr "停止"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "ファイル"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%sはそのまま残されています（書き込めないフォーマット、あるいは損傷している）。"
+msgstr "%sはそのままにしました（書き込めない形式、または破損）。"
 
 msgid "picture was"
 msgstr "画像"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "オリジナルは置き換えられ、色は永遠に消え去る。"
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "グレーのコピーは「写真/グレースケール」に移動するが、オリジナルは残る。"
+msgstr "グレーのコピーはPictures/Greyscaleに入ります。元のファイルは残ります。"
 
 msgid "Convert"
 msgstr "変換"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "すべて"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "まだ写真はありません。 ブラウザやダウンロードアプリでいくつかダウンロードしたり、USB、FTP、KDE Connectを使ってコピーしてこちらに戻ってください。"
+msgstr "画像はまだありません。ブラウザかダウンロードアプリで入手するか、USB、FTP、KDE Connectでコピーしてから、ここに戻ってください。"
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"絵だけが変わるが、テキストやメモ、本の中でのあなたの位置は変わらない。\n"
+"変わるのは画像だけです。テキスト、メモ、本の読書位置は残ります。\n"
 "\n"
-"置換：グレーのバージョンが本の代わりになる。 両方を保持する：その隣に「…（灰色）」として追加される。"
+"置き換え：グレー版が本の代わりになります。両方残す：「… (grey)」としてその隣に追加されます。"
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "本・コミック"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "ライブラリにはまだEPUB、CBZ、CBRファイルがありません。 （PDFやMOBIの本は変更できません"
+msgstr "ライブラリにEPUB、CBZ、CBRファイルがまだありません。（PDFとMOBIの本は変換できません。）"
 
 msgid "Nothing matches."
 msgstr "一致するものがありません。"
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "画面に縮小してください"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "%s × %s より大きい: 最も速く開きますが、ズームするには詳細度は低いです"
+msgstr "%s × %sより大きい：最も速く開きますが、拡大して見られる細部は少なくなります"
 
 msgid "Stronger contrast"
 msgstr "コントラストが強くなり"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "グレースケール"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "このスクリーンはグレーを表示しています。 色が無ければ、ファイルは小さくて開きやすい。"
+msgstr "この画面はグレーで表示されます。色がなければファイルが小さくなり、速く開きます。"

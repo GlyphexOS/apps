@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "להוריד %d פרקים?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "זה לוקח זמן ותופס מקום בכרטיס. זה ממשיך ברקע."
+msgstr "זה לוקח זמן ותופס מעט מהכרטיס. ממשיך ברקע."
 
 msgid "From … to …"
 msgstr "מ"
@@ -225,11 +225,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"האפליקציה מגיעה בלי מקורות. הקהילה מנהלת רשימה של מאגרי הרחבות בכתובת:\n"
+"האפליקציה הזו מגיעה בלי מקורות. הקהילה מתחזקת רשימת מאגרי הרחבות בכתובת:\n"
 "\n"
 "%s\n"
 "\n"
-"העתיקו משם כתובת של מאגר והוסיפו אותה כאן. ל-GlyphexOS אין קשר לאתרים האלה והיא אינה בודקת אותם."
+"העתק משם את כתובת המאגר והוסף אותה כאן. GlyphexOS אינה קשורה לאתרים האלה ואינה בודקת אותם."
 
 msgid "Switch this source off"
 msgstr "כבה את המקור הזה"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "איך עובדים המקורות"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>האפליקציה מגיעה בלי מקורות. האתרים מגיעים מ<b>מאגרי הרחבות</b>, אותן כתובות שבהן משתמשים Mihon ונגזרותיו: הוסיפו כאן אחד והפעילו את האתרים הרצויים.</p><p>ההרחבות עצמן הן תוכנות אנדרואיד ואינן פועלות בקורא הזה. אבל רובן מכסות מאות אתרים שנבנו באותן כמה מערכות, והאפליקציה מבינה אותן. חלק מהאתרים לא יעבדו: אלה שמכניסים רק דפדפנים מלאים ואלה שמסתירים את הדפים בכוונה.</p><p>אפשר לכתוב מקור בעצמכם ב-Lua ולהניח אותו בתיקייה <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>ל-GlyphexOS אין קשר לשום אתר או מאגר. הורידו רק מה שמותר לכם, ותמכו ביוצרים: קנו את מה שאתם אוהבים.</p>"
+msgstr "<p>האפליקציה הזו מגיעה בלי מקורות. אתרים מגיעים מ<b>מאגרי הרחבות</b>, אותן כתובות ש-Mihon והפיצולים שלו משתמשים בהן: הוסף אחד כאן והפעל את האתרים שתרצה.</p><p>ההרחבות עצמן הן תוכנות אנדרואיד ואינן פועלות בקורא הזה. אבל רובן מכסות מאות אתרים שנבנו עם אותן מעט מערכות, והאפליקציה הזו מבינה אותן. חלק מהאתרים לא יעבדו: אלה שמכניסים רק דפדפנים מלאים, ואלה שמסתירים את הדפים שלהם בכוונה.</p><p>אפשר לכתוב מקור בעצמך ב-Lua ולהניח אותו בתיקייה <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS אינה קשורה לשום אתר או מאגר. טען רק מה שמותר לך, ותמוך ביוצרים: קנה את מה שאתה אוהב.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "החזיקו אחד כדי לכבות אותו, והשני כדי להפעיל אותו מחדש"
@@ -577,13 +577,13 @@ msgid "Its source is switched off."
 msgstr "מקורו כבוי."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "האפליקציה מגיעה בלי מקורות. הקישו על עיון כדי להוסיף מאגר הרחבות מהסוג ש-Mihon משתמש בו, ובחרו את האתרים הרצויים."
+msgstr "האפליקציה הזו מגיעה בלי מקורות. הקש על עיון כדי להוסיף מאגר הרחבות מהסוג ש-Mihon משתמש בו, ובחר את האתרים שתרצה."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "מצא מאנגה בתוך חיפוש או באמצעות החיפוש, ואז הורד פרקים או עקוב אחריה. הסדרות שאתה עוקב אחרן מופיעות כאן, עם מספר הפרקים החדשים."
+msgstr "מצא מאנגה ב״עיון״ או בחיפוש, ואז הורד פרקים או עקוב אחריה. סדרות שאתה עוקב אחריהן מופיעות כאן, עם מספר הפרקים החדשים."
 
 msgid "Browse"
-msgstr "עיין"
+msgstr "עיון"
 
 msgid "Downloads (%d)"
 msgstr "הורדות (%d)"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "חיפשתי פרקים חדשים %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "האתר הזה בודק אם יש דפדפן אמיתי ולא נותן לקוראים להיכנס"
+msgstr "האתר הזה בודק שזה דפדפן אמיתי ואינו מכניס את הקורא"
 
 msgid "the site answered %d"
 msgstr "האתר ענה %d"

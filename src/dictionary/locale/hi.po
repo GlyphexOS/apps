@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "यहाँ आप जो शब्द ढूंढते हैं वे दिखाई देते हैं।"
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "शब्द को यहाँ रखने के लिए परिभाषा पर स्टार पर टैप करें। पसंदीदा भी आपके फ्लैशकार्ड हैं।"
+msgstr "शब्द को यहाँ रखने के लिए परिभाषा पर तारे पर टैप करें। पसंदीदा आपके फ़्लैशकार्ड भी हैं।"
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "लेक्टर्न में पढ़ते समय आप जो शब्द ढूंढते हैं, वे यहाँ दिखाई देते हैं और साथ ही उनमें से पुस्तक भी।"
+msgstr "Lectern में पढ़ते समय जो शब्द आप देखते हैं, वे उस किताब के साथ यहाँ दिखते हैं जिससे वे आए।"
 
 msgid "Clear"
 msgstr "साफ़ करें"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "फ्लैशकार्ड"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द और पढ़ते समय खोजे गए शब्द हैं। जोड़ने के लिए शब्द की परिभाषा पर तारा लगाएँ।"
+msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द और पढ़ते समय देखे गए शब्द हैं। जोड़ने के लिए किसी शब्द की परिभाषा पर उसे तारा दें।"
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द हैं। जोड़ने के लिए शब्द की परिभाषा पर तारा लगाएँ।"
+msgstr "आपके फ़्लैशकार्ड आपके पसंदीदा शब्द हैं। जोड़ने के लिए किसी शब्द की परिभाषा पर उसे तारा दें।"
 
 msgid "OK"
 msgstr "ठीक है"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "शब्दकोश"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "कोई शब्दकोश संस्थापित नहीं है। यूएसबी या एफटीपी के जरिए एक स्टारडिक्ट शब्दकोश (.ifo, .idx और .dict या .dict.dz फ़ाइलें) की डिक्शनरीज़ फ़ोल्डर (/home/reader/Dictionaries) में नक़ल करें।"
+msgstr "कोई शब्दकोश इंस्टॉल नहीं है। StarDict शब्दकोश (.ifo, .idx और .dict या .dict.dz फ़ाइलें) को USB या FTP से Dictionaries फ़ोल्डर (/home/reader/Dictionaries) में कॉपी करें।"
 
 msgid "Help"
 msgstr "मदद"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"ग्लीफेकसोएस स्टारडिक्ट शब्दकोश पढ़ता है: .ifo, .idx और .dict (या .dict.dz) फ़ाइलों की कॉपी करें, एक फ़ोल्डर में या मुक्त रूप से, कार्ड पर डिक्शनरीज़ (/home/reader/Dictionaries) में यूएसबी या एफटीपी के माध्यम से, फिर रीस्कैन दबाएं।\n"
+"GlyphexOS StarDict शब्दकोश पढ़ता है: .ifo, .idx और .dict (या .dict.dz) फ़ाइलें, किसी फ़ोल्डर में या अलग-अलग, USB या FTP से कार्ड पर Dictionaries (/home/reader/Dictionaries) में कॉपी करें, फिर फिर स्कैन करें पर टैप करें।\n"
 "\n"
-"किसी शब्दकोश को चालू या बंद करने के लिए उस पर टैप करें; उसे ऊपर ले जाने के लिए इसे दबाए रखें (परिणाम इस क्रम में दिखाए जाते हैं)। लेक्टर्न भी उन्हीं शब्दकोशों का उपयोग करता है।"
+"किसी शब्दकोश को चालू या बंद करने के लिए उस पर टैप करें; ऊपर ले जाने के लिए देर तक दबाएँ (नतीजे इसी क्रम में दिखते हैं)। Lectern वही शब्दकोश इस्तेमाल करता है।"
 
 msgid "Rescan"
 msgstr "फिर स्कैन करें"

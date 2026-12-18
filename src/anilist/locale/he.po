@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "הורדה"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "התקן Manga Downloads מה-App Store כדי לטעון פרקים לקורא."
+msgstr "התקן את Manga Downloads מחנות האפליקציות כדי לטעון פרקים אל הקורא."
 
 msgid "spoiler"
 msgstr "ספוילר"
@@ -376,21 +376,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList ענה: %s\n"
+"AniList השיב: %s\n"
 "\n"
-"העתק את כל התג; הוא באורך של בערך אלף תווים."
+"העתק את כל האסימון; אורכו כאלף תווים."
 
 msgid "Signed in as %s"
 msgstr "נכנסת כ-%s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s הועתק. עם KDE Connect זה נמצא גם בטלפון או במחשב שלך."
+msgstr "%s הועתק. עם KDE Connect הוא נמצא גם בטלפון או במחשב שלך."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "ההרשמה ל-AniList מתבצעת בטלפון או במחשב; רק הטוקבקים שהיא נותנת לך מגיעים אל הקריאה."
+msgstr "ההתחברות ל-AniList מתבצעת בטלפון או במחשב; רק האסימון שתקבל מגיע אל הקורא."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  פעם אחת: פתחו את anilist.co/settings/developer וצרו לקוח חדש בכל שם. ככתובת הפניה הדביקו את זו (הקישו עליה כדי להעתיק):"
+msgstr "1.  פעם אחת: פתח את anilist.co/settings/developer וצור לקוח חדש בכל שם. הדבק ככתובת ההפניה את זו (הקש עליה כדי להעתיק):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "אחר כך AniList מציג מזהה, מספר קצר: הקלידו אותו למטה."
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  בטלפון או במחשב פתחו:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  אשרו והעתיקו את האסימון הארוך. העבירו אותו לכאן: העתיקו אותו כש-KDE Connect מחובר (ואז הדבקה), או שמרו אותו כקובץ טקסט בתיקייה Documents באמצעות FTP או USB."
+msgstr "3.  אשר והעתק את האסימון הארוך. הבא אותו לכאן: העתק אותו כש-KDE Connect מקושר (ואז הדבק), או שמור אותו כקובץ טקסט והנח אותו ב-Documents דרך FTP או USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "הטוקבקים נשמרים רק על הקריאה הזו והם תקפים למשך שנה."
+msgstr "האסימון נשמר רק בקורא הזה ותקף לשנה."
 
 msgid "Account"
 msgstr "חשבון"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "קודם מזהה הלקוח"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "כתובת הכניסה כוללת את מזהה הלקוח שלך. צרו את הלקוח בדף המפתחים של AniList והקלידו כאן את המזהה."
+msgstr "כתובת ההתחברות מכילה את מזהה הלקוח שלך. צור את הלקוח בדף המפתחים של AniList והקלד כאן את המזהה שלו."
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "יוצאת?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "הטוקבקים והרשימות נמחקים מהקורא; AniList שומרת על הכל."
+msgstr "האסימון והרשימות נמחקים מהקורא; AniList שומר הכול."
 
 msgid "As in my AniList settings"
 msgstr "כמו בהגדרות AniList שלי"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "הרשימה הזו ריקה."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "כנסו, או הצג את הרשימה הציבורית של שם משתמש: הגדרות > חשבון. תגלה וחפש עבודה ללא חשבון."
+msgstr "התחבר, או הצג את הרשימות הציבוריות של שם משתמש: הגדרות > חשבון. גילוי וחיפוש פועלים בלי חשבון."
 
 msgid "Statistics"
 msgstr "סטטיסטיקה"

@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "ดาวน์โหลด"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "ติดตั้ง Manga Downloads จาก App Store เพื่อโหลดบทลงในเครื่องอ่าน"
+msgstr "ติดตั้ง Manga Downloads จาก App Store เพื่อโหลดตอนต่าง ๆ ลงเครื่องอ่าน"
 
 msgid "spoiler"
 msgstr "สปอยล์"
@@ -373,21 +373,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList ตอบกลับ: %s\n"
+"AniList ตอบกลับว่า: %s\n"
 "\n"
-"คัดลอกรหัสผ่านทั้งหมด มันยาวประมาณหนึ่งพันตัวอักษร คัดลอกรหัสผ่านทั้งหมด"
+"คัดลอกโทเค็นทั้งหมด โทเค็นยาวประมาณหนึ่งพันตัวอักษร"
 
 msgid "Signed in as %s"
 msgstr "ลงชื่อเข้าใช้เป็น %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "คัดลอก%sแล้ว หากใช้ KDE Connect จะมีบนโทรศัพท์หรือคอมพิวเตอร์ของคุณด้วย"
+msgstr "คัดลอก %s แล้ว เมื่อใช้ KDE Connect จะมีในโทรศัพท์หรือคอมพิวเตอร์ของคุณด้วย"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "การเข้าใช้งาน AniList เกิดขึ้นบนโทรศัพท์หรือคอมพิวเตอร์ มีเพียงโต๊กเกอร์ที่มันให้คุณเท่านั้นที่จะมาที่เครื่องอ่าน"
+msgstr "การลงชื่อเข้าใช้ AniList ทำบนโทรศัพท์หรือคอมพิวเตอร์ มีเพียงโทเค็นที่ได้รับเท่านั้นที่นำมาใส่ในเครื่องอ่าน"
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  ครั้งเดียว: เปิด anilist.co/settings/developer แล้วสร้างไคลเอนต์ใหม่ด้วยชื่ออะไรก็ได้ ในช่องที่อยู่เปลี่ยนเส้นทางให้วางที่อยู่นี้ (แตะเพื่อคัดลอก):"
+msgstr "1.  ทำครั้งเดียว: เปิด anilist.co/settings/developer แล้วสร้างไคลเอนต์ใหม่ด้วยชื่ออะไรก็ได้ วางที่อยู่นี้เป็นที่อยู่เปลี่ยนเส้นทาง (แตะเพื่อคัดลอก):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "จากนั้น AniList จะแสดง ID ซึ่งเป็นตัวเลขสั้น ๆ: พิมพ์ลงด้านล่าง"
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  เปิดบนโทรศัพท์หรือคอมพิวเตอร์:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3. อนุมัติ และคัดลอก long token ออกไป นำมันมาที่นี่: คัดลอกมันในขณะที่ KDE Connect เชื่อมต่อ (จากนั้นปะ) หรือบันทึกมันเป็นแฟ้มข้อความและวางมันในเอกสารด้วย FTP หรือ USB"
+msgstr "3.  อนุมัติ แล้วคัดลอกโทเค็นยาว ๆ นำมาไว้ที่นี่: คัดลอกขณะที่เชื่อมต่อ KDE Connect อยู่ (แล้ววาง) หรือบันทึกเป็นไฟล์ข้อความแล้วใส่ใน Documents ผ่าน FTP หรือ USB"
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "โต๊กเก็ตจะถูกเก็บไว้ในเครื่องอ่านนี้เท่านั้น และมีอายุการใช้งานเป็นปี"
+msgstr "โทเค็นเก็บไว้ในเครื่องอ่านเครื่องนี้เท่านั้น และใช้ได้หนึ่งปี"
 
 msgid "Account"
 msgstr "บัญชี ชื่อบัญชี"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "ต้องมี ID ไคลเอนต์ก่อน"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "ที่อยู่สำหรับลงชื่อเข้าใช้มี ID ไคลเอนต์ของคุณอยู่ สร้างไคลเอนต์ในหน้านักพัฒนาของ AniList แล้วพิมพ์ ID ที่นี่"
+msgstr "ที่อยู่สำหรับลงชื่อเข้าใช้มีรหัสไคลเอนต์ของคุณ สร้างไคลเอนต์ที่หน้านักพัฒนาของ AniList แล้วพิมพ์รหัสของไคลเอนต์ที่นี่"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -471,7 +471,7 @@ msgid "Sign out?"
 msgstr "ออกจากระบบหรือเปล่า?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "โต๊กเกอร์และรายการจะถูกลบออกจากเครื่องอ่าน AniList จะเก็บไว้ทุกอย่าง"
+msgstr "โทเค็นและรายการจะถูกลบออกจากเครื่องอ่าน ส่วน AniList ยังเก็บทุกอย่างไว้"
 
 msgid "As in my AniList settings"
 msgstr "เหมือนกับการตั้งค่า AniList ของผม"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "รายการนี้ว่างเปล่า ไม่มีสินค้าในชุด"
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "เข้าสู่ระบบ หรือแสดงรายการสาธารณะของชื่อผู้ใช้: ตั้งค่า > บัญชี ผู้ใช้ ค้นหาและค้นหางานโดยไม่ต้องมีบัญชี เข้าถึงได้จากทุกที่"
+msgstr "ลงชื่อเข้าใช้ หรือแสดงรายการสาธารณะของชื่อผู้ใช้: การตั้งค่า > บัญชี การสำรวจและการค้นหาใช้ได้โดยไม่ต้องมีบัญชี"
 
 msgid "Statistics"
 msgstr "สถิติ"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Với %s điểm."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Điểm số khu vực: đá sống và những nơi xung quanh chúng. Các ô vuông nhỏ trên bảng chỉ ra ai sẽ nhận được gì; các viên đá có ô vuông màu khác được coi là đã chết."
+msgstr "Tính theo vùng: quân sống và các điểm chúng bao quanh. Các ô vuông nhỏ trên bàn cờ cho biết ai được gì; quân có ô vuông của màu kia bị lấy đi như quân chết."
 
 msgid "The computer passes"
 msgstr "Máy bỏ lượt"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Bỏ lượt?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Khi cả hai người đều đi qua một sau lưng nhau, trò chơi kết thúc và được tính."
+msgstr "Khi cả hai bỏ lượt liên tiếp, ván cờ kết thúc và được tính điểm."
 
 msgid "Undo"
 msgstr "Hoàn tác"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Luật chơi"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Người chơi lượt nhau đặt một viên đá vào một điểm. Những viên đá kết nối mà không có điểm trống bên cạnh chúng sẽ bị loại bỏ. Một vị trí không thể lặp lại cùng một lúc (ko). Đưa khi không còn gì để giành được; sau hai lần đưa, ai có nhiều bàn thắng hơn thì thắng, Trắng sẽ đặt komi lên trên."
+msgstr "Hai người lần lượt đặt một quân lên một giao điểm. Các quân nối liền không còn giao điểm trống bên cạnh bị nhấc khỏi bàn. Một thế cờ không được lặp lại ngay (ko). Hãy bỏ lượt khi không còn gì để giành; sau hai lượt bỏ, người giữ nhiều bàn cờ hơn thắng, và Trắng được cộng thêm komi."
 
 msgid "OK"
 msgstr "Được rồi"

@@ -30,7 +30,7 @@ msgid "Remove bookmark"
 msgstr "הסר סימן קריאה"
 
 msgid "Bookmark this page"
-msgstr "הוספת סימן קריאה לדף זה"
+msgstr "הוסף סימנייה לדף זה"
 
 msgid "Bookmarked"
 msgstr "רשמתי בסימני חיפוש"
@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "חפש עם %s או הקליד כתובת"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "דפדפן פרטי: לא נשמר היסטוריה והעוגיות נשכחות כשאתה סגור את הדפדפן."
+msgstr "גלישה פרטית: לא נשמרת היסטוריה והעוגיות נשכחות כשסוגרים את הדפדפן."
 
 msgid "Recently visited"
 msgstr "ביקר לאחרונה"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "אין חיבור לאינטרנט"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "ה-Wi-Fi הוא %s. התחבר לרשת באפשרויות > Wi-Fi ו-FTP, ולאחר מכן לחץ על נסי שוב."
+msgstr "ה-Wi-Fi %s. התחבר לרשת בהגדרות > Wi-Fi ו-FTP ואז הקש על לנסות שוב."
 
 msgid "on but not connected"
 msgstr "דלוק אך לא מחובר"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"מישהו יכול להעמיד פנים שהוא האתר הזה. אם אתה בוטח בו (למשל, מכשיר ברשת שלך), אתה יכול להמשיך בכל מקרה."
+"ייתכן שמישהו מתחזה לאתר הזה. אם אתה סומך עליו (למשל מכשיר ברשת שלך), אפשר להמשיך בכל זאת."
 
 msgid "Site not found"
 msgstr "האתר לא נמצא"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "האתר בודק אם יש דפדפן מלא"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "האתר הזה בודק את הדפדפן לפני שהוא נפתח. הבדיקה מתבצעת כאן ובדרך כלל לוקחת כמה שניות; אם היא ממשיכה לחזור, האתר לא מקבל את הדפדפן הזה."
+msgstr "האתר הזה בודק את הדפדפן לפני שהוא נפתח. הבדיקה רצה כאן ובדרך כלל נמשכת כמה שניות; אם היא חוזרת שוב ושוב, האתר אינו מקבל את הדפדפן הזה."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "האתר הזה בודק את הדפדפן עם JavaScript, אשר נכבה בהגדרות הדפדפן."
+msgstr "האתר הזה בודק את הדפדפן באמצעות JavaScript, שכבוי בהגדרות הדפדפן."
 
 msgid "This page is still building itself"
 msgstr "הדף הזה עדיין בונה את עצמו"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "דף זה עשוי להזדקק ל-JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "התסריטים שלו עובדים. אם לא מופיע כלום, נסו תצוגת קורא או עותק ארכיון."
+msgstr "הסקריפטים שלו רצים. אם לא מופיע דבר, נסה תצוגת קריאה או עותק בארכיון."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "מעט תוכן הגיע ללא תסריטים. הפעל את JavaScript בהגדרות הדפדפן, או נסה תצוגת קורא."
+msgstr "בלי סקריפטים הגיע מעט תוכן. הפעל JavaScript בהגדרות הדפדפן או נסה תצוגת קריאה."
 
 msgid "Archived copy"
 msgstr "עורך דין מומחה בענייני ירושה"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"\"הורדות\" מקבל אותו ברקע ויכול להמשיך בו (קישורים שדורשים שתהיה חתום בלבד עובדים עם Save)."
+"“הורדות” מביאות אותו ברקע ויכולות להמשיך אותו (קישורים שדורשים התחברות פועלים רק עם שמירה)."
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "סימניות (החזיקו כדי להסיר)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "עדיין אין סימני מפתח. פתח את המנה בדף ובחר \"הוספת סימן קריאה לדף זה\"."
+msgstr "אין עדיין סימניות. פתח את התפריט בדף ובחר “הוסף סימנייה לדף זה”."
 
 msgid "Clear"
 msgstr "ניקוי"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "גלילה"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "גררו את הדפים למעלה ולמטה במקום לדפדף. גם בלחצן שבסרגל התחתון."
+msgstr "גרור דפים למעלה ולמטה במקום לדפדף. גם הכפתור בסרגל התחתון עושה זאת."
 
 msgid "Private browsing"
 msgstr "דפדפן פרטי"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "היה צריך להישאר מחובר"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "דרוש על ידי אתרים רבים ובדיקות דפדפן; כבוי: עמודים מהירים ושקטים יותר"
+msgstr "נדרש לאתרים רבים ולבדיקות דפדפן; כבוי: דפים מהירים ושקטים יותר"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "השתמש תחילה בחיבורים מאובטחים (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"מנוע האינטרנט של GlyphexOS: HTML, CSS (כולל Flexbox, שאלות מדיה ומשתנים), תמונות (JPEG, PNG, GIF), חיבורים מאובטחים (TLS 1.2), עוגיות, טופסים, חסימת פרסומות ונקודת מבט של קורא.\n"
+"מנוע הרשת של GlyphexOS עצמה: HTML, ‏CSS (כולל flexbox, שאילתות מדיה ומשתנים), תמונות (JPEG, ‏PNG, ‏GIF), חיבורים מאובטחים (TLS 1.2), עוגיות, טפסים, חסימת פרסומות ותצוגת קריאה.\n"
 "\n"
-"הוא מפעיל JavaScript (QuickJS: JavaScript מודרני, ה-DOM, fetch, WebSockets, canvas, storage), כך שרוב אתרי האינטרנט ובקרות הדפדפן עובדות. אין WebGL, וידאו או אודיו, ודפים משובצים מחדש פעמיים בשנייה לכל היותר על E Ink. כבה את JavaScript בהגדרות אלה כדי לקבל קריאה מהירה ושקטה יותר."
+"הוא מריץ JavaScript (QuickJS: ‏JavaScript מודרני, ‏DOM, ‏fetch, ‏WebSocket, ‏canvas, אחסון), ולכן רוב האתרים ובדיקות הדפדפן פועלים. אין WebGL, וידאו או אודיו, וב-E Ink דפים מצוירים מחדש לכל היותר פעמיים בשנייה. כבה את JavaScript בהגדרות האלה לקריאה מהירה ושקטה יותר."
 
 msgid "Browser settings"
 msgstr "הגדרות דפדפן"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "הקישור הזה דורש JavaScript (כבה בהגדרות הדפדפן)"
+msgstr "הקישור הזה צריך JavaScript (כבוי בהגדרות הדפדפן)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "לא ניתן לפתוח כאן קישורים לדוא\"ל ולטלפון"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google צריך את הסקריפטים שלו כדי לחפש: התוצאות שלו מוצגות דרך Startpage"
+msgstr "Google צריכה את הסקריפטים שלה לחיפושים: מציג את התוצאות שלה דרך Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "התקן את אפליקציית ההורדות כדי לפתוח קישורים מגנטיים"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "מעבר"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "הקלידו מילים לחיפוש עם %s, או כתובת כמו gutenberg.org."
+msgstr "הקלד מילים לחיפוש באמצעות %s, או כתובת כמו gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "חיפוש או הקלדה של כתובת"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "הכפתור הזה לא עושה כאן כלום"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "הכפתור הזה דורש JavaScript (כבה בהגדרות הדפדפן)"
+msgstr "הכפתור הזה צריך JavaScript (כבוי בהגדרות הדפדפן)"
 
 msgid "Password"
 msgstr "סיסמה"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo ביקש בדיקת רובוט: במקום זאת נטענות התוצאות הפשוטות שלו"
+msgstr "DuckDuckGo ביקש בדיקת רובוט: טוען במקומה את התוצאות הפשוטות שלו"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "הסקריפטים של האתר הזה נכשלו כאן: הדף מוצג בלעדיהם"
+msgstr "הסקריפטים של האתר הזה נכשלו כאן: מציג את הדף בלעדיהם"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

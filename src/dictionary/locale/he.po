@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "מילים שאתה מחפש מופיעות כאן."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "לחץ על הכוכב על הגדרה כדי לשמור את המילה כאן. אהובים הם גם הקלפים שלך."
+msgstr "הקש על הכוכב בהגדרה כדי לשמור את המילה כאן. המועדפות הן גם כרטיסיות הלימוד שלך."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "המילים שאתה מחפש בזמן קריאה ב-Lectern מופיעות כאן, עם הספר ממנו הן באות."
+msgstr "מילים שאתה מחפש בזמן קריאה ב-Lectern מופיעות כאן, עם הספר שמהם הגיעו."
 
 msgid "Clear"
 msgstr "ניקוי"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "קלפי פלאש"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "הכרטיסיות שלך הן המילים המועדפות והמילים שחיפשת בזמן הקריאה. סמנו כוכב ליד מילה בהגדרה שלה כדי להוסיף אותה."
+msgstr "כרטיסיות הלימוד שלך הן המילים המועדפות והמילים שחיפשת בזמן קריאה. סמן מילה בכוכב בהגדרתה כדי להוסיף אותה."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "הכרטיסיות שלך הן המילים המועדפות. סמנו כוכב ליד מילה בהגדרה שלה כדי להוסיף אותה."
+msgstr "כרטיסיות הלימוד שלך הן המילים המועדפות. סמן מילה בכוכב בהגדרתה כדי להוסיף אותה."
 
 msgid "OK"
 msgstr "בסדר"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "מילונים"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "אין מילון מותקן. העתקו מילון StarDict (קבצי .ifo, .idx ו-.dict או .dict.dz) לתיקיית מילונים (/home/reader/Dictionaries) באמצעות USB או FTP."
+msgstr "לא מותקן מילון. העתק מילון StarDict (קובצי ‎.ifo‎, ‎.idx‎ ו-‎.dict‎ או ‎.dict.dz‎) אל התיקייה Dictionaries (‎/home/reader/Dictionaries‎) דרך USB או FTP."
 
 msgid "Help"
 msgstr "הצילו"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS קוראת מילוני StarDict: העתקו את קבצי ה-.ifo, .idx ו-.dict (או .dict.dz), בתיקיה או באופן עצמאי, למילונים על הכרטיס (/home/reader/Dictionary) דרך USB או FTP, ולאחר מכן לחצו על סריקת מחדש.\n"
+"GlyphexOS קוראת מילוני StarDict: העתק את הקבצים ‎.ifo‎, ‎.idx‎ ו-‎.dict‎ (או ‎.dict.dz‎), בתיקייה או בנפרד, אל Dictionaries בכרטיס (‎/home/reader/Dictionaries‎) דרך USB או FTP, ואז הקש על סריקה מחדש.\n"
 "\n"
-"לוחצים על מילון כדי להפעיל או לכבות אותו; מחזיקים את העכבר עליו כדי להזיז אותו למעלה (התוצאות מופיעות בסדר זה). לטרן משתמשת באותם מילונים."
+"הקש על מילון כדי להפעיל או לכבות אותו; לחץ והחזק כדי להעלות אותו (התוצאות מוצגות בסדר הזה). Lectern משתמש באותם מילונים."
 
 msgid "Rescan"
 msgstr "סריקה מחדש"

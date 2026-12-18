@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "جارٍ التحميل…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "حدد اسم المستخدم وكلمة المرور: أدخل الخادم على الشاشة الأولى."
+msgstr "عيّن اسم المستخدم وكلمة المرور: اضغط مطولًا على الخادم في الشاشة الأولى."
 
 msgid "Nothing here"
 msgstr "لا شيء هنا"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"يجب أن يكون القارئ والحاسوب على نفس الشبكة اللاسلكية ويجب أن تكون القراءة موجودة في نفس النطاق الترددي. هل يفتح العنوان في متصفح؟"
+"يجب أن يكون القارئ والحاسوب على شبكة واي فاي نفسها. هل يُفتح العنوان في متصفح؟"
 
 msgid "Remove this server"
 msgstr "أزل هذا الخادم"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "مكتبات حرة"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "يطلب الخادم اسم مستخدم وكلمة سر (أو يرفضهما)"
+msgstr "يطلب الخادم اسم مستخدم وكلمة مرور (أو يرفض هذين)"
 
 msgid "the server answered %d"
 msgstr "أجاب الخادم %d"

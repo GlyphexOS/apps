@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "“%s”의 매트릭스 서버에 연결할 수 없습니다. 주소와 Wi-Fi를 확인하세요."
+msgstr "“%s”의 Matrix 서버에 연결할 수 없습니다. 주소와 Wi-Fi를 확인하십시오."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "이 서버는 싱글 사인온만 허용합니다. 다른 기기에서 로그인하고, 거기서 로그인 토큰을 만들어(또는 \"토큰으로 로그인\"을 사용) 여기에 입력하십시오."
+msgstr "이 서버는 싱글 사인온만 허용합니다. 다른 기기에서 로그인하여 그곳에서 로그인 토큰을 만들고(또는 “토큰으로 로그인” 사용) 여기에 입력하십시오."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HD에 GlyphexOS"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s 님이 방 사진을 변경했습니다"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "이 장치가 키를 받기 전에 보내짐: 다른 장치와 키 백업을 요청하는 중…"
+msgstr "이 기기가 키를 받기 전에 전송됨: 다른 기기와 키 백업에 요청하는 중…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "암호를 복호화할 수 없습니다 (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "토큰으로 로그인(싱글 사인온 서버)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "이 장치에서 메시지는 엔드투엔드로 암호화됩니다. 로그인한 후에는 휴대폰이나 컴퓨터 또는 복구 키를 사용하여 확인하여 이전의 암호화된 메시지를 읽을 수 있습니다."
+msgstr "메시지는 이 기기에서 종단 간 암호화됩니다. 로그인한 뒤 휴대폰이나 컴퓨터 또는 복구 키로 이 기기를 확인하면 이전 암호화 메시지를 읽을 수 있습니다."
 
 msgid "Fill in every field first"
 msgstr "먼저 모든 필드를 작성하십시오"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "잠금 해제"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "보안 백업을 설정할 때 저장한 복구 키(48자와 숫자로 이루어진 4개 그룹) 또는 보안 암호."
+msgstr "보안 백업을 설정할 때 저장한 복구 키(4자씩 묶은 영문자와 숫자 48자) 또는 보안 암호 문구."
 
 msgid "Not unlocked"
 msgstr "잠금이 풀리지 않음"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "이 장치를 확인하세요"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "여기에서 암호화된 메시지를 읽고 다른 사람이 이 장치를 신뢰하도록 하려면 로그인한 다른 장치 또는 복구 키로 확인하십시오."
+msgstr "여기서 암호화된 메시지를 읽고 다른 사람이 이 기기를 신뢰하게 하려면, 로그인한 다른 기기나 복구 키로 이 기기를 확인하십시오."
 
 msgid "Later"
 msgstr "나중에"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "코보에서 취소되었습니다"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "휴대폰 또는 컴퓨터에서 Element(또는 다른 Matrix 앱)을 엽니다. 이 장치를 확인하라는 요청이 나타납니다."
+msgstr "휴대폰이나 컴퓨터에서 Element(또는 다른 Matrix 앱)를 여십시오. 이 기기를 확인하라는 요청이 그곳에 나타납니다. 수락하십시오."
 
 msgid "Waiting for your other device…"
 msgstr "다른 장치를 기다리는 중…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "다른 장치에 연결 중…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "다른 기기에서도 동일한 이모티콘이 같은 순서로 나타나는지 확인하세요:"
+msgstr "다른 기기에 같은 이모지가 같은 순서로 표시되는지 확인하십시오:"
 
 msgid "Numbers: %s"
 msgstr "숫자: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "다른 장치의 확인을 기다리는 중…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "확인되었습니다. 이제 이 장치는 암호화된 메시지를 읽을 수 있으며 다른 장치에서 신뢰할 수 있습니다."
+msgstr "확인되었습니다. 이 기기는 이제 암호화된 메시지를 읽을 수 있으며 다른 기기의 신뢰를 받습니다."
 
 msgid "Verification stopped: %s"
 msgstr "인증이 중지됨: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "다시 시도"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "로그인한 다른 장치(휴대폰 또는 컴퓨터)를 사용하여 이 장치를 확인하십시오. 몇 가지 이모티콘을 비교할 것입니다."
+msgstr "로그인한 다른 기기(휴대폰 또는 컴퓨터)로 이 기기를 확인하십시오. 이모지 몇 개를 비교하게 됩니다."
 
 msgid "Cancel"
 msgstr "취소"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "백그라운드에서 계속 실행하세요"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "앱을 닫으면 연결된 상태로 유지됩니다(알림용). 꺼짐: 나가면 닫힙니다."
+msgstr "앱을 떠나도 연결이 유지됩니다(알림용). 끔: 떠나면 닫힙니다."
 
 msgid "Send read receipts"
 msgstr "읽기 인증서를 보내고"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "로그아웃했습니다"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "암호화된 메시지는 다시 확인하지 않으면 나중에 여기서 읽을 수 없습니다"
+msgstr "이후에는 다시 확인하지 않으면 여기서 암호화된 메시지를 읽을 수 없습니다"
 
 msgid "Sign out of %s?"
 msgstr "%s에서 로그아웃하시겠습니까?"

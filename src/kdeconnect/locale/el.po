@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Συζευγμένο · συνδεδεμένο"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Συνδυασμένο · δεν είναι προσβάσιμο τώρα (ίδιο δίκτυο;); Το τρέχει;)"
+msgstr "Έγινε σύζευξη · δεν είναι προσβάσιμο τώρα (ίδιο Wi-Fi; Εκτελείται το KDE Connect;)"
 
 msgid "Found in your network · not paired"
 msgstr "Βρέθηκε στο δίκτυό σας · δεν έχει συζευχθεί"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "άγνωστο σφάλμα"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Το Wi-Fi είναι κλειστό ή χωρίς σύνδεση: οι υπολογιστές βρίσκουν τη συσκευή μόνο μέσω Wi-Fi."
+msgstr "Το Wi-Fi είναι απενεργοποιημένο ή αποσυνδεδεμένο: οι υπολογιστές βρίσκουν τη συσκευή μόνο μέσω Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Εμφανίζεται ως «%s» στο KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Δεν βρέθηκε ακόμη υπολογιστής.\n"
 "\n"
-"Εγκαταστήστε το KDE Connect στον υπολογιστή σας (Linux: το πακέτο kdeconnect· Windows και macOS: kdeconnect.kde.org· GNOME: η επέκταση GSConnect) και κρατήστε τον στο ίδιο Wi-Fi με τη συσκευή. Η συσκευή εμφανίζεται τότε στη λίστα του ως «%s»: κάντε τη σύζευξη από εκεί ή από εδώ."
+"Εγκαταστήστε το KDE Connect στον υπολογιστή σας (Linux: το πακέτο kdeconnect· Windows και macOS: kdeconnect.kde.org· GNOME: η επέκταση GSConnect) και κρατήστε το στο ίδιο Wi-Fi με τη συσκευή. Η συσκευή θα εμφανιστεί τότε στη λίστα συσκευών του ως «%s»: κάντε σύζευξη από εκεί ή από εδώ."
 
 msgid "Accept"
 msgstr "Αποδοχή"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Να γίνει ζεύξη με το %s;"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Ο υπολογιστής μπορεί στη συνέχεια να στείλει αρχεία και το πρόχειρό του σε αυτόν τον αναγνώστη, και παίρνει ό,τι αντιγράφετε εδώ. Αποδοχή μόνο αν το ζητήσατε σε αυτόν τον υπολογιστή."
+msgstr "Ο υπολογιστής μπορεί τότε να στέλνει αρχεία και το πρόχειρό του σε αυτή τη συσκευή και λαμβάνει ό,τι αντιγράφετε εδώ. Αποδεχθείτε μόνο αν το ζητήσατε εσείς σε εκείνον τον υπολογιστή."
 
 msgid "Paired with %s"
 msgstr "Έγινε σύζευξη με %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Αποδεχτείτε το αίτημα στον υπολογιστή"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Η αίτηση αντιστοίχισης έχει λήξει: κάντε ξανά ζεύξη από τον υπολογιστή"
+msgstr "Το αίτημα σύζευξης έληξε: κάντε ξανά σύζευξη από τον υπολογιστή"
 
 msgid "Sending…"
 msgstr "Αποστολή…"

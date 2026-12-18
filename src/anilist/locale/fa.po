@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "دانلود"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "برای بارگذاری فصل‌ها روی خواننده، Manga Downloads را از App Store نصب کنید."
+msgstr "برای بارگذاری فصل‌ها روی خواننده، Manga Downloads را از اپ‌استور نصب کنید."
 
 msgid "spoiler"
 msgstr "لو رفتن داستان"
@@ -376,21 +376,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"آنی‌لیست پاسخ داد: %s\n"
+"پاسخ AniList: %s\n"
 "\n"
-"کل نشانه را کپی کنید؛ طول آن حدود هزار کاراکتر است."
+"کل توکن را کپی کنید؛ طول آن حدود هزار نویسه است."
 
 msgid "Signed in as %s"
 msgstr "با نام %s وارد شده‌اید"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s کپی شد. با KDE Connect در تلفن یا رایانهٔ شما هم هست."
+msgstr "%s کپی شد. با KDE Connect روی تلفن یا رایانهٔ شما هم هست."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "ورود به AniList از طریق تلفن یا کامپیوتر انجام می‌شود؛ تنها توکن که آن را به شما می‌دهد بر روی خواننده قرار می‌گیرد."
+msgstr "ورود به AniList روی تلفن یا رایانه انجام می‌شود؛ فقط توکنی که به شما می‌دهد به خواننده می‌آید."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  فقط یک بار: anilist.co/settings/developer را باز کنید و با هر نامی یک کلاینت تازه بسازید. به‌عنوان نشانی بازگشت این را بچسبانید (برای کپی بزنید):"
+msgstr "1.  یک بار: anilist.co/settings/developer را باز کنید و با هر نامی یک کلاینت تازه بسازید. این نشانی را به‌عنوان نشانی تغییر مسیر بچسبانید (برای کپی کردن روی آن ضربه بزنید):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "سپس AniList یک شناسه، یعنی عددی کوتاه، نشان می‌دهد: آن را پایین وارد کنید."
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  روی گوشی یا رایانه باز کنید:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  تأیید و کپی کردن نشانه طولانی. آن را به اینجا بیاورید: هنگامی که KDE Connect پیوند داده شده است، رونوشت کنید (سپس چسباندن)، یا به عنوان یک پرونده متنی ذخیره کنید و با FTP یا USB در سندها قرار دهید."
+msgstr "3.  تأیید کنید و توکن بلند را کپی کنید. آن را به اینجا بیاورید: وقتی KDE Connect وصل است کپی کنید (سپس چسباندن)، یا آن را به‌صورت فایل متنی ذخیره کنید و با FTP یا USB در Documents بگذارید."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "این توکن تنها در این خواننده نگهداری می‌شود و برای یک سال معتبر است."
+msgstr "توکن فقط روی این خواننده نگه داشته می‌شود و یک سال اعتبار دارد."
 
 msgid "Account"
 msgstr "حساب"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "اول شناسهٔ کارخواه"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "نشانی ورود شناسهٔ کارخواه شما را دارد. کارخواه را در صفحهٔ توسعه‌دهندگان AniList بسازید و شناسه‌اش را اینجا بنویسید."
+msgstr "نشانی ورود شامل شناسهٔ کلاینت شماست. کلاینت را در صفحهٔ توسعه‌دهندگان AniList بسازید و شناسهٔ آن را اینجا تایپ کنید."
 
 msgid "Cancel"
 msgstr "لغو"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "خارج شدن؟"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "توکن و لیست‌ها از خواننده حذف می‌شوند؛ AniList همه چیز را نگه می‌دارد."
+msgstr "توکن و فهرست‌ها از خواننده حذف می‌شوند؛ AniList همه‌چیز را نگه می‌دارد."
 
 msgid "As in my AniList settings"
 msgstr "همانند تنظیمات AniList من"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "این فهرست خالی است."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "وارد شوید، یا لیست‌های عمومی نام کاربر را نشان دهید: تنظیمات > حساب. کارها را بدون داشتن حساب جست‌وجو و کشف کنید."
+msgstr "وارد شوید، یا فهرست‌های عمومی یک نام کاربری را نشان دهید: تنظیمات > حساب. کاوش و جستجو بدون حساب کار می‌کنند."
 
 msgid "Statistics"
 msgstr "آمار"

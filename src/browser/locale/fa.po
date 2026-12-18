@@ -30,7 +30,7 @@ msgid "Remove bookmark"
 msgstr "حذف چوب الف"
 
 msgid "Bookmark this page"
-msgstr "این صفحه را چوب الف کنید"
+msgstr "این صفحه را نشانک کنید"
 
 msgid "Bookmarked"
 msgstr "چوب الف شده"
@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "با %s جستجو کنید یا آدرس را تایپ کنید"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "مرور خصوصی: هیچ تاریخچه ای نگه داشته نمی شود و کوکی ها هنگامی که شما مرورگر را ببندید فراموش می شوند."
+msgstr "مرور خصوصی: تاریخچه‌ای نگه داشته نمی‌شود و وقتی مرورگر را ببندید کوکی‌ها فراموش می‌شوند."
 
 msgid "Recently visited"
 msgstr "اخیراً بازدید شده"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "اتصال اینترنت وجود ندارد"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "وای‌فای %s است. در تنظیمات > وای‌فای و اف‌تی‌پی به شبکه متصل شوید، سپس دوباره سعی کنید."
+msgstr "وای‌فای %s است. در تنظیمات > وای‌فای و FTP به یک شبکه وصل شوید، سپس روی «تلاش دوباره» ضربه بزنید."
 
 msgid "on but not connected"
 msgstr "روشن اما متصل نیست"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"ممکن است کسی وانمود کند که این سایت است. اگر به آن اعتماد دارید (برای مثال یک دستگاه در شبکه خودتان)، می‌توانید به هر حال ادامه دهید."
+"ممکن است کسی خود را جای این سایت جا زده باشد. اگر به آن اعتماد دارید (مثلاً دستگاهی در شبکهٔ خودتان)، باز هم می‌توانید ادامه دهید."
 
 msgid "Site not found"
 msgstr "سایت پیدا نشد"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "سایت در حال بررسی یک مرورگر کامل است"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "این سایت قبل از باز شدن مرورگر را بررسی می‌کند. این بررسی در اینجا اجرا می‌شود و معمولاً چند ثانیه طول می‌کشد؛ اگر دوباره برگردد، سایت این مرورگر را قبول نمی‌کند."
+msgstr "این سایت پیش از باز شدن مرورگر را بررسی می‌کند. بررسی همین‌جا اجرا می‌شود و معمولاً چند ثانیه طول می‌کشد؛ اگر مدام برمی‌گردد، سایت این مرورگر را نمی‌پذیرد."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "این سایت مرورگر را با جاوااسکریپت بررسی می‌کند که در تنظیمات مرورگر غیرفعال است."
+msgstr "این سایت مرورگر را با JavaScript بررسی می‌کند که در تنظیمات مرورگر خاموش است."
 
 msgid "This page is still building itself"
 msgstr "این صفحه هنوز در حال ساختن خود است"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "این صفحه ممکن است به جاوااسکریپت نیاز داشته باشد"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "اسکریپت‌های آن در حال اجرا هستند. اگر چیزی ظاهر نشد، سعی کنید در نمای خواننده یا یک نسخه بایگانی شده را مشاهده کنید."
+msgstr "اسکریپت‌های آن در حال اجرا هستند. اگر چیزی ظاهر نشد، نمای مطالعه یا نسخهٔ بایگانی‌شده را امتحان کنید."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "محتوای کمی بدون اسکریپت رسید. در تنظیمات مرورگر جاوااسکریپت را فعال کنید، یا نمایش خواننده را امتحان کنید."
+msgstr "بدون اسکریپت محتوای کمی رسید. JavaScript را در تنظیمات مرورگر روشن کنید یا نمای مطالعه را امتحان کنید."
 
 msgid "Archived copy"
 msgstr "نسخهٔ بایگانی‌شده"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“بارگیری‌ها” آن را در پس زمینه دریافت می‌کند و می‌تواند آن را ادامه دهد (پیوندهایی که نیاز دارند شما امضا کنید فقط با ذخیره کار می‌کنند)."
+"«دانلودها» آن را در پس‌زمینه می‌گیرد و می‌تواند ادامه دهد (پیوندهایی که ورود می‌خواهند فقط با «ذخیره» کار می‌کنند)."
 
 msgid "Cancel"
 msgstr "لغو"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "چوب الف‌ها (برداشتن و حذف کردن)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "هنوز هیچ چوب الفی وجود ندارد. منوی یک صفحه را باز کنید و «لغت‌نامه این صفحه» را انتخاب کنید."
+msgstr "هنوز نشانکی نیست. منو را در یک صفحه باز کنید و «این صفحه را نشانک کنید» را بزنید."
 
 msgid "Clear"
 msgstr "پاک کردن"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "پیمایش"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "صفحه‌ها را به جای ورق زدن بالا و پایین بکشید. با دکمهٔ نوار پایین هم می‌شود."
+msgstr "به‌جای ورق زدن، صفحه‌ها را بالا و پایین بکشید. دکمهٔ نوار پایین هم همین کار را می‌کند."
 
 msgid "Private browsing"
 msgstr "مرور خصوصی"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "نیاز است که وارد شده بمانید"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "برای بسیاری از سایت‌ها و چک‌های مرورگر مورد نیاز است؛ غیرفعال: صفحات سریع‌تر و ساکت‌تر"
+msgstr "بسیاری از سایت‌ها و بررسی‌های مرورگر به آن نیاز دارند؛ خاموش: صفحه‌های سریع‌تر و آرام‌تر"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "ابتدا از اتصالات امن (HTTPS) استفاده کنید"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"موتور وب اختصاصی گلایفکس‌اواس: اچ‌تی‌ام‌ال، سی‌اس‌اس (شامل flexbox، پرسش‌های رسانه‌ای و متغیرها)، تصاویر (JPEG، PNG، GIF)، اتصالات امن (TLS 1.2)، کوکی‌ها، فرم‌ها، مسدود کردن تبلیغات و یک نمای خواننده.\n"
+"موتور وب خود GlyphexOS: HTML، CSS (از جمله flexbox، کوئری‌های رسانه و متغیرها)، تصویرها (JPEG، PNG، GIF)، اتصال‌های امن (TLS 1.2)، کوکی‌ها، فرم‌ها، مسدودکنندهٔ تبلیغ و نمای مطالعه.\n"
 "\n"
-"این برنامه جاوااسکریپت را اجرا می‌کند (کوییک جی اس: جاوااسکریپت مدرن، دامن، فتچ، وبساکت‌ها، کانواس، ذخیره‌سازی)، بنابراین بیشتر سایت‌ها و چک‌های مرورگر کار می‌کنند. هیچ WebGL، ویدئو یا صدایی وجود ندارد و صفحات بر روی E Ink حداکثر دو بار در ثانیه دوباره ترسیم می‌شوند. برای خواندن سریع‌تر و آرام‌تر، جاوااسکریپت را در این تنظیمات غیرفعال کنید."
+"JavaScript را اجرا می‌کند (QuickJS: JavaScript مدرن، DOM، fetch، WebSocket، canvas، ذخیره‌سازی)، پس بیشتر سایت‌ها و بررسی‌های مرورگر کار می‌کنند. WebGL، ویدیو و صدا وجود ندارد و در E Ink صفحه‌ها حداکثر دو بار در ثانیه دوباره کشیده می‌شوند. برای مطالعهٔ سریع‌تر و آرام‌تر JavaScript را در این تنظیمات خاموش کنید."
 
 msgid "Browser settings"
 msgstr "تنظیمات مرورگر"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "این لینک نیازمند جاوااسکریپت است (در تنظیمات مرورگر غیرفعال شده)"
+msgstr "این پیوند به JavaScript نیاز دارد (در تنظیمات مرورگر خاموش است)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "لینک‌های ایمیل و تلفن را نمی‌توان اینجا باز کرد"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google برای جست‌وجو به اسکریپت‌هایش نیاز دارد: نتیجه‌هایش از راه Startpage نشان داده می‌شود"
+msgstr "Google برای جستجوها به اسکریپت‌های خودش نیاز دارد: نتایجش از راه Startpage نشان داده می‌شود"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "برای باز کردن لینک‌های مغناطیسی، برنامه دانلودها را نصب کنید"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "برو"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "برای جستجو با %s کلماتی را تایپ کنید، یا یک آدرس مانند gutenberg.org."
+msgstr "واژه‌هایی را برای جستجو با %s تایپ کنید، یا نشانی‌ای مانند gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "جستجو یا وارد کردن آدرس"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "این دکمه در اینجا کاری انجام نمی‌دهد"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "این دکمه نیازمند جاوااسکریپت است (در تنظیمات مرورگر غیرفعال شده)"
+msgstr "این دکمه به JavaScript نیاز دارد (در تنظیمات مرورگر خاموش است)"
 
 msgid "Password"
 msgstr "گذرواژه"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo آزمون ربات خواست: به جای آن نتیجه‌های ساده‌اش بارگیری می‌شود"
+msgstr "DuckDuckGo بررسی ربات خواست: به‌جای آن نتایج ساده‌اش بارگذاری می‌شود"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "اسکریپت‌های این وب‌گاه اینجا کار نکردند: صفحه بدون آن‌ها نشان داده می‌شود"
+msgstr "اسکریپت‌های این سایت اینجا شکست خوردند: صفحه بدون آن‌ها نشان داده می‌شود"
 
 msgid "DuckDuckGo Lite"
 msgstr "DackDuckGo Lite"

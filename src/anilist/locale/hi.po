@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "डाउनलोड करें"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "रीडर पर अध्यायों को लोड करने के लिए एप्पल स्टोर से मंगा डाउनलोड्स इंस्टॉल करें।"
+msgstr "अध्यायों को रीडर पर लाने के लिए App Store से Manga Downloads इंस्टॉल करें।"
 
 msgid "spoiler"
 msgstr "स्पॉइलर"
@@ -376,21 +376,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList जवाब दिया: %s\n"
+"AniList का जवाब: %s\n"
 "\n"
-"पूरे टोकन की नक़ल लें; यह लगभग एक हजार अक्षर लंबा है।"
+"पूरा टोकन कॉपी करें; वह लगभग एक हज़ार अक्षरों का है।"
 
 msgid "Signed in as %s"
 msgstr "%s के रूप में साइन इन किया गया"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s कॉपी हुआ। KDE Connect के साथ यह आपके फ़ोन या कंप्यूटर पर भी है।"
+msgstr "%s कॉपी हो गया। KDE Connect के साथ यह आपके फ़ोन या कंप्यूटर पर भी है।"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "एनीलिस्ट पर लॉगइन फोन या कंप्यूटर पर होता है; केवल वह टोकन जो यह आपको देता है, रीडर पर आता है।"
+msgstr "AniList पर साइन-इन फ़ोन या कंप्यूटर पर होता है; रीडर पर केवल वही टोकन आता है जो वह आपको देता है।"
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  एक बार: anilist.co/settings/developer खोलें और किसी भी नाम से नया क्लाइंट बनाएँ। रीडायरेक्ट पते के रूप में यह पेस्ट करें (कॉपी करने के लिए टैप करें):"
+msgstr "1.  एक बार: anilist.co/settings/developer खोलें और किसी भी नाम से नया क्लाइंट बनाएँ। रीडायरेक्ट पते के रूप में यह चिपकाएँ (कॉपी करने के लिए इस पर टैप करें):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "फिर AniList एक ID, यानी छोटी संख्या दिखाता है: उसे नीचे लिखें।"
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  फ़ोन या कंप्यूटर पर खोलें:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  अनुमोदित करें और लंबे टोकन की नक़ल करें। इसे यहाँ लाएँ: जब केडीई कनेक्ट लिंक किया हुआ हो तो इसकी नक़ल करें (फिर चिपकाएँ), या इसे पाठ फ़ाइल के रूप में सहेजें और एफटीपी या यूएसबी के साथ दस्तावेज़ों में रखें।"
+msgstr "3.  मंज़ूर करें और लंबा टोकन कॉपी करें। उसे यहाँ लाएँ: KDE Connect जुड़ा होने पर कॉपी करें (फिर चिपकाएँ), या उसे टेक्स्ट फ़ाइल के रूप में सहेजें और FTP या USB से Documents में रखें।"
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "टोकन केवल इस रीडर पर रखा जाता है और एक साल के लिए वैध होता है।"
+msgstr "टोकन केवल इसी रीडर पर रखा जाता है और एक साल तक वैध रहता है।"
 
 msgid "Account"
 msgstr "खाता"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "पहले क्लाइंट ID"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "साइन-इन पते में आपकी क्लाइंट ID होती है। AniList के डेवलपर पेज पर क्लाइंट बनाएँ, फिर उसकी ID यहाँ लिखें।"
+msgstr "साइन-इन पते में आपका क्लाइंट ID होता है। AniList के डेवलपर पेज पर क्लाइंट बनाएँ, फिर उसका ID यहाँ टाइप करें।"
 
 msgid "Cancel"
 msgstr "रद्द करें"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "लॉग आउट करें?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "टोकन और सूची रीडर से मिटाई जाती है; AniList सब कुछ रखता है।"
+msgstr "टोकन और सूचियाँ रीडर से मिटा दी जाती हैं; AniList सब कुछ रखता है।"
 
 msgid "As in my AniList settings"
 msgstr "जैसे कि मेरी AniList सेटिंग्स में है"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "यह सूची खाली है।"
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "लॉग इन करें, या किसी उपयोक्ता नाम की सार्वजनिक सूची दिखाएँ: सेटिंग्स > खाता। खाता बनाए बिना काम की खोज और खोज करें।"
+msgstr "साइन इन करें, या किसी उपयोगकर्ता नाम की सार्वजनिक सूचियाँ दिखाएँ: सेटिंग > खाता। खोजें और खोज खाते के बिना भी काम करते हैं।"
 
 msgid "Statistics"
 msgstr "आँकड़े"

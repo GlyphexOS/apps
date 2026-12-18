@@ -150,7 +150,7 @@ msgid "+ Add city"
 msgstr "+ أضف مدينة"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "أضف مدناً لرؤية وقتهم بجانب وقتك: الأصدقاء، العائلة، الأماكن التي تسافر إليها."
+msgstr "أضف مدنًا لترى توقيتها بجانب توقيتك: الأصدقاء والعائلة والأماكن التي تسافر إليها."
 
 msgid "Tomorrow"
 msgstr "غداً"
@@ -186,10 +186,10 @@ msgid "Next alarm in %s"
 msgstr "التنبيه التالي في %s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "يستيقظ القارئ على إنذاراتها، حتى من النوم. ويقوم الضوء الأمامي بالومضة."
+msgstr "يستيقظ القارئ لمنبّهاته حتى من السكون. وتومض الإضاءة الأمامية."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "لا توجد إنذارات بعد. انقر على \"نذير جديد\" للاستيقاظ إلى جهاز كوبو الخاص بك: يضيء ويعرض التنبيه حتى ترفضه أو تضع عليه فترة تأجيل."
+msgstr "لا توجد منبّهات بعد. انقر على «إنذار جديد» لتستيقظ على كوبو: يضيء ويعرض المنبّه حتى تُنهيه أو تؤجّله."
 
 msgid "+ New alarm"
 msgstr "+ إنذار جديد"
@@ -252,7 +252,7 @@ msgid "Paused"
 msgstr "توقفت"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "يرنّ عند %s · حتى لو أغلقت التطبيق أو كان القارئ نائمًا"
+msgstr "يرنّ عند %s · حتى لو أغلقت التطبيق أو كان القارئ في السكون"
 
 msgid "Resume"
 msgstr "استئناف"
@@ -303,7 +303,7 @@ msgid "Reset"
 msgstr "إعادة ضبط"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "تظهر هنا أرقام الجولات. يستمر تشغيل ساعة التوقيت عندما تغلق التطبيق أو عندما يدخل القارئ في حالة نوم."
+msgstr "تظهر الأشواط هنا. تستمر ساعة الإيقاف في العمل عند إغلاق التطبيق أو سكون القارئ."
 
 msgid "LAP"
 msgstr "دورة"
@@ -375,7 +375,7 @@ msgid "TIMER SETTINGS"
 msgstr "إعدادات الموقّت"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "تظهر هنا إعدادات توقيت Lectern بمجرد تثبيت Lectern (GlyphexOS 0.9 أو أحدث)."
+msgstr "ستظهر هنا إعدادات مؤقّت Lectern عند تثبيت Lectern (GlyphexOS 0.9 أو أحدث)."
 
 msgid "Usual length"
 msgstr "الطول المعتاد"
@@ -405,7 +405,7 @@ msgid "Clear"
 msgstr "مسح"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "عندما تستخدم توقيت المنصة (التوقيت في أسفل قائمة القراءة)، فإن كل جلسة مدرجة هنا."
+msgstr "عند استخدام المؤقّت في Lectern (المؤقّت أسفل قائمة القراءة)، تُدرج هنا كل جلسة."
 
 msgid "A book"
 msgstr "كتاب"

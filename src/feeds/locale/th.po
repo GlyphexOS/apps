@@ -47,13 +47,13 @@ msgid "Open in the Browser"
 msgstr "เปิดในเบราว์เซอร์ คลิกที่นี่"
 
 msgid "Install the Browser from the App Store to open web pages. The address was copied."
-msgstr "ติดตั้งเบราว์เซอร์จาก App Store เพื่อเปิดหน้าเว็บ เปิดแอปพลิเคชันที่คุณต้องการใช้ ที่อยู่อีเมล์ถูกคัดลอกแล้ว ขอบคุณ"
+msgstr "ติดตั้งเบราว์เซอร์จาก App Store เพื่อเปิดหน้าเว็บ คัดลอกที่อยู่แล้ว"
 
 msgid "OK"
 msgstr "โอเค เอาล่ะ"
 
 msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
-msgstr "ฟีดนี้ส่งเพียงพาดหัวข่าวเท่านั้น ไม่มีเนื้อหาอื่นใด คลิกที่กลางหน้า แล้วก็ Full text (ข้อความเต็ม)"
+msgstr "ฟีดนี้ส่งมาเฉพาะพาดหัว แตะตรงกลางหน้า แล้วแตะ ข้อความเต็ม"
 
 msgid "Loading the whole article…"
 msgstr "กำลังโหลดบทความทั้งหมด…"
@@ -62,7 +62,7 @@ msgid "Not loaded: %s"
 msgstr "ยังไม่ได้โหลด: %s"
 
 msgid "No article text was found on the page. The Browser can show it."
-msgstr "ไม่มีข้อความของบทความถูกพบบนหน้านี้ ไม่พบข้อความของบทความในหน้านี้ เบราว์เซอร์สามารถแสดงมันได้ โปรดดูที่นี่"
+msgstr "ไม่พบเนื้อหาบทความในหน้านี้ เบราว์เซอร์แสดงได้"
 
 msgid "The last article"
 msgstr "บทความสุดท้าย"
@@ -216,7 +216,7 @@ msgid "Look for news in the background"
 msgstr "มองหาข่าวในเบื้องหลัง ตามไปด้วย"
 
 msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
-msgstr "ขณะที่เครื่องอ่านกำลังทำงานและเชื่อมต่อกับ Wi-Fi ใช้แบตเตอรี่เล็กๆ ใช้ไฟฟ้าน้อย"
+msgstr "ขณะที่เครื่องอ่านตื่นและเชื่อมต่อ Wi-Fi ใช้แบตเตอรี่เล็กน้อย"
 
 msgid "How often"
 msgstr "บ่อยแค่ไหน"
@@ -258,7 +258,7 @@ msgid "Choose feeds"
 msgstr "เลือกแหล่งป้อน"
 
 msgid "News, science, books, comics, in many languages; or any website"
-msgstr "ข่าวสาร วิทยาศาสตร์ หนังสือ การ์ตูน ในหลายภาษา หรือเว็บไซต์ใดๆก็ตาม"
+msgstr "ข่าว วิทยาศาสตร์ หนังสือ การ์ตูน หลายภาษา หรือเว็บไซต์ใดก็ได้"
 
 msgid "All articles"
 msgstr "บทความทั้งหมด"

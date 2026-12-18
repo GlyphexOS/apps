@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "סימני מפתח ותזכורות"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "החזיקו בפסקה בזמן קריאה כדי להוסיף אותה לסימני חיפוש או בכדי לכתוב הערה."
+msgstr "לחץ והחזק קטע בזמן קריאה כדי להוסיף סימנייה או לכתוב הערה."
 
 msgid "History"
 msgstr "היסטוריה"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"הטקסטים, התרגומים והקשרים מגיעים מאתר Sefaria.org, ספרייה ללא מטרות רווח של טקסטים יהודיים. לכל טקסט יש רישיון משלו, המופיע בסוף הטקסט.\n"
+"הטקסטים, התרגומים והקשרים מגיעים מ-Sefaria.org, ספרייה ללא כוונת רווח של טקסטים יהודיים. לכל טקסט יש רישיון משלו, המוצג בסופו.\n"
 "\n"
-"פונט עברית: Noto Serif Hebrew (רישיון פונט פתוח של SIL)."
+"גופן עברי: Noto Serif Hebrew‏ (SIL Open Font License)."
 
 msgid "OK"
 msgstr "בסדר"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "הלמידה של היום"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "הפעל את ה-Wi-Fi כדי לראות את המנה השבועית, Daf Yomi ועוד."
+msgstr "הפעל Wi-Fi כדי לראות את פרשת השבוע, דף יומי ועוד."
 
 msgid "Loading…"
 msgstr "טוען…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "לא ניתן היה למלא את הטקסט הבא: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "ה-Wi-Fi כבוי. טקסטים שקראת בעבר, או שמרת, פותחים ללא זה."
+msgstr "ה-Wi-Fi כבוי. טקסטים שקראת קודם או שמרת נפתחים בלעדיו."
 
 msgid "This is the beginning"
 msgstr "זוהי ההתחלה"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "קשרים"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "החזיקו בחלק מהספר עבור הפרשנויות, המילון וההערות שלו. לחץ על האמצע כדי להיכנס לתפריט."
+msgstr "לחץ והחזק קטע כדי לראות פרשנויות, את המילון והערות. הקש באמצע לתפריט."
 
 msgid "The contents could not be loaded: %s"
 msgstr "לא ניתן היה לטעון את התוכן: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "לשמור %s על הקריאה?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "כל חלק נטען פעם אחת, כך שניתן לקרוא את הספר כולו ללא חיבור לאינטרנט אלחוטי."
+msgstr "כל חלק נטען פעם אחת, כך שאפשר לקרוא את כל הספר בלי Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "זה כבר שמור; כאן נטען מה שחסר."

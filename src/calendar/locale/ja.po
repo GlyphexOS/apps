@@ -217,7 +217,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-".icsで終わるアドレスを使用してください。"
+".icsで終わるアドレスを使ってください。Googleカレンダーでは、カレンダーの設定にある「iCal形式の非公開アドレス」、Nextcloudでは「購読リンクをコピー」です。"
 
 msgid "%s added"
 msgstr "%s が追加されました"
@@ -256,7 +256,7 @@ msgid "Add a calendar by its address…"
 msgstr "カレンダーをアドレスで追加…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "Google、Nextcloud、iCloud、.icsアドレスはどれでもOK。 ここに表示するだけで変更はありません。"
+msgstr "Google、Nextcloud、iCloud、任意の.icsアドレス。ここでは表示のみで、変更はされません。"
 
 msgid "Add holidays…"
 msgstr "祝日を追加…"

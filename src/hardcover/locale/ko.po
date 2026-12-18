@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Hardcover 앱의 Client ID를 입력합니다."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "이것은 클라이언트 ID와 같지 않습니다."
+msgstr "Client ID처럼 보이지 않습니다. hardcover.app/account/developer-apps의 앱 아래에 표시된 것을 복사하십시오."
 
 msgid "no connection"
 msgstr "연결 없음"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover는 이 클라이언트 ID를 모릅니다. hardcover.app/account/developer-apps에서 앱 아래에 있는지 확인한 다음 \"변경\"을 탭하여 다시 입력하십시오."
+msgstr "Hardcover가 이 Client ID를 인식하지 못합니다. hardcover.app/account/developer-apps의 앱 아래에서 확인한 뒤 “변경”을 탭하여 다시 입력하십시오."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Hardcover 앱에서 코드로 로그인할 수 없습니다. hardcover.app/account/developer-apps에서 편집하고 \"장치 승인 부여\"를 켜십시오."
+msgstr "Hardcover 앱이 코드로 로그인하는 것을 허용하지 않습니다. hardcover.app/account/developer-apps에서 앱을 편집하고 “Device Authorization Grant”를 켜십시오."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Hardcover 앱에 권한이 부족합니다. hardcover.app/account/developer-apps에서 수정해 다음 항목에 체크하세요: %s."
+msgstr "Hardcover 앱에 권한이 부족합니다. hardcover.app/account/developer-apps에서 앱을 편집하고 다음을 선택하십시오: %s."
 
 msgid "no answer"
 msgstr "답장이 없습니다"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "개인 토큰"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s를 열어 토큰을 만듭니다. 다음과 같은 권한을 부여합니다: %s."
+msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s을(를) 열어 토큰을 만드십시오. 다음 권한을 부여하십시오: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "여기에 토큰을 입력하거나 이 리더의 홈 폴더에 “Hardcover token.txt”로 저장하고 파일에서 읽으십시오. 토큰이 작동하면 파일이 삭제됩니다."
+msgstr "토큰을 여기에 입력하거나, 이 리더의 홈 폴더에 “Hardcover token.txt”로 저장하여(USB나 FTP) 파일에서 읽어 오십시오. 토큰이 작동하면 파일은 삭제됩니다."
 
 msgid "Type the token"
 msgstr "토큰 입력"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "읽은 책을 추적하고, 책에 대한 평가와 리뷰를 하며, 계속해서 독서 목표를 세우세요. 이 코보에서 읽는 동안, 진행 상황은 하드커버로 자동으로 이동됩니다."
+msgstr "읽은 책을 기록하고, 책에 별점과 리뷰를 남기고, 독서 목표를 관리하십시오. 이 Kobo에서 읽는 동안 진행 상황이 자동으로 Hardcover에 전송됩니다."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "자신만의 Hardcover 앱을 연결합니다"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "휴대폰이나 컴퓨터에서 Hardcover에 로그인하고 %s를 엽니다."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "“Mobile, desktop, or CLI”를 고르고 이름은 아무거나(예: “My Kobo”) 쓰세요. “Device Authorization Grant”는 켜 둔 채 %s에 체크하고 저장하세요."
+msgstr "“Mobile, desktop, or CLI”를 선택하고 원하는 이름(예: “My Kobo”)을 입력하고 “Device Authorization Grant”는 켜 둔 채 다음을 선택하십시오: %s. 저장합니다."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "여기에 앱의 클라이언트 ID를 입력합니다. 그것은 오직 당신만의 것입니다: 당신이 하는 일은 당신 자신의 하드커버 한계 내에서 유지됩니다."
+msgstr "앱의 Client ID를 여기에 입력하십시오. 이 ID는 본인 전용이며, 하는 일은 본인의 Hardcover 한도 안에서만 이루어집니다."
 
 msgid "Type the Client ID"
 msgstr "클라이언트 ID를 입력합니다"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "코드로 로그인합니다"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "휴대폰이나 컴퓨터에서 승인: Kobo에 비밀번호를 입력하지 않습니다."
+msgstr "승인은 휴대폰이나 컴퓨터에서 합니다. Kobo에서는 비밀번호를 입력하지 않습니다."
 
 msgid "Your Hardcover app: %s"
 msgstr "하드커버 앱: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Wi-Fi에 연결하여 책을 보세요."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "아직 이 선반에 아무것도 없습니다. 검색에서 도서를 찾거나 이 Kobo에서 책을 읽기 시작하세요."
+msgstr "이 책장에는 아직 아무것도 없습니다. “검색”에서 책을 찾거나 이 Kobo에서 한 권을 읽기 시작하십시오."
 
 msgid "%s pages"
 msgstr "%s 페이지"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Hardcover 검색 중…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Hardcover에서 원하는 책을 찾은 다음 상태를 설정하고, 평가하거나 목록에 추가합니다."
+msgstr "Hardcover에서 원하는 책을 찾은 다음 상태를 설정하거나, 별점을 매기거나, 목록에 추가하십시오."
 
 msgid "No books found."
 msgstr "책을 찾을 수 없습니다."
@@ -346,7 +346,7 @@ msgid "Remove from your shelves?"
 msgstr "선반에서 빼버리세요?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "이 책에 대한 평가, 리뷰 및 읽은 내용이 삭제됩니다."
+msgstr "Hardcover에 있는 이 책에 대한 별점, 리뷰, 독서 기록이 삭제됩니다."
 
 msgid "Page you are on"
 msgstr "현재 페이지입니다"
@@ -454,7 +454,7 @@ msgid "READING GOALS"
 msgstr "목표를 읽는다"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "아직 독서 목표가 없습니다. hardcover.app에 하나를 설정하세요(예: 올해 24권) 그리고 여기에서 따라가세요."
+msgstr "아직 독서 목표가 없습니다. hardcover.app에서 목표를 설정하고(예: 올해 24권) 여기서 확인하십시오."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%2$d개 중 %1$d번째 %3$s · %4$s에서 %5$s까지"

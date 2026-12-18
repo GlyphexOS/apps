@@ -217,7 +217,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"使用以.ics结尾的地址:在Google日历中,它是日历设置中的“iCal格式的秘密地址 ” ; 在Nextcloud中,它是“复制订阅链接 ” 。"
+"请使用以 .ics 结尾的地址：在 Google 日历中，它是日历设置里的“iCal 格式的秘密地址”；在 Nextcloud 中是“复制订阅链接”。"
 
 msgid "%s added"
 msgstr "%s 已添加"
@@ -256,7 +256,7 @@ msgid "Add a calendar by its address…"
 msgstr "通过地址添加日历…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "谷歌、Nextcloud、iCloud、任何.ics地址。 仅在此显示,未更改。"
+msgstr "Google、Nextcloud、iCloud，任何 .ics 地址。这里只显示，不会更改。"
 
 msgid "Add holidays…"
 msgstr "添加假日…"

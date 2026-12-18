@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads가 설치되어 있지 않습니다"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "실제 테스트에는 Downloads 앱(App Store)이 필요합니다. 빠른 테스트는 없어도 됩니다."
+msgstr "실제 테스트에는 다운로드 앱(앱 스토어에서 설치)을 사용합니다. 빠른 테스트는 없어도 작동합니다."
 
 msgid "OK"
 msgstr "좋아요"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Downloads로 테스트할까요?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads가 ipleak.net에서 아무것도 내려받지 않는 마그넷 링크를 받습니다. 그 트래커는 내 토렌트가 다른 사람에게 보여 주는 주소만 기록합니다. 1분 뒤 여기로 돌아오면 아래에 결과가 나옵니다. 그 뒤 Downloads에서 “ipleak.net torrent detection” 항목을 지우세요."
+msgstr "다운로드 앱이 ipleak.net에서 아무것도 받지 않는 마그넷 링크를 가져옵니다. 그 트래커는 내 토렌트가 다른 사람에게 보여 주는 주소만 기록합니다. 1분 뒤에 여기로 돌아오십시오. 결과는 아래에 나타납니다. 그다음 다운로드 앱에서 “ipleak.net torrent detection” 항목을 삭제하십시오."
 
 msgid "Cancel"
 msgstr "취소"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check가 거쳐 감"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "VPN 주소를 여기서 보려면 설정 > Wi-Fi 및 FTP > VPN에서 IP Check를 추가하세요"
+msgstr "VPN의 주소를 여기서 보려면 설정 > Wi-Fi 및 FTP > VPN에 IP Check를 추가하십시오"
 
 msgid "Downloads goes through it"
 msgstr "Downloads가 거쳐 감"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "닫기"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "리더가 가진 주소와 인터넷에서 보이는 주소를 보여 줍니다. 앱을 열거나 버튼을 누를 때만 ipinfo.io(또는 ifconfig.co)에 공인 주소를, ipleak.net에 토렌트 테스트를 묻습니다. 이 서비스들과는 관계가 없습니다."
+msgstr "리더가 가진 주소와 인터넷에 보이는 주소를 표시합니다. 앱을 열거나 버튼을 탭할 때만 공인 주소는 ipinfo.io(또는 ifconfig.co)에, 토렌트 테스트는 ipleak.net에 문의합니다. 이 서비스들과는 무관합니다."
 
 msgid "Copied: %s"
 msgstr "복사함: %s"

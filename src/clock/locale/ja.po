@@ -145,7 +145,7 @@ msgid "+ Add city"
 msgstr "+ 都市を追加"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "友達、家族、旅行先などの都市を追加して、あなたの近くで彼らが過ごす時間を見ることができます。"
+msgstr "都市を追加すると、自分の時刻の隣にその時刻が表示されます：友人、家族、旅行先など。"
 
 msgid "Tomorrow"
 msgstr "明日"
@@ -181,10 +181,10 @@ msgid "Next alarm in %s"
 msgstr "%s で次のアラームです"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "読者は睡眠からも覚めて、その警報に気づく。 フロントライトが点滅し."
+msgstr "本体はアラームのために、スリープ中でも起動します。フロントライトが点滅します。"
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "まだ警報はありません。 「新しいアラーム」をタップするとKoboに起き上がり、消すかスローモーションに入れるまでアラームが点灯して表示されます。"
+msgstr "アラームはまだありません。「新規アラーム」をタップすると、Koboで目覚められます。画面が点灯し、止めるかスヌーズするまでアラームを表示します。"
 
 msgid "+ New alarm"
 msgstr "+ 新しいアラーム"
@@ -202,7 +202,7 @@ msgid "Edit alarm"
 msgstr "アラームを編集します"
 
 msgid "New alarm"
-msgstr "新しいアラームです"
+msgstr "新規アラーム"
 
 msgid "Save"
 msgstr "保存"
@@ -247,7 +247,7 @@ msgid "Paused"
 msgstr "一時停止中"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "%sに鳴ります · アプリを閉じても、リーダーがスリープ中でも"
+msgstr "%sに鳴ります · アプリを閉じても、本体がスリープしていても鳴ります"
 
 msgid "Resume"
 msgstr "再開"
@@ -298,7 +298,7 @@ msgid "Reset"
 msgstr "リセット"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "ラップが表示されます。 アプリを閉じたり、リーダーがスリープ状態になったときもストップウォッチは動作し続けます。"
+msgstr "ラップはここに表示されます。アプリを閉じても、本体がスリープしても、ストップウォッチは動き続けます。"
 
 msgid "LAP"
 msgstr "ラップ"
@@ -370,7 +370,7 @@ msgid "TIMER SETTINGS"
 msgstr "タイマー設定"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "Lectern (GlyphexOS 0.9以上)がインストールされたら、Lecternのタイマー設定がここに表示されます。"
+msgstr "Lectern（GlyphexOS 0.9以降）がインストールされると、Lecternのタイマー設定がここに表示されます。"
 
 msgid "Usual length"
 msgstr "通常の長さ"
@@ -400,7 +400,7 @@ msgid "Clear"
 msgstr "消去"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "レッスン中にタイマーを使うと（読み物メニューの下部にあるタイマー）、すべての会議がここでリストされます。"
+msgstr "Lecternのタイマー（読書メニュー下部のタイマー）を使うと、読書セッションがここにすべて一覧表示されます。"
 
 msgid "A book"
 msgstr "本だよ"

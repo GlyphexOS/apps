@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "جعله رمادي اللون"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "تستغرق قصة كوميدية طويلة بضع دقائق. ويمكنك التوقف في أي وقت: ما تم إنجازه يبقى، والملف الذي يتم العمل عليه يحتفظ بألوانه."
+msgstr "القصة المصورة الطويلة تستغرق بضع دقائق. يمكنك التوقف في أي وقت: ما اكتمل يبقى، والملف الذي يجري العمل عليه يحتفظ بألوانه."
 
 msgid "Stop"
 msgstr "إيقاف"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "ملفات"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "تركت %s كما هي (شكل لا يمكن كتابته أو متلف)."
+msgstr "تُرك %s كما هو (صيغة لا يمكن كتابتها، أو تالف)."
 
 msgid "picture was"
 msgstr "صورة"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "ويستعاض عن الألوان الأصلية: فالألوان تختفي إلى الأبد."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "تذهب النسخ الرمادية إلى Pictures/Greyscale؛ وتبقى الأصلية."
+msgstr "تذهب النسخ الرمادية إلى Pictures/Greyscale؛ وتبقى الأصول."
 
 msgid "Convert"
 msgstr "تحويل"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "الكل"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "لا توجد صور بعد. قم بتنزيل بعضها باستخدام المتصفح أو تطبيق التنزيلات، أو نسخها عبر USB أو FTP أو KDE Connect، ثم ارجع إلى هنا."
+msgstr "لا توجد صور بعد. نزّل بعضها بالمتصفح أو بتطبيق التنزيلات، أو انسخها عبر USB أو FTP أو KDE Connect ثم عد إلى هنا."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"تتغير الصور فقط؛ ويبقى النص والملاحظات ومكانك في الكتاب.\n"
+"تتغير الصور فقط؛ ويبقى النص والملاحظات وموضعك في الكتاب.\n"
 "\n"
-"استبدال: تحل النسخة الرمادية محل الكتاب. الاحتفاظ بالاثنين: تُضاف بجانبه باسم \"… (رمادي)\"."
+"استبدال: تحلّ النسخة الرمادية محل الكتاب. الاحتفاظ بالاثنين: تُضاف بجانبه باسم «… (grey)»."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "الكتب والرسوم الهزلية، كتب ورسوم هزلية"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "لا توجد ملفات EPUB أو CBZ أو CBR في المكتبة بعد. (لا يمكن تغيير الكتب في شكل PDF و MOBI)"
+msgstr "لا توجد ملفات EPUB أو CBZ أو CBR في المكتبة بعد. (كتب PDF وMOBI لا يمكن تغييرها.)"
 
 msgid "Nothing matches."
 msgstr "لا شيء مطابق."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "انكمش إلى الشاشة"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "أكبر من %s × %s: يفتح أسرع، ولكن أقل تفصيلا للتكبير"
+msgstr "أكبر من %s × %s: يُفتح أسرع، لكن بتفاصيل أقل عند التكبير"
 
 msgid "Stronger contrast"
 msgstr "تناقض أقوى"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "مستويات الرمادي"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "تظهر هذه الشاشة ألواناً رمادية. وبدون الألوان، تكون الملفات أصغر حجما وتُفتح بسرعة أكبر."
+msgstr "تعرض هذه الشاشة درجات الرمادي. بدون لون تكون الملفات أصغر وتُفتح أسرع."

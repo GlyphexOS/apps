@@ -81,7 +81,7 @@ msgid "Download %d chapters?"
 msgstr "Tải %d chương?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Điều đó mất một thời gian và một số thẻ. Nó diễn ra ở nền tảng."
+msgstr "Việc này mất một lúc và chiếm một ít dung lượng thẻ. Nó tiếp tục ở chế độ nền."
 
 msgid "From … to …"
 msgstr "Từ … đến…"
@@ -222,11 +222,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Ứng dụng này không kèm nguồn nào. Cộng đồng có danh sách các kho tiện ích tại:\n"
+"Ứng dụng này không kèm nguồn nào. Cộng đồng giữ một danh sách các kho tiện ích mở rộng tại:\n"
 "\n"
 "%s\n"
 "\n"
-"Hãy chép địa chỉ một kho ở đó rồi thêm vào đây. GlyphexOS không liên quan đến các trang này và không kiểm tra chúng."
+"Hãy sao chép địa chỉ một kho ở đó rồi thêm vào đây. GlyphexOS không có liên hệ gì với các trang này và không kiểm tra chúng."
 
 msgid "Switch this source off"
 msgstr "Tắt nguồn này đi"
@@ -254,7 +254,7 @@ msgid "How sources work"
 msgstr "Nguồn gốc hoạt động như thế nào"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Ứng dụng này không kèm nguồn nào. Các trang đến từ <b>kho tiện ích</b>, cùng những địa chỉ mà Mihon và các bản phái sinh dùng: hãy thêm một kho ở đây và bật các trang bạn muốn.</p><p>Bản thân các tiện ích là chương trình Android và không chạy trên máy đọc này. Nhưng phần lớn chúng dành cho hàng trăm trang được làm từ cùng vài hệ thống, và ứng dụng này hiểu các hệ thống đó. Một số trang sẽ không hoạt động: những trang chỉ cho trình duyệt đầy đủ vào và những trang cố ý giấu nội dung.</p><p>Bạn có thể tự viết nguồn bằng Lua và đặt vào thư mục <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS không liên quan đến bất kỳ trang hay kho nào. Chỉ tải những gì bạn được phép, và hãy ủng hộ tác giả: mua những gì bạn yêu thích.</p>"
+msgstr "<p>Ứng dụng này không kèm nguồn nào. Các trang đến từ <b>kho tiện ích mở rộng</b>, cùng loại địa chỉ mà Mihon và các bản fork của nó dùng: thêm một kho ở đây và bật những trang bạn muốn.</p><p>Bản thân các tiện ích là chương trình Android và không chạy trên máy đọc này. Nhưng phần lớn bao phủ hàng trăm trang được xây trên cùng vài hệ thống, và ứng dụng này hiểu chúng. Một số trang sẽ không hoạt động: những trang chỉ cho trình duyệt đầy đủ vào, và những trang cố ý giấu các trang của mình.</p><p>Bạn có thể tự viết một nguồn bằng Lua và đặt vào thư mục <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS không liên quan gì tới bất kỳ trang hay kho nào. Chỉ tải những gì bạn được phép tải, và ủng hộ các tác giả: hãy mua những gì bạn yêu thích.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Nhấn một lần để tắt"
@@ -571,13 +571,13 @@ msgid "Its source is switched off."
 msgstr "Nguồn gốc của nó đã bị tắt."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Ứng dụng này không kèm nguồn nào. Chạm Duyệt để thêm kho tiện ích, loại mà Mihon dùng, rồi chọn các trang bạn muốn."
+msgstr "Ứng dụng này không kèm nguồn nào. Nhấn Duyệt để thêm một kho tiện ích mở rộng, loại mà Mihon dùng, và chọn những trang bạn muốn."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Tìm một manga dưới mục Xem hoặc bằng công cụ tìm kiếm, sau đó tải các chương hoặc theo dõi nó. Loạt phim bạn theo dõi sẽ xuất hiện ở đây, cùng với số chương mới."
+msgstr "Tìm một bộ manga trong Duyệt hoặc bằng tìm kiếm, rồi tải các chương hoặc theo dõi nó. Các bộ bạn theo dõi hiện ở đây, kèm số chương mới."
 
 msgid "Browse"
-msgstr "Xem"
+msgstr "Duyệt"
 
 msgid "Downloads (%d)"
 msgstr "Tải về (%d)"
@@ -586,7 +586,7 @@ msgid "Looked for new chapters %s"
 msgstr "Đang tìm các chương mới %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "trang này kiểm tra xem có một trình duyệt thực sự không và không cho người đọc vào"
+msgstr "trang này kiểm tra xem có phải trình duyệt thật không và không cho máy đọc vào"
 
 msgid "the site answered %d"
 msgstr "trang web trả lời %d"

@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "Tải xuống"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Cài đặt Manga Downloads từ App Store để tải các chương vào máy đọc."
+msgstr "Cài Manga Downloads từ App Store để tải các chương vào máy đọc."
 
 msgid "spoiler"
 msgstr "tiết lộ nội dung"
@@ -373,21 +373,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList trả lời: %s\n"
+"AniList đã trả lời: %s\n"
 "\n"
-"Copy toàn bộ token; nó dài khoảng một ngàn ký tự."
+"Hãy sao chép toàn bộ token; nó dài khoảng một nghìn ký tự."
 
 msgid "Signed in as %s"
 msgstr "Đã đăng nhập với tên %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "Đã chép %s. Với KDE Connect, nó cũng có trên điện thoại hoặc máy tính của bạn."
+msgstr "%s đã được sao chép. Với KDE Connect, nó cũng có trên điện thoại hoặc máy tính của bạn."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Đăng nhập vào AniList được thực hiện trên điện thoại hoặc máy tính; chỉ có mã mà nó cung cấp cho bạn sẽ xuất hiện trên thiết bị đọc."
+msgstr "Việc đăng nhập AniList diễn ra trên điện thoại hoặc máy tính; chỉ token mà nó cấp cho bạn mới được đưa vào máy đọc."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Một lần duy nhất: mở anilist.co/settings/developer và tạo một client mới với tên bất kỳ. Làm địa chỉ chuyển hướng, hãy dán địa chỉ này (chạm để sao chép):"
+msgstr "1.  Làm một lần: mở anilist.co/settings/developer và tạo một ứng dụng khách mới với tên bất kỳ. Dán địa chỉ này làm địa chỉ chuyển hướng (nhấn vào để sao chép):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList sau đó hiện một ID, là một số ngắn: nhập vào bên dưới."
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Trên điện thoại hoặc máy tính, mở:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Chấp thuận rồi chép mã dài. Đưa mã vào đây: chép khi KDE Connect đang kết nối (rồi Dán), hoặc lưu thành tệp văn bản và đặt vào Documents qua FTP hoặc USB."
+msgstr "3.  Chấp thuận rồi sao chép token dài. Đưa nó vào đây: sao chép khi KDE Connect đang liên kết (rồi Dán), hoặc lưu thành tệp văn bản và đặt vào Documents qua FTP hoặc USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Mã chỉ được lưu trữ trên máy đọc này và có hiệu lực trong một năm."
+msgstr "Token chỉ được lưu trên máy đọc này và có hiệu lực một năm."
 
 msgid "Account"
 msgstr "Tài khoản"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "Cần ID ứng dụng khách trước"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Địa chỉ đăng nhập chứa ID ứng dụng khách của bạn. Hãy tạo ứng dụng khách trên trang nhà phát triển của AniList rồi nhập ID vào đây."
+msgstr "Địa chỉ đăng nhập chứa ID ứng dụng khách của bạn. Tạo ứng dụng khách trên trang nhà phát triển của AniList rồi nhập ID của nó vào đây."
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -471,7 +471,7 @@ msgid "Sign out?"
 msgstr "Ra khỏi hệ thống?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Mã và danh sách sẽ bị xóa khỏi trình đọc; AniList giữ lại tất cả."
+msgstr "Token và các danh sách bị xóa khỏi máy đọc; AniList vẫn giữ mọi thứ."
 
 msgid "As in my AniList settings"
 msgstr "Như trong cài đặt AniList của tôi"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "Danh sách này là trống."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Đăng nhập, hoặc hiển thị danh sách công cộng của tên người dùng: Settings > Account. Khám phá và tìm kiếm tác phẩm mà không cần tài khoản."
+msgstr "Đăng nhập, hoặc hiện các danh sách công khai của một tên người dùng: Cài đặt > Tài khoản. Khám phá và tìm kiếm hoạt động không cần tài khoản."
 
 msgid "Statistics"
 msgstr "Thống kê"

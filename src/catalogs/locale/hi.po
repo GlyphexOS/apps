@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "लोड हो रहा है…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "उपयोक्ता नाम और पासवर्ड सेट करें: सर्वर को पहले स्क्रीन पर रखें।"
+msgstr "उपयोगकर्ता नाम और पासवर्ड सेट करें: पहली स्क्रीन पर सर्वर को देर तक दबाएँ।"
 
 msgid "Nothing here"
 msgstr "यहाँ कुछ नहीं है"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"रीडर और कंप्यूटर को एक ही वाई-फाई पर होना चाहिए। क्या पता ब्राउज़र में खुलता है?"
+"रीडर और कंप्यूटर एक ही वाई-फ़ाई पर होने चाहिए। क्या यह पता ब्राउज़र में खुलता है?"
 
 msgid "Remove this server"
 msgstr "इस सर्वर को हटा दें"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "मुक्त पुस्तकालय"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "सर्वर एक उपयोक्ता नाम और पासवर्ड चाहता है (या इनसे इनकार करता है)"
+msgstr "सर्वर उपयोगकर्ता नाम और पासवर्ड माँग रहा है (या इन्हें अस्वीकार कर रहा है)"
 
 msgid "the server answered %d"
 msgstr "सर्वर ने जवाब दिया %d"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "על ידי %s נקודות."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "ציון שטח: אבנים חיות והמקומות שהן מקיפות. הריבועים הקטנים על הלוח מראים מי מקבל מה; אבני עם ריבוע של הצבע השני נחשבות למוות."
+msgstr "ספירת שטחים: אבנים חיות והנקודות שהן מקיפות. הריבועים הקטנים על הלוח מראים מי מקבל מה; אבנים עם ריבוע של הצבע האחר מוסרות כמתות."
 
 msgid "The computer passes"
 msgstr "המחשב מוותר על תורו"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "לוותר על התור?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "כאשר שניהם עוברים אחד אחרי השני, המשחק מסתיים ונספר."
+msgstr "כששני השחקנים מדלגים ברצף, המשחק מסתיים ונספר."
 
 msgid "Undo"
 msgstr "ביטול פעולה"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "חוקים"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "השחקנים מתחלפים בכך שהם שמים אבן על נקודה. אבני חיבור ללא נקודה ריקה לידהן נלקחות. מצב לא יכול להיות חוזר על עצמו (קו). ניתן להעביר כשאין עוד מה להשיג; לאחר שני העברים מי שיש לו יותר מלוח מנצח, הלבן מקבל את הקומי מעל."
+msgstr "השחקנים מניחים אבן בתורם על נקודה. אבנים מחוברות שאין לידן נקודה ריקה מוסרות. אסור לחזור מיד על מצב (קו). דלג כשאין עוד מה להרוויח; אחרי שני דילוגים מנצח מי שמחזיק בחלק גדול יותר מהלוח, והלבן מקבל בנוסף קומי."
 
 msgid "OK"
 msgstr "בסדר"

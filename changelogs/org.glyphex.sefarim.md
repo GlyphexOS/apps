@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in Indonesian, Vietnamese, Japanese, Chinese, Korean, Greek, Thai, Arabic, Persian, Hebrew and Hindi; wrong button names corrected.
+
 ## 1.1.2 (2026-12-18)
 
 - Translations: longer explanations rewritten by hand in Dutch, Polish, Russian, Ukrainian, Czech, Swedish and Turkish.

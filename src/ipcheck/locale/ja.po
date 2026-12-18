@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloadsがインストールされていません"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "本番のテストではDownloadsアプリ（App Storeから）を使います。簡易テストはなくても動きます。"
+msgstr "本番のテストにはダウンロードアプリ（App Storeから）を使います。簡易テストはなくても動作します。"
 
 msgid "OK"
 msgstr "わかった"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Downloadsでテストしますか？"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloadsはipleak.netから何もダウンロードしないマグネットリンクを受け取ります。そのトラッカーは、あなたのトレントが他人に見せるアドレスを記録するだけです。1分ほどしたらここに戻ってください。結果は下に表示されます。そのあとDownloadsの「ipleak.net torrent detection」を削除してください。"
+msgstr "ダウンロードアプリは、ipleak.netから何もダウンロードしないマグネットリンクを受け取ります。そのトラッカーは、あなたのトレントが他者に見せるアドレスを記録するだけです。1分後にここに戻ってください。結果は下に表示されます。その後、ダウンロードアプリで「ipleak.net torrent detection」の項目を削除してください。"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Checkが経由"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "VPNのアドレスをここで見るには、設定 > Wi-FiとFTP > VPN でIP Checkを追加してください"
+msgstr "VPNのアドレスをここに表示するには、設定 > Wi-FiとFTP > VPNにIP Checkを追加してください"
 
 msgid "Downloads goes through it"
 msgstr "Downloadsが経由"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "閉じる"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "本体が持つアドレスと、インターネットから見えるアドレスを表示します。公開アドレスはipinfo.io（またはifconfig.co）に、トレントのテストはipleak.netに、アプリを開いたときかボタンをタップしたときだけ問い合わせます。これらのサービスとは関係ありません。"
+msgstr "本体が持つアドレスと、インターネットから見えるアドレスを表示します。公開アドレスはipinfo.io（またはifconfig.co）に、トレントのテストはipleak.netに問い合わせます。問い合わせるのは、アプリを開いたときかボタンをタップしたときだけです。これらのサービスとは無関係です。"
 
 msgid "Copied: %s"
 msgstr "コピーしました：%s"

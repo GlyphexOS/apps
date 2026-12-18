@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "ダウンロード"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "チャプターを読み込むにはApp StoreからManga Downloadsをインストールしてください。"
+msgstr "章を本体に読み込むには、App StoreからManga Downloadsをインストールしてください。"
 
 msgid "spoiler"
 msgstr "ネタバレ"
@@ -373,21 +373,21 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniListからの応答: %s\n"
+"AniListの応答：%s\n"
 "\n"
-"トークン全体をコピーしてください。長さは約1000文字です。"
+"トークンは全体をコピーしてください。約1000文字の長さがあります。"
 
 msgid "Signed in as %s"
 msgstr "%sとしてログインしました"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%sをコピーしました。KDE Connectがあればスマートフォンやパソコンにも届きます。"
+msgstr "%sをコピーしました。KDE Connectを使うと、スマートフォンやコンピュータにも入ります。"
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "AniListにログインするには携帯電話やコンピュータを使う必要があり、リーダーに入力されるのはそれによって得られたトークンだけです。"
+msgstr "AniListへのサインインはスマートフォンまたはコンピュータで行います。本体には、発行されたトークンだけが入ります。"
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  最初に一度だけ：anilist.co/settings/developer を開き、好きな名前で新しいクライアントを作ります。リダイレクトアドレスにはこれを貼り付けてください（タップでコピー）："
+msgstr "1.  最初の1回だけ：anilist.co/settings/developerを開き、好きな名前で新しいクライアントを作成します。リダイレクトアドレスには次のものを貼り付けます（タップするとコピーされます）："
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniListにID（短い数字）が表示されます。下に入力してください。"
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  スマートフォンかパソコンで開く:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3. 承認し、ロングトークンをコピー。 ここに持って来て：KDE Connectがリンクされている間コピー（貼り付け）するか、テキストファイルとして保存してFTPまたはUSBを使ってドキュメントに入れる。"
+msgstr "3.  承認して、長いトークンをコピーします。ここへ持ってくる方法：KDE Connectが接続されている間にコピーして（貼り付け）、またはテキストファイルとして保存し、FTPかUSBでDocumentsに入れます。"
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "トークンはこのリーダーだけに保存され、1年間有効です。"
+msgstr "トークンはこの本体にだけ保存され、1年間有効です。"
 
 msgid "Account"
 msgstr "口座"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "先にクライアントIDが必要です"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "サインイン用アドレスにはクライアントIDが含まれます。AniListの開発者ページでクライアントを作り、そのIDをここに入力してください。"
+msgstr "サインイン用のアドレスにはクライアントIDが含まれます。AniListの開発者ページでクライアントを作成し、そのIDをここに入力してください。"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -471,7 +471,7 @@ msgid "Sign out?"
 msgstr "ログアウトしますか？"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "トークンとリストはリーダから削除され、AniList はすべて保持する。"
+msgstr "トークンとリストは本体から削除されます。AniList側にはすべて残ります。"
 
 msgid "As in my AniList settings"
 msgstr "私のAniList設定と同じです"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "このリストは空です。"
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "ログインまたはユーザ名の公開リストを表示するには、設定 > アカウントを選択します。 アカウントなしで作品を発見・検索できます。"
+msgstr "サインインするか、ユーザー名の公開リストを表示します：設定 > アカウント。「探索」と検索はアカウントなしで使えます。"
 
 msgid "Statistics"
 msgstr "統計"

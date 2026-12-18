@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Το Downloads δεν είναι εγκατεστημένο"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Η πραγματική δοκιμή χρησιμοποιεί την εφαρμογή Downloads (από το App Store). Η γρήγορη δοκιμή λειτουργεί χωρίς αυτήν."
+msgstr "Το πραγματικό τεστ χρησιμοποιεί την εφαρμογή Λήψεις (από το App Store). Το γρήγορο τεστ λειτουργεί χωρίς αυτήν."
 
 msgid "OK"
 msgstr "Εντάξει"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Δοκιμή με το Downloads;"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Το Downloads παίρνει από το ipleak.net έναν σύνδεσμο magnet που δεν κατεβάζει τίποτα: ο tracker του σημειώνει μόνο τη διεύθυνση που δείχνουν τα torrent σας στους άλλους. Επιστρέψτε εδώ σε ένα λεπτό· το αποτέλεσμα εμφανίζεται παρακάτω. Μετά διαγράψτε την καταχώριση «ipleak.net torrent detection» στο Downloads."
+msgstr "Οι Λήψεις παίρνουν από το ipleak.net έναν σύνδεσμο magnet που δεν κατεβάζει τίποτα: ο tracker του σημειώνει μόνο τη διεύθυνση που δείχνουν τα torrent σας στους άλλους. Επιστρέψτε εδώ σε ένα λεπτό· το αποτέλεσμα εμφανίζεται παρακάτω. Μετά αφαιρέστε στις Λήψεις την καταχώριση «ipleak.net torrent detection»."
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Κλείσιμο"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Δείχνει ποιες διευθύνσεις έχει η συσκευή και ποια βλέπει το διαδίκτυο. Ρωτά το ipinfo.io (ή το ifconfig.co) για τη δημόσια διεύθυνσή σας και το ipleak.net για τη δοκιμή torrent, μόνο όταν ανοίγετε την εφαρμογή ή πατάτε ένα κουμπί. Δεν σχετίζεται με αυτές τις υπηρεσίες."
+msgstr "Δείχνει ποιες διευθύνσεις έχει η συσκευή και ποια βλέπει το διαδίκτυο. Ρωτά το ipinfo.io (ή το ifconfig.co) για τη δημόσια διεύθυνσή σας και το ipleak.net για το τεστ torrent, μόνο όταν ανοίγετε την εφαρμογή ή πατάτε ένα κουμπί. Χωρίς σχέση με αυτές τις υπηρεσίες."
 
 msgid "Copied: %s"
 msgstr "Αντιγράφηκε: %s"

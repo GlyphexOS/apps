@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "未安装 Downloads"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "真正的测试使用 Downloads 应用（来自应用商店）。快速测试不需要它。"
+msgstr "真实测试要用下载应用（来自 App Store）。快速测试不需要它。"
 
 msgid "OK"
 msgstr "好了"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "用 Downloads 测试？"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads 会从 ipleak.net 收到一个不下载任何东西的磁力链接：它的 tracker 只记下你的种子向别人显示的地址。一分钟后回到这里，结果会显示在下方。之后请在 Downloads 中删除“ipleak.net torrent detection”这一项。"
+msgstr "下载应用会从 ipleak.net 获取一个什么也不下载的磁力链接：它的 tracker 只记录你的种子向别人显示的地址。一分钟后回到这里；结果会显示在下面。之后请在下载应用中删除“ipleak.net torrent detection”这一项。"
 
 msgid "Cancel"
 msgstr "取消"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check 经过它"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "在 设置 > Wi-Fi 与 FTP > VPN 中添加 IP Check，就能在这里看到 VPN 的地址"
+msgstr "在“设置 > Wi-Fi 与 FTP > VPN”中添加 IP Check，就能在这里看到 VPN 的地址"
 
 msgid "Downloads goes through it"
 msgstr "Downloads 经过它"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "关闭"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "显示阅读器有哪些地址，以及互联网看到的是哪个。仅在你打开应用或点按按钮时，向 ipinfo.io（或 ifconfig.co）询问你的公网地址，向 ipleak.net 进行种子测试。与这些服务无关。"
+msgstr "显示阅读器有哪些地址，以及互联网看到的是哪一个。仅在你打开应用或点按按钮时，才向 ipinfo.io（或 ifconfig.co）查询你的公网地址，向 ipleak.net 做种子测试。与这些服务没有关联。"
 
 msgid "Copied: %s"
 msgstr "已复制：%s"

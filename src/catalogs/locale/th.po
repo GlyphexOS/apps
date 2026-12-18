@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "กำลังโหลด…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "ตั้งชื่อผู้ใช้และรหัสผ่าน: กดเซิร์ฟเวอร์บนหน้าจอแรก"
+msgstr "ตั้งชื่อผู้ใช้และรหัสผ่าน: กดเซิร์ฟเวอร์ค้างไว้ในหน้าจอแรก"
 
 msgid "Nothing here"
 msgstr "ไม่มีอะไรเลย ที่นี่"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"เครื่องอ่านและคอมพิวเตอร์ต้องอยู่ในเครือข่าย Wi-Fi เดียวกัน ที่อยู่นี้เปิดในเบราว์เซอร์หรือไม่?"
+"เครื่องอ่านและคอมพิวเตอร์ต้องอยู่ใน Wi-Fi เดียวกัน ที่อยู่นี้เปิดในเบราว์เซอร์ได้หรือไม่"
 
 msgid "Remove this server"
 msgstr "ลบเซิร์ฟเวอร์นี้ออกไป เอามันออกไป"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "ห้องสมุดฟรี"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "เซิร์ฟเวอร์ต้องการชื่อผู้ใช้และรหัสผ่าน (หรือปฏิเสธ) เซิร์ฟเวอร์จะไม่ยอมรับ"
+msgstr "เซิร์ฟเวอร์ต้องการชื่อผู้ใช้และรหัสผ่าน (หรือปฏิเสธชุดนี้)"
 
 msgid "the server answered %d"
 msgstr "เซิร์ฟเวอร์ตอบกลับ %d"

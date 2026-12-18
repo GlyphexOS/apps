@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Tìm kiếm với %s hoặc gõ địa chỉ"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Trình duyệt riêng tư: không lưu lịch sử và cookie sẽ bị quên khi bạn đóng."
+msgstr "Duyệt riêng tư: không lưu lịch sử và cookie bị quên khi bạn đóng trình duyệt."
 
 msgid "Recently visited"
 msgstr "Đã truy cập gần đây"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Không có kết nối Internet"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi là %s. Kết nối với một mạng trong Thiết lập > Wi-Fi & FTP, sau đó nhấn Thử lại."
+msgstr "Wi-Fi đang %s. Kết nối với một mạng trong Cài đặt > Wi-Fi và FTP, rồi nhấn Thử lại."
 
 msgid "on but not connected"
 msgstr "bật nhưng không kết nối"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Có thể có ai đó giả vờ là trang web này. Nếu bạn tin tưởng nó (ví dụ như một thiết bị trên mạng của riêng mình), bạn vẫn có thể tiếp tục."
+"Có thể ai đó đang giả danh trang web này. Nếu bạn tin tưởng nó (ví dụ một thiết bị trong mạng của chính bạn), bạn vẫn có thể tiếp tục."
 
 msgid "Site not found"
 msgstr "Không tìm thấy trang web"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Trang web đang kiểm tra xem có trình duyệt đầy đủ không"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Trang web này kiểm tra trình duyệt trước khi mở. Việc kiểm tra chạy ở đây và thường mất vài giây; nếu nó liên tục quay lại, trang web không chấp nhận trình duyệt này."
+msgstr "Trang web này kiểm tra trình duyệt trước khi mở. Việc kiểm tra chạy ngay tại đây và thường mất vài giây; nếu nó cứ quay lại, trang web không chấp nhận trình duyệt này."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Trang web này kiểm tra trình duyệt với JavaScript, được tắt trong cài đặt trình duyệt."
+msgstr "Trang web này kiểm tra trình duyệt bằng JavaScript, đang bị tắt trong cài đặt trình duyệt."
 
 msgid "This page is still building itself"
 msgstr "Trang này vẫn đang được xây dựng"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Trang này có thể cần JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Các script của nó đang chạy. Nếu không có gì xuất hiện, hãy thử xem trong View Reader hoặc một bản lưu."
+msgstr "Các tập lệnh của nó đang chạy. Nếu không có gì hiện ra, hãy thử chế độ đọc hoặc bản lưu trữ."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Có ít nội dung đến mà không có văn bản. Bật JavaScript trong cài đặt trình duyệt, hoặc thử xem Reader."
+msgstr "Khi không có tập lệnh, chỉ có ít nội dung được tải về. Hãy bật JavaScript trong cài đặt trình duyệt, hoặc thử chế độ đọc."
 
 msgid "Archived copy"
 msgstr "Bản gốc lưu trữ"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“Downloads” lấy nó trong nền và có thể tiếp tục (các liên kết cần bạn đăng nhập chỉ hoạt động với Save)."
+"“Tải xuống” lấy nó ở chế độ nền và có thể tiếp tục khi bị ngắt (các liên kết cần đăng nhập chỉ dùng được với Lưu)."
 
 msgid "Cancel"
 msgstr "Hủy"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Đánh dấu (nắm để gỡ bỏ)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Vẫn chưa có sách lưu. Mở menu trên một trang và chọn “Đánh dấu trang này”."
+msgstr "Chưa có dấu trang nào. Mở menu trên một trang và chọn “Đánh dấu trang này”."
 
 msgid "Clear"
 msgstr "Xóa sạch"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Cuộn"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Kéo trang lên xuống thay vì lật. Cũng có thể dùng nút ở thanh dưới cùng."
+msgstr "Kéo các trang lên xuống thay vì lật trang. Cũng có nút trên thanh dưới cùng."
 
 msgid "Private browsing"
 msgstr "Tìm kiếm riêng tư"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Cần phải đăng nhập"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Nhiều trang web và trình duyệt cần kiểm tra; tắt: các trang nhanh hơn, yên tĩnh hơn"
+msgstr "Nhiều trang web và phép kiểm tra trình duyệt cần đến; tắt: trang nhanh hơn và yên tĩnh hơn"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Dùng kết nối an toàn trước (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"Công cụ web của GlyphexOS: HTML, CSS (bao gồm flexbox, yêu cầu và biến truyền thông), hình ảnh (JPEG, PNG, GIF), kết nối an toàn (TLS 1.2), cookie, mẫu, chặn quảng cáo và một trình xem.\n"
+"Công cụ web riêng của GlyphexOS: HTML, CSS (gồm flexbox, truy vấn phương tiện và biến), hình ảnh (JPEG, PNG, GIF), kết nối bảo mật (TLS 1.2), cookie, biểu mẫu, chặn quảng cáo và chế độ đọc.\n"
 "\n"
-"Nó chạy JavaScript (QuickJS: JavaScript hiện đại, DOM, fetch, WebSockets, canvas, lưu trữ), vì vậy hầu hết các trang web và kiểm tra trình duyệt đều hoạt động. Không có WebGL, video hay âm thanh, và các trang được vẽ lại nhiều nhất hai lần một giây trên E Ink. Tắt JavaScript trong các cài đặt này để đọc nhanh hơn, yên tĩnh hơn."
+"Nó chạy JavaScript (QuickJS: JavaScript hiện đại, DOM, fetch, WebSocket, canvas, lưu trữ), nên hầu hết các trang web và phép kiểm tra trình duyệt hoạt động. Không có WebGL, video hay âm thanh, và trên E Ink trang chỉ được vẽ lại tối đa hai lần mỗi giây. Hãy tắt JavaScript trong các cài đặt này để đọc nhanh và yên tĩnh hơn."
 
 msgid "Browser settings"
 msgstr "Thiết lập trình duyệt"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Link này cần JavaScript (bật trong cài đặt trình duyệt)"
+msgstr "Liên kết này cần JavaScript (đang tắt trong cài đặt trình duyệt)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Các liên kết email và điện thoại không thể mở ở đây"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google cần các tập lệnh của mình để tìm kiếm: kết quả được hiển thị qua Startpage"
+msgstr "Google cần tập lệnh của mình để tìm kiếm: hiện kết quả của nó qua Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Cài đặt ứng dụng Downloads để mở các liên kết magnet"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Đi"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Nhập từ để tìm kiếm với %s, hoặc địa chỉ như gutenberg.org."
+msgstr "Nhập từ để tìm bằng %s, hoặc một địa chỉ như gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Tìm kiếm hoặc nhập địa chỉ"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Nút này không làm gì ở đây cả"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Nút này cần JavaScript (bật tắt trong cài đặt trình duyệt)"
+msgstr "Nút này cần JavaScript (đang tắt trong cài đặt trình duyệt)"
 
 msgid "Password"
 msgstr "Mật khẩu"
@@ -567,10 +567,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo yêu cầu kiểm tra robot: thay vào đó đang tải kết quả đơn giản"
+msgstr "DuckDuckGo yêu cầu kiểm tra robot: tải kết quả dạng đơn giản của nó thay thế"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Tập lệnh của trang này bị lỗi ở đây: trang được hiển thị không có chúng"
+msgstr "Tập lệnh của trang web này đã lỗi ở đây: hiện trang mà không có chúng"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

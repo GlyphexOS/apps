@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Cari dengan %s atau ketik alamat"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Berlayar privat: tidak ada sejarah yang disimpan dan cookie dilupakan ketika Anda menutup peramban."
+msgstr "Penjelajahan pribadi: tidak ada riwayat yang disimpan dan cookie dilupakan saat Anda menutup peramban."
 
 msgid "Recently visited"
 msgstr "Baru-baru ini dikunjungi"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Tidak ada koneksi internet"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi adalah %s. Sambungkan ke jaringan di Pengaturan > Wi-Fi & FTP, lalu tekan Coba lagi."
+msgstr "Wi-Fi %s. Sambungkan ke jaringan di Pengaturan > Wi-Fi & FTP, lalu ketuk Coba lagi."
 
 msgid "on but not connected"
 msgstr "menyala tetapi tidak terhubung"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Seseorang mungkin berpura-pura menjadi situs ini. Jika Anda mempercayainya (misalnya perangkat di jaringan Anda sendiri), Anda tetap bisa melanjutkan."
+"Seseorang mungkin menyamar sebagai situs ini. Jika Anda mempercayainya (misalnya perangkat di jaringan Anda sendiri), Anda tetap dapat melanjutkan."
 
 msgid "Site not found"
 msgstr "Situs tidak ditemukan"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Situs ini sedang memeriksa peramban penuh"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Situs ini memeriksa browser sebelum dibuka. Pemeriksaan berjalan di sini dan biasanya memakan waktu beberapa detik; jika terus datang kembali, situs tidak menerima peramban ini."
+msgstr "Situs ini memeriksa peramban sebelum terbuka. Pemeriksaan berjalan di sini dan biasanya butuh beberapa detik; jika terus muncul, situs tidak menerima peramban ini."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Situs ini memeriksa peramban dengan JavaScript, yang dimatikan dalam pengaturan peramban."
+msgstr "Situs ini memeriksa peramban dengan JavaScript, yang dimatikan di pengaturan peramban."
 
 msgid "This page is still building itself"
 msgstr "Halaman ini masih dalam proses pembangunan"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Halaman ini mungkin membutuhkan JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Skripnya sedang berjalan. Jika tidak ada yang muncul, cobalah tampilan Pembaca atau salinan arsip."
+msgstr "Skripnya sedang berjalan. Jika tidak ada yang muncul, coba tampilan baca atau salinan arsip."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Sedikit konten tiba tanpa skrip. Hidupkan JavaScript di pengaturan browser, atau coba tampilan pembaca."
+msgstr "Hanya sedikit konten yang datang tanpa skrip. Nyalakan JavaScript di pengaturan peramban, atau coba tampilan baca."
 
 msgid "Archived copy"
 msgstr "Salinan arsip"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“Downloads” mengambilnya di latar belakang dan dapat melanjutkan (link yang memerlukan Anda untuk mendaftar masuk hanya bekerja dengan Save)."
+"“Unduhan” mengambilnya di latar belakang dan bisa melanjutkannya (tautan yang mengharuskan masuk hanya bekerja dengan Simpan)."
 
 msgid "Cancel"
 msgstr "Batal"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Bookmark (pegang untuk dihapus)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Belum ada tanda buku. Buka menu di halaman dan pilih “Bookmark this page”."
+msgstr "Belum ada penanda. Buka menu di sebuah halaman dan pilih “Bookmark halaman ini”."
 
 msgid "Clear"
 msgstr "Bersihkan"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Gulir"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Seret halaman ke atas dan ke bawah alih-alih membaliknya. Juga dengan tombol di bilah bawah."
+msgstr "Seret halaman ke atas dan bawah alih-alih membaliknya. Juga lewat tombol di bilah bawah."
 
 msgid "Private browsing"
 msgstr "Berlayar secara pribadi"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Perlu tetap terdaftar"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Dibutuhkan oleh banyak situs dan periksa peramban; off: halaman yang lebih cepat, lebih tenang"
+msgstr "Dibutuhkan banyak situs dan pemeriksaan peramban; mati: halaman lebih cepat dan tenang"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Gunakan koneksi aman terlebih dahulu (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"Mesin web GlyphexOS sendiri: HTML, CSS (termasuk flexbox, media query dan variabel), gambar (JPEG, PNG, GIF), koneksi aman (TLS 1.2), cookie, formulir, pemblokiran iklan dan tampilan pembaca.\n"
+"Mesin web milik GlyphexOS sendiri: HTML, CSS (termasuk flexbox, media query, dan variabel), gambar (JPEG, PNG, GIF), koneksi aman (TLS 1.2), cookie, formulir, pemblokir iklan, dan tampilan baca.\n"
 "\n"
-"Ia menjalankan JavaScript (QuickJS: JavaScript modern, DOM, fetch, WebSockets, canvas, storage), sehingga sebagian besar situs dan periksa peramban bekerja. Tidak ada WebGL, video atau audio, dan halaman digambar ulang paling banyak dua kali per detik pada E Ink. Matikan JavaScript di pengaturan ini untuk membaca yang lebih cepat dan tenang."
+"Menjalankan JavaScript (QuickJS: JavaScript modern, DOM, fetch, WebSocket, canvas, penyimpanan), sehingga sebagian besar situs dan pemeriksaan peramban berfungsi. Tidak ada WebGL, video, atau audio, dan halaman digambar ulang paling banyak dua kali per detik di E Ink. Matikan JavaScript di pengaturan ini agar membaca lebih cepat dan tenang."
 
 msgid "Browser settings"
 msgstr "Pengaturan browser"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Link ini membutuhkan JavaScript (dimatikan di pengaturan browser)"
+msgstr "Tautan ini membutuhkan JavaScript (dimatikan di pengaturan peramban)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Saran email dan telepon tidak dapat dibuka di sini"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google memerlukan skripnya untuk mencari: hasilnya ditampilkan lewat Startpage"
+msgstr "Google membutuhkan skripnya untuk pencarian: hasilnya ditampilkan lewat Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Pasang aplikasi Downloads untuk membuka tautan magnet"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Buka"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Ketik kata-kata untuk dicari dengan %s, atau alamat seperti gutenberg.org."
+msgstr "Ketik kata untuk dicari dengan %s, atau alamat seperti gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Cari atau masukkan alamat"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Tombol ini tidak melakukan apa-apa di sini"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Tombol ini membutuhkan JavaScript (dimatikan dalam pengaturan browser)"
+msgstr "Tombol ini membutuhkan JavaScript (dimatikan di pengaturan peramban)"
 
 msgid "Password"
 msgstr "Kata sandi"
@@ -567,10 +567,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo meminta pemeriksaan robot: sebagai gantinya memuat hasil sederhananya"
+msgstr "DuckDuckGo meminta pemeriksaan robot: memuat hasilnya yang sederhana sebagai gantinya"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Skrip situs ini gagal di sini: halaman ditampilkan tanpanya"
+msgstr "Skrip situs ini gagal di sini: menampilkan halaman tanpa skrip"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

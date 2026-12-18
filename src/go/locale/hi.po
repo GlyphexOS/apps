@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "%s अंकों से।"
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "क्षेत्र स्कोर: जीवित पत्थर और उन जगहों को वे घेरते हैं। बोर्ड पर छोटे वर्ग दिखाते हैं कि कौन क्या पाता है; दूसरे रंग के वर्ग वाले पत्थरों को मृत माना जाता है।"
+msgstr "क्षेत्रफल गिनती: जीवित गोटियाँ और वे बिंदु जिन्हें वे घेरती हैं। बोर्ड पर छोटे वर्ग दिखाते हैं कि किसे क्या मिलता है; दूसरे रंग का वर्ग लगी गोटियाँ मृत मानकर हटा दी जाती हैं।"
 
 msgid "The computer passes"
 msgstr "कंप्यूटर ने पास किया"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "पास करें?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "जब दोनों एक दूसरे के बाद पास हो जाते हैं, तो खेल समाप्त हो जाता है और गिनती की जाती है।"
+msgstr "जब दोनों खिलाड़ी लगातार पास करें, तो खेल खत्म हो जाता है और गिना जाता है।"
 
 msgid "Undo"
 msgstr "पूर्ववत करें"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "नियम"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "खिलाड़ी एक बिंदु पर पत्थर रखने के लिए बारी-बारी से लेते हैं। उनके पास एक खाली बिंदु के बिना जुड़े पत्थरों को हटा दिया जाता है। एक स्थिति को एक साथ दोहराया नहीं जा सकता है (को)। पास तब करें जब कुछ भी नहीं बचा हो; दो पास के बाद जो बोर्ड पर अधिक समय तक रहेगा वह जीतता है, श्वेत कोमी शीर्ष पर आ जाता है।"
+msgstr "खिलाड़ी बारी-बारी से किसी बिंदु पर गोटी रखते हैं। जिन जुड़ी गोटियों के पास कोई खाली बिंदु नहीं, वे हटा दी जाती हैं। किसी स्थिति को तुरंत दोहराया नहीं जा सकता (को)। जब कुछ और पाने को न हो तो पास करें; दो पास के बाद जिसके पास बोर्ड का अधिक हिस्सा हो वह जीतता है, और सफ़ेद को ऊपर से कोमी मिलता है।"
 
 msgid "OK"
 msgstr "ठीक है"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "با %s امتیاز."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "امتیازدهی به منطقه: سنگ‌های زنده و مکان‌هایی که اطراف آنها هستند. مربع‌های کوچک روی تخته نشان می‌دهند که چه کسی چه چیزی را می‌گیرد؛ سنگ‌هایی که با مربع رنگ دیگر هستند به عنوان مرده در نظر گرفته می‌شوند."
+msgstr "شمارش به‌روش سرزمین: سنگ‌های زنده و نقطه‌هایی که محاصره می‌کنند. مربع‌های کوچک روی تخته نشان می‌دهند چه کسی چه می‌گیرد؛ سنگ‌هایی که مربع رنگ دیگر دارند مرده شمرده و برداشته می‌شوند."
 
 msgid "The computer passes"
 msgstr "رایانه پاس داد"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "پاس می‌دهید؟"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "وقتی هر دو یکی پس از دیگری رد می‌شوند، بازی به پایان می‌رسد و شمارش می‌شود."
+msgstr "وقتی هر دو بازیکن پشت سر هم رد کنند، بازی تمام می‌شود و شمرده می‌شود."
 
 msgid "Undo"
 msgstr "واگرد"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "قوانین"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "بازیکنان به نوبت یک سنگ را روی نقطه ای قرار می دهند. سنگ‌های متصل شده بدون نقطه خالی در کنارشان برداشته می‌شوند. یک موقعیت نمی‌تواند در یک زمان تکرار شود (ko). وقتی که چیزی برای کسب باقی نماند، پاس دهید؛ بعد از دو پاس هر کسی که بیشتر از صفحه را در دست داشته باشد برنده است و سفید کمی را به بالا می‌برد."
+msgstr "بازیکنان به‌نوبت سنگی روی یک نقطه می‌گذارند. سنگ‌های پیوسته‌ای که نقطهٔ خالی کنارشان نیست برداشته می‌شوند. موقعیت را نمی‌توان بلافاصله تکرار کرد (کو). وقتی چیزی برای به‌دست آوردن نمانده، رد کنید؛ پس از دو رد، کسی که بخش بیشتری از تخته را دارد برنده است و سفید کومی هم می‌گیرد."
 
 msgid "OK"
 msgstr "باشه"

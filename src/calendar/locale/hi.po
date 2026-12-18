@@ -218,7 +218,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-".ics में समाप्त होने वाला पता उपयोग करें: गूगल कैलेंडर में यह कैलेंडर की सेटिंग्स का \"आईकैल प्रारूप में गोपनीय पता\" है; नेक्सटक्लाउड में \"सदस्यता लिंक की नक़ल करें\"."
+".ics पर खत्म होने वाला पता इस्तेमाल करें: Google कैलेंडर में यह कैलेंडर की सेटिंग में “iCal प्रारूप में गुप्त पता” है; Nextcloud में “सदस्यता लिंक कॉपी करें”।"
 
 msgid "%s added"
 msgstr "%s जोड़ा गया"
@@ -257,7 +257,7 @@ msgid "Add a calendar by its address…"
 msgstr "अपने पता से एक कैलेण्डर जोड़ें…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "गूगल, नेक्सटक्लाउड, आईक्लाउड, कोई भी .ics पता। सिर्फ यहाँ दिखाया गया है, नहीं बदला।"
+msgstr "Google, Nextcloud, iCloud, कोई भी .ics पता। केवल यहाँ दिखता है, बदला नहीं जाता।"
 
 msgid "Add holidays…"
 msgstr "छुट्टियां जोड़ें…"

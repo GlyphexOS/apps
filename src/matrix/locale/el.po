@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Δεν είναι δυνατή η πρόσβαση σε ένα διακομιστή στο “%s”. Ελέγξτε τη διεύθυνση και το."
+msgstr "Δεν είναι δυνατή η πρόσβαση σε διακομιστή Matrix στο «%s». Ελέγξτε τη διεύθυνση και το Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Αυτός ο διακομιστής επιτρέπει μόνο την καθολική σύνδεση. Συνδεθείτε σε μια άλλη συσκευή, δημιουργήστε ένα διακριτικό σύνδεσης εκεί (ή χρησιμοποιήστε τη λειτουργία «Σύνδεση με διακριτικό») και εισαγάγετε το εδώ."
+msgstr "Αυτός ο διακομιστής επιτρέπει μόνο ενιαία σύνδεση (SSO). Συνδεθείτε σε άλλη συσκευή, δημιουργήστε εκεί ένα διακριτικό σύνδεσης (ή χρησιμοποιήστε «Σύνδεση με διακριτικό») και εισαγάγετέ το εδώ."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "στο Κόμπο Κλάρα ΧΔ"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s: άλλαξε η εικόνα του δωματίου"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Αποστολή πριν αυτή η συσκευή λάβει το κλειδί: ζητώντας από τις άλλες συσκευές σας και το αντίγραφο ασφαλείας κλειδιού…"
+msgstr "Στάλθηκε πριν αυτή η συσκευή αποκτήσει το κλειδί: ζητείται από τις άλλες συσκευές σας και το αντίγραφο ασφαλείας κλειδιών…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Αδύνατη η αποκρυπτογράφηση (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Συνδεθείτε με ένα διακριτικό (διακομιστές ενιαίας σύνδεσης)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Τα μηνύματα κρυπτογραφούνται από άκρο σε άκρο σε αυτή τη συσκευή. Μετά τη σύνδεση μπορείτε να την επαληθεύσετε με το τηλέφωνο ή τον υπολογιστή σας, ή με το κλειδί ανάκτησης, για να διαβάσετε παλιότερα κρυπτογραφημένα μηνύματα."
+msgstr "Τα μηνύματα είναι κρυπτογραφημένα από άκρο σε άκρο σε αυτή τη συσκευή. Μετά τη σύνδεση μπορείτε να την επαληθεύσετε με το τηλέφωνο ή τον υπολογιστή σας ή με το κλειδί ανάκτησης, για να διαβάζετε παλαιότερα κρυπτογραφημένα μηνύματα."
 
 msgid "Fill in every field first"
 msgstr "Συμπληρώστε πρώτα κάθε πεδίο"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Ξεκλείδωμα"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Το κλειδί ανάκτησης που αποθηκεύσατε όταν ρυθμίσατε το ασφαλές αντίγραφο ασφαλείας (48 γράμματα και ψηφία σε ομάδες των 4) ή η φράση πρόσβασης ασφαλείας σας."
+msgstr "Το κλειδί ανάκτησης που αποθηκεύσατε όταν ρυθμίσατε το ασφαλές αντίγραφο (48 γράμματα και ψηφία σε ομάδες των 4) ή η φράση πρόσβασης ασφαλείας σας."
 
 msgid "Not unlocked"
 msgstr "Δεν ξεκλειδώθηκε"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Επαληθεύστε αυτή τη συσκευή"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Για να διαβάσετε τα κρυπτογραφημένα μηνύματά σας εδώ και να επιτρέψετε σε άλλους να εμπιστευτούν αυτήν τη συσκευή, επαληθεύστε την με μια άλλη συσκευή στην οποία είστε συνδεδεμένοι ή με το κλειδί ανάκτησής σας."
+msgstr "Για να διαβάζετε εδώ τα κρυπτογραφημένα μηνύματά σας και να μπορούν οι άλλοι να εμπιστεύονται αυτή τη συσκευή, επαληθεύστε την με μια άλλη συσκευή όπου είστε συνδεδεμένοι ή με το κλειδί ανάκτησης."
 
 msgid "Later"
 msgstr "Αργότερα"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Ακυρώθηκε στο Κόμπο"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Ανοίξτε την εφαρμογή ή οποιαδήποτε άλλη εφαρμογή στο τηλέφωνο ή τον υπολογιστή σας. Εμφανίζεται ένα αίτημα για επαλήθευση αυτής της συσκευής: αποδεχτείτε το."
+msgstr "Ανοίξτε το Element (ή άλλη εφαρμογή Matrix) στο τηλέφωνο ή τον υπολογιστή σας. Εκεί εμφανίζεται ένα αίτημα επαλήθευσης αυτής της συσκευής: αποδεχθείτε το."
 
 msgid "Waiting for your other device…"
 msgstr "Περιμένοντας την άλλη συσκευή σας…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Σύνδεση με την άλλη συσκευή σας…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Ελέγξτε ότι η άλλη συσκευή σας εμφανίζει το ίδιο με την ίδια σειρά:"
+msgstr "Ελέγξτε ότι η άλλη συσκευή σας δείχνει τα ίδια emoji με την ίδια σειρά:"
 
 msgid "Numbers: %s"
 msgstr "Αριθμοί: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Αναμονή για την επιβεβαίωση της άλλης συσκευής σας…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Επαληθεύτηκε. Αυτή η συσκευή μπορεί τώρα να διαβάσει τα κρυπτογραφημένα μηνύματά σας και είναι αξιόπιστη από τις άλλες συσκευές σας."
+msgstr "Επαληθεύτηκε. Αυτή η συσκευή μπορεί πλέον να διαβάζει τα κρυπτογραφημένα μηνύματά σας και την εμπιστεύονται οι άλλες συσκευές σας."
 
 msgid "Verification stopped: %s"
 msgstr "Η επαλήθευση σταμάτησε: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Νέα προσπάθεια"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Επαλήθευση αυτής της συσκευής με άλλη συσκευή στην οποία είστε συνδεδεμένοι (τηλέφωνο ή υπολογιστής). Θα συγκρίνετε μερικά Εμμότζι."
+msgstr "Επαληθεύστε αυτή τη συσκευή με μια άλλη συσκευή όπου είστε συνδεδεμένοι (τηλέφωνο ή υπολογιστής). Θα συγκρίνετε μερικά emoji."
 
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "Συνεχίστε να τρέχετε στο παρασκήνιο"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Η έξοδος από την εφαρμογή διατηρεί τη σύνδεση (για ειδοποιήσεις). Απενεργοποίηση: η έξοδος το κλείνει."
+msgstr "Η έξοδος από την εφαρμογή την αφήνει συνδεδεμένη (για ειδοποιήσεις). Απενεργοποιημένο: η έξοδος την κλείνει."
 
 msgid "Send read receipts"
 msgstr "Αποστολή αποδεικτικών ανάγνωσης"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "Έχω αποσυνδεθεί"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Τα κρυπτογραφημένα μηνύματα είναι δυσανάγνωστα εδώ στη συνέχεια, εκτός αν επαληθεύσετε ξανά"
+msgstr "Τα κρυπτογραφημένα μηνύματα δεν θα διαβάζονται μετά εδώ, εκτός αν επαληθεύσετε ξανά"
 
 msgid "Sign out of %s?"
 msgstr "Αποσύνδεση από το %s;"

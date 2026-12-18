@@ -30,7 +30,7 @@ msgid "Remove bookmark"
 msgstr "ブックマークを削除します"
 
 msgid "Bookmark this page"
-msgstr "このページをブックマークしてください"
+msgstr "このページをブックマーク"
 
 msgid "Bookmarked"
 msgstr "ブックマークしました"
@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "%sで検索したり、アドレスを入力してください"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "プライベートブラウジング: 履歴は保存されず、ブラウザを閉じるとクッキーが忘れられる。"
+msgstr "プライベートブラウズ：履歴は保存されず、ブラウザを閉じるとCookieは破棄されます。"
 
 msgid "Recently visited"
 msgstr "最近訪問しました"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "インターネット接続がないので"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fiは %sです。 設定 > Wi-FiとFTPでネットワークに接続し、もう一度タップしてください。"
+msgstr "Wi-Fiは%sです。設定 > Wi-FiとFTPでネットワークに接続し、「もう一度試す」をタップしてください。"
 
 msgid "on but not connected"
 msgstr "オンだが接続されていない"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"誰かがこのサイトのフリをしている可能性があります。 信頼できる場合（例えば自分のネットワーク上のデバイス）は、どうしても続けることができる。"
+"このサイトのなりすましかもしれません。信頼できる場合（たとえば自分のネットワーク内の機器）は、そのまま続けることもできます。"
 
 msgid "Site not found"
 msgstr "サイトが見つかりません"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "サイトはフルブラウザをチェックしています"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "このサイトは開く前にブラウザをチェックします。 ここでチェックが実行され、通常数秒かかります。"
+msgstr "このサイトは、開く前にブラウザを確認します。確認はここで実行され、通常は数秒かかります。何度も繰り返される場合、サイトはこのブラウザを受け付けていません。"
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "このサイトはブラウザをJavaScriptでチェックしますが、ブラウザの設定ではオフにされています。"
+msgstr "このサイトはJavaScriptでブラウザを確認しますが、JavaScriptはブラウザの設定でオフになっています。"
 
 msgid "This page is still building itself"
 msgstr "このページはまだ作成中です"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "このページにはJavaScriptが必要です"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "スクリプトが実行中です。 何も表示されなければ、リーダービューまたはアーカイブされたコピーを試してください。"
+msgstr "このサイトのスクリプトを実行しています。何も表示されない場合は、リーダー表示かアーカイブされたコピーを試してください。"
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "スクリプトなしで送られてきたコンテンツはほとんどありません。 ブラウザの設定でJavaScriptを有効にするか、リーダービューを試してみてください。"
+msgstr "スクリプトなしでは、ほとんど内容が届きませんでした。ブラウザの設定でJavaScriptをオンにするか、リーダー表示を試してください。"
 
 msgid "Archived copy"
 msgstr "アーカイブされたコピー"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"「ダウンロード」はバックグラウンドでファイルを取得し、再開することができる（サインインする必要のあるリンクはSaveでのみ動作する）。"
+"「ダウンロード」はバックグラウンドで取得し、再開もできます（サインインが必要なリンクは「保存」でのみ動作します）。"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "ブックマーク（押して削除）"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "まだブックマークはありません。 ページのメニューを開き、「このページをブックマーク」を選択します。"
+msgstr "ブックマークはまだありません。ページでメニューを開き、「このページをブックマーク」を選んでください。"
 
 msgid "Clear"
 msgstr "消去"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "スクロール"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "ページをめくる代わりに上下にドラッグします。下のバーのボタンでも切り替えられます。"
+msgstr "ページをめくる代わりに、上下にドラッグします。下のバーのボタンでも切り替えられます。"
 
 msgid "Private browsing"
 msgstr "プライベートブラウジング"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "ログインしておく必要があります"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "多くのサイトやブラウザチェックに必要; オフ: 速く静かなページ"
+msgstr "多くのサイトやブラウザの確認に必要です。オフ：ページが速く、静かになります"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "まずはセキュリティの高い接続（HTTPS）を使用してください"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"GlyphexOS独自のウェブエンジン: HTML、CSS(flexbox、メディアクエリ、変数を含む)、画像(JPEG、PNG、GIF)、安全な接続(TLS 1.2)、Cookie、フォーム、広告ブロック、リーダー表示。\n"
+"GlyphexOS独自のウェブエンジン：HTML、CSS（flexbox、メディアクエリ、変数を含む）、画像（JPEG、PNG、GIF）、安全な接続（TLS 1.2）、Cookie、フォーム、広告ブロック、リーダー表示。\n"
 "\n"
-"JavaScript(QuickJS: 最新のJavaScript、DOM、fetch、WebSocket、canvas、ストレージ)が動くので、ほとんどのサイトやブラウザー確認に対応します。WebGL、動画、音声はなく、E Inkでのページの描き直しは1秒に2回までです。速く静かに読みたいときは、この設定でJavaScriptをオフにしてください。"
+"JavaScript（QuickJS：最新のJavaScript、DOM、fetch、WebSocket、canvas、ストレージ）を実行するので、ほとんどのサイトとブラウザの確認が動作します。WebGL、動画、音声はなく、E Inkではページの再描画は1秒に最大2回です。より速く静かに読むには、この設定でJavaScriptをオフにしてください。"
 
 msgid "Browser settings"
 msgstr "ブラウザの設定"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "このリンクにはJavaScriptが必要です（ブラウザの設定で無効にしてください）"
+msgstr "このリンクにはJavaScriptが必要です（ブラウザの設定でオフになっています）"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "メールや電話のリンクはここでは開けません"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Googleは検索にスクリプトが必要です：結果をStartpage経由で表示します"
+msgstr "Googleは検索にスクリプトを必要とします：結果をStartpage経由で表示しています"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "ダウンロードアプリをインストールしてマグネットリンクを開くことができます"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "移動"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "%s で検索する単語を入力し、または gutenberg.org のようなアドレスを入力してください。"
+msgstr "%sで検索する語を入力するか、gutenberg.orgのようなアドレスを入力してください。"
 
 msgid "Search or enter address"
 msgstr "検索または住所を入力してください"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "このボタンは何もしません"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "このボタンにはJavaScriptが必要です（ブラウザの設定で無効にしてください）"
+msgstr "このボタンにはJavaScriptが必要です（ブラウザの設定でオフになっています）"
 
 msgid "Password"
 msgstr "パスワード"
@@ -567,10 +567,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGoがロボット確認を求めました：代わりにシンプルな結果を読み込みます"
+msgstr "DuckDuckGoがロボット確認を求めました：代わりにシンプルな結果を読み込んでいます"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "このサイトのスクリプトはここで動きませんでした：スクリプトなしで表示します"
+msgstr "このサイトのスクリプトはここで失敗しました：スクリプトなしでページを表示しています"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

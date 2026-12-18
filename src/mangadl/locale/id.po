@@ -81,7 +81,7 @@ msgid "Download %d chapters?"
 msgstr "Unduh %d bab?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Itu butuh waktu dan beberapa kartu. Semuanya terjadi di latar belakang."
+msgstr "Ini butuh waktu dan sedikit ruang kartu. Berlanjut di latar belakang."
 
 msgid "From … to …"
 msgstr "Dari … sampai…"
@@ -222,11 +222,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Aplikasi ini tidak menyertakan sumber. Komunitas mengelola daftar repositori ekstensi di:\n"
+"Aplikasi ini hadir tanpa sumber. Komunitas menyimpan daftar repositori ekstensi di:\n"
 "\n"
 "%s\n"
 "\n"
-"Salin alamat repositori di sana, lalu tambahkan di sini. GlyphexOS tidak ada hubungannya dengan situs-situs ini dan tidak memeriksanya."
+"Salin alamat sebuah repositori di sana, lalu tambahkan di sini. GlyphexOS tidak punya hubungan dengan situs-situs ini dan tidak memeriksanya."
 
 msgid "Switch this source off"
 msgstr "Matikan sumber ini"
@@ -254,7 +254,7 @@ msgid "How sources work"
 msgstr "Bagaimana sumber bekerja"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Aplikasi ini tidak menyertakan sumber. Situs berasal dari <b>repositori ekstensi</b>, alamat yang sama dengan yang dipakai Mihon dan turunannya: tambahkan satu di sini dan aktifkan situs yang Anda mau.</p><p>Ekstensinya sendiri adalah program Android dan tidak berjalan di pembaca ini. Namun sebagian besar mencakup ratusan situs yang dibuat dengan beberapa sistem yang sama, dan aplikasi ini memahaminya. Beberapa situs tidak akan jalan: yang hanya menerima browser lengkap dan yang sengaja menyembunyikan halamannya.</p><p>Anda bisa menulis sumber sendiri dalam Lua dan menaruhnya di folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS tidak ada kaitannya dengan situs atau repositori mana pun. Unduh hanya yang diperbolehkan, dan dukung para penulis: belilah yang Anda sukai.</p>"
+msgstr "<p>Aplikasi ini hadir tanpa sumber. Situs berasal dari <b>repositori ekstensi</b>, alamat yang sama yang dipakai Mihon dan turunannya: tambahkan satu di sini dan nyalakan situs yang Anda mau.</p><p>Ekstensinya sendiri adalah program Android dan tidak berjalan di pembaca ini. Tetapi sebagian besar mencakup ratusan situs yang dibuat dengan beberapa sistem yang sama, dan aplikasi ini memahaminya. Beberapa situs tidak akan berfungsi: yang hanya mengizinkan peramban lengkap, dan yang sengaja menyembunyikan halamannya.</p><p>Anda dapat menulis sumber sendiri dalam Lua dan menaruhnya di folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS tidak ada hubungannya dengan situs atau repositori mana pun. Muat hanya yang boleh Anda muat, dan dukung para penulisnya: belilah yang Anda sukai.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Pegang satu untuk mematikannya"
@@ -571,13 +571,13 @@ msgid "Its source is switched off."
 msgstr "Sumbernya dimatikan."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Aplikasi ini tidak menyertakan sumber. Ketuk Jelajahi untuk menambahkan repositori ekstensi seperti yang dipakai Mihon, lalu pilih situs yang Anda mau."
+msgstr "Aplikasi ini hadir tanpa sumber. Ketuk Jelajahi untuk menambahkan repositori ekstensi, jenis yang dipakai Mihon, dan pilih situs yang Anda mau."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Cari manga di bawah Browse atau dengan pencarian, lalu unduh bab-babnya atau ikuti. Serial yang Anda ikuti akan muncul di sini, dengan jumlah bab baru."
+msgstr "Temukan manga di Jelajahi atau lewat pencarian, lalu unduh bab atau ikuti. Seri yang Anda ikuti muncul di sini, dengan jumlah bab baru."
 
 msgid "Browse"
-msgstr "Layari"
+msgstr "Jelajahi"
 
 msgid "Downloads (%d)"
 msgstr "Unduh (%d)"
@@ -586,7 +586,7 @@ msgid "Looked for new chapters %s"
 msgstr "Mencari bab baru %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "situs ini memeriksa peramban nyata dan tidak membiarkan pembaca masuk"
+msgstr "situs ini memeriksa peramban asli dan tidak mengizinkan pembaca masuk"
 
 msgid "the site answered %d"
 msgstr "situs menjawab %d"

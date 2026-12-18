@@ -217,7 +217,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"ใช้ที่อยู่ที่จบด้วย .ics: ใน Google Calendar มันคือ “ที่อยู่ลับในรูปแบบ iCal” ของการตั้งค่าปฏิทิน; ใน Nextcloud “คัดลอกลิงก์รับจดหมาย”."
+"ใช้ที่อยู่ที่ลงท้ายด้วย .ics: ใน Google ปฏิทินคือ “ที่อยู่ลับในรูปแบบ iCal” ในการตั้งค่าของปฏิทิน ใน Nextcloud คือ “คัดลอกลิงก์การสมัครรับ”"
 
 msgid "%s added"
 msgstr "%s ถูกเพิ่มเข้าไป"
@@ -256,7 +256,7 @@ msgid "Add a calendar by its address…"
 msgstr "เพิ่มปฏิทินโดยใช้ที่อยู่ของมัน…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "กูเกิล, เน็กซ์คลาวด์, ไอคิวแคลอว์, ที่อยู่อีเมล .ics ใดๆก็ได้ แสดงเฉพาะที่นี่ ไม่เปลี่ยนแปลง"
+msgstr "Google, Nextcloud, iCloud หรือที่อยู่ .ics ใด ๆ แสดงที่นี่เท่านั้น ไม่มีการเปลี่ยนแปลง"
 
 msgid "Add holidays…"
 msgstr "เพิ่มวันหยุด…"

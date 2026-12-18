@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "ไม่สามารถติดต่อเซิร์ฟเวอร์แมทริกซ์ที่ “%s” ได้ ขออภัยครับ ตรวจสอบที่อยู่และ Wi-Fi ด้วย"
+msgstr "เข้าถึงเซิร์ฟเวอร์ Matrix ที่ “%s” ไม่ได้ ตรวจสอบที่อยู่และ Wi-Fi"
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "เซิร์ฟเวอร์นี้รองรับการล็อกอินครั้งเดียวเท่านั้น เซิร์ฟเวอร์นี้ไม่รองรับการล็อกอินครั้งเดียว ล็อกอินบนอุปกรณ์อื่น สร้างโทเค็นเข้าสู่ระบบที่นั้น (หรือใช้ “Log in withatokens”) และป้อนมันที่นี่"
+msgstr "เซิร์ฟเวอร์นี้อนุญาตเฉพาะการลงชื่อเข้าใช้แบบครั้งเดียว (SSO) ลงชื่อเข้าใช้บนอุปกรณ์อื่น สร้างโทเค็นลงชื่อเข้าใช้ที่นั่น (หรือใช้ “ลงชื่อเข้าใช้ด้วยโทเค็น”) แล้วป้อนที่นี่"
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS บน Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s เปลี่ยนรูปภาพห้อง ขอบคุณมากครับ"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "ถูกส่งก่อนที่อุปกรณ์นี้จะได้รับกุญแจ: ถามอุปกรณ์อื่นๆของคุณและกุญแจสำรอง…"
+msgstr "ส่งก่อนที่อุปกรณ์นี้จะมีกุญแจ: กำลังขอจากอุปกรณ์อื่นของคุณและการสำรองกุญแจ…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "ไม่สามารถถอดรหัส (%s) ได้"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "เข้าสู่ระบบด้วยโทเคน (เซิร์ฟเวอร์ Single Sign-On)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "ข้อความจะถูกเข้ารหัสจากต้นจนจบบนอุปกรณ์นี้ ข้อความจะถูกเข้ารหัสตั้งแต่ต้นจนจบ หลังจากล็อกอินคุณสามารถตรวจสอบมันได้ด้วยโทรศัพท์หรือคอมพิวเตอร์ของคุณ หรือด้วยกุญแจการฟื้นฟูของคุณ เพื่ออ่านข้อความที่ถูกเข้ารหัสเก่า"
+msgstr "ข้อความเข้ารหัสแบบต้นทางถึงปลายทางบนอุปกรณ์นี้ หลังลงชื่อเข้าใช้ คุณยืนยันอุปกรณ์นี้ด้วยโทรศัพท์หรือคอมพิวเตอร์ หรือด้วยกุญแจกู้คืน เพื่ออ่านข้อความที่เข้ารหัสเก่ากว่านี้ได้"
 
 msgid "Fill in every field first"
 msgstr "กรอกข้อมูลทุกช่องก่อน"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "ปลดล็อก"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "กุญแจการฟื้นฟูที่คุณบันทึกไว้เมื่อคุณตั้งค่าการบำรุงรักษาอย่างปลอดภัย (48 ตัวอักษรและตัวเลขในกลุ่มละ4ตัว) หรือรหัสผ่านความปลอดภัยของคุณ"
+msgstr "กุญแจกู้คืนที่คุณบันทึกไว้ตอนตั้งค่าการสำรองข้อมูลที่ปลอดภัย (ตัวอักษรและตัวเลข 48 ตัว แบ่งเป็นกลุ่มละ 4) หรือวลีรหัสผ่านความปลอดภัยของคุณ"
 
 msgid "Not unlocked"
 msgstr "ยังไม่ได้ปลดล็อก"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "ตรวจสอบอุปกรณ์นี้"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "หากต้องการอ่านข้อความที่เข้ารหัสของคุณที่นี่และให้คนอื่นไว้ใจอุปกรณ์นี้ ให้ตรวจสอบมันด้วยอุปกรณ์อื่นที่คุณได้ล็อกอิน หรือด้วยกุญแจฟื้นฟูของคุณ"
+msgstr "เพื่ออ่านข้อความที่เข้ารหัสของคุณที่นี่และให้คนอื่นเชื่อถืออุปกรณ์นี้ ให้ยืนยันด้วยอุปกรณ์อื่นที่ลงชื่อเข้าใช้อยู่ หรือด้วยกุญแจกู้คืนของคุณ"
 
 msgid "Later"
 msgstr "ภายหลัง"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "ยกเลิกบน Kobo นะครับ ยกเลิกแล้ว"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "เปิด Element (หรือแอพเมทริกซ์อื่นๆ) บนโทรศัพท์หรือคอมพิวเตอร์ของคุณ คลิกที่เมตริกซ์แล้วเลือก Open Element จากเมนูที่ปรากฏขึ้น จะมีคำขอให้ตรวจสอบอุปกรณ์นี้ปรากฏขึ้นที่นั่น: ยอมรับมัน"
+msgstr "เปิด Element (หรือแอป Matrix อื่น) บนโทรศัพท์หรือคอมพิวเตอร์ของคุณ คำขอให้ยืนยันอุปกรณ์นี้จะปรากฏที่นั่น: ให้ยอมรับ"
 
 msgid "Waiting for your other device…"
 msgstr "กำลังรออุปกรณ์อื่นของคุณอยู่…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "กำลังเชื่อมต่อกับอุปกรณ์อื่นของคุณ…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "ตรวจสอบว่าอุปกรณ์อื่นของคุณแสดงอีโมจิเดียวกันในลำดับเดียวกัน:"
+msgstr "ตรวจสอบว่าอุปกรณ์อื่นของคุณแสดงอีโมจิชุดเดียวกัน ในลำดับเดียวกัน:"
 
 msgid "Numbers: %s"
 msgstr "ตัวเลข: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "กำลังรอให้อุปกรณ์อื่นของคุณยืนยัน…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "ตรวจสอบแล้ว ขอยืนยัน อุปกรณ์นี้สามารถอ่านข้อความที่เข้ารหัสของคุณได้แล้ว และได้รับการไว้วางใจจากอุปกรณ์อื่นๆ ของคุณ"
+msgstr "ยืนยันแล้ว อุปกรณ์นี้อ่านข้อความที่เข้ารหัสของคุณได้แล้ว และอุปกรณ์อื่นของคุณเชื่อถือ"
 
 msgid "Verification stopped: %s"
 msgstr "หยุดการยืนยัน: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "ลองอีกครั้ง"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "ตรวจสอบอุปกรณ์นี้กับอุปกรณ์อื่นที่คุณได้ล็อกอิน (โทรศัพท์หรือคอมพิวเตอร์) ตรวจสอบว่าคุณมีบัญชี Apple ID ที่ถูกต้อง คุณจะต้องเปรียบเทียบอีโมจิสองสามตัว ด้วยกัน"
+msgstr "ยืนยันอุปกรณ์นี้ด้วยอุปกรณ์อื่นที่ลงชื่อเข้าใช้อยู่ (โทรศัพท์หรือคอมพิวเตอร์) คุณจะเปรียบเทียบอีโมจิสองสามตัว"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "ทำงานในเบื้องหลังต่อไป รอให้มันเสร็จสิ้น"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "การออกจากแอพจะทำให้มันยังคงเชื่อมต่อ (สำหรับแจ้งเตือน) อยู่ ปิด: การออกจะปิดมัน"
+msgstr "การออกจากแอปจะคงการเชื่อมต่อไว้ (สำหรับการแจ้งเตือน) ปิด: ออกแล้วแอปจะปิด"
 
 msgid "Send read receipts"
 msgstr "ส่งการยืนยันการอ่าน แจ้งรับรองการอ่าน"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "ออกจากระบบแล้ว"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "ข้อความที่เข้ารหัสไว้จะไม่สามารถอ่านได้ในภายหลัง เว้นแต่คุณจะตรวจสอบอีกครั้ง"
+msgstr "หลังจากนั้นข้อความที่เข้ารหัสจะอ่านที่นี่ไม่ได้ เว้นแต่คุณจะยืนยันอีกครั้ง"
 
 msgid "Sign out of %s?"
 msgstr "ออกจาก %s หรือไม่?"

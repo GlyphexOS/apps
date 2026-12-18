@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads לא מותקנת"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "הבדיקה האמיתית משתמשת באפליקציה Downloads (מה-App Store). הבדיקה המהירה עובדת בלעדיה."
+msgstr "הבדיקה האמיתית משתמשת באפליקציית ההורדות (מחנות האפליקציות). הבדיקה המהירה פועלת בלעדיה."
 
 msgid "OK"
 msgstr "בסדר"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "לבדוק עם Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads מקבלת מ-ipleak.net קישור מגנט שלא מוריד דבר: העוקב שלו רק רושם את הכתובת שהטורנטים שלכם מראים לאחרים. חזרו לכאן אחרי דקה; התוצאה תופיע למטה. אחר כך מחקו ב-Downloads את הפריט \"ipleak.net torrent detection\"."
+msgstr "אפליקציית ההורדות מקבלת מ-ipleak.net קישור magnet שלא מוריד דבר: המעקב שלו רק רושם את הכתובת שהטורנטים שלך מראים לאחרים. חזור לכאן בעוד דקה; התוצאה תופיע למטה. לאחר מכן הסר באפליקציית ההורדות את הרשומה “ipleak.net torrent detection”."
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check עוברת דרכו"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "הוסיפו את IP Check בהגדרות > Wi-Fi ו-FTP > VPN כדי לראות כאן את כתובת ה-VPN"
+msgstr "הוסף את IP Check בהגדרות > Wi-Fi ו-FTP > VPN כדי לראות כאן את כתובת ה-VPN"
 
 msgid "Downloads goes through it"
 msgstr "Downloads עוברת דרכו"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "סגירה"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "מציגה אילו כתובות יש לקורא ואיזו כתובת האינטרנט רואה. שואלת את ipinfo.io (או ifconfig.co) על הכתובת הציבורית שלכם ואת ipleak.net לבדיקת הטורנט, רק כשפותחים את האפליקציה או מקישים על לחצן. ללא קשר לשירותים האלה."
+msgstr "מציג אילו כתובות יש לקורא ואיזו מהן האינטרנט רואה. שואל את ipinfo.io (או ifconfig.co) על הכתובת הציבורית שלך ואת ipleak.net על בדיקת הטורנט, רק כשאתה פותח את האפליקציה או מקיש על כפתור. אין קשר לשירותים האלה."
 
 msgid "Copied: %s"
 msgstr "הועתק: %s"

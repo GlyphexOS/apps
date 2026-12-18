@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Με διαφορά %s πόντων."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Βαθμολόγηση περιοχής: ζωντανές πέτρες και τα μέρη που τις περιβάλλουν. Τα μικρά τετράγωνα στο ταμπλό δείχνουν ποιος παίρνει τι."
+msgstr "Μέτρημα εδαφών: ζωντανές πέτρες και τα σημεία που περικυκλώνουν. Τα μικρά τετράγωνα στο ταμπλό δείχνουν ποιος παίρνει τι· οι πέτρες με το τετράγωνο του άλλου χρώματος αφαιρούνται ως νεκρές."
 
 msgid "The computer passes"
 msgstr "Ο υπολογιστής πάει πάσο"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Πάσο;"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Όταν και οι δύο περάσουν το ένα μετά το άλλο, το παιχνίδι τελειώνει και μετράται."
+msgstr "Όταν και οι δύο περάσουν διαδοχικά, το παιχνίδι τελειώνει και μετριέται."
 
 msgid "Undo"
 msgstr "Αναίρεση"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Κανόνες"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Οι παίκτες με τη σειρά τους τοποθετούν μια πέτρα σε ένα σημείο. Οι συνδεδεμένες πέτρες χωρίς ένα κενό σημείο δίπλα τους αφαιρούνται. Μια θέση δεν μπορεί να επαναληφθεί αμέσως (Κο). Μετά από δύο πασάδες, όποιος έχει περισσότερο σκαλί κερδίζει, με τα λευκά να έχουν το κόμι στην κορυφή."
+msgstr "Οι παίκτες τοποθετούν εναλλάξ μια πέτρα σε ένα σημείο. Οι συνδεδεμένες πέτρες χωρίς κενό σημείο δίπλα τους αφαιρούνται. Μια θέση δεν επιτρέπεται να επαναληφθεί αμέσως (κο). Περάστε όταν δεν υπάρχει τίποτα άλλο να κερδίσετε· μετά από δύο πάσο κερδίζει όποιος κατέχει περισσότερο ταμπλό και ο Λευκός παίρνει επιπλέον το κόμι."
 
 msgid "OK"
 msgstr "Εντάξει"

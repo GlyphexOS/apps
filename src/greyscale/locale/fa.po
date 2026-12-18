@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "خاکستری کردنش"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "یک کمیک طولانی چند دقیقه طول می‌کشد. شما می‌توانید در هر زمان متوقف شوید: آنچه تمام شده باقی می‌ماند و فایلی که روی آن کار می‌کنید رنگ‌های خود را حفظ می‌کند."
+msgstr "یک کمیک بلند چند دقیقه طول می‌کشد. هر زمان می‌توانید متوقف کنید: آنچه تمام شده می‌ماند و فایلی که روی آن کار می‌شود رنگ‌هایش را نگه می‌دارد."
 
 msgid "Stop"
 msgstr "توقف"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "پرونده"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s به همان شکلی که هستند باقی می‌مانند (فرمایی که نمی‌توان آن را نوشت یا آسیب دیده است)."
+msgstr "%s همان‌گونه که بودند ماندند (قالبی که نمی‌توان نوشت، یا خراب)."
 
 msgid "picture was"
 msgstr "تصویر"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "نسخه‌های اصلی جایگزین می‌شوند: رنگ‌ها برای همیشه از بین می‌روند."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "کپی‌های خاکستری به Pictures/Greyscale می‌روند؛ نسخه اصلی باقی می‌ماند."
+msgstr "نسخه‌های خاکستری در Pictures/Greyscale می‌روند؛ اصل‌ها می‌مانند."
 
 msgid "Convert"
 msgstr "تبدیل"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "همه"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "هنوز عکسی نیست. برخی از آنها را با مرورگر یا برنامه دانلودها بارگیری کنید، یا آنها را از طریق USB، FTP یا KDE Connect کپی کنید، سپس به اینجا برگردید."
+msgstr "هنوز تصویری نیست. چند تصویر با مرورگر یا برنامهٔ دانلودها بگیرید، یا از راه USB، FTP یا KDE Connect کپی کنید و سپس به اینجا برگردید."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"تنها تصاویر تغییر می‌کنند؛ متن، یادداشت‌ها و جایگاه شما در کتاب باقی می‌مانند.\n"
+"فقط تصویرها تغییر می‌کنند؛ متن، یادداشت‌ها و جای شما در کتاب می‌مانند.\n"
 "\n"
-"جایگزینی: نسخه خاکستری جای کتاب را می‌گیرد. هر دو را نگه دارید: در کنار آن به صورت “…(خاکستری)” اضافه می‌شود."
+"جایگزینی: نسخهٔ خاکستری جای کتاب را می‌گیرد. نگه‌داشتن هر دو: کنار آن به‌صورت «… (grey)» افزوده می‌شود."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "کتابها و کمیک"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "هنوز هیچ فایل EPUB، CBZ یا CBR در کتابخانه وجود ندارد. (کتاب‌های PDF و MOBI قابل تغییر نیستند)"
+msgstr "هنوز فایل EPUB، CBZ یا CBR در کتابخانه نیست. (کتاب‌های PDF و MOBI را نمی‌توان تغییر داد.)"
 
 msgid "Nothing matches."
 msgstr "چیزی مطابق نیست."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "به صفحه کوچکتر کنيد"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "بزرگتر از %s × %s: سریع‌ترین باز شدن، اما جزئیات کمتری برای بزرگنمایی"
+msgstr "بزرگ‌تر از %s × %s: سریع‌تر از همه باز می‌شود، اما برای بزرگ‌نمایی جزئیات کمتری دارد"
 
 msgid "Stronger contrast"
 msgstr "کنتراست قوی تر"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "رنگ خاکستری"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "این صفحه نمایش رنگ خاکستری را نشان می‌دهد. بدون رنگ، فایل‌ها کوچکتر و سریع‌تر باز می‌شوند."
+msgstr "این صفحه خاکستری‌ها را نشان می‌دهد. بدون رنگ، فایل‌ها کوچک‌تر می‌شوند و سریع‌تر باز می‌شوند."

@@ -81,7 +81,7 @@ msgid "Download %d chapters?"
 msgstr "ดาวน์โหลดบท %d?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "มันใช้เวลาสักพัก และบางส่วนของการ์ด มันเกิดขึ้นในเบื้องหลัง."
+msgstr "ใช้เวลาสักครู่และใช้พื้นที่การ์ดบางส่วน ทำงานต่อเบื้องหลัง"
 
 msgid "From … to …"
 msgstr "จาก … ถึง…"
@@ -222,11 +222,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"แอปนี้ไม่มีแหล่งที่มาติดมาด้วย ชุมชนดูแลรายการคลังส่วนขยายไว้ที่:\n"
+"แอปนี้มาโดยไม่มีแหล่งที่มา ชุมชนดูแลรายการคลังส่วนขยายไว้ที่:\n"
 "\n"
 "%s\n"
 "\n"
-"คัดลอกที่อยู่ของคลังจากที่นั่นแล้วเพิ่มที่นี่ GlyphexOS ไม่เกี่ยวข้องกับเว็บไซต์เหล่านี้และไม่ได้ตรวจสอบ"
+"คัดลอกที่อยู่ของคลังจากที่นั่น แล้วเพิ่มที่นี่ GlyphexOS ไม่เกี่ยวข้องกับเว็บไซต์เหล่านี้และไม่ตรวจสอบ"
 
 msgid "Switch this source off"
 msgstr "ปิดแหล่งนี้ซะ ปิดมันซะ"
@@ -254,7 +254,7 @@ msgid "How sources work"
 msgstr "วิธีการทำงานของแหล่งข้อมูล"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>แอปนี้ไม่มีแหล่งที่มาติดมาด้วย เว็บไซต์มาจาก<b>คลังส่วนขยาย</b> ซึ่งเป็นที่อยู่เดียวกับที่ Mihon และแอปที่แตกแขนงมาใช้: เพิ่มคลังที่นี่แล้วเปิดเว็บไซต์ที่ต้องการ</p><p>ตัวส่วนขยายเป็นโปรแกรม Android และทำงานบนเครื่องอ่านนี้ไม่ได้ แต่ส่วนใหญ่ครอบคลุมเว็บไซต์หลายร้อยแห่งที่สร้างด้วยระบบเดียวกันไม่กี่ระบบ ซึ่งแอปนี้เข้าใจ บางเว็บไซต์จะใช้ไม่ได้: เว็บที่ให้เข้าเฉพาะเบราว์เซอร์เต็มรูปแบบ และเว็บที่จงใจซ่อนหน้า</p><p>คุณเขียนแหล่งที่มาเองด้วย Lua แล้วใส่ไว้ในโฟลเดอร์ <i>.local/share/org.glyphex.mangadl/sources</i> ได้</p><p>GlyphexOS ไม่เกี่ยวข้องกับเว็บไซต์หรือคลังใดๆ ดาวน์โหลดเฉพาะสิ่งที่คุณได้รับอนุญาต และสนับสนุนผู้แต่ง: ซื้อสิ่งที่คุณรัก</p>"
+msgstr "<p>แอปนี้มาโดยไม่มีแหล่งที่มา เว็บไซต์มาจาก<b>คลังส่วนขยาย</b> ซึ่งเป็นที่อยู่ชุดเดียวกับที่ Mihon และฟอร์กของมันใช้: เพิ่มหนึ่งคลังที่นี่แล้วเปิดเว็บไซต์ที่คุณต้องการ</p><p>ตัวส่วนขยายเป็นโปรแกรม Android และไม่ทำงานบนเครื่องอ่านนี้ แต่ส่วนใหญ่ครอบคลุมเว็บไซต์หลายร้อยแห่งที่สร้างด้วยระบบไม่กี่แบบเดียวกัน และแอปนี้เข้าใจระบบเหล่านั้น บางเว็บไซต์จะใช้ไม่ได้: เว็บไซต์ที่ให้เฉพาะเบราว์เซอร์เต็มรูปแบบเข้า และเว็บไซต์ที่ซ่อนหน้าไว้โดยตั้งใจ</p><p>คุณเขียนแหล่งที่มาเองด้วย Lua แล้ววางในโฟลเดอร์ <i>.local/share/org.glyphex.mangadl/sources</i> ได้</p><p>GlyphexOS ไม่เกี่ยวข้องกับเว็บไซต์หรือคลังใด ๆ โหลดเฉพาะสิ่งที่คุณได้รับอนุญาต และสนับสนุนผู้สร้างผลงาน: ซื้อสิ่งที่คุณรัก</p>"
 
 msgid "Hold one to switch it off"
 msgstr "กดปุ่มหนึ่งเพื่อปิดมัน กดอีกครั้งเพื่อเปิดมัน"
@@ -571,13 +571,13 @@ msgid "Its source is switched off."
 msgstr "เครื่องยนต์ของมันถูกปิดแล้ว ดังนั้นจึงไม่มีการสื่อสาร"
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "แอปนี้ไม่มีแหล่งที่มาติดมาด้วย แตะ เลือกดู เพื่อเพิ่มคลังส่วนขยายแบบที่ Mihon ใช้ แล้วเลือกเว็บไซต์ที่ต้องการ"
+msgstr "แอปนี้มาโดยไม่มีแหล่งที่มา แตะ เรียกดู เพื่อเพิ่มคลังส่วนขยายแบบที่ Mihon ใช้ แล้วเลือกเว็บไซต์ที่คุณต้องการ"
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "ค้นหามังงะที่อยู่ใต้ คลิก หรือค้นหา จากนั้นดาวน์โหลดบทหรือติดตามมัน ซีรีส์ที่คุณติดตามจะปรากฏที่นี่ พร้อมกับจำนวนบทใหม่ๆ ตอนต่อไป"
+msgstr "ค้นหามังงะใน เรียกดู หรือด้วยการค้นหา แล้วดาวน์โหลดตอนหรือติดตาม ซีรีส์ที่คุณติดตามจะแสดงที่นี่ พร้อมจำนวนตอนใหม่"
 
 msgid "Browse"
-msgstr "คลิก ดู คลิกดู"
+msgstr "เรียกดู"
 
 msgid "Downloads (%d)"
 msgstr "ดาวน์โหลด (%d)"
@@ -586,7 +586,7 @@ msgid "Looked for new chapters %s"
 msgstr "ค้นหาตอนใหม่เมื่อ %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "เว็บไซต์นี้ตรวจสอบว่าเป็นเบราว์เซอร์จริงหรือไม่ และจะไม่เปิดให้ผู้อ่านเข้าไปในนั้น"
+msgstr "เว็บไซต์นี้ตรวจสอบว่าเป็นเบราว์เซอร์จริงหรือไม่ และไม่ให้เครื่องอ่านเข้า"
 
 msgid "the site answered %d"
 msgstr "เว็บไซต์ตอบกลับ %d"

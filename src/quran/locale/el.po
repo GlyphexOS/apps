@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Πατήστε για υπενθύμιση"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "Χτυπάει εκείνη την ώρα, ακόμα και όταν ο αναγνώστης κοιμάται. Ανοίξτε την εφαρμογή κάθε λίγες μέρες: οι ώρες αλλάζουν ανάλογα με την εποχή."
+msgstr "Χτυπά εκείνη την ώρα, και όταν η συσκευή κοιμάται. Ανοίγετε την εφαρμογή κάθε λίγες μέρες: οι ώρες αλλάζουν με την εποχή."
 
 msgid "Place"
 msgstr "Τοποθεσία"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Στραφείτε προς τον ήλιο και μετά %d° αριστερά."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Ο ήλιος έχει δύσει: χρησιμοποιήστε μια πυξίδα και στρίψτε από το βορρά προς το βέλος."
+msgstr "Ο ήλιος έχει δύσει: χρησιμοποιήστε πυξίδα και στραφείτε από το βορρά προς το βέλος."
 
 msgid "Adjust"
 msgstr "Ρυθμίστε"
@@ -221,7 +221,7 @@ msgid "Searching…"
 msgstr "Αναζήτηση…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Δεν βρέθηκε τίποτα. Ανεβάστε μια μετάφραση για να κάνετε αναζήτηση στη γλώσσα σας."
+msgstr "Δεν βρέθηκε τίποτα. Φορτώστε μια μετάφραση για να ψάχνετε στη γλώσσα σας."
 
 msgid "Nothing found."
 msgstr "Δεν βρέθηκε τίποτα."
@@ -327,9 +327,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Αραβικό κείμενο: Tanzil Project (tanzil.net), Uthmani, αμετάβλητο. Μεταφράσεις, ερμηνείες και χαντίθ: οι ανοιχτές συλλογές quran-api και hadith-api του fawazahmed0 και tafsir_api του spa5k. Αντκάρ: Seen-Arabic (MIT). Πόλεις: GeoNames (CC BY). Γραμματοσειρά: Amiri Quran (SIL Open Font License).\n"
+"Αραβικό κείμενο: Tanzil Project (tanzil.net), οθμανικό, αναλλοίωτο. Μεταφράσεις, ταφσίρ και χαντίθ: οι ανοιχτές συλλογές quran-api και hadith-api του fawazahmed0 και το tafsir_api του spa5k. Αντκάρ: Seen-Arabic (MIT). Πόλεις: GeoNames (CC BY). Γραμματοσειρά: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Οι ώρες προσευχής και το ημερολόγιο της Εγίρας υπολογίζονται· ακολουθήστε το τζαμί σας όπου διαφέρουν."
+"Οι ώρες προσευχής και το ημερολόγιο Εγίρα υπολογίζονται· ακολουθήστε το τζαμί σας όπου διαφέρουν."
 
 msgid "CONTINUE READING"
 msgstr "ΣΥΝΕΧΕΙΑ ΑΝΑΓΝΩΣΗΣ"

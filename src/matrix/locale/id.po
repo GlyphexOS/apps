@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Tidak dapat mencapai server Matrix di “%s”. Periksa alamat dan Wi-Fi."
+msgstr "Tidak dapat menjangkau server Matrix di “%s”. Periksa alamat dan Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Server ini hanya mengizinkan single sign-on. Log masuk pada perangkat lain, buat token login di sana (atau gunakan “Log in dengan token”), dan masukkan di sini."
+msgstr "Server ini hanya mengizinkan masuk tunggal. Masuk di perangkat lain, buat token masuk di sana (atau pakai “Masuk dengan token”), dan masukkan di sini."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS pada Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s mengubah gambar ruangan"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Diantar sebelum perangkat ini mendapatkan kunci: bertanya pada perangkat lain dan cadangan kunci Anda…"
+msgstr "Dikirim sebelum perangkat ini punya kunci: meminta ke perangkat Anda yang lain dan cadangan kunci…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Tidak dapat mendekripsi (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Log masuk dengan token (server single sign-on)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Pesan dienkripsi dari ujung ke ujung pada perangkat ini. Setelah masuk, Anda dapat memverifikasinya dengan ponsel atau komputer Anda, atau dengan kunci pemulihan Anda, untuk membaca pesan terenkripsi yang lebih tua."
+msgstr "Pesan dienkripsi ujung ke ujung di perangkat ini. Setelah masuk, Anda dapat memverifikasinya dengan ponsel atau komputer, atau dengan kunci pemulihan, untuk membaca pesan terenkripsi yang lebih lama."
 
 msgid "Fill in every field first"
 msgstr "Isi setiap bidang terlebih dahulu"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Buka kunci"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Kunci pemulihan yang Anda simpan saat Anda mengatur cadangan aman (48 huruf dan angka dalam kelompok 4), atau frasa sandi keamanan Anda."
+msgstr "Kunci pemulihan yang Anda simpan saat menyiapkan cadangan aman (48 huruf dan angka dalam grup 4), atau frasa sandi keamanan Anda."
 
 msgid "Not unlocked"
 msgstr "Tidak terbuka"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Verifikasi perangkat ini"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Untuk membaca pesan terenkripsi Anda di sini dan membiarkan orang lain mempercayai perangkat ini, verifikasi dengan perangkat lain di mana Anda telah terdaftar masuk, atau dengan kunci pemulihan Anda."
+msgstr "Untuk membaca pesan terenkripsi Anda di sini dan membuat orang lain memercayai perangkat ini, verifikasi dengan perangkat lain yang sedang masuk, atau dengan kunci pemulihan Anda."
 
 msgid "Later"
 msgstr "Nanti"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Dibatalkan di Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Buka Element (atau aplikasi Matrix lainnya) di ponsel atau komputer Anda. Sebuah permintaan untuk memverifikasi perangkat ini muncul di sana: terimalah."
+msgstr "Buka Element (atau aplikasi Matrix lain) di ponsel atau komputer Anda. Permintaan untuk memverifikasi perangkat ini muncul di sana: terima."
 
 msgid "Waiting for your other device…"
 msgstr "Menanti perangkat lain Anda…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Menghubungkan ke perangkat lain Anda…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Periksa apakah perangkat lain Anda menunjukkan emoji yang sama, dalam urutan yang sama:"
+msgstr "Periksa bahwa perangkat Anda yang lain menampilkan emoji yang sama, dalam urutan yang sama:"
 
 msgid "Numbers: %s"
 msgstr "Numbers: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Menanti perangkat lain untuk mengkonfirmasi…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Verifikasi. Perangkat ini sekarang dapat membaca pesan terenkripsi Anda dan dipercaya oleh perangkat lain."
+msgstr "Terverifikasi. Perangkat ini kini dapat membaca pesan terenkripsi Anda dan dipercaya oleh perangkat Anda yang lain."
 
 msgid "Verification stopped: %s"
 msgstr "Verifikasi dihentikan: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Coba lagi"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Verifikasi perangkat ini dengan perangkat lain di mana Anda telah terdaftar masuk (telefon atau komputer). Anda akan membandingkan beberapa emoji."
+msgstr "Verifikasi perangkat ini dengan perangkat lain yang sedang masuk (ponsel atau komputer). Anda akan membandingkan beberapa emoji."
 
 msgid "Cancel"
 msgstr "Batal"
@@ -625,7 +625,7 @@ msgid "Keep running in the background"
 msgstr "Terus berjalan di latar belakang"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Keluar dari aplikasi akan membuatnya tetap terhubung (untuk notifikasi). Mati: meninggalkan menutupnya."
+msgstr "Keluar dari aplikasi membuatnya tetap tersambung (untuk notifikasi). Mati: keluar menutupnya."
 
 msgid "Send read receipts"
 msgstr "Kirim konfirmasi baca"
@@ -697,7 +697,7 @@ msgid "Signed out"
 msgstr "Aku keluar"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Pesan yang terenkripsi tidak dapat dibaca di sini setelahnya kecuali Anda memverifikasinya lagi"
+msgstr "Pesan terenkripsi tidak dapat dibaca di sini setelahnya kecuali Anda memverifikasi lagi"
 
 msgid "Sign out of %s?"
 msgstr "Keluar dari %s?"

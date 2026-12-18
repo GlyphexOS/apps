@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "ทำให้มันเทา ทำลายมัน"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "หนังสือการ์ตูนยาวใช้เวลาไม่กี่นาที. คุณสามารถหยุดได้เมื่อใดก็ได้: สิ่งที่เสร็จสมบูรณ์จะยังคงอยู่ และแฟ้มที่กำลังทำงานอยู่จะยังคงสีของมัน"
+msgstr "การ์ตูนยาว ๆ ใช้เวลาไม่กี่นาที คุณหยุดได้ทุกเมื่อ: ส่วนที่เสร็จแล้วยังอยู่ และไฟล์ที่กำลังทำงานจะคงสีเดิม"
 
 msgid "Stop"
 msgstr "หยุด"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "ไฟล์"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s ถูกทิ้งไว้ในสภาพเดิม (รูปแบบที่เขียนไม่ได้หรือเสียหาย)"
+msgstr "%s ปล่อยไว้ตามเดิม (รูปแบบที่เขียนไม่ได้ หรือเสียหาย)"
 
 msgid "picture was"
 msgstr "ภาพ"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "ตัวต้นฉบับถูกแทนที่: สีหายไปตลอดกาล"
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "สำเนาสีเทาจะไปยัง ภาพ/สัญลักษณ์สีเทา ส่วนต้นฉบับจะอยู่"
+msgstr "สำเนาสีเทาจะไปอยู่ใน Pictures/Greyscale ส่วนต้นฉบับยังอยู่"
 
 msgid "Convert"
 msgstr "แปลง"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "ทั้งหมด"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "ยังไม่ได้ถ่ายรูป ยังไม่มีเลย ดาวน์โหลดบางส่วนด้วยเบราว์เซอร์หรือแอปพลิเคชันดาวน์โหลด หรือ คัดลอกพวกเขาผ่าน USB, FTP หรือ KDE Connect จากนั้นกลับมาที่นี่"
+msgstr "ยังไม่มีรูปภาพ ดาวน์โหลดด้วยเบราว์เซอร์หรือแอปดาวน์โหลด หรือคัดลอกทาง USB, FTP หรือ KDE Connect แล้วกลับมาที่นี่"
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"มีเพียงรูปภาพเท่านั้นที่เปลี่ยนไป ข้อความ ข้อความและตำแหน่งของคุณในหนังสือจะยังคงอยู่\n"
+"เปลี่ยนเฉพาะรูปภาพ ข้อความ บันทึกย่อ และตำแหน่งที่คุณอ่านค้างอยู่ยังคงอยู่\n"
 "\n"
-"แทนที่: เวอร์ชั่นสีเทาจะมาแทนหนังสือ เก็บทั้งสองอย่างไว้: มันจะถูกเพิ่มข้างๆ ตัวอักษร “…” (สีเทา)"
+"แทนที่: ฉบับสีเทาเข้ามาแทนหนังสือ เก็บทั้งสอง: เพิ่มไว้ข้าง ๆ เป็น “… (grey)”"
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "หนังสือและการ์ตูน หนังสือและการ์ตูนผี"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "ยังไม่มีแฟ้ม EPUB, CBZ หรือ CBR ในห้องสมุด ยังไม่มีเลย (หนังสือ PDF และ MOBI สามารถเปลี่ยนแปลงได้)"
+msgstr "ยังไม่มีไฟล์ EPUB, CBZ หรือ CBR ในคลังหนังสือ (หนังสือ PDF และ MOBI เปลี่ยนไม่ได้)"
 
 msgid "Nothing matches."
 msgstr "ไม่มีรายการที่ตรงกัน"
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "ลดขนาดให้เหลือหน้าจอ ขยายออกไป"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "ใหญ่กว่า %s × %s: เปิดเร็วที่สุด แต่รายละเอียดที่สามารถขยายได้น้อยลง"
+msgstr "ใหญ่กว่า %s × %s: เปิดเร็วที่สุด แต่มีรายละเอียดให้ซูมน้อยลง"
 
 msgid "Stronger contrast"
 msgstr "มีความแตกต่างกันมากขึ้น ความคมชัดสูงขึ้น"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "สีเทา สไตล์เกรย์"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "จอแสดงผลนี้แสดงสีเทา หน้าจอนี้แสดงสีเทา หากไม่มีสี แฟ้มจะเล็กลงและเปิดเร็วขึ้น"
+msgstr "หน้าจอนี้แสดงเฉพาะสีเทา เมื่อไม่มีสี ไฟล์จะเล็กลงและเปิดเร็วขึ้น"

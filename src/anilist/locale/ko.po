@@ -300,7 +300,7 @@ msgid "Download"
 msgstr "다운로드"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "앱 스토어에서 만화 다운로드를 설치하여 리더에 장을 로드하십시오."
+msgstr "챕터를 리더에 불러오려면 앱 스토어에서 Manga Downloads를 설치하십시오."
 
 msgid "spoiler"
 msgstr "스포일러"
@@ -375,19 +375,19 @@ msgid ""
 msgstr ""
 "AniList의 응답: %s\n"
 "\n"
-"토큰 전체를 복사하세요. 길이는 천 자 정도입니다."
+"토큰 전체를 복사하십시오. 길이는 약 1,000자입니다."
 
 msgid "Signed in as %s"
 msgstr "%s로 로그인했습니다"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s이(가) 복사되었습니다. KDE Connect를 쓰면 휴대폰이나 컴퓨터에도 전달됩니다."
+msgstr "%s이(가) 복사되었습니다. KDE Connect를 사용하면 휴대폰이나 컴퓨터에도 있습니다."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "AniList에 로그인하는 것은 전화기나 컴퓨터에서 이루어지며, 리더기에 들어오는 것은 해당 토큰뿐입니다."
+msgstr "AniList 로그인은 휴대폰이나 컴퓨터에서 이루어지며, 발급되는 토큰만 리더로 옮겨집니다."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  처음 한 번: anilist.co/settings/developer를 열고 아무 이름으로 새 클라이언트를 만드세요. 리디렉션 주소에는 이것을 붙여 넣으세요(눌러서 복사):"
+msgstr "1.  처음 한 번: anilist.co/settings/developer를 열고 원하는 이름으로 새 클라이언트를 만드십시오. 리디렉션 주소에는 다음을 붙여넣으십시오(탭하면 복사됩니다):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "그러면 AniList가 짧은 숫자인 ID를 보여 줍니다. 아래에 입력하세요."
@@ -396,10 +396,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  휴대전화나 컴퓨터에서 여세요:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3. 승인하고, 긴 토큰을 복사합니다. 여기로 가져오기: KDE Connect가 연결되어 있는 동안 복사하거나 (그리고 붙여넣기), 또는 텍스트 파일로 저장하고 FTP 또는 USB를 통해 문서에 넣으십시오."
+msgstr "3.  승인한 뒤 긴 토큰을 복사하십시오. 여기로 가져오는 방법: KDE Connect가 연결된 동안 복사하거나(그다음 붙여넣기), 텍스트 파일로 저장해 FTP나 USB로 Documents에 넣으십시오."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "토큰은 이 리더에만 보관되며 1년 동안 유효합니다."
+msgstr "토큰은 이 리더에만 저장되며 1년 동안 유효합니다."
 
 msgid "Account"
 msgstr "계정"
@@ -429,7 +429,7 @@ msgid "The client ID comes first"
 msgstr "클라이언트 ID가 먼저 필요합니다"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "로그인 주소에는 클라이언트 ID가 들어갑니다. AniList 개발자 페이지에서 클라이언트를 만든 다음 ID를 여기에 입력하세요."
+msgstr "로그인 주소에는 클라이언트 ID가 들어 있습니다. AniList 개발자 페이지에서 클라이언트를 만든 다음 그 ID를 여기에 입력하십시오."
 
 msgid "Cancel"
 msgstr "취소"
@@ -471,7 +471,7 @@ msgid "Sign out?"
 msgstr "로그아웃하셨나요?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "토큰과 리스트는 리더에서 지워지고 AniList가 모든 것을 보관한다."
+msgstr "토큰과 목록은 리더에서 삭제되며, AniList에는 모두 남습니다."
 
 msgid "As in my AniList settings"
 msgstr "내 AniList 설정과 같습니다"
@@ -577,7 +577,7 @@ msgid "This list is empty."
 msgstr "이 목록은 비어 있습니다."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "로그인하거나 사용자 이름의 공개 목록을 보기: 설정 > 계정. 계정 없이 작품을 발견하고 검색하세요."
+msgstr "로그인하거나 사용자 이름의 공개 목록을 표시합니다: 설정 > 계정. 둘러보기와 검색은 계정 없이도 작동합니다."
 
 msgid "Statistics"
 msgstr "통계"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "โดย %s แต้ม"
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "การให้คะแนนพื้นที่: หินที่มีชีวิตและที่อยู่รอบๆ มัน สีเขียวเล็กๆบนกระดานแสดงว่าใครจะได้รับอะไร หินที่มีสีเขียวของสีอื่นถูกถือว่าตาย"
+msgstr "การนับพื้นที่: หมากที่มีชีวิตและจุดที่ล้อมไว้ ช่องสี่เหลี่ยมเล็ก ๆ บนกระดานแสดงว่าใครได้อะไร หมากที่มีช่องสี่เหลี่ยมของอีกสีจะถูกเก็บออกเป็นหมากตาย"
 
 msgid "The computer passes"
 msgstr "คอมพิวเตอร์ขอผ่าน"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "ผ่านตานี้หรือไม่"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "เมื่อทั้งคู่ผ่านไปตามลำดับกัน เกมจบลงและนับคะแนน"
+msgstr "เมื่อผู้เล่นทั้งสองข้ามตาติดกัน เกมจะจบและนับคะแนน"
 
 msgid "Undo"
 msgstr "เลิกทำ"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "กติกา"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "ผู้เล่นจะต้องแยกกันวางหินลงบนจุดหนึ่ง หลังจากนั้นผู้เล่นก็จะต้องแยกกันวางหินลงบนจุดอื่น หินที่เชื่อมต่อกันโดยไม่มีจุดว่างอยู่ข้างๆ จะถูกเอาออกไป หากมีจุดว่างอยู่ข้างๆ ก็จะถูกนำออกไป ตำแหน่งหนึ่งไม่สามารถซ้ำได้ในเวลาเดียวกัน (ko) แพ้เมื่อไม่มีอะไรเหลือให้ได้ หลังจากสองครั้งที่แพ้ ใครก็ตามที่มีส่วนของกระดานมากกว่าจะชนะ ขาวจะเอาคอมิขึ้นไปอยู่บนสุด"
+msgstr "ผู้เล่นผลัดกันวางหมากบนจุดตัด หมากที่เชื่อมต่อกันโดยไม่มีจุดว่างข้าง ๆ จะถูกเก็บออก ห้ามวนกลับมาที่ตำแหน่งเดิมทันที (โค) ข้ามตาเมื่อไม่มีอะไรจะได้เพิ่ม หลังข้ามสองครั้ง ผู้ที่ครองกระดานมากกว่าชนะ โดยขาวได้โคมิเพิ่ม"
 
 msgid "OK"
 msgstr "โอเค เอาล่ะ"

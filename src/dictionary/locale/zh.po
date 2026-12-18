@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "您查找的单词会出现在这里。"
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "点击定义上的星号,保留该词。 收藏夹也是你的卡片。"
+msgstr "点按释义旁的星标，就能把这个词保留在这里。收藏也是你的单词卡。"
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "在Lectern中阅读时查找的单词会在这里显示，并附有它们来自的书籍。"
+msgstr "你在 Lectern 中阅读时查过的词，会连同来源书籍显示在这里。"
 
 msgid "Clear"
 msgstr "清除"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "卡片"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "你的单词卡由收藏的单词和阅读时查过的单词组成。在单词释义页加星即可添加。"
+msgstr "你的单词卡是收藏的词和阅读时查过的词。在释义页给某个词加星标即可添加。"
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "你的单词卡由收藏的单词组成。在单词释义页加星即可添加。"
+msgstr "你的单词卡是收藏的词。在释义页给某个词加星标即可添加。"
 
 msgid "OK"
 msgstr "好了"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "字典"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "没有安装字典。 通过USB或FTP将StarDict字典(.ifo、.idx和.dict或.dict.dz文件)复制到Dictionary文件夹(/home/reader/Dictionaries ) 。"
+msgstr "未安装词典。请通过 USB 或 FTP 把 StarDict 词典（.ifo、.idx 以及 .dict 或 .dict.dz 文件）复制到 Dictionaries 文件夹（/home/reader/Dictionaries）。"
 
 msgid "Help"
 msgstr "救命啊"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS 读取 StarDict 字典:通过 USB 或 FTP 将文件夹中或散列的 .ifo、.idx 和 .dict (或 .dict.dz) 文件复制到卡上的 Dictionarys ( / home/reader/Dictionary ) , 然后点击 Rescan。\n"
+"GlyphexOS 可读取 StarDict 词典：把 .ifo、.idx 和 .dict（或 .dict.dz）文件，放在文件夹里或直接散放，通过 USB 或 FTP 复制到存储卡的 Dictionaries（/home/reader/Dictionaries）中，然后点按“重新扫描”。\n"
 "\n"
-"点击字典可将其打开或关闭;按住可将其向上移动(结果按此顺序显示 )。 Lectern使用相同的字典。"
+"点按词典可开关；长按可上移（结果按这个顺序显示）。Lectern 使用相同的词典。"
 
 msgid "Rescan"
 msgstr "重新扫描"

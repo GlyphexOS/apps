@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "इसे धूसर बना रहा है"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "एक लंबी कॉमिक में कुछ मिनट लगते हैं। आप किसी भी समय रोक सकते हैं: जो काम पूरा हो गया है वह रहता है और जिस फ़ाइल पर काम किया जा रहा है उसका रंग बना रहता है।"
+msgstr "लंबी कॉमिक में कुछ मिनट लगते हैं। आप कभी भी रुक सकते हैं: जो पूरा हो चुका वह रहता है, और जिस फ़ाइल पर काम चल रहा है वह अपने रंग बनाए रखती है।"
 
 msgid "Stop"
 msgstr "बंद करें"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "फ़ाइलें"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s को वैसा ही छोड़ दिया गया जैसा है (एक प्रारूप जो लिख नहीं सकता है या क्षतिग्रस्त है)।"
+msgstr "%s जैसे थे वैसे छोड़ दिए गए (ऐसा प्रारूप जो लिखा नहीं जा सकता, या क्षतिग्रस्त)।"
 
 msgid "picture was"
 msgstr "चित्र"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "मूल प्रतिस्थापन किया जाता है: रंग हमेशा के लिए चले गए हैं।"
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "ग्रे कॉपी Pictures/Greyscale में जाती हैं; मूल शेष रहते हैं।"
+msgstr "ग्रे प्रतियाँ Pictures/Greyscale में जाती हैं; मूल बने रहते हैं।"
 
 msgid "Convert"
 msgstr "बदलें"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "सभी"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "अभी तक कोई तस्वीर नहीं है। ब्राउज़र या डाउनलोड्स ऐप के साथ कुछ डाउनलोड करें, या उन्हें यूएसबी, एफटीपी या केडीई कनेक्ट पर कॉपी करें, फिर यहां वापस आएं।"
+msgstr "अभी कोई चित्र नहीं है। ब्राउज़र या डाउनलोड ऐप से कुछ डाउनलोड करें, या USB, FTP या KDE Connect से कॉपी करें, फिर यहाँ लौटें।"
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"सिर्फ तस्वीरें बदलती हैं; पाठ, नोट्स और किताब में आपका स्थान बना रहता है।\n"
+"केवल चित्र बदलते हैं; पाठ, नोट और किताब में आपकी जगह बनी रहती है।\n"
 "\n"
-"बदलना: ग्रे संस्करण पुस्तक की जगह लेता है। दोनों को रखें: यह इसके बगल में \"."
+"बदलें: ग्रे संस्करण किताब की जगह ले लेता है। दोनों रखें: वह उसके बगल में “… (grey)” के रूप में जुड़ जाता है।"
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "पुस्तकें और कॉमिक बुक"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "अभी तक लाइब्रेरी में कोई ईपीयूबी, सीबीजेड या सीबीआर फ़ाइलें नहीं हैं। (पीडीएफ और एमओबी किताबें बदली नहीं जा सकती हैं"
+msgstr "लाइब्रेरी में अभी कोई EPUB, CBZ या CBR फ़ाइल नहीं है। (PDF और MOBI किताबें बदली नहीं जा सकतीं।)"
 
 msgid "Nothing matches."
 msgstr "कुछ मेल नहीं खाता।"
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "स्क्रीन पर छोटा करें"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "%s × %s से बड़ा: सबसे तेज़ खुलता है, लेकिन ज़ूम करने के लिए कम विवरण"
+msgstr "%s × %s से बड़ा: सबसे तेज़ खुलता है, पर ज़ूम करने के लिए कम ब्योरा"
 
 msgid "Stronger contrast"
 msgstr "अधिक मजबूत अंतर"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "ग्रेस्केल"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "इस स्क्रीन पर ग्रे स्केल दिखाई दे रहे हैं। रंग के बिना, फ़ाइलें छोटी होती हैं और तेज़ी से खुलती हैं।"
+msgstr "यह स्क्रीन ग्रे दिखाती है। रंग के बिना फ़ाइलें छोटी होती हैं और तेज़ खुलती हैं।"

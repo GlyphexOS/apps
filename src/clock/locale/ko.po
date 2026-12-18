@@ -145,7 +145,7 @@ msgid "+ Add city"
 msgstr "+ 도시 추가"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "친구, 가족, 여행지 등 도시를 추가하여 그들의 시간을 보세요."
+msgstr "도시를 추가하면 내 시간 옆에 그 도시의 시간이 표시됩니다: 친구, 가족, 여행하는 곳."
 
 msgid "Tomorrow"
 msgstr "내일이야"
@@ -181,10 +181,10 @@ msgid "Next alarm in %s"
 msgstr "%s에서 다음 알람입니다"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "독자는 알람을 위해 잠에서도 일어난다. 전방 표시등이 깜박입니다."
+msgstr "리더는 알람을 위해 절전 중에도 깨어납니다. 프런트 라이트가 깜박입니다."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "아직 알람이 없습니다. \"새 알람\"을 눌러 코보로 깨우면 알람이 켜지고 해제하거나 일시 중지할 때까지 알람이 표시됩니다."
+msgstr "아직 알람이 없습니다. “새 알람”을 탭하면 Kobo로 일어날 수 있습니다. 화면이 켜지고 끄거나 다시 알림을 설정할 때까지 알람이 표시됩니다."
 
 msgid "+ New alarm"
 msgstr "+ 새 알람"
@@ -202,7 +202,7 @@ msgid "Edit alarm"
 msgstr "알람 편집"
 
 msgid "New alarm"
-msgstr "새 알람이야"
+msgstr "새 알람"
 
 msgid "Save"
 msgstr "저장"
@@ -247,7 +247,7 @@ msgid "Paused"
 msgstr "일시 정지됨"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "%s에 울립니다 · 앱을 닫거나 리더가 자고 있어도"
+msgstr "%s에 울립니다 · 앱을 닫거나 리더가 절전 중이어도 울립니다"
 
 msgid "Resume"
 msgstr "계속"
@@ -298,7 +298,7 @@ msgid "Reset"
 msgstr "초기화"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "여기에 라운드가 나타납니다. 스톱워치는 앱을 닫거나 리더가 잠자기 상태에 있을 때도 계속 작동합니다."
+msgstr "랩이 여기에 나타납니다. 앱을 닫거나 리더가 절전해도 스톱워치는 계속 작동합니다."
 
 msgid "LAP"
 msgstr "랩"
@@ -400,7 +400,7 @@ msgid "Clear"
 msgstr "지우기"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "레크터에서 타이머를 사용할 때(읽기 메뉴 하단의 타이머), 모든 좌석이 여기에 나열됩니다."
+msgstr "Lectern의 타이머(독서 메뉴 아래쪽의 타이머)를 사용하면 모든 독서 시간이 여기에 나열됩니다."
 
 msgid "A book"
 msgstr "책이요"

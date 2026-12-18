@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "Φόρτωση…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "Ορίστε το όνομα χρήστη και τον κωδικό πρόσβασης: κρατήστε πατημένο το κουμπί του διακομιστή στην πρώτη οθόνη."
+msgstr "Ορίστε το όνομα χρήστη και τον κωδικό: πατήστε παρατεταμένα τον διακομιστή στην πρώτη οθόνη."
 
 msgid "Nothing here"
 msgstr "Δεν υπάρχει τίποτα εδώ"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Η συσκευή και ο υπολογιστής πρέπει να είναι στο ίδιο Wi-Fi. Ανοίγει η διεύθυνση σε περιηγητή;"
+"Η συσκευή και ο υπολογιστής πρέπει να είναι στο ίδιο Wi-Fi. Ανοίγει η διεύθυνση σε πρόγραμμα περιήγησης;"
 
 msgid "Remove this server"
 msgstr "Αφαιρέστε αυτόν το διακομιστή"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "Ελεύθερες βιβλιοθήκες"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "ο διακομιστής ζητά όνομα χρήστη και κωδικό πρόσβασης (ή τα αρνείται)"
+msgstr "ο διακομιστής ζητά όνομα χρήστη και κωδικό (ή απορρίπτει αυτά)"
 
 msgid "the server answered %d"
 msgstr "ο διακομιστής απάντησε %d"

@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "لمس للتذكير"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "ويرنين في ذلك الوقت، وكذلك عندما يكون القارئ نائما. افتح التطبيق كل بضعة أيام: تتحرك الأوقات مع الموسم."
+msgstr "يرنّ في ذلك الوقت، وحتى عندما يكون القارئ في السكون. افتح التطبيق كل بضعة أيام: تتغير الأوقات مع الفصول."
 
 msgid "Place"
 msgstr "المكان"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "اتجه نحو الشمس، ثم استدر %d° إلى اليسار."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "الشمس غابت: استخدم بوصلة واتجه من الشمال إلى السهم."
+msgstr "غابت الشمس: استخدم بوصلة وأدر وجهك من الشمال نحو السهم."
 
 msgid "Adjust"
 msgstr "التعديل"
@@ -225,7 +225,7 @@ msgid "Searching…"
 msgstr "جارٍ البحث…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "لم يوجد شيء. تحميل ترجمة للبحث في لغتك."
+msgstr "لم يُعثر على شيء. حمّل ترجمة للبحث بلغتك."
 
 msgid "Nothing found."
 msgstr "لم يوجد شيء."
@@ -331,9 +331,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"النص العربي: مشروع تنزيل (tanzil.net)، عثماني، بدون تغيير. الترجمات والتفسيرات والحديث: المجموعتان المفتوحتان quran-api و hadith-api من فواز أحمد0 و tafsir_api من spa5k. أذكار: لغة عربية مرئية (معهد ماساتشوستس للتكنولوجيا). المدن: الأسماء الجغرافية (CC BY). الخط: أميري القرآن (رخصة خط مفتوح SIL).\n"
+"النص العربي: Tanzil Project (tanzil.net)، بالرسم العثماني، دون تغيير. الترجمات والتفاسير والأحاديث: المجموعات المفتوحة quran-api وhadith-api من fawazahmed0 وtafsir_api من spa5k. الأذكار: Seen-Arabic (MIT). المدن: GeoNames (CC BY). الخط: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"وتحسب أوقات الصلاة والتقويم الهجري؛ فاتبع مسجدك حيثما يختلفان."
+"أوقات الصلاة والتقويم الهجري محسوبة؛ فاتبع مسجدك حيث تختلف."
 
 msgid "CONTINUE READING"
 msgstr "متابعة القراءة"

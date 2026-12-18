@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "याद दिलाने के लिए टैप करें"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "यह उस समय भी बजता है, जब पाठक सो रहा होता है। हर कुछ दिनों में ऐप खोलें: समय मौसम के साथ बदलता है।"
+msgstr "उस समय बजता है, रीडर के सोते समय भी। हर कुछ दिन में ऐप खोलें: समय मौसम के साथ खिसकते हैं।"
 
 msgid "Place"
 msgstr "जगह"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "सूर्य का मुख करें, फिर %d° बाएं को मोड़ें।"
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "सूर्य अस्त हो गया है: एक कम्पास का उपयोग करें और उत्तर से तीर की ओर मुड़ें।"
+msgstr "सूरज डूब चुका है: कंपास इस्तेमाल करें और उत्तर से तीर की ओर घूमें।"
 
 msgid "Adjust"
 msgstr "समायोजित करें"
@@ -221,7 +221,7 @@ msgid "Searching…"
 msgstr "खोज जारी है…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "कुछ नहीं मिला। अपनी भाषा में खोजने के लिए एक अनुवाद लोड करें।"
+msgstr "कुछ नहीं मिला। अपनी भाषा में खोजने के लिए कोई अनुवाद लोड करें।"
 
 msgid "Nothing found."
 msgstr "कुछ नहीं मिला।"
@@ -327,9 +327,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"अरबी पाठ: तानज़िल परियोजना (tanzil.net), उथमानी, अपरिवर्तित। अनुवाद, तफसीर और हदीस: ओपन संग्रह कुरआन-एपी और हदीस-एपी फवाजा अहमद0 द्वारा और तफसीर_एपी spa5k। अद्कर: सीन-अरबी (एमआईटी)। शहर: जिओनेम्स (सीसी बाय)। फ़ॉन्ट: अमीरी कुरान (एसआईएल ओपन फ़ॉन्ट लाइसेंस)।\n"
+"अरबी पाठ: Tanzil Project (tanzil.net), उस्मानी, अपरिवर्तित। अनुवाद, तफ़सीर और हदीस: fawazahmed0 के खुले संग्रह quran-api और hadith-api तथा spa5k का tafsir_api। अज़कार: Seen-Arabic (MIT)। शहर: GeoNames (CC BY)। फ़ॉन्ट: Amiri Quran (SIL Open Font License)।\n"
 "\n"
-"नमाज़ के समय और हिजरी कैलेंडर की गणना की जाती है; जहाँ भी वे भिन्न हों, वहाँ अपनी मस्जिद का पालन करें।"
+"नमाज़ के समय और हिजरी कैलेंडर की गणना की जाती है; जहाँ अंतर हो वहाँ अपनी मस्जिद का अनुसरण करें।"
 
 msgid "CONTINUE READING"
 msgstr "पढ़ना जारी रखें"

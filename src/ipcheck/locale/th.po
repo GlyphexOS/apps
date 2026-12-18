@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "ยังไม่ได้ติดตั้ง Downloads"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "การทดสอบจริงใช้แอป Downloads (จาก App Store) การทดสอบแบบเร็วไม่ต้องใช้"
+msgstr "การทดสอบจริงใช้แอปดาวน์โหลด (จาก App Store) การทดสอบด่วนใช้ได้โดยไม่ต้องมี"
 
 msgid "OK"
 msgstr "โอเค เอาล่ะ"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "ทดสอบด้วย Downloads ไหม"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads จะได้รับลิงก์แม่เหล็กจาก ipleak.net ที่ไม่ดาวน์โหลดอะไรเลย แทร็กเกอร์ของมันจดเพียงที่อยู่ที่ทอร์เรนต์ของคุณแสดงให้ผู้อื่นเห็น กลับมาที่นี่หลังหนึ่งนาที ผลลัพธ์จะปรากฏด้านล่าง จากนั้นให้ลบรายการ “ipleak.net torrent detection” ใน Downloads"
+msgstr "แอปดาวน์โหลดรับลิงก์ magnet จาก ipleak.net ที่ไม่ได้ดาวน์โหลดอะไร: tracker ของมันเพียงจดที่อยู่ที่ทอร์เรนต์ของคุณแสดงให้คนอื่นเห็น กลับมาที่นี่หลังจากหนึ่งนาที ผลลัพธ์จะปรากฏด้านล่าง จากนั้นลบรายการ “ipleak.net torrent detection” ในแอปดาวน์โหลด"
 
 msgid "Cancel"
 msgstr "ยกเลิก"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "ปิด"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "แสดงว่าเครื่องอ่านมีที่อยู่ใดบ้าง และอินเทอร์เน็ตเห็นที่อยู่ใด ถาม ipinfo.io (หรือ ifconfig.co) เรื่องที่อยู่สาธารณะของคุณ และถาม ipleak.net สำหรับการทดสอบทอร์เรนต์ เฉพาะเมื่อคุณเปิดแอปหรือแตะปุ่ม ไม่ได้เกี่ยวข้องกับบริการเหล่านี้"
+msgstr "แสดงที่อยู่ที่เครื่องอ่านมี และที่อยู่ที่อินเทอร์เน็ตมองเห็น สอบถาม ipinfo.io (หรือ ifconfig.co) เกี่ยวกับที่อยู่สาธารณะของคุณ และ ipleak.net สำหรับการทดสอบทอร์เรนต์ เฉพาะเมื่อคุณเปิดแอปหรือแตะปุ่ม ไม่เกี่ยวข้องกับบริการเหล่านี้"
 
 msgid "Copied: %s"
 msgstr "คัดลอกแล้ว: %s"

@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "正在加载…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "设置用户名和密码:在第一个屏幕上按住服务器。"
+msgstr "设置用户名和密码：在第一个界面长按服务器。"
 
 msgid "Nothing here"
 msgstr "这里什么都没有"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"读卡器和电脑必须处于同一Wi-Fi网络上,并且两者都需要连接到同一个Wi-Fi网络。 地址是否在浏览器中打开？"
+"阅读器和电脑必须连接同一个 Wi-Fi。这个地址能在浏览器中打开吗？"
 
 msgid "Remove this server"
 msgstr "删除此服务器"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "免费图书馆"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "服务器要求用户名和密码(或拒绝这些 )"
+msgstr "服务器需要用户名和密码（或者拒绝了这些）"
 
 msgid "the server answered %d"
 msgstr "服务器回复了 %d"

@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Masukkan ID Klien dari aplikasi Hardcover Anda."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Itu tidak terlihat seperti ID Klien: salin yang ditampilkan di bawah aplikasi Anda di hardcover.app/account/developer-apps."
+msgstr "Itu tidak tampak seperti Client ID: salin yang ditampilkan di bawah aplikasi Anda di hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "tidak ada sambungan"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover tidak tahu ID Klien ini. Periksa di bawah aplikasi Anda di hardcover.app/account/developer-apps, lalu tekan “Change” untuk mengetiknya lagi."
+msgstr "Hardcover tidak mengenal Client ID ini. Periksa di bawah aplikasi Anda di hardcover.app/account/developer-apps, lalu ketuk “Ubah” untuk mengetiknya lagi."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Aplikasi Hardcover Anda tidak mengizinkan log in dengan kode. Sunting di hardcover.app/account/developer-apps dan aktifkan “Device Authorization Grant”."
+msgstr "Aplikasi Hardcover Anda tidak mengizinkan masuk dengan kode. Edit di hardcover.app/account/developer-apps dan nyalakan “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Aplikasi Hardcover Anda kekurangan izin. Ubah di hardcover.app/account/developer-apps dan centang: %s."
+msgstr "Aplikasi Hardcover Anda kekurangan izin. Edit di hardcover.app/account/developer-apps dan centang: %s."
 
 msgid "no answer"
 msgstr "tidak ada jawaban"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Token pribadi"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Di ponsel atau komputer, log in ke Hardcover dan buka %s untuk membuat token. Berikan izin-izin berikut: %s."
+msgstr "Di ponsel atau komputer, masuk ke Hardcover dan buka %s untuk membuat token. Beri izin berikut: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Ketik token di sini, atau simpan sebagai “Hardcover token.txt” di folder utama pembaca ini (melalui USB atau FTP) dan baca dari file. Berkas tersebut dihapus setelah token bekerja."
+msgstr "Ketik token di sini, atau simpan sebagai “Hardcover token.txt” di folder rumah pembaca ini (lewat USB atau FTP) dan baca dari file. File dihapus begitu token berfungsi."
 
 msgid "Type the token"
 msgstr "Ketik token"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Perhatikan apa yang Anda baca, beri rating dan tinjauan buku-buku, tetapkan tujuan membaca. Ketika Anda membaca di Kobo ini, kemajuan Anda akan masuk ke Hardcover sendiri."
+msgstr "Catat apa yang Anda baca, beri nilai dan ulasan buku, simpan target membaca. Saat Anda membaca di Kobo ini, kemajuan Anda dikirim ke Hardcover dengan sendirinya."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Sambungkan aplikasi Hardcover Anda sendiri (sekali)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Di ponsel atau komputer, log in ke Hardcover dan buka %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Pilih “Mobile, desktop, or CLI”, nama apapun (misalnya, Mobile, Desktop, atau CLI). “My Kobo”), tetapkan “Device Authorization Grant” dan tandai: %s. Simpan."
+msgstr "Pilih “Mobile, desktop, or CLI”, nama apa saja (mis. “My Kobo”), biarkan “Device Authorization Grant” menyala dan centang: %s. Simpan."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Masukkan ID Klien aplikasi di sini. Itu hanya milikmu: apa yang kamu lakukan tetap berada dalam batas-batas Hardcover sendiri."
+msgstr "Ketik Client ID aplikasi di sini. Itu milik Anda sendiri: yang Anda lakukan tetap dalam batas Hardcover Anda sendiri."
 
 msgid "Type the Client ID"
 msgstr "Masukkan ID Klien"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Daftar masuk dengan kode"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Anda menyetujuinya di ponsel atau komputer Anda: tidak ada kata sandi yang ditekan di Kobo."
+msgstr "Anda menyetujui di ponsel atau komputer: tidak ada kata sandi yang diketik di Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Aplikasi Hardcover Anda: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Sambungkan ke Wi-Fi untuk melihat buku Anda."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Belum ada apa-apa di rak ini. Cari buku di Search, atau mulailah membaca satu di Kobo ini."
+msgstr "Belum ada apa pun di rak ini. Temukan buku di Cari, atau mulai membaca satu di Kobo ini."
 
 msgid "%s pages"
 msgstr "%s halaman"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Mencari di Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Cari buku manapun di Hardcover, kemudian atur statusnya, tingkatkan atau tambahkan ke daftar."
+msgstr "Temukan buku apa pun di Hardcover, lalu atur statusnya, beri nilai, atau tambahkan ke daftar."
 
 msgid "No books found."
 msgstr "Tidak ada buku yang ditemukan."
@@ -346,7 +346,7 @@ msgid "Remove from your shelves?"
 msgstr "- Singkirkan dari rak-rak Anda?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Penilaian, tinjauan dan bacaan Anda tentang buku ini di Hardcover dihapus."
+msgstr "Nilai, ulasan, dan riwayat baca Anda untuk buku ini di Hardcover dihapus."
 
 msgid "Page you are on"
 msgstr "Halaman yang Anda kunjungi"
@@ -454,7 +454,7 @@ msgid "READING GOALS"
 msgstr "MEMBACA GOL"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Belum ada target membaca. Tetapkan satu di hardcover.app (misalnya: 24 buku tahun ini) dan ikuti di sini."
+msgstr "Belum ada target membaca. Atur satu di hardcover.app (misalnya: 24 buku tahun ini) dan ikuti di sini."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d dari %d %s · %s sampai %s"

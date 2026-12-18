@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "زوج · متصل بـ"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "· لا يمكن الوصول إليها الآن (نفس شبكة الواي فاي؟ هل يعمل اتصال كدي؟)"
+msgstr "مقترن · يتعذّر الوصول إليه الآن (هل الشبكة واحدة؟ وهل KDE Connect يعمل؟)"
 
 msgid "Found in your network · not paired"
 msgstr "عُثر عليه في شبكتك · غير مزوّد"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "خطأ غير معروف"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "إذا كان الواي فاي مطفأ أو غير متصل: لا تستطيع الحواسيب العثور على القارئ إلا عبر الواي فاي."
+msgstr "واي فاي متوقف أو غير متصل: لا تستطيع الحواسيب العثور على القارئ إلا عبر واي فاي."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "مرئي بوصفه “%s” في اتصال كيدي"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"لم يُعثر على أي حاسوب بعد.\n"
+"لم يُعثر على حاسوب بعد.\n"
 "\n"
-"ضع برنامج KDE Connect على حاسوبك (لينكس: حزمة kdeconnect؛ ويندوز وماك أو إس: kdeconnect.kde.org؛ جنوم: امتداد GSConnect) واتركه في نفس الشبكة اللاسلكية التي يوجد بها قارئ البطاقة. ثم يظهر القارئ في قائمة الأجهزة بوصفه “%s”: قم بزوجه من هناك أو من هنا."
+"ثبّت KDE Connect على حاسوبك (لينكس: حزمة kdeconnect؛ ويندوز وmacOS: kdeconnect.kde.org؛ GNOME: إضافة GSConnect) وأبقِه على شبكة واي فاي نفسها مع القارئ. فيظهر القارئ حينئذٍ في قائمة أجهزته باسم «%s»: اقترن من هناك أو من هنا."
 
 msgid "Accept"
 msgstr "قبول"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "هل تريد التزاوج مع %s؟"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "ويمكن للحاسوب عندئذ أن يرسل الملفات وقسم التجميع الخاص به إلى هذا القارئ، ويحصل على ما تنسخه هنا. لا تقبلها إلا إذا طلبتها على ذلك الحاسوب."
+msgstr "عندئذٍ يستطيع الحاسوب إرسال الملفات والحافظة إلى هذا القارئ، ويستلم ما تنسخه هنا. اقبل فقط إن كنت قد طلبت ذلك على ذلك الحاسوب."
 
 msgid "Paired with %s"
 msgstr "زوج مع %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "قبل الطلب على الحاسوب"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "انتهى أجل طلب الاقتران: اقوم بالاقتران مرة أخرى من الحاسوب"
+msgstr "انتهت صلاحية طلب الاقتران: اقترن من جديد من الحاسوب"
 
 msgid "Sending…"
 msgstr "إرسال…"

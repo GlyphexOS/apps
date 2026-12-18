@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "미리 알림을 받으려면 을 살짝 누르십시오"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "독자가 자는 동안에도 그 시간에 울린다. 몇 일마다 앱을 열어보세요."
+msgstr "그 시각에 울리며, 리더가 절전 중일 때도 울립니다. 며칠에 한 번은 앱을 여십시오. 시간은 계절에 따라 바뀝니다."
 
 msgid "Place"
 msgstr "위치"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "태양을 바라보고, %d° 좌회전."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "태양이 지고 있습니다."
+msgstr "해가 졌습니다. 나침반을 사용해 북쪽에서 화살표 방향으로 돌아서십시오."
 
 msgid "Adjust"
 msgstr "조정"
@@ -220,7 +220,7 @@ msgid "Searching…"
 msgstr "검색 중…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "아무것도 찾을 수 없습니다. 번역을 로드하여 원하는 언어로 검색하십시오."
+msgstr "찾은 것이 없습니다. 내 언어로 검색하려면 번역을 불러오십시오."
 
 msgid "Nothing found."
 msgstr "아무것도 찾을 수 없습니다."
@@ -326,9 +326,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"아랍어 본문: Tanzil Project (tanzil.net), Uthmani, 변경되지 않음. 번역, tafsirs 및 하디스: fawazahmed0 의 quran-api 및 hadith-api 및 spa5k. Adhkar: Seen-Arabic (MIT). 도시: 지리명 (CC BY). 글꼴: Amiri Quran (SIL 오픈 글꼴 라이센스).\n"
+"아랍어 본문: Tanzil Project(tanzil.net), 우스만 서체, 변경 없음. 번역, 타프시르, 하디스: fawazahmed0의 공개 컬렉션 quran-api와 hadith-api, spa5k의 tafsir_api. 아드카르: Seen-Arabic(MIT). 도시: GeoNames(CC BY). 글꼴: Amiri Quran(SIL Open Font License).\n"
 "\n"
-"기도 시간과 히즈라 달력은 계산되므로, 그것들이 다를 때는 당신의 사원을 따르십시오."
+"기도 시간과 이슬람력은 계산한 값입니다. 다를 경우 가까운 모스크를 따르십시오."
 
 msgid "CONTINUE READING"
 msgstr "이어서 읽기"

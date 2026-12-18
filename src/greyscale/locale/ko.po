@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "회색으로 만들어 버렸어요"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "긴 만화는 몇 분이면 끝난다. 언제든지 중단할 수 있습니다."
+msgstr "긴 만화는 몇 분 걸립니다. 언제든 중단할 수 있습니다. 끝난 것은 남고, 작업 중인 파일은 색을 유지합니다."
 
 msgid "Stop"
 msgstr "중지"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "개 파일"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s는 그대로 남겨졌습니다(이 형식은 쓰거나 손상될 수 없습니다)."
+msgstr "%s은(는) 그대로 두었습니다(쓸 수 없는 형식이거나 손상됨)."
 
 msgid "picture was"
 msgstr "장의 사진"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "원본은 교체되고 색상은 영원히 사라진다."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "회색 복사본은 Pictures/Greyscale로 이동되고 원본은 남아 있습니다."
+msgstr "회색 사본은 Pictures/Greyscale에 저장되며, 원본은 그대로 남습니다."
 
 msgid "Convert"
 msgstr "변환"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "모두"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "사진이 아직 없습니다. 브라우저나 다운로드 앱으로 일부를 다운로드하거나 USB, FTP 또는 KDE Connect를 통해 복사한 후 여기로 돌아와 보세요."
+msgstr "아직 그림이 없습니다. 브라우저나 다운로드 앱으로 받거나 USB, FTP, KDE Connect로 복사한 다음 여기로 돌아오십시오."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"텍스트, 노트와 책에 있는 당신의 위치는 그대로 남아 있습니다.\n"
+"그림만 바뀝니다. 텍스트, 메모, 책에서의 위치는 그대로입니다.\n"
 "\n"
-"교체: 회색 버전이 책의 자리를 차지합니다. 둘 다 유지하십시오 : 그것은 그 옆에 “… (회색)”로 추가됩니다."
+"바꾸기: 회색 버전이 책을 대신합니다. 둘 다 보관: “… (grey)”로 옆에 추가됩니다."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "책과 만화"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "라이브러리에 아직 EPUB, CBZ 또는 CBR 파일이 없습니다. (PDF와 MOBI 도서는 변경할 수 없습니다"
+msgstr "서재에 EPUB, CBZ, CBR 파일이 아직 없습니다. (PDF와 MOBI 책은 변환할 수 없습니다.)"
 
 msgid "Nothing matches."
 msgstr "일치하는 항목이 없습니다."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "화면으로 축소해"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "%s × %s보다 크다: 가장 빠르게 열지만 확대할 수 있는 세부 사항이 적습니다"
+msgstr "%s × %s보다 큼: 가장 빨리 열리지만 확대해서 볼 세부 내용은 줄어듭니다"
 
 msgid "Stronger contrast"
 msgstr "보다 강력한 대비"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "그레이스케일"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "이 화면은 회색을 보여줍니다. 색상이 없으면 파일은 더 작아지고 빠르게 열립니다."
+msgstr "이 화면은 회색 음영으로 표시됩니다. 색이 없으면 파일이 작아지고 더 빨리 열립니다."

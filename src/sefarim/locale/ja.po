@@ -91,7 +91,7 @@ msgid "Bookmarks and notes"
 msgstr "ブックマークやメモ"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "読んでいる間に、ブックマークやメモを書くためにパスワードを押しておく。"
+msgstr "読書中に一節を長押しすると、しおりを付けたりメモを書いたりできます。"
 
 msgid "History"
 msgstr "履歴"
@@ -141,9 +141,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"テキスト、翻訳、リンクはユダヤ教の文書を収集する非営利図書館Sefaria.orgから取られている。 各テキストにはそれぞれのライセンスが付属しており、最後に表示されている。\n"
+"テキスト、翻訳、関連づけは、ユダヤ教文献の非営利ライブラリであるSefaria.orgによるものです。各テキストには独自のライセンスがあり、末尾に表示されます。\n"
 "\n"
-"ヘブライ文字: Noto Serif Hebrew (SIL Open Font License)。"
+"ヘブライ語フォント：Noto Serif Hebrew（SIL Open Font License）。"
 
 msgid "OK"
 msgstr "わかった"
@@ -158,7 +158,7 @@ msgid "TODAY'S LEARNING"
 msgstr "今日の学習"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "週間番組やダフヨミなどを見るにはWi-Fiをオンにしてください。"
+msgstr "週ごとの聖書箇所、ダフ・ヨミなどを表示するには、Wi-Fiをオンにしてください。"
 
 msgid "Loading…"
 msgstr "読み込み中…"
@@ -260,7 +260,7 @@ msgid "This text could not be loaded: %s"
 msgstr "テキストを読み込めませんでした: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fiはオフです。 これまでに読んだテキストや保存したテキストは、このオプションなしで開くことができます。"
+msgstr "Wi-Fiがオフです。以前に読んだ、または保存したテキストは、Wi-Fiなしで開けます。"
 
 msgid "This is the beginning"
 msgstr "これが始まりだ"
@@ -287,7 +287,7 @@ msgid "Connections"
 msgstr "つながり"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "注釈、辞書、ノートのために一節を保持しておく。 メニューを表示するには、中央をタップしてください。"
+msgstr "一節を長押しすると、注解、辞書、メモが表示されます。中央をタップするとメニューが開きます。"
 
 msgid "The contents could not be loaded: %s"
 msgstr "内容を読み込めませんでした: %s"
@@ -296,7 +296,7 @@ msgid "Save %s on the reader?"
 msgstr "リーダに %sを保存しますか？"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "各部分は一度にロードされるので、Wi-Fiなしでも本全体を読むことができる。"
+msgstr "各部分は一度だけ読み込まれるので、本全体をWi-Fiなしで読めます。"
 
 msgid "It is already saved; this loads what is missing."
 msgstr "すでに保存済みです。足りない分だけ読み込みます。"

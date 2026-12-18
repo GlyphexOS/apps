@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "得分为 %s 分。"
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "区域评分:活石及其周围的位置。 棋盘上的小方格显示谁得到什么;有不同颜色的方格的石头被视为死了。"
+msgstr "数目法：活子和它们围住的点。棋盘上的小方块显示谁得到什么；带有对方颜色方块的棋子会被当作死子提走。"
 
 msgid "The computer passes"
 msgstr "电脑停一手"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "停一手？"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "当两个球连续通过时，游戏结束并计数。"
+msgstr "双方连续停一手后，对局结束并计数。"
 
 msgid "Undo"
 msgstr "撤销"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "规则"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "玩家轮流在一个点上放置一块石头。 连接的石头如果旁边没有空点就会被移走。 一个位置不能一次重复(ko)。 当没有什么可以获得时,传递;两次传递后,谁拥有更多的棋盘赢了,白方得到komi在顶部。"
+msgstr "双方轮流在交叉点上落子。没有相邻空点的相连棋子会被提走。局面不能立即重复（打劫）。没有什么可争时就停一手；双方各停一手后，占棋盘更多的一方获胜，白方另加贴目。"
 
 msgid "OK"
 msgstr "好了"

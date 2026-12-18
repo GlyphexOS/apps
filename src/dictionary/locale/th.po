@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "คำที่คุณค้นหาจะปรากฏที่นี่."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "คลิกดาวบนคำนิยามเพื่อเก็บคำไว้ที่นี่ ขอบคุณมากครับ โปรดก็คือฟล๊อกการ์ดของคุณด้วย โปรดเป็นแค่ไอเดีย"
+msgstr "แตะดาวที่คำจำกัดความเพื่อเก็บคำนั้นไว้ที่นี่ รายการโปรดยังเป็นแฟลชการ์ดของคุณด้วย"
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "คำที่คุณค้นหาในขณะอ่านหนังสือในเลกเทอร์นจะปรากฏขึ้นที่นี่ พร้อมกับหนังสือที่มันมาจาก"
+msgstr "คำที่คุณค้นหาขณะอ่านใน Lectern จะปรากฏที่นี่ พร้อมหนังสือที่คำนั้นมา"
 
 msgid "Clear"
 msgstr "ล้าง"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "บัตรคำ"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "บัตรคำของคุณคือคำโปรดและคำที่ค้นระหว่างอ่าน ติดดาวที่คำในหน้าความหมายเพื่อเพิ่ม"
+msgstr "แฟลชการ์ดของคุณคือคำโปรดและคำที่คุณค้นหาขณะอ่าน ใส่ดาวให้คำที่คำจำกัดความเพื่อเพิ่มเข้ามา"
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "บัตรคำของคุณคือคำโปรด ติดดาวที่คำในหน้าความหมายเพื่อเพิ่ม"
+msgstr "แฟลชการ์ดของคุณคือคำโปรด ใส่ดาวให้คำที่คำจำกัดความเพื่อเพิ่มเข้ามา"
 
 msgid "OK"
 msgstr "โอเค เอาล่ะ"
@@ -204,7 +204,7 @@ msgid "Dictionaries"
 msgstr "พจนานุกรม หนังสือภาษาต่างประเทศ"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "ไม่มีพจนานุกรมถูกติดตั้ง. คัดลอกพจนานุกรม StarDict (แฟ้ม .ifo, .idx และ .dict หรือ .dict.dz) ไปยังโฟลเดอร์ Dictionaryaries (/home/reader/Dictionaries) ผ่าน USB หรือ FTP."
+msgstr "ยังไม่ได้ติดตั้งพจนานุกรม คัดลอกพจนานุกรม StarDict (ไฟล์ .ifo, .idx และ .dict หรือ .dict.dz) ไปไว้ที่โฟลเดอร์ Dictionaries (/home/reader/Dictionaries) ทาง USB หรือ FTP"
 
 msgid "Help"
 msgstr "ช่วยด้วย"
@@ -217,9 +217,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS อ่านพจนานุกรม StarDict: คัดลอกแฟ้ม .ifo, .idx และ .dict (หรือ .dict.dz) ในโฟลเดอร์ หรือไม่ติดตั้งลงไปในพจนานุกรมบนบัตร (/home/reader/Dictionary) ผ่าน USB หรือ FTP จากนั้นกด Resecan.\n"
+"GlyphexOS อ่านพจนานุกรม StarDict: คัดลอกไฟล์ .ifo, .idx และ .dict (หรือ .dict.dz) ในโฟลเดอร์หรือแยกไฟล์ ไปไว้ที่ Dictionaries บนการ์ด (/home/reader/Dictionaries) ทาง USB หรือ FTP แล้วแตะ สแกนใหม่\n"
 "\n"
-"คลิกพจนานุกรมเพื่อเปิดหรือปิดมัน; กดปุ่มไว้เพื่อย้ายมันขึ้น (ผลลัพธ์จะแสดงในลำดับนี้) คลิกพจนานุกรมเพื่อเปิดหรือปิดมัน; กดปุ่มไว้เพื่อย้ายมันลง (ผลลัพธ์จะแสดงในลำดับนี้) เลคเตอร์น์ใช้พจนานุกรมเดียวกัน เช่นเดียวกับ Lectern"
+"แตะพจนานุกรมเพื่อเปิดหรือปิด กดค้างเพื่อเลื่อนขึ้น (ผลลัพธ์แสดงตามลำดับนี้) Lectern ใช้พจนานุกรมชุดเดียวกัน"
 
 msgid "Rescan"
 msgstr "สแกนใหม่"

@@ -81,7 +81,7 @@ msgid "Download %d chapters?"
 msgstr "%d章をダウンロードできますか？"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "カードの一部が消耗する。 バックグラウンドで起きていることです。"
+msgstr "時間がかかり、カードの容量も少し使います。バックグラウンドで続行されます。"
 
 msgid "From … to …"
 msgstr "から…まで…"
@@ -222,11 +222,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"このアプリにはソースが含まれていません。コミュニティが拡張リポジトリの一覧を公開しています:\n"
+"このアプリにはソースが付属していません。コミュニティが拡張機能リポジトリの一覧を次の場所で管理しています：\n"
 "\n"
 "%s\n"
 "\n"
-"そこでリポジトリのアドレスをコピーし、ここに追加してください。GlyphexOSはこれらのサイトとは無関係で、確認もしていません。"
+"そこでリポジトリのアドレスをコピーし、ここに追加してください。GlyphexOSはこれらのサイトとは無関係で、内容を確認していません。"
 
 msgid "Switch this source off"
 msgstr "この電源をオフにしてください"
@@ -254,7 +254,7 @@ msgid "How sources work"
 msgstr "情報源の仕組み"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>このアプリにはソースが含まれていません。サイトは<b>拡張リポジトリ</b>から追加します。Mihonやその派生アプリと同じアドレスです。ここに追加して、使いたいサイトをオンにしてください。</p><p>拡張機能そのものはAndroidのプログラムで、このリーダーでは動きません。ただし、その多くは同じ数種類の仕組みで作られた何百ものサイトに対応するもので、このアプリはその仕組みを理解します。動かないサイトもあります。完全なブラウザーしか受け付けないサイトや、わざとページを隠しているサイトです。</p><p>Luaで自分のソースを書き、<i>.local/share/org.glyphex.mangadl/sources</i>フォルダーに入れることもできます。</p><p>GlyphexOSはどのサイトやリポジトリとも関係がありません。許可されているものだけをダウンロードし、好きな作品は買って作者を応援してください。</p>"
+msgstr "<p>このアプリにはソースが付属していません。サイトは<b>拡張機能リポジトリ</b>から取得します。Mihonとそのフォークが使うのと同じアドレスです。ここに1つ追加して、使いたいサイトをオンにしてください。</p><p>拡張機能そのものはAndroidのプログラムで、この本体では動作しません。ただ、そのほとんどは同じ少数のシステムで作られた数百のサイトを対象にしており、このアプリはそれらに対応しています。動作しないサイトもあります。完全なブラウザしか受け付けないサイトや、ページを意図的に隠すサイトです。</p><p>Luaでソースを自分で書き、<i>.local/share/org.glyphex.mangadl/sources</i>フォルダに置くこともできます。</p><p>GlyphexOSは、どのサイトやリポジトリとも関係ありません。許可されているものだけを読み込み、作者を支援してください：好きな作品は購入しましょう。</p>"
 
 msgid "Hold one to switch it off"
 msgstr "長押しでオフにします"
@@ -571,13 +571,13 @@ msgid "Its source is switched off."
 msgstr "発生源は切断されており."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "このアプリにはソースが含まれていません。「見つける」からMihonで使うような拡張リポジトリを追加し、使いたいサイトを選んでください。"
+msgstr "このアプリにはソースが付属していません。「探す」をタップしてMihonが使う種類の拡張機能リポジトリを追加し、使いたいサイトを選んでください。"
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "ブラウズまたは検索でマンガを見つけ、その後チャプターをダウンロードしたりフォローしたりできます。 フォローしているシリーズが新しい章の数と共に表示されます。"
+msgstr "「探す」または検索でマンガを見つけ、章をダウンロードするかフォローします。フォロー中のシリーズは、新しい章の数とともにここに表示されます。"
 
 msgid "Browse"
-msgstr "ブラウズしてください"
+msgstr "探す"
 
 msgid "Downloads (%d)"
 msgstr "ダウンロード数 (%d)"
@@ -586,7 +586,7 @@ msgid "Looked for new chapters %s"
 msgstr "新しい章 %s を検索しました"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "このサイトは本物のブラウザをチェックし、リーダーを入れない"
+msgstr "このサイトは本物のブラウザかどうかを確認し、本体を入れてくれません"
 
 msgid "the site answered %d"
 msgstr "サイトは %d 回答しました"
