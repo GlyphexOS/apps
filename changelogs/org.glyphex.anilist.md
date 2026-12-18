@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 (2026-12-18)
+
+- Covers are shown whole, never cut at the edges, and in the size of their box.
+- A manga's page shows its cover sharp, in AniList's largest picture.
+- A cover that fails to download is tried again.
+
 ## 1.2.0 (2026-12-17)
 
 - Account: a button and a tappable line copy the redirect address you need when you create
