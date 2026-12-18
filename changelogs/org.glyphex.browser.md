@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 (2026-12-17)
+
+- **Scrolling**: drag pages up and down instead of turning them, switched with the button in
+  the bar at the bottom, from the menu or in the settings.
+- SVG pictures are shown: logos, icons and buttons of today's sites, inline ones too.
+- Icons the pages draw with CSS (menus, search, share) are shown; WebP pictures in `<picture>`.
+- Buttons and text fields look like the page wants them (colours, borders, padding) and fit
+  their space; a button with no room for its words shows a magnifier or an arrow.
+- Transparent borders and hidden menu checkboxes no longer appear as gray boxes.
+- DuckDuckGo: when it asks for a robot check, its plain results are loaded instead.
+- Google needs its scripts for searches: "Google results" go through Startpage, and Google
+  search addresses open there.
+- Sites whose scripts crash here ("Application error") are shown as the server sent them.
+
 ## 1.1.1 (2026-12-17)
 
 - Translations: missing texts added and wrong words corrected in all languages.

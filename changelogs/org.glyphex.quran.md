@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-17)
+
+- A translation in the reader's language is loaded by itself the first time (Saheeh
+  International for English). If that is not possible, you are asked which one, until a
+  translation or "Arabic only" is chosen. Before, leaving that question once left the app
+  without any translation.
+
 ## 1.1.0 (2026-12-17)
 
 - Asks which translation you want when it is opened for the first time, beginning with the ones in

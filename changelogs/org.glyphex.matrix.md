@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 (2026-12-17)
+
+- Messages longer than a page are split over as many pages as they need; the rest of a long
+  message is no longer lost.
+- Your own picture is shown: at the top of the chat list (tap it for your account and the
+  settings), in the settings, and next to your own messages.
+- Pictures of people whose details were not loaded yet are fetched once and shown.
+
 ## 1.3.0 (2026-12-17)
 
 - A verified device says so everywhere, at once and after a restart.

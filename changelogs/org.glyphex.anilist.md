@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-17)
+
+- Account: a button and a tappable line copy the redirect address you need when you create
+  the client on AniList.
+
 ## 1.1.0 (2026-12-17)
 
 - Account: a button copies the sign-in address, ready for your phone or computer through KDE
