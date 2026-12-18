@@ -146,7 +146,7 @@ msgid "+ Add city"
 msgstr "+ Adicionar cidade"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "Adicione cidades para ver o tempo deles ao lado do seu: amigos, família, os lugares que você viaja."
+msgstr "Adicione cidades para ver a hora delas ao lado da sua: amigos, família, lugares aonde você viaja."
 
 msgid "Tomorrow"
 msgstr "Amanhã"
@@ -182,10 +182,10 @@ msgid "Next alarm in %s"
 msgstr "Próximo alarme em %s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "O leitor acorda para seus alarmes, mesmo do sono. A luz frontal pisca."
+msgstr "O leitor acorda para os alarmes, mesmo da suspensão. A luz frontal pisca."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "Ainda não há alarmes. Toque em “Novo alarme” para acordar com o seu Kobo: ele acende e mostra o alarme até que você o desative ou coloque em repouso."
+msgstr "Ainda não há alarmes. Toque em “Novo alarme” para acordar com o seu Kobo: ele acende e mostra o alarme até você dispensar ou adiar."
 
 msgid "+ New alarm"
 msgstr "+ Novo alarme"
@@ -248,7 +248,7 @@ msgid "Paused"
 msgstr "Em pausa"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "Toca às %s · mesmo se você fechar o app ou o leitor estiver dormindo"
+msgstr "Toca às %s · mesmo que você feche o aplicativo ou o leitor esteja em suspensão"
 
 msgid "Resume"
 msgstr "Retomar"
@@ -299,7 +299,7 @@ msgid "Reset"
 msgstr "Redefinir"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "As voltas aparecem aqui. O cronômetro continua funcionando quando você fecha o aplicativo ou o leitor fica em modo de espera."
+msgstr "As voltas aparecem aqui. O cronômetro continua rodando quando você fecha o aplicativo ou o leitor entra em suspensão."
 
 msgid "LAP"
 msgstr "VOLTA"
@@ -371,7 +371,7 @@ msgid "TIMER SETTINGS"
 msgstr "CONFIGURAÇÕES DO TEMPORIZADOR"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "As configurações do temporizador do Lectern aparecem aqui assim que o Lectern (GlyphexOS 0.9 ou posterior) estiver instalado."
+msgstr "As configurações do temporizador do Lectern aparecerão aqui quando o Lectern (GlyphexOS 0.9 ou mais recente) estiver instalado."
 
 msgid "Usual length"
 msgstr "Comprimento usual"
@@ -401,7 +401,7 @@ msgid "Clear"
 msgstr "Limpar"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "Quando você usa o cronômetro no Lecture Desk (Cronômetro na parte inferior do menu de leitura), todas as sessões são listadas aqui."
+msgstr "Quando você usa o temporizador no Lectern (Temporizador na parte de baixo do menu de leitura), cada sessão aparece listada aqui."
 
 msgid "A book"
 msgstr "Um livro"

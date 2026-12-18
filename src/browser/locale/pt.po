@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Pesquisar com %s ou escrever um endereço"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Navegação privada: nenhum histórico é mantido e os cookies são esquecidos quando você fecha o navegador."
+msgstr "Navegação privada: nenhum histórico é guardado e os cookies são esquecidos quando você fecha o navegador."
 
 msgid "Recently visited"
 msgstr "Visitado recentemente"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Sem conexão com a internet"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "O Wi-Fi é %s. Conecte-se a uma rede em Configurações > Wi-Fi e FTP, toque em Redefinir configuração de rede e tente novamente."
+msgstr "O Wi-Fi está %s. Conecte-se a uma rede em Configurações > Wi-Fi e FTP e toque em Tentar de novo."
 
 msgid "on but not connected"
 msgstr "ligado mas não conectado"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Alguém pode estar fingindo ser este site, ou alguém pode estar fingindo ser você. Se você confiar nele (por exemplo, um dispositivo em sua própria rede), você pode continuar de qualquer maneira."
+"Alguém pode estar se passando por este site. Se você confia nele (por exemplo, um dispositivo da sua própria rede), pode continuar mesmo assim."
 
 msgid "Site not found"
 msgstr "Site não encontrado"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "O site está verificando se você tem um navegador completo"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Este site verifica o navegador antes de abrir. A verificação é executada aqui e geralmente leva alguns segundos; se ela continuar voltando, o site não aceita esse navegador."
+msgstr "Este site verifica o navegador antes de abrir. A verificação roda aqui e costuma levar alguns segundos; se ela continuar voltando, o site não aceita este navegador."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Este site verifica o navegador com JavaScript, que está desativado nas configurações do navegador."
+msgstr "Este site verifica o navegador com JavaScript, que está desligado nas configurações do navegador."
 
 msgid "This page is still building itself"
 msgstr "Esta página ainda está em construção"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Esta página pode precisar do JavaScript para funcionar corretamente"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Seus scripts estão em execução. Se nada aparecer, tente o modo de exibição do leitor ou uma cópia arquivada."
+msgstr "Os scripts dele estão rodando. Se nada aparecer, tente a visualização de leitura ou uma cópia arquivada."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Pouco conteúdo chegou sem scripts. Ative o JavaScript nas configurações do navegador ou tente a visualização no modo leitor."
+msgstr "Chegou pouco conteúdo sem scripts. Ligue o JavaScript nas configurações do navegador ou tente a visualização de leitura."
 
 msgid "Archived copy"
 msgstr "Cópia arquivada"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“Downloads” o busca em segundo plano e pode retomá-lo (links que exigem que você esteja conectado só funcionam com Salvar)."
+"“Downloads” baixa em segundo plano e pode retomar (links que exigem login só funcionam com Salvar)."
 
 msgid "Cancel"
 msgstr "Cancelar"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Marcadores (segure para remover)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Ainda não há favoritos. Abra o menu em uma página e escolha “Marcar esta página como favorita”."
+msgstr "Ainda não há favoritos. Abra o menu em uma página e escolha “Adicione esta página aos favoritos”."
 
 msgid "Clear"
 msgstr "Limpar"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Necessário para permanecer logado"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Necessário por muitos sites e verificações do navegador; desligado: páginas mais rápidas e silenciosas"
+msgstr "Necessário para muitos sites e verificações do navegador; desligado: páginas mais rápidas e tranquilas"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Use conexões seguras primeiro (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"O próprio mecanismo web do GlyphexOS: HTML, CSS (incluindo flexbox, consultas de mídia e variáveis), imagens (JPEG, PNG, GIF), conexões seguras (TLS 1.2), cookies, formulários, bloqueio de anúncios e uma visualização de leitor.\n"
+"O mecanismo web próprio do GlyphexOS: HTML, CSS (incluindo flexbox, media queries e variáveis), imagens (JPEG, PNG, GIF), conexões seguras (TLS 1.2), cookies, formulários, bloqueio de anúncios e visualização de leitura.\n"
 "\n"
-"Ele executa JavaScript (QuickJS: JavaScript moderno, o DOM, fetch, WebSockets, canvas, armazenamento), então a maioria dos sites e verificações do navegador funcionam. Não há WebGL, vídeo ou áudio, e as páginas são redesenhadas no máximo duas vezes por segundo no E Ink. Desative o JavaScript nessas configurações para uma leitura mais rápida e silenciosa."
+"Ele executa JavaScript (QuickJS: JavaScript moderno, o DOM, fetch, WebSockets, canvas, armazenamento), então a maioria dos sites e verificações do navegador funciona. Não há WebGL, vídeo nem áudio, e em E Ink as páginas são redesenhadas no máximo duas vezes por segundo. Desligue o JavaScript nestas configurações para ler mais rápido e com mais calma."
 
 msgid "Browser settings"
 msgstr "Configurações do navegador"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Este link requer o JavaScript (desativado nas configurações do navegador)"
+msgstr "Este link precisa de JavaScript (desligado nas configurações do navegador)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Os links de e-mail e telefone não podem ser abertos aqui"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "O Google precisa dos seus scripts para buscar: os resultados vêm pelo Startpage"
+msgstr "O Google precisa dos próprios scripts para as buscas: mostrando os resultados dele pelo Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Instale o aplicativo Downloads para abrir links magnéticos"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Ir"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Digite palavras para pesquisar com %s, ou um endereço como gutenberg.org."
+msgstr "Digite palavras para buscar com %s ou um endereço como gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Pesquisar ou introduzir o endereço"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Este botão não faz nada aqui"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Este botão requer o JavaScript (desativado nas configurações do navegador) para funcionar corretamente"
+msgstr "Este botão precisa de JavaScript (desligado nas configurações do navegador)"
 
 msgid "Password"
 msgstr "Senha"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "O DuckDuckGo pediu uma verificação de robô: carregando os resultados simples"
+msgstr "O DuckDuckGo pediu uma verificação de robô: carregando os resultados simples dele no lugar"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Os scripts deste site falharam aqui: a página é mostrada sem eles"
+msgstr "Os scripts deste site falharam aqui: mostrando a página sem eles"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

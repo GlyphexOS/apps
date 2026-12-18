@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Impossible de joindre un serveur Matrix à « %s ». Vérifiez l'adresse et le Wi-Fi."
+msgstr "Impossible de joindre un serveur Matrix à « %s ». Vérifiez l’adresse et le Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Ce serveur n'autorise que l'authentification unique. Connectez-vous sur un autre appareil, créez un jeton de connexion là-bas (ou utilisez « Se connecter avec un jeton »), et entrez-le ici."
+msgstr "Ce serveur n’autorise que l’authentification unique. Connectez-vous sur un autre appareil, créez-y un jeton de connexion (ou utilisez « Se connecter avec un jeton ») et saisissez-le ici."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS sur Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s a modifié l'image du salon"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Envoyé avant que cet appareil n’ait reçu la clé: demander à vos autres appareils et à la sauvegarde de la clé…"
+msgstr "Envoyé avant que cet appareil n’ait la clé : demande à vos autres appareils et à la sauvegarde des clés…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Impossible de déchiffrer (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Connectez-vous avec un jeton (serveurs d'authentification unique)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Les messages sont chiffrés de bout en bout sur cet appareil. Après vous être connecté, vous pouvez le vérifier avec votre téléphone ou votre ordinateur, ou avec votre clé de récupération, pour lire les anciens messages chiffrés."
+msgstr "Les messages sont chiffrés de bout en bout sur cet appareil. Après la connexion, vous pouvez le vérifier avec votre téléphone ou votre ordinateur, ou avec votre clé de récupération, pour lire les anciens messages chiffrés."
 
 msgid "Fill in every field first"
 msgstr "Remplissez d'abord tous les champs"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Déverrouiller"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "La clé de récupération que vous avez enregistrée lors de la configuration de la sauvegarde sécurisée (48 lettres et chiffres par groupes de 4), ou votre phrase secrète de sécurité."
+msgstr "La clé de récupération que vous avez enregistrée en configurant la sauvegarde sécurisée (48 lettres et chiffres par groupes de 4), ou votre phrase secrète de sécurité."
 
 msgid "Not unlocked"
 msgstr "Non déverrouillé"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Vérifiez cet appareil"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Pour lire vos messages chiffrés ici et permettre aux autres de faire confiance à cet appareil, vérifiez-le avec un autre appareil sur lequel vous êtes connecté ou avec votre clé de récupération."
+msgstr "Pour lire ici vos messages chiffrés et permettre aux autres de faire confiance à cet appareil, vérifiez-le avec un autre appareil où vous êtes connecté, ou avec votre clé de récupération."
 
 msgid "Later"
 msgstr "Plus tard"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Annulé sur le Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Ouvrez Element (ou une autre application Matrix) sur votre téléphone ou votre ordinateur. Une demande de vérification de cet appareil apparaît là: acceptez-la."
+msgstr "Ouvrez Element (ou une autre appli Matrix) sur votre téléphone ou votre ordinateur. Une demande de vérification de cet appareil y apparaît : acceptez-la."
 
 msgid "Waiting for your other device…"
 msgstr "En attente de votre autre appareil…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Connexion à votre autre appareil…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Vérifiez que votre autre appareil affiche le même emoji, dans le même ordre:"
+msgstr "Vérifiez que votre autre appareil affiche les mêmes émojis, dans le même ordre :"
 
 msgid "Numbers: %s"
 msgstr "Chiffres: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Réessayer"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Vérifiez cet appareil avec un autre appareil sur lequel vous êtes connecté (téléphone ou ordinateur). Vous comparerez quelques emoji."
+msgstr "Vérifiez cet appareil avec un autre appareil où vous êtes connecté (téléphone ou ordinateur). Vous comparerez quelques émojis."
 
 msgid "Cancel"
 msgstr "Annuler"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "Continuer à fonctionner en arrière-plan"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Quitter l'application la maintient connectée (pour les notifications). Off: en quittant."
+msgstr "Quitter l’appli la laisse connectée (pour les notifications). Désactivé : quitter la ferme."
 
 msgid "Send read receipts"
 msgstr "Envoyer des accusés de lecture"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "Déconnecté"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Les messages chiffrés sont illisibles ici par la suite, à moins que vous ne les vérifiiez à nouveau"
+msgstr "Les messages chiffrés ne sont ensuite plus lisibles ici, sauf nouvelle vérification"
 
 msgid "Sign out of %s?"
 msgstr "Vous déconnecter de %s?"

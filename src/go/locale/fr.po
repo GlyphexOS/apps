@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Par %s points."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Notation de zone: pierres vivantes et les endroits qu'elles entourent. Les petits carrés sur le plateau montrent qui obtient quoi ; les pierres avec la case de l'autre couleur sont considérées comme mortes."
+msgstr "Décompte par zones : pierres vivantes et intersections qu’elles entourent. Les petits carrés du plateau montrent qui obtient quoi ; les pierres portant le carré de l’autre couleur sont retirées comme mortes."
 
 msgid "The computer passes"
 msgstr "L'ordinateur passe"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passer ?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Quand les deux passent l'un après l'autre, la partie se termine et est comptée."
+msgstr "Quand les deux joueurs passent l’un après l’autre, la partie s’arrête et est comptée."
 
 msgid "Undo"
 msgstr "Annuler"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Règles"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Les joueurs placent à tour de rôle une pierre sur un point. Les tuiles connectées sans point vide à côté sont enlevées. Une position ne peut pas être répétée à la fois (ko). Passer quand il n'y a plus rien à gagner."
+msgstr "Les joueurs posent à tour de rôle une pierre sur une intersection. Les pierres connectées sans intersection vide à côté sont retirées. Une position ne peut pas être répétée immédiatement (ko). Passez quand il n’y a plus rien à gagner ; après deux passes, celui qui tient la plus grande partie du plateau gagne, Blanc recevant en plus le komi."
 
 msgid "OK"
 msgstr "OK"

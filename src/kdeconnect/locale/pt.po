@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Emparelhado · conectado a"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Emparelhado · não acessível agora (mesmo Wi-Fi? KDE Connect em execução?"
+msgstr "Pareado · inacessível agora (mesmo Wi-Fi? KDE Connect rodando?)"
 
 msgid "Found in your network · not paired"
 msgstr "Encontrado em sua rede · não emparelhado"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "erro desconhecido"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "O Wi-Fi está desligado ou não conectado: os computadores só podem encontrar o leitor em uma conexão Wi-Fi."
+msgstr "O Wi-Fi está desligado ou sem conexão: os computadores só encontram o leitor no Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Visível como “%s” no KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Nenhum computador encontrado ainda.\n"
 "\n"
-"Instale o KDE Connect no seu computador (Linux: o pacote kdeconnect; Windows e macOS: kdeconnect.kde.org; GNOME: a extensão GSConnect) e mantenha-o na mesma rede Wi-Fi que o leitor. O leitor aparece então na sua lista de dispositivos como “%s”: emparelhe-o a partir daí ou a partir daqui."
+"Instale o KDE Connect no computador (Linux: o pacote kdeconnect; Windows e macOS: kdeconnect.kde.org; GNOME: a extensão GSConnect) e mantenha-o no mesmo Wi-Fi do leitor. O leitor aparece então na lista de dispositivos como “%s”: pareie por lá ou por aqui."
 
 msgid "Accept"
 msgstr "Aceitar"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Emparelhar com %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "O computador pode então enviar arquivos e sua área de transferência para este leitor, e obtém o que você copia aqui. Aceitar apenas se você o tiver solicitado nesse computador."
+msgstr "O computador pode então enviar arquivos e a área de transferência a este leitor e recebe o que você copia aqui. Aceite apenas se você pediu isso nesse computador."
 
 msgid "Paired with %s"
 msgstr "Emparelhado com %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Aceite o pedido no computador"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "O pedido de emparelhamento expirou: faça o emparelhamento novamente a partir do computador"
+msgstr "O pedido de pareamento expirou: pareie de novo pelo computador"
 
 msgid "Sending…"
 msgstr "A enviar…"

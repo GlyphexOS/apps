@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Grau machen"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Ein langer Comic dauert ein paar Minuten. Sie können jederzeit aufhören: Was fertig ist, bleibt und die Datei, an der gearbeitet wird, behält ihre Farben."
+msgstr "Ein langer Comic dauert einige Minuten. Sie können jederzeit abbrechen: Was fertig ist, bleibt, und die Datei, an der gerade gearbeitet wird, behält ihre Farben."
 
 msgid "Stop"
 msgstr "Stopp"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "Dateien"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s bleiben so, wie sie sind (ein Format, das nicht geschrieben werden kann oder beschädigt ist)."
+msgstr "%s unverändert gelassen (ein Format, das nicht geschrieben werden kann, oder beschädigt)."
 
 msgid "picture was"
 msgstr "Bild"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Die Originale werden ersetzt: die Farben sind für immer verschwunden."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "Die grauen Kopien gehen in Bilder/Graustufen, die Originale bleiben."
+msgstr "Die grauen Kopien kommen nach Pictures/Greyscale; die Originale bleiben."
 
 msgid "Convert"
 msgstr "Umwandeln"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Alle"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Noch keine Bilder. Laden Sie einige mit dem Browser oder der Downloads-App herunter."
+msgstr "Noch keine Bilder. Laden Sie welche mit dem Browser oder der Downloads-App herunter oder kopieren Sie sie per USB, FTP oder KDE Connect und kommen Sie dann hierher zurück."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Nur die Bilder ändern sich, Texte, Notizen und Ihr Platz im Buch bleiben.\n"
+"Nur die Bilder ändern sich; Text, Notizen und Ihre Stelle im Buch bleiben.\n"
 "\n"
-"Ersetzen: Die graue Version nimmt den Platz des Buches ein. Behalten Sie beides: Es wird als „… (grau)“ daneben hinzugefügt."
+"Ersetzen: Die graue Fassung tritt an die Stelle des Buchs. Beide behalten: Sie wird daneben als „… (grey)“ hinzugefügt."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Bücher & Comics"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "Es sind noch keine EPUB-, CBZ- oder CBR-Dateien in der Bibliothek vorhanden. (PDF- und MOBI-Bücher können nicht geändert werden"
+msgstr "Noch keine EPUB-, CBZ- oder CBR-Dateien in der Bibliothek. (PDF- und MOBI-Bücher lassen sich nicht ändern.)"
 
 msgid "Nothing matches."
 msgstr "Nichts gefunden."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Auf den Bildschirm verkleinern"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Größer als %s × %s: Öffnet am schnellsten, aber es sind weniger Details zum Zoomen vorhanden"
+msgstr "Größer als %s × %s: öffnet am schnellsten, aber weniger Details zum Hineinzoomen"
 
 msgid "Stronger contrast"
 msgstr "Stärker im Kontrast"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Graustufen"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Dieser Bildschirm zeigt Graustufen. Ohne Farbe sind Dateien kleiner und öffnen sich schneller."
+msgstr "Dieser Bildschirm zeigt Grautöne. Ohne Farbe sind Dateien kleiner und öffnen schneller."

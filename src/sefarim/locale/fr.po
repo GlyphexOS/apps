@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "Signets et notes"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Maintenez un passage en lecture pour le marquer ou écrire une note."
+msgstr "Maintenez un passage appuyé pendant la lecture pour y mettre un signet ou écrire une note."
 
 msgid "History"
 msgstr "Historique"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Les textes, les traductions et les liens proviennent de Sefaria.org, une bibliothèque à but non lucratif de textes juifs. Chaque texte porte sa propre licence, indiquée à la fin du texte.\n"
+"Les textes, traductions et liens viennent de Sefaria.org, une bibliothèque à but non lucratif de textes juifs. Chaque texte porte sa propre licence, indiquée à sa fin.\n"
 "\n"
-"Police hébraïque: Noto Serif Hebrew (Licence de police ouverte SIL)."
+"Police hébraïque : Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "OK"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "L'APPRENTISSAGE D'AUJOURD'HUI"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Activez le Wi-Fi pour voir la portion hebdomadaire, Daf Yomi et plus encore."
+msgstr "Activez le Wi-Fi pour voir la section hebdomadaire, le Daf Yomi et plus encore."
 
 msgid "Loading…"
 msgstr "Chargement…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Ce texte n'a pas pu être chargé: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Le Wi-Fi est désactivé. Les textes que vous avez déjà lus, ou sauvegardés, s'ouvrent sans elle."
+msgstr "Le Wi-Fi est désactivé. Les textes déjà lus ou enregistrés s’ouvrent sans lui."
 
 msgid "This is the beginning"
 msgstr "C'est le début"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "Connexions"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Conservez un passage pour ses commentaires, le dictionnaire et les notes. Appuyez sur le milieu pour accéder au menu."
+msgstr "Maintenez un passage appuyé pour ses commentaires, le dictionnaire et les notes. Touchez le milieu pour le menu."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Le contenu n'a pas pu être chargé: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "Enregistrer %s sur le lecteur?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Chaque partie est chargée une seule fois, de sorte que l'ensemble du livre peut être lu sans Wi-Fi."
+msgstr "Chaque partie n’est chargée qu’une fois, si bien que tout le livre peut être lu sans Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "C'est déjà enregistré ; ceci charge ce qui manque."

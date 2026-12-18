@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "Descargar"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Instala Manga Downloads desde la App Store para cargar los capítulos en el lector."
+msgstr "Instale Manga Downloads desde la App Store para cargar capítulos en el lector."
 
 msgid "spoiler"
 msgstr "spoiler"
@@ -378,19 +378,19 @@ msgid ""
 msgstr ""
 "AniList respondió: %s\n"
 "\n"
-"Copie el token completo; tiene unos mil caracteres de largo."
+"Copie el token completo; tiene unos mil caracteres."
 
 msgid "Signed in as %s"
 msgstr "Ha iniciado sesión como %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s está copiada. Con KDE Connect también está en tu teléfono u ordenador."
+msgstr "%s está copiado. Con KDE Connect también está en su teléfono o su ordenador."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Iniciar sesión en AniList se hace desde un teléfono o una computadora; solo el token que te da entra al lector."
+msgstr "El inicio de sesión en AniList se hace en un teléfono o un ordenador; solo el token que le da llega al lector."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Una sola vez: abre anilist.co/settings/developer y crea un cliente nuevo con cualquier nombre. Como dirección de redirección pega esta (tócala para copiarla):"
+msgstr "1.  Una sola vez: abra anilist.co/settings/developer y cree un cliente nuevo con el nombre que quiera. Como dirección de redirección pegue esta (púlsela para copiarla):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList muestra entonces un ID, un número corto: escríbelo abajo."
@@ -399,7 +399,7 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  En el teléfono o el ordenador abre:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Aprueba y copia el token largo. Tráelo aquí: cópialo con KDE Connect vinculado (y luego Pegar), o guárdalo como archivo de texto en la carpeta Documents por FTP o USB."
+msgstr "3.  Apruebe y copie el token largo. Tráigalo aquí: cópielo mientras KDE Connect esté enlazado (y luego Pegar), o guárdelo como archivo de texto y póngalo en Documents por FTP o USB."
 
 msgid "The token is kept on this reader only and is good for a year."
 msgstr "El token se guarda solo en este lector y es válido durante un año."
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "Primero el ID de cliente"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "La dirección de acceso contiene tu ID de cliente. Crea el cliente en la página para desarrolladores de AniList y escribe aquí su ID."
+msgstr "La dirección de inicio de sesión contiene su ID de cliente. Cree el cliente en la página de desarrolladores de AniList y escriba aquí su ID."
 
 msgid "Cancel"
 msgstr "Cancelar"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "¿Has cerrado sesión?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "El token y las listas se eliminan del lector; AniList lo conserva todo, pero el token y las listas se borran de la lista."
+msgstr "El token y las listas se eliminan del lector; AniList conserva todo."
 
 msgid "As in my AniList settings"
 msgstr "Como en mi configuración de AniList"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "Esta lista está vacía."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Iniciar sesión o mostrar las listas públicas de un nombre de usuario: Configuración > Cuenta. Descubre y busca trabajos sin tener una cuenta."
+msgstr "Inicie sesión, o muestre las listas públicas de un nombre de usuario: Ajustes > Cuenta. Descubrir y la búsqueda funcionan sin cuenta."
 
 msgid "Statistics"
 msgstr "Estadísticas"

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.0.1 (2026-12-17)
 
 - Translations: missing texts added and wrong words corrected in all languages.

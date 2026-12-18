@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "As palavras que procurar aparecem aqui."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Toque na estrela em uma definição para manter a palavra aqui. Os favoritos também são seus flashcards."
+msgstr "Toque na estrela de uma definição para guardar a palavra aqui. Os favoritos também são seus flashcards."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "As palavras que você procura enquanto lê no Lecionário aparecem aqui, com o livro de onde elas vieram."
+msgstr "As palavras que você consulta lendo no Lectern aparecem aqui, com o livro de onde vieram."
 
 msgid "Clear"
 msgstr "Limpar"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Cartões de memória"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Seus cartões são suas palavras favoritas e as que você procurou enquanto lia. Marque uma palavra com a estrela na definição para adicioná-la."
+msgstr "Seus flashcards são suas palavras favoritas e as palavras que você consultou lendo. Marque uma palavra com estrela na definição para adicioná-la."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Seus cartões são suas palavras favoritas. Marque uma palavra com a estrela na definição para adicioná-la."
+msgstr "Seus flashcards são suas palavras favoritas. Marque uma palavra com estrela na definição para adicioná-la."
 
 msgid "OK"
 msgstr "OK"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Dicionários"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Nenhum dicionário está instalado. Copie um dicionário StarDict (arquivos .ifo, .idx e .dict ou .dict.dz) para a pasta Dicionários (/home/reader/Dictionaries) via USB ou FTP."
+msgstr "Nenhum dicionário instalado. Copie um dicionário StarDict (arquivos .ifo, .idx e .dict ou .dict.dz) para a pasta Dictionaries (/home/reader/Dictionaries) por USB ou FTP."
 
 msgid "Help"
 msgstr "Ajuda"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"O GlyphexOS lê dicionários StarDict: copie os arquivos .ifo, .idx e .dict (ou .dict.dz), em uma pasta ou soltos, para Dicionários no cartão (/home/reader/Dictionaries) via USB ou FTP, depois toque em Reverificar.\n"
+"O GlyphexOS lê dicionários StarDict: copie os arquivos .ifo, .idx e .dict (ou .dict.dz), em uma pasta ou soltos, para Dictionaries no cartão (/home/reader/Dictionaries) por USB ou FTP e toque em Reexaminar.\n"
 "\n"
-"Toque em um dicionário para ativá-lo ou desativá-lo; segure-o para movê-lo para cima (os resultados são mostrados nesta ordem). O Lectern usa os mesmos dicionários."
+"Toque em um dicionário para ligá-lo ou desligá-lo; mantenha-o pressionado para subi-lo (os resultados são mostrados nesta ordem). O Lectern usa os mesmos dicionários."
 
 msgid "Rescan"
 msgstr "Procurar de novo"

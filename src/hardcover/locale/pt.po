@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Digite o ID do cliente do seu aplicativo de e-commerce."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Isso não parece um ID de cliente: copie o mostrado em seu aplicativo em hardcover.app/account/developer-apps."
+msgstr "Isto não parece um Client ID: copie o que aparece sob o seu aplicativo em hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "sem conexão"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Verifique-o em seu aplicativo em hardcover.app/account/developer-apps e, em seguida, toque em “Alterar” para digitá-lo novamente."
+msgstr "O Hardcover não conhece este Client ID. Confira-o sob o seu aplicativo em hardcover.app/account/developer-apps e toque em “Alterar” para digitá-lo de novo."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Seu aplicativo Hardcover não permite o login com um código. Edite-o em hardcover.app/account/developer-apps e ative a opção “Conceder autorização de dispositivo”."
+msgstr "O seu aplicativo do Hardcover não permite login com código. Edite-o em hardcover.app/account/developer-apps e ative “Device Authorization Grant”."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Faltam permissões ao seu app do Hardcover. Edite-o em hardcover.app/account/developer-apps e marque: %s."
+msgstr "Faltam permissões ao seu aplicativo do Hardcover. Edite-o em hardcover.app/account/developer-apps e marque: %s."
 
 msgid "no answer"
 msgstr "nenhuma resposta"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Token pessoal"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Em um telefone ou computador, faça login no Hardcover e abra %s para criar um token. Dê-lhe estas permissões: %s."
+msgstr "Em um celular ou computador, entre no Hardcover e abra %s para criar um token. Dê a ele estas permissões: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Digite o token aqui, ou salve-o como “Hardcover token.txt” na pasta inicial deste leitor (via USB ou FTP) e leia-o do arquivo. O arquivo é excluído assim que o token funciona."
+msgstr "Digite o token aqui ou salve-o como “Hardcover token.txt” na pasta pessoal deste leitor (por USB ou FTP) e leia-o do arquivo. O arquivo é apagado assim que o token funciona."
 
 msgid "Type the token"
 msgstr "Digitar o token"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Acompanhe o que você lê, avalie e comente livros, mantenha metas de leitura. Enquanto você lê neste Kobo, seu progresso vai para capa dura por si só."
+msgstr "Acompanhe o que você lê, avalie e resenhe livros, mantenha metas de leitura. Enquanto você lê neste Kobo, seu progresso vai para o Hardcover sozinho."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Conecte seu próprio aplicativo de capa dura (uma vez)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Em um telefone ou computador, faça login no Hardcover e abra %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Escolha “Mobile, desktop, or CLI”, qualquer nome (por exemplo, Mobile, Desktop ou CLI). “A Minha Kobo”), mantenha a opção “Conceder autorização de dispositivo” ativada e marque: %s. Salvar."
+msgstr "Escolha “Mobile, desktop, or CLI”, qualquer nome (por ex., “My Kobo”), mantenha “Device Authorization Grant” ligado e marque: %s. Salve."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Digite o ID do cliente do aplicativo aqui. É só sua: o que você faz fica dentro dos seus próprios limites."
+msgstr "Digite aqui o Client ID do aplicativo. Ele é só seu: o que você faz fica dentro dos seus próprios limites no Hardcover."
 
 msgid "Type the Client ID"
 msgstr "Digite a ID do cliente"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Faça login com um código"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Você aprova no seu telefone ou computador: nenhuma senha é digitada na Kobo."
+msgstr "Você aprova no celular ou no computador: nenhuma senha é digitada no Kobo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Seu aplicativo de capa dura: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Conecte-se ao Wi-Fi para ver seus livros."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Nada nesta prateleira ainda. Encontre livros na Pesquisa ou comece a ler um neste Kobo."
+msgstr "Nada nesta estante ainda. Encontre livros em Buscar ou comece a ler um neste Kobo."
 
 msgid "%s pages"
 msgstr "%s páginas"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Buscando no Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Encontre qualquer livro em capa dura, defina seu status, avalie-o ou adicione-o a uma lista."
+msgstr "Encontre qualquer livro no Hardcover e defina o status, avalie ou adicione a uma lista."
 
 msgid "No books found."
 msgstr "Nenhum livro encontrado."
@@ -347,7 +347,7 @@ msgid "Remove from your shelves?"
 msgstr "Remover das prateleiras?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Sua classificação, resenha e leituras deste livro em capa dura são excluídas."
+msgstr "Sua avaliação, resenha e leituras deste livro no Hardcover são apagadas."
 
 msgid "Page you are on"
 msgstr "Página em que você está"
@@ -455,7 +455,7 @@ msgid "READING GOALS"
 msgstr "LEITURA DE METAS"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Ainda não há meta de leitura. Defina um no hardcover.app (por exemplo: 24 livros este ano) e siga-o aqui."
+msgstr "Ainda não há meta de leitura. Defina uma em hardcover.app (por exemplo: 24 livros este ano) e acompanhe aqui."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d de %d %s · %s a %s"

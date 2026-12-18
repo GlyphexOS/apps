@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.2.0 (2026-12-17)
 
 - Four lists below the cards: **Tasks** (every one, with the app it works for, its share and its

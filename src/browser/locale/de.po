@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Suchen Sie mit %s oder geben Sie eine Adresse ein"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Privates Surfen: Es wird kein Verlauf gespeichert und Cookies werden beim Schließen des Browsers vergessen."
+msgstr "Privates Surfen: Es wird kein Verlauf gespeichert, und Cookies werden beim Schließen des Browsers vergessen."
 
 msgid "Recently visited"
 msgstr "Vor kurzem besucht"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Keine Internetverbindung"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "WLAN ist %s. Stellen Sie über Einstellungen > WLAN & FTP eine Verbindung zu einem Netzwerk her."
+msgstr "WLAN ist %s. Verbinden Sie sich unter Einstellungen > WLAN & FTP mit einem Netzwerk und tippen Sie dann auf „Erneut versuchen“."
 
 msgid "on but not connected"
 msgstr "Eingeschaltet"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Jemand könnte vorgeben, diese Seite zu sein, oder sich als diese Seite ausgeben Wenn Sie dem Gerät vertrauen (zum Beispiel ein Gerät in Ihrem eigenen Netzwerk), können Sie trotzdem fortfahren."
+"Jemand könnte sich als diese Website ausgeben. Wenn Sie ihr vertrauen (zum Beispiel ein Gerät in Ihrem eigenen Netzwerk), können Sie trotzdem fortfahren."
 
 msgid "Site not found"
 msgstr "Die Seite wurde nicht gefunden"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Die Seite wird nach einem Vollversions-Browser gesucht"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Diese Seite prüft den Browser, bevor sie geöffnet wird. Die Prüfung wird hier ausgeführt und dauert normalerweise einige Sekunden."
+msgstr "Diese Website prüft den Browser, bevor sie sich öffnet. Die Prüfung läuft hier und dauert meist einige Sekunden; kommt sie immer wieder, akzeptiert die Website diesen Browser nicht."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Diese Seite überprüft den Browser mit JavaScript, das in den Browsereinstellungen deaktiviert ist."
+msgstr "Diese Website prüft den Browser mit JavaScript, das in den Browsereinstellungen ausgeschaltet ist."
 
 msgid "This page is still building itself"
 msgstr "Diese Seite befindet sich noch im Aufbau"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Diese Seite benötigt JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Die Skripte laufen. Wenn nichts angezeigt wird, versuchen Sie es mit der Leseansicht oder einer archivierten Kopie."
+msgstr "Ihre Skripte laufen. Wenn nichts erscheint, versuchen Sie die Leseansicht oder eine archivierte Kopie."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Ohne Skripts kamen nur wenige Inhalte an. Aktivieren Sie JavaScript in den Browsereinstellungen, oder versuchen Sie es mit der Leseansicht."
+msgstr "Ohne Skripte kam nur wenig Inhalt an. Schalten Sie JavaScript in den Browsereinstellungen ein oder versuchen Sie die Leseansicht."
 
 msgid "Archived copy"
 msgstr "Archivierte Kopie"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"„Downloads“ holt sie im Hintergrund ab und kann sie fortsetzen (Links, die eine Anmeldung erfordern, funktionieren nur mit Speichern)."
+"„Downloads“ lädt es im Hintergrund und kann es fortsetzen (Links, für die Sie angemeldet sein müssen, funktionieren nur mit „Speichern“)."
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Lesezeichen (zum Entfernen gedrückt halten)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Noch keine Lesezeichen. Öffnen Sie das Menü auf einer Seite und wählen Sie „Diese Seite als Lesezeichen hinzufügen“."
+msgstr "Noch keine Lesezeichen. Öffnen Sie auf einer Seite das Menü und wählen Sie „Setzen Sie ein Lesezeichen auf diese Seite“."
 
 msgid "Clear"
 msgstr "Leeren"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Scrollen"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Seiten nach oben und unten ziehen statt umzublättern. Auch über die Taste in der Leiste unten."
+msgstr "Seiten nach oben und unten ziehen, statt umzublättern. Auch die Schaltfläche in der unteren Leiste."
 
 msgid "Private browsing"
 msgstr "Privates Surfen"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Muss eingeloggt bleiben"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Von vielen Websites und Browser-Checks benötigt; aus: schnellere, leisere Seiten"
+msgstr "Von vielen Websites und Browserprüfungen benötigt; aus: schnellere, ruhigere Seiten"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Verwenden Sie zuerst sichere Verbindungen (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"GlyphexOS eigene Web-Engine: HTML, CSS (einschließlich Flexbox, Media Queries und Variablen), Bilder (JPEG, PNG, GIF), sichere Verbindungen (TLS 1.2), Cookies, Formulare, Werbeblocker und eine Leseransicht.\n"
+"Die eigene Web-Engine von GlyphexOS: HTML, CSS (einschließlich Flexbox, Media Queries und Variablen), Bilder (JPEG, PNG, GIF), sichere Verbindungen (TLS 1.2), Cookies, Formulare, Werbeblocker und eine Leseansicht.\n"
 "\n"
-"Es läuft JavaScript (QuickJS: modernes JavaScript, das DOM, Fetch, WebSockets, Canvas, Storage), so dass die meisten Websites und Browser-Prüfungen funktionieren. Es gibt kein WebGL, keine Video- oder Audiofunktionen. Deaktivieren Sie JavaScript in diesen Einstellungen, um das Lesen schneller und leiser zu gestalten."
+"Sie führt JavaScript aus (QuickJS: modernes JavaScript, das DOM, fetch, WebSockets, Canvas, Speicher), sodass die meisten Websites und Browserprüfungen funktionieren. WebGL, Video und Audio gibt es nicht, und auf E Ink werden Seiten höchstens zweimal pro Sekunde neu gezeichnet. Schalten Sie JavaScript in diesen Einstellungen aus, um schneller und ruhiger zu lesen."
 
 msgid "Browser settings"
 msgstr "Browsereinstellungen"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Dieser Link benötigt JavaScript (in den Browsereinstellungen deaktiviert)"
+msgstr "Dieser Link benötigt JavaScript (in den Browsereinstellungen ausgeschaltet)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "E-Mail- und Telefonlinks können hier nicht geöffnet werden"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google braucht für Suchen seine Skripte: Die Ergebnisse kommen über Startpage"
+msgstr "Google braucht seine Skripte für Suchen: Die Ergebnisse werden über Startpage angezeigt"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Installieren Sie die Downloads-App, um Magnet-Links zu öffnen"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Los"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Geben Sie Wörter ein, um mit %s oder einer Adresse wie gutenberg.org zu suchen."
+msgstr "Geben Sie Suchwörter für %s ein oder eine Adresse wie gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Suchen oder Adresse eingeben"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Diese Schaltfläche macht hier nichts"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Diese Schaltfläche benötigt JavaScript (in den Browsereinstellungen deaktiviert)"
+msgstr "Diese Schaltfläche benötigt JavaScript (in den Browsereinstellungen ausgeschaltet)"
 
 msgid "Password"
 msgstr "Passwort"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo wollte eine Roboterprüfung: Lade stattdessen die einfachen Ergebnisse"
+msgstr "DuckDuckGo hat eine Roboterprüfung verlangt: Stattdessen werden die einfachen Ergebnisse geladen"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Die Skripte dieser Seite sind hier gescheitert: Die Seite wird ohne sie gezeigt"
+msgstr "Die Skripte dieser Website sind hier fehlgeschlagen: Die Seite wird ohne sie angezeigt"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

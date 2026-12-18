@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Testar com o Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "O Downloads recebe do ipleak.net um link magnet que não baixa nada: o tracker dele só anota o endereço que seus torrents mostram aos outros. Volte aqui depois de um minuto; o resultado aparece abaixo. Depois, remova a entrada “ipleak.net torrent detection” no Downloads."
+msgstr "O Downloads recebe do ipleak.net um link magnet que não baixa nada: o tracker dele só anota o endereço que seus torrents mostram a outros. Volte aqui em um minuto; o resultado aparece abaixo. Depois remova no Downloads a entrada “ipleak.net torrent detection”."
 
 msgid "Cancel"
 msgstr "Cancelar"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Fechar"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Mostra quais endereços o leitor tem e qual a internet vê. Pergunta seu endereço público ao ipinfo.io (ou ifconfig.co) e ao ipleak.net para o teste de torrent, só quando você abre o aplicativo ou toca num botão. Sem vínculo com esses serviços."
+msgstr "Mostra quais endereços o leitor tem e qual a internet vê. Consulta o ipinfo.io (ou ifconfig.co) sobre o seu endereço público e o ipleak.net para o teste de torrent, só quando você abre o aplicativo ou toca em um botão. Sem vínculo com esses serviços."
 
 msgid "Copied: %s"
 msgstr "Copiado: %s"

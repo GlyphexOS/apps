@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.0.0 (2026-12-17)
 
 - First version: your addresses on Wi-Fi and on the internet (place and provider), the VPN and

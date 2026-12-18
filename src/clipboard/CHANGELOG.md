@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.1.1 (2026-12-17)
 
 - No second back arrow on the first screen: Back in the top bar closes the app.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.3.0 (2026-12-17)
 
 - Get a Bible opens with the translations in your language.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.2.1 (2026-12-18)
 
 - Covers are shown whole, never cut at the edges, and in the size of their box.

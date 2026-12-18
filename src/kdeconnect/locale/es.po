@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Emparejado · conectado"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Emparejado · no se puede alcanzar ahora (¿misma red Wi-Fi? ¿Se está ejecutando KDE Connect?"
+msgstr "Emparejado · no accesible ahora (¿mismo Wi-Fi? ¿KDE Connect en marcha?)"
 
 msgid "Found in your network · not paired"
 msgstr "Se encontró en su red · no emparejado"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "error desconocido"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "El Wi-Fi está desactivado o no conectado: los ordenadores solo pueden encontrar el lector en una red Wi-Fi, y no en una red inalámbrica."
+msgstr "El Wi-Fi está apagado o sin conexión: los ordenadores solo pueden encontrar el lector en el Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Visible como “%s” en KDE Connect"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"No se ha encontrado ningún ordenador.\n"
+"Aún no se ha encontrado ningún ordenador.\n"
 "\n"
-"Instale KDE Connect en su ordenador (Linux: el paquete kdeconnect; Windows y macOS: kdeconnect.kde.org; GNOME: la extensión GSConnect) y manténgalo en la misma red Wi-Fi que el lector. El lector aparecerá en su lista de dispositivos como “%s”: emparéjelo desde allí o desde aquí."
+"Instale KDE Connect en su ordenador (Linux: el paquete kdeconnect; Windows y macOS: kdeconnect.kde.org; GNOME: la extensión GSConnect) y manténgalo en el mismo Wi-Fi que el lector. El lector aparecerá entonces en su lista de dispositivos como «%s»: empárelo desde allí o desde aquí."
 
 msgid "Accept"
 msgstr "Aceptar"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "¿Combinar con %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "El ordenador puede enviar archivos y su portapapeles a este lector, y obtiene lo que copia aquí. Solo aceptar si usted lo ha pedido en ese ordenador."
+msgstr "Así el ordenador puede enviar archivos y su portapapeles a este lector, y recibe lo que usted copia aquí. Acepte solo si lo pidió en ese ordenador."
 
 msgid "Paired with %s"
 msgstr "Emparejado con %s"

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Por %s pontos."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Pontuação de área: pedras vivas e os lugares que as cercam. As pequenas casas no tabuleiro mostram quem recebe o que; pedras com a casa da outra cor são consideradas mortas."
+msgstr "Contagem por área: pedras vivas e os pontos que elas cercam. Os quadradinhos no tabuleiro mostram quem fica com o quê; pedras com o quadrado da outra cor são retiradas como mortas."
 
 msgid "The computer passes"
 msgstr "O computador passa"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passar?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Quando ambos passam um após o outro, o jogo termina e é contado."
+msgstr "Quando os dois passam um depois do outro, o jogo termina e é contado."
 
 msgid "Undo"
 msgstr "Desfazer"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Regras"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Os jogadores se revezam colocando uma pedra em um ponto. As peças conectadas sem um ponto vazio ao lado delas são removidas. Uma posição não pode ser repetida de uma só vez (ko). Passe quando não houver mais nada a ganhar; após duas passadas, quem tiver mais tabuleiro vence, com as Brancas colocando o komi no topo."
+msgstr "Os jogadores se alternam colocando uma pedra em um ponto. Pedras conectadas sem um ponto vazio ao lado são retiradas. Uma posição não pode ser repetida de imediato (ko). Passe quando não houver mais nada a ganhar; depois de dois passes, vence quem tiver mais do tabuleiro, e as Brancas recebem o komi a mais."
 
 msgid "OK"
 msgstr "OK"

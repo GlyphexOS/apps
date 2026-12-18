@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads ist nicht installiert"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Der echte Test benutzt die App Downloads (aus dem App Store). Der schnelle Test geht ohne sie."
+msgstr "Der echte Test nutzt die Downloads-App (aus dem App Store). Der Schnelltest funktioniert ohne sie."
 
 msgid "OK"
 msgstr "OK"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Mit Downloads testen?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads bekommt von ipleak.net einen Magnet-Link, der nichts herunterlädt: Sein Tracker notiert nur die Adresse, die Ihre Torrents anderen zeigen. Kommen Sie nach einer Minute zurück; das Ergebnis erscheint unten. Entfernen Sie danach den Eintrag „ipleak.net torrent detection“ in Downloads."
+msgstr "Downloads erhält von ipleak.net einen Magnet-Link, der nichts herunterlädt: Sein Tracker notiert nur die Adresse, die Ihre Torrents anderen zeigen. Kommen Sie nach einer Minute hierher zurück; das Ergebnis erscheint unten. Entfernen Sie danach in Downloads den Eintrag „ipleak.net torrent detection“."
 
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check geht hindurch"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "IP Check unter Einstellungen > WLAN & FTP > VPN hinzufügen, um hier die Adresse des VPN zu sehen"
+msgstr "Fügen Sie IP Check unter Einstellungen > WLAN & FTP > VPN hinzu, um hier die Adresse des VPN zu sehen"
 
 msgid "Downloads goes through it"
 msgstr "Downloads geht hindurch"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Schließen"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Zeigt, welche Adressen der Reader hat und welche das Internet sieht. Fragt ipinfo.io (oder ifconfig.co) nach Ihrer öffentlichen Adresse und ipleak.net für den Torrent-Test, nur wenn Sie die App öffnen oder eine Taste tippen. Nicht mit diesen Diensten verbunden."
+msgstr "Zeigt, welche Adressen der Reader hat und welche das Internet sieht. Fragt ipinfo.io (oder ifconfig.co) nach Ihrer öffentlichen Adresse und ipleak.net nach dem Torrent-Test, nur wenn Sie die App öffnen oder eine Schaltfläche antippen. Nicht mit diesen Diensten verbunden."
 
 msgid "Copied: %s"
 msgstr "Kopiert: %s"

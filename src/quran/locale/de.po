@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Tippen Sie auf"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "Es klingelt zu dieser Zeit, auch wenn der Leser schläft. Öffnen Sie die App alle paar Tage: Die Zeiten ändern sich mit der Jahreszeit."
+msgstr "Es klingelt zu dieser Zeit, auch wenn der Reader schläft. Öffnen Sie die App alle paar Tage: Die Zeiten verschieben sich mit den Jahreszeiten."
 
 msgid "Place"
 msgstr "Ort"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Sehen Sie der Sonne zu, dann biegen Sie %d° nach links ab."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Die Sonne ist untergegangen: Verwenden Sie einen Kompass und wenden Sie sich von Norden zum Pfeil."
+msgstr "Die Sonne ist untergegangen: Nehmen Sie einen Kompass und drehen Sie sich von Norden zum Pfeil."
 
 msgid "Adjust"
 msgstr "Einstellen"
@@ -221,7 +221,7 @@ msgid "Searching…"
 msgstr "Sucht…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Es wurde nichts gefunden. Laden Sie eine Übersetzung hoch, um in Ihrer Sprache zu suchen."
+msgstr "Nichts gefunden. Laden Sie eine Übersetzung, um in Ihrer Sprache zu suchen."
 
 msgid "Nothing found."
 msgstr "Es wurde nichts gefunden."
@@ -327,9 +327,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Arabischer Text: Tanzil Project (tanzil.net), Uthmani, unverändert. Übersetzungen, Taswirs und Hadith: die offenen Sammlungen quran-api und hadith-api von fawazahmed0 und tafsir_api von spa5k. Adhkar: Seen-Arabic (MIT). Städte: GeoNames (CC BY). Schriftart: Amiri Quran (SIL Open Font License).\n"
+"Arabischer Text: Tanzil Project (tanzil.net), Uthmani, unverändert. Übersetzungen, Tafsire und Hadithe: die offenen Sammlungen quran-api und hadith-api von fawazahmed0 und tafsir_api von spa5k. Adhkar: Seen-Arabic (MIT). Städte: GeoNames (CC BY). Schrift: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Gebetszeiten und der Hidschra-Kalender werden berechnet."
+"Gebetszeiten und der Hidschri-Kalender werden berechnet; richten Sie sich nach Ihrer Moschee, wo sie abweichen."
 
 msgid "CONTINUE READING"
 msgstr "WEITERLESEN"

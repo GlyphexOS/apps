@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.1.0 (2026-12-17)
 
 - Translations come in the language of the reader when Sefaria has them, until you choose another.

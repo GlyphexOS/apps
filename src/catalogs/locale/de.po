@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "Wird geladen…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "Benutzernamen und Passwort festlegen: Halten Sie den Server auf dem ersten Bildschirm gedrückt."
+msgstr "Benutzername und Passwort festlegen: Halten Sie auf dem ersten Bildschirm den Server gedrückt."
 
 msgid "Nothing here"
 msgstr "Hier ist nichts"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Das Lesegerät und der Computer müssen sich im selben WLAN-Netzwerk befinden und mit demselben Netzwerk verbunden sein Öffnet sich die Adresse in einem Browser?"
+"Reader und Computer müssen im selben WLAN sein. Lässt sich die Adresse in einem Browser öffnen?"
 
 msgid "Remove this server"
 msgstr "Diesen Server entfernen"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "Freie Bibliotheken"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "Der Server fordert einen Benutzernamen und ein Passwort an (oder lehnt diese ab)"
+msgstr "Der Server verlangt Benutzername und Passwort (oder lehnt diese ab)"
 
 msgid "the server answered %d"
 msgstr "Der Server antwortete %d"

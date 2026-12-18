@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Tornando-o cinza"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Um longa história em quadrinhos leva alguns minutos. Você pode parar a qualquer momento: o que está acabado fica, e o arquivo em que você está trabalhando mantém suas cores."
+msgstr "Um quadrinho longo leva alguns minutos. Você pode parar a qualquer momento: o que terminou fica, e o arquivo em andamento mantém as cores."
 
 msgid "Stop"
 msgstr "Parar"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "arquivos"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s deixados como estão (um formato que não pode ser gravado ou corrompido)."
+msgstr "%s deixados como estão (um formato que não pode ser gravado, ou danificado)."
 
 msgid "picture was"
 msgstr "imagem"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Os originais são substituídos: as cores desapareceram para sempre."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "As cópias em cinza vão para Imagens/Escala de Cinza; os originais ficam."
+msgstr "As cópias em cinza vão para Pictures/Greyscale; os originais ficam."
 
 msgid "Convert"
 msgstr "Converter"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Tudo"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Ainda não há fotos. Faça o download de alguns com o Navegador ou o aplicativo Downloads, ou copie-os por USB, FTP ou KDE Connect e volte aqui."
+msgstr "Ainda não há imagens. Baixe algumas com o Navegador ou o aplicativo Downloads, ou copie por USB, FTP ou KDE Connect e volte aqui."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Somente as imagens mudam; o texto, as notas e seu lugar no livro permanecem.\n"
+"Só as imagens mudam; texto, anotações e o ponto em que você está no livro ficam.\n"
 "\n"
-"Substituir: a versão cinza toma o lugar do livro. Mantenha ambos: é adicionado ao lado dele como “… (cinza)”."
+"Substituir: a versão cinza ocupa o lugar do livro. Manter os dois: ela é adicionada ao lado como “… (grey)”."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Livros e quadrinhos"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "Ainda não há arquivos EPUB, CBZ ou CBR na biblioteca. (Os livros em PDF e MOBI não podem ser alterados"
+msgstr "Ainda não há arquivos EPUB, CBZ ou CBR na biblioteca. (Livros PDF e MOBI não podem ser alterados.)"
 
 msgid "Nothing matches."
 msgstr "Nada corresponde."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Reduza para a tela"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Maior que %s × %s: abre mais rápido, mas com menos detalhes para ampliar"
+msgstr "Maior que %s × %s: abre mais rápido, mas com menos detalhe para ampliar"
 
 msgid "Stronger contrast"
 msgstr "Contraste mais forte"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Escala de cinza"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Esta tela mostra tons de cinza. Sem cor, os arquivos são menores e abrem mais rápido."
+msgstr "Esta tela mostra cinzas. Sem cor, os arquivos são menores e abrem mais rápido."

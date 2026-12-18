@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.4.0 (2026-12-18)
 
 - **DuckDuckGo**'s home page shows everything below the search box again (the

@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Da %s punti."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Area scoring: pietre viventi e luoghi che le circondano. Le piccole caselle sulla scacchiera mostrano chi ottiene cosa; le pietre con la casella dell'altro colore sono considerate morte."
+msgstr "Conteggio per area: pietre vive e i punti che circondano. I quadratini sulla tavola mostrano a chi va cosa; le pietre con il quadrato dell’altro colore vengono tolte come morte."
 
 msgid "The computer passes"
 msgstr "Il computer passa"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passare?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Quando entrambi passano uno dopo l'altro, la partita finisce e viene contato."
+msgstr "Quando entrambi passano uno dopo l’altro, la partita finisce e si conta."
 
 msgid "Undo"
 msgstr "Annulla"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Regole"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "I giocatori si alternano nel posizionare una pietra su un punto. Le tessere collegate senza un punto vuoto accanto a loro vengono tolte e sostituite con altre. Una posizione non può essere ripetuta in una sola volta (ko). Passare quando non c'è più nulla da guadagnare; dopo due passaggi chi detiene più tavola vince, il Bianco prendendo il komi in cima."
+msgstr "I giocatori posano a turno una pietra su un incrocio. Le pietre collegate senza un incrocio vuoto accanto vengono tolte. Una posizione non può essere ripetuta subito (ko). Passare quando non c’è più nulla da guadagnare; dopo due passaggi vince chi controlla più tavola, con il komi in più per il Bianco."
 
 msgid "OK"
 msgstr "OK"

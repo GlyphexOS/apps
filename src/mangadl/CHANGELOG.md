@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.1.0 (2026-12-17)
 
 - The app comes without any source. Add the extension repositories you want; Browse tells you where

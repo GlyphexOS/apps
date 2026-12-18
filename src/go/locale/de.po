@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Mit %s Punkten."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Area Scoring: Lebende Steine und die Orte, die sie umgeben. Die kleinen Felder auf dem Brett zeigen, wer was bekommt; Steine mit dem Feld der anderen Farbe gelten als tot."
+msgstr "Flächenwertung: lebende Steine und die Punkte, die sie umschließen. Die kleinen Quadrate auf dem Brett zeigen, wer was bekommt; Steine mit dem Quadrat der anderen Farbe gelten als tot."
 
 msgid "The computer passes"
 msgstr "Der Computer passt"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passen?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Wenn beide nacheinander vorbeikommen, endet das Spiel und wird gezählt."
+msgstr "Wenn beide nacheinander passen, endet das Spiel und wird gewertet."
 
 msgid "Undo"
 msgstr "Rückgängig"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Regeln"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Die Spieler legen abwechselnd einen Stein auf einen Punkt und setzen ihn wieder ab Verbundene Steine ohne einen leeren Punkt daneben werden entfernt. Eine Position darf nicht auf einmal wiederholt werden (ko). Passen, wenn nichts mehr zu gewinnen ist."
+msgstr "Die Spieler setzen abwechselnd einen Stein auf einen Schnittpunkt. Verbundene Steine ohne einen freien Nachbarpunkt werden vom Brett genommen. Eine Stellung darf nicht sofort wiederholt werden (Ko). Passen Sie, wenn nichts mehr zu gewinnen ist; nach zwei Pässen gewinnt, wer mehr vom Brett hält, wobei Weiß zusätzlich das Komi bekommt."
 
 msgid "OK"
 msgstr "OK"

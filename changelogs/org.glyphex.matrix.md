@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 (2026-12-18)
+
+- Translations: longer explanations rewritten by hand in German, French, Spanish, Italian and Portuguese.
+
 ## 1.4.0 (2026-12-17)
 
 - Messages longer than a page are split over as many pages as they need; the rest of a long

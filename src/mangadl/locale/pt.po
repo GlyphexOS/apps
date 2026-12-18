@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "Baixar %d capítulos?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Isso leva um tempo e parte do cartão. Tudo acontece em segundo plano."
+msgstr "Isso demora um pouco e ocupa um pouco do cartão. Continua em segundo plano."
 
 msgid "From … to …"
 msgstr "De … a…"
@@ -225,7 +225,7 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Este app vem sem fontes. A comunidade mantém uma lista de repositórios de extensões em:\n"
+"Este aplicativo vem sem fontes. A comunidade mantém uma lista de repositórios de extensões em:\n"
 "\n"
 "%s\n"
 "\n"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "Como funcionam as fontes"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Este app vem sem fontes. Os sites vêm de <b>repositórios de extensões</b>, os mesmos endereços que o Mihon e seus derivados usam: adicione um aqui e ative os sites que quiser.</p><p>As extensões em si são programas Android e não rodam neste leitor. Mas a maioria cobre centenas de sites feitos com os mesmos poucos sistemas, e este app os entende. Alguns sites não vão funcionar: os que só aceitam navegadores completos e os que escondem as páginas de propósito.</p><p>Você mesmo pode escrever uma fonte em Lua e colocá-la na pasta <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>O GlyphexOS não tem nada a ver com nenhum site ou repositório. Baixe só o que você pode e apoie os autores: compre o que você ama.</p>"
+msgstr "<p>Este aplicativo vem sem fontes. Os sites vêm de <b>repositórios de extensões</b>, os mesmos endereços que o Mihon e seus forks usam: adicione um aqui e ligue os sites que quiser.</p><p>As extensões em si são programas Android e não rodam neste leitor. Mas a maioria cobre centenas de sites feitos com os mesmos poucos sistemas, e este aplicativo fala com eles. Alguns sites não vão funcionar: os que só deixam entrar navegadores completos e os que escondem as páginas de propósito.</p><p>Você pode escrever uma fonte em Lua e colocá-la na pasta <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>O GlyphexOS não tem nada a ver com nenhum site ou repositório. Carregue só o que você tem permissão para carregar e apoie os autores: compre o que você ama.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Segure um para desligá-lo"
@@ -577,10 +577,10 @@ msgid "Its source is switched off."
 msgstr "Sua fonte está desligada."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Este app vem sem fontes. Toque em Explorar para adicionar um repositório de extensões, como os do Mihon, e escolha os sites que quiser."
+msgstr "Este aplicativo vem sem fontes. Toque em Explorar para adicionar um repositório de extensões, do tipo que o Mihon usa, e escolha os sites que quiser."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Encontre um mangá em Browse ou com a pesquisa, depois baixe os capítulos ou siga-o. As séries que você segue serão exibidas aqui, com o número de novos capítulos."
+msgstr "Encontre um mangá em Explorar ou na busca e baixe capítulos ou siga-o. As séries que você segue aparecem aqui, com o número de capítulos novos."
 
 msgid "Browse"
 msgstr "Navegue"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "Procurando por novos capítulos %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "este site verifica se há um navegador real e não deixa o leitor entrar"
+msgstr "este site exige um navegador de verdade e não deixa o leitor entrar"
 
 msgid "the site answered %d"
 msgstr "o site respondeu %d"
