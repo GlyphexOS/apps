@@ -91,6 +91,11 @@ struct lctx {
     int font_override;            /* 0 site, 1 sans, 2 serif */
     bool reader;
     int line_w;                   /* width of the block whose inline content is being collected (1.2) */
+    int clamp_left;               /* lines still shown in a line-clamped block (1.3) */
+    bool clamp_on;
+    struct boxrec { int bg, d0, d1, box, y, h; } last_box;   /* what the last block_box drew for itself (stretching) */
+    bool mobile;                  /* <meta name=viewport content=width=device-width>: made for this width, laid
+                                   * out as a browser does (no stacking of rows that do not fit) (1.3) */
 };
 
 #define Z(c, v) ((int)lroundf((v) * (c)->Z))
@@ -143,6 +148,21 @@ static void add_anchor(struct lctx *c, struct node *n, int y)
 struct mark { int items, lines, clips, anch, boxes; };
 static struct mark mark_now(struct lctx *c) { return (struct mark){ c->L->nitems, c->L->nlines, c->L->nclips, c->nanch, c->L->nboxes }; }
 
+/* move what was laid out between two marks */
+static void translate_range(struct lctx *c, struct mark m, struct mark e, int dx, int dy)
+{
+    struct layout *L = c->L;
+    for (int i = m.items; i < e.items; i++) {
+        L->items[i].x = (int16_t)(L->items[i].x + dx);
+        L->items[i].y += dy;
+        if (L->items[i].kind == DI_TEXT) L->items[i].u.text.x += (float)dx;
+    }
+    for (int i = m.lines; i < e.lines; i++) { L->line_tops[i] += dy; L->line_bottoms[i] += dy; }
+    for (int i = m.clips; i < e.clips; i++) { L->clips[i].x += dx; L->clips[i].y += dy; }
+    for (int i = m.anch; i < e.anch; i++) c->anchors[i].y += dy;
+    for (int i = m.boxes; i < e.boxes; i++) { L->boxes[i].x += dx; L->boxes[i].y += dy; }
+}
+
 static void translate(struct lctx *c, struct mark m, int dx, int dy)
 {
     if (!dx && !dy) return;
@@ -179,9 +199,12 @@ static struct tfont *font_of(const struct lctx *c, const struct style *st)
 
 static int line_height_of(const struct lctx *c, const struct style *st, struct tfont *f)
 {
-    float fs = (float)ttf_ascent(f) + (float)ttf_descent(f);
+    /* as browsers do: the line is as tall as the page says, even when the
+     * glyphs reach out of it (Noto Sans is 1.36 em tall; every line used to
+     * be stretched to 1.43 em, so pages ran ~20 % longer than on a phone) */
+    (void)f;
     float lh = st->line_height < 0 ? -st->line_height * st->font_size * c->Z : st->line_height * c->Z;
-    if (lh < fs * 1.05f) lh = fs * 1.05f;
+    if (lh < 1) lh = 1;
     return (int)lroundf(lh);
 }
 
@@ -433,6 +456,9 @@ static void measure(struct lctx *c, struct node *n, const struct style *pst, int
         bool row = (st->display == D_FLEX || st->display == D_INLINE_FLEX) && !st->flex_col;
         for (struct node *k = n->first; k; k = k->next) {
             int a, b;
+            /* absolutely positioned / fixed children take no room (a hidden
+             * menu inside a header button made it as wide as the menu) */
+            if (k->type == N_ELEM && k->st && (k->st->position == P_ABSOLUTE || k->st->position == P_FIXED)) continue;
             measure(c, k, st, &a, &b);
             bool inl = inline_level(k) || row;
             if (inl) {
@@ -495,6 +521,7 @@ static int floats_bottom(const struct bfc *b)
 /* ------------------------------------------------------------ boxes */
 
 static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int forced_w);
+static void add_box(struct lctx *c, struct node *n, int x, int y, int w, int h);
 static int flow_children(struct lctx *c, struct node *n, int x, int y, int w);
 static void place_float(struct lctx *c, struct node *n, int x0, int x1, int y);
 struct iline;
@@ -641,6 +668,7 @@ static bool cjk(uint32_t cp) { return (cp >= 0x2E80 && cp <= 0x9FFF) || (cp >= 0
 static void add_text(struct lctx *c, struct iline *l, const char *s, size_t n, const struct style *st, struct node *owner)
 {
     if (st->visibility && !n) return;
+    if (st->font_size < 0.5f) return;              /* font-size: 0 - the text takes no room (and is not seen) */
     struct tfont *f = font_of(c, st);
     if (!f) return;
     int asc, desc;
@@ -1017,6 +1045,51 @@ static int emit_line(struct lctx *c, struct iline *l, int a, int b, int x, int y
 }
 
 /* lay out inline content (already collected); returns height */
+/* an atom (inline-block) laid out at a provisional place whose line is not
+ * shown (below a line clamp, cut by an ellipsis): out of sight */
+static void hide_items(struct lctx *c, struct iline *l, int from, int to)
+{
+    for (int k = from; k < to; k++) {
+        if (l->it[k].kind != IT_ATOM) continue;
+        struct mark e = k + 1 < l->n && l->it[k + 1].kind == IT_ATOM ? l->it[k + 1].m : l->end;
+        translate_range(c, l->it[k].m, e, 0, -(1 << 22));
+    }
+}
+
+/* end the line [i, *pj) with "…" within aw: text-overflow: ellipsis and the
+ * last line of a line clamp */
+static void add_ellipsis(struct lctx *c, struct iline *l, int i, int *pj, int aw)
+{
+    int j = *pj, t = -1;
+    for (int k = j - 1; k >= i; k--) if (l->it[k].kind == IT_TEXT) { t = k; break; }
+    if (t < 0) return;
+    struct tfont *f = l->it[t].f;
+    float ew = ttf_width(f, "\xE2\x80\xA6", 3);
+    float wsum = 0;
+    for (int k = i; k < j; k++) if (l->it[k].kind != IT_FLOAT) wsum += l->it[k].w;
+    int keep = j;
+    while (keep > i && wsum + ew > (float)aw) {
+        struct iitem *it = &l->it[keep - 1];
+        if (it->kind == IT_TEXT && it->n > 1) {
+            float room = (float)aw - ew - (wsum - it->w);
+            size_t fit = room > 0 ? ttf_fit(it->f, it->s, it->n, room) : 0;
+            if (fit > 0 && fit < it->n) { wsum -= it->w; it->n = (uint16_t)fit; it->w = ttf_width(it->f, it->s, fit); wsum += it->w; break; }
+        }
+        wsum -= it->w;
+        keep--;
+    }
+    while (keep > i && l->it[keep - 1].kind == IT_SPACE) { wsum -= l->it[keep - 1].w; keep--; }
+    hide_items(c, l, keep, j);
+    if (l->n == l->cap) { struct iitem *ni = realloc(l->it, sizeof(*ni) * (size_t)(l->cap * 2)); if (!ni) return; l->it = ni; l->cap *= 2; }
+    struct iitem e = l->it[t];
+    e.kind = IT_TEXT; e.s = "\xE2\x80\xA6"; e.n = 3; e.w = ew; e.nowrap = 0;
+    /* the items between keep and j are dropped: the ellipsis takes the first place */
+    memmove(&l->it[keep + 1], &l->it[j], sizeof(*l->it) * (size_t)(l->n - j));
+    l->n -= j - keep - 1;
+    l->it[keep] = e;
+    *pj = keep + 1;
+}
+
 static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, const struct style *st)
 {
     int y0 = y;
@@ -1035,6 +1108,7 @@ static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, c
         if (i >= l->n) break;
         while (i < l->n && l->it[i].kind == IT_SPACE && !l->it[i].nowrap) i++;
         if (i >= l->n) break;
+        if (c->clamp_on && c->clamp_left <= 0) { hide_items(c, l, i, l->n); break; }   /* below a line clamp */
         int est = l->it[i].asc + l->it[i].desc;
         if (est <= 0) est = Z(c, st->font_size * 1.2f);
         int lx, rx;
@@ -1071,7 +1145,7 @@ static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, c
             }
             /* a word longer than the line is split only in real columns (long URLs on a phone
              * screen); in tiny boxes (icons with hidden labels) it overflows like in browsers */
-            if (width + it->w > (float)aw && !any && it->kind == IT_TEXT && it->n > 1 &&
+            if (width + it->w > (float)aw && !any && it->kind == IT_TEXT && it->n > 1 && st->ws != WS_NOWRAP && st->ws != WS_PRE &&
                 (float)aw > ttf_width(it->f, "mmmm", 4)) {
                 /* a word longer than the line: split it */
                 size_t fit = ttf_fit(it->f, it->s, it->n, (float)aw - width);
@@ -1097,7 +1171,16 @@ static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, c
             if (it->w > 0 || it->kind == IT_ATOM) any = true;
         }
         if (j == i) j = i + 1;
-        bool last = j >= l->n || forced;
+        bool cut = false;
+        bool more = false;
+        for (int k = j; k < l->n && c->clamp_on && c->clamp_left == 1; k++) if (l->it[k].kind == IT_TEXT || l->it[k].kind == IT_ATOM) { more = true; break; }
+        if (more) { add_ellipsis(c, l, i, &j, aw); cut = true; }
+        else if (st->ellipsis && (st->overflow_hidden & 1) && width > (float)aw + 1) {
+            /* text-overflow: ellipsis on a line that does not fit (one-line titles, names) */
+            add_ellipsis(c, l, i, &j, aw);
+            if (j < l->n && st->ws == WS_NOWRAP) { hide_items(c, l, j, l->n); l->n = j; }
+        }
+        bool last = j >= l->n || forced || cut;
         int align = st->align;
         int lh = emit_line(c, l, i, j, lx, y, rx - lx, align, last);
         if (lh == 0 && forced) {                     /* empty line from <br><br> */
@@ -1107,6 +1190,7 @@ static int inline_layout(struct lctx *c, struct iline *l, int x, int y, int w, c
         y += lh;
         first = false;
         i = j;
+        if (c->clamp_on && c->clamp_left > 0) c->clamp_left--;
     }
     return y - y0;
 }
@@ -1364,7 +1448,8 @@ static void table_layout(struct lctx *c, struct node *t, int x, int y, int w, in
     if (!ncol || !nr) { *out_h = cy - y; free(rows); return; }
     if (ncol > 64) ncol = 64;
     int cmin[64] = { 0 }, cmax[64] = { 0 };
-    int sp = Z(c, 2);
+    /* border-spacing (cellspacing="0" arrives as border-spacing: 0); none when collapsed */
+    int sp = ts->bcollapse ? 0 : Z(c, ts->bspacing);
     const char *battr = node_attr(t, "border");
     bool cell_border = battr && atoi(battr) > 0;
     const char *cps = node_attr(t, "cellpadding");
@@ -1404,6 +1489,7 @@ static void table_layout(struct lctx *c, struct node *t, int x, int y, int w, in
     int tw = sp;
     for (int i = 0; i < ncol; i++) tw += cw[i] + sp;
     cy += sp;
+    int grp_y = cy;
     for (int r = 0; r < nr; r++) {
         int col = 0, cx = x + sp, rh = 0;
         struct mark rm = mark_now(c);
@@ -1434,15 +1520,30 @@ static void table_layout(struct lctx *c, struct node *t, int x, int y, int w, in
             col += span;
         }
         (void)rm;
-        /* vertical-align: middle in cells shorter than the row */
+        const struct style *rst = rows[r]->st;
+        if (rst->height.u == U_LEN && rst->height.pct == 0 && Z(c, rst->height.px) > rh) rh = Z(c, rst->height.px);
+        /* vertical-align: the cell's, else its row's or row group's, else middle (as browsers) */
+        uint8_t row_va = rst->valign;
+        if (row_va == VA_BASELINE && rows[r]->parent && rows[r]->parent->st && rows[r]->parent->st->display == D_ROW_GROUP)
+            row_va = rows[r]->parent->st->valign;
         for (int i = ncells - 1; i >= 0; i--) {
-            if (cells[i].va != VA_MIDDLE || cells[i].h >= rh) continue;
+            uint8_t va = cells[i].va != VA_BASELINE ? cells[i].va : row_va != VA_BASELINE ? row_va : VA_MIDDLE;
+            if ((va != VA_MIDDLE && va != VA_BOTTOM) || cells[i].h >= rh) continue;
             struct mark end = i + 1 < ncells ? cells[i + 1].m : mark_now(c);
-            struct layout *Lt = c->L;
-            int dy = (rh - cells[i].h) / 2;
-            for (int k = cells[i].m.items; k < end.items; k++) Lt->items[k].y += dy;
+            int dy = va == VA_MIDDLE ? (rh - cells[i].h) / 2 : rh - cells[i].h;
+            struct mark from = cells[i].m;
+            /* the cell's own box and background stay; its content moves */
+            translate_range(c, from, end, 0, dy);
         }
         free(cells);
+        add_box(c, rows[r], x, cy, tw, rh);
+        struct node *grp = rows[r]->parent;
+        if (grp && grp->st && grp->st->display == D_ROW_GROUP) {
+            /* a row group: from its first row to its last */
+            bool first = r == 0 || rows[r - 1]->parent != grp, last = r + 1 >= nr || rows[r + 1]->parent != grp;
+            if (first) grp_y = cy;
+            if (last) add_box(c, grp, x, grp_y, tw, cy + rh - grp_y);
+        }
         cy += rh + sp;
     }
     free(rows);
@@ -1454,6 +1555,7 @@ static void table_layout(struct lctx *c, struct node *t, int x, int y, int w, in
 /* per-container work arrays live on the heap: flex boxes nest deeply and the
  * loader task's stack is 64 KB */
 struct flexwork {
+    struct boxrec recs[256];
     struct node *items[256];
     int basis[256], minw[256], fw[256], span[256], hs[256];
     float grow[256], shrink[256];
@@ -1492,14 +1594,18 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
                 const struct style *ks = k->st;
                 int mt = ks->margin[0].u == U_LEN ? L(c, ks->margin[0], w) : 0, mb = ks->margin[2].u == U_LEN ? L(c, ks->margin[2], w) : 0;
                 int bw = -1;
-                if (st->align_items == 1 || st->align_items == 2) {     /* centred columns shrink to fit */
+                int al = ks->align_self ? ks->align_self - 1 : st->align_items;
+                if (al == 1 || al == 2 || al == 3) {         /* not stretched: as wide as the content */
                     int mn, mx;
                     measure(c, k, ks, &mn, &mx);
                     if (ks->width.u != U_LEN && mx < w) bw = mx;
                 }
                 struct mark m = mark_now(c);
                 int h = block_box(c, k, x, cy + mt, w, bw > 0 ? bw : 0);
-                if (bw > 0) translate(c, m, st->align_items == 1 ? (w - bw) / 2 : w - bw, 0);
+                /* centred / at the end by its real width (wider than the column too) */
+                int rw = bw > 0 ? bw : (c->last_box.box >= 0 && c->last_box.box < c->L->nboxes && c->L->boxes[c->last_box.box].n == k
+                                        ? c->L->boxes[c->last_box.box].w : w);
+                if ((al == 1 || al == 2) && rw != w) translate(c, m, al == 1 ? (w - rw) / 2 : w - rw, 0);
                 cy += mt + h + mb;
             }
             if (i + 1 < ni) cy += gapr;
@@ -1550,21 +1656,49 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
         /* one line */
         int j = i, sum = 0, used_tracks = 0;
         while (j < ni) {
-            int add = basis[j] + (j > i ? gapc : 0);
+            /* lines break on the hypothetical sizes: the basis held to the item's minimum */
+            int add = (basis[j] > minw[j] ? basis[j] : minw[j]) + (j > i ? gapc : 0);
             if (grid && used_tracks + span[j] > cols && j > i) break;
             if ((st->flex_wrap || grid) && j > i && sum + add > w + 2) break;
             sum += add;
             if (grid) used_tracks += span[j];
             j++;
         }
-        int free_sp = w - sum;
-        float tg = 0, ts = 0;
-        for (int k = i; k < j; k++) { tg += grow[k]; ts += shrink[k] * (float)basis[k]; }
-        for (int k = i; k < j; k++) {
-            fw[k] = basis[k];
-            if (free_sp > 0 && tg > 0) fw[k] += (int)((float)free_sp * grow[k] / tg);
-            else if (free_sp < 0 && ts > 0) { fw[k] += (int)((float)free_sp * shrink[k] * (float)basis[k] / ts); if (fw[k] < minw[k]) fw[k] = minw[k]; }
+        float tg = 0;
+        for (int k = i; k < j; k++) tg += grow[k];
+        /* resolve the flexible lengths (CSS Flexbox 9.7): share the free
+         * space, freeze the items that hit their minimum, share again */
+        {
+            bool frozen[256] = { 0 };
+            for (int k = i; k < j; k++) fw[k] = basis[k];
+            for (int round = 0; round < 8; round++) {
+                int fixed = 0;
+                float g = 0, sh = 0;
+                for (int k = i; k < j; k++) {
+                    fixed += k > i ? gapc : 0;
+                    if (frozen[k - i]) fixed += fw[k];
+                    else { fixed += basis[k]; g += grow[k]; sh += shrink[k] * (float)basis[k]; }
+                }
+                int fs = w - fixed;
+                bool clamped = false;
+                for (int k = i; k < j; k++) {
+                    if (frozen[k - i]) continue;
+                    fw[k] = basis[k];
+                    if (fs > 0 && g > 0) fw[k] += (int)((float)fs * grow[k] / g);
+                    else if (fs < 0 && sh > 0) fw[k] += (int)((float)fs * shrink[k] * (float)basis[k] / sh);
+                    if (fw[k] < minw[k]) { fw[k] = minw[k]; frozen[k - i] = true; clamped = true; }
+                }
+                if (!clamped) break;
+            }
         }
+#ifdef GLYPHEX_SIM
+        if (getenv("GXWEB_FLEX")) {
+            bool want = false;
+            for (int q = 0; q < n->ncls; q++) if (strstr(n->cls[q], getenv("GXWEB_FLEX"))) want = true;
+            if (want) for (int k = i; k < j; k++)
+                fprintf(stderr, "[flex] w=%d item %d basis %d minw %d grow %.2f shrink %.2f -> %d\n", w, k, basis[k], minw[k], grow[k], shrink[k], fw[k]);
+        }
+#endif
         /* still too wide without wrapping (desktop rows on a phone screen): stack instead */
         int total = 0;
         for (int k = i; k < j; k++) total += fw[k] + (k > i ? gapc : 0);
@@ -1578,13 +1712,14 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
                 measure(c, items[k], items[k]->type == N_TEXT ? st : items[k]->st, &mn, &mx);
                 if (fw[k] < Z(c, 90) && mx > fw[k] + Z(c, 20)) squeezed = true;
             }
-        if (squeezed && st->overflow_hidden) {
+        if (c->mobile) squeezed = false;           /* made for this width: shrink as a browser does */
+        if (squeezed && (st->overflow_hidden & 3)) {
             /* a carousel: keep a readable card width and let the row run off the edge */
             for (int k = i; k < j; k++) if (fw[k] < Z(c, 160)) fw[k] = basis[k] > Z(c, 160) ? (basis[k] < w * 4 / 5 ? basis[k] : w * 4 / 5) : Z(c, 160);
             total = 0;
             for (int k = i; k < j; k++) total += fw[k] + (k > i ? gapc : 0);
         }
-        if (((total > w + Z(c, 8) && !st->overflow_hidden) || (squeezed && !st->overflow_hidden)) && !grid) {
+        if (((total > w + Z(c, 8) && !(st->overflow_hidden & 3)) || (squeezed && !(st->overflow_hidden & 3))) && !grid && !c->mobile) {
             for (int k = i; k < j; k++) {
                 struct node *it = items[k];
                 if (it->type == N_TEXT) { struct iline l = { 0 }; add_text(c, &l, it->text, it->tlen, st, n); cy += inline_layout(c, &l, x, cy, w, st); free(l.it); }
@@ -1607,30 +1742,64 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
         int cx = x + lead, lh = 0;
         struct mark *marks = F->marks;
         int *hs = F->hs;
+        /* align-self, or the container's align-items: 0 stretch, 1 center, 2 end, 3 start */
+#define ALIGN_OF(it) ((it)->type == N_ELEM && (it)->st->align_self ? (it)->st->align_self - 1 : st->align_items)
+        /* a definite container height (a header bar) is the line's height when it is the only line */
+        int line_min = 0;
+        if (!st->flex_wrap && i == 0 && j == ni && st->height.u == U_LEN && st->height.pct == 0)
+            line_min = Z(c, st->height.px) - (st->border_box ? Z(c, st->border[0] + st->border[2]) + L(c, st->padding[0], w) + L(c, st->padding[2], w) : 0);
+        struct boxrec *recs = F->recs;
+        cx = x + lead;
+        lh = line_min;
         for (int k = i; k < j; k++) {
             struct node *it = items[k];
             marks[k] = mark_now(c);
             struct bfc *nb = calloc(1, sizeof(struct bfc)), *ob = c->bfc;
             if (nb) c->bfc = nb;
             int h;
+            recs[k].box = -1;
             if (it->type == N_TEXT) { struct iline l = { 0 }; add_text(c, &l, it->text, it->tlen, st, n); h = inline_layout(c, &l, cx, cy, fw[k], st); free(l.it); }
             else {
                 const struct style *ks = it->st;
                 int mt = ks->margin[0].u == U_LEN ? L(c, ks->margin[0], w) : 0, mb = ks->margin[2].u == U_LEN ? L(c, ks->margin[2], w) : 0;
                 h = block_box(c, it, cx, cy + mt, fw[k], fw[k]) + mt + mb;
+                recs[k] = c->last_box;
+                recs[k].y = mt + mb;                 /* kept: the margins */
             }
             c->bfc = ob;
-        free(nb);
+            free(nb);
             hs[k] = h;
             if (h > lh) lh = h;
             cx += fw[k] + between;
         }
-        if (st->align_items == 1 || st->align_items == 2) {
-            for (int k = j - 1; k >= i; k--) {
-                int dy = st->align_items == 1 ? (lh - hs[k]) / 2 : lh - hs[k];
-                if (dy > 0) translate(c, marks[k], 0, dy);
+        /* stretched items (the default): their box, background and side borders
+         * reach to the bottom of the line; no second layout (nested rows made
+         * that exponential) */
+        for (int k = i; k < j; k++) {
+            struct node *it = items[k];
+            if (it->type != N_ELEM || ALIGN_OF(it) != 0 || it->st->height.u == U_LEN || hs[k] >= lh || recs[k].box < 0) continue;
+            int delta = lh - hs[k];
+            struct layout *Lr = c->L;
+            struct lbox *bx = &Lr->boxes[recs[k].box];
+            if (bx->n != it) continue;
+            int bottom = bx->y + bx->h;
+            if (recs[k].bg >= 0 && recs[k].bg < Lr->nitems) Lr->items[recs[k].bg].h += delta;
+            for (int q = recs[k].d0; q < recs[k].d1 && q < Lr->nitems; q++) {
+                struct ditem *d = &Lr->items[q];
+                if (d->kind != DI_BORDER) continue;
+                if (d->y + d->h == bottom && d->h < bx->h) d->y += delta;      /* bottom border */
+                else if (d->h == bx->h) d->h += delta;                        /* left / right */
             }
+            bx->h += delta;
+            hs[k] = lh;
         }
+        for (int k = j - 1; k >= i; k--) {
+            int al = ALIGN_OF(items[k]);
+            if (al != 1 && al != 2) continue;
+            int dy = al == 1 ? (lh - hs[k]) / 2 : lh - hs[k];
+            if (dy > 0) translate(c, marks[k], 0, dy);
+        }
+#undef ALIGN_OF
         cy += lh;
         i = j;
         if (i < ni) cy += gapr;
@@ -1725,11 +1894,22 @@ __attribute__((noinline)) static int replaced_box(struct lctx *c, struct node *n
 /* Lay out a block-level element with its border box at (x + margin-left, y)
  * inside a containing block of width cw. forced_w > 0: border-box width
  * decided by the caller (cells, flex items). Returns the border-box height. */
+static void add_box(struct lctx *c, struct node *n, int x, int y, int w, int h)
+{
+    struct layout *Lb = c->L;
+    if (Lb->nboxes == Lb->bcap) {
+        int nc = Lb->bcap ? Lb->bcap * 2 : 256;
+        struct lbox *nb2 = realloc(Lb->boxes, sizeof(*nb2) * (size_t)nc);
+        if (nb2) { Lb->boxes = nb2; Lb->bcap = nc; }
+    }
+    if (Lb->nboxes < Lb->bcap) Lb->boxes[Lb->nboxes++] = (struct lbox){ n, x, y, w, h };
+}
+
 static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int forced_w)
 {
     const struct style *st = n->st;
     if (c->depth > 90) return 0;
-    if (replaced(n)) return replaced_box(c, n, x, y, forced_w > 0 ? forced_w : cw);
+    if (replaced(n)) { c->last_box.box = -1; c->last_box.bg = -1; c->last_box.d0 = c->last_box.d1 = 0; return replaced_box(c, n, x, y, forced_w > 0 ? forced_w : cw); }
     c->depth++;
     int bt = Z(c, st->border[0]), br = Z(c, st->border[1]), bb = Z(c, st->border[2]), bl = Z(c, st->border[3]);
     int pt = L(c, st->padding[0], cw), pr = L(c, st->padding[1], cw), pb = L(c, st->padding[2], cw), pl = L(c, st->padding[3], cw);
@@ -1746,7 +1926,8 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     if (forced_w <= 0) {
         if (st->max_width.u == U_LEN) { int m = L(c, st->max_width, cw) + (st->border_box ? 0 : pl + pr + bl + br); if (bw > m) bw = m; }
         if (st->min_width.u == U_LEN) { int m = L(c, st->min_width, cw) + (st->border_box ? 0 : pl + pr + bl + br); if (bw < m) bw = m; }
-        if (bw > cw && st->width.u == U_LEN && !node_is(n, "table")) bw = cw;   /* fixed widths wider than a phone screen */
+        /* fixed widths wider than a phone screen, on pages not made for phones */
+        if (bw > cw && st->width.u == U_LEN && !node_is(n, "table") && !c->mobile) bw = cw;
         int free_sp = cw - bw - ml - mr;
         bool al = st->margin[3].u == U_AUTO, ar = st->margin[1].u == U_AUTO;
         if (free_sp > 0) {
@@ -1762,6 +1943,7 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     int cx = bx + bl + pl, cy = y + bt + pt, cwid = bw - bl - br - pl - pr;
     if (cwid < 1) cwid = 1;
     add_anchor(c, n, y);
+    struct mark box_start = mark_now(c);           /* the box with its background: what relative / transform move */
     /* background first (painted below the content); height patched afterwards */
     uint8_t obg = c->bg;
     int bg_item = -1;
@@ -1808,6 +1990,9 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     }
     struct mark start = mark_now(c);
     int ch;
+    int oclamp = c->clamp_left;
+    bool oclamp_on = c->clamp_on;
+    if (st->line_clamp) { c->clamp_left = st->line_clamp; c->clamp_on = true; }
     if (st->display == D_TABLE || st->display == D_INLINE_TABLE) table_layout(c, n, cx, cy, cwid, &ch);
     else if (st->display == D_FLEX || st->display == D_INLINE_FLEX || st->display == D_GRID) ch = flex_layout(c, n, cx, cy, cwid);
     else ch = flow_children(c, n, cx, cy, cwid);
@@ -1817,6 +2002,7 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
         c->bfc = ob;
         free(nb);
     }
+    if (st->line_clamp) { c->clamp_left = oclamp; c->clamp_on = oclamp_on; }
     if (st->display == D_LIST_ITEM) list_marker(c, n, cx, start);
     if (height_set) {
         int h = L(c, st->height, c->vh) - (st->border_box ? bt + bb + pt + pb : 0);
@@ -1830,17 +2016,12 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     if (bg_item >= 0) c->L->items[bg_item].h = bh;
     c->bg = obg;
     /* borders on top */
+    int d0 = c->L->nitems;
     draw_box_decor(c, st, bx, y, bw, bh, true);
+    int d1 = c->L->nitems;
     c->link = ol;
-    {
-        struct layout *Lb = c->L;
-        if (Lb->nboxes == Lb->bcap) {
-            int nc = Lb->bcap ? Lb->bcap * 2 : 256;
-            struct lbox *nb2 = realloc(Lb->boxes, sizeof(*nb2) * (size_t)nc);
-            if (nb2) { Lb->boxes = nb2; Lb->bcap = nc; }
-        }
-        if (Lb->nboxes < Lb->bcap) Lb->boxes[Lb->nboxes++] = (struct lbox){ n, bx, y, bw, bh };
-    }
+    add_box(c, n, bx, y, bw, bh);
+    struct boxrec me = { bg_item, d0, d1, c->L->nboxes - 1, y, bh };
     if (mycb) {
         mycb->h = bh;
         run_abs(c, mycb);
@@ -1850,8 +2031,15 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     if (st->position == P_RELATIVE) {
         int dx = st->inset[3].u == U_LEN ? L(c, st->inset[3], cw) : st->inset[1].u == U_LEN ? -L(c, st->inset[1], cw) : 0;
         int dy = st->inset[0].u == U_LEN ? L(c, st->inset[0], 0) : st->inset[2].u == U_LEN ? -L(c, st->inset[2], 0) : 0;
-        if (dx || dy) translate(c, start, dx, dy);
+        if (dx || dy) translate(c, box_start, dx, dy);
     }
+    if (st->tx.px || st->tx.pct || st->ty.px || st->ty.pct) {
+        int dx = (int)lroundf(st->tx.px * c->Z + st->tx.pct * (float)bw / 100.0f);
+        int dy = (int)lroundf(st->ty.px * c->Z + st->ty.pct * (float)bh / 100.0f);
+        translate(c, box_start, dx, dy);
+    }
+    (void)start;
+    c->last_box = me;
     c->depth--;
     return bh;
 }
@@ -1902,6 +2090,7 @@ static int flow_children(struct lctx *c, struct node *n, int x, int y, int w)
             continue;
         }
         if (k->type != N_ELEM || !k->st || k->st->display == D_NONE) continue;
+        if (c->clamp_on && c->clamp_left <= 0) continue;          /* below a line clamp */
         const struct style *ks = k->st;
         if (ks->display == D_CONTENTS) {
             /* children take its place: lay them out as a nested flow without a box */
@@ -1950,6 +2139,12 @@ struct layout *layout_page(struct web_page *p)
     struct cb icb = { .x = 0, .y = 0, .w = p->width, .h = p->height };
     c.cb = &icb;
     struct node *html = p->dom->html;
+    /* a page made for phones says so; the reader view is our own layout */
+    for (struct node *m = p->dom->head ? p->dom->head->first : NULL; m && !c.reader; m = m->next) {
+        if (m->type != N_ELEM || !node_is(m, "meta") || !ci_eq(node_attr(m, "name"), "viewport")) continue;
+        const char *cv = node_attr(m, "content");
+        if (cv && ci_str(cv, "device-width")) c.mobile = true;
+    }
     int h = 0;
     if (html && html->st && html->st->display != D_NONE) {
         if (html->st->bg_alpha > 60) c.bg = html->st->bg;

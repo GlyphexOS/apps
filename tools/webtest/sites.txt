@@ -1,0 +1,22 @@
+# name                 address  (tools/webtest/webtest.py loads each in the engine and in Chromium)
+# search
+duckduckgo-home        https://duckduckgo.com/
+duckduckgo-search      https://duckduckgo.com/?q=annas+archive
+duckduckgo-html        https://html.duckduckgo.com/html/?q=annas+archive
+startpage-search       https://www.startpage.com/sp/search?query=kobo+clara+hd
+# reading
+wikipedia-article      https://en.m.wikipedia.org/wiki/E_Ink
+wikipedia-main         https://en.m.wikipedia.org/wiki/Main_Page
+gutenberg-book         https://www.gutenberg.org/ebooks/1342
+standard-ebooks        https://standardebooks.org/ebooks
+# news
+hacker-news            https://news.ycombinator.com/
+npr-text               https://text.npr.org/
+bbc-news               https://www.bbc.com/news
+guardian               https://www.theguardian.com/international
+# developer / reference
+mdn-article            https://developer.mozilla.org/en-US/docs/Web/CSS/display
+github-repo            https://github.com/GlyphexOS/GlyphexOS
+stackoverflow          https://stackoverflow.com/questions/11227809
+# web standards tests
+acid2                  https://www.webstandards.org/files/acid2/test.html

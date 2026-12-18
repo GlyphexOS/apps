@@ -85,12 +85,22 @@ void buf_adds(struct buf *b, const char *s) { buf_add(b, s, strlen(s)); }
 void buf_addc(struct buf *b, char c) { buf_add(b, &c, 1); }
 void buf_printf(struct buf *b, const char *fmt, ...)
 {
+    /* any length: long request lines (search engines put 1-2 KB in a
+     * query) and cookie headers used to be cut at 512 bytes */
     char tmp[512];
     va_list ap;
     va_start(ap, fmt);
     int n = vsnprintf(tmp, sizeof(tmp), fmt, ap);
     va_end(ap);
-    if (n > 0) buf_add(b, tmp, (size_t)n < sizeof(tmp) ? (size_t)n : sizeof(tmp) - 1);
+    if (n <= 0) return;
+    if ((size_t)n < sizeof(tmp)) { buf_add(b, tmp, (size_t)n); return; }
+    char *big = malloc((size_t)n + 1);
+    if (!big) return;
+    va_start(ap, fmt);
+    vsnprintf(big, (size_t)n + 1, fmt, ap);
+    va_end(ap);
+    buf_add(b, big, (size_t)n);
+    free(big);
 }
 void buf_free(struct buf *b) { free(b->p); b->p = NULL; b->len = b->cap = 0; }
 char *buf_cstr(struct buf *b) { if (!b->p) buf_add(b, "", 0); return b->p; }

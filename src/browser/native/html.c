@@ -6,9 +6,10 @@
  * title/textarea, named and numeric character references), and a simplified
  * tree builder: implied html/head/body, void elements, the usual implied end
  * tags (p, li, dt/dd, option, table parts), end tags that close up to the
- * matching open element. Scripts are counted and dropped (no JavaScript);
- * <noscript> content is parsed as normal markup, as in a browser with
- * scripting off; <template> content is dropped.
+ * matching open element. Scripts are kept with their source for js.c;
+ * <noscript> content is parsed as normal markup when scripting is off and
+ * dropped (raw text, as the spec says) when it is on (g_html_scripting);
+ * <template> content is dropped.
  */
 #include "web_internal.h"
 
@@ -271,6 +272,23 @@ static void open_tag(struct parser *p, struct node *n, bool self_closing)
             struct node *c = cur(p);
             if (c->tag && c->tag[0] == 'h' && c->tag[1] >= '1' && c->tag[1] <= '6' && !c->tag[2]) p->sp--;
         }
+        /* the HTML5 tree builder's implied elements: a row directly in a table
+         * gets a <tbody>, a cell directly in a table or row group a <tr>
+         * (scripts and style sheets expect "table > tbody > tr") */
+        if (!strcmp(t, "tr") || !strcmp(t, "td") || !strcmp(t, "th")) {
+            struct node *c = cur(p);
+            if (c->tag && !strcmp(c->tag, "table") && p->sp < 254) {
+                struct node *tb = new_elem(d, atom(&d->atoms, "tbody", 5));
+                append(c, tb);
+                p->stack[p->sp++] = tb;
+                c = tb;
+            }
+            if (strcmp(t, "tr") && c->tag && (!strcmp(c->tag, "tbody") || !strcmp(c->tag, "thead") || !strcmp(c->tag, "tfoot")) && p->sp < 254) {
+                struct node *tr = new_elem(d, atom(&d->atoms, "tr", 2));
+                append(c, tr);
+                p->stack[p->sp++] = tr;
+            }
+        }
         if (!strcmp(t, "a")) close_if_open(p, n->tag, scope_stop);   /* no nested links */
         if (!strcmp(t, "button")) close_if_open(p, n->tag, NULL);
         if (!strcmp(t, "form") && find_open(p, n->tag, NULL) > 0) return;
@@ -315,18 +333,27 @@ const char *node_attr(const struct node *n, const char *name)
     return NULL;
 }
 
+static void set_classes(struct dom *d, struct node *n, const char *v);
+
+/* Set an attribute; the id and the class list follow (they used not to for
+ * <html> and <body>, whose attributes arrive after the elements exist, so
+ * no rule with a class of theirs ever matched) */
 void node_set_attr(struct dom *d, struct node *n, const char *name, const char *value)
 {
     const char *a = atom_lower(&d->atoms, name, strlen(name));
+    const char *v = NULL;
     for (int i = 0; i < n->nattrs; i++)
-        if (n->attrs[i].name == a) { n->attrs[i].value = ar_strdup(&d->ar, value); return; }
-    struct attr *na = ar_alloc(&d->ar, sizeof(*na) * (size_t)(n->nattrs + 1));
-    if (n->nattrs) memcpy(na, n->attrs, sizeof(*na) * n->nattrs);
-    na[n->nattrs].name = a;
-    na[n->nattrs].value = ar_strdup(&d->ar, value);
-    n->attrs = na;
-    n->nattrs++;
-    if (a == d->a_id) n->id = atom(&d->atoms, value, strlen(value));
+        if (n->attrs[i].name == a) { v = n->attrs[i].value = ar_strdup(&d->ar, value); break; }
+    if (!v) {
+        struct attr *na = ar_alloc(&d->ar, sizeof(*na) * (size_t)(n->nattrs + 1));
+        if (n->nattrs) memcpy(na, n->attrs, sizeof(*na) * n->nattrs);
+        na[n->nattrs].name = a;
+        v = na[n->nattrs].value = ar_strdup(&d->ar, value);
+        n->attrs = na;
+        n->nattrs++;
+    }
+    if (a == d->a_id) n->id = *v ? atom(&d->atoms, v, strlen(v)) : NULL;
+    else if (a == d->a_class) set_classes(d, n, v);
 }
 
 static void set_classes(struct dom *d, struct node *n, const char *v)
@@ -338,7 +365,7 @@ static void set_classes(struct dom *d, struct node *n, const char *v)
         cnt++;
         while (*s && !isspace((unsigned char)*s)) s++;
     }
-    if (!cnt) return;
+    if (!cnt) { n->ncls = 0; return; }
     n->cls = ar_alloc(&d->ar, sizeof(*n->cls) * (size_t)cnt);
     n->ncls = 0;
     for (const char *s = v; *s;) {
@@ -391,8 +418,10 @@ void dom_index_siblings(struct node *n)
 
 /* ------------------------------------------------------------ tokenizer */
 
-static bool raw_text_tag(const char *t) { return !strcmp(t, "script") || !strcmp(t, "style") || !strcmp(t, "xmp") ||
-                                                 !strcmp(t, "iframe") || !strcmp(t, "noembed") || !strcmp(t, "noframes"); }
+bool g_html_scripting;           /* scripts will run: <noscript> is raw text (page.c sets it) */
+static bool raw_text_tag(const struct dom *d, const char *t) { return !strcmp(t, "script") || !strcmp(t, "style") || !strcmp(t, "xmp") ||
+                                                 !strcmp(t, "iframe") || !strcmp(t, "noembed") || !strcmp(t, "noframes") ||
+                                                 (d->scripting && !strcmp(t, "noscript")); }
 static bool rcdata_tag(const char *t) { return !strcmp(t, "title") || !strcmp(t, "textarea"); }
 
 int g_html_scripts;              /* scripts seen by the last parse (page.c reads it) */
@@ -497,7 +526,7 @@ static void parse_into(struct parser *P, const char *s, size_t n, const char *ur
             }
         }
         /* raw text elements: find the matching end tag */
-        if (!self && (raw_text_tag(tag) || rcdata_tag(tag))) {
+        if (!self && (raw_text_tag(d, tag) || rcdata_tag(tag))) {
             size_t tl = strlen(tag);
             const char *c = q;
             while (c < e) {
@@ -511,7 +540,8 @@ static void parse_into(struct parser *P, const char *s, size_t n, const char *ur
             size_t bl = (size_t)(c - q);
             const char *gt = c < e ? memchr(c, '>', (size_t)(e - c)) : NULL;
             q = text = gt ? gt + 1 : e;
-            if (!strcmp(tag, "script") || !strcmp(tag, "iframe") || !strcmp(tag, "noembed") || !strcmp(tag, "noframes")) {
+            if (!strcmp(tag, "script") || !strcmp(tag, "iframe") || !strcmp(tag, "noembed") || !strcmp(tag, "noframes") ||
+                !strcmp(tag, "noscript")) {
                 /* keep the element (for counting / iframes' src) without content */
                 if (strcmp(tag, "script")) open_tag(P, el, true);
                 else {
@@ -602,6 +632,7 @@ struct dom *html_parse(const char *s, size_t n, const char *url)
     append(d->doc, d->html);
     append(d->html, d->head);
     append(d->html, d->body);
+    d->scripting = g_html_scripting;
     struct parser p = { .d = d };
     p.stack[0] = d->html;
     p.stack[1] = d->head;

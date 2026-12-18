@@ -436,33 +436,38 @@ function Content:on_tap(x, y)
 end
 
 -- Scrolling (1.2, a setting and the button in the status bar): the page
--- follows the finger, drawn with the fast update while it moves and cleanly
--- when it is let go.
+-- follows the finger. While it moves, only the newest finger position is
+-- drawn (merge_moves: the toolkit drops the moves the drawing could not keep
+-- up with, so nothing piles up behind the finger), shown with the 4-gray
+-- waveform (~260 ms, no flash); when it is let go, the page is drawn again
+-- with all its grays.
+Content.merge_moves = true
 function Content:on_drag(phase, x, y)
   if not St.prefs.scroll then return end
   local e = entry()
   local p = e and e.page
   if not p then return end
-  if phase == "down" then self.drag_y, self.drag_s, self.drag_t, self.dragging = y, cur.scroll, 0, false; return end
+  if phase == "down" then self.drag_y, self.drag_s, self.dragging, self.moved = y, cur.scroll, false, false; return end
   if not self.drag_y then return end
   local st = p:status()
+  if st.state ~= "ready" and st.state ~= "done" then self.drag_y = nil; return end
   local maxs = math.max(0, (st.height or 0) - CONTENT_H)
   local ns = math.max(0, math.min(maxs, self.drag_s + (self.drag_y - y)))
   if phase == "move" then
-    if math.abs(self.drag_y - y) > 24 then self.dragging = true end
-    if self.dragging and ns ~= cur.scroll and gx.uptime() - self.drag_t > 120 then
+    if not self.dragging and math.abs(self.drag_y - y) > 20 then self.dragging = true end
+    if self.dragging and ns ~= cur.scroll then
       cur.scroll = ns
-      self.drag_t = gx.uptime()
+      self.moved = true
       content:draw(); statusbar:draw()
-      ui.request_refresh("fast")
+      ui.request_refresh("typing")
     end
   elseif phase == "up" then
-    if self.dragging then
+    if self.dragging and (ns ~= cur.scroll or self.moved) then
       cur.scroll = ns
       content:draw(); statusbar:draw()
       ui.request_refresh("text")
     end
-    self.drag_y = nil
+    self.drag_y, self.dragging, self.moved = nil, false, false
   end
 end
 

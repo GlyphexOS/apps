@@ -305,6 +305,8 @@ static void serialize(struct buf *b, const struct node *n, bool self)
     if (n->type == N_ELEM && self && !(n->flags & NF_FRAGMENT)) buf_printf(b, "</%s>", n->tag);
 }
 
+void dom_serialize(struct buf *b, const struct node *n) { serialize(b, n, true); }
+
 static void text_of(const struct node *n, struct buf *b)
 {
     if (n->type == N_TEXT) { if (!(n->flags & NF_COMMENT)) buf_add(b, n->text, n->tlen); return; }
@@ -440,20 +442,7 @@ static JSValue s_str(JSContext *ctx, JSValueConst this_val, JSValueConst val, in
         break;
     case S_ID: node_set_attr(d, n, "id", s); js_mark_dirty(jp, true); break;
     case S_CLASS: {
-        node_set_attr(d, n, "class", s);
-        /* refresh the class atoms the selector matcher uses */
-        int cnt = 0;
-        for (const char *q = s; *q;) { while (isspace((unsigned char)*q)) q++; if (!*q) break; cnt++; while (*q && !isspace((unsigned char)*q)) q++; }
-        n->cls = cnt ? ar_alloc(&d->ar, sizeof(*n->cls) * (size_t)cnt) : NULL;
-        n->ncls = 0;
-        for (const char *q = s; *q;) {
-            while (isspace((unsigned char)*q)) q++;
-            if (!*q) break;
-            const char *e = q;
-            while (*e && !isspace((unsigned char)*e)) e++;
-            n->cls[n->ncls++] = atom(&d->atoms, q, (size_t)(e - q));
-            q = e;
-        }
+        node_set_attr(d, n, "class", s);           /* the class atoms follow (html.c) */
         js_mark_dirty(jp, true);
         break;
     }
@@ -922,7 +911,7 @@ static JSValue m_computed(JSContext *ctx, JSValueConst this_val, int argc, JSVal
     else if (!strcmp(prop, "text-align")) {
         static const char *const an[] = { "left", "right", "center", "justify" };
         snprintf(out, sizeof(out), "%s", an[st->align < 4 ? st->align : 0]);
-    } else if (!strcmp(prop, "overflow")) snprintf(out, sizeof(out), "%s", st->overflow_hidden ? "hidden" : "visible");
+    } else if (!strcmp(prop, "overflow")) snprintf(out, sizeof(out), "%s", (st->overflow_hidden & 3) ? "hidden" : (st->overflow_hidden & 4) ? "auto" : "visible");
     else if (!strcmp(prop, "box-sizing")) snprintf(out, sizeof(out), "%s", st->border_box ? "border-box" : "content-box");
     else if (!strcmp(prop, "z-index")) snprintf(out, sizeof(out), "%d", st->z_index);
     else if (!strcmp(prop, "width") || !strcmp(prop, "height")) {

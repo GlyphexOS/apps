@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.3.0 (2026-12-18)
+
+- **Scrolling** follows the finger smoothly: only the newest position is drawn, with the quick
+  4-gray update, and the page is drawn cleanly when you let go. Before, every small movement
+  was drawn one after another and the page kept moving for seconds after your finger.
+- **DuckDuckGo** opens its full site, as in a phone's browser: search box, tabs, filters,
+  results with site icons. DuckDuckGo Lite is still in the list of search engines.
+- Sites built for phones look much closer to a phone's browser:
+  - classes on the page's `<html>` and `<body>` were ignored, so many sites lost their layout;
+  - rows of buttons and menus stay side by side and share the width as in other browsers;
+  - lines are as tall as the page says (they were about a fifth taller);
+  - design systems with hundreds of colour and size settings lost most of them;
+  - tables: spacing, row heights and alignment as in other browsers;
+  - sizes worked out with `calc()` (multiplying and dividing) came out wrong, some text
+    tiny;
+  - rows that should wrap to a new line (a sidebar below the text) squeezed the text
+    into a sliver instead;
+  - parts of a page that scroll by themselves are now part of the page: turn the page to
+    read them.
+- Sites built with Next.js and many others could keep the reader busy for many seconds
+  after loading (a script was started again for every picture and script that loaded):
+  they are ready at once now.
+- Titles and snippets cut to a few lines end in "…", as the site intends.
+- Menus and panels a site slides out of sight stay out of sight.
+- Long search and shop addresses (over 500 characters) were cut and the site answered with an
+  error.
+- Big scripts are kept compiled in the browser's cache, so script-heavy sites open faster the
+  next time (not in private browsing).
+- Pages whose scripts build them no longer show "This page is still building itself" once
+  they are built.
+
 ## 1.2.0 (2026-12-17)
 
 - **Scrolling**: drag pages up and down instead of turning them, switched with the button in

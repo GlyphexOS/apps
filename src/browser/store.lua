@@ -9,7 +9,8 @@ local web = require("web")
 local St = {}
 
 St.ENGINES = {
-  { id = "duckduckgo", name = "DuckDuckGo", url = "https://html.duckduckgo.com/html/?q=" },
+  -- 1.3: the full site (its scripts run here now); without JavaScript its own <noscript> goes to the HTML version
+  { id = "duckduckgo", name = "DuckDuckGo", url = "https://duckduckgo.com/?q=" },
   { id = "ddg_lite", name = tr("DuckDuckGo Lite"), url = "https://lite.duckduckgo.com/lite/?q=" },
   { id = "mojeek", name = "Mojeek", url = "https://www.mojeek.com/search?q=" },
   { id = "startpage", name = "Startpage", url = "https://www.startpage.com/sp/search?query=" },

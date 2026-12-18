@@ -40,19 +40,19 @@ enum {
     PR_LETTER_SPACING, PR_WORD_SPACING, PR_OPACITY, PR_FLEX_DIRECTION, PR_FLEX_WRAP, PR_FLEX_FLOW, PR_FLEX,
     PR_FLEX_GROW, PR_FLEX_SHRINK, PR_FLEX_BASIS, PR_JUSTIFY, PR_ALIGN_ITEMS, PR_Z_INDEX, PR_CONTENT, PR_GRID_COLS,
     PR_GAP, PR_ROW_GAP, PR_COL_GAP, PR_MARGIN_INLINE, PR_MARGIN_BLOCK, PR_PADDING_INLINE, PR_PADDING_BLOCK,
-    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_BG_SIZE, PR_COUNT
+    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_BG_SIZE, PR_ALIGN_SELF, PR_BORDER_COLLAPSE, PR_BORDER_SPACING, PR_LINE_CLAMP, PR_BOX_ORIENT, PR_TEXT_OVERFLOW, PR_TRANSFORM, PR_TRANSLATE, PR_COUNT
 };
 
 static const struct { const char *name; uint8_t id; } props[] = {
-    { "align-items", PR_ALIGN_ITEMS }, { "background", PR_BG }, { "background-color", PR_BG_COLOR },
+    { "align-items", PR_ALIGN_ITEMS }, { "align-self", PR_ALIGN_SELF }, { "background", PR_BG }, { "background-color", PR_BG_COLOR },
     { "background-image", PR_BG_IMAGE }, { "background-size", PR_BG_SIZE }, { "border", PR_BORDER }, { "border-bottom", PR_BB },
-    { "border-bottom-color", PR_BBC }, { "border-bottom-style", PR_BBS }, { "border-bottom-width", PR_BBW },
+    { "border-bottom-color", PR_BBC }, { "border-bottom-style", PR_BBS }, { "border-bottom-width", PR_BBW }, { "border-collapse", PR_BORDER_COLLAPSE },
     { "border-color", PR_BORDER_COLOR }, { "border-left", PR_BL }, { "border-left-color", PR_BLC },
     { "border-left-style", PR_BLS }, { "border-left-width", PR_BLW }, { "border-right", PR_BR },
-    { "border-right-color", PR_BRC }, { "border-right-style", PR_BRS }, { "border-right-width", PR_BRW },
+    { "border-right-color", PR_BRC }, { "border-right-style", PR_BRS }, { "border-right-width", PR_BRW }, { "border-spacing", PR_BORDER_SPACING },
     { "border-style", PR_BORDER_STYLE }, { "border-top", PR_BT }, { "border-top-color", PR_BTC },
     { "border-top-style", PR_BTS }, { "border-top-width", PR_BTW }, { "border-width", PR_BORDER_WIDTH },
-    { "bottom", PR_BOTTOM }, { "box-sizing", PR_BOX_SIZING }, { "clear", PR_CLEAR }, { "clip", PR_CLIP },
+    { "bottom", PR_BOTTOM }, { "box-orient", PR_BOX_ORIENT }, { "box-sizing", PR_BOX_SIZING }, { "clear", PR_CLEAR }, { "clip", PR_CLIP },
     { "clip-path", PR_CLIP }, { "color", PR_COLOR }, { "column-gap", PR_COL_GAP }, { "content", PR_CONTENT },
     { "display", PR_DISPLAY }, { "flex", PR_FLEX }, { "flex-basis", PR_FLEX_BASIS },
     { "flex-direction", PR_FLEX_DIRECTION }, { "flex-flow", PR_FLEX_FLOW }, { "flex-grow", PR_FLEX_GROW },
@@ -62,7 +62,7 @@ static const struct { const char *name; uint8_t id; } props[] = {
     { "grid-column", PR_GRID_COLUMN }, { "grid-column-end", PR_GRID_COL_END }, { "grid-template-columns", PR_GRID_COLS },
     { "height", PR_HEIGHT }, { "inset", PR_INSET },
     { "justify-content", PR_JUSTIFY }, { "left", PR_LEFT }, { "letter-spacing", PR_LETTER_SPACING },
-    { "line-height", PR_LINE_HEIGHT }, { "list-style", PR_LIST_STYLE }, { "list-style-type", PR_LIST_STYLE_TYPE },
+    { "line-clamp", PR_LINE_CLAMP }, { "line-height", PR_LINE_HEIGHT }, { "list-style", PR_LIST_STYLE }, { "list-style-type", PR_LIST_STYLE_TYPE },
     { "margin", PR_MARGIN }, { "margin-block", PR_MARGIN_BLOCK }, { "margin-block-end", PR_MB },
     { "margin-block-start", PR_MT }, { "margin-bottom", PR_MB }, { "margin-inline", PR_MARGIN_INLINE },
     { "margin-inline-end", PR_MR }, { "margin-inline-start", PR_ML }, { "margin-left", PR_ML },
@@ -75,8 +75,8 @@ static const struct { const char *name; uint8_t id; } props[] = {
     { "padding-inline-end", PR_PR }, { "padding-inline-start", PR_PL }, { "padding-left", PR_PL },
     { "padding-right", PR_PR }, { "padding-top", PR_PT }, { "position", PR_POSITION }, { "right", PR_RIGHT },
     { "row-gap", PR_ROW_GAP }, { "text-align", PR_TEXT_ALIGN }, { "text-decoration", PR_TEXT_DECORATION },
-    { "text-decoration-line", PR_TEXT_DECORATION }, { "text-indent", PR_TEXT_INDENT },
-    { "text-transform", PR_TEXT_TRANSFORM }, { "top", PR_TOP }, { "vertical-align", PR_VERTICAL_ALIGN },
+    { "text-decoration-line", PR_TEXT_DECORATION }, { "text-indent", PR_TEXT_INDENT }, { "text-overflow", PR_TEXT_OVERFLOW },
+    { "text-transform", PR_TEXT_TRANSFORM }, { "top", PR_TOP }, { "transform", PR_TRANSFORM }, { "translate", PR_TRANSLATE }, { "vertical-align", PR_VERTICAL_ALIGN },
     { "visibility", PR_VISIBILITY }, { "white-space", PR_WHITE_SPACE }, { "width", PR_WIDTH },
     { "word-spacing", PR_WORD_SPACING }, { "z-index", PR_Z_INDEX },
 };
@@ -668,15 +668,30 @@ static int parse_decls(struct ctx *c, const char *s, const char *e, struct decl 
     return n;
 }
 
+/* at most one declaration per ';' (design systems put several hundred
+ * custom properties in one :root rule; 128 used to be the limit) */
+static int max_decls(const char *s, const char *e)
+{
+    int n = 1;
+    for (; s < e; s++) if (*s == ';') n++;
+    return n;
+}
+
 static struct rule *make_rule(struct ctx *c, const char *s, const char *e)
 {
-    struct decl tmp[128];
-    int n = parse_decls(c, s, e, tmp, 128);
-    if (!n) return NULL;
-    struct rule *r = ar_alloc(&c->d->ar, sizeof(*r));
-    r->d = ar_alloc(&c->d->ar, sizeof(*r->d) * (size_t)n);
-    memcpy(r->d, tmp, sizeof(tmp[0]) * (size_t)n);
-    r->nd = n;
+    struct decl stack[64];
+    int cap = max_decls(s, e);
+    struct decl *tmp = cap <= 64 ? stack : malloc(sizeof(*tmp) * (size_t)cap);
+    if (!tmp) return NULL;
+    int n = parse_decls(c, s, e, tmp, cap);
+    struct rule *r = NULL;
+    if (n) {
+        r = ar_alloc(&c->d->ar, sizeof(*r));
+        r->d = ar_alloc(&c->d->ar, sizeof(*r->d) * (size_t)n);
+        memcpy(r->d, tmp, sizeof(tmp[0]) * (size_t)n);
+        r->nd = n;
+    }
+    if (tmp != stack) free(tmp);
     return r;
 }
 
@@ -1157,8 +1172,9 @@ static bool parse_len_tok(const char **ps, const struct vctx *v, struct len *out
     return true;
 }
 
-/* sum / difference of products: "100% - 2 * 1rem" */
-static bool calc_term(const char **ps, const struct vctx *v, struct len *out)
+/* one value of a calc() product: a length, a number or a bracketed sum;
+ * *num tells a plain number ("2") from a length ("2px") */
+static bool calc_factor(const char **ps, const struct vctx *v, struct len *out, bool *num)
 {
     const char *s = *ps;
     while (isspace((unsigned char)*s)) s++;
@@ -1167,17 +1183,42 @@ static bool calc_term(const char **ps, const struct vctx *v, struct len *out)
         if (!calc_expr(&s, v, out)) return false;
         while (*s && *s != ')') s++;
         if (*s) s++;
-    } else if (!parse_len_tok(&s, v, out)) return false;
+        *num = false;                              /* a sum: treated as a length */
+        /* a bracketed product of numbers stays a number: "(0.9 * 16)" */
+        const char *q = *ps;
+        while (isspace((unsigned char)*q)) q++;
+        bool letters = false;
+        for (const char *r = q; r < s; r++) if (isalpha((unsigned char)*r) || *r == '%') { letters = true; break; }
+        *num = !letters;
+    } else {
+        const char *t0 = s;
+        if (!parse_len_tok(&s, v, out)) return false;
+        bool letters = false;
+        for (const char *r = t0; r < s; r++) if (isalpha((unsigned char)*r) || *r == '%') { letters = true; break; }
+        *num = !letters && !(t0[0] == 'c' || t0[0] == 'm');
+    }
+    *ps = s;
+    return true;
+}
+
+/* a product, left to right: "13 / 14 * 1rem" is (13 / 14) * 1rem */
+static bool calc_term(const char **ps, const struct vctx *v, struct len *out)
+{
+    const char *s = *ps;
+    bool num;
+    if (!calc_factor(&s, v, out, &num)) return false;
     for (;;) {
         const char *t = s;
         while (isspace((unsigned char)*t)) t++;
         if (*t != '*' && *t != '/') break;
         char op = *t++;
         struct len r;
-        if (!calc_term(&t, v, &r)) return false;
-        float k = r.px;                            /* unitless factor */
-        if (op == '*') { out->px *= k; out->pct *= k; }
-        else if (k != 0) { out->px /= k; out->pct /= k; }
+        bool rnum;
+        if (!calc_factor(&t, v, &r, &rnum)) return false;
+        if (op == '*') {
+            if (num && !rnum) { float k = out->px; *out = r; out->px *= k; out->pct *= k; num = false; }
+            else { float k = r.px; out->px *= k; out->pct *= k; }
+        } else if (r.px != 0) { out->px /= r.px; out->pct /= r.px; }
         s = t;
     }
     *ps = s;
@@ -1364,13 +1405,16 @@ static uint8_t display_of(const char *v, bool *ok)
     return D_INLINE;
 }
 
-struct apply_ctx { struct style *st; const struct style *parent; struct vctx vc; struct node *n; struct dom *d; };
+struct apply_ctx { struct style *st; const struct style *parent; struct vctx vc; struct node *n; struct dom *d; bool var_failed; };
 
+#ifdef GLYPHEX_SIM
+static bool g_why;
+#endif
 /* substitute var(--x, fallback) recursively */
 static const char *subst_vars(struct apply_ctx *a, const char *v, char *out, size_t n, int depth)
 {
     if (!strstr(v, "var(")) return v;
-    if (depth > 6) return "";
+    if (depth > 6) { a->var_failed = true; return ""; }
     size_t k = 0;
     const char *s = v;
     while (*s && k + 1 < n) {
@@ -1390,6 +1434,10 @@ static const char *subst_vars(struct apply_ctx *a, const char *v, char *out, siz
             for (struct custom_prop *cp = a->st->vars; cp && name; cp = cp->next) if (cp->name == name) { val = cp->value; break; }
             char fb[512];
             if (!val && comma < e) { snprintf(fb, sizeof(fb), "%.*s", (int)(e - comma - 1), comma + 1); val = fb; }
+            if (!val) a->var_failed = true;              /* invalid at computed-value time */
+#ifdef GLYPHEX_SIM
+            if (!val && g_why) fprintf(stderr, "[why]  var %.*s: not defined\n", (int)(ne - p), p);
+#endif
             if (val) {
                 char inner[1024];
                 const char *r = subst_vars(a, val, inner, sizeof(inner), depth + 1);
@@ -1418,7 +1466,17 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
     struct style *st = a->st;
     const struct style *ps = a->parent;
     char sub[1024];
+    a->var_failed = false;
     const char *v = subst_vars(a, raw, sub, sizeof(sub), 0);
+    if (a->var_failed) {
+        /* a var() with no value and no fallback: the declaration is not
+         * dropped but makes the property "unset" (inherited ones inherit) */
+        bool inh = prop == PR_COLOR || prop == PR_FONT_SIZE || prop == PR_FONT_FAMILY || prop == PR_FONT_WEIGHT ||
+                   prop == PR_FONT_STYLE || prop == PR_LINE_HEIGHT || prop == PR_LETTER_SPACING || prop == PR_WORD_SPACING ||
+                   prop == PR_TEXT_ALIGN || prop == PR_TEXT_INDENT || prop == PR_TEXT_TRANSFORM || prop == PR_WHITE_SPACE ||
+                   prop == PR_VISIBILITY || prop == PR_LIST_STYLE || prop == PR_LIST_STYLE_TYPE;
+        v = inh ? "inherit" : "initial";
+    }
     while (isspace((unsigned char)*v)) v++;
     if (!*v) return;
     bool inherit = kw(v, "inherit");
@@ -1455,7 +1513,7 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
         else if (kw(v, "normal")) st->weight = 400;
         else if (isdigit((unsigned char)*v)) st->weight = (uint16_t)atoi(v);
         break;
-    case PR_FONT_SIZE: { float f = font_size_of(v, ps->font_size, a->vc.rem, vc, &ok); if (inherit) st->font_size = ps->font_size; else if (ok && f > 0) st->font_size = f; break; }
+    case PR_FONT_SIZE: { float f = font_size_of(v, ps->font_size, a->vc.rem, vc, &ok); if (inherit) st->font_size = ps->font_size; else if (ok && f >= 0) st->font_size = f; break; }
     case PR_FONT: {
         if (inherit) { st->font_size = ps->font_size; st->family = ps->family; st->weight = ps->weight; st->italic = ps->italic; break; }
         if (kw(v, "caption") || kw(v, "menu") || kw(v, "message-box") || kw(v, "small-caption") || kw(v, "status-bar") || kw(v, "icon")) break;
@@ -1606,15 +1664,22 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
                      ? VA_TOP : kw(v, "bottom") || kw(v, "text-bottom") ? VA_BOTTOM : VA_BASELINE;
         break;
     case PR_OVERFLOW: case PR_OVERFLOW_X: case PR_OVERFLOW_Y: {
-        /* bit 1: clips horizontally, bit 2: vertically ("overflow: hidden auto" = x y) */
+        /* bit 1: clips horizontally, bit 2: vertically ("overflow: hidden auto" = x y),
+         * bit 4: scrolls vertically. Nothing scrolls inside a box on paper: a
+         * vertical scroll area (whole pages of app-like sites) grows to its content
+         * and the page gets longer; it still is its own formatting context. */
         char t[2][128];
         int n = split_ws(v, t, 2);
         if (!n) break;
         bool cx = kw(t[0], "hidden") || kw(t[0], "clip") || kw(t[0], "auto") || kw(t[0], "scroll");
-        bool cy = n == 2 ? (kw(t[1], "hidden") || kw(t[1], "clip") || kw(t[1], "auto") || kw(t[1], "scroll")) : cx;
-        if (prop == PR_OVERFLOW_X) st->overflow_hidden = (uint8_t)((st->overflow_hidden & 2) | (cx ? 1 : 0));
-        else if (prop == PR_OVERFLOW_Y) st->overflow_hidden = (uint8_t)((st->overflow_hidden & 1) | (cx ? 2 : 0));
-        else st->overflow_hidden = (uint8_t)((cx ? 1 : 0) | (cy ? 2 : 0));
+        const char *yv = n == 2 ? t[1] : t[0];
+        bool cy = kw(yv, "hidden") || kw(yv, "clip"), sy = kw(yv, "auto") || kw(yv, "scroll") || kw(yv, "overlay");
+        uint8_t ybits = (uint8_t)((cy ? 2 : 0) | (sy ? 4 : 0));
+        if (prop == PR_OVERFLOW_X) st->overflow_hidden = (uint8_t)((st->overflow_hidden & 6) | (cx ? 1 : 0));
+        else if (prop == PR_OVERFLOW_Y) {
+            cy = kw(t[0], "hidden") || kw(t[0], "clip"); sy = kw(t[0], "auto") || kw(t[0], "scroll") || kw(t[0], "overlay");
+            st->overflow_hidden = (uint8_t)((st->overflow_hidden & 1) | (cy ? 2 : 0) | (sy ? 4 : 0));
+        } else st->overflow_hidden = (uint8_t)((cx ? 1 : 0) | ybits);
         break;
     }
     case PR_CLIP: if (ci_str(v, "rect(0") || ci_str(v, "inset(50%") || ci_str(v, "rect(1px")) { st->overflow_hidden = 3; st->width = (struct len){ 1, 0, U_LEN }; st->height = st->width; st->visibility = 1; } break;
@@ -1644,6 +1709,57 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
     case PR_FLEX_BASIS: apply_len(&st->flex_basis, v, vc); break;
     case PR_JUSTIFY: st->justify = ci_str(v, "center") ? 1 : ci_str(v, "end") || ci_str(v, "right") ? 2 : ci_str(v, "between") ? 3 : ci_str(v, "around") || ci_str(v, "evenly") ? 4 : 0; break;
     case PR_ALIGN_ITEMS: st->align_items = ci_str(v, "center") ? 1 : ci_str(v, "end") ? 2 : ci_str(v, "stretch") || ci_str(v, "normal") ? 0 : 3; break;
+    case PR_TRANSFORM: case PR_TRANSLATE: {
+        /* only the moves count (translate / translateX / translateY / translate3d, and the
+         * translate property): they slide menus and banners out of sight; scale and rotate
+         * change nothing in the layout of a browser either */
+        struct len tx = { 0, 0, U_LEN }, ty = { 0, 0, U_LEN };
+        const char *q = v;
+        if (prop == PR_TRANSLATE) {
+            char tok[3][128];
+            int nt = split_ws(v, tok, 3);
+            bool ok1 = true, ok2 = true;
+            if (nt >= 1) tx = parse_len(tok[0], vc, &ok1);
+            if (nt >= 2) ty = parse_len(tok[1], vc, &ok2);
+            if (!ok1 || !ok2 || tx.u != U_LEN) { tx = (struct len){ 0, 0, U_LEN }; ty = tx; }
+        } else while ((q = strstr(q, "translate"))) {
+            q += 9;
+            char axis = 0;
+            if (*q == 'X' || *q == 'x') axis = 'x', q++;
+            else if (*q == 'Y' || *q == 'y') axis = 'y', q++;
+            else if (*q == 'Z' || *q == 'z') { q++; continue; }
+            else if (!strncmp(q, "3d", 2)) q += 2;
+            if (*q != '(') continue;
+            q++;
+            struct len ta = { 0, 0, U_LEN }, b = { 0, 0, U_LEN };
+            const char *t = q;
+            bool ok1 = parse_len_tok(&t, vc, &ta);
+            while (*t == ' ') t++;
+            bool ok2 = false;
+            if (*t == ',') { t++; while (*t == ' ') t++; ok2 = parse_len_tok(&t, vc, &b); }
+            if (!ok1) continue;
+            if (axis == 'x') { tx.px += ta.px; tx.pct += ta.pct; }
+            else if (axis == 'y') { ty.px += ta.px; ty.pct += ta.pct; }
+            else { tx.px += ta.px; tx.pct += ta.pct; if (ok2) { ty.px += b.px; ty.pct += b.pct; } }
+        }
+        if (prop == PR_TRANSFORM && (inherit || initial || kw(v, "none"))) tx = ty = (struct len){ 0, 0, U_LEN };
+        st->tx = tx; st->ty = ty;
+        break;
+    }
+    case PR_LINE_CLAMP: { int k = atoi(v); st->line_clamp = (uint8_t)(k > 0 && k < 250 ? k : 0); break; }
+    case PR_BOX_ORIENT: st->box_vertical = kw(v, "vertical") || kw(v, "block-axis"); break;
+    case PR_TEXT_OVERFLOW: st->ellipsis = kw(v, "ellipsis"); break;
+    case PR_BORDER_COLLAPSE: st->bcollapse = inherit ? ps->bcollapse : kw(v, "collapse"); break;
+    case PR_BORDER_SPACING: {                      /* inherited; the first (horizontal) length is used for both */
+        if (inherit) { st->bspacing = ps->bspacing; break; }
+        struct len l = parse_len(v, vc, &ok);
+        if (ok && l.u == U_LEN) st->bspacing = l.px;
+        break;
+    }
+    case PR_ALIGN_SELF:                            /* 0 auto (the container's align-items), else 1 + its code */
+        st->align_self = kw(v, "auto") || inherit || initial ? 0 : ci_str(v, "center") ? 2 : ci_str(v, "end") ? 3
+                         : ci_str(v, "stretch") || ci_str(v, "normal") ? 1 : 4;
+        break;
     case PR_Z_INDEX: st->z_index = atoi(v); break;
     case PR_GRID_COLS: {
         int cols = 0;
@@ -1787,6 +1903,7 @@ static void init_style(struct style *st, const struct style *ps)
     st->font_size = ps->font_size; st->line_height = ps->line_height; st->align = ps->align; st->ws = ps->ws;
     st->visibility = ps->visibility; st->list = ps->list; st->tt = ps->tt; st->indent = ps->indent;
     st->letter_spacing = ps->letter_spacing; st->word_spacing = ps->word_spacing; st->vars = ps->vars;
+    st->bcollapse = ps->bcollapse; st->bspacing = ps->bspacing;
     st->underline = ps->underline; st->strike = ps->strike;
     /* initial values */
     st->display = D_INLINE;
@@ -1858,12 +1975,39 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
     lookup(ix->by_tag, ix->ntag, n->tag, n);
     for (int i = 0; i < ix->nany; i++) consider(ix->any[i], n);
     if (g_nm > 1) qsort(g_m, (size_t)g_nm, sizeof(*g_m), cmp_match);
-    struct decl inl[64];
+#ifdef GLYPHEX_SIM
+    /* GXWEB_WHY=name: the declarations that reach elements with this id or
+     * class, in cascade order (debugging the engine against real sites) */
+    const char *why = getenv("GXWEB_WHY");
+    bool explain = false;
+    if (why) {
+        if (n->id && !strcmp(n->id, why)) explain = true;
+        for (int i = 0; i < n->ncls; i++) if (!strcmp(n->cls[i], why)) explain = true;
+    }
+    g_why = explain;
+    if (explain) {
+        fprintf(stderr, "[why] <%s id=%s> %d rules\n", n->tag, n->id ? n->id : "", g_nm);
+        for (int i = 0; i < g_nm; i++) {
+            fprintf(stderr, "[why]  spec %06x%s:", g_m[i].key_hi & 0xffffff, g_m[i].pe ? " (pseudo)" : "");
+            for (int k = 0; k < g_m[i].nd; k++) {
+                const struct decl *x = &g_m[i].d[k];
+                const char *pn = x->name ? x->name : "?";
+                for (size_t q = 0; !x->name && q < sizeof(props) / sizeof(props[0]); q++) if (props[q].id == x->prop) { pn = props[q].name; break; }
+                fprintf(stderr, " %s:%s%s;", pn, x->value, x->important ? " !important" : "");
+            }
+            fputc('\n', stderr);
+        }
+    }
+#endif
+    struct decl inl_stack[32], *inl = inl_stack;
     int ninl = 0;
     const char *sa = author ? node_attr(n, d->a_style) : NULL;
     if (sa && *sa) {
         struct ctx c = { .d = d };
-        ninl = parse_decls(&c, sa, sa + strlen(sa), inl, 64);
+        int cap = max_decls(sa, sa + strlen(sa));
+        if (cap > 32) inl = malloc(sizeof(*inl) * (size_t)cap);
+        if (!inl) { inl = inl_stack; cap = 32; }
+        ninl = parse_decls(&c, sa, sa + strlen(sa), inl, cap);
     }
     struct style *st = ar_alloc(&d->ar, sizeof(*st));
     init_style(st, ps);
@@ -1876,6 +2020,14 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
         const char *al = node_attr(n, "align");
         if (al && (node_is(n, "img") || node_is(n, "table"))) st->fl = ci_eq(al, "left") ? FL_LEFT : ci_eq(al, "right") ? FL_RIGHT : st->fl;
         else if (al && !node_is(n, "table")) apply(&a, PR_TEXT_ALIGN, al);
+        if (node_is(n, "table")) {
+            const char *cs = node_attr(n, "cellspacing");
+            if (cs) { char b[32]; snprintf(b, sizeof(b), "%dpx", atoi(cs)); apply(&a, PR_BORDER_SPACING, b); }
+        }
+        const char *va = node_attr(n, "valign");
+        if (va && (node_is(n, "td") || node_is(n, "th") || node_is(n, "tr") || node_is(n, "tbody") || node_is(n, "thead") ||
+                   node_is(n, "tfoot"))) apply(&a, PR_VERTICAL_ALIGN, va);
+        if (h && (node_is(n, "tr") || node_is(n, "td") || node_is(n, "th"))) apply_len(&st->height, h, &a.vc);
         const char *bg = node_attr(n, "bgcolor");
         if (bg) apply(&a, PR_BG_COLOR, bg);
         const char *col = node_attr(n, "color");
@@ -1900,10 +2052,12 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
                     }
                     if (pass == 0) {
                         if (x->prop != PR_NONE) continue;
+                        /* kept as written: resolved below, when all of this
+                         * element's custom properties are known (they may
+                         * use ones declared after them) */
                         struct custom_prop *cp = ar_alloc(&d->ar, sizeof(*cp));
                         cp->name = x->name;
-                        char sub[1024];
-                        cp->value = ar_strdup(&d->ar, subst_vars(&a, x->value, sub, sizeof(sub), 0));
+                        cp->value = x->value;
                         cp->next = st->vars;
                         st->vars = cp;
                     } else if (pass == 1) {
@@ -1918,19 +2072,46 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
                 }
             }
         }
+        if (pass == 0) {
+            /* this element's own custom properties, with var() substituted:
+             * children inherit the computed values */
+            int nown = 0;
+            for (struct custom_prop *cp = st->vars; cp && cp != ps->vars; cp = cp->next) nown++;
+            if (nown) {
+                const char **res = malloc(sizeof(*res) * (size_t)nown);
+                int i = 0;
+                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) {
+                    char sub[1024];
+                    res[i] = strstr(cp->value, "var(") ? ar_strdup(&d->ar, subst_vars(&a, cp->value, sub, sizeof(sub), 0)) : cp->value;
+                }
+                i = 0;
+                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) cp->value = res[i];
+                free(res);
+            }
+        }
         if (pass == 1) a.vc.em = st->font_size;
     }
-    if (st->font_size < 1) st->font_size = 1;
+    if (st->font_size < 0) st->font_size = 0;      /* 0 is allowed: no text (gaps between inline-blocks) */
     /* fix-ups */
     if (n->parent && n->parent->type == N_DOC) a.vc.rem = st->font_size;
-    if ((st->fl || st->position == P_ABSOLUTE || st->position == P_FIXED) && st->display != D_NONE) {
+    /* children of flex and grid containers are blockified (CSS Display 3) */
+    bool flex_item = n->parent && n->parent->type == N_ELEM && (ps->display == D_FLEX || ps->display == D_INLINE_FLEX || ps->display == D_GRID);
+    if ((st->fl || st->position == P_ABSOLUTE || st->position == P_FIXED || flex_item) && st->display != D_NONE && st->display != D_CONTENTS) {
         if (st->display == D_INLINE || st->display == D_INLINE_BLOCK || st->display == D_CELL || st->display == D_ROW ||
             st->display == D_ROW_GROUP) st->display = D_BLOCK;
         else if (st->display == D_INLINE_FLEX) st->display = D_FLEX;
         else if (st->display == D_INLINE_TABLE) st->display = D_TABLE;
     }
+    if (inl != inl_stack) free(inl);
+    /* the old flexbox (-webkit-box) with a line clamp: a block whose lines
+     * are cut (what every browser does with it) */
+    if (st->line_clamp && st->display == D_FLEX && st->box_vertical) st->display = D_BLOCK;
     if (n->flags & NF_HIDDEN) st->display = D_NONE;
     if (node_attr(n, "hidden") && !ci_eq(node_attr(n, "hidden"), "until-found")) st->display = D_NONE;
+#ifdef GLYPHEX_SIM
+    if (explain) fprintf(stderr, "[why]  => display %d position %d width %.1f%s height %.1f%s font %.1f bg_url %s\n", st->display, st->position,
+                         st->width.px, st->width.pct ? "+%" : "", st->height.px, st->height.pct ? "+%" : "", st->font_size, st->bg_url ? st->bg_url : "-");
+#endif
     return st;
 }
 
@@ -1971,10 +2152,10 @@ const char g_ua_css[] =
     "head,script,style,link,meta,title,template,noembed,noframes,param,datalist,area,base,canvas,video,audio,"
     "object,embed,iframe,map,source,track,dialog:not([open]),input[type=hidden],[hidden],picture>source{display:none}"
     "svg{display:inline-block}svg *{display:none}li{display:list-item}table{display:table;border-collapse:separate;border-spacing:2px;text-align:left}caption{display:table-caption;text-align:center}"
-    "thead,tbody,tfoot{display:table-row-group}tr{display:table-row}td,th{display:table-cell;padding:1px 4px}"
+    "thead,tbody,tfoot{display:table-row-group}tr{display:table-row}td,th{display:table-cell;padding:1px}"
     "th{font-weight:bold;text-align:center}col,colgroup{display:table-column}"
-    "body{margin:8px;line-height:1.4}p{margin:1em 0}h1{font-size:2em;margin:.67em 0;font-weight:bold;line-height:1.2}"
-    "h2{font-size:1.5em;margin:.83em 0;font-weight:bold;line-height:1.25}h3{font-size:1.17em;margin:1em 0;font-weight:bold}"
+    "body{margin:8px}p{margin:1em 0}h1{font-size:2em;margin:.67em 0;font-weight:bold}"
+    "h2{font-size:1.5em;margin:.83em 0;font-weight:bold}h3{font-size:1.17em;margin:1em 0;font-weight:bold}"
     "h4{margin:1.33em 0;font-weight:bold}h5{font-size:.83em;margin:1.67em 0;font-weight:bold}h6{font-size:.67em;margin:2.33em 0;font-weight:bold}"
     "blockquote,figure{margin:1em 40px}ul,ol,menu,dir{margin:1em 0;padding-left:40px}ol{list-style-type:decimal}ul{list-style-type:disc}"
     "ul ul,ol ul{list-style-type:circle}ul ul ul{list-style-type:square}li ul,li ol,ul ul,ol ol{margin-top:0;margin-bottom:0}"

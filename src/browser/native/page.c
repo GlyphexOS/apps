@@ -201,6 +201,11 @@ void page_restyle_layout(struct web_page *p)
     web_unlock();
     uint32_t t1 = now_ms();
     do_layout(p);
+    if (p->needs_js) {                         /* its scripts built it: no "needs JavaScript" notice any more */
+        web_lock();
+        p->needs_js = page_looks_js_only(p->dom, p->nscripts);
+        web_unlock();
+    }
     if (now_ms() - t0 > 500)
         LOGI("restyle after script changes: styles %lu ms, layout %lu ms", (unsigned long)(t1 - t0), (unsigned long)(now_ms() - t1));
     page_notify(p, "layout");
@@ -266,6 +271,7 @@ static void dump_layout(const struct layout *l)
 {
     if (!getenv("GXWEB_DUMP")) return;
     fprintf(stderr, "---- layout: %d items, height %d\n", l->nitems, l->height);
+    for (int i = 0; i < l->nclips; i++) fprintf(stderr, "  clip %d: x=%d y=%d w=%d h=%d\n", i, l->clips[i].x, l->clips[i].y, l->clips[i].w, l->clips[i].h);
     for (int i = 0; i < l->nitems; i++) {
         const struct ditem *d = &l->items[i];
         static const char *k[] = { "rect", "border", "text", "image", "control", "marker", "rule" };
@@ -275,12 +281,65 @@ static void dump_layout(const struct layout *l)
 }
 #endif
 
+#ifdef GLYPHEX_SIM
+/* GXWEB_BOXES=file: every element's box (device px) and a few computed
+ * values, one JSON object per line, for tools/webtest (layout compared with
+ * a reference browser) */
+static void json_str(FILE *f, const char *s)
+{
+    fputc('"', f);
+    for (; s && *s; s++) {
+        if (*s == '"' || *s == '\\') { fputc('\\', f); fputc(*s, f); }
+        else if ((unsigned char)*s < 32) fputc(' ', f);
+        else fputc(*s, f);
+    }
+    fputc('"', f);
+}
+static void dump_boxes(struct web_page *p, struct layout *l)
+{
+    const char *fn = getenv("GXWEB_BOXES");
+    if (!fn || !p->dom) return;
+    FILE *f = fopen(fn, "w");
+    if (!f) return;
+    fprintf(f, "{\"zoom\":%.3f,\"width\":%d,\"height\":%d}\n", l->zoom, l->width, l->height);
+    for (struct node *n = p->dom->body; n;) {
+        if (n->type == N_ELEM) {
+            int x = 0, y = 0, w = 0, h = 0;
+            bool has = layout_node_rect(l, n, &x, &y, &w, &h);
+            fputs("{\"tag\":", f); json_str(f, n->tag);
+            if (n->id) { fputs(",\"id\":", f); json_str(f, n->id); }
+            if (n->ncls) {
+                fputs(",\"cls\":\"", f);
+                for (int i = 0; i < n->ncls; i++) fprintf(f, "%s%s", i ? " " : "", n->cls[i]);
+                fputc('"', f);
+            }
+            const char *tid = node_attr(n, "data-testid");
+            if (tid) { fputs(",\"testid\":", f); json_str(f, tid); }
+            if (has) fprintf(f, ",\"x\":%d,\"y\":%d,\"w\":%d,\"h\":%d", x, y, w, h);
+            if (n->st) fprintf(f, ",\"disp\":%d,\"fs\":%.2f,\"vis\":%d", n->st->display, n->st->font_size, n->st->visibility);
+            fputs("}\n", f);
+        }
+        if (n->first && !(n->type == N_ELEM && (node_is(n, "svg") || node_is(n, "script") || node_is(n, "style")))) { n = n->first; continue; }
+        while (n && !n->next) { n = n->parent; if (n == p->dom->body) n = NULL; }
+        if (n) n = n->next;
+    }
+    fclose(f);
+}
+#endif
+
 static void do_layout(struct web_page *p)
 {
     web_lock();
     struct layout *nl = layout_page(p);
 #ifdef GLYPHEX_SIM
-    if (nl) dump_layout(nl);
+    if (nl) { dump_layout(nl); dump_boxes(p, nl); }
+    if (getenv("GXWEB_DOM") && p->dom) {      /* the document as the scripts left it */
+        struct buf b = { 0 };
+        dom_serialize(&b, p->dom->html);
+        FILE *f = fopen(getenv("GXWEB_DOM"), "w");
+        if (f) { fwrite(b.p, 1, b.len, f); fclose(f); }
+        buf_free(&b);
+    }
 #endif
     struct layout *old = p->lay;
     p->lay = nl;
@@ -479,6 +538,9 @@ static void load(struct web_page *p)
         }
     }
     p->state = WEB_STYLING;
+    p->js_on = g_prefs.javascript && !p->opt.no_js && !p->opt.light && !p->opt.reader && strncmp(p->doc.content_type, "image/", 6) &&
+               strcmp(p->doc.content_type, "text/plain");
+    g_html_scripting = p->js_on;
     struct dom *d = html_parse(html, hlen, p->url);
     p->nscripts = g_html_scripts;
     free(conv);
@@ -531,8 +593,6 @@ static void load(struct web_page *p)
     uint32_t t2 = now_ms();
     do_layout(p);
     /* scripts: run them before the page is shown (they may build it) */
-    p->js_on = g_prefs.javascript && !p->opt.no_js && !p->opt.light && !p->opt.reader && strncmp(p->doc.content_type, "image/", 6) &&
-               strcmp(p->doc.content_type, "text/plain");
     if (p->js_on && p->nscripts > 0 && !p->cancel) {
         js_page_start(p);
         if (p->js) {

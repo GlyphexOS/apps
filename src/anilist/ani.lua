@@ -56,7 +56,7 @@ function A.query(q, vars, cb)
 end
 
 local MEDIA = [[id title { romaji english native userPreferred } synonyms chapters volumes status format averageScore genres countryOfOrigin isAdult
-  startDate { year } coverImage { large }]]
+  startDate { year } coverImage { large extraLarge }]]
 local ENTRY = [[id mediaId status score(format: POINT_100) progress progressVolumes repeat private notes updatedAt startedAt { year month day } completedAt { year month day }]]
 A.MEDIA = MEDIA
 
@@ -341,23 +341,34 @@ function A.syncing() return syncing end
 
 -- ---------------------------------------------------------------- covers
 
+-- A cover is shown whole: scaled to fit inside w x h with its own shape kept
+-- (never cropped). `big` uses AniList's largest picture (~460 px wide) for the
+-- manga's own page; the grids use the 230 px one, which is already about the
+-- size they are drawn at.
 local covers, loading = {}, {}
-function A.cover(m, w, h, ready)
-  local url = m and m.coverImage and m.coverImage.large
+function A.cover(m, w, h, ready, big)
+  local ci = m and m.coverImage
+  local url = ci and (big and ci.extraLarge or ci.large)
+  if not url then url = ci and ci.large; big = false end
   if not url then return nil end
-  local key = m.id .. "@" .. w
+  local key = m.id .. (big and "x" or "") .. "@" .. w .. "x" .. h
   if covers[key] then return covers[key] end
   local dir = gx.package.cache_dir .. "/covers"
-  local f = dir .. "/" .. m.id .. ".jpg"
+  local f = dir .. "/" .. m.id .. (big and "-xl" or "") .. ".jpg"
   if gx.fs.stat(f) then
     local img = gx.image.load(f)
-    if img then covers[key] = img:cover(w, h); return covers[key] end
-    return nil
+    if img then covers[key] = img:fit(w, h); return covers[key] end
+    gx.fs.remove(f)                                   -- broken download: load it again
   end
-  if not loading[m.id] and gx.net.online() then
-    loading[m.id] = true
+  if not loading[f] and gx.net.online() then
+    loading[f] = true
     gx.fs.mkdir(dir)
-    http.save(url, f, { max = 4 << 20, low = true }, function(path) loading[m.id] = path == nil or nil; if path and ready then ready() end end)
+    http.save(url, f, { max = 4 << 20, low = true, retry = 2 }, function(path) loading[f] = path == nil or nil; if path and ready then ready() end end)
+  end
+  -- the big picture is not there yet: the small one meanwhile
+  if big and gx.fs.stat(dir .. "/" .. m.id .. ".jpg") then
+    local img = gx.image.load(dir .. "/" .. m.id .. ".jpg")
+    if img then return img:fit(w, h) end
   end
   return nil
 end

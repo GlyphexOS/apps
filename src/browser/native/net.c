@@ -893,12 +893,22 @@ static void add_header_block(struct buf *h, const struct http_req *rq, const str
         buf_printf(h, "Accept: %s\r\n", rq->accept ? rq->accept
                    : "text/html,application/xhtml+xml,application/xml;q=0.9,image/apng,*/*;q=0.8");
     if (chrome && https) {
-        buf_printf(h, "Sec-Fetch-Site: %s\r\n", !rq->referer ? "none" : third ? "cross-site" : "same-origin");
-        buf_printf(h, "Sec-Fetch-Mode: %s\r\n", navigate ? "navigate" : rq->script ? (third ? "cors" : "same-origin") : "no-cors");
+        /* as Chrome sends them: the site relation is the initiator's (the
+         * referring page), fetch/XHR are "cors", <script>s "script" */
+        const char *site = "none";
+        struct url ru;
+        if (rq->referer && url_parse(rq->referer, &ru) == 0) {
+            if (!strcmp(ru.scheme, u->scheme) && !strcasecmp(ru.host, u->host) && ru.port == u->port) site = "same-origin";
+            else if (same_site(ru.host, u->host)) site = "same-site";
+            else site = "cross-site";
+        }
+        buf_printf(h, "Sec-Fetch-Site: %s\r\n", site);
+        buf_printf(h, "Sec-Fetch-Mode: %s\r\n", navigate ? "navigate" : rq->script ? "cors" : "no-cors");
         if (navigate) buf_adds(h, "Sec-Fetch-User: ?1\r\n");
-        buf_printf(h, "Sec-Fetch-Dest: %s\r\n", navigate ? "document" : rq->accept && strstr(rq->accept, "image")
+        buf_printf(h, "Sec-Fetch-Dest: %s\r\n", navigate ? "document" : rq->dest ? rq->dest : rq->accept && strstr(rq->accept, "image")
                    ? "image" : rq->accept && strstr(rq->accept, "css") ? "style" : "empty");
     }
+    (void)third;
     if (rq->headers) buf_adds(h, rq->headers);
     if (rq->referer) {
         struct url r;
@@ -912,7 +922,6 @@ static void add_header_block(struct buf *h, const struct http_req *rq, const str
     buf_adds(h, "Accept-Encoding: gzip, deflate\r\n");
     buf_adds(h, "Accept-Language: en-US,en;q=0.9\r\n");
     if (g_prefs.do_not_track) buf_adds(h, "DNT: 1\r\nSec-GPC: 1\r\n");
-    (void)u;
 }
 
 static int fetch_once(const struct http_req *rq, const char *url, const char *method, struct http_resp *rs,
@@ -951,6 +960,9 @@ static int fetch_once(const struct http_req *rq, const char *url, const char *me
         if (rq->referer && url_parse(rq->referer, &o) == 0) buf_printf(&h, "Origin: %s://%s\r\n", o.scheme, o.host);
     }
     buf_adds(&h, "\r\n");
+#ifdef GLYPHEX_SIM
+    if (getenv("GXWEB_TRACE") && strstr(url, getenv("GXWEB_TRACE"))) fprintf(stderr, "[trace] %.*s", (int)h.len, h.p);
+#endif
     int r = conn_write(c, h.p, h.len);
     buf_free(&h);
     if (r == 0 && has_body && rq->body_len) r = conn_write(c, rq->body, rq->body_len);

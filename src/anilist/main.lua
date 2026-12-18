@@ -42,16 +42,35 @@ local function cover_ready(scr)
 end
 local media_screen
 
+-- The box a cover is drawn in: as large as fits into bw x bh with the shape
+-- of a manga cover (about 7:10), so placeholders and pictures line up.
+local function cover_box(bw, bh)
+  local w = math.min(bw, bh * 7 // 10)
+  return w, math.min(bh, w * 10 // 7)
+end
+
+--- A whole cover (never cropped), centred in the box at x, y (bw x bh);
+--- the gray placeholder with the title while it loads.
+local function draw_cover(scr, m, x, y, bw, bh, big)
+  local img = A.cover(m, bw, bh, cover_ready(scr), big)
+  if img then
+    local iw, ih = img:width(), img:height()
+    local ix, iy = x + (bw - iw) // 2, y + bh - ih       -- standing on the line below
+    S.image(img, ix, iy)
+    S.rect(ix, iy, iw, ih, 2, ui.BLACK)
+    return
+  end
+  local w, h = cover_box(bw, bh)
+  local px, py = x + (bw - w) // 2, y + bh - h
+  S.fill(px, py, w, h, ui.LIGHT)
+  S.text_wrap(px + 12, py + 16, A.title(m), ui.font(24, true), w - 24, 5, 2, ui.DARK)
+  S.rect(px, py, w, h, 2, ui.BLACK)
+end
+
 local function draw_cell(scr, m, sub, x, y, w, h)
   S.fill(x, y, w, h, ui.WHITE)
   local cw, ch = w - 24, h - 92
-  local img = A.cover(m, cw, ch, cover_ready(scr))
-  if img then S.image(img, x + 12, y + 8)
-  else
-    S.fill(x + 12, y + 8, cw, ch, ui.LIGHT)
-    S.text_wrap(x + 24, y + 30, A.title(m), ui.font(24, true), cw - 24, 5, 2, ui.DARK)
-  end
-  S.rect(x + 12, y + 8, cw, ch, 2, ui.BLACK)
+  draw_cover(scr, m, x + 12, y + 8, cw, ch)
   local f, fs = ui.font(22, true), ui.font(20)
   S.text_ellipsis(x + 12, y + ch + 14, A.title(m), f, cw)
   S.text_ellipsis(x + 12, y + ch + 46, sub or "", fs, cw, ui.DARK)
@@ -170,9 +189,15 @@ media_screen = function(m)
   function Top:draw_self()
     S.fill(self.x, self.y, self.w, self.h, ui.WHITE)
     local cw, ch = 280, 400
-    local img = A.cover(m, cw, ch, cover_ready(scr))
-    if img then S.image(img, M, self.y + 20) else S.fill(M, self.y + 20, cw, ch, ui.LIGHT) end
-    S.rect(M, self.y + 20, cw, ch, 2, ui.BLACK)
+    local img = A.cover(m, cw, ch, cover_ready(scr), true)
+    if img then
+      local iw, ih = img:width(), img:height()
+      S.image(img, M + (cw - iw) // 2, self.y + 20)
+      S.rect(M + (cw - iw) // 2, self.y + 20, iw, ih, 2, ui.BLACK)
+    else
+      S.fill(M, self.y + 20, cw, ch, ui.LIGHT)
+      S.rect(M, self.y + 20, cw, ch, 2, ui.BLACK)
+    end
     local x, y, w = M + cw + 30, self.y + 20, W - 2 * M - cw - 30
     local f, fb = ui.font(26), ui.font(26, true)
     local function line(l, v)

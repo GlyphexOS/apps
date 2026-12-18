@@ -27,6 +27,8 @@
 #include <string.h>
 #include <strings.h>
 #include <sys/stat.h>
+#include <dirent.h>
+#include <unistd.h>
 #include <time.h>
 
 #include "mbedtls/md.h"
@@ -54,6 +56,11 @@ static void js_sleep(struct js_page *jp, uint32_t ms)
 }
 #endif
 
+#ifdef GLYPHEX_SIM
+#define JS_TIME_ALL (getenv("GXWEB_JSTIME") != NULL)     /* every script's times in the log */
+#else
+#define JS_TIME_ALL 0
+#endif
 #define STORAGE_DIR GX_CONFIG_DIR "/org.glyphex.browser/storage"
 #define MAX_LOG_LINES 120
 #define JOB_LIMIT_MS 12000           /* one script turn may run this long */
@@ -225,6 +232,11 @@ static uint32_t run_timers(struct js_page *jp)
         web_lock();
         JSValue r = JS_Call(jp->ctx, jp->run_timer, JS_UNDEFINED, 2, args);
         web_unlock();
+        if (js_now() - jp->job_start > 500) {
+            const char *fname = JS_IsFunction(jp->ctx, best->fn) ? JS_ToCString(jp->ctx, best->fn) : NULL;
+            LOGI("%s ran %lu ms: %.80s", best->raf ? "requestAnimationFrame" : "a timer", (unsigned long)(js_now() - jp->job_start), fname ? fname : "");
+            if (fname) JS_FreeCString(jp->ctx, fname);
+        }
         jp->job_start = 0;
         if (JS_IsException(r)) js_log_exception(jp, best->raf ? "requestAnimationFrame" : "a timer");
         JS_FreeValue(jp->ctx, r);
@@ -681,10 +693,14 @@ static char *fetch_text(struct js_page *jp, const char *url, size_t *len, char *
     url_host(p->url, host, sizeof(host));
     if (p->opt.adblock && adblock_url_blocked(url, host)) { p->blocked++; return NULL; }
     struct http_req rq = { .url = url, .accept = "*/*", .referer = p->url, .top_host = host, .cancel = &p->cancel,
-                           .max_bytes = 8u << 20 };
+                           .max_bytes = 8u << 20, .dest = "script" };
     struct http_resp rs;
-    if (http_fetch(&rq, &rs) < 0 || rs.status >= 400) {
-        LOGW("script %s: %s", url, rs.error[0] ? rs.error : "HTTP error");
+    uint32_t t0 = js_now();
+    int fr = http_fetch(&rq, &rs);
+    if (js_now() - t0 > 1500 || JS_TIME_ALL) LOGI("script %.120s: %lu ms to load", url, (unsigned long)(js_now() - t0));
+    if (fr < 0 || rs.status >= 400) {
+        if (rs.error[0]) LOGW("script %s: %s", url, rs.error);
+        else LOGW("script %s: HTTP %d", url, rs.status);
         http_resp_free(&rs);
         return NULL;
     }
@@ -731,6 +747,141 @@ static void fire_simple(struct js_page *jp, struct node *n, const char *type)
     JS_FreeValue(jp->ctx, w);
 }
 
+/* ------------------------------------------------------------ compiled code cache (1.3)
+ *
+ * Big scripts (search engines and news sites ship megabytes) are compiled
+ * once and the bytecode is kept on the card, as browsers keep a code cache:
+ * on a 1 GHz reader compiling is most of the time a script costs. Keyed by
+ * the address and a hash of the source, so a changed script is compiled
+ * anew; each file has a checksum and the engine's version, so a damaged or
+ * old one is never run. Not in private browsing. */
+#define JSCACHE_DIR  GX_CACHE_DIR "/org.glyphex.browser/jscache"
+#define JSCACHE_MIN  (24u << 10)              /* smaller scripts compile quickly enough */
+#define JSCACHE_MAX  (32u << 20)              /* the whole cache; emptied when it grows past this */
+#define JSCACHE_MAGIC 0x31434a47u             /* "GJC1" */
+/* bytecode is only valid for the QuickJS it came from: every build of the
+ * engine has its own cache */
+#define JSCACHE_VERSION __DATE__ " " __TIME__
+
+static uint64_t fnv64(uint64_t h, const void *data, size_t n)
+{
+    const uint8_t *b = data;
+    for (size_t i = 0; i < n; i++) { h ^= b[i]; h *= 1099511628211ull; }
+    return h;
+}
+
+struct jscache_head { uint32_t magic, size; uint64_t key, sum; char version[24]; };
+
+static uint64_t jscache_key(const char *url, const char *code, size_t len)
+{
+    uint64_t h = fnv64(1469598103934665603ull, JSCACHE_VERSION, strlen(JSCACHE_VERSION));
+    h = fnv64(h, url, strlen(url));
+    return fnv64(h, code, len);
+}
+
+static void jscache_path(uint64_t key, char *out, size_t n)
+{
+    snprintf(out, n, "%s/%08lx%08lx.qbc", JSCACHE_DIR, (unsigned long)(key >> 32), (unsigned long)(key & 0xffffffffu));
+}
+
+static void jscache_trim(size_t adding)
+{
+    static size_t total = (size_t)-1;
+    if (total == (size_t)-1) {                     /* once per start: what is there */
+        total = 0;
+        DIR *d = opendir(JSCACHE_DIR);
+        if (d) {
+            struct dirent *e;
+            char p[300];
+            struct stat sb;
+            while ((e = readdir(d))) {
+                snprintf(p, sizeof(p), "%s/%s", JSCACHE_DIR, e->d_name);
+                if (e->d_name[0] != '.' && stat(p, &sb) == 0) total += (size_t)sb.st_size;
+            }
+            closedir(d);
+        }
+    }
+    if (total + adding > JSCACHE_MAX) {
+        DIR *d = opendir(JSCACHE_DIR);
+        if (d) {
+            struct dirent *e;
+            char p[300];
+            while ((e = readdir(d))) {
+                if (e->d_name[0] == '.') continue;
+                snprintf(p, sizeof(p), "%s/%s", JSCACHE_DIR, e->d_name);
+                unlink(p);
+            }
+            closedir(d);
+        }
+        LOGI("script cache emptied (%lu KB)", (unsigned long)(total >> 10));
+        total = 0;
+    }
+    total += adding;
+}
+
+/* the compiled script from the cache, or JS_UNDEFINED */
+static JSValue jscache_load(JSContext *ctx, uint64_t key)
+{
+    char path[300];
+    jscache_path(key, path, sizeof(path));
+    FILE *f = fopen(path, "rb");
+    if (!f) return JS_UNDEFINED;
+    struct jscache_head h;
+    JSValue fn = JS_UNDEFINED;
+    if (fread(&h, sizeof(h), 1, f) == 1 && h.magic == JSCACHE_MAGIC && h.key == key && h.size < (64u << 20) &&
+        !strncmp(h.version, JSCACHE_VERSION, sizeof(h.version))) {
+        uint8_t *buf = malloc(h.size ? h.size : 1);
+        if (buf && fread(buf, 1, h.size, f) == h.size && fnv64(1469598103934665603ull, buf, h.size) == h.sum)
+            fn = JS_ReadObject(ctx, buf, h.size, JS_READ_OBJ_BYTECODE);
+        free(buf);
+        if (JS_IsException(fn)) { JS_FreeValue(ctx, JS_GetException(ctx)); fn = JS_UNDEFINED; }
+    }
+    fclose(f);
+    if (JS_IsUndefined(fn)) unlink(path);          /* damaged or from another engine */
+    return fn;
+}
+
+static void jscache_store(JSContext *ctx, uint64_t key, JSValueConst fn)
+{
+    size_t n = 0;
+    uint8_t *buf = JS_WriteObject(ctx, &n, fn, JS_WRITE_OBJ_BYTECODE);
+    if (!buf) return;
+    jscache_trim(n + sizeof(struct jscache_head));
+    mkdir(GX_CACHE_DIR "/org.glyphex.browser", 0755);
+    mkdir(JSCACHE_DIR, 0755);
+    char path[300], tmp[310];
+    jscache_path(key, path, sizeof(path));
+    snprintf(tmp, sizeof(tmp), "%s.tmp", path);
+    struct jscache_head h = { JSCACHE_MAGIC, (uint32_t)n, key, fnv64(1469598103934665603ull, buf, n), { 0 } };
+    snprintf(h.version, sizeof(h.version), "%s", JSCACHE_VERSION);
+    FILE *f = fopen(tmp, "wb");
+    bool ok = f && fwrite(&h, sizeof(h), 1, f) == 1 && fwrite(buf, 1, n, f) == n;
+    if (f && fclose(f) != 0) ok = false;
+    if (ok) rename(tmp, path); else unlink(tmp);
+    js_free(ctx, buf);
+}
+
+/* JS_Eval of a classic script, through the code cache when it is big */
+static JSValue eval_script(struct js_page *jp, const char *code, size_t len, const char *url, bool external)
+{
+    JSContext *ctx = jp->ctx;
+    if (!external || len < JSCACHE_MIN || g_prefs.private_mode)
+        return JS_Eval(ctx, code, len, url, JS_EVAL_TYPE_GLOBAL);
+    uint32_t t0 = js_now();
+    uint64_t key = jscache_key(url, code, len);
+    JSValue fn = jscache_load(ctx, key);
+    bool hit = !JS_IsUndefined(fn);
+    if (!hit) {
+        fn = JS_Eval(ctx, code, len, url, JS_EVAL_TYPE_GLOBAL | JS_EVAL_FLAG_COMPILE_ONLY);
+        if (JS_IsException(fn)) return fn;
+        jscache_store(ctx, key, fn);
+    }
+    uint32_t t1 = js_now();
+    if (t1 - t0 > 200 || hit) LOGI("script %.120s: %lu KB %s in %lu ms", url, (unsigned long)(len >> 10), hit ? "from the code cache" : "compiled",
+                                   (unsigned long)(t1 - t0));
+    return JS_EvalFunction(ctx, fn);
+}
+
 /* Run one <script> element (src fetched now). */
 void js_run_script_node(struct js_page *jp, struct node *n)
 {
@@ -762,14 +913,24 @@ void js_run_script_node(struct js_page *jp, struct node *n)
     struct node *prev = jp->current_script;
     jp->current_script = module ? NULL : n;
     jp->job_start = js_now();
-    JSValue r = JS_Eval(ctx, code, len, url, module ? JS_EVAL_TYPE_MODULE : JS_EVAL_TYPE_GLOBAL);
+    JSValue r = module ? JS_Eval(ctx, code, len, url, JS_EVAL_TYPE_MODULE) : eval_script(jp, code, len, url, owned);
+    {
+        uint32_t ran = js_now() - jp->job_start;
+        if (ran > 500 || JS_TIME_ALL) LOGI("script %.120s ran %lu ms (at %lu)", url, (unsigned long)ran, (unsigned long)js_now());
+    }
     jp->job_start = 0;
     if (owned) free(code);
     if (JS_IsException(r)) js_log_exception(jp, url);
     JS_FreeValue(ctx, r);
     jp->current_script = prev;
     js_flush_doc_write(jp);
-    if (src && *src) fire_simple(jp, n, "load");
+    if (src && *src) {
+        jp->job_start = js_now();                  /* its load handlers are a turn too: time-limited */
+        fire_simple(jp, n, "load");
+        uint32_t ran = js_now() - jp->job_start;
+        if (ran > 500) LOGI("load handlers of %.120s ran %lu ms", url, (unsigned long)ran);
+        jp->job_start = 0;
+    }
 }
 
 static void collect_scripts(struct node *n, struct node **out, int *count, int max)
@@ -830,7 +991,13 @@ static int interrupt_cb(JSRuntime *rt, void *opaque)
     (void)rt;
     struct js_page *jp = opaque;
     if (jp->p->cancel) return 1;
-    if (jp->job_start && js_now() - jp->job_start > JOB_LIMIT_MS) {
+#ifdef GLYPHEX_SIM
+    static uint32_t limit;
+    if (!limit) limit = getenv("GXWEB_JOB_MS") ? (uint32_t)atoi(getenv("GXWEB_JOB_MS")) : JOB_LIMIT_MS;
+#else
+    const uint32_t limit = JOB_LIMIT_MS;
+#endif
+    if (jp->job_start && js_now() - jp->job_start > limit) {
         if (!jp->interrupted) LOGW("a script ran for %d s: stopped", JOB_LIMIT_MS / 1000);
         jp->interrupted = true;
         return 1;
@@ -944,7 +1111,10 @@ void js_page_start(struct web_page *p)
             if (want != pass) continue;
             js_run_script_node(jp, s);
             web_unlock();
+            uint32_t tj = js_now();
             run_jobs(jp);
+            if (js_now() - tj > 500) LOGI("promise jobs after %.100s: %lu ms", node_attr(s, "src") ? node_attr(s, "src") : "an inline script",
+                                          (unsigned long)(js_now() - tj));
             web_lock();
             ran++;
             if (pass == 0 && i + 1 < n) {
@@ -953,17 +1123,22 @@ void js_page_start(struct web_page *p)
         }
         if (pass == 1) {
             web_unlock();
+            uint32_t td = js_now();
             set_ready_state(jp, "interactive");
             dispatch_on(jp, "document", "DOMContentLoaded");
             run_jobs(jp);
+            if (js_now() - td > 500) LOGI("DOMContentLoaded: %lu ms", (unsigned long)(js_now() - td));
             web_lock();
         }
     }
     web_unlock();
+    uint32_t tl = js_now();
     set_ready_state(jp, "complete");
     dispatch_on(jp, "window", "load");
+    uint32_t tl2 = js_now();
     jp->loaded = true;
     run_jobs(jp);
+    if (js_now() - tl > 500) LOGI("load event %lu ms, then promise jobs %lu ms", (unsigned long)(tl2 - tl), (unsigned long)(js_now() - tl2));
     LOGI("scripts: %d run in %lu ms (prelude %lu ms), %d error(s)", ran, (unsigned long)(js_now() - t1),
          (unsigned long)(t1 - t0), jp->errors);
 }

@@ -36,20 +36,31 @@ package. Since 0.6.0 it runs JavaScript (below).
   Mozilla CA list in `/etc/ssl/certs/ca-certificates.crt`. Keep-alive,
   session resumption, gzip/deflate, redirects, cookies.
 - **HTML**: a tolerant HTML5-style parser (implied tags, entities, legacy
-  charsets: windows-1252, ISO-8859-1/15, UTF-16). `<noscript>` content is
-  shown, as in a browser with scripting off. `<meta http-equiv=refresh>`
+  charsets: windows-1252, ISO-8859-1/15, UTF-16; the implied `<tbody>` and
+  `<tr>` of tables). `<noscript>` content is shown only with JavaScript off,
+  as in other browsers (1.3: with scripts on it is dropped, so its redirects
+  to "no JavaScript" versions are not followed). `<meta http-equiv=refresh>`
   redirects are followed.
 - **CSS**: style sheets, `@import`, `@media` (evaluated for a ~430 px wide,
   grayscale touch screen), `@supports`, selectors with combinators,
   attributes, structural pseudo-classes, `:not/:is/:where`, specificity and
-  `!important`, custom properties with `var()`, `calc/min/max/clamp`,
-  colours mapped to gray, fonts mapped to Noto Sans / Serif / Liberation Mono.
+  `!important`, custom properties with `var()` (resolved together, in any
+  order, any number per rule; a missing one makes the property `unset`),
+  `calc/min/max/clamp`, `-webkit-line-clamp`, `text-overflow: ellipsis`,
+  `transform: translate()`, colours mapped to gray, fonts mapped to Noto Sans
+  / Serif / Liberation Mono. The engine's own defaults are a browser's (1.3:
+  no more extra line height or cell padding).
 - **Layout**: blocks with margin collapsing, floats, inline text with
-  justification, lists, tables (automatic column widths), flexbox (row,
-  column, wrap, grow/shrink), grids (with column spans, reduced to readable
-  column counts on this screen), absolute positioning, overflow clipping,
-  `::before/::after` text. Fixed and sticky bars (cookie banners, app
-  headers) are hidden by default.
+  justification, lists, tables (automatic column widths, `border-spacing`,
+  `cellspacing`, `border-collapse`, row heights, `valign`, cells centred by
+  default), flexbox (row, column, wrap, grow/shrink with the spec's freezing
+  of items at their minimum, `align-self`, stretched items), grids (with
+  column spans, reduced to readable column counts on this screen), absolute
+  positioning, overflow clipping, `::before/::after` text. Pages made for
+  phones (`<meta name=viewport content="width=device-width">`) are laid out
+  exactly as their CSS says; on desktop-only pages, flex rows that cannot fit
+  the screen are stacked so they stay readable. Fixed and sticky bars (cookie
+  banners, app headers) are hidden by default.
 - **Images**: JPEG, PNG, GIF, BMP, WebP and SVG (1.2: nanosvg, `native/svg.c`; `<img>`,
   `data:image/svg+xml` and inline `<svg>`, written back to markup with the
   names the HTML parser lowercased and `currentColor` as the element's colour),
@@ -85,6 +96,10 @@ package. Since 0.6.0 it runs JavaScript (below).
   `TextEncoder`, `URL`, `DOMParser`, `MutationObserver`, a 2D `<canvas>`
   (drawn in software, `toDataURL`), `new Image()`. Scripts run in the page's
   loader task with a time budget, so a busy page never blocks the reader.
+  Big scripts are compiled once and kept as bytecode in the browser's cache
+  (`~/.cache/org.glyphex.browser/jscache`, at most 32 MB, never in private
+  browsing), as browsers keep a code cache: compiling is most of what a
+  megabyte of script costs on this processor.
   Settings > JavaScript turns it off. The browser identifies itself truthfully
   (one CPU core, 0.5 GB, a touch screen, not automated) and does not spoof a
   fingerprint.
@@ -173,8 +188,9 @@ goes to `/ddgcr` exactly as the iframe would send it, and the page reloads
 endpoints; not yet against the live site.
 - **AVIF images** are not decoded. SVG filters, text on paths and `<use>` of
   other files are not drawn (nanosvg's limits).
-- No video, audio, web fonts, CSS transforms, animations or `position:
-  sticky` behaviour.
+- No video, audio, web fonts, rotated or scaled elements (only
+  `translate` moves them), animations or `position: sticky` behaviour.
+  Rounded corners and shadows are not drawn.
 
 ## Testing on the PC
 
@@ -187,8 +203,32 @@ build/sim/gxsim build/sim/sysroot build/sim/sysroot/home/reader/Apps/browser.gxa
 ```
 
 `GXWEB_DUMP=1` prints every display item (position, size, text) after each
-layout. `GXWEB_SAVE=file.html` saves the document as received. In gxsim,
-pages load synchronously.
+layout. `GXWEB_SAVE=file.html` saves the document as received,
+`GXWEB_DOM=file.html` the document as its scripts left it,
+`GXWEB_BOXES=file.jsonl` every element's box, `GXWEB_WHY=name` the CSS
+declarations that reach elements with that id or class (and the `var()`s
+that are missing), `GXWEB_TRACE=text` the request headers of addresses
+containing `text`. In gxsim, pages load synchronously (`GXWEB_JS_MS`: how
+long scripts run first, 6000 ms).
+
+### How well it shows real sites: `tools/webtest`
+
+`tools/webtest/webtest.py` loads every site of `tools/webtest/sites.txt` in
+the engine (gxsim) and in a real Chromium the size of the reader's page
+(1072 device px wide at the Browser's zoom, Android Chrome's user agent), and
+compares every element's box:
+
+```bash
+tools/webtest/webtest.py                         # all sites: a score per site
+tools/webtest/webtest.py -v duckduckgo-search    # one site, its differences, causes first
+tools/webtest/webtest.py -v --url http://127.0.0.1:8000/test.html
+```
+
+`shown` is the share of elements Chromium shows that the engine shows too,
+`boxes` the share of those at about the same size and place. Screenshots of
+both side by side are in `build/webtest/<site>/compare.png`. Needs `chromium`
+and Node 22 or newer. Small test pages for one feature (with a viewport
+`<meta>`, as real phone pages have) are the quickest way to fix a difference.
 
 ## Reading the device log
 

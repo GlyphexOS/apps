@@ -107,6 +107,7 @@ struct http_req {
     bool        script;          /* made by a page script (fetch/XHR): CORS-mode Sec-Fetch headers */
     bool        no_redirect;     /* fetch(..., {redirect: "manual"}) */
     const char *user_agent;      /* NULL = the setting (1.2) */
+    const char *dest;            /* Sec-Fetch-Dest ("script", ...); NULL: from accept */
     void (*progress)(void *ctx, size_t got, size_t total);
     void *ctx;
 };
@@ -200,10 +201,12 @@ struct dom {
     char base[2048];
     char charset[32];
     int  nelems;
+    bool scripting;          /* scripts run: <noscript> is raw text */
     /* a few atoms used everywhere */
     const char *a_class, *a_id, *a_style, *a_href, *a_src;
 };
 
+extern bool g_html_scripting;
 struct dom *html_parse(const char *s, size_t n, const char *url);
 void html_parse_fragment(struct dom *d, struct node *parent, const char *s, size_t n);
 void dom_free(struct dom *d);
@@ -214,6 +217,7 @@ struct node *node_find(struct node *root, const char *tag);      /* first descen
 void node_text(const struct node *n, struct buf *out);           /* all text below */
 void dom_index_siblings(struct node *n);                          /* child_index / type_index */
 void dom_remove(struct node *n);
+void dom_serialize(struct buf *b, const struct node *n);    /* outerHTML */
 struct node *dom_new_elem(struct dom *d, const char *tag);
 struct node *dom_new_text(struct dom *d, const char *s);
 void dom_append(struct node *parent, struct node *n);
@@ -239,7 +243,7 @@ static inline float len_of(struct len l, float ref) { return l.px + l.pct * ref 
 /* every length is in CSS px; the layout multiplies by the zoom */
 struct style {
     uint8_t display, position, fl, clear, visibility, ws, align, family, italic, list, tt, valign;
-    uint8_t underline, strike, overflow_hidden, border_box, nowrap_flex, flex_col, flex_wrap, justify, align_items;
+    uint8_t underline, strike, overflow_hidden, border_box, nowrap_flex, flex_col, flex_wrap, justify, align_items, align_self;
     uint8_t border_style[4];
     uint16_t weight;
     uint8_t color, bg, bg_alpha, border_color[4];
@@ -255,6 +259,12 @@ struct style {
     uint8_t masked;              /* mask-image: the background is an icon shape, not a box */
     uint8_t border_clear;        /* bit per side: transparent (takes room, never drawn) (1.2) */
     uint8_t bg_size;             /* background-size: 0 auto, 1 contain, 2 cover, 3 given (1.2) */
+    uint8_t bcollapse;           /* border-collapse: collapse (1.3) */
+    uint8_t line_clamp;          /* -webkit-line-clamp / line-clamp: lines shown (1.3) */
+    uint8_t box_vertical;        /* -webkit-box-orient: vertical (1.3) */
+    uint8_t ellipsis;            /* text-overflow: ellipsis (1.3) */
+    struct len tx, ty;           /* transform: translate(), % of the own box (1.3) */
+    float   bspacing;            /* border-spacing, CSS px (1.3) */
     const char *bg_url;          /* background-image / mask-image url(), absolute (1.2) */
     struct len bg_w, bg_h;       /* background-size lengths */
     bool    has_bg_image;

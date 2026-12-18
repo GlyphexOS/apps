@@ -13,7 +13,7 @@ hide(G, '__gx', X);
 for (const k of ['window', 'self', 'top', 'parent', 'frames', 'globalThis']) hide(G, k, G);
 hide(G, 'console', Object.assign({ trace() {}, group() {}, groupCollapsed() {}, groupEnd() {}, table() {}, time() {},
   timeEnd() {}, timeLog() {}, count() {}, assert(c, ...a) { if (!c) X.console.error('Assertion failed', ...a); }, dir() {} }, X.console));
-const report = e => { try { X.console.error(e && e.stack ? (e.message + ' ' + e.stack.split('\n')[0]) : String(e)); } catch (_) {} };
+const report = e => { try { X.console.error(e && e.stack ? (e.message + ' ' + e.stack.split('\n').slice(0, 4).join(' | ')) : String(e)); } catch (_) {} };
 
 /* ------------------------------------------------------------ events */
 
@@ -86,6 +86,7 @@ class SecurityPolicyViolationEvent extends Event {}
 function EventTarget() {}
 EventTarget.prototype.addEventListener = function (type, fn, opts) {
   if (!fn) return;
+  if (this === undefined || this === null) return G.addEventListener(type, fn, opts);   /* a detached window.addEventListener */
   const capture = typeof opts === 'boolean' ? opts : !!(opts && opts.capture);
   const once = !!(opts && typeof opts === 'object' && opts.once);
   const signal = opts && typeof opts === 'object' && opts.signal;
@@ -94,9 +95,11 @@ EventTarget.prototype.addEventListener = function (type, fn, opts) {
   if (l.some(e => e.fn === fn && e.capture === capture)) return;
   const entry = { fn, capture, once };
   l.push(entry);
+  if (l.length === 2000) report(new Error('2000 "' + type + '" listeners on one ' + (this.nodeName || 'object')));
   if (signal) signal.addEventListener('abort', () => this.removeEventListener(type, fn, opts));
 };
 EventTarget.prototype.removeEventListener = function (type, fn, opts) {
+  if (this === undefined || this === null) return G.removeEventListener(type, fn, opts);
   const capture = typeof opts === 'boolean' ? opts : !!(opts && opts.capture);
   const l = this[LISTENERS] && this[LISTENERS][type];
   if (!l) return;
@@ -120,6 +123,7 @@ function invoke(t, ev, capturePhase) {
     for (const e of l.slice()) {
       if (ev._stopImm) break;
       if (capturePhase !== null && e.capture !== capturePhase) continue;
+      if (!l.includes(e)) continue;                 /* removed by an earlier listener of this dispatch */
       if (e.once) t.removeEventListener(ev.type, e.fn, e.capture);
       try {
         if (typeof e.fn === 'function') e.fn.call(t, ev); else if (e.fn && typeof e.fn.handleEvent === 'function') e.fn.handleEvent(ev);
@@ -137,7 +141,12 @@ function dispatch(target, ev) {
   if (!(ev instanceof Event)) throw new TypeError('dispatchEvent: not an Event');
   ev.target = target;
   const path = [];
-  for (let t = target; t; t = parentOf(t)) path.push(t);
+  for (let t = target; t; t = parentOf(t)) {
+    /* HTML: a "load" event of an element (script, img, iframe ...) never
+     * reaches the window; window.onload is only the document's own */
+    if (t === G && ev.type === 'load' && target !== G) break;
+    path.push(t);
+  }
   hide(ev, '_path', path);
   for (let i = path.length - 1; i > 0 && !ev._stop; i--) { ev.eventPhase = 1; invoke(path[i], ev, true); }
   if (!ev._stop) { ev.eventPhase = 2; invoke(target, ev, null); }
@@ -372,7 +381,9 @@ function parseDecls(text) {
 function CSSStyleDeclaration() { illegal(); }
 const STYLE_EL = Symbol('el');
 CSSStyleDeclaration.prototype = {
-  getPropertyValue(k) { const v = parseDecls(this[STYLE_EL].getAttribute('style')).get(String(k).toLowerCase()); return v ? v.replace(/\s*!important$/, '') : ''; },
+  getPropertyValue(k) { const v = parseDecls(this[STYLE_EL].getAttribute('style')).get(String(k).toLowerCase());
+    /* serialized as browsers do: ".5" reads back as "0.5" */
+    return v ? v.replace(/\s*!important$/, '').replace(/(^|[\s(,])\.(\d)/g, '$10.$2') : ''; },
   getPropertyPriority(k) { const v = parseDecls(this[STYLE_EL].getAttribute('style')).get(k) || ''; return /!important$/.test(v) ? 'important' : ''; },
   setProperty(k, v, prio) {
     const el = this[STYLE_EL];
@@ -460,8 +471,16 @@ Object.defineProperties(EP, {
   classList: { get() { return this._cl || (hide(this, '_cl', new DOMTokenList(this, 'class')), this._cl); }, set(v) { this.className = v; }, configurable: true },
   attributes: { get() {
     const a = this.getAttributeNames().map(n => ({ name: n, localName: n, value: this.getAttribute(n), nodeName: n, specified: true, namespaceURI: null }));
-    a.getNamedItem = n => a.find(x => x.name === n) || null;
-    a.item = i => a[i] || null;
+    const el = this;
+    for (const x of a) {
+      x.ownerElement = el;
+      if (!(x.name in a) && isNaN(+x.name)) hide(a, x.name, x);       /* attributes["href"] (NamedNodeMap) */
+    }
+    hide(a, 'getNamedItem', n => a.find(x => x.name === String(n).toLowerCase()) || null);
+    hide(a, 'getNamedItemNS', (ns, n) => a.getNamedItem(n));
+    hide(a, 'item', i => a[i] || null);
+    hide(a, 'setNamedItem', at => { const old = a.getNamedItem(at.name); el.setAttribute(at.name, at.value); return old; });
+    hide(a, 'removeNamedItem', n => { const old = a.getNamedItem(n); el.removeAttribute(n); return old; });
     return a;
   }, configurable: true },
   namespaceURI: { get() { return this.tagName === 'SVG' || this instanceof SVGElement ? 'http://www.w3.org/2000/svg' : 'http://www.w3.org/1999/xhtml'; }, configurable: true },
@@ -549,6 +568,19 @@ HP.click = function () {
 defineHandlers(HP);
 defineHandlers(Document.prototype);
 defineHandlers(SVGElement.prototype);
+/* the SVG DOM pieces feature tests look for (Modernizr: createSVGRect) */
+{
+  const SVGP = G.SVGSVGElement.prototype;
+  const matrix = () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0, multiply() { return matrix(); }, inverse() { return matrix(); },
+    translate() { return matrix(); }, scale() { return matrix(); }, rotate() { return matrix(); } });
+  SVGP.createSVGRect = () => new DOMRect();
+  SVGP.createSVGPoint = () => ({ x: 0, y: 0, matrixTransform() { return { x: this.x, y: this.y }; } });
+  SVGP.createSVGMatrix = matrix;
+  SVGP.createSVGNumber = () => ({ value: 0 });
+  SVGP.createSVGLength = () => ({ value: 0, unitType: 1 });
+  SVGP.getScreenCTM = SVGP.getCTM = matrix;
+  SVGElement.prototype.getBBox = function () { const r = rectOf(this); return { x: 0, y: 0, width: r.width, height: r.height }; };
+}
 
 /* anchors (and areas): URL parts */
 const URL_PARTS = ['protocol', 'host', 'hostname', 'port', 'pathname', 'search', 'hash', 'origin', 'username', 'password'];
