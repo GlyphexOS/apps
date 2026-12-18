@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Aradığınız kelimeler burada görüntülenir."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Burada tutmak için bir tanım üzerindeki yıldıza dokunun. Favoriler aynı zamanda flashcards'ınızdır."
+msgstr "Sözcüğü burada tutmak için tanımın yanındaki yıldıza dokunun. Favoriler aynı zamanda bilgi kartlarınızdır."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Lectern'de okurken aradığınız kelimeler burada, hangi kitaptan geldikleri ile birlikte görüntülenir."
+msgstr "Lectern’de okurken baktığınız sözcükler, geldikleri kitapla birlikte burada görünür."
 
 msgid "Clear"
 msgstr "Temizle"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Flashcards"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Kartlarınız, sık kullandığınız sözcükler ve okurken baktığınız sözcüklerdir. Eklemek için bir sözcüğün tanımında yıldıza dokunun."
+msgstr "Bilgi kartlarınız favori sözcükleriniz ve okurken baktığınız sözcüklerdir. Eklemek için bir sözcüğü tanımında yıldızlayın."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Kartlarınız, sık kullandığınız sözcüklerdir. Eklemek için bir sözcüğün tanımında yıldıza dokunun."
+msgstr "Bilgi kartlarınız favori sözcüklerinizdir. Eklemek için bir sözcüğü tanımında yıldızlayın."
 
 msgid "OK"
 msgstr "Tamam"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Sözlükler"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Sözlük yüklenmedi. USB veya FTP üzerinden bir StarDict sözlüğünü (.ifo, .idx ve .dict ya da .dict.dz dosyaları) Sözlükler dizinine (/home/reader/Dictionaries) kopyalayın."
+msgstr "Kurulu sözlük yok. Bir StarDict sözlüğünü (.ifo, .idx ve .dict veya .dict.dz dosyaları) USB veya FTP ile Dictionaries klasörüne (/home/reader/Dictionaries) kopyalayın."
 
 msgid "Help"
 msgstr "İmdat"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS StarDict sözlüklerini okur: .ifo, .idx ve .dict (veya .dict.dz) dosyalarını bir klasörde veya tek başlarına USB veya FTP üzerinden kartın Sözlükler'ine (/home/reader/Dictionary) kopyalayın, sonra Yeniden Tarama tuşuna basın.\n"
+"GlyphexOS StarDict sözlüklerini okur: .ifo, .idx ve .dict (veya .dict.dz) dosyalarını, bir klasörde ya da tek tek, USB veya FTP ile kartta Dictionaries içine (/home/reader/Dictionaries) kopyalayın, sonra Yeniden tara’ya dokunun.\n"
 "\n"
-"Bir sözlüğü açmak veya kapatmak için ona dokunun; yukarı taşımak için onu tutunuz (sonuçlar bu sırada gösterilir). Lectern de aynı sözlükleri kullanır."
+"Bir sözlüğü açıp kapatmak için dokunun; yukarı taşımak için basılı tutun (sonuçlar bu sırayla gösterilir). Lectern aynı sözlükleri kullanır."
 
 msgid "Rescan"
 msgstr "Yeniden tara"

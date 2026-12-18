@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Zde se zobrazí slova, která hledáte."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Klepnutím na hvězdičku u definice si ponecháte slovo zde. Oblíbené jsou také vaše kartičky."
+msgstr "Klepnutím na hvězdičku u definice si slovo ponecháte tady. Oblíbené jsou zároveň vaše kartičky."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Zde se zobrazují slova, která hledáte při čtení v Průvodci, spolu s knihou, ze které pocházejí."
+msgstr "Slova, která při čtení v Lectern vyhledáte, se zde objeví spolu s knihou, ze které pocházejí."
 
 msgid "Clear"
 msgstr "Vymazat"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Kartičky"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Kartičky tvoří vaše oblíbená slova a slova vyhledaná při čtení. Slovo přidáte hvězdičkou u jeho definice."
+msgstr "Vaše kartičky jsou oblíbená slova a slova, která jste při čtení vyhledali. Označte slovo hvězdičkou u jeho definice, abyste ho přidali."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Kartičky tvoří vaše oblíbená slova. Slovo přidáte hvězdičkou u jeho definice."
+msgstr "Vaše kartičky jsou oblíbená slova. Označte slovo hvězdičkou u jeho definice, abyste ho přidali."
 
 msgid "OK"
 msgstr "Dobře"
@@ -219,9 +219,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS čte slovníky StarDict: zkopírujte soubory .ifo, .idx a .dict (nebo .dict.dz), ve složce nebo volně, do složky Dictionaries na kartě (/home/reader/Dictionaries) přes USB nebo FTP, pak klepněte na tlačítko Opakovat skenování.\n"
+"GlyphexOS čte slovníky StarDict: zkopírujte soubory .ifo, .idx a .dict (nebo .dict.dz), ve složce nebo volně, do Dictionaries na kartě (/home/reader/Dictionaries) přes USB nebo FTP a pak klepněte na Znovu načíst.\n"
 "\n"
-"Klepnutím na slovník jej zapnete nebo vypnete. Lectern používá stejné slovníky."
+"Klepnutím na slovník ho zapnete nebo vypnete; podržením ho posunete výš (výsledky se zobrazují v tomto pořadí). Lectern používá stejné slovníky."
 
 msgid "Rescan"
 msgstr "Znovu načíst"

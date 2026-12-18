@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Spárováno · připojeno"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Spárováno · nyní nedostupné (stejná Wi-Fi? KDE Connect běží?"
+msgstr "Spárováno · teď nedostupné (stejná síť Wi-Fi? Běží KDE Connect?)"
 
 msgid "Found in your network · not paired"
 msgstr "Nalezeno ve vaší síti · nespárováno"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "neznámá chyba"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi je vypnuté nebo není připojeno: počítače mohou najít čtečku pouze v síti Wi-Fi."
+msgstr "Wi-Fi je vypnutá nebo nepřipojená: počítače najdou čtečku jen přes Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Viditelné jako „%s“ v KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Zatím nebyl nalezen žádný počítač.\n"
 "\n"
-"Nainstalujte si do počítače KDE Connect (Linux: balíček kdeconnect; Windows a macOS: kdeconnect.kde.org; GNOME: rozšíření GSConnect) a připojte jej ke stejné síti Wi-Fi jako čtečku. Čtečka se pak objeví v seznamu zařízení jako „%s“: spárujte ji odtud nebo zde."
+"Nainstalujte KDE Connect do počítače (Linux: balíček kdeconnect; Windows a macOS: kdeconnect.kde.org; GNOME: rozšíření GSConnect) a mějte ho ve stejné síti Wi-Fi jako čtečku. Čtečka se pak objeví v jeho seznamu zařízení jako „%s“: spárujte ji odtud nebo odsud."
 
 msgid "Accept"
 msgstr "Přijmout"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Spárovat s %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Počítač pak může odesílat soubory a svou schránku do této čtečky a získá to, co sem zkopírujete. Soubory cookie přijmeme pouze v případě, že jste o ně požádali na tomto počítači."
+msgstr "Počítač pak může do této čtečky posílat soubory a schránku a dostává to, co zde zkopírujete. Přijměte jen tehdy, pokud jste o to na tom počítači požádali."
 
 msgid "Paired with %s"
 msgstr "Spárováno s %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Přijměte požadavek v počítači"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Platnost požadavku na párování vypršela: znovu proveďte párování z počítače"
+msgstr "Žádost o spárování vypršela: spárujte znovu z počítače"
 
 msgid "Sending…"
 msgstr "Odesílání…"

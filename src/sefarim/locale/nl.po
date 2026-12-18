@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "Bladwijzers en notities"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Houd een passage vast tijdens het lezen om er een bladwijzer van te maken of een notitie op te schrijven."
+msgstr "Houd tijdens het lezen een passage ingedrukt om er een bladwijzer in te zetten of een notitie te schrijven."
 
 msgid "History"
 msgstr "Geschiedenis"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"De teksten, vertalingen en links komen van Sefaria.org, een non-profit bibliotheek met Joodse teksten. Elke tekst heeft een eigen licentie, die aan het eind van de tekst wordt weergegeven.\n"
+"De teksten, vertalingen en verbanden komen van Sefaria.org, een non-profitbibliotheek van Joodse teksten. Elke tekst heeft zijn eigen licentie, die aan het einde staat.\n"
 "\n"
-"Hebreeuws lettertype: Noto Serif Hebrew (SIL Open Font License) - SIL Open Font License."
+"Hebreeuws lettertype: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Oké"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "HET LEREN VAN VANDAAG"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Schakel wifi in om het wekelijkse portie, Daf Yomi en meer te zien, inclusief de wekelijkse portie, Daf Yomi en meer."
+msgstr "Zet Wi-Fi aan om de weekportie, Daf Yomi en meer te zien."
 
 msgid "Loading…"
 msgstr "Laden…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Deze tekst kon niet worden geladen: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi is uitgeschakeld. Teksten die je eerder hebt gelezen, of opgeslagen, open je zonder deze."
+msgstr "Wi-Fi staat uit. Teksten die je eerder las of bewaarde, openen zonder."
 
 msgid "This is the beginning"
 msgstr "Dit is het begin"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "Verbindingen"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Houd een passage voor de commentaren, het woordenboek en aantekeningen. Tik in het midden voor het menu."
+msgstr "Houd een passage ingedrukt voor commentaren, het woordenboek en notities. Tik op het midden voor het menu."
 
 msgid "The contents could not be loaded: %s"
 msgstr "De inhoud kon niet worden geladen: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "%s opslaan op de lezer?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Elk deel wordt één keer geladen, dus het hele boek kan worden gelezen zonder Wi-Fi en zonder dat je een internetverbinding nodig hebt."
+msgstr "Elk deel wordt één keer geladen, zodat het hele boek zonder Wi-Fi gelezen kan worden."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Het is al opgeslagen; dit laadt wat nog ontbreekt."

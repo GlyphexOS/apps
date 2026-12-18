@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "“%s” adresindeki bir Matrix sunucusuna ulaşılamadı. Adresi ve Wi-Fi'yi kontrol edin."
+msgstr "“%s” adresinde bir Matrix sunucusuna ulaşılamıyor. Adresi ve Wi-Fi’yi denetleyin."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Bu sunucu sadece tek girişe izin veriyor. Başka bir cihazda giriş yapın, orada bir giriş işareti oluşturun (veya “Bir işaretle giriş” kullanın) ve burada giriniz."
+msgstr "Bu sunucu yalnızca tek oturum açmaya izin veriyor. Başka bir cihazda oturum açın, orada bir giriş tokeni oluşturun (ya da “Tokenle oturum aç”ı kullanın) ve buraya girin."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "Kobo Clara HD'de GlyphexOS"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s odanın resmini değiştirdi"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Bu cihaz anahtarı almadan önce gönderildi: diğer cihazlarınıza ve anahtar yedeklemeye soruyor…"
+msgstr "Bu cihazda anahtar yokken gönderildi: diğer cihazlarınızdan ve anahtar yedeğinden isteniyor…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Şifre çözülemedi (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Token ile giriş yapın (tek giriş sunucuları)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Bu cihazda mesajlar sondan sona kadar şifrelenir. Giriş yaptıktan sonra, telefonunuzla veya bilgisayarınızla doğrulayabilir ya da eski şifreli mesajları okumak için geri yükleme anahtarınızı kullanabilirsiniz."
+msgstr "Mesajlar bu cihazda uçtan uca şifrelidir. Oturum açtıktan sonra eski şifreli mesajları okumak için cihazı telefonunuz veya bilgisayarınızla ya da kurtarma anahtarınızla doğrulayabilirsiniz."
 
 msgid "Fill in every field first"
 msgstr "Önce her alana birer tane doldurun"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Kilidi aç"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Güvenli yedeklemeyi ayarladıktan sonra kaydettiğiniz kurtarma anahtarı (4'er harf ve rakamdan oluşan 48 harfli gruplar halinde) veya güvenlik şifresi."
+msgstr "Güvenli yedeklemeyi kurarken kaydettiğiniz kurtarma anahtarı (4’erli gruplar halinde 48 harf ve rakam) ya da güvenlik parolanız."
 
 msgid "Not unlocked"
 msgstr "Kilidi açılmadı"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Bu aygıtı kontrol edin"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Şifrelenmiş mesajlarınızı burada okumak ve diğerlerinin bu cihaza güvenmesini sağlamak için, giriş yaptığınız başka bir cihazla veya geri yükleme anahtarınızla doğrulayın."
+msgstr "Şifreli mesajlarınızı burada okumak ve başkalarının bu cihaza güvenmesini sağlamak için cihazı oturum açtığınız başka bir cihazla ya da kurtarma anahtarınızla doğrulayın."
 
 msgid "Later"
 msgstr "Daha sonra"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Kobo'da iptal edildi"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Telefonunuzda veya bilgisayarınızda Element (veya başka bir Matrix uygulaması) açın. Burada bu aygıt için doğrulama talebi görüntülenir: kabul et."
+msgstr "Telefonunuzda veya bilgisayarınızda Element’i (ya da başka bir Matrix uygulamasını) açın. Orada bu cihazı doğrulama isteği görünür: kabul edin."
 
 msgid "Waiting for your other device…"
 msgstr "Diğer cihazınızı bekliyorum…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Diğer cihazınıza bağlanıyor…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Diğer cihazınızın da aynı emojileri, aynı sırayla gösterdiğini kontrol edin:"
+msgstr "Diğer cihazınızın aynı emojileri aynı sırayla gösterdiğini denetleyin:"
 
 msgid "Numbers: %s"
 msgstr "Sayılar: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Diğer cihazınızın onayını bekliyorum…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Doğrulandı. Bu cihaz artık şifreli mesajlarınızı okuyabiliyor ve diğer cihazlarınız tarafından güvenilir kabul ediliyor."
+msgstr "Doğrulandı. Bu cihaz artık şifreli mesajlarınızı okuyabilir ve diğer cihazlarınız ona güvenir."
 
 msgid "Verification stopped: %s"
 msgstr "Doğrulama durduruldu: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Yeniden dene"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Bu cihazı, giriş yaptığınız başka bir cihazla (telefon veya bilgisayar) doğrulayın. Birkaç emoji karşılaştıracaksınız."
+msgstr "Bu cihazı oturum açtığınız başka bir cihazla (telefon veya bilgisayar) doğrulayın. Birkaç emojiyi karşılaştıracaksınız."
 
 msgid "Cancel"
 msgstr "İptal"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "Arka planda çalışmaya devam et"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Uygulamayı kapatmak onu bağlantılı tutar (ihbarlar için). Kapalı: ayrıldığınızda kapatılıyor."
+msgstr "Uygulamadan çıkmak onu bağlı tutar (bildirimler için). Kapalı: çıkmak onu kapatır."
 
 msgid "Send read receipts"
 msgstr "Okunma onayları gönder"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "Çıktım"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Şifrelenmiş mesajlar, tekrar doğrulamazsanız buradan sonra okunmaz hale gelir"
+msgstr "Şifreli mesajlar sonra, yeniden doğrulamadıkça burada okunamaz"
 
 msgid "Sign out of %s?"
 msgstr "%s'den Çıkmak İstiyorsunuz?"

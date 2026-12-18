@@ -146,7 +146,7 @@ msgid "+ Add city"
 msgstr "+ Lägg till stad"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "Lägg till städer för att se deras tid bredvid din: vänner, familj, platser du reser till."
+msgstr "Lägg till städer för att se deras tid bredvid din egen: vänner, familj, platser du reser till."
 
 msgid "Tomorrow"
 msgstr "Imorgon"
@@ -182,10 +182,10 @@ msgid "Next alarm in %s"
 msgstr "Nästa larm i %s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "Läsaren vaknar till sina larm, även från sömn. Den främre lampan blinkar."
+msgstr "Läsaren vaknar för sina alarm, även från viloläge. Belysningen blinkar."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "Inga larm ännu. Tryck på ”Nyt alarm” för att vakna till din Kobo: den tänds och visar larmet tills du avbryter eller snoozear det."
+msgstr "Inga alarm än. Tryck på ”Nytt larm” för att vakna med din Kobo: den tänds och visar alarmet tills du stänger av eller snoozar det."
 
 msgid "+ New alarm"
 msgstr "+ Nytt alarm"
@@ -299,7 +299,7 @@ msgid "Reset"
 msgstr "Återställ"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "Varv visas här. Stoppuret fortsätter att köra när du stänger appen eller läsaren går i viloläge."
+msgstr "Varv visas här. Stoppuret fortsätter när du stänger appen eller läsaren sover."
 
 msgid "LAP"
 msgstr "VARV"
@@ -401,7 +401,7 @@ msgid "Clear"
 msgstr "Rensa"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "När du använder timern i Lectern (Timer längst ner på läsmenyn) visas varje sammanträde här."
+msgstr "När du använder timern i Lectern (Timer längst ned i läsmenyn) listas varje lässtund här."
 
 msgid "A book"
 msgstr "En bok"

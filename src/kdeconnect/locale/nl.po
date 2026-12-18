@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Gekoppeld · verbonden met"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Gekoppeld · nu niet bereikbaar (zelfde wifi? KDE Connect actief?"
+msgstr "Gekoppeld · nu niet bereikbaar (zelfde Wi-Fi? Draait KDE Connect?)"
 
 msgid "Found in your network · not paired"
 msgstr "Gevonden in uw netwerk · niet gekoppeld"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "onbekende fout"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi is uitgeschakeld of niet verbonden: computers kunnen de lezer alleen vinden via Wi-Fi, en niet via een mobiele telefoon."
+msgstr "Wi-Fi staat uit of is niet verbonden: computers kunnen de lezer alleen via Wi-Fi vinden."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Zichtbaar als “%s” in KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Nog geen computer gevonden.\n"
 "\n"
-"Installeer KDE Connect op uw computer (Linux: het kdeconnect-pakket; Windows en macOS: kdeconnect.kde.org; GNOME: de GSConnect-extensie) en houd deze op hetzelfde wifi-netwerk als de lezer. De reader verschijnt dan in de lijst met apparaten als “%s”: koppel hem vanaf daar of vanaf hier."
+"Installeer KDE Connect op je computer (Linux: het pakket kdeconnect; Windows en macOS: kdeconnect.kde.org; GNOME: de extensie GSConnect) en houd hem op hetzelfde Wi-Fi als de lezer. De lezer verschijnt dan in zijn apparatenlijst als ‘%s’: koppel hem daar of hier."
 
 msgid "Accept"
 msgstr "Accepteren"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Koppelen met %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "De computer kan dan bestanden en het klembord naar deze lezer sturen, en krijgt wat je hier kopieert. Alleen accepteren als u er op die computer om hebt gevraagd."
+msgstr "De computer kan dan bestanden en zijn klembord naar deze lezer sturen en krijgt wat je hier kopieert. Accepteer alleen als je het op die computer hebt gevraagd."
 
 msgid "Paired with %s"
 msgstr "Gekoppeld met %s"

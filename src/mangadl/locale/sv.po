@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "Ladda ner %d kapitel?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Det tar ett tag och en del av kortet. Det pågår i bakgrunden."
+msgstr "Det tar en stund och tar lite plats på kortet. Det fortsätter i bakgrunden."
 
 msgid "From … to …"
 msgstr "Från … till…"
@@ -225,11 +225,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Appen kommer utan källor. Communityn har en lista över tilläggsförråd på:\n"
+"Den här appen levereras utan källor. Gemenskapen för en lista över tilläggsarkiv på:\n"
 "\n"
 "%s\n"
 "\n"
-"Kopiera adressen till ett förråd där och lägg till den här. GlyphexOS har inget med de här sidorna att göra och granskar dem inte."
+"Kopiera adressen till ett arkiv där och lägg till den här. GlyphexOS har ingen koppling till de här webbplatserna och kontrollerar dem inte."
 
 msgid "Switch this source off"
 msgstr "Stäng av den här källan"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "Hur källorna fungerar"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Appen kommer utan källor. Sidorna kommer från <b>tilläggsförråd</b>, samma adresser som Mihon och dess varianter använder: lägg till ett här och slå på de sidor du vill ha.</p><p>Själva tilläggen är Android-program och fungerar inte på den här läsaren. Men de flesta gäller hundratals sidor som är gjorda med samma få system, och dem förstår appen. Vissa sidor fungerar inte: de som bara släpper in riktiga webbläsare och de som gömmer sina sidor med flit.</p><p>Du kan skriva en egen källa i Lua och lägga den i mappen <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS har inget att göra med någon sida eller något förråd. Ladda bara ner det du får, och stöd upphovsmännen: köp det du älskar.</p>"
+msgstr "<p>Den här appen levereras utan källor. Webbplatser kommer från <b>tilläggsarkiv</b>, samma adresser som Mihon och dess forkar använder: lägg till ett här och slå på de webbplatser du vill ha.</p><p>Själva tilläggen är Android-program och körs inte på den här läsaren. Men de flesta täcker hundratals webbplatser byggda med samma få system, och den här appen talar med dem. Vissa webbplatser fungerar inte: de som bara släpper in fullständiga webbläsare, och de som med flit döljer sina sidor.</p><p>Du kan skriva en källa själv i Lua och lägga den i mappen <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS har inget att göra med någon webbplats eller något arkiv. Ladda bara det du har rätt att ladda och stöd upphovsmännen: köp det du älskar.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Håll ned en för att stänga av den"
@@ -577,10 +577,10 @@ msgid "Its source is switched off."
 msgstr "Källan är avstängd."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Appen kommer utan källor. Tryck på Bläddra för att lägga till ett tilläggsförråd av den sort som Mihon använder, och välj de sidor du vill ha."
+msgstr "Den här appen levereras utan källor. Tryck på Bläddra för att lägga till ett tilläggsarkiv, av det slag Mihon använder, och välj de webbplatser du vill ha."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Hitta en manga under Bläddra eller med sökfunktionen, ladda sedan ner kapitel eller följ den. Här visas de serier du följer, med antalet nya kapitel."
+msgstr "Hitta en manga under Bläddra eller med sökningen och ladda sedan ned kapitel eller följ den. Serier du följer visas här, med antalet nya kapitel."
 
 msgid "Browse"
 msgstr "Bläddra"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "Sökte efter nya kapitel %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "den här webbplatsen kontrollerar om det är en riktig webbläsare och släpper inte in läsaren"
+msgstr "den här webbplatsen kontrollerar att det är en riktig webbläsare och släpper inte in läsaren"
 
 msgid "the site answered %d"
 msgstr "webbplatsen svarade %d"

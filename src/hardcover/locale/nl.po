@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Typ de klant-id van uw e-commerce app in het veld Client-ID."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Dat lijkt niet op een Client ID: kopieer de klant-ID die onder uw app wordt weergegeven op hardcover.app/account/developer-apps."
+msgstr "Dat lijkt niet op een Client ID: kopieer degene die onder je app staat op hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "geen verbinding"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Controleer deze onder uw app op hardcover.app/account/developer-apps, en tik vervolgens op \"Wijzigen\" om het opnieuw in te voeren. Hardcover kent deze klant-ID niet."
+msgstr "Hardcover kent dit Client ID niet. Controleer het onder je app op hardcover.app/account/developer-apps en tik dan op ‘Wijzigen’ om het opnieuw in te typen."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Je Hardcover-app staat niet toe dat je inlogt met een code, dus moet je een code invoeren. Bewerk het op hardcover.app/account/developer-apps en schakel “Apparaatautorisatie verlenen” in."
+msgstr "Je Hardcover-app staat inloggen met een code niet toe. Bewerk haar op hardcover.app/account/developer-apps en zet ‘Device Authorization Grant’ aan."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Je Hardcover-app mist rechten. Bewerk hem op hardcover.app/account/developer-apps en vink aan: %s."
+msgstr "Je Hardcover-app mist rechten. Bewerk haar op hardcover.app/account/developer-apps en vink aan: %s."
 
 msgid "no answer"
 msgstr "geen antwoord"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Persoonlijke token"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Meld je op een telefoon of computer aan bij Hardcover en open %s om een token te maken. Geef het de volgende machtigingen: %s."
+msgstr "Log op een telefoon of computer in bij Hardcover en open %s om een token te maken. Geef hem deze rechten: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Typ het token hier, of sla het op als “Hardcover token.txt” in de homemap van deze reader (via USB of FTP) en lees het uit het bestand. Het bestand wordt verwijderd zodra het token werkt."
+msgstr "Typ de token hier in, of bewaar hem als ‘Hardcover token.txt’ in de thuismap van deze lezer (via USB of FTP) en lees hem uit het bestand. Het bestand wordt verwijderd zodra de token werkt."
 
 msgid "Type the token"
 msgstr "Token typen"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Houd bij wat je leest, beoordeel en recenseer boeken, houd leesdoelen. Terwijl je op deze Kobo leest, gaat je voortgang vanzelf naar Hardcover en wordt het boek automatisch in de gewenste kleur weergegeven."
+msgstr "Houd bij wat je leest, beoordeel en recenseer boeken, houd leesdoelen bij. Terwijl je op deze Kobo leest, gaat je voortgang vanzelf naar Hardcover."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Verbind je eigen Hardcover app (eenmalig)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Meld je op een telefoon of computer aan bij Hardcover en open %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Kies “Mobiel, desktop of CLI”, een willekeurige naam (bijv. “Mijn Kobo”), houd “Apparaatautorisatie verlenen” ingeschakeld en vink het volgende aan: %s. Opslaan."
+msgstr "Kies ‘Mobile, desktop, or CLI’, een willekeurige naam (bijv. ‘My Kobo’), laat ‘Device Authorization Grant’ aan en vink aan: %s. Bewaar."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Typ hier de client-ID van de app. Het is alleen van jou: wat je doet blijft binnen je eigen grenzen."
+msgstr "Typ hier het Client ID van de app. Het is alleen van jou: wat je doet, blijft binnen je eigen Hardcover-limieten."
 
 msgid "Type the Client ID"
 msgstr "Typ de klant-id"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Meld u aan met een code"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "U geeft toestemming op uw telefoon of computer: er wordt geen wachtwoord ingevoerd op de Kobo."
+msgstr "Je keurt goed op je telefoon of computer: er wordt geen wachtwoord op de Kobo getypt."
 
 msgid "Your Hardcover app: %s"
 msgstr "Uw Hardcover app: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Maak verbinding met wifi om je boeken te bekijken."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Nog niets op deze plank. Zoek boeken in Zoeken, of begin er een te lezen op deze Kobo."
+msgstr "Nog niets op deze plank. Zoek boeken bij Zoeken, of begin er een te lezen op deze Kobo."
 
 msgid "%s pages"
 msgstr "%s pagina's"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Hardcover doorzoeken…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Zoek een boek op Hardcover, stel de status in, beoordeel het of voeg het toe aan een lijst."
+msgstr "Zoek een willekeurig boek op Hardcover, stel dan de status in, beoordeel het of voeg het toe aan een lijst."
 
 msgid "No books found."
 msgstr "Geen boeken gevonden."
@@ -347,7 +347,7 @@ msgid "Remove from your shelves?"
 msgstr "Uit de schappen halen?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Je beoordeling, recensie en gelezen delen van dit boek op Hardcover worden verwijderd."
+msgstr "Je beoordeling, recensie en leesbeurten van dit boek op Hardcover worden verwijderd."
 
 msgid "Page you are on"
 msgstr "Pagina waar u zich bevindt"

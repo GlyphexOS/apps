@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads yüklü değil"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Gerçek test Downloads uygulamasını kullanır (App Store'dan). Hızlı test onsuz da çalışır."
+msgstr "Gerçek test İndirilenler uygulamasını (App Store’dan) kullanır. Hızlı test o olmadan çalışır."
 
 msgid "OK"
 msgstr "Tamam"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Downloads ile test edilsin mi?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads, ipleak.net'ten hiçbir şey indirmeyen bir magnet bağlantısı alır: izleyicisi yalnızca torrentlerinizin başkalarına gösterdiği adresi not eder. Bir dakika sonra buraya dönün; sonuç aşağıda görünür. Ardından Downloads'taki “ipleak.net torrent detection” girdisini kaldırın."
+msgstr "İndirilenler, ipleak.net’ten hiçbir şey indirmeyen bir magnet bağlantısı alır: izleyicisi yalnızca torrentlerinizin başkalarına gösterdiği adresi not eder. Bir dakika sonra buraya dönün; sonuç aşağıda görünür. Sonra İndirilenler’deki “ipleak.net torrent detection” girdisini kaldırın."
 
 msgid "Cancel"
 msgstr "İptal"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check içinden geçiyor"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "VPN'in adresini burada görmek için IP Check'i Ayarlar > Wi-Fi ve FTP > VPN bölümünde ekleyin"
+msgstr "VPN’in adresini burada görmek için Ayarlar > Wi-Fi ve FTP > VPN’de IP Check’i ekleyin"
 
 msgid "Downloads goes through it"
 msgstr "Downloads içinden geçiyor"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Kapat"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Okuyucunun hangi adreslere sahip olduğunu ve internetin hangisini gördüğünü gösterir. Genel adresinizi ipinfo.io'ya (ya da ifconfig.co'ya), torrent testini ipleak.net'e sorar; yalnızca uygulamayı açtığınızda ya da bir düğmeye dokunduğunuzda. Bu hizmetlerle bağlantılı değildir."
+msgstr "Okuyucunun hangi adreslere sahip olduğunu ve internetin hangisini gördüğünü gösterir. Yalnızca uygulamayı açtığınızda ya da bir düğmeye dokunduğunuzda genel adresiniz için ipinfo.io’ya (veya ifconfig.co’ya), torrent testi için ipleak.net’e sorar. Bu hizmetlerle bağlantısı yoktur."
 
 msgid "Copied: %s"
 msgstr "Kopyalandı: %s"

@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Gör det grått"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "En lång serietidning tar några minuter, en kort tar några minuter. Du kan när som helst stoppa: det färdiga stannar kvar och filen du arbetar med behåller sina färger."
+msgstr "En lång serie tar några minuter. Du kan avbryta när som helst: det som är klart finns kvar, och filen som bearbetas behåller sina färger."
 
 msgid "Stop"
 msgstr "Stopp"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "filer"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s lämnas som de är (ett format som inte kan skrivas, eller skadat)."
+msgstr "%s lämnades som de var (ett format som inte kan skrivas, eller skadade)."
 
 msgid "picture was"
 msgstr "bild"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Originalen byts ut: färgerna är borta för gott."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "De grå kopiorna går till Bilder/Gråskalor."
+msgstr "De grå kopiorna hamnar i Pictures/Greyscale; originalen finns kvar."
 
 msgid "Convert"
 msgstr "Konvertera"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Alla"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Inga bilder ännu. Ladda ner några med webbläsaren eller appen Hämtningar, eller kopiera dem via USB, FTP eller KDE Connect och kom sedan tillbaka hit."
+msgstr "Inga bilder än. Ladda ned några med Webbläsaren eller appen Nedladdningar, eller kopiera dem via USB, FTP eller KDE Connect och kom sedan tillbaka hit."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Det är bara bilderna som ändras, texten, anteckningarna och din plats i boken finns kvar.\n"
+"Bara bilderna ändras; text, anteckningar och din plats i boken finns kvar.\n"
 "\n"
-"Ersätt: den grå versionen ersätter boken. Behåll båda: det läggs till bredvid som ”… (grått)."
+"Ersätt: den gråa versionen tar bokens plats. Behåll båda: den läggs till bredvid som ”… (grey)”."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Böcker & serier"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "Det finns inga EPUB-, CBZ- eller CBR-filer i biblioteket ännu. (PDF- och MOBI-böcker kan inte ändras"
+msgstr "Inga EPUB-, CBZ- eller CBR-filer i biblioteket än. (PDF- och MOBI-böcker kan inte ändras.)"
 
 msgid "Nothing matches."
 msgstr "Inget matchar."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Krymp till skärmen"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Större än %s × %s: öppnas snabbast, men med färre detaljer att zooma in i"
+msgstr "Större än %s × %s: öppnas snabbast, men mindre detaljer att zooma in på"
 
 msgid "Stronger contrast"
 msgstr "Starkare kontrast"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Gråskala"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Den här skärmen visar gråskala. Utan färg blir filerna mindre och öppnas snabbare, vilket gör att du sparar tid."
+msgstr "Den här skärmen visar gråtoner. Utan färg är filerna mindre och öppnas snabbare."

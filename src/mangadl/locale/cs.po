@@ -87,7 +87,7 @@ msgid "Download %d chapters?"
 msgstr "Stáhnout %d kapitol?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "To chvíli trvá a část karty se vyčerpá. To se děje v pozadí."
+msgstr "Trvá to chvíli a zabere trochu místa na kartě. Pokračuje na pozadí."
 
 msgid "From … to …"
 msgstr "Od … do…"
@@ -228,11 +228,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Tato aplikace je bez zdrojů. Komunita vede seznam repozitářů rozšíření na adrese:\n"
+"Tato aplikace se dodává bez zdrojů. Komunita vede seznam úložišť rozšíření na adrese:\n"
 "\n"
 "%s\n"
 "\n"
-"Zkopírujte tam adresu repozitáře a přidejte ji sem. GlyphexOS s těmito stránkami nemá nic společného a nekontroluje je."
+"Zkopírujte tam adresu úložiště a přidejte ji zde. GlyphexOS s těmito weby nemá žádné spojení a nekontroluje je."
 
 msgid "Switch this source off"
 msgstr "Vypněte tento zdroj"
@@ -262,7 +262,7 @@ msgid "How sources work"
 msgstr "Jak fungují zdroje"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Tato aplikace je bez zdrojů. Stránky přicházejí z <b>repozitářů rozšíření</b>, stejných adres, jaké používá Mihon a jeho odnože: přidejte sem jeden a zapněte stránky, které chcete.</p><p>Samotná rozšíření jsou programy pro Android a na této čtečce neběží. Většina ale pokrývá stovky stránek postavených na několika stejných systémech a těm tato aplikace rozumí. Některé stránky nepůjdou: ty, které pustí jen plnohodnotné prohlížeče, a ty, které své stránky záměrně skrývají.</p><p>Zdroj můžete napsat i sami v jazyce Lua a dát ho do složky <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS nemá nic společného s žádnou stránkou ani repozitářem. Stahujte jen to, co smíte, a podpořte autory: kupte si, co máte rádi.</p>"
+msgstr "<p>Tato aplikace se dodává bez zdrojů. Weby pocházejí z <b>úložišť rozšíření</b>, stejných adres, které používá Mihon a jeho forky: přidejte jedno zde a zapněte weby, které chcete.</p><p>Samotná rozšíření jsou programy pro Android a na této čtečce nefungují. Většina ale pokrývá stovky webů postavených na týchž několika systémech a tato aplikace jim rozumí. Některé weby nebudou fungovat: ty, které pouští jen plnohodnotné prohlížeče, a ty, které své stránky schválně skrývají.</p><p>Zdroj můžete napsat sami v jazyce Lua a dát ho do složky <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS nemá s žádným webem ani úložištěm nic společného. Načítejte jen to, co smíte, a podporujte autory: kupujte, co máte rádi.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Podržením jedné z nich ji vypnete"
@@ -583,10 +583,10 @@ msgid "Its source is switched off."
 msgstr "Jeho zdroj je vypnutý."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Tato aplikace je bez zdrojů. Klepněte na Procházet, přidejte repozitář rozšíření, jaké používá Mihon, a vyberte stránky, které chcete."
+msgstr "Tato aplikace se dodává bez zdrojů. Klepněte na Procházet, přidejte úložiště rozšíření takového druhu, jaký používá Mihon, a vyberte weby, které chcete."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Manga se najde v sekci Procházet nebo pomocí vyhledávání, poté si stáhněte kapitoly nebo ji sledujte. Zde se zobrazí série, které sledujete, spolu s počtem nových kapitol."
+msgstr "Najděte mangu v Procházet nebo vyhledáváním, pak stáhněte kapitoly nebo ji sledujte. Sledované série se zobrazí zde s počtem nových kapitol."
 
 msgid "Browse"
 msgstr "Procházet"
@@ -598,7 +598,7 @@ msgid "Looked for new chapters %s"
 msgstr "Hledání nových kapitol %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "tento web kontroluje, zda se jedná o skutečný prohlížeč a čtečku do něj nepustí"
+msgstr "tento web kontroluje, zda jde o skutečný prohlížeč, a čtečku nepustí dovnitř"
 
 msgid "the site answered %d"
 msgstr "web odpověděl %d"

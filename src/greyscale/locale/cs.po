@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "A to je šedé"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Dlouhý komiks trvá několik minut, ale je to hodně. Kdykoli můžete zastavit: to, co je hotové, zůstane a soubor, na kterém pracujete, si zachová své barvy."
+msgstr "Dlouhý komiks trvá několik minut. Můžete kdykoli přestat: co je hotovo, zůstane, a soubor, na kterém se pracuje, si ponechá barvy."
 
 msgid "Stop"
 msgstr "Zastavit"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "soubory"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s zůstaly tak, jak jsou (formát, který nelze zapsat nebo je poškozen)."
+msgstr "%s ponecháno beze změny (formát, který nelze zapsat, nebo poškozené)."
 
 msgid "picture was"
 msgstr "obrázek"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Originály jsou nahrazeny: barvy jsou navždy pryč."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "Šedé kopie se přesunou do složky Obrázky/Stupně šedi, originály zůstanou."
+msgstr "Šedé kopie jdou do Pictures/Greyscale; originály zůstanou."
 
 msgid "Convert"
 msgstr "Převést"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Vše"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Zatím žádné obrázky. Některé si stáhněte pomocí prohlížeče nebo aplikace Stahování, případně je zkopírujte přes USB, FTP nebo KDE Connect a pak se sem vraťte."
+msgstr "Zatím žádné obrázky. Stáhněte nějaké Prohlížečem nebo aplikací Stahování, nebo je zkopírujte přes USB, FTP nebo KDE Connect, a vraťte se sem."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Mění se jen obrázky, text, poznámky a vaše místo v knize zůstávají.\n"
+"Mění se jen obrázky; text, poznámky i vaše místo v knize zůstanou.\n"
 "\n"
-"Nahrazení: místo knihy se objeví šedá verze. Ponechte si obojí: vedle něj je přidáno jako „… (šedá)“."
+"Nahradit: šedá verze zaujme místo knihy. Ponechat obě: přidá se vedle ní jako „… (grey)“."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Knihy a komiksy"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "V knihovně zatím nejsou žádné soubory EPUB, CBZ nebo CBR. (Knihy ve formátu PDF a MOBI nelze měnit"
+msgstr "V knihovně zatím nejsou žádné soubory EPUB, CBZ ani CBR. (Knihy PDF a MOBI nelze měnit.)"
 
 msgid "Nothing matches."
 msgstr "Nic neodpovídá."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Zmenšit na obrazovku"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Větší než %s × %s: otevře se nejrychleji, ale s menším počtem detailů pro přiblížení"
+msgstr "Větší než %s × %s: otevírá se nejrychleji, ale s menším detailem při přiblížení"
 
 msgid "Stronger contrast"
 msgstr "Silnější kontrast"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Stupně šedi"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Tato obrazovka zobrazuje šedé odstíny. Bez barev jsou soubory menší a otevírají se rychleji."
+msgstr "Tato obrazovka zobrazuje odstíny šedi. Bez barev jsou soubory menší a otevírají se rychleji."

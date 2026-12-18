@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Woorden die je opzoekt, verschijnen hier."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Tik op de ster op een definitie om het woord hier te bewaren. Favorieten zijn ook je flitskaarten."
+msgstr "Tik op de ster bij een definitie om het woord hier te bewaren. Favorieten zijn ook je flitskaarten."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Woorden die je opzoekt tijdens het lezen in Lectern worden hier weergegeven, samen met het boek waaruit ze afkomstig zijn."
+msgstr "Woorden die je opzoekt terwijl je in Lectern leest, verschijnen hier met het boek waaruit ze komen."
 
 msgid "Clear"
 msgstr "Wissen"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Kaarten"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Je kaartjes zijn je favoriete woorden en de woorden die je tijdens het lezen hebt opgezocht. Geef een woord bij de betekenis een ster om het toe te voegen."
+msgstr "Je flitskaarten zijn je favoriete woorden en de woorden die je tijdens het lezen opzocht. Geef een woord een ster bij zijn definitie om het toe te voegen."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Je kaartjes zijn je favoriete woorden. Geef een woord bij de betekenis een ster om het toe te voegen."
+msgstr "Je flitskaarten zijn je favoriete woorden. Geef een woord een ster bij zijn definitie om het toe te voegen."
 
 msgid "OK"
 msgstr "Oké"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Woordenboeken"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Er is geen woordenboek geïnstalleerd. Kopieer een StarDict-woordenboek (.ifo, .idx en .dict of .dict.dz bestanden) naar de map Woordenboeken (/home/reader/Woordenboeken) via USB of FTP."
+msgstr "Er is geen woordenboek geïnstalleerd. Kopieer een StarDict-woordenboek (.ifo-, .idx- en .dict- of .dict.dz-bestanden) via USB of FTP naar de map Dictionaries (/home/reader/Dictionaries)."
 
 msgid "Help"
 msgstr "Help"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS leest StarDict-woordenboeken: kopieer de .ifo-, .idx- en .dict (of .dict.dz)-bestanden, in een map of los, naar Woordenboeken op de kaart (/home/reader/Woordenboeken) via USB of FTP en tik vervolgens op Opnieuw scannen.\n"
+"GlyphexOS leest StarDict-woordenboeken: kopieer de bestanden .ifo, .idx en .dict (of .dict.dz), in een map of los, via USB of FTP naar Dictionaries op de kaart (/home/reader/Dictionaries) en tik dan op Opnieuw scannen.\n"
 "\n"
-"Tik op een woordenboek om het in of uit te schakelen. Lectern gebruikt dezelfde woordenboeken."
+"Tik op een woordenboek om het aan of uit te zetten; houd het ingedrukt om het omhoog te zetten (resultaten worden in deze volgorde getoond). Lectern gebruikt dezelfde woordenboeken."
 
 msgid "Rescan"
 msgstr "Opnieuw inlezen"

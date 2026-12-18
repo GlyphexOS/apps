@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "На %s очков."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Оценка площади: живые камни и места вокруг них. Небольшие квадраты на доске показывают, кто что получает; камни с квадратом другого цвета считаются мертвыми."
+msgstr "Подсчёт по территории: живые камни и пункты, которые они окружают. Маленькие квадратики на доске показывают, кому что достаётся; камни с квадратиком другого цвета снимаются как мёртвые."
 
 msgid "The computer passes"
 msgstr "Компьютер пасует"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Пасовать?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Когда оба проходят один за другим, игра заканчивается и считается."
+msgstr "Когда оба игрока пасуют подряд, игра заканчивается и подсчитывается."
 
 msgid "Undo"
 msgstr "Отменить"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Правила"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Игроки по очереди помещают камень на точку. Соединенные камни без пустого места рядом с ними снимаются. Позиция не может быть повторена сразу (ко). Пас, когда не осталось ничего выиграть; после двух пасов тот, кто держит больше доски, побеждает, а белые получают коми наверху."
+msgstr "Игроки по очереди ставят камень на пункт. Связанные камни без свободного пункта рядом снимаются. Позицию нельзя сразу повторять (ко). Пасуйте, когда выигрывать больше нечего; после двух пасов побеждает тот, у кого больше доски, а Белые получают сверху коми."
 
 msgid "OK"
 msgstr "Ладно"

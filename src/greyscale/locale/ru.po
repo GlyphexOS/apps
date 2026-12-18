@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Делая его серым"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Длинный комикс занимает несколько минут. Вы можете остановиться в любой момент: то, что закончено, остается, а файл, над которым вы работаете, сохраняет свои цвета"
+msgstr "Длинный комикс занимает несколько минут. Остановить можно в любой момент: готовое остаётся, а файл, над которым шла работа, сохраняет цвета."
 
 msgid "Stop"
 msgstr "Стоп"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "файлы"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s оставлены в том виде, как они есть (формат не может быть записан или поврежден)."
+msgstr "%s оставлены как есть (формат, который нельзя записать, или повреждены)."
 
 msgid "picture was"
 msgstr "изображение"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "Оригиналы заменяются: цвета исчезают навсегда."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "Серые копии переносятся в папку Pictures/Greyscale, оригиналы остаются."
+msgstr "Серые копии попадают в Pictures/Greyscale; оригиналы остаются."
 
 msgid "Convert"
 msgstr "Преобразовать"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Все"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Фотографий пока нет. Загрузите некоторые из них с помощью браузера или приложения Загрузки, или скопируйте их через USB, FTP или KDE Connect, а затем вернитесь сюда."
+msgstr "Изображений пока нет. Скачайте их Браузером или приложением «Загрузки» либо скопируйте по USB, FTP или KDE Connect, затем вернитесь сюда."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Меняются только картинки; текст, заметки и ваше место в книге остаются.\n"
+"Меняются только изображения; текст, заметки и место в книге остаются.\n"
 "\n"
-"Замена: серый вариант занимает место книги. Сохраните оба: он добавляется рядом с ним как “… (серый)”."
+"Заменить: серая версия занимает место книги. Оставить обе: она добавляется рядом как «… (grey)»."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Книги и комиксы"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "В библиотеке пока нет файлов EPUB, CBZ или CBR. (Книги в форматах PDF и MOBI нельзя изменять"
+msgstr "В библиотеке пока нет файлов EPUB, CBZ или CBR. (Книги PDF и MOBI изменить нельзя.)"
 
 msgid "Nothing matches."
 msgstr "Ничего не подходит."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Уменьшить до размера экрана"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Больше %s × %s: открывается быстрее, но меньше деталей для увеличения"
+msgstr "Больше %s × %s: открывается быстрее всего, но с меньшей детализацией при увеличении"
 
 msgid "Stronger contrast"
 msgstr "Более сильный контраст"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Грады серого"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "На этом экране отображаются серые тона. Без цвета файлы меньше по размеру и открываются быстрее."
+msgstr "Этот экран показывает оттенки серого. Без цвета файлы меньше и открываются быстрее."

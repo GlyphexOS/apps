@@ -93,7 +93,7 @@ msgid "Bookmarks and notes"
 msgstr "Закладки і нотатки"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Під час читання тримайте в руках якийсь пасаж, щоб зробити закладку або написати нотатку."
+msgstr "Утримуйте уривок під час читання, щоб поставити закладку або написати нотатку."
 
 msgid "History"
 msgstr "Історія"
@@ -145,9 +145,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Тексти, переклади та посилання взяті з Sefaria.org, некомерційної бібліотеки єврейських текстів. Кожен текст має свою власну ліцензію, яка вказується на його кінці.\n"
+"Тексти, переклади й зв’язки взято з Sefaria.org — некомерційної бібліотеки єврейських текстів. Кожен текст має власну ліцензію, указану в його кінці.\n"
 "\n"
-"Шрифт івриту: Noto Serif Hebrew (SIL Open Font License)."
+"Єврейський шрифт: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Гаразд"
@@ -162,7 +162,7 @@ msgid "TODAY'S LEARNING"
 msgstr "СЬОГОДНІШНЯ РОБОТА"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Ввімкніть Wi-Fi, щоб дивитися щотижневу порцію, Daf Yomi і багато іншого."
+msgstr "Увімкніть Wi-Fi, щоб побачити тижневий розділ, Даф Йомі та інше."
 
 msgid "Loading…"
 msgstr "Завантаження…"
@@ -264,7 +264,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Цей текст не вдалося завантажити: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi вимкнено. Тексти, які ви читали раніше або зберегли, відкривайте без нього."
+msgstr "Wi-Fi вимкнено. Тексти, які ви вже читали чи зберегли, відкриваються без нього."
 
 msgid "This is the beginning"
 msgstr "Це початок"
@@ -291,7 +291,7 @@ msgid "Connections"
 msgstr "Зв'язки"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Тримайте пасаж для його коментарів, словника і нотаток. Натисніть посередині, щоб відкрити меню."
+msgstr "Утримуйте уривок, щоб побачити коментарі, словник і нотатки. Торкніться середини для меню."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Не вдалося завантажити вміст: %s"
@@ -300,7 +300,7 @@ msgid "Save %s on the reader?"
 msgstr "Зберегти %s на пристрій читання?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Кожна частина завантажується один раз, тому всю книгу можна читати без Wi-Fi."
+msgstr "Кожна частина завантажується один раз, тож усю книгу можна читати без Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Уже збережено; завантажиться лише те, чого бракує."

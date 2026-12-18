@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "O %s bodů."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Oblastní bodování: živé kameny a místa, která je obklopují. Malé čtverečky na hrací ploše ukazují, kdo co dostane; kameny s polem odlišné barvy jsou považovány za mrtvé."
+msgstr "Počítání podle území: živé kameny a body, které obklopují. Malé čtverečky na desce ukazují, kdo co dostane; kameny se čtverečkem druhé barvy se odstraní jako mrtvé."
 
 msgid "The computer passes"
 msgstr "Počítač pasuje"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Pasovat?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Když oba projdou jeden po druhém, hra končí a počítá se."
+msgstr "Když oba hráči po sobě pasují, hra končí a počítá se."
 
 msgid "Undo"
 msgstr "Zpět"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Pravidla"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Hráči se střídají v umísťování kamene na bod. Spojené kameny bez prázdného bodu vedle sebe jsou odstraněny a nahrazeny jinými. Poloha se nesmí opakovat najednou (ko), ale musí být provedena v určitém pořadí. Pass, když už není co získat; po dvou pasech vyhrává ten, kdo drží více šachovnice a bílý dostane komi na vrchol."
+msgstr "Hráči střídavě pokládají kámen na průsečík. Spojené kameny bez prázdného bodu vedle sebe se odebírají. Pozici nelze hned opakovat (ko). Pasujte, když už není co získat; po dvou pasech vyhrává ten, kdo drží víc desky, přičemž Bílý dostane navíc komi."
 
 msgid "OK"
 msgstr "Dobře"

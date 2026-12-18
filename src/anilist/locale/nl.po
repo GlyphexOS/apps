@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "Downloaden"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Installeer Manga Downloads uit de App Store om hoofdstukken op de reader te laden en download de manga-boeken vanuit de App Store."
+msgstr "Installeer Manga Downloads uit de App Store om hoofdstukken op de lezer te laden."
 
 msgid "spoiler"
 msgstr "spoiler"
@@ -378,7 +378,7 @@ msgid ""
 msgstr ""
 "AniList antwoordde: %s\n"
 "\n"
-"Kopieer het hele token; het is ongeveer duizend tekens lang."
+"Kopieer de hele token; hij is ongeveer duizend tekens lang."
 
 msgid "Signed in as %s"
 msgstr "Aangemeld als %s"
@@ -387,10 +387,10 @@ msgid "%s is copied. With KDE Connect it is on your phone or computer too."
 msgstr "%s is gekopieerd. Met KDE Connect staat het ook op je telefoon of computer."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Inloggen op AniList gebeurt via een telefoon of computer."
+msgstr "Inloggen bij AniList gebeurt op een telefoon of computer; alleen de token die je daar krijgt komt op de lezer."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Eenmalig: open anilist.co/settings/developer en maak een nieuwe client met een willekeurige naam. Plak als doorstuuradres dit adres (tik erop om het te kopiëren):"
+msgstr "1.  Eenmalig: open anilist.co/settings/developer en maak een nieuwe client met een willekeurige naam. Plak als omleidingsadres dit adres (tik erop om het te kopiëren):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList toont dan een ID, een kort getal: typ het hieronder."
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Open op de telefoon of computer:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Keur het goed en kopieer het lange token. Breng het hierheen: kopieer het terwijl KDE Connect gekoppeld is (daarna Plakken), of sla het op als tekstbestand en zet het via FTP of USB in Documents."
+msgstr "3.  Keur goed en kopieer de lange token. Breng hem hierheen: kopieer hem terwijl KDE Connect gekoppeld is (daarna Plakken), of bewaar hem als tekstbestand en zet dat via FTP of USB in Documents."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Het token wordt alleen op deze lezer bewaard en is een jaar geldig."
+msgstr "De token wordt alleen op deze lezer bewaard en is een jaar geldig."
 
 msgid "Account"
 msgstr "Account"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "Eerst de client-ID"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Het inlogadres bevat je client-ID. Maak de client aan op de ontwikkelaarspagina van AniList en typ hier de ID."
+msgstr "Het inlogadres bevat je client-ID. Maak de client aan op de ontwikkelaarspagina van AniList en typ de ID hier in."
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "Afmelden?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Het token en de lijsten worden verwijderd uit de reader; AniList houdt alles, dus het token en de lijsten blijven in de reader."
+msgstr "De token en de lijsten worden van de lezer verwijderd; AniList bewaart alles."
 
 msgid "As in my AniList settings"
 msgstr "Zoals in mijn AniList-instellingen"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "Deze lijst is leeg."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Inloggen of de openbare lijsten van een gebruikersnaam weergeven: Instellingen > Account. Ontdek en zoek werk zonder account."
+msgstr "Log in, of toon de openbare lijsten van een gebruikersnaam: Instellingen > Account. Ontdekken en zoeken werken zonder account."
 
 msgid "Statistics"
 msgstr "Statistieken"

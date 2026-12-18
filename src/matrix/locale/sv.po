@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Det går inte att nå en Matrix-server på ”%s. Kontrollera adressen och wifi-nätverket."
+msgstr "Det går inte att nå en Matrix-server på ”%s”. Kontrollera adressen och Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Den här servern tillåter endast enkel inloggning. Logga in på en annan enhet, skapa ett inloggningstoken där (eller använd ”Logga in med ett token”) och ange det här."
+msgstr "Den här servern tillåter bara enkel inloggning (SSO). Logga in på en annan enhet, skapa en inloggningstoken där (eller använd ”Logga in med en token”) och ange den här."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS på Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s har uppdaterat rumsbilden"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Skickat innan den här enheten fick nyckeln: frågar dina andra enheter och nyckelbackup…"
+msgstr "Skickat innan den här enheten hade nyckeln: frågar dina andra enheter och nyckelbackupen…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Det gick inte att dekryptera (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Logga in med ett token (singelinloggningsservrar)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Meddelanden är heltäckande krypterade på den här enheten. När du har loggat in kan du verifiera det med din telefon eller dator, eller med din återställningsnyckel, för att läsa äldre krypterade meddelanden."
+msgstr "Meddelanden är end-to-end-krypterade på den här enheten. Efter inloggningen kan du verifiera den med din telefon eller dator, eller med din återställningsnyckel, för att läsa äldre krypterade meddelanden."
 
 msgid "Fill in every field first"
 msgstr "Fyll i alla fält först"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Lås upp"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Återställningsnyckeln du sparade när du konfigurerade säker säkerhetskopiering (48 bokstäver och siffror i grupper om fyra) eller din lösenfras."
+msgstr "Återställningsnyckeln du sparade när du ställde in säker backup (48 bokstäver och siffror i grupper om 4), eller din säkerhetslösenfras."
 
 msgid "Not unlocked"
 msgstr "Inte upplåst"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Kontrollera den här enheten"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "För att läsa dina krypterade meddelanden här och låta andra lita på den här enheten, verifiera den med en annan enhet där du är inloggad eller med din återställningsnyckel."
+msgstr "För att läsa dina krypterade meddelanden här och låta andra lita på den här enheten, verifiera den med en annan enhet där du är inloggad, eller med din återställningsnyckel."
 
 msgid "Later"
 msgstr "Senare"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Avbruten på Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Öppna Element (eller en annan Matrix-app) på din telefon eller dator. En begäran om att verifiera den här enheten visas där: acceptera det."
+msgstr "Öppna Element (eller en annan Matrix-app) på telefonen eller datorn. En begäran om att verifiera den här enheten visas där: godkänn den."
 
 msgid "Waiting for your other device…"
 msgstr "Väntar på din andra enhet…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Ansluta till din andra enhet…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Kontrollera att den andra enheten visar samma emoji, i samma ordning:"
+msgstr "Kontrollera att din andra enhet visar samma emojis i samma ordning:"
 
 msgid "Numbers: %s"
 msgstr "Siffror: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Väntar på att din andra enhet ska bekräfta…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Verifierad. Den här enheten kan nu läsa dina krypterade meddelanden och är betrodd av dina andra enheter."
+msgstr "Verifierad. Den här enheten kan nu läsa dina krypterade meddelanden och litas på av dina andra enheter."
 
 msgid "Verification stopped: %s"
 msgstr "Verifieringen avbröts: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Försök igen"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Verifiera den här enheten med en annan enhet där du är inloggad (telefon eller dator). Du kommer att jämföra några emoji."
+msgstr "Verifiera den här enheten med en annan enhet där du är inloggad (telefon eller dator). Du jämför några emojis."
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "Fortsätt köra i bakgrunden"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Om du lämnar appen förblir den ansluten (för meddelanden). Av: när du lämnar stängs den."
+msgstr "Att lämna appen håller den ansluten (för aviseringar). Av: att lämna stänger den."
 
 msgid "Send read receipts"
 msgstr "Skicka läskvitton"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "Utloggad"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Krypterade meddelanden är oläsliga här efteråt om du inte verifierar igen"
+msgstr "Krypterade meddelanden går därefter inte att läsa här om du inte verifierar igen"
 
 msgid "Sign out of %s?"
 msgstr "Logga ut från %s?"

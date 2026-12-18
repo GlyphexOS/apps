@@ -306,7 +306,7 @@ msgid "Download"
 msgstr "Завантажити"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Встановіть Manga Downloads з App Store, щоб завантажити глави на пристрій."
+msgstr "Установіть Manga Downloads з App Store, щоб завантажувати розділи на пристрій."
 
 msgid "spoiler"
 msgstr "спойлер"
@@ -381,19 +381,19 @@ msgid ""
 msgstr ""
 "AniList відповів: %s\n"
 "\n"
-"Скопіюйте весь символ; він має довжину близько тисячі символів."
+"Скопіюйте токен повністю; він має близько тисячі символів."
 
 msgid "Signed in as %s"
 msgstr "Вхід здійснено як %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "Скопійовано: %s. З KDE Connect це є і на телефоні чи комп'ютері."
+msgstr "%s скопійовано. З KDE Connect воно є й на вашому телефоні чи комп’ютері."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Реєстрація в AniList відбувається на телефоні або комп'ютері; тільки токен, який він дає вам, потрапляє на пристрій читання."
+msgstr "Вхід в AniList відбувається на телефоні чи комп’ютері; на пристрій потрапляє лише токен, який ви отримаєте."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Один раз: відкрийте anilist.co/settings/developer і створіть новий клієнт з будь-якою назвою. Як адресу перенаправлення вставте цю (торкніться, щоб скопіювати):"
+msgstr "1.  Один раз: відкрийте anilist.co/settings/developer і створіть нового клієнта з будь-якою назвою. Як адресу перенаправлення вставте цю (торкніться її, щоб скопіювати):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList покаже ID — коротке число: введіть його нижче."
@@ -402,10 +402,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Відкрийте на телефоні або комп'ютері:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Підтвердьте й скопіюйте довгий токен. Перенесіть його сюди: скопіюйте, коли підключено KDE Connect (потім «Вставити»), або збережіть як текстовий файл у теці Documents через FTP чи USB."
+msgstr "3.  Підтвердьте й скопіюйте довгий токен. Перенесіть його сюди: скопіюйте, поки KDE Connect підключено (потім «Вставити»), або збережіть як текстовий файл і покладіть у Documents через FTP чи USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Токен зберігається тільки на цьому пристрої і має термін дії один рік."
+msgstr "Токен зберігається лише на цьому пристрої й дійсний один рік."
 
 msgid "Account"
 msgstr "Обліковий запис"
@@ -435,7 +435,7 @@ msgid "The client ID comes first"
 msgstr "Спершу ID клієнта"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Адреса для входу містить ваш ID клієнта. Створіть клієнта на сторінці розробника AniList і введіть його ID тут."
+msgstr "Адреса входу містить ваш ідентифікатор клієнта. Створіть клієнта на сторінці розробника AniList і введіть тут його ідентифікатор."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -477,7 +477,7 @@ msgid "Sign out?"
 msgstr "Вихід?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Токен і списки вилучаються з пристрою читання; AniList зберігає все."
+msgstr "Токен і списки буде видалено з пристрою; AniList зберігає все."
 
 msgid "As in my AniList settings"
 msgstr "Як і в моїх параметрах AniList"
@@ -585,7 +585,7 @@ msgid "This list is empty."
 msgstr "Цей список порожній."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Увійдіть або покажіть публічні списки імені користувача: Налаштування > Обліковий запис. Відкривайте та шукайте роботи без облікового запису."
+msgstr "Увійдіть або покажіть публічні списки за іменем користувача: Налаштування > Обліковий запис. Огляд і пошук працюють без облікового запису."
 
 msgid "Statistics"
 msgstr "Статистика"

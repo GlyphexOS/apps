@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Kan een Matrix-server op “%s” niet bereiken. Controleer het adres en de wifi."
+msgstr "Er is geen Matrix-server bereikbaar op ‘%s’. Controleer het adres en Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Deze server staat alleen eenmalige aanmelding toe. Meld u aan op een ander apparaat, maak daar een inlogtoken aan (of gebruik “Aanmelden met een token”) en voer deze hier in."
+msgstr "Deze server staat alleen eenmalige aanmelding toe. Log in op een ander apparaat, maak daar een inlogtoken aan (of gebruik ‘Inloggen met een token’) en voer het hier in."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS op de Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s heeft de afbeelding van de ruimte gewijzigd"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Verzonden voordat dit apparaat de sleutel kreeg: het vragen van uw andere apparaten en de back-up van de sleutel…"
+msgstr "Verzonden voordat dit apparaat de sleutel had: wordt gevraagd aan je andere apparaten en de sleutelback-up…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Kan niet decoderen (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Aanmelden met een token (single sign-on servers)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Berichten worden end-to-end versleuteld op dit apparaat. Nadat u zich hebt aangemeld, kunt u dit verifiëren met uw telefoon of computer, of met uw herstelsleutel om oudere versleutelde berichten te lezen."
+msgstr "Berichten zijn op dit apparaat end-to-end versleuteld. Na het inloggen kun je het verifiëren met je telefoon of computer, of met je herstelsleutel, om oudere versleutelde berichten te lezen."
 
 msgid "Fill in every field first"
 msgstr "Vul eerst elk veld in"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Ontgrendelen"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "De herstelsleutel die u hebt opgeslagen toen u de beveiligde back-up instelde (48 letters en cijfers in groepen van 4), of uw beveiligingswachtwoordzin."
+msgstr "De herstelsleutel die je opsloeg bij het instellen van de beveiligde back-up (48 letters en cijfers in groepen van 4), of je beveiligingswachtzin."
 
 msgid "Not unlocked"
 msgstr "Niet ontgrendeld"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Controleer dit apparaat"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Als u uw versleutelde berichten hier wilt lezen en anderen dit apparaat wilt laten vertrouwen, verifieert u het met een ander apparaat waarop u bent aangemeld of met uw herstelsleutel."
+msgstr "Om je versleutelde berichten hier te lezen en anderen dit apparaat te laten vertrouwen, verifieer je het met een ander apparaat waarop je bent ingelogd, of met je herstelsleutel."
 
 msgid "Later"
 msgstr "Later"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Geannuleerd op de Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Open Element (of een andere Matrix-app) op je telefoon of computer. Er verschijnt een verzoek om dit apparaat te verifiëren: accepteer het."
+msgstr "Open Element (of een andere Matrix-app) op je telefoon of computer. Daar verschijnt een verzoek om dit apparaat te verifiëren: accepteer het."
 
 msgid "Waiting for your other device…"
 msgstr "Wachten op je andere apparaat…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Verbinding maken met je andere apparaat…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Controleer of je andere apparaat dezelfde emoji toont, in dezelfde volgorde:"
+msgstr "Controleer of je andere apparaat dezelfde emoji in dezelfde volgorde toont:"
 
 msgid "Numbers: %s"
 msgstr "Cijfers: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Wachten op bevestiging van je andere apparaat…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Geverifieerd. Dit apparaat kan nu uw versleutelde berichten lezen en wordt vertrouwd door uw andere apparaten."
+msgstr "Geverifieerd. Dit apparaat kan nu je versleutelde berichten lezen en wordt vertrouwd door je andere apparaten."
 
 msgid "Verification stopped: %s"
 msgstr "Verificatie gestopt: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Opnieuw proberen"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Verifieer dit apparaat met een ander apparaat waarop u bent aangemeld (telefoon of computer). Je gaat een paar emoji vergelijken."
+msgstr "Verifieer dit apparaat met een ander apparaat waarop je bent ingelogd (telefoon of computer). Je vergelijkt een paar emoji."
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -626,7 +626,7 @@ msgid "Keep running in the background"
 msgstr "Blijf op de achtergrond draaien"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Als je de app verlaat, blijft deze verbonden (voor meldingen). Uit: als je het scherm verlaat."
+msgstr "Als je de app verlaat, blijft hij verbonden (voor meldingen). Uit: verlaten sluit hem."
 
 msgid "Send read receipts"
 msgstr "Leesbevestigingen verzenden"
@@ -698,7 +698,7 @@ msgid "Signed out"
 msgstr "Uitgelogd"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Versleutelde berichten zijn hier achteraf onleesbaar, tenzij u opnieuw verifieert"
+msgstr "Versleutelde berichten zijn hier daarna onleesbaar, tenzij je opnieuw verifieert"
 
 msgid "Sign out of %s?"
 msgstr "Afmelden bij %s?"

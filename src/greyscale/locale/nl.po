@@ -21,7 +21,7 @@ msgid "Making it grey"
 msgstr "Het grijs maken"
 
 msgid "A long comic takes a few minutes. You can stop at any time: what is finished stays, and the file being worked on keeps its colours."
-msgstr "Een lange strip duurt een paar minuten, dus dat is ook wel wat. Je kunt op elk moment stoppen: wat klaar is, blijft en het bestand waaraan je werkt, behoudt zijn kleuren."
+msgstr "Een lange strip duurt een paar minuten. Je kunt op elk moment stoppen: wat klaar is, blijft, en het bestand waar aan gewerkt wordt, houdt zijn kleuren."
 
 msgid "Stop"
 msgstr "Stop"
@@ -54,7 +54,7 @@ msgid "files were"
 msgstr "bestanden"
 
 msgid "%s left as they are (a format this cannot write, or damaged)."
-msgstr "%s zijn ongewijzigd gelaten (een formaat dat niet kan worden geschreven of beschadigd)."
+msgstr "%s ongewijzigd gelaten (een indeling die dit niet kan schrijven, of beschadigd)."
 
 msgid "picture was"
 msgstr "afbeelding"
@@ -96,7 +96,7 @@ msgid "The originals are replaced: the colours are gone for good."
 msgstr "De originelen worden vervangen: de kleuren zijn voorgoed verdwenen."
 
 msgid "The grey copies go to Pictures/Greyscale; the originals stay."
-msgstr "De grijze kopieën gaan naar Afbeeldingen/Grijswaarden; de originelen blijven."
+msgstr "De grijze kopieën gaan naar Pictures/Greyscale; de originelen blijven."
 
 msgid "Convert"
 msgstr "Omzetten"
@@ -108,16 +108,16 @@ msgid "All"
 msgstr "Alles"
 
 msgid "No pictures yet. Download some with the Browser or the Downloads app, or copy them over USB, FTP or KDE Connect, then come back here."
-msgstr "Nog geen foto's. Download er een paar met de Browser of de app Downloads, of kopieer ze via USB, FTP of KDE Connect en kom dan hier terug."
+msgstr "Nog geen afbeeldingen. Download er enkele met de Browser of de app Downloads, of kopieer ze via USB, FTP of KDE Connect en kom dan hier terug."
 
 msgid ""
 "Only the pictures change; text, notes and your place in the book stay.\n"
 "\n"
 "Replace: the grey version takes the book's place. Keep both: it is added next to it as “… (grey)”."
 msgstr ""
-"Alleen de foto's veranderen; tekst, notities en je plaats in het boek blijven.\n"
+"Alleen de afbeeldingen veranderen; tekst, notities en je plek in het boek blijven.\n"
 "\n"
-"Vervangen: de grijze versie neemt de plaats in van het boek. Bewaar beide: het wordt ernaast toegevoegd als “… (grijs)”."
+"Vervangen: de grijze versie komt in de plaats van het boek. Beide bewaren: ze wordt ernaast toegevoegd als ‘… (grey)’."
 
 msgid ""
 "%s\n"
@@ -186,7 +186,7 @@ msgid "Books & comics"
 msgstr "Boeken & strips"
 
 msgid "No EPUB, CBZ or CBR files in the library yet. (PDF and MOBI books cannot be changed.)"
-msgstr "Er zijn nog geen EPUB-, CBZ- of CBR-bestanden in de bibliotheek. (PDF- en MOBI-boeken kunnen niet worden gewijzigd"
+msgstr "Nog geen EPUB-, CBZ- of CBR-bestanden in de bibliotheek. (PDF- en MOBI-boeken kunnen niet worden gewijzigd.)"
 
 msgid "Nothing matches."
 msgstr "Niets gevonden."
@@ -228,7 +228,7 @@ msgid "Shrink to the screen"
 msgstr "Verkleinen naar het scherm"
 
 msgid "Larger than %s × %s: opens fastest, but less detail to zoom into"
-msgstr "Groter dan %s × %s: opent het snelst, maar er zijn minder details om in te zoomen"
+msgstr "Groter dan %s × %s: opent het snelst, maar minder detail om in te zoomen"
 
 msgid "Stronger contrast"
 msgstr "Sterker contrast"
@@ -270,4 +270,4 @@ msgid "Greyscale"
 msgstr "Grijswaarden"
 
 msgid "This screen shows greys. Without colour, files are smaller and open faster."
-msgstr "Dit scherm toont grijswaarden. Zonder kleur zijn bestanden kleiner en worden ze sneller geopend."
+msgstr "Dit scherm toont grijstinten. Zonder kleur zijn bestanden kleiner en openen ze sneller."

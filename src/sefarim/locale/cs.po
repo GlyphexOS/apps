@@ -93,7 +93,7 @@ msgid "Bookmarks and notes"
 msgstr "Záložky a poznámky"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Při čtení podržte pasáž, abyste si ji mohli přidat do záložek nebo napsat poznámku."
+msgstr "Při čtení podržte pasáž, abyste ji uložili do záložek nebo napsali poznámku."
 
 msgid "History"
 msgstr "Historie"
@@ -145,9 +145,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Texty, překlady a odkazy pocházejí z Sefaria.org, neziskové knihovny židovských textů. Každý text nese svou vlastní licenci, která je uvedena na konci textu.\n"
+"Texty, překlady a souvislosti pocházejí ze Sefaria.org, neziskové knihovny židovských textů. Každý text nese vlastní licenci, uvedenou na jeho konci.\n"
 "\n"
-"Hebrejské písmo: Noto Serif Hebrew (SIL Open Font License) - písmo s otevřenou licencí."
+"Hebrejské písmo: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Dobře"
@@ -162,7 +162,7 @@ msgid "TODAY'S LEARNING"
 msgstr "DNEŠNÍ UČENÍ"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Zapněte Wi-Fi a uvidíte týdenní porci, Daf Yomi a další."
+msgstr "Zapněte Wi-Fi, abyste viděli týdenní oddíl, Daf Jomi a další."
 
 msgid "Loading…"
 msgstr "Načítání…"
@@ -264,7 +264,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Tento text nebyl načten: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi je vypnuté. Texty, které jste si již dříve přečetli nebo uložili, otevřete bez něj."
+msgstr "Wi-Fi je vypnutá. Texty, které jste už četli nebo uložili, se otevřou i bez ní."
 
 msgid "This is the beginning"
 msgstr "Tohle je začátek"
@@ -291,7 +291,7 @@ msgid "Connections"
 msgstr "Připojení"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Podržte pasáž pro její komentáře, slovník a poznámky. Klepnutím na prostřední tlačítko otevřete nabídku."
+msgstr "Podržte pasáž pro komentáře, slovník a poznámky. Klepnutím na střed otevřete nabídku."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Obsah nelze načíst: %s"
@@ -300,7 +300,7 @@ msgid "Save %s on the reader?"
 msgstr "Uložit %s do čtečky?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Každá část se načte jednou, takže celou knihu lze číst i bez Wi-Fi."
+msgstr "Každá část se načte jednou, takže celou knihu lze číst bez Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Už je uloženo; načte se jen to, co chybí."

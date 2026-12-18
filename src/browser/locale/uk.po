@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Пошук за допомогою %s або введіть адресу"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Приватне переглядання: не зберігається історія, а куки забуваються після закриття браузера."
+msgstr "Приватний перегляд: історія не зберігається, а cookie забуваються після закриття браузера."
 
 msgid "Recently visited"
 msgstr "Нещодавно відвіданий"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Немає підключення до Інтернету"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi — %s. З'єднайтеся з мережею в Налаштування > Wi-Fi і FTP, а потім натисніть Спробувати ще раз."
+msgstr "Wi-Fi: %s. Підключіться до мережі в Налаштування > Wi-Fi і FTP, потім торкніться «Спробувати ще раз»."
 
 msgid "on but not connected"
 msgstr "ввімкнено"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Хтось може вдаватися до цього сайту. Якщо ви довіряєте цьому пристрою (наприклад, пристрою у вашій власній мережі), то можете продовжувати."
+"Хтось може видавати себе за цей сайт. Якщо ви йому довіряєте (наприклад, це пристрій у вашій власній мережі), можна все одно продовжити."
 
 msgid "Site not found"
 msgstr "Сайт не знайдено"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Сайт перевіряє наявність повноцінного браузера"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Цей сайт перевіряє браузер перед тим, як його відкрити. Перевірка виконується тут і зазвичай займає кілька секунд; якщо вона продовжує повертатися, сайт не приймає цей браузер."
+msgstr "Цей сайт перевіряє браузер, перш ніж відкритися. Перевірка виконується тут і зазвичай триває кілька секунд; якщо вона повторюється, сайт не приймає цей браузер."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Цей сайт перевіряє браузер за допомогою JavaScript, який вимкнутий у налаштуваннях браузера."
+msgstr "Цей сайт перевіряє браузер за допомогою JavaScript, який вимкнено в налаштуваннях браузера."
 
 msgid "This page is still building itself"
 msgstr "Ця сторінка все ще створюється"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Ця сторінка може вимагати JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Його скрипти працюють. Якщо нічого не з’являється, спробуйте перегляд у режимі читання або архівовану копію."
+msgstr "Його скрипти виконуються. Якщо нічого не з’являється, спробуйте режим читання або архівну копію."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Невелика кількість вмісту надходила без скриптів. Увімкніть JavaScript у налаштуваннях браузера або спробуйте режим читання."
+msgstr "Без скриптів надійшло мало вмісту. Увімкніть JavaScript у налаштуваннях браузера або спробуйте режим читання."
 
 msgid "Archived copy"
 msgstr "Архівована копія"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"«Звантаження» отримує його у фоновому режимі і може відновити його (посилання, які вимагають підпису працюють тільки зі Збереженням)."
+"«Завантаження» отримує файл у фоні й може докачувати (посилання, для яких потрібен вхід в обліковий запис, працюють лише з «Зберегти»)."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Закладки (утримуйте)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Закладок ще немає. Відкрийте меню на сторінці і виберіть «Закладка цієї сторінки»."
+msgstr "Закладок ще немає. Відкрийте меню на сторінці й виберіть «Зробіть закладку цієї сторінки»."
 
 msgid "Clear"
 msgstr "Очистити"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Прокручування"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Перетягуйте сторінки вгору й униз замість гортання. Також кнопкою на панелі внизу."
+msgstr "Перетягуйте сторінки вгору й вниз замість гортання. Те саме робить кнопка на нижній панелі."
 
 msgid "Private browsing"
 msgstr "Приватне переглядання"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Потрібно залишатися в системі"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Потрібний багатьом сайтам і перевіркам браузера; вимкнено: швидші, тихіші сторінки"
+msgstr "Потрібен багатьом сайтам і перевіркам браузера; вимкнено: сторінки швидші й спокійніші"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Спочатку використовуйте безпечні з'єднання (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"Власний веб-двигун GlyphexOS: HTML, CSS (включаючи flexbox, медіа запиту та змінні), зображення (JPEG, PNG, GIF), безпечні з'єднання (TLS 1.2), куки, форми, блокування реклами і перегляд читача.\n"
+"Власний вебрушій GlyphexOS: HTML, CSS (зокрема flexbox, медіазапити та змінні), зображення (JPEG, PNG, GIF), захищені з’єднання (TLS 1.2), cookie, форми, блокування реклами та режим читання.\n"
 "\n"
-"Він запускає JavaScript (QuickJS: сучасний JavaScript, DOM, fetch, WebSockets, canvas, storage), тому більшість сайтів і перевірок браузера працюють. На екрані E Ink немає WebGL, відео або аудіо, а сторінки перемальовуються не більше двох разів на секунду. Вимкніть JavaScript в цих параметрах для швидшого, тихішого читання."
+"Він виконує JavaScript (QuickJS: сучасний JavaScript, DOM, fetch, WebSockets, canvas, сховище), тому працює більшість сайтів і перевірок браузера. WebGL, відео й звуку немає, а на E Ink сторінки перемальовуються щонайбільше двічі на секунду. Вимкніть JavaScript у цих налаштуваннях, щоб читати швидше й спокійніше."
 
 msgid "Browser settings"
 msgstr "Параметри браузера"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Це посилання вимагає JavaScript (вимкнутий у налаштуваннях браузера)"
+msgstr "Цьому посиланню потрібен JavaScript (вимкнено в налаштуваннях браузера)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Посилання на електронну пошту та телефон не можна відкрити тут"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Для пошуку Google потрібні його скрипти: результати показано через Startpage"
+msgstr "Google потрібні його скрипти для пошуку: результати показано через Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Встановіть програму «Звантаження», щоб відкривати магнітні посилання"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Перейти"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Введіть слова для пошуку з %s або адресу, наприклад gutenberg.org."
+msgstr "Введіть слова для пошуку через %s або адресу, наприклад gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Пошук або введіть адресу"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Ця кнопка тут нічого не робить"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Ця кнопка вимагає JavaScript (вимкнутий в налаштуваннях браузера)"
+msgstr "Цій кнопці потрібен JavaScript (вимкнено в налаштуваннях браузера)"
 
 msgid "Password"
 msgstr "Пароль"
@@ -569,7 +569,7 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo попросив перевірку на робота: натомість завантажуються прості результати"
+msgstr "DuckDuckGo вимагав перевірки на робота: замість цього завантажено його прості результати"
 
 msgid "This site's scripts failed here: showing the page without them"
 msgstr "Скрипти цього сайту тут не спрацювали: сторінку показано без них"

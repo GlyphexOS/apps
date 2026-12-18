@@ -219,7 +219,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Используйте адрес, заканчивающийся на .ics: в Google Календаре это «Секретный адрес в формате iCal» из настроек календаря; в Nextcloud «Скопировать ссылку подписки»."
+"Используйте адрес, оканчивающийся на .ics: в Google Календаре это «Секретный адрес в формате iCal» в настройках календаря; в Nextcloud — «Копировать ссылку на подписку»."
 
 msgid "%s added"
 msgstr "Добавлено %s"
@@ -258,7 +258,7 @@ msgid "Add a calendar by its address…"
 msgstr "Добавить календарь по его адресу…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "Google, Nextcloud, iCloud, любой адрес .ics. Только показано здесь, не изменено."
+msgstr "Google, Nextcloud, iCloud, любой адрес .ics. Только отображается здесь, без изменений."
 
 msgid "Add holidays…"
 msgstr "Добавить праздники…"

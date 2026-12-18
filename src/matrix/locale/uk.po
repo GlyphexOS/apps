@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Неможливо зв'язатися з сервером Matrix на «%s». Перевірте адресу і Wi-Fi."
+msgstr "Не вдається зв’язатися із сервером Matrix за адресою «%s». Перевірте адресу й Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Цей сервер дозволяє тільки єдиний вход. Увійдіть на іншому пристрої, створіть там токен для входу (або скористайтеся функцією «Вхід з токеном») і введіть його тут."
+msgstr "Цей сервер дозволяє лише єдиний вхід. Увійдіть на іншому пристрої, створіть там токен входу (або скористайтеся «Увійти з токеном») і введіть його тут."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS на Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s змінив зображення кімнати"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Відправлено до того, як це пристрої отримало ключ: запитання ваших інших пристроїв і резервного копіювання ключа…"
+msgstr "Надіслано до того, як у цього пристрою з’явився ключ: запитую в інших ваших пристроїв і в резервній копії ключів…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Неможливо розшифрувати (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Вхід за допомогою токена (сервери одноразового входу)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Повідомлення зашифровані на цьому пристрої. Після входу ви можете перевірити його за допомогою телефону або комп'ютера, або з ключем відновлення, щоб прочитати старіші зашифровані повідомлення."
+msgstr "Повідомлення на цьому пристрої захищено наскрізним шифруванням. Після входу ви можете підтвердити його за допомогою телефона чи комп’ютера або ключа відновлення, щоб читати старі зашифровані повідомлення."
 
 msgid "Fill in every field first"
 msgstr "Спочатку заповніть всі поля"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Розблокувати"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Ключ відновлення, який ви зберегли при налаштуванні безпечного резервного копіювання (48 літер і цифр у групах по 4), або пароль безпеки."
+msgstr "Ключ відновлення, який ви зберегли під час налаштування безпечного резервного копіювання (48 літер і цифр групами по 4), або ваша парольна фраза безпеки."
 
 msgid "Not unlocked"
 msgstr "Не розблоковано"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Перевірте цей пристрій"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Щоб прочитати свої зашифровані повідомлення тут і дозволити іншим довіряти цьому пристрою, перевірте його на іншому пристрої, на якому ви ввійшли в систему, або за допомогою вашого ключа відновлення."
+msgstr "Щоб читати тут зашифровані повідомлення й щоб інші довіряли цьому пристрою, підтвердьте його за допомогою іншого пристрою, де ви ввійшли, або ключа відновлення."
 
 msgid "Later"
 msgstr "Пізніше"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Скасовано на Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Відкрийте Element (або інше застосування Matrix) на своєму телефоні або комп'ютері. Там з'являється запит на перевірку цього пристрою: прийняти його."
+msgstr "Відкрийте Element (або інший застосунок Matrix) на телефоні чи комп’ютері. Там з’явиться запит на підтвердження цього пристрою: прийміть його."
 
 msgid "Waiting for your other device…"
 msgstr "Очікування на інше пристрої…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "З'єднання з іншим пристроєм…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Перевірте, чи на іншому пристрої відображаються ті ж емоджи в тому ж порядку:"
+msgstr "Перевірте, що на іншому пристрої показано ті самі емодзі в тому самому порядку:"
 
 msgid "Numbers: %s"
 msgstr "Числа: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Очікування на підтвердження з іншого пристрою…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Перевірено. Цей пристрій тепер може читати ваші зашифровані повідомлення і має довіру інших ваших пристроїв."
+msgstr "Підтверджено. Цей пристрій тепер може читати ваші зашифровані повідомлення, і йому довіряють інші ваші пристрої."
 
 msgid "Verification stopped: %s"
 msgstr "Перевірку зупинено: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Спробувати ще раз"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Перевірте цей пристрій на іншому пристрої, на якому ви ввійшли в систему (телефон або комп'ютер). Ви порівняєте кілька емодзі."
+msgstr "Підтвердьте цей пристрій за допомогою іншого пристрою, де ви ввійшли (телефона чи комп’ютера). Ви порівняєте кілька емодзі."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -627,7 +627,7 @@ msgid "Keep running in the background"
 msgstr "Продовжувати працювати у фоновому режимі"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Завершення роботи програми зберігає її підключеною (для повідомлень). Вимкнено: вихід закриває його."
+msgstr "Вихід із застосунку залишає його підключеним (для сповіщень). Вимкнено: вихід закриває його."
 
 msgid "Send read receipts"
 msgstr "Надіслати підтвердження про прочитання"
@@ -699,7 +699,7 @@ msgid "Signed out"
 msgstr "Вихід"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Зашифровані повідомлення неможливо прочитати тут, якщо ви не перевірите їх знову"
+msgstr "Після цього зашифровані повідомлення тут не прочитати, доки ви не підтвердите пристрій знову"
 
 msgid "Sign out of %s?"
 msgstr "Вихід з %s?"

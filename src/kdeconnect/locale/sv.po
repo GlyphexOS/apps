@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Parad · ansluten"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Parkopplad · inte nåbar just nu (samma Wi-Fi? KDE Connect körs?"
+msgstr "Parkopplad · nåbar inte just nu (samma Wi-Fi? Körs KDE Connect?)"
 
 msgid "Found in your network · not paired"
 msgstr "Hittades i ditt nätverk · ej ihopparad"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "okänt fel"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi är avstängt eller inte anslutet: datorer kan bara hitta läsaren via Wi-Fi."
+msgstr "Wi-Fi är av eller inte anslutet: datorer hittar bara läsaren på Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Synlig som ”%s” i KDE Connect"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"Ingen dator hittades ännu.\n"
+"Ingen dator hittad än.\n"
 "\n"
-"Installera KDE Connect på din dator (Linux: kdeconnect-paketet; Windows och macOS: kdeconnect.kde.org; GNOME: GSConnect-tillägget) och förvara den i samma Wi-Fi som läsaren. Läsaren visas då i sin lista över enheter som ”%s”: para ihop den därifrån eller härifrån."
+"Installera KDE Connect på datorn (Linux: paketet kdeconnect; Windows och macOS: kdeconnect.kde.org; GNOME: tillägget GSConnect) och ha det på samma Wi-Fi som läsaren. Läsaren visas då i dess enhetslista som ”%s”: parkoppla därifrån eller härifrån."
 
 msgid "Accept"
 msgstr "Godta"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Para ihop med %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Datorn kan sedan skicka filer och sitt urklipp till den här läsaren, och får det du kopierar hit. Acceptera bara om du har begärt det på den datorn."
+msgstr "Datorn kan då skicka filer och sitt urklipp till den här läsaren och får det du kopierar här. Godkänn bara om du bad om det på den datorn."
 
 msgid "Paired with %s"
 msgstr "Parad med %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Acceptera begäran på datorn"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Ihopkopplingsbegäran har gått ut: para ihop igen från datorn"
+msgstr "Parkopplingsbegäran har gått ut: parkoppla igen från datorn"
 
 msgid "Sending…"
 msgstr "Skickar…"

@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Sök med %s eller skriv in en adress"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Privat surfning: ingen historik sparas och cookies glöms bort när du stänger webbläsaren."
+msgstr "Privat surfning: ingen historik sparas och cookies glöms när du stänger webbläsaren."
 
 msgid "Recently visited"
 msgstr "Nyligen besökt"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Ingen internetuppkoppling"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi är %s. Anslut till ett nätverk i Inställningar > Wi-Fi och FTP."
+msgstr "Wi-Fi är %s. Anslut till ett nätverk i Inställningar > Wi-Fi och FTP och tryck sedan på Försök igen."
 
 msgid "on but not connected"
 msgstr "på men inte ansluten"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Någon kan låtsas vara den här webbplatsen, eller så är det någon annan som gör det. Om du litar på den (till exempel en enhet i ditt eget nätverk) kan du fortsätta ändå."
+"Någon kan låtsas vara den här webbplatsen. Om du litar på den (till exempel en enhet i ditt eget nätverk) kan du ändå fortsätta."
 
 msgid "Site not found"
 msgstr "Sidan kunde inte hittas"
@@ -156,7 +156,7 @@ msgid "The site is checking for a full browser"
 msgstr "Webbplatsen kontrollerar om du har en komplett webbläsare"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Den här webbplatsen kontrollerar webbläsaren innan den öppnas. Kontrollen körs här och tar vanligtvis några sekunder."
+msgstr "Den här webbplatsen kontrollerar webbläsaren innan den öppnas. Kontrollen körs här och tar oftast några sekunder; om den fortsätter komma tillbaka godtar webbplatsen inte den här webbläsaren."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
 msgstr "Den här webbplatsen kontrollerar webbläsaren med JavaScript, som är avstängt i webbläsarens inställningar."
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Den här sidan kan kräva JavaScript för att fungera korrekt"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Dess skript körs. Om inget visas kan du prova läsarvyn eller en arkiverad kopia."
+msgstr "Dess skript körs. Om inget visas, prova läsvyn eller en arkiverad kopia."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Lite innehåll kom utan skript. Aktivera JavaScript i webbläsarens inställningar, eller prova med läsarvyn."
+msgstr "Lite innehåll kom fram utan skript. Slå på JavaScript i webbläsarens inställningar eller prova läsvyn."
 
 msgid "Archived copy"
 msgstr "Arkiverad kopia"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"\"Nedladdningar\" hämtar den i bakgrunden och kan återuppta den (länkar som kräver att du är inloggad fungerar endast med Spara)."
+"”Nedladdningar” hämtar den i bakgrunden och kan återuppta (länkar som kräver inloggning fungerar bara med Spara)."
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Bokmärken (håll ned för att ta bort)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Inga bokmärken ännu. Öppna menyn på en sida och välj ”Bokmärk den här sidan” eller Skapa bokmärke för den här sidan."
+msgstr "Inga bokmärken än. Öppna menyn på en sida och välj ”Bokmärk den här sidan”."
 
 msgid "Clear"
 msgstr "Rensa"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Rullning"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Dra sidorna upp och ner i stället för att vända dem. Även med knappen i fältet längst ner."
+msgstr "Dra sidor uppåt och nedåt i stället för att vända dem. Även med knappen i fältet längst ned."
 
 msgid "Private browsing"
 msgstr "Privat surfning"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Behövs för att hålla dig inloggad"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Krävs av många webbplatser och webbläsarkontroller; av: snabbare, tystare sidor"
+msgstr "Behövs av många webbplatser och webbläsarkontroller; av: snabbare, lugnare sidor"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Använd säkra anslutningar först (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"GlyphexOS egen webbmotor: HTML, CSS (inklusive flexbox, mediafrågor och variabler), bilder (JPEG, PNG, GIF), säkra anslutningar (TLS 1.2), cookies, formulär, annonsblockering och en läsarvy.\n"
+"GlyphexOS egen webbmotor: HTML, CSS (inklusive flexbox, mediafrågor och variabler), bilder (JPEG, PNG, GIF), säkra anslutningar (TLS 1.2), cookies, formulär, annonsblockering och en läsvy.\n"
 "\n"
-"Den kör JavaScript (QuickJS: modernt JavaScript, DOM, fetch, WebSockets, canvas, lagring), så de flesta webbplatser och webbläsarkontroller fungerar. Det finns ingen WebGL, video eller ljud och sidorna ritas om högst två gånger i sekunden på E Ink. Stäng av JavaScript i dessa inställningar för snabbare, tystare läsning."
+"Den kör JavaScript (QuickJS: modern JavaScript, DOM, fetch, WebSockets, canvas, lagring), så de flesta webbplatser och webbläsarkontroller fungerar. Det finns inget WebGL, ingen video eller ljud, och sidor ritas om högst två gånger per sekund på E Ink. Stäng av JavaScript i de här inställningarna för snabbare, lugnare läsning."
 
 msgid "Browser settings"
 msgstr "Webbläsarinställningar"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Denna länk kräver JavaScript (aktiverat i webbläsarens inställningar) för att fungera korrekt"
+msgstr "Den här länken behöver JavaScript (avstängt i webbläsarens inställningar)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "Länkar till e-post och telefon kan inte öppnas här"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google behöver sina skript för att söka: resultaten visas via Startpage"
+msgstr "Google behöver sina skript för sökningar: visar dess resultat via Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Installera appen Nedladdningar för att öppna magnetlänkar"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Gå"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Skriv in ord för att söka med %s, eller en adress som gutenberg.org."
+msgstr "Skriv ord att söka med %s, eller en adress som gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Sök eller ange adress"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Den här knappen gör ingenting här"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Denna knapp kräver JavaScript (aktiverat i webbläsarens inställningar) för att fungera korrekt"
+msgstr "Den här knappen behöver JavaScript (avstängt i webbläsarens inställningar)"
 
 msgid "Password"
 msgstr "Lösenord"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo ville ha en robotkontroll: laddar de enkla resultaten i stället"
+msgstr "DuckDuckGo begärde en robotkontroll: läser i stället in dess enkla resultat"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Webbplatsens skript misslyckades här: sidan visas utan dem"
+msgstr "Webbplatsens skript misslyckades här: visar sidan utan dem"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

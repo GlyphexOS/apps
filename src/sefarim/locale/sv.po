@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "Bokmärken och anteckningar"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Håll ned ett avsnitt medan du läser för att bokmärka det eller skriva en anteckning."
+msgstr "Håll ned ett stycke medan du läser för att sätta bokmärke eller skriva en anteckning."
 
 msgid "History"
 msgstr "Historik"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Texterna, översättningarna och länkarna kommer från Sefaria.org, ett ideellt bibliotek med judiska texter. Varje text har sin egen licens, som visas i slutet av texten.\n"
+"Texterna, översättningarna och sambanden kommer från Sefaria.org, ett ideellt bibliotek med judiska texter. Varje text har sin egen licens, som visas i slutet av den.\n"
 "\n"
-"Hebreiskt teckensnitt: Noto Serif Hebrew (SIL Open Font License) och SIL Open Font License."
+"Hebreiskt typsnitt: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Okej"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "DAGENS LÄRANDE"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Slå på Wi-Fi för att se veckoavsnittet, Daf Yomi och mycket mer."
+msgstr "Slå på Wi-Fi för att se veckans läsning, Daf Yomi och mer."
 
 msgid "Loading…"
 msgstr "Laddar…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Denna text kunde inte läsas in: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi är avstängt. Texter du har läst tidigare, eller sparat, öppnas utan det."
+msgstr "Wi-Fi är av. Texter du läst tidigare, eller sparat, öppnas utan det."
 
 msgid "This is the beginning"
 msgstr "Detta är början"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "Anslutningar"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Håll en passage för dess kommentarer, ordlistan och anteckningar. Tryck på mitten för att öppna menyn."
+msgstr "Håll ned ett stycke för dess kommentarer, ordboken och anteckningar. Tryck på mitten för menyn."
 
 msgid "The contents could not be loaded: %s"
 msgstr "Innehållet kunde inte läsas in: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "Spara %s på läsaren?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Varje del laddas en gång, så hela boken kan läsas utan Wi-Fi och utan att behöva ansluta till internet."
+msgstr "Varje del läses in en gång, så hela boken kan läsas utan Wi-Fi."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Det är redan sparat; det här hämtar det som saknas."

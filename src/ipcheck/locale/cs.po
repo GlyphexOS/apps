@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads není nainstalována"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Skutečný test používá aplikaci Downloads (z App Store). Rychlý test funguje i bez ní."
+msgstr "Skutečný test používá aplikaci Stahování (z App Storu). Rychlý test funguje i bez ní."
 
 msgid "OK"
 msgstr "Dobře"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Testovat s Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads dostane od ipleak.net magnet odkaz, který nic nestahuje: jeho tracker si jen zapíše adresu, kterou vaše torrenty ukazují ostatním. Vraťte se sem za minutu; výsledek se objeví níže. Potom v Downloads smažte položku „ipleak.net torrent detection“."
+msgstr "Stahování získá od ipleak.net magnet odkaz, který nic nestahuje: jeho tracker si jen zaznamená adresu, kterou vaše torrenty ukazují ostatním. Vraťte se sem za minutu; výsledek se zobrazí níže. Potom ve Stahování odstraňte položku „ipleak.net torrent detection“."
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check jím prochází"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "Přidejte IP Check v Nastavení > Wi-Fi a FTP > VPN, abyste tu viděli adresu VPN"
+msgstr "Přidejte IP Check v Nastavení > Wi-Fi a FTP > VPN, abyste zde viděli adresu VPN"
 
 msgid "Downloads goes through it"
 msgstr "Downloads jím prochází"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Zavřít"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Ukazuje, jaké adresy má čtečka a kterou vidí internet. Ptá se ipinfo.io (nebo ifconfig.co) na vaši veřejnou adresu a ipleak.net na test torrentů, jen když aplikaci otevřete nebo klepnete na tlačítko. Bez vztahu k těmto službám."
+msgstr "Ukazuje, jaké adresy čtečka má a kterou vidí internet. Ptá se ipinfo.io (nebo ifconfig.co) na vaši veřejnou adresu a ipleak.net na test torrentů, jen když aplikaci otevřete nebo klepnete na tlačítko. Bez vazby na tyto služby."
 
 msgid "Copied: %s"
 msgstr "Zkopírováno: %s"

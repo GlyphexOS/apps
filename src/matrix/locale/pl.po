@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Nie można dotrzeć do serwera Matrix na „%s”. Sprawdź adres i Wi-Fi."
+msgstr "Nie można połączyć się z serwerem Matrix pod „%s”. Sprawdź adres i Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Ten serwer umożliwia tylko logowanie jednokrotne. Zaloguj się na innym urządzeniu, utwórz tam token logowania (lub użyj opcji „Zaloguj się za pomocą tokenu”) i wprowadź go tutaj."
+msgstr "Ten serwer zezwala tylko na logowanie jednokrotne. Zaloguj się na innym urządzeniu, utwórz tam token logowania (albo użyj „Zaloguj się tokenem”) i wpisz go tutaj."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS na Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s zmienił zdjęcie w pokoju"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Wysłane przed tym urządzeniem otrzymało klucz: pytanie innych urządzeń i kopii zapasowej klucza…"
+msgstr "Wysłano, zanim to urządzenie miało klucz: pytam inne urządzenia i kopię zapasową kluczy…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Nie można odszyfrować (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Zaloguj się za pomocą tokenu (serwery jednokrotnego logowania)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Wiadomości są szyfrowane end-to-end na tym urządzeniu. Po zalogowaniu możesz zweryfikować to za pomocą telefonu lub komputera, albo przy użyciu klucza odzyskiwania, aby odczytać starsze zaszyfrowane wiadomości."
+msgstr "Wiadomości są na tym urządzeniu szyfrowane end-to-end. Po zalogowaniu możesz je zweryfikować telefonem lub komputerem albo kluczem odzyskiwania, aby czytać starsze zaszyfrowane wiadomości."
 
 msgid "Fill in every field first"
 msgstr "Najpierw wypełnij wszystkie pola"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Odblokuj"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Klucz odzyskiwania zapisany podczas konfigurowania bezpiecznej kopii zapasowej (48 liter i cyfr w grupach po 4) lub hasło zabezpieczające."
+msgstr "Klucz odzyskiwania zapisany podczas konfiguracji bezpiecznej kopii zapasowej (48 liter i cyfr w grupach po 4) albo Twoje hasło zabezpieczające."
 
 msgid "Not unlocked"
 msgstr "Nie odblokowano"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Sprawdź to urządzenie"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Aby odczytać zaszyfrowane wiadomości i pozwolić innym na uwierzytelnienie tego urządzenia, zweryfikuj je przy użyciu innego urządzenia, na którym jesteś zalogowany, lub klucza odzyskiwania."
+msgstr "Aby czytać tutaj zaszyfrowane wiadomości i pozwolić innym zaufać temu urządzeniu, zweryfikuj je na innym zalogowanym urządzeniu lub kluczem odzyskiwania."
 
 msgid "Later"
 msgstr "Później"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Anulowane na Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Otwórz Element (lub inną aplikację Matrix) na telefonie lub komputerze. Pojawi się tam prośba o zweryfikowanie tego urządzenia: zaakceptuj ją."
+msgstr "Otwórz Element (lub inną aplikację Matrix) na telefonie lub komputerze. Pojawi się tam prośba o weryfikację tego urządzenia: zaakceptuj ją."
 
 msgid "Waiting for your other device…"
 msgstr "Czekamy na Twoje inne urządzenie…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Łączenie z innym urządzeniem…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Sprawdź, czy na drugim urządzeniu wyświetlane są te same emotikony w tej samej kolejności:"
+msgstr "Sprawdź, czy drugie urządzenie pokazuje te same emoji w tej samej kolejności:"
 
 msgid "Numbers: %s"
 msgstr "Liczby: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Czekanie na potwierdzenie od drugiego urządzenia…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Zweryfikowane. To urządzenie może teraz odczytywać zaszyfrowane wiadomości i jest zaufane przez inne urządzenia."
+msgstr "Zweryfikowano. To urządzenie może teraz czytać Twoje zaszyfrowane wiadomości i jest zaufane dla Twoich innych urządzeń."
 
 msgid "Verification stopped: %s"
 msgstr "Weryfikacja przerwana: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Spróbuj ponownie"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Zweryfikuj to urządzenie za pomocą innego urządzenia, na którym jesteś zalogowany (telefonu lub komputera). Będziesz porównywać kilka emoji."
+msgstr "Zweryfikuj to urządzenie na innym zalogowanym urządzeniu (telefonie lub komputerze). Porównasz kilka emoji."
 
 msgid "Cancel"
 msgstr "Anuluj"
@@ -627,7 +627,7 @@ msgid "Keep running in the background"
 msgstr "Kontynuuj działanie w tle"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Opuszczenie aplikacji powoduje, że pozostaje ona połączona (dla powiadomień). Wyłączone: opuszczenie powoduje zamknięcie."
+msgstr "Wyjście z aplikacji zostawia ją połączoną (dla powiadomień). Wyłączone: wyjście ją zamyka."
 
 msgid "Send read receipts"
 msgstr "Wysyłanie potwierdzeń przeczytania"
@@ -699,7 +699,7 @@ msgid "Signed out"
 msgstr "Wylogowano"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Zaszyfrowane wiadomości są nieczytelne, chyba że zostanie to zweryfikowane ponownie"
+msgstr "Zaszyfrowanych wiadomości nie da się potem tutaj odczytać, dopóki nie zweryfikujesz ponownie"
 
 msgid "Sign out of %s?"
 msgstr "Wylogowywanie z %s?"

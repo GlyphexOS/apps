@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "Hledat pomocí %s nebo zadejte adresu"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Soukromé prohlížení: neukládá se žádná historie a při zavření prohlížeče jsou soubory cookie zapomenuty."
+msgstr "Anonymní prohlížení: historie se neukládá a cookies se po zavření prohlížeče zapomenou."
 
 msgid "Recently visited"
 msgstr "Nedávno navštíveno"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "Není připojení k internetu"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi je %s. Připojte se k síti v Nastavení > Wi-Fi a FTP, klepněte na možnost Zkontrolovat připojení a poté klepněte na možnost Zkusit znovu."
+msgstr "Wi-Fi je %s. Připojte se k síti v Nastavení > Wi-Fi a FTP a pak klepněte na Zkusit znovu."
 
 msgid "on but not connected"
 msgstr "zapnuto"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Někdo by mohl předstírat, že je tímto webem. Pokud mu důvěřujete (například zařízení ve vaší vlastní síti), můžete přesto pokračovat."
+"Někdo by se mohl za tento web vydávat. Pokud mu důvěřujete (například zařízení ve vaší vlastní síti), můžete přesto pokračovat."
 
 msgid "Site not found"
 msgstr "Stránka nenalezena"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Stránka kontroluje, zda je k dispozici plnohodnotný prohlížeč"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Tento web před otevřením zkontroluje prohlížeč. Zde se spustí kontrola, která obvykle trvá několik sekund."
+msgstr "Tento web před otevřením kontroluje prohlížeč. Kontrola běží tady a obvykle trvá několik sekund; pokud se stále vrací, web tento prohlížeč nepřijímá."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Tato stránka kontroluje prohlížeč s JavaScriptem, který je vypnutý v nastavení prohlížeče."
+msgstr "Tento web kontroluje prohlížeč pomocí JavaScriptu, který je v nastavení prohlížeče vypnutý."
 
 msgid "This page is still building itself"
 msgstr "Tato stránka se stále vytváří"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Tato stránka může vyžadovat JavaScript"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Jeho skripty jsou spuštěny. Pokud se nic nezobrazí, zkuste zobrazení pro čtení nebo archivovanou kopii."
+msgstr "Jeho skripty běží. Pokud se nic nezobrazí, zkuste režim čtení nebo archivovanou kopii."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Bez skriptů přišlo jen málo obsahu. V nastavení prohlížeče povolte JavaScript nebo zkuste zobrazení ve čtečce."
+msgstr "Bez skriptů dorazilo málo obsahu. Zapněte JavaScript v nastavení prohlížeče, nebo zkuste režim čtení."
 
 msgid "Archived copy"
 msgstr "Archivní kopie"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"„Stahování“ jej načte na pozadí a může v něm pokračovat (odkazy, které vyžadují přihlášení, fungují pouze s Uložit)."
+"„Stahování“ ho načte na pozadí a umí ho obnovit (odkazy, které vyžadují přihlášení, fungují jen s Uložit)."
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "Záložky (podržením odstraníte)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Zatím žádné záložky. Otevřete menu na stránce a zvolte „Přidat tuto stránku do záložek“."
+msgstr "Zatím žádné záložky. Otevřete na stránce nabídku a vyberte „Přidejte si tuto stránku do záložek“."
 
 msgid "Clear"
 msgstr "Vymazat"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Posouvání"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Táhněte stránky nahoru a dolů místo otáčení. Také tlačítkem v liště dole."
+msgstr "Stránky táhněte nahoru a dolů místo jejich otáčení. Také tlačítkem na spodní liště."
 
 msgid "Private browsing"
 msgstr "Soukromé prohlížení"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Musí zůstat přihlášen"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Potřebné pro mnoho stránek a kontroly prohlížeče; vypnuto: rychlejší, tišší stránky"
+msgstr "Vyžaduje mnoho webů a kontrol prohlížeče; vypnuto: rychlejší, klidnější stránky"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Nejprve používejte zabezpečená připojení (HTTPS)"
@@ -450,9 +450,9 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"Vlastní webový engine GlyphexOS: HTML, CSS (včetně flexoboxu, mediálních dotazů a proměnných), obrázky (JPEG, PNG, GIF), zabezpečená připojení (TLS 1.2), cookies, formuláře, blokování reklam a čtecí zobrazení.\n"
+"Vlastní webový engine GlyphexOS: HTML, CSS (včetně flexboxu, media queries a proměnných), obrázky (JPEG, PNG, GIF), zabezpečená spojení (TLS 1.2), cookies, formuláře, blokování reklam a režim čtení.\n"
 "\n"
-"Spustí JavaScript (QuickJS: moderní JavaScript, DOM, fetch, WebSockets, canvas, storage), takže většina stránek a kontrol prohlížeče funguje. Není zde žádná technologie WebGL, video ani zvuk a stránky se na displeji E Ink překreslují maximálně dvakrát za sekundu. Pro rychlejší a tišší čtení vypněte v tomto nastavení JavaScript."
+"Spouští JavaScript (QuickJS: moderní JavaScript, DOM, fetch, WebSockets, canvas, úložiště), takže funguje většina webů a kontrol prohlížeče. WebGL, video ani zvuk nejsou k dispozici a na E Ink se stránky překreslují nejvýš dvakrát za sekundu. Vypněte JavaScript v tomto nastavení, abyste četli rychleji a klidněji."
 
 msgid "Browser settings"
 msgstr "Nastavení prohlížeče"
@@ -464,7 +464,7 @@ msgid "Email and phone links cannot be opened here"
 msgstr "E-mailové a telefonní odkazy zde nelze otevřít"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google ke hledání potřebuje své skripty: jeho výsledky se zobrazí přes Startpage"
+msgstr "Google potřebuje pro vyhledávání své skripty: výsledky se zobrazují přes Startpage"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Nainstalujte si aplikaci Stahování, abyste mohli otevírat magnetické odkazy"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Přejít"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "Zadejte slova, která chcete vyhledat pomocí %s, nebo adresu jako gutenberg.org."
+msgstr "Zadejte slova k vyhledání přes %s nebo adresu, například gutenberg.org."
 
 msgid "Search or enter address"
 msgstr "Vyhledejte nebo zadejte adresu"
@@ -569,10 +569,10 @@ msgid "%d%%"
 msgstr "%d%%"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo chtěl ověření, že nejste robot: načítají se místo toho jednoduché výsledky"
+msgstr "DuckDuckGo požadoval kontrolu proti robotům: místo toho se načítají jeho jednoduché výsledky"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Skripty tohoto webu tu selhaly: stránka se zobrazí bez nich"
+msgstr "Skripty tohoto webu tady selhaly: stránka se zobrazuje bez nich"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

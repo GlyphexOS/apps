@@ -87,7 +87,7 @@ msgid "Download %d chapters?"
 msgstr "Завантажити %d розділів?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Це займає деякий час і деякі з карти. Все відбувається у фоні."
+msgstr "Це триває деякий час і займає трохи місця на картці. Продовжується у фоні."
 
 msgid "From … to …"
 msgstr "Від … до…"
@@ -228,11 +228,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Цей застосунок не має джерел. Спільнота веде список репозиторіїв розширень за адресою:\n"
+"Цей застосунок постачається без джерел. Спільнота веде список репозиторіїв розширень за адресою:\n"
 "\n"
 "%s\n"
 "\n"
-"Скопіюйте там адресу репозиторію й додайте її тут. GlyphexOS не пов'язана з цими сайтами і не перевіряє їх."
+"Скопіюйте там адресу репозиторію й додайте її тут. GlyphexOS не пов’язана з цими сайтами й не перевіряє їх."
 
 msgid "Switch this source off"
 msgstr "Вимкніть це джерело"
@@ -262,7 +262,7 @@ msgid "How sources work"
 msgstr "Як працюють джерела"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Цей застосунок не має джерел. Сайти беруться з <b>репозиторіїв розширень</b>, тих самих адрес, що їх використовують Mihon і його відгалуження: додайте тут один і ввімкніть потрібні сайти.</p><p>Самі розширення є програмами для Android і на цьому рідері не працюють. Але більшість із них охоплює сотні сайтів, зроблених на кількох однакових системах, і цей застосунок їх розуміє. Деякі сайти не працюватимуть: ті, що пускають лише повноцінні браузери, і ті, що навмисно ховають сторінки.</p><p>Ви можете самі написати джерело мовою Lua і покласти його в теку <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS не має стосунку до жодного сайту чи репозиторію. Завантажуйте лише те, що вам дозволено, і підтримуйте авторів: купуйте те, що любите.</p>"
+msgstr "<p>Цей застосунок постачається без джерел. Сайти беруться з <b>репозиторіїв розширень</b> — тих самих адрес, що їх використовують Mihon та його форки: додайте один тут і ввімкніть потрібні сайти.</p><p>Самі розширення — програми для Android і на цьому пристрої не працюють. Але більшість із них охоплює сотні сайтів, збудованих на тих самих кількох системах, і цей застосунок їх розуміє. Деякі сайти не працюватимуть: ті, що пускають лише повноцінні браузери, і ті, що навмисно ховають свої сторінки.</p><p>Ви можете самі написати джерело на Lua й покласти його в теку <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS не має жодного стосунку до жодного сайту чи репозиторію. Завантажуйте лише те, що вам дозволено, і підтримуйте авторів: купуйте те, що любите.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Натисніть один раз, щоб вимкнути"
@@ -583,10 +583,10 @@ msgid "Its source is switched off."
 msgstr "Його джерело виключено."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Цей застосунок не має джерел. Натисніть «Огляд», щоб додати репозиторій розширень, як у Mihon, і виберіть потрібні сайти."
+msgstr "Цей застосунок постачається без джерел. Торкніться «Перегляд», щоб додати репозиторій розширень такого виду, що використовує Mihon, і виберіть потрібні сайти."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Знайти мангу за допомогою пункту Перегляд або пошуку, а потім завантажити глави або слідкувати за нею. Серії, за якими ви стежите, з'являться тут разом з кількістю нових розділів."
+msgstr "Знайдіть мангу в розділі «Перегляд» або через пошук, потім завантажте розділи чи підпишіться. Серії, на які ви підписані, з’являються тут із кількістю нових розділів."
 
 msgid "Browse"
 msgstr "Перегляньте"
@@ -598,7 +598,7 @@ msgid "Looked for new chapters %s"
 msgstr "Пошук нових розділів %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "цей сайт перевіряє наявність реального браузера і не пропускає читача"
+msgstr "цей сайт перевіряє наявність справжнього браузера й не пускає пристрій"
 
 msgid "the site answered %d"
 msgstr "сайт відповів %d"

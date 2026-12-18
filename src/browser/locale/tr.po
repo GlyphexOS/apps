@@ -30,7 +30,7 @@ msgid "Remove bookmark"
 msgstr "İpucu sil"
 
 msgid "Bookmark this page"
-msgstr "Bu sayfayı bir not defteri oluşturun"
+msgstr "Bu sayfayı yer imlerine ekleyin"
 
 msgid "Bookmarked"
 msgstr "İyi notlar"
@@ -84,7 +84,7 @@ msgid "Search with %s or type an address"
 msgstr "%s ile arayın veya bir adres yazın"
 
 msgid "Private browsing: no history is kept and cookies are forgotten when you close the browser."
-msgstr "Gizli tarayıcı: hiçbir geçmiş tutulmaz ve tarayıcınızı kapadığınızda çerezler unutulur."
+msgstr "Gizli gezinme: geçmiş tutulmaz ve çerezler tarayıcıyı kapattığınızda unutulur."
 
 msgid "Recently visited"
 msgstr "Son ziyaret"
@@ -96,7 +96,7 @@ msgid "No internet connection"
 msgstr "İnternet bağlantısı yok"
 
 msgid "Wi-Fi is %s. Connect to a network in Settings > Wi-Fi & FTP, then tap Try again."
-msgstr "Wi-Fi %s. Ayarlar > Wi-Fi ve FTP'de bir ağına bağlanın, sonra tekrar deneyin."
+msgstr "Wi-Fi %s. Ayarlar > Wi-Fi ve FTP’den bir ağa bağlanın, sonra Yeniden dene’ye dokunun."
 
 msgid "on but not connected"
 msgstr "açılmış ama bağlanmamış"
@@ -111,7 +111,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Birileri bu sitenin sahibi olduğunu sahtekarlıkla iddia edebilir. Eğer ona güveniyorsanız (örneğin kendi ağınızdaki bir cihaz), yine de devam edebilirsiniz."
+"Birisi bu siteyi taklit ediyor olabilir. Güveniyorsanız (örneğin kendi ağınızdaki bir cihaz), yine de devam edebilirsiniz."
 
 msgid "Site not found"
 msgstr "Site bulunamamıştır"
@@ -156,10 +156,10 @@ msgid "The site is checking for a full browser"
 msgstr "Site tam bir tarayıcı için kontrol ediliyor"
 
 msgid "This site checks the browser before it opens. The check runs here and usually takes a few seconds; if it keeps coming back, the site does not accept this browser."
-msgstr "Bu site açılmadan önce tarayıcıyı denetliyor. Denetim burada çalışır ve genellikle birkaç saniye sürer; sürekli geri geliyorsa site bu tarayıcıyı kabul etmiyordur."
+msgstr "Bu site açılmadan önce tarayıcıyı denetler. Denetim burada çalışır ve genellikle birkaç saniye sürer; sürekli geri geliyorsa site bu tarayıcıyı kabul etmiyordur."
 
 msgid "This site checks the browser with JavaScript, which is turned off in the browser settings."
-msgstr "Bu site, tarayıcı ayarlarında kapalı olan JavaScript ile tarayıcıyı kontrol eder."
+msgstr "Bu site tarayıcıyı, tarayıcı ayarlarında kapalı olan JavaScript ile denetliyor."
 
 msgid "This page is still building itself"
 msgstr "Bu sayfa hala kendisini inşa etmektedir"
@@ -168,10 +168,10 @@ msgid "This page may need JavaScript"
 msgstr "Bu sayfa JavaScript gerektirebilir"
 
 msgid "Its scripts are running. If nothing appears, try Reader view or an archived copy."
-msgstr "Scriptleri çalışıyor. Hiçbir şey görünmezse, Okuyucu görünümü veya arşivlenmiş bir kopyayı deneyin."
+msgstr "Betikleri çalışıyor. Hiçbir şey görünmezse okuma görünümünü veya arşivlenmiş bir kopyayı deneyin."
 
 msgid "Little content arrived without scripts. Turn JavaScript on in the browser settings, or try Reader view."
-msgstr "Yazısız çok az içerik geldi. Tarayıcının ayarlarında JavaScript'i etkinleştirin veya Okuyucu görünümünü deneyin."
+msgstr "Betikler olmadan az içerik geldi. Tarayıcı ayarlarında JavaScript’i açın ya da okuma görünümünü deneyin."
 
 msgid "Archived copy"
 msgstr "Arşiv kopyası"
@@ -227,7 +227,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"“İndirimler” onu arka planda alır ve devam edebilir (sizin giriş yapmanız gerektiği bağlantılar sadece Kaydet ile çalışır)."
+"“İndirilenler” arka planda getirir ve devam ettirebilir (oturum açmayı gerektiren bağlantılar yalnızca Kaydet ile çalışır)."
 
 msgid "Cancel"
 msgstr "İptal"
@@ -275,7 +275,7 @@ msgid "Bookmarks (hold to remove)"
 msgstr "İndirimler (kaldırmak için tuşuna basın)"
 
 msgid "No bookmarks yet. Open the menu on a page and choose “Bookmark this page”."
-msgstr "Henüz hiç not defteri yok. Bir sayfadaki menüyü açın ve “Bu Sayfayı İndirim Koduna Ekle”yi seçin."
+msgstr "Henüz yer imi yok. Bir sayfada menüyü açın ve “Bu sayfayı yer imlerine ekleyin”i seçin."
 
 msgid "Clear"
 msgstr "Temizle"
@@ -353,7 +353,7 @@ msgid "Scrolling"
 msgstr "Kaydırma"
 
 msgid "Drag pages up and down instead of turning them. Also the button in the bar at the bottom."
-msgstr "Sayfaları çevirmek yerine yukarı ve aşağı sürükleyin. Alttaki çubuktaki düğmeyle de olur."
+msgstr "Sayfaları çevirmek yerine yukarı aşağı sürükleyin. Alttaki çubuktaki düğme de aynısını yapar."
 
 msgid "Private browsing"
 msgstr "Gizli tarayıcı"
@@ -389,7 +389,7 @@ msgid "Needed to stay logged in"
 msgstr "Giriş yapmış olmanız gerekiyor"
 
 msgid "Needed by many sites and browser checks; off: faster, quieter pages"
-msgstr "Birçok site ve tarayıcı tarafından gereklidir; kapalı: daha hızlı, sessiz sayfalar"
+msgstr "Birçok site ve tarayıcı denetimi için gereklidir; kapalı: daha hızlı, daha sakin sayfalar"
 
 msgid "Use secure connections first (HTTPS)"
 msgstr "Önce güvenli bağlantıları kullanın (HTTPS)"
@@ -450,21 +450,21 @@ msgid ""
 "\n"
 "It runs JavaScript (QuickJS: modern JavaScript, the DOM, fetch, WebSockets, canvas, storage), so most sites and browser checks work. There is no WebGL, video or audio, and pages redraw at most twice a second on E Ink. Turn JavaScript off in these settings for faster, quieter reading."
 msgstr ""
-"GlyphexOS'un kendi web motoru: HTML, CSS (flexbox, medya sorguları ve değişkenler dahil), resimler (JPEG, PNG, GIF), güvenli bağlantılar (TLS 1.2), çerezler, formlar, reklam engelleme ve okuyucu görünümü.\n"
+"GlyphexOS’un kendi web motoru: HTML, CSS (flexbox, medya sorguları ve değişkenler dahil), resimler (JPEG, PNG, GIF), güvenli bağlantılar (TLS 1.2), çerezler, formlar, reklam engelleme ve okuma görünümü.\n"
 "\n"
-"JavaScript (QuickJS: modern JavaScript, DOM, fetch, WebSockets, canvas, depolama) çalıştırır, bu yüzden çoğu site ve tarayıcının kontrolleri çalışır. WebGL, video veya ses yok ve sayfalar E Ink'te saniyede en fazla iki kez yeniden çizilir. Daha hızlı ve sessiz bir okuma için bu ayarlarda JavaScript'i kapatınız."
+"JavaScript çalıştırır (QuickJS: modern JavaScript, DOM, fetch, WebSockets, canvas, depolama); bu yüzden çoğu site ve tarayıcı denetimi çalışır. WebGL, video ve ses yoktur ve E Ink’te sayfalar saniyede en çok iki kez yeniden çizilir. Daha hızlı, daha sakin okumak için bu ayarlarda JavaScript’i kapatın."
 
 msgid "Browser settings"
 msgstr "Tarayıcının ayarları"
 
 msgid "This link needs JavaScript (turned off in the browser settings)"
-msgstr "Bu bağlantı için JavaScript gerekiyor (tarayıcı ayarlarında kapalı)"
+msgstr "Bu bağlantı JavaScript gerektiriyor (tarayıcı ayarlarında kapalı)"
 
 msgid "Email and phone links cannot be opened here"
 msgstr "E-posta ve telefon bağlantıları burada açılamaz"
 
 msgid "Google needs its scripts for searches: showing its results through Startpage"
-msgstr "Google aramalar için betiklerine ihtiyaç duyuyor: sonuçları Startpage üzerinden gösteriliyor"
+msgstr "Google aramalar için betiklerine ihtiyaç duyar: sonuçları Startpage üzerinden gösteriliyor"
 
 msgid "Install the Downloads app to open magnet links"
 msgstr "Manyetik bağlantıları açmak için İndirmeler uygulamasını yükleyin"
@@ -482,7 +482,7 @@ msgid "Go"
 msgstr "Git"
 
 msgid "Type words to search with %s, or an address such as gutenberg.org."
-msgstr "%s ile arama yapmak için kelimeleri veya gutenberg.org gibi bir adresi girin."
+msgstr "%s ile aranacak sözcükleri ya da gutenberg.org gibi bir adres yazın."
 
 msgid "Search or enter address"
 msgstr "Adresi arayın veya girin"
@@ -527,7 +527,7 @@ msgid "This button does nothing here"
 msgstr "Bu düğme burada hiçbir şey yapmıyor"
 
 msgid "This button needs JavaScript (turned off in the browser settings)"
-msgstr "Bu düğmeye JavaScript gerekiyor (tarayıcı ayarlarında kapalı)"
+msgstr "Bu düğme JavaScript gerektiriyor (tarayıcı ayarlarında kapalı)"
 
 msgid "Password"
 msgstr "Parola"
@@ -568,10 +568,10 @@ msgid "%d%%"
 msgstr "%%%d"
 
 msgid "DuckDuckGo asked for a robot check: loading its plain results instead"
-msgstr "DuckDuckGo robot denetimi istedi: bunun yerine sade sonuçları yükleniyor"
+msgstr "DuckDuckGo robot denetimi istedi: onun yerine sade sonuçları yükleniyor"
 
 msgid "This site's scripts failed here: showing the page without them"
-msgstr "Bu sitenin betikleri burada çalışmadı: sayfa onlarsız gösteriliyor"
+msgstr "Bu sitenin betikleri burada başarısız oldu: sayfa onlarsız gösteriliyor"
 
 msgid "DuckDuckGo Lite"
 msgstr "DuckDuckGo Lite"

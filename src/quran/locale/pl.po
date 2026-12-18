@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Stuknij"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "Dzwoni w tym czasie, także gdy czytelnik śpi. Otwieraj aplikację co kilka dni: godziny zmieniają się wraz z porą roku."
+msgstr "Dzwoni o tej porze, także gdy czytnik śpi. Otwieraj aplikację co kilka dni: godziny zmieniają się wraz z porą roku."
 
 msgid "Place"
 msgstr "Miejsce"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Zwróć się w stronę słońca, a następnie skręć %d° w lewo."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Słońce zachodzi: użyj kompasu i odwróć się z północy w stronę strzałki."
+msgstr "Słońce zaszło: użyj kompasu i obróć się od północy w stronę strzałki."
 
 msgid "Adjust"
 msgstr "Dostosuj"
@@ -222,7 +222,7 @@ msgid "Searching…"
 msgstr "Szukanie…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Nic nie znaleziono. Załaduj tłumaczenie, aby wyszukać w swoim języku."
+msgstr "Nic nie znaleziono. Wczytaj przekład, aby szukać w swoim języku."
 
 msgid "Nothing found."
 msgstr "Nic nie znaleziono."
@@ -328,9 +328,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Tekst arabski: Tanzil Project (tanzil.net), Uthmani, bez zmian. Tłumaczenia, tafsiry i hadith: otwarte kolekcje quran-api i hadith-api autorstwa fawazahmed0 oraz tafsir_api autorstwa spa5k. Adhkar: Seen-Arabic (MIT). Miasta: GeoNames (CC BY). Czcionka: Amiri Quran (SIL Open Font License).\n"
+"Tekst arabski: Tanzil Project (tanzil.net), uthmani, bez zmian. Przekłady, tafsiry i hadisy: otwarte zbiory quran-api i hadith-api autorstwa fawazahmed0 oraz tafsir_api autorstwa spa5k. Adhkar: Seen-Arabic (MIT). Miasta: GeoNames (CC BY). Czcionka: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Czasy modlitw i kalendarz hidżry są obliczane; podążaj za swoim meczetem, jeśli się różnią."
+"Godziny modlitw i kalendarz hidżry są obliczane; tam, gdzie się różnią, kieruj się swoim meczetem."
 
 msgid "CONTINUE READING"
 msgstr "CZYTAJ DALEJ"

@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Czytnik i komputer muszą być podłączone do tej samej sieci Wi-Fi i mieć do niej dostęp. Czy adres otwiera się w przeglądarce?"
+"Czytnik i komputer muszą być w tej samej sieci Wi-Fi. Czy adres otwiera się w przeglądarce?"
 
 msgid "Remove this server"
 msgstr "Usuń ten serwer"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "Wolne biblioteki"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "serwer wymaga nazwy użytkownika i hasła (lub ich odmawia)"
+msgstr "serwer wymaga nazwy użytkownika i hasła (albo odrzuca te)"
 
 msgid "the server answered %d"
 msgstr "serwer odpowiedział %d"

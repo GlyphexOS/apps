@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Klepnutím na tlačítko vytvoříte připomenutí"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "V tuto dobu zvoní, i když čtenář spí. Otevírejte aplikaci každých pár dní: časy se mění s ročním obdobím."
+msgstr "Zazvoní v tuto dobu, i když čtečka spí. Otevřete aplikaci každých pár dní: časy se s ročním obdobím posouvají."
 
 msgid "Place"
 msgstr "Místo"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Postavte se tváří ke slunci, pak odbočte %d° doleva."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Slunce zapadlo: použijte kompas a otočte se od severu k šipce, která ukazuje směr."
+msgstr "Slunce zapadlo: použijte kompas a otočte se od severu ke šipce."
 
 msgid "Adjust"
 msgstr "Nastavit"
@@ -222,7 +222,7 @@ msgid "Searching…"
 msgstr "Hledá se…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Nic nenalezeno. Nahrajte překlad pro vyhledávání ve vašem jazyce."
+msgstr "Nic nenalezeno. Načtěte překlad, abyste mohli hledat ve svém jazyce."
 
 msgid "Nothing found."
 msgstr "Nic nenalezeno."
@@ -328,9 +328,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Arabský text: Tanzil Project (tanzil.net), Uthmani, beze změny. Překlady, tafsíry a hadísy: otevřené sbírky quran-api a hadith-api od autora fawazahmed0 a tafsir_api od autora spa5k. Adhkar: Seen-Arabic (MIT). Města: GeoNames (CC BY). Písmo: Amiri Quran (SIL Open Font License).\n"
+"Arabský text: Tanzil Project (tanzil.net), uthmánský, beze změn. Překlady, tafsíry a hadísy: otevřené sbírky quran-api a hadith-api od fawazahmed0 a tafsir_api od spa5k. Adhkár: Seen-Arabic (MIT). Města: GeoNames (CC BY). Písmo: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Časy modliteb a hidžrový kalendář jsou vypočítány."
+"Časy modliteb a hidžra kalendář se počítají; kde se liší, řiďte se svou mešitou."
 
 msgid "CONTINUE READING"
 msgstr "POKRAČOVAT VE ČTENÍ"

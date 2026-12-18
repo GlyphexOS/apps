@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Hatırlatma için dokun"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "Okuyucu uyuduğunda da o saatte çalar. Uygulamayı birkaç günde bir açın: saatler mevsimle birlikte değişiyor."
+msgstr "O saatte çalar, okuyucu uyurken de. Uygulamayı birkaç günde bir açın: saatler mevsimle kayar."
 
 msgid "Place"
 msgstr "Konum"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Güneş'e doğru yüzünü çevir, sonra %d° sola dön."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Güneş batmış: pusula kullanın ve kuzeyden ok yönüne dönün."
+msgstr "Güneş battı: bir pusula kullanın ve kuzeyden oka doğru dönün."
 
 msgid "Adjust"
 msgstr "Ayarla"
@@ -221,7 +221,7 @@ msgid "Searching…"
 msgstr "Aranıyor…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Hiçbir şey bulunmadı. Dilinizde arama yapmak için bir çeviri yükleyin."
+msgstr "Hiçbir şey bulunamadı. Kendi dilinizde aramak için bir çeviri yükleyin."
 
 msgid "Nothing found."
 msgstr "Hiçbir şey bulunmadı."
@@ -327,9 +327,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Arapça metin: Tanzil Projesi (tanzil.net), Uthmani, değişmemiş. Çeviriler, tafsirler ve hadis: fawazahmed0 tarafından quran-api ve hadith-api ve spa5k. Adhkar: Seen-Arabic (MIT). Şehirler: GeoNames (CC BY). Yazı tipi: Amiri Quran (SIL Açık Yazı Tipi Lisansı).\n"
+"Arapça metin: Tanzil Project (tanzil.net), Osmani, değiştirilmemiş. Çeviriler, tefsirler ve hadisler: fawazahmed0’ın açık koleksiyonları quran-api ve hadith-api ile spa5k’nın tafsir_api’si. Zikirler: Seen-Arabic (MIT). Şehirler: GeoNames (CC BY). Yazı tipi: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Namaz ve hicret zamanı, belli vakitlere göredir."
+"Namaz vakitleri ve Hicri takvim hesaplanır; farklı oldukları yerde camiinize uyun."
 
 msgid "CONTINUE READING"
 msgstr "OKUMAYA DEVAM ET"

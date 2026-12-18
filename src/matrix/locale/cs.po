@@ -6,10 +6,10 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=0;\n"
 
 msgid "Cannot reach a Matrix server at “%s”. Check the address and Wi-Fi."
-msgstr "Nelze se dostat na server Matrix na „%s“. Zkontrolujte adresu a Wi-Fi."
+msgstr "Server Matrix na „%s“ není dostupný. Zkontrolujte adresu a Wi-Fi."
 
 msgid "This server only allows single sign-on. Sign in on another device, create a login token there (or use “Sign in with a token”), and enter it here."
-msgstr "Tento server umožňuje pouze jednotné přihlašování. Přihlaste se na jiném zařízení, vytvořte si tam přihlašovací token (nebo použijte možnost „Přihlásit pomocí tokenu“) a zadejte jej sem."
+msgstr "Tento server povoluje jen jednotné přihlášení. Přihlaste se na jiném zařízení, vytvořte tam přihlašovací token (nebo použijte „Přihlásit se tokenem“) a zadejte ho sem."
 
 msgid "GlyphexOS on Kobo Clara HD"
 msgstr "GlyphexOS na Kobo Clara HD"
@@ -75,7 +75,7 @@ msgid "%s changed the room picture"
 msgstr "%s změnil obrázek místnosti"
 
 msgid "Sent before this device got the key: asking your other devices and the key backup…"
-msgstr "Odesláno předtím, než toto zařízení obdrželo klíč: zeptá se na vaše ostatní zařízení a zálohu klíče…"
+msgstr "Odesláno dřív, než toto zařízení mělo klíč: ptám se vašich ostatních zařízení a zálohy klíčů…"
 
 msgid "Unable to decrypt (%s)"
 msgstr "Nelze dešifrovat (%s)"
@@ -192,7 +192,7 @@ msgid "Sign in with a token (single sign-on servers)"
 msgstr "Přihlaste se pomocí tokenu (servery jednotného přihlašování)"
 
 msgid "Messages are end-to-end encrypted on this device. After signing in you can verify it with your phone or computer, or with your recovery key, to read older encrypted messages."
-msgstr "Zprávy jsou na tomto zařízení šifrovány end-to-end. Po přihlášení můžete ověřit svůj účet pomocí telefonu nebo počítače, případně pomocí obnovovacího klíče, abyste si mohli přečíst starší šifrované zprávy."
+msgstr "Zprávy jsou na tomto zařízení šifrované end-to-end. Po přihlášení ho můžete ověřit telefonem nebo počítačem, nebo klíčem pro obnovení, abyste mohli číst starší šifrované zprávy."
 
 msgid "Fill in every field first"
 msgstr "Nejprve vyplňte všechna pole"
@@ -231,7 +231,7 @@ msgid "Unlock"
 msgstr "Odemknout"
 
 msgid "The recovery key you saved when you set up secure backup (48 letters and digits in groups of 4), or your security passphrase."
-msgstr "Obnovovací klíč, který jste uložili při nastavování zabezpečeného zálohování (48 písmen a číslic ve skupinách po čtyřech), nebo bezpečnostní heslo."
+msgstr "Klíč pro obnovení, který jste si uložili při nastavení zabezpečené zálohy (48 písmen a číslic ve skupinách po 4), nebo vaše bezpečnostní přístupová fráze."
 
 msgid "Not unlocked"
 msgstr "Neodemčeno"
@@ -249,7 +249,7 @@ msgid "Verify this device"
 msgstr "Ověřte toto zařízení"
 
 msgid "To read your encrypted messages here and let others trust this device, verify it with another device where you are signed in, or with your recovery key."
-msgstr "Chcete-li si zde číst své šifrované zprávy a umožnit ostatním, aby tomuto zařízení důvěřovali, ověřte jej pomocí jiného zařízení, na kterém jste přihlášeni, nebo pomocí svého obnovovacího klíče."
+msgstr "Abyste zde mohli číst šifrované zprávy a ostatní mohli tomuto zařízení důvěřovat, ověřte ho jiným zařízením, kde jste přihlášeni, nebo klíčem pro obnovení."
 
 msgid "Later"
 msgstr "Později"
@@ -264,7 +264,7 @@ msgid "Cancelled on the Kobo"
 msgstr "Zrušeno na Kobo"
 
 msgid "Open Element (or another Matrix app) on your phone or computer. A request to verify this device appears there: accept it."
-msgstr "Otevřete Element (nebo jinou aplikaci Matrix) na telefonu nebo počítači. Zobrazí se žádost o ověření tohoto zařízení: přijměte ji."
+msgstr "Otevřete Element (nebo jinou aplikaci Matrix) v telefonu nebo počítači. Objeví se tam žádost o ověření tohoto zařízení: přijměte ji."
 
 msgid "Waiting for your other device…"
 msgstr "Čekám na vaše druhé zařízení…"
@@ -285,7 +285,7 @@ msgid "Connecting to your other device…"
 msgstr "Připojování k vašemu druhému zařízení…"
 
 msgid "Check that your other device shows the same emoji, in the same order:"
-msgstr "Zkontrolujte, zda se na druhém zařízení zobrazují stejné emotikony ve stejném pořadí:"
+msgstr "Zkontrolujte, že vaše druhé zařízení ukazuje stejné emoji ve stejném pořadí:"
 
 msgid "Numbers: %s"
 msgstr "Čísla: %s"
@@ -300,7 +300,7 @@ msgid "Waiting for your other device to confirm…"
 msgstr "Čekám na potvrzení od vašeho druhého zařízení…"
 
 msgid "Verified. This device can now read your encrypted messages and is trusted by your other devices."
-msgstr "Ověřeno. Toto zařízení nyní může číst vaše šifrované zprávy a je důvěryhodné pro ostatní zařízení."
+msgstr "Ověřeno. Toto zařízení nyní může číst vaše šifrované zprávy a vaše ostatní zařízení mu důvěřují."
 
 msgid "Verification stopped: %s"
 msgstr "Ověření přerušeno: %s"
@@ -315,7 +315,7 @@ msgid "Try again"
 msgstr "Zkusit znovu"
 
 msgid "Verify this device with another device where you are signed in (phone or computer). You will compare a few emoji."
-msgstr "Ověřte toto zařízení pomocí jiného zařízení, na kterém jste přihlášeni (telefon nebo počítač). Budete porovnávat několik emoji."
+msgstr "Ověřte toto zařízení pomocí jiného zařízení, kde jste přihlášeni (telefon nebo počítač). Porovnáte několik emoji."
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -627,7 +627,7 @@ msgid "Keep running in the background"
 msgstr "Běh na pozadí"
 
 msgid "Leaving the app keeps it connected (for notifications). Off: leaving closes it."
-msgstr "Ukončením aplikace zůstane připojena (pro oznámení). Vypnuto: opuštěním se zavře."
+msgstr "Opuštění aplikace ji nechá připojenou (kvůli oznámením). Vypnuto: opuštěním se zavře."
 
 msgid "Send read receipts"
 msgstr "Odesílání potvrzení o přečtení"
@@ -699,7 +699,7 @@ msgid "Signed out"
 msgstr "Odhlášen"
 
 msgid "Encrypted messages are unreadable here afterwards unless you verify again"
-msgstr "Šifrované zprávy jsou zde nečitelné, dokud je znovu neověříte"
+msgstr "Šifrované zprávy pak zde nebude možné přečíst, dokud znovu neověříte"
 
 msgid "Sign out of %s?"
 msgstr "Chcete se odhlásit z %s?"

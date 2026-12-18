@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Sparowane · połączone"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Sparowane · nieosiągalne teraz (to samo Wi-Fi? KDE Connect uruchomione?"
+msgstr "Sparowano · teraz nieosiągalny (to samo Wi-Fi? Czy KDE Connect działa?)"
 
 msgid "Found in your network · not paired"
 msgstr "Znaleziono w sieci · nie sparowane"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "nieznany błąd"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi jest wyłączone lub nie ma połączenia: komputery mogą znaleźć czytnik tylko w sieci."
+msgstr "Wi-Fi jest wyłączone lub niepołączone: komputery znajdą czytnik tylko przez Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Widoczny jako „%s” w KDE Connect"
@@ -61,9 +61,9 @@ msgid ""
 "\n"
 "Install KDE Connect on your computer (Linux: the kdeconnect package; Windows and macOS: kdeconnect.kde.org; GNOME: the GSConnect extension) and keep it in the same Wi-Fi as the reader. The reader then appears in its list of devices as “%s”: pair it from there or from here."
 msgstr ""
-"Nie znaleziono jeszcze żadnego komputera.\n"
+"Nie znaleziono jeszcze komputera.\n"
 "\n"
-"Zainstaluj KDE Connect na komputerze (Linux: pakiet kdeconnect; Windows i macOS: kdeconnect.kde.org; GNOME: rozszerzenie GSConnect) i utrzymuj go w tej samej sieci Wi-Fi co czytnik. Czytnik pojawi się wtedy na liście urządzeń jako „%s”: sparuj go stamtąd lub tutaj."
+"Zainstaluj KDE Connect na komputerze (Linux: pakiet kdeconnect; Windows i macOS: kdeconnect.kde.org; GNOME: rozszerzenie GSConnect) i trzymaj go w tej samej sieci Wi-Fi co czytnik. Czytnik pojawi się wtedy na jego liście urządzeń jako „%s”: sparuj go stamtąd lub stąd."
 
 msgid "Accept"
 msgstr "Akceptuj"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Sparować z %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Komputer może wysłać pliki i schowek do tego czytnika, a on pobiera to, co tutaj skopiujesz. Akceptuj tylko wtedy, gdy poprosiłeś o to na tym komputerze."
+msgstr "Komputer może wtedy wysyłać pliki i swój schowek na ten czytnik i dostaje to, co tu skopiujesz. Akceptuj tylko, jeśli sam o to poprosiłeś na tamtym komputerze."
 
 msgid "Paired with %s"
 msgstr "Sparowany z %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Zaakceptuj żądanie na komputerze"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Żądanie sparowania wygasło: sparuj ponownie z komputera"
+msgstr "Prośba o parowanie wygasła: sparuj ponownie z komputera"
 
 msgid "Sending…"
 msgstr "Trwa wysyłanie…"

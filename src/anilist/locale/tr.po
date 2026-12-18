@@ -303,7 +303,7 @@ msgid "Download"
 msgstr "İndir"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Okuyucuya bölümleri yüklemek için App Store'dan Manga Downloads'u yükleyin."
+msgstr "Bölümleri okuyucuya yüklemek için App Store’dan Manga Downloads’u yükleyin."
 
 msgid "spoiler"
 msgstr "spoiler"
@@ -376,7 +376,7 @@ msgid ""
 "\n"
 "Copy the whole token; it is about a thousand characters long."
 msgstr ""
-"AniList cevapladı: %s\n"
+"AniList şu yanıtı verdi: %s\n"
 "\n"
 "Tokenin tamamını kopyalayın; yaklaşık bin karakter uzunluğundadır."
 
@@ -387,10 +387,10 @@ msgid "%s is copied. With KDE Connect it is on your phone or computer too."
 msgstr "%s kopyalandı. KDE Connect ile telefonunuzda veya bilgisayarınızda da var."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "AniList'e telefon veya bilgisayar üzerinden giriş yapılır; sadece size verdiği token okuyucuya gelir."
+msgstr "AniList’e giriş telefonda veya bilgisayarda yapılır; okuyucuya yalnızca verdiği token gelir."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Bir kez: anilist.co/settings/developer adresini açın ve istediğiniz adla yeni bir istemci oluşturun. Yönlendirme adresi olarak bunu yapıştırın (kopyalamak için dokunun):"
+msgstr "1.  Bir kez: anilist.co/settings/developer sayfasını açın ve istediğiniz adla yeni bir istemci oluşturun. Yönlendirme adresi olarak şunu yapıştırın (kopyalamak için dokunun):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList ardından bir kimlik, kısa bir sayı gösterir: aşağıya yazın."
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Telefonda veya bilgisayarda açın:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Onaylayın ve uzun belirteci kopyalayın. Buraya getirmek için: KDE Connect bağlıyken kopyalayın (sonra Yapıştır) veya metin dosyası olarak kaydedip FTP ya da USB ile Documents klasörüne koyun."
+msgstr "3.  Onaylayın ve uzun tokeni kopyalayın. Buraya getirin: KDE Connect bağlıyken kopyalayın (sonra Yapıştır) ya da metin dosyası olarak kaydedip FTP veya USB ile Documents’a koyun."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Token sadece bu okuyucuda tutulur ve bir yıl boyunca geçerlidir."
+msgstr "Token yalnızca bu okuyucuda saklanır ve bir yıl geçerlidir."
 
 msgid "Account"
 msgstr "Hesap"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "Önce istemci kimliği"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Giriş adresi istemci kimliğinizi içerir. İstemciyi AniList'in geliştirici sayfasında oluşturun, sonra kimliğini buraya yazın."
+msgstr "Giriş adresi istemci kimliğinizi içerir. İstemciyi AniList’in geliştirici sayfasında oluşturun, sonra kimliğini buraya yazın."
 
 msgid "Cancel"
 msgstr "İptal"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "Çıkmak mı?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Token ve listeler okuyucudan silinir; AniList her şeyi tutar."
+msgstr "Token ve listeler okuyucudan silinir; AniList her şeyi saklar."
 
 msgid "As in my AniList settings"
 msgstr "AniList ayarlarım gibi"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "Bu liste boştur."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Kullanıcı adı ile giriş yapın veya kullanıcı adının kamu listelerini gösterin: Seçenekler > Hesap. Hesap olmadan çalışmaları keşfedin ve arayın."
+msgstr "Giriş yapın ya da bir kullanıcı adının herkese açık listelerini gösterin: Ayarlar > Hesap. Keşfet ve arama hesapsız çalışır."
 
 msgid "Statistics"
 msgstr "İstatistikler"

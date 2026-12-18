@@ -218,7 +218,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-".ics ile biten adresi kullanın: Google Takvim'de bu takvim ayarlarının \"iCal biçiminde gizli adres\" kısmıdır; Nextcloud'da ise \"Abonelik bağlantısını kopyala\"."
+".ics ile biten adresi kullanın: Google Takvim’de takvimin ayarlarındaki “iCal biçiminde gizli adres”, Nextcloud’da “Abonelik bağlantısını kopyala”."
 
 msgid "%s added"
 msgstr "%s eklendi"
@@ -257,7 +257,7 @@ msgid "Add a calendar by its address…"
 msgstr "Adresi ile bir takvim ekle…"
 
 msgid "Google, Nextcloud, iCloud, any .ics address. Only shown here, not changed."
-msgstr "Google, Nextcloud, iCloud, herhangi bir .ics adresi. Sadece burada gösterilmiştir, değiştirilmemiştir."
+msgstr "Google, Nextcloud, iCloud, herhangi bir .ics adresi. Yalnızca burada gösterilir, değiştirilmez."
 
 msgid "Add holidays…"
 msgstr "Bayramları ekle…"

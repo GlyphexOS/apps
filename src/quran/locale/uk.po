@@ -66,7 +66,7 @@ msgid "Tap for a reminder"
 msgstr "Натисніть"
 
 msgid "It rings at that time, also when the reader sleeps. Open the app every few days: the times move with the season."
-msgstr "Він дзвонить в цей час, також коли читач спить. Відкривати додаток через кілька днів: час змінюється з сезоном."
+msgstr "Дзвонить у цей час, також коли пристрій спить. Відкривайте застосунок раз на кілька днів: час зсувається разом із порою року."
 
 msgid "Place"
 msgstr "Місце"
@@ -135,7 +135,7 @@ msgid "Face the sun, then turn %d° to the left."
 msgstr "Поверніться обличчям до сонця, а потім поверніть %d° ліворуч."
 
 msgid "The sun is down: use a compass and turn from north to the arrow."
-msgstr "Сонце заходить: використовуйте компас і поверніться з півночі до стрілки."
+msgstr "Сонце зайшло: скористайтеся компасом і поверніться від півночі до стрілки."
 
 msgid "Adjust"
 msgstr "Налаштування"
@@ -222,7 +222,7 @@ msgid "Searching…"
 msgstr "Пошук…"
 
 msgid "Nothing found. Load a translation to search in your language."
-msgstr "Нічого не знайдено. Завантажити переклад для пошуку вашою мовою."
+msgstr "Нічого не знайдено. Завантажте переклад, щоб шукати своєю мовою."
 
 msgid "Nothing found."
 msgstr "Нічого не знайдено."
@@ -328,9 +328,9 @@ msgid ""
 "\n"
 "Prayer times and the Hijri calendar are calculated; follow your mosque where they differ."
 msgstr ""
-"Арабський текст: Tanzil Project (tanzil.net), Uthmani, unchanged. Переклади, тафсир і хадис: відкриті колекції quran-api та hadith-api від fawazahmed0 та tafsir_api від spa5k. Adhkar: Seen-Arabic (MIT). Міста: GeoNames (CC BY). Шрифт: Amiri Quran (SIL Open Font License).\n"
+"Арабський текст: Tanzil Project (tanzil.net), усманівський, без змін. Переклади, тафсіри й хадиси: відкриті збірки quran-api та hadith-api автора fawazahmed0 і tafsir_api автора spa5k. Азкари: Seen-Arabic (MIT). Міста: GeoNames (CC BY). Шрифт: Amiri Quran (SIL Open Font License).\n"
 "\n"
-"Часи молитви і календар хіджри обчислюються; слідуйте за своєю мечеттю, де вони відрізняються."
+"Час молитов і календар гіджри розраховуються; там, де вони розходяться, дотримуйтеся своєї мечеті."
 
 msgid "CONTINUE READING"
 msgstr "ЧИТАТИ ДАЛІ"

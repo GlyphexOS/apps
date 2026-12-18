@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads är inte installerad"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Det riktiga testet använder appen Downloads (från App Store). Det snabba testet fungerar utan den."
+msgstr "Det riktiga testet använder appen Nedladdningar (från App Store). Snabbtestet fungerar utan den."
 
 msgid "OK"
 msgstr "Okej"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Testa med Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads får en magnetlänk från ipleak.net som inte laddar ner något: dess tracker noterar bara adressen dina torrenter visar för andra. Kom tillbaka hit efter en minut; resultatet visas nedan. Ta sedan bort posten ”ipleak.net torrent detection” i Downloads."
+msgstr "Nedladdningar får en magnetlänk från ipleak.net som inte laddar ned något: dess tracker noterar bara adressen dina torrenter visar för andra. Kom tillbaka hit om en minut; resultatet visas nedan. Ta sedan bort posten ”ipleak.net torrent detection” i Nedladdningar."
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -129,7 +129,7 @@ msgid "IP Check goes through it"
 msgstr "IP Check går genom den"
 
 msgid "Add IP Check in Settings > Wi-Fi & FTP > VPN to see the VPN's address here"
-msgstr "Lägg till IP Check under Inställningar > Wi-Fi och FTP > VPN för att se VPN-adressen här"
+msgstr "Lägg till IP Check i Inställningar > Wi-Fi och FTP > VPN för att se VPN:ets adress här"
 
 msgid "Downloads goes through it"
 msgstr "Downloads går genom den"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Stäng"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Visar vilka adresser läsaren har och vilken internet ser. Frågar ipinfo.io (eller ifconfig.co) efter din offentliga adress och ipleak.net för torrenttestet, bara när du öppnar appen eller trycker på en knapp. Inte knuten till dessa tjänster."
+msgstr "Visar vilka adresser läsaren har och vilken internet ser. Frågar ipinfo.io (eller ifconfig.co) om din publika adress och ipleak.net om torrenttestet, bara när du öppnar appen eller trycker på en knapp. Inte knuten till de här tjänsterna."
 
 msgid "Copied: %s"
 msgstr "Kopierat: %s"

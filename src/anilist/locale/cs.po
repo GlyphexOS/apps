@@ -306,7 +306,7 @@ msgid "Download"
 msgstr "Stáhnout"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Nainstalujte si Manga Downloads z App Storu a načtěte kapitoly do čtečky."
+msgstr "Nainstalujte Manga Downloads z App Storu, abyste mohli načítat kapitoly do čtečky."
 
 msgid "spoiler"
 msgstr "spoiler"
@@ -381,19 +381,19 @@ msgid ""
 msgstr ""
 "AniList odpověděl: %s\n"
 "\n"
-"Zkopírujte celý token."
+"Zkopírujte celý token; má asi tisíc znaků."
 
 msgid "Signed in as %s"
 msgstr "Přihlášen jako %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "Zkopírováno: %s. S KDE Connect je to i v telefonu nebo počítači."
+msgstr "%s je zkopírováno. S KDE Connect je i ve vašem telefonu nebo počítači."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Přihlášení na AniList probíhá na telefonu nebo počítači."
+msgstr "Přihlášení k AniList probíhá v telefonu nebo počítači; do čtečky se dostane jen token, který dostanete."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Jednou: otevřete anilist.co/settings/developer a vytvořte nového klienta s libovolným názvem. Jako adresu přesměrování vložte tuto (klepnutím ji zkopírujete):"
+msgstr "1.  Jednou: otevřete anilist.co/settings/developer a vytvořte nového klienta s libovolným názvem. Jako adresu pro přesměrování vložte tuto (klepnutím ji zkopírujete):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList pak ukáže ID, krátké číslo: zadejte ho níže."
@@ -402,10 +402,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  V telefonu nebo počítači otevřete:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Potvrďte a zkopírujte dlouhý token. Dostaňte ho sem: zkopírujte ho, když je propojený KDE Connect (pak Vložit), nebo ho uložte jako textový soubor do složky Documents přes FTP nebo USB."
+msgstr "3.  Schvalte a zkopírujte dlouhý token. Přineste ho sem: zkopírujte ho, dokud je KDE Connect propojen (pak Vložit), nebo ho uložte jako textový soubor a dejte ho do Documents přes FTP nebo USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Token je uložen pouze na této čtečce a platí po dobu jednoho roku."
+msgstr "Token se uchovává jen v této čtečce a platí rok."
 
 msgid "Account"
 msgstr "Účet"
@@ -435,7 +435,7 @@ msgid "The client ID comes first"
 msgstr "Nejdřív ID klienta"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Přihlašovací adresa obsahuje vaše ID klienta. Vytvořte klienta na vývojářské stránce AniList a jeho ID zadejte sem."
+msgstr "Přihlašovací adresa obsahuje vaše ID klienta. Vytvořte klienta na vývojářské stránce AniList a zadejte sem jeho ID."
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -477,7 +477,7 @@ msgid "Sign out?"
 msgstr "Chcete se odhlásit?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Token a seznamy jsou ze čtečky odstraněny."
+msgstr "Token a seznamy se ze čtečky smažou; AniList uchová vše."
 
 msgid "As in my AniList settings"
 msgstr "Stejně jako v nastavení AniListu"
@@ -585,7 +585,7 @@ msgid "This list is empty."
 msgstr "Tento seznam je prázdný."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Přihlášení nebo zobrazení veřejných seznamů uživatelského jména: Nastavení > Účet. Objevujte a vyhledávejte práci bez účtu."
+msgstr "Přihlaste se, nebo zobrazte veřejné seznamy uživatelského jména: Nastavení > Účet. Objevování a hledání fungují bez účtu."
 
 msgid "Statistics"
 msgstr "Statistiky"

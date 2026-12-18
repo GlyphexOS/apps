@@ -306,7 +306,7 @@ msgid "Download"
 msgstr "Pobierz"
 
 msgid "Install Manga Downloads from the App Store to load chapters onto the reader."
-msgstr "Zainstaluj Manga Downloads z App Store, aby załadować rozdziały do czytnika."
+msgstr "Zainstaluj Manga Downloads z App Store, aby wczytywać rozdziały na czytnik."
 
 msgid "spoiler"
 msgstr "spoiler"
@@ -381,19 +381,19 @@ msgid ""
 msgstr ""
 "AniList odpowiedział: %s\n"
 "\n"
-"Skopiuj cały token; ma on około tysiąca znaków."
+"Skopiuj cały token; ma około tysiąca znaków."
 
 msgid "Signed in as %s"
 msgstr "Zalogowany jako %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "Skopiowano: %s. Dzięki KDE Connect jest też na telefonie lub komputerze."
+msgstr "%s zostało skopiowane. Dzięki KDE Connect jest też na Twoim telefonie lub komputerze."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Logowanie się do AniList odbywa się na telefonie lub komputerze."
+msgstr "Logowanie w AniList odbywa się na telefonie lub komputerze; na czytnik trafia tylko token, który dostaniesz."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
-msgstr "1.  Jednorazowo: otwórz anilist.co/settings/developer i utwórz nowego klienta o dowolnej nazwie. Jako adres przekierowania wklej ten (dotknij, aby skopiować):"
+msgstr "1.  Jednorazowo: otwórz anilist.co/settings/developer i utwórz nowego klienta z dowolną nazwą. Jako adres przekierowania wklej ten (stuknij go, aby skopiować):"
 
 msgid "AniList then shows an ID, a short number: type it below."
 msgstr "AniList pokaże wtedy ID, krótką liczbę: wpisz ją poniżej."
@@ -402,10 +402,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Na telefonie lub komputerze otwórz:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Zatwierdź i skopiuj długi token. Przenieś go tutaj: skopiuj go przy połączonym KDE Connect (potem Wklej) albo zapisz jako plik tekstowy w folderze Documents przez FTP lub USB."
+msgstr "3.  Zatwierdź i skopiuj długi token. Przenieś go tutaj: skopiuj go, gdy KDE Connect jest połączone (potem Wklej), albo zapisz jako plik tekstowy i wgraj do Documents przez FTP lub USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Token jest przechowywany tylko na tym czytniku i jest ważny przez rok."
+msgstr "Token jest przechowywany tylko na tym czytniku i ważny przez rok."
 
 msgid "Account"
 msgstr "Konto"
@@ -435,7 +435,7 @@ msgid "The client ID comes first"
 msgstr "Najpierw identyfikator klienta"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Adres logowania zawiera twój identyfikator klienta. Utwórz klienta na stronie AniList dla programistów i wpisz tu jego identyfikator."
+msgstr "Adres logowania zawiera Twój identyfikator klienta. Utwórz klienta na stronie dla deweloperów AniList i wpisz tutaj jego identyfikator."
 
 msgid "Cancel"
 msgstr "Anuluj"
@@ -477,7 +477,7 @@ msgid "Sign out?"
 msgstr "Wylogowałeś się?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Token i listy są usuwane z czytnika."
+msgstr "Token i listy zostaną usunięte z czytnika; AniList zachowuje wszystko."
 
 msgid "As in my AniList settings"
 msgstr "Tak jak w moich ustawieniach AniList"
@@ -585,7 +585,7 @@ msgid "This list is empty."
 msgstr "Ta lista jest pusta."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Zaloguj się lub pokaż publiczne listy nazwy użytkownika: Ustawienia > Konto. Odkrywaj i szukaj prac bez konta."
+msgstr "Zaloguj się albo pokaż publiczne listy użytkownika: Ustawienia > Konto. Odkrywanie i wyszukiwanie działają bez konta."
 
 msgid "Statistics"
 msgstr "Statystyki"

@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Pojawiają się tutaj wyszukiwane słowa."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Naciśnij gwiazdkę na definicji, aby zachować słowo tutaj. Ulubione są również twoje fiszy."
+msgstr "Stuknij gwiazdkę przy definicji, aby zachować słowo tutaj. Ulubione to także Twoje fiszki."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Słowa, które sprawdzasz podczas czytania w Lectern pojawiają się tutaj wraz z książką, z której pochodzą."
+msgstr "Słowa sprawdzane podczas czytania w Lectern pojawiają się tutaj, razem z książką, z której pochodzą."
 
 msgid "Clear"
 msgstr "Wyczyść"
@@ -206,7 +206,7 @@ msgid "Dictionaries"
 msgstr "Słowniki"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Nie zainstalowano żadnego słownika. Skopiuj słownik StarDict (pliki .ifo, .idx i .dict lub .dict.dz) do folderu Słowniki (/home/reader/Dictionaries) przez USB lub FTP."
+msgstr "Nie zainstalowano słownika. Skopiuj słownik StarDict (pliki .ifo, .idx i .dict lub .dict.dz) do folderu Dictionaries (/home/reader/Dictionaries) przez USB lub FTP."
 
 msgid "Help"
 msgstr "Pomocy"
@@ -219,9 +219,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS odczytuje słowniki StarDict: skopiuj pliki .ifo, .idx i .dict (lub .dict.dz), w folderze lub luzem, do Słowników na karcie (/home/reader/Dictionaries) przez USB lub FTP, a następnie dotknij przycisku Ponowne skanowanie.\n"
+"GlyphexOS czyta słowniki StarDict: skopiuj pliki .ifo, .idx i .dict (lub .dict.dz), w folderze lub luzem, do Dictionaries na karcie (/home/reader/Dictionaries) przez USB lub FTP, a potem stuknij Skanuj ponownie.\n"
 "\n"
-"Dotknij słownika, aby go włączyć lub wyłączyć; przytrzymaj, aby przenieść go do góry (wyniki są wyświetlane w tej kolejności). Lectern używa tych samych słowników."
+"Stuknij słownik, aby go włączyć lub wyłączyć; przytrzymaj, aby przesunąć go wyżej (wyniki są pokazywane w tej kolejności). Lectern używa tych samych słowników."
 
 msgid "Rescan"
 msgstr "Wczytaj ponownie"

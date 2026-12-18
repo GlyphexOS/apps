@@ -49,13 +49,13 @@ msgid "Open in the Browser"
 msgstr "Tarayıcında Aç"
 
 msgid "Install the Browser from the App Store to open web pages. The address was copied."
-msgstr "Web sayfalarını açmak için App Store'dan Tarayıcıyı yükleyin. Adres kopyalandı."
+msgstr "Web sayfalarını açmak için App Store’dan Tarayıcı’yı yükleyin. Adres kopyalandı."
 
 msgid "OK"
 msgstr "Tamam"
 
 msgid "This feed sends only the headline. Tap the middle of the page, then Full text."
-msgstr "Bu feed sadece manşetleri gönderir. Sayfanın ortasına dokunun, sonra Tam metin'e dokunun."
+msgstr "Bu akış yalnızca başlığı gönderiyor. Sayfanın ortasına dokunun, sonra Tam metin’e."
 
 msgid "Loading the whole article…"
 msgstr "Tüm makale yükleniyor…"
@@ -64,7 +64,7 @@ msgid "Not loaded: %s"
 msgstr "Yüklenmemiş: %s"
 
 msgid "No article text was found on the page. The Browser can show it."
-msgstr "Bu sayfada makale metni bulunmamıştır. Tarayıcınız bunu gösterebilir."
+msgstr "Sayfada makale metni bulunamadı. Tarayıcı onu gösterebilir."
 
 msgid "The last article"
 msgstr "Son makale"
@@ -219,7 +219,7 @@ msgid "Look for news in the background"
 msgstr "Arka planda haberlere bak"
 
 msgid "While the reader is awake and on Wi-Fi. Uses a little battery."
-msgstr "Okuyucu uyanık ve Wi-Fi'de olduğu sürece. Küçük bir pil kullanır."
+msgstr "Okuyucu açıkken ve Wi-Fi’dayken. Biraz pil harcar."
 
 msgid "How often"
 msgstr "Ne sıklıkla"
@@ -261,7 +261,7 @@ msgid "Choose feeds"
 msgstr "Feedleri seç"
 
 msgid "News, science, books, comics, in many languages; or any website"
-msgstr "Birçok dilde haberler, bilim, kitaplar, çizgi romanlar; veya herhangi bir web sitesi"
+msgstr "Haberler, bilim, kitaplar, çizgi romanlar, birçok dilde; ya da herhangi bir web sitesi"
 
 msgid "All articles"
 msgstr "Tüm makaleler"

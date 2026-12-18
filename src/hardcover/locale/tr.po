@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Hardcover uygulamanızın İhtiyaç sahibi ID'sini girin."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Bu bir Müşteri ID'sine benzemiyor: hardcover.app/account/developer-apps.com adresindeki uygulamanızın altındaki numarayı kopyalayın."
+msgstr "Bu bir Client ID’ye benzemiyor: hardcover.app/account/developer-apps adresinde uygulamanızın altında gösterileni kopyalayın."
 
 msgid "no connection"
 msgstr "bağlantı yok"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover bu Müşteri ID'sini bilmiyor. hardcover.app/account/developer-apps adresindeki uygulamanız altında kontrol edin, sonra tekrar yazmak için \"Değiştir\" e basın."
+msgstr "Hardcover bu Client ID’yi tanımıyor. hardcover.app/account/developer-apps adresinde uygulamanızın altında denetleyin, sonra yeniden yazmak için “Değiştir”e dokunun."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Hardcover uygulamanız kod ile giriş yapmaya izin vermiyor. Hardcover.app/account/developer-apps adresinde düzenleyip “Aygıt Yetkilendirmesi Ver”i etkinleştirin."
+msgstr "Hardcover uygulamanız kodla girişe izin vermiyor. hardcover.app/account/developer-apps adresinde düzenleyin ve “Device Authorization Grant”ı açın."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Hardcover uygulamanızda izinler eksik. hardcover.app/account/developer-apps adresinde düzenleyip şunları işaretleyin: %s."
+msgstr "Hardcover uygulamanızın izinleri eksik. hardcover.app/account/developer-apps adresinde düzenleyin ve şunları işaretleyin: %s."
 
 msgid "no answer"
 msgstr "cevap yok"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Kişisel işaret"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Telefon veya bilgisayarda Hardcover'a giriş yapın ve bir token oluşturmak için %s'i açın. Bu izinleri verin: %s."
+msgstr "Telefonda veya bilgisayarda Hardcover’a giriş yapın ve token oluşturmak için %s adresini açın. Ona şu izinleri verin: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Tokeni buraya yazın veya bu okuyucunun ana dizininde “Hardcover token.txt” olarak kaydedin (USB ya da FTP üzerinden) ve dosyadan okuyun. Token işe yaradığında dosya silinir."
+msgstr "Tokeni buraya yazın ya da bu okuyucunun ana klasörüne (USB veya FTP ile) “Hardcover token.txt” olarak kaydedip dosyadan okuyun. Token çalışır çalışmaz dosya silinir."
 
 msgid "Type the token"
 msgstr "Belirteci yaz"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Okuduğunuz kitapları takip edin, kitapları değerlendirin ve inceleyin, okuma hedeflerinize devam edin. Bu Kobo'da okurken, ilerlemeniz kendiliğinden Hardcover'a geçer."
+msgstr "Okuduklarınızı izleyin, kitapları puanlayın ve değerlendirin, okuma hedefleri belirleyin. Bu Kobo’da okurken ilerlemeniz kendiliğinden Hardcover’a gider."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Kendi Hardcover uygulamanızı (bir kez) bağlayın"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Telefon veya bilgisayarda, Hardcover'a giriş yapın ve %s'i açın."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "“Mobil, masaüstü veya CLI”yi seçin, herhangi bir isim (örneğin. “Kobo’m”), “Aygıt Yetkilendirmesi Verme”yi açık tutun ve işaretleyin: %s. Kaydet."
+msgstr "“Mobile, desktop, or CLI”ı seçin, istediğiniz bir ad verin (örn. “My Kobo”), “Device Authorization Grant”ı açık bırakın ve şunları işaretleyin: %s. Kaydedin."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Burada uygulamanın İstemci ID'sini girin. Sadece size aittir: ne yaptığınız kendi sınırlarınız içinde kalır."
+msgstr "Uygulamanın Client ID’sini buraya yazın. Yalnızca size aittir: yaptıklarınız kendi Hardcover sınırlarınız içinde kalır."
 
 msgid "Type the Client ID"
 msgstr "Müşteri ID'sini girin"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Bir kodla giriş yapın"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Telefonunuzda veya bilgisayarınızda onaylıyorsunuz: Kobo'ya hiçbir şifre yazılmadı."
+msgstr "Telefonunuzda veya bilgisayarınızda onaylarsınız: Kobo’da parola yazılmaz."
 
 msgid "Your Hardcover app: %s"
 msgstr "Kağıt uygulamanız: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Kitaplarınızı görmek için Wi-Fi'ye bağlanın."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Bu rafta henüz hiçbir şey yok. Ara'da kitaplar bul, ya da bu Kobo'da bir kitap okumaya başla."
+msgstr "Bu rafta henüz bir şey yok. Ara’dan kitap bulun ya da bu Kobo’da bir tanesini okumaya başlayın."
 
 msgid "%s pages"
 msgstr "%s sayfa"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Hardcover'da aranıyor…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Hardcover üzerinde herhangi bir kitap bul, sonra durumunu seçin, değerlendirin veya listeye ekleyin."
+msgstr "Hardcover’da herhangi bir kitabı bulun, sonra durumunu belirleyin, puanlayın ya da bir listeye ekleyin."
 
 msgid "No books found."
 msgstr "Kitap bulunamamıştır."
@@ -347,7 +347,7 @@ msgid "Remove from your shelves?"
 msgstr "Raflarınızdan çıkarın?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Bu kitap için verdiğiniz puan, inceleme ve okuduğunuz kitaplar silinmiştir."
+msgstr "Bu kitap için Hardcover’daki puanınız, değerlendirmeniz ve okumalarınız silinir."
 
 msgid "Page you are on"
 msgstr "Şu anda bulunduğunuz sayfa"
@@ -455,7 +455,7 @@ msgid "READING GOALS"
 msgstr "GOL OKUMA"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Henüz okuma hedefi yok. hardcover.app'de bir tane ayarlayın (örneğin: bu yıl 24 kitap) ve burada takip edin."
+msgstr "Henüz okuma hedefi yok. hardcover.app’te bir tane belirleyin (örneğin: bu yıl 24 kitap) ve buradan izleyin."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d / %d %s · %s ile %s"

@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Введіть ІД клієнта вашого додатку з жорсткою обкладинкою."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "Це не виглядає як ІД клієнта: скопіюйте той, який показано під вашим додатком у hardcover.app/account/developer-apps."
+msgstr "Це не схоже на Client ID: скопіюйте той, що показано під вашим застосунком на hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "немає з'єднання"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Hardcover не знає цього ідентифікатора клієнта. Перевірте його у вашій програмі на hardcover.app/account/developer-apps, а потім натисніть «Змінити», щоб ввести його знову."
+msgstr "Hardcover не знає цього Client ID. Перевірте його під вашим застосунком на hardcover.app/account/developer-apps, потім торкніться «Змінити», щоб ввести знову."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Ваша програма Hardcover не дозволяє входити за допомогою коду. Відредагуйте його на hardcover.app/account/developer-apps і ввімкніть «Надання авторизації пристрою»."
+msgstr "Ваш застосунок Hardcover не дозволяє вхід за кодом. Відредагуйте його на hardcover.app/account/developer-apps і ввімкніть «Device Authorization Grant»."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Вашому застосунку Hardcover бракує дозволів. Змініть його на hardcover.app/account/developer-apps і позначте: %s."
+msgstr "Вашому застосунку Hardcover бракує дозволів. Відредагуйте його на hardcover.app/account/developer-apps і позначте: %s."
 
 msgid "no answer"
 msgstr "відповідь відсутня"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Особистий знак"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "На телефоні або комп'ютері ввійдіть до Hardcover і відкрийте %s, щоб створити токен. Надати йому такі права: %s."
+msgstr "На телефоні чи комп’ютері увійдіть у Hardcover і відкрийте %s, щоб створити токен. Надайте йому ці дозволи: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Введіть тут токен або збережіть його як «Hardcover token.txt» в домашній папці цього пристрою для читання (через USB або FTP) і прочитайте його з файлу . Файл вилучається, як тільки токен працює."
+msgstr "Введіть токен тут або збережіть його як «Hardcover token.txt» у домашній теці цього пристрою (через USB чи FTP) і прочитайте з файлу. Файл видаляється, щойно токен запрацює."
 
 msgid "Type the token"
 msgstr "Ввести токен"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Відстежуйте, що ви читаєте, оцінювати і оглядати книги, дотримуватися цілей читання. Поки ви читаєте на цьому Kobo, ваш прогрес переходить до Hardcover сам по собі."
+msgstr "Відстежуйте прочитане, оцінюйте книги й пишіть відгуки, ведіть цілі читання. Поки ви читаєте на цьому Kobo, ваш прогрес сам потрапляє до Hardcover."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Підключіть власне застосування для обкладинок (один раз)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "На телефоні або комп'ютері увійдіть до Hardcover і відкрийте %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Виберіть «Мобільний, настільний або CLI», будь-яку назву (наприклад, «Mobile, desktop or CLI») «Мій Kobo»), залиште позначку у полі «Надання авторизації пристрою» і позначте: %s. Зберегти."
+msgstr "Виберіть «Mobile, desktop, or CLI», будь-яку назву (наприклад, «My Kobo»), залиште ввімкненим «Device Authorization Grant» і позначте: %s. Збережіть."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Введіть тут ідентифікатор клієнта програми. Вона належить тільки вам: те, що ви робите, залишається в межах ваших власних можливостей."
+msgstr "Введіть тут Client ID застосунку. Він лише ваш: те, що ви робите, залишається в межах вашого власного облікового запису Hardcover."
 
 msgid "Type the Client ID"
 msgstr "Введіть ІД клієнта"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Ввійдіть за кодом"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Ви затверджуєте на своєму телефоні або комп'ютері: пароль не вводиться на Kobo."
+msgstr "Ви підтверджуєте на телефоні чи комп’ютері: на Kobo пароль не вводиться."
 
 msgid "Your Hardcover app: %s"
 msgstr "Ваша програма з твердою обкладинкою: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Підключіться до Wi-Fi, щоб переглянути свої книги."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "На цій полиці ще нічого немає. Знайдіть книгу в Пошуку або почайте читати її на цьому Kobo."
+msgstr "На цій полиці поки нічого немає. Знайдіть книги в «Пошуку» або почніть читати одну на цьому Kobo."
 
 msgid "%s pages"
 msgstr "%s сторінок"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Пошук у Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Знайдіть будь-яку книгу в твердій обкладинці, а потім встановліть її стан, оцініть її або додайте до списку."
+msgstr "Знайдіть будь-яку книгу в Hardcover, потім задайте її статус, оцініть її або додайте до списку."
 
 msgid "No books found."
 msgstr "Книг не знайдено."
@@ -348,7 +348,7 @@ msgid "Remove from your shelves?"
 msgstr "Видалити з ваших полиць?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Ваші оцінки, рецензії та прочитані книги з цієї книги в Hardcover будуть вилучені."
+msgstr "Вашу оцінку, відгук і прочитання цієї книги в Hardcover буде видалено."
 
 msgid "Page you are on"
 msgstr "Ви знаходитесь на сторінці"
@@ -456,7 +456,7 @@ msgid "READING GOALS"
 msgstr "ЧИТАННЯ МЕТИ"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Поки що немає мети читання. Встановіть одну на hardcover.app (наприклад: 24 книги цього року) і стежте за нею тут."
+msgstr "Цілі читання ще немає. Задайте її на hardcover.app (наприклад: 24 книги цього року) і стежте за нею тут."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d з %d %s · від %s до %s"

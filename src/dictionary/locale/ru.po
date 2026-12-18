@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Здесь отображаются слова, которые вы ищете."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Нажмите звездочку на определении, чтобы сохранить слово здесь. Избранные также являются ваши флешкарты."
+msgstr "Коснитесь звёздочки у определения, чтобы сохранить слово здесь. Избранное — это и ваши карточки для запоминания."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Здесь появляются слова, которые вы ищете во время чтения в Лекции, а также книга, из которой они взяты."
+msgstr "Слова, которые вы смотрите при чтении в Lectern, появляются здесь вместе с книгой, из которой они взяты."
 
 msgid "Clear"
 msgstr "Очистить"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Картинки"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Ваши карточки: избранные слова и слова, которые вы искали при чтении. Чтобы добавить слово, отметьте его звездой в словарной статье."
+msgstr "Ваши карточки — это избранные слова и слова, которые вы смотрели при чтении. Отметьте слово звёздочкой у его определения, чтобы добавить его."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Ваши карточки: избранные слова. Чтобы добавить слово, отметьте его звездой в словарной статье."
+msgstr "Ваши карточки — это избранные слова. Отметьте слово звёздочкой у его определения, чтобы добавить его."
 
 msgid "OK"
 msgstr "Ладно"
@@ -206,7 +206,7 @@ msgid "Dictionaries"
 msgstr "Словари"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Словарь не установлен. Копирование словаря StarDict (.ifo, .idx и .dict или .dict.dz файлы) в папку Словари (/home/reader/Dictionaries) через USB или FTP."
+msgstr "Словарь не установлен. Скопируйте словарь StarDict (файлы .ifo, .idx и .dict или .dict.dz) в папку Dictionaries (/home/reader/Dictionaries) по USB или FTP."
 
 msgid "Help"
 msgstr "Помощь"
@@ -219,9 +219,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS считывает словари StarDict: скопируйте файлы .ifo, .idx и .dict (или .dict.dz) в папку или отдельно в каталог Dictionarys на карте (/home/reader/Dictionaries) через USB или FTP, затем нажмите кнопку Rescan.\n"
+"GlyphexOS читает словари StarDict: скопируйте файлы .ifo, .idx и .dict (или .dict.dz), в папке или по отдельности, в Dictionaries на карте (/home/reader/Dictionaries) по USB или FTP, затем коснитесь «Прочитать заново».\n"
 "\n"
-"Нажмите на словарь, чтобы включить или выключить его; удерживайте, чтобы переместить его вверх (результаты отображаются в этом порядке). Лектерн использует те же словари."
+"Коснитесь словаря, чтобы включить или выключить его; удерживайте, чтобы поднять выше (результаты показываются в этом порядке). Lectern использует те же словари."
 
 msgid "Rescan"
 msgstr "Прочитать заново"

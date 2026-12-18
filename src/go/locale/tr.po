@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "%s puanla."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Alanı puanlama: Yaşayan taşlar ve etraflarındaki yerler. Tahtadaki küçük kareler kimin ne aldığını gösterir; diğer renkteki kareli taşlar ölü kabul edilir."
+msgstr "Alan sayımı: canlı taşlar ve çevreledikleri noktalar. Tahtadaki küçük kareler kimin neyi aldığını gösterir; diğer rengin karesini taşıyan taşlar ölü sayılıp alınır."
 
 msgid "The computer passes"
 msgstr "Bilgisayar pas geçti"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Pas geçilsin mi?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Her ikisi de birbirinin ardından geçerse, oyun biter ve sayılmaya başlanır."
+msgstr "İki oyuncu art arda pas geçerse oyun biter ve sayılır."
 
 msgid "Undo"
 msgstr "Geri al"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Kurallar"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Oyuncular sırayla bir noktaya bir taş koyarak oyuna başlarlar. Yanlarında boş bir noktası olmayan bağlantılı taşlar alınır. Bir pozisyon birden tekrarlanamaz (ko). Kazanacak bir şey kalmadığında pas verin; iki pas sonrasında, beyaz komiyi üste alarak tahttan daha fazlasını elinde tutan kazanır."
+msgstr "Oyuncular sırayla bir noktaya taş koyar. Yanında boş nokta olmayan bağlı taşlar alınır. Bir konum hemen tekrarlanamaz (ko). Kazanılacak bir şey kalmayınca pas geçin; iki pastan sonra tahtanın çoğunu tutan kazanır, Beyaz ayrıca komi alır."
 
 msgid "OK"
 msgstr "Tamam"

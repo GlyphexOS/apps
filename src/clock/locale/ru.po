@@ -147,7 +147,7 @@ msgid "+ Add city"
 msgstr "+ Добавить город"
 
 msgid "Add cities to see their time next to yours: friends, family, the places you travel to."
-msgstr "Добавьте города, чтобы увидеть их время рядом с вашим: друзья, семья, места, куда вы путешествуете."
+msgstr "Добавьте города, чтобы видеть их время рядом со своим: друзья, семья, места, куда вы ездите."
 
 msgid "Tomorrow"
 msgstr "Завтра"
@@ -183,10 +183,10 @@ msgid "Next alarm in %s"
 msgstr "Следующий сигнал в %s"
 
 msgid "The reader wakes up for its alarms, even from sleep. The front light flashes."
-msgstr "Читатель просыпается к его тревогам, даже из сна. Передний фонарь мигает."
+msgstr "Устройство просыпается по будильникам, даже из сна. Подсветка мигает."
 
 msgid "No alarms yet. Tap “New alarm” to wake up to your Kobo: it lights up and shows the alarm until you dismiss or snooze it."
-msgstr "Пока нет тревог. Нажмите «Новая будильник», чтобы разбудить Kobo: он загорается и показывает будильник, пока вы не отключите его или не переведете в режим ожидания."
+msgstr "Будильников пока нет. Коснитесь «Новый будильник», чтобы проснуться от Kobo: он включит подсветку и будет показывать будильник, пока вы не отключите или не отложите его."
 
 msgid "+ New alarm"
 msgstr "+ Новая тревога"
@@ -204,7 +204,7 @@ msgid "Edit alarm"
 msgstr "Изменить сигнализацию"
 
 msgid "New alarm"
-msgstr "Новая тревога"
+msgstr "Новый будильник"
 
 msgid "Save"
 msgstr "Сохранить"
@@ -249,7 +249,7 @@ msgid "Paused"
 msgstr "На паузе"
 
 msgid "Rings at %s · even if you close the app or the reader sleeps"
-msgstr "Зазвонит в %s · даже если закрыть приложение или ридер спит"
+msgstr "Зазвонит в %s · даже если вы закроете приложение или устройство будет спать"
 
 msgid "Resume"
 msgstr "Продолжить"
@@ -300,7 +300,7 @@ msgid "Reset"
 msgstr "Сбросить"
 
 msgid "Laps appear here. The stopwatch keeps running when you close the app or the reader sleeps."
-msgstr "Здесь отображаются круги. Хронометр продолжает работать, когда вы закрываете приложение или считывающее устройство переходит в спящий режим."
+msgstr "Круги появятся здесь. Секундомер продолжает идти, когда вы закрываете приложение или устройство засыпает."
 
 msgid "LAP"
 msgstr "КРУГ"
@@ -372,7 +372,7 @@ msgid "TIMER SETTINGS"
 msgstr "НАСТРОЙКИ ТАЙМЕРА"
 
 msgid "Lectern's timer settings appear here once Lectern (GlyphexOS 0.9 or newer) is installed."
-msgstr "Настройки таймера Lectern отображаются здесь после установки Lectern (GlyphexOS 0.9 или более поздняя)."
+msgstr "Настройки таймера Lectern появятся здесь, когда будет установлен Lectern (GlyphexOS 0.9 или новее)."
 
 msgid "Usual length"
 msgstr "Обычная длина"
@@ -402,7 +402,7 @@ msgid "Clear"
 msgstr "Очистить"
 
 msgid "When you use the timer in Lectern (Timer at the bottom of the reading menu), every sitting is listed here."
-msgstr "Когда вы используете таймер в Lectern (Таймер в нижней части меню чтения), здесь перечислены все заседания."
+msgstr "Когда вы пользуетесь таймером в Lectern (Таймер внизу меню чтения), каждый сеанс перечисляется здесь."
 
 msgid "A book"
 msgstr "Книга"

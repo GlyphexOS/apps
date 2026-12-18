@@ -92,7 +92,7 @@ msgid "Bookmarks and notes"
 msgstr "Notlar ve notlar"
 
 msgid "Hold a passage while reading to bookmark it or write a note."
-msgstr "Okurken bir bölümü tutup, onu bir not olarak kaydet veya bir not yaz."
+msgstr "Okurken bir pasaja yer imi koymak veya not yazmak için basılı tutun."
 
 msgid "History"
 msgstr "Geçmiş"
@@ -143,9 +143,9 @@ msgid ""
 "\n"
 "Hebrew font: Noto Serif Hebrew (SIL Open Font License)."
 msgstr ""
-"Metinler, çeviriler ve bağlantılar Yahudi metinlerinin kâr amacı gütmeyen bir kütüphanesi olan Sefaria.org'dan alınmıştır. Her metin, sonunda gösterildiği gibi kendi lisansını taşımaktadır.\n"
+"Metinler, çeviriler ve bağlantılar, Yahudi metinlerinin kâr amacı gütmeyen kütüphanesi Sefaria.org’dan gelir. Her metin kendi lisansını taşır; lisans metnin sonunda gösterilir.\n"
 "\n"
-"İbranice yazı tipi: Noto Serif Hebrew (SIL Açık Yazı Tipi Lisansı)."
+"İbranice yazı tipi: Noto Serif Hebrew (SIL Open Font License)."
 
 msgid "OK"
 msgstr "Tamam"
@@ -160,7 +160,7 @@ msgid "TODAY'S LEARNING"
 msgstr "BUGÜN ÖĞRENDIKLERIMIZ"
 
 msgid "Switch on Wi-Fi to see the weekly portion, Daf Yomi and more."
-msgstr "Haftalık bölüm, Daf Yomi ve daha fazlasını görmek için Wi-Fi'yi açın."
+msgstr "Haftalık bölümü, Daf Yomi’yi ve daha fazlasını görmek için Wi-Fi’yi açın."
 
 msgid "Loading…"
 msgstr "Yükleniyor…"
@@ -262,7 +262,7 @@ msgid "This text could not be loaded: %s"
 msgstr "Bu metin yüklenemedi: %s"
 
 msgid "Wi-Fi is off. Texts you have read before, or saved, open without it."
-msgstr "Wi-Fi kapalı. Daha önce okuduğunuz veya kaydettiğiniz metinler, bu olmadan açılır."
+msgstr "Wi-Fi kapalı. Daha önce okuduğunuz veya kaydettiğiniz metinler onsuz açılır."
 
 msgid "This is the beginning"
 msgstr "Bu bir başlangıç"
@@ -289,7 +289,7 @@ msgid "Connections"
 msgstr "Bağlantılar"
 
 msgid "Hold a passage for its commentaries, the dictionary and notes. Tap the middle for the menu."
-msgstr "Bir bölümü yorumları, sözlüğü ve notları için tut. Menü için ortasına dokunun."
+msgstr "Yorumlar, sözlük ve notlar için bir pasaja basılı tutun. Menü için ortaya dokunun."
 
 msgid "The contents could not be loaded: %s"
 msgstr "İçeriği yüklenemedi: %s"
@@ -298,7 +298,7 @@ msgid "Save %s on the reader?"
 msgstr "%s okuyucuda kaydedilir mi?"
 
 msgid "Every part is loaded once, so the whole book can be read without Wi-Fi."
-msgstr "Her bölüm bir kez yüklenir, böylece kitabın tamamı Wi-Fi olmadan okunabilir."
+msgstr "Her bölüm bir kez yüklenir; böylece kitabın tamamı Wi-Fi olmadan okunabilir."
 
 msgid "It is already saved; this loads what is missing."
 msgstr "Zaten kayıtlı; bu, eksik olanı indirir."

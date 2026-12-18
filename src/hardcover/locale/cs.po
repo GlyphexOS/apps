@@ -15,19 +15,19 @@ msgid "Type the Client ID of your Hardcover app."
 msgstr "Zadejte ID klienta vaší aplikace pro mobilní telefony, kterou chcete použít."
 
 msgid "That does not look like a Client ID: copy the one shown under your app at hardcover.app/account/developer-apps."
-msgstr "To nevypadá jako ID klienta: zkopírujte to, které je zobrazeno pod vaší aplikací na adrese hardcover.app/account/developer-apps."
+msgstr "Nevypadá to jako Client ID: zkopírujte to, které je uvedeno pod vaší aplikací na hardcover.app/account/developer-apps."
 
 msgid "no connection"
 msgstr "žádné připojení"
 
 msgid "Hardcover does not know this Client ID. Check it under your app at hardcover.app/account/developer-apps, then tap “Change” to type it again."
-msgstr "Zkontrolujte jej v aplikaci na adrese hardcover.app/account/developer-apps a poté klepnutím na tlačítko „Změnit“ ho zadejte znovu."
+msgstr "Hardcover toto Client ID nezná. Zkontrolujte ho pod svou aplikací na hardcover.app/account/developer-apps a klepnutím na „Změnit“ ho zadejte znovu."
 
 msgid "Your Hardcover app does not allow sign-in with a code. Edit it at hardcover.app/account/developer-apps and turn on “Device Authorization Grant”."
-msgstr "Vaše aplikace Hardcover neumožňuje přihlášení pomocí kódu. Upravte jej na adrese hardcover.app/account/developer-apps a zapněte možnost „Udělení autorizace zařízení“."
+msgstr "Vaše aplikace Hardcover nepovoluje přihlášení kódem. Upravte ji na hardcover.app/account/developer-apps a zapněte „Device Authorization Grant“."
 
 msgid "Your Hardcover app is missing permissions. Edit it at hardcover.app/account/developer-apps and tick: %s."
-msgstr "Vaší aplikaci Hardcover chybějí oprávnění. Upravte ji na hardcover.app/account/developer-apps a zaškrtněte: %s."
+msgstr "Vaší aplikaci Hardcover chybí oprávnění. Upravte ji na hardcover.app/account/developer-apps a zaškrtněte: %s."
 
 msgid "no answer"
 msgstr "žádná odpověď"
@@ -132,10 +132,10 @@ msgid "Personal token"
 msgstr "Osobní token"
 
 msgid "On a phone or computer, sign in to Hardcover and open %s to make a token. Give it these permissions: %s."
-msgstr "Na telefonu nebo počítači se přihlaste do aplikace Hardcover a otevřete %s, abyste si vytvořili token. Udělte mu tato oprávnění: %s."
+msgstr "V telefonu nebo počítači se přihlaste k Hardcover a otevřete %s, abyste vytvořili token. Dejte mu tato oprávnění: %s."
 
 msgid "Type the token here, or save it as “Hardcover token.txt” in the home folder of this reader (over USB or FTP) and read it from the file. The file is deleted once the token works."
-msgstr "Zadejte zde token nebo jej uložte jako „Hardcover token.txt“ do domovské složky této čtečky (přes USB nebo FTP) a přečtěte si ho ze souboru. Soubor je smazán, jakmile token funguje."
+msgstr "Zadejte token sem, nebo ho uložte jako „Hardcover token.txt“ v domovské složce této čtečky (přes USB nebo FTP) a načtěte ze souboru. Soubor se smaže, jakmile token funguje."
 
 msgid "Type the token"
 msgstr "Napsat token"
@@ -150,7 +150,7 @@ msgid "Hardcover"
 msgstr "Hardcover"
 
 msgid "Track what you read, rate and review books, keep reading goals. While you read on this Kobo, your progress goes to Hardcover by itself."
-msgstr "Sledujte, co čtete, hodnotte a recenzujte knihy, udržujte si cíle v oblasti čtení. Při čtení na tomto zařízení Kobo se váš postup přenese do pevné vazby sám od sebe."
+msgstr "Sledujte, co čtete, hodnoťte a recenzujte knihy, mějte čtenářské cíle. Když čtete na tomto Kobo, váš postup se do Hardcover odesílá sám."
 
 msgid "Connect your own Hardcover app (once)"
 msgstr "Připojte si vlastní aplikaci pro pevné desky (jednou)"
@@ -159,10 +159,10 @@ msgid "On a phone or computer, sign in to Hardcover and open %s."
 msgstr "Na telefonu nebo počítači se přihlaste do aplikace Hardcover a otevřete %s."
 
 msgid "Choose “Mobile, desktop, or CLI”, any name (e.g. “My Kobo”), keep “Device Authorization Grant” on and tick: %s. Save."
-msgstr "Zvolte „Mobilní, stolní nebo CLI“, libovolný název (např. “Můj Kobo”), ponechte zapnutou možnost “Udělení autorizace zařízení” a zaškrtněte: %s. Uložit."
+msgstr "Vyberte „Mobile, desktop, or CLI“, libovolný název (např. „My Kobo“), ponechte zapnuté „Device Authorization Grant“ a zaškrtněte: %s. Uložte."
 
 msgid "Type the app's Client ID here. It is yours alone: what you do stays within your own Hardcover limits."
-msgstr "Zde zadejte ID klienta aplikace. Je to jen na vás: co děláte, zůstává v rámci vašich vlastních limitů."
+msgstr "Zadejte sem Client ID aplikace. Je jen vaše: to, co děláte, zůstává v mezích vašeho vlastního účtu Hardcover."
 
 msgid "Type the Client ID"
 msgstr "Zadejte ID klienta"
@@ -174,7 +174,7 @@ msgid "Sign in with a code"
 msgstr "Přihlaste se pomocí kódu"
 
 msgid "You approve on your phone or computer: no password is typed on the Kobo."
-msgstr "Schvalujete na telefonu nebo počítači: do zařízení Kobo se nezapisuje žádné heslo."
+msgstr "Schvalujete v telefonu nebo počítači: na Kobo se nezadává žádné heslo."
 
 msgid "Your Hardcover app: %s"
 msgstr "Vaše aplikace Hardcover: %s"
@@ -252,7 +252,7 @@ msgid "Connect to Wi-Fi to see your books."
 msgstr "Připojte se k síti Wi-Fi a můžete si prohlížet své knihy."
 
 msgid "Nothing on this shelf yet. Find books in Search, or start reading one on this Kobo."
-msgstr "Na této polici zatím nic není. Knihy najdete ve vyhledávání nebo si můžete začít číst knihu na tomto zařízení Kobo."
+msgstr "Na této polici zatím nic není. Najděte knihy v Hledat, nebo začněte jednu číst na tomto Kobo."
 
 msgid "%s pages"
 msgstr "%s stran"
@@ -273,7 +273,7 @@ msgid "Searching Hardcover…"
 msgstr "Prohledává se Hardcover…"
 
 msgid "Find any book on Hardcover, then set its status, rate it or add it to a list."
-msgstr "Vyhledejte libovolnou knihu na webu Hardcover, poté nastavte její stav, ohodnoťte ji nebo přidejte do seznamu."
+msgstr "Najděte libovolnou knihu na Hardcover, pak nastavte její stav, ohodnoťte ji nebo ji přidejte do seznamu."
 
 msgid "No books found."
 msgstr "Nebyly nalezeny žádné knihy."
@@ -348,7 +348,7 @@ msgid "Remove from your shelves?"
 msgstr "Odstranit z regálů?"
 
 msgid "Your rating, review and reads of this book on Hardcover are deleted."
-msgstr "Vaše hodnocení, recenze a přečtené knihy této knihy v kategorii Kniha s pevným obalem budou smazány."
+msgstr "Vaše hodnocení, recenze a čtení této knihy na Hardcover se smažou."
 
 msgid "Page you are on"
 msgstr "Stránka"
@@ -456,7 +456,7 @@ msgid "READING GOALS"
 msgstr "ČTENÍ CÍLŮ"
 
 msgid "No reading goal yet. Set one on hardcover.app (for example: 24 books this year) and follow it here."
-msgstr "Zatím žádný cíl čtení. Nastavte si jeden na hardcover.app (například: 24 knih tento rok) a sledujte ho zde."
+msgstr "Zatím žádný čtenářský cíl. Nastavte ho na hardcover.app (například: 24 knih letos) a sledujte ho zde."
 
 msgid "%d of %d %s · %s to %s"
 msgstr "%d z %d %s · %s až %s"

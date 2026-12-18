@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Med %s poäng."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Områdespoäng: levande stenar och de platser som omger dem. De små rutorna på brädet visar vem som får vad; stenar med den andra färgens ruta räknas som döda."
+msgstr "Områdesräkning: levande stenar och de punkter de omger. De små rutorna på brädet visar vem som får vad; stenar med den andra färgens ruta tas bort som döda."
 
 msgid "The computer passes"
 msgstr "Datorn passar"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passa?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "När båda passerar efter varandra är spelet slut och räknas."
+msgstr "När båda passar efter varandra tar spelet slut och räknas."
 
 msgid "Undo"
 msgstr "Ångra"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Regler"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Spelarna turas om att placera en sten på en punkt och sedan lägger de ut den på bordet. Sammankopplade stenar utan en tom punkt bredvid dem tas bort och de som inte har det tas bort. En position får inte upprepas på en gång (ko) och kan inte upprepas flera gånger. Passera när det inte finns något kvar att vinna."
+msgstr "Spelarna lägger växelvis en sten på en punkt. Sammanhängande stenar utan en tom punkt intill tas bort. En ställning får inte upprepas direkt (ko). Passa när det inte finns något mer att vinna; efter två pass vinner den som har mest av brädet, och Vit får komi på köpet."
 
 msgid "OK"
 msgstr "Okej"

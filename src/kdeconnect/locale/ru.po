@@ -18,7 +18,7 @@ msgid "Paired · connected"
 msgstr "Парный · подключено"
 
 msgid "Paired · not reachable now (same Wi-Fi? KDE Connect running?)"
-msgstr "Спарировано · сейчас недоступно (та же сеть Wi-Fi? KDE Connect работает?"
+msgstr "Сопряжено · сейчас недоступно (та же сеть Wi-Fi? Запущен ли KDE Connect?)"
 
 msgid "Found in your network · not paired"
 msgstr "Найдено в вашей сети · не сопряжено"
@@ -39,7 +39,7 @@ msgid "unknown error"
 msgstr "неизвестная ошибка"
 
 msgid "Wi-Fi is off or not connected: computers can only find the reader on Wi-Fi."
-msgstr "Wi-Fi отключен или не подключен: компьютеры могут найти считыватель только в Wi-Fi."
+msgstr "Wi-Fi выключен или не подключён: компьютеры могут найти устройство только по Wi-Fi."
 
 msgid "Visible as “%s” in KDE Connect"
 msgstr "Видимо как «%s» в KDE Connect"
@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Компьютер пока не найден.\n"
 "\n"
-"Установите KDE Connect на свой компьютер (Linux: пакет kdeconnect; Windows и macOS: kdeconnect.kde.org; GNOME: расширение GSConnect) и держите его в той же сети Wi-Fi, что и считывающее устройство. Затем считывающее устройство появится в списке устройств как «%s»: подключите его оттуда или отсюда."
+"Установите KDE Connect на компьютер (Linux: пакет kdeconnect; Windows и macOS: kdeconnect.kde.org; GNOME: расширение GSConnect) и держите его в одной сети Wi-Fi с устройством. Тогда устройство появится в его списке как «%s»: выполните сопряжение оттуда или отсюда."
 
 msgid "Accept"
 msgstr "Принять"
@@ -96,7 +96,7 @@ msgid "Pair with %s?"
 msgstr "Спарить с %s?"
 
 msgid "The computer can then send files and its clipboard to this reader, and gets what you copy here. Only accept if you asked for it on that computer."
-msgstr "Затем компьютер может отправить файлы и буфер обмена в этот просмотрщик, и получает то, что вы скопируете сюда. Принять только если вы запрашивали это на этом компьютере."
+msgstr "После этого компьютер сможет отправлять на это устройство файлы и буфер обмена и получать то, что вы копируете здесь. Принимайте, только если вы сами запросили это на том компьютере."
 
 msgid "Paired with %s"
 msgstr "Парный с %s"
@@ -159,7 +159,7 @@ msgid "Accept the request on the computer"
 msgstr "Принять запрос на компьютере"
 
 msgid "The pairing request has expired: pair again from the computer"
-msgstr "Срок действия запроса на соединение в пару истек: снова выполните соединение в пару с компьютера"
+msgstr "Запрос на сопряжение истёк: повторите сопряжение с компьютера"
 
 msgid "Sending…"
 msgstr "Отправка…"

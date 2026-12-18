@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Przez %s punktów."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Punktacja obszaru: żywe kamienie i miejsca, które je otaczają. Małe kwadraty na planszy pokazują, kto co dostaje; kamienie z kwadratem innego koloru są traktowane jako martwe."
+msgstr "Punktacja terytorialna: żywe kamienie i punkty, które otaczają. Małe kwadraty na planszy pokazują, kto co dostaje; kamienie z kwadratem drugiego koloru są zdejmowane jako martwe."
 
 msgid "The computer passes"
 msgstr "Komputer pasuje"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Pasować?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Kiedy obaj przechodzą jeden po drugim, gra się kończy i jest liczona."
+msgstr "Gdy obaj gracze spasują jeden po drugim, gra się kończy i jest liczona."
 
 msgid "Undo"
 msgstr "Cofnij"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Zasady"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Gracze na zmianę umieszczają kamień w punkcie, a następnie rzucają go z powrotem. Połączone kamienie bez pustego punktu obok nich są usuwane, a połączone kamienie z pustym punktem obok siebie są usuwane. Pozycja nie może być powtarzana od razu (ko). Przekazywać, gdy nie ma już nic do zdobycia; po dwóch przekazaniach wygrywa ten, kto posiada więcej planszy."
+msgstr "Gracze kładą na zmianę kamień na przecięciu. Połączone kamienie bez wolnego punktu obok są zdejmowane. Pozycji nie wolno od razu powtórzyć (ko). Spasuj, gdy nie ma już nic do zyskania; po dwóch pasach wygrywa ten, kto ma więcej planszy, a Biały dostaje dodatkowo komi."
 
 msgid "OK"
 msgstr "OK"

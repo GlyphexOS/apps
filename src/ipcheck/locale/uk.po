@@ -24,7 +24,7 @@ msgid "Downloads is not installed"
 msgstr "Downloads не встановлено"
 
 msgid "The real test uses the Downloads app (from the App Store). The quick test works without it."
-msgstr "Справжній тест використовує застосунок Downloads (з App Store). Швидкий тест працює й без нього."
+msgstr "Справжній тест використовує застосунок «Завантаження» (з App Store). Швидкий тест працює без нього."
 
 msgid "OK"
 msgstr "Гаразд"
@@ -33,7 +33,7 @@ msgid "Test with Downloads?"
 msgstr "Перевірити з Downloads?"
 
 msgid "Downloads gets a magnet link from ipleak.net that downloads nothing: its tracker only notes the address your torrents show to others. Come back here after a minute; the result appears below. Remove the entry “ipleak.net torrent detection” in Downloads afterwards."
-msgstr "Downloads отримає від ipleak.net magnet-посилання, яке нічого не завантажує: його трекер лише записує адресу, яку ваші торенти показують іншим. Поверніться сюди за хвилину — результат з'явиться нижче. Потім видаліть у Downloads запис «ipleak.net torrent detection»."
+msgstr "«Завантаження» отримує від ipleak.net magnet-посилання, яке нічого не качає: його трекер лише записує адресу, яку ваші торенти показують іншим. Поверніться сюди за хвилину; результат з’явиться нижче. Потім видаліть у «Завантаженнях» запис «ipleak.net torrent detection»."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -168,7 +168,7 @@ msgid "Close"
 msgstr "Закрити"
 
 msgid "Shows which addresses the reader has and which one the internet sees. Asks ipinfo.io (or ifconfig.co) for your public address and ipleak.net for the torrent test, only when you open the app or tap a button. Not affiliated with these services."
-msgstr "Показує, які адреси має пристрій і яку бачить інтернет. Питає вашу публічну адресу в ipinfo.io (або ifconfig.co), а для тесту торентів — в ipleak.net, лише коли ви відкриваєте застосунок або торкаєтеся кнопки. Не пов'язано з цими службами."
+msgstr "Показує, які адреси має пристрій і яку з них бачить інтернет. Запитує в ipinfo.io (або ifconfig.co) вашу публічну адресу, а в ipleak.net — тест торентів, лише коли ви відкриваєте застосунок або торкаєтеся кнопки. Не пов’язано з цими сервісами."
 
 msgid "Copied: %s"
 msgstr "Скопійовано: %s"

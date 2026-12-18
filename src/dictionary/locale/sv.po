@@ -81,10 +81,10 @@ msgid "Words you look up appear here."
 msgstr "Ord du slår upp visas här."
 
 msgid "Tap the star on a definition to keep the word here. Favourites are also your flashcards."
-msgstr "Tryck på stjärnan på en definition för att behålla ordet här. Favoriter är också dina bildkort."
+msgstr "Tryck på stjärnan vid en definition för att spara ordet här. Favoriter är också dina minneskort."
 
 msgid "Words you look up while reading in Lectern appear here, with the book they came from."
-msgstr "Här visas de ord du slår upp när du läser i Lectern, tillsammans med den bok de kommer från."
+msgstr "Ord du slår upp när du läser i Lectern visas här, med boken de kommer från."
 
 msgid "Clear"
 msgstr "Rensa"
@@ -102,10 +102,10 @@ msgid "Flashcards"
 msgstr "Kort"
 
 msgid "Your flashcards are your favourite words and the words you looked up while reading. Star a word on its definition to add it."
-msgstr "Dina kort är dina favoritord och orden du har slagit upp när du läst. Ge ett ord en stjärna vid dess förklaring för att lägga till det."
+msgstr "Dina minneskort är dina favoritord och orden du slog upp under läsningen. Stjärnmärk ett ord vid dess definition för att lägga till det."
 
 msgid "Your flashcards are your favourite words. Star a word on its definition to add it."
-msgstr "Dina kort är dina favoritord. Ge ett ord en stjärna vid dess förklaring för att lägga till det."
+msgstr "Dina minneskort är dina favoritord. Stjärnmärk ett ord vid dess definition för att lägga till det."
 
 msgid "OK"
 msgstr "Okej"
@@ -205,7 +205,7 @@ msgid "Dictionaries"
 msgstr "Ordböcker"
 
 msgid "No dictionary is installed. Copy a StarDict dictionary (.ifo, .idx and .dict or .dict.dz files) into the Dictionaries folder (/home/reader/Dictionaries) over USB or FTP."
-msgstr "Ingen ordbok är installerad. Kopiera en StarDict-ordbok (.ifo, .idx och .dict eller .dict.dz-filer) till mappen Ordböcker (/home/reader/Dictionaries) via USB eller FTP."
+msgstr "Ingen ordbok är installerad. Kopiera en StarDict-ordbok (.ifo-, .idx- och .dict- eller .dict.dz-filer) till mappen Dictionaries (/home/reader/Dictionaries) via USB eller FTP."
 
 msgid "Help"
 msgstr "Hjälp"
@@ -218,9 +218,9 @@ msgid ""
 "\n"
 "Tap a dictionary to switch it on or off; hold it to move it up (results are shown in this order). Lectern uses the same dictionaries."
 msgstr ""
-"GlyphexOS läser StarDict-ordböcker: kopiera .ifo, .idx och .dict (eller .dict.dz)-filerna, i en mapp eller lösa, till Ordböcker på kortet (/home/reader/Dictionaries) via USB eller FTP, tryck sedan på Skanna om.\n"
+"GlyphexOS läser StarDict-ordböcker: kopiera filerna .ifo, .idx och .dict (eller .dict.dz), i en mapp eller lösa, till Dictionaries på kortet (/home/reader/Dictionaries) via USB eller FTP och tryck sedan på Läs in igen.\n"
 "\n"
-"Tryck på en ordlista för att sätta på eller stänga av den. Lectern använder samma ordböcker."
+"Tryck på en ordbok för att slå på eller av den; håll ned för att flytta den uppåt (resultaten visas i den här ordningen). Lectern använder samma ordböcker."
 
 msgid "Rescan"
 msgstr "Läs in igen"

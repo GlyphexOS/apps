@@ -378,16 +378,16 @@ msgid ""
 msgstr ""
 "AniList svarade: %s\n"
 "\n"
-"Kopiera hela symbolen."
+"Kopiera hela token; den är ungefär tusen tecken lång."
 
 msgid "Signed in as %s"
 msgstr "Inloggad som %s"
 
 msgid "%s is copied. With KDE Connect it is on your phone or computer too."
-msgstr "%s är kopierad. Med KDE Connect finns den också i din telefon eller dator."
+msgstr "%s är kopierad. Med KDE Connect finns den också på din telefon eller dator."
 
 msgid "Signing in on AniList happens on a phone or computer; only the token it gives you comes onto the reader."
-msgstr "Inloggning på AniList sker på en telefon eller dator."
+msgstr "Inloggning på AniList sker på en telefon eller dator; bara den token du får kommer till läsaren."
 
 msgid "1.  Once: open anilist.co/settings/developer and create a new client with any name. As its redirect address paste this one (tap it to copy it):"
 msgstr "1.  En gång: öppna anilist.co/settings/developer och skapa en ny klient med valfritt namn. Klistra in den här som omdirigeringsadress (tryck på den för att kopiera):"
@@ -399,10 +399,10 @@ msgid "2.  On the phone or computer open:"
 msgstr "2.  Öppna på telefonen eller datorn:"
 
 msgid "3.  Approve, and copy the long token. Bring it here: copy it while KDE Connect is linked (then Paste), or save it as a text file and put it in Documents with FTP or USB."
-msgstr "3.  Godkänn och kopiera den långa nyckeln. Få hit den så här: kopiera den medan KDE Connect är anslutet (sedan Klistra in), eller spara den som en textfil i mappen Documents via FTP eller USB."
+msgstr "3.  Godkänn och kopiera den långa token. För hit den: kopiera den medan KDE Connect är länkat (sedan Klistra in), eller spara den som textfil och lägg den i Documents via FTP eller USB."
 
 msgid "The token is kept on this reader only and is good for a year."
-msgstr "Tokenen lagras endast på denna läsare och är giltig i ett år."
+msgstr "Token sparas bara på den här läsaren och gäller i ett år."
 
 msgid "Account"
 msgstr "Konto"
@@ -432,7 +432,7 @@ msgid "The client ID comes first"
 msgstr "Klient-ID:t först"
 
 msgid "The sign-in address contains your client ID. Create the client on AniList's developer page, then type its ID here."
-msgstr "Inloggningsadressen innehåller ditt klient-ID. Skapa klienten på AniLists utvecklarsida och skriv sedan in dess ID här."
+msgstr "Inloggningsadressen innehåller ditt klient-ID. Skapa klienten på AniLists utvecklarsida och skriv in dess ID här."
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -474,7 +474,7 @@ msgid "Sign out?"
 msgstr "Vill du logga ut?"
 
 msgid "The token and the lists are deleted from the reader; AniList keeps everything."
-msgstr "Tokenen och listorna raderas från läsaren."
+msgstr "Token och listorna tas bort från läsaren; AniList behåller allt."
 
 msgid "As in my AniList settings"
 msgstr "Som i mina AniList-inställningar"
@@ -581,7 +581,7 @@ msgid "This list is empty."
 msgstr "Listan är tom."
 
 msgid "Sign in, or show the public lists of a user name: Settings > Account. Discover and search work without an account."
-msgstr "Logga in eller visa de offentliga listorna för ett användarnamn: Inställningar > Konto. Upptäck och sök efter arbeten utan konto."
+msgstr "Logga in, eller visa en användares offentliga listor: Inställningar > Konto. Upptäck och sök fungerar utan konto."
 
 msgid "Statistics"
 msgstr "Statistik"

@@ -87,7 +87,7 @@ msgid "Download %d chapters?"
 msgstr "Загрузить %d глав?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Это занимает некоторое время и некоторые карты. Все это происходит в фоновом режиме."
+msgstr "Это займёт некоторое время и немного места на карте. Продолжается в фоне."
 
 msgid "From … to …"
 msgstr "С … по … до…"
@@ -228,7 +228,7 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"В этом приложении нет источников. Сообщество ведёт список репозиториев расширений по адресу:\n"
+"Это приложение поставляется без источников. Сообщество ведёт список репозиториев расширений по адресу:\n"
 "\n"
 "%s\n"
 "\n"
@@ -262,7 +262,7 @@ msgid "How sources work"
 msgstr "Как работают источники"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>В этом приложении нет источников. Сайты берутся из <b>репозиториев расширений</b>, тех же адресов, что используют Mihon и его ответвления: добавьте здесь один и включите нужные сайты.</p><p>Сами расширения являются программами для Android и на этом ридере не работают. Но большинство из них охватывает сотни сайтов, сделанных на нескольких одинаковых системах, и это приложение их понимает. Некоторые сайты работать не будут: те, что пускают только полноценные браузеры, и те, что намеренно прячут страницы.</p><p>Вы можете сами написать источник на Lua и положить его в папку <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS не имеет отношения ни к одному сайту или репозиторию. Загружайте только то, что вам разрешено, и поддерживайте авторов: покупайте то, что любите.</p>"
+msgstr "<p>Это приложение поставляется без источников. Сайты берутся из <b>репозиториев расширений</b> — тех же адресов, что используют Mihon и его форки: добавьте один здесь и включите нужные сайты.</p><p>Сами расширения — программы для Android и на этом устройстве не работают. Но большинство из них охватывает сотни сайтов, построенных на одних и тех же нескольких системах, и это приложение их понимает. Некоторые сайты не заработают: те, что пускают только полноценные браузеры, и те, что намеренно скрывают свои страницы.</p><p>Вы можете сами написать источник на Lua и положить его в папку <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS никак не связана ни с каким сайтом или репозиторием. Загружайте только то, что вам разрешено, и поддерживайте авторов: покупайте то, что любите.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Удерживайте один, чтобы выключить его"
@@ -583,10 +583,10 @@ msgid "Its source is switched off."
 msgstr "Его источник выключен."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "В этом приложении нет источников. Нажмите «Обзор», чтобы добавить репозиторий расширений, как в Mihon, и выберите нужные сайты."
+msgstr "Это приложение поставляется без источников. Коснитесь «Просмотр», чтобы добавить репозиторий расширений такого вида, какой использует Mihon, и выберите нужные сайты."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Найдите мангу в разделе Обзор или с помощью поиска, затем загрузите главы или следуйте ей. Здесь отображаются серии, которые вы просматриваете, с указанием количества новых глав."
+msgstr "Найдите мангу в разделе «Просмотр» или через поиск, затем загрузите главы или подпишитесь. Серии, на которые вы подписаны, появляются здесь с числом новых глав."
 
 msgid "Browse"
 msgstr "Просмотр"
@@ -598,7 +598,7 @@ msgid "Looked for new chapters %s"
 msgstr "Поиск новых глав %s"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "этот сайт проверяет, есть ли настоящий браузер и не пускает читателя"
+msgstr "этот сайт проверяет наличие настоящего браузера и не пускает устройство"
 
 msgid "the site answered %d"
 msgstr "сайт ответил %d"

@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "Načítání…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "Nastavte uživatelské jméno a heslo: podržte server na první obrazovce."
+msgstr "Nastavte uživatelské jméno a heslo: na první obrazovce podržte server."
 
 msgid "Nothing here"
 msgstr "Nic tady není"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Čtečka a počítač musí být připojeny ke stejné síti Wi-Fi a musí být v bezdrátovém připojení. Otevře se adresa v prohlížeči?"
+"Čtečka a počítač musí být ve stejné síti Wi-Fi. Otevře se adresa v prohlížeči?"
 
 msgid "Remove this server"
 msgstr "Odebrat tento server"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "Svobodné knihovny"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "server požaduje uživatelské jméno a heslo (nebo je odmítá)"
+msgstr "server vyžaduje uživatelské jméno a heslo (nebo je odmítá)"
 
 msgid "the server answered %d"
 msgstr "server odpověděl %d"

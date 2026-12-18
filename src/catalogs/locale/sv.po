@@ -156,7 +156,7 @@ msgid "Loading…"
 msgstr "Laddar…"
 
 msgid "Set the user name and password: hold the server on the first screen."
-msgstr "Ställ in användarnamn och lösenord: håll servern på den första skärmen."
+msgstr "Ställ in användarnamn och lösenord: håll ned servern på första skärmen."
 
 msgid "Nothing here"
 msgstr "Inget här"
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "%s\n"
 "\n"
-"Kortläsaren och datorn måste vara anslutna till samma Wi-Fi-nätverk, och kortläsaren och datorn måste vara anslutna till samma nätverk Öppnas adressen i en webbläsare?"
+"Läsaren och datorn måste vara på samma Wi-Fi. Öppnas adressen i en webbläsare?"
 
 msgid "Remove this server"
 msgstr "Ta bort denna server"
@@ -267,7 +267,7 @@ msgid "Free libraries"
 msgstr "Fria bibliotek"
 
 msgid "the server wants a user name and password (or refuses these)"
-msgstr "servern begär ett användarnamn och lösenord (eller vägrar dessa)"
+msgstr "servern vill ha ett användarnamn och ett lösenord (eller nekar dessa)"
 
 msgid "the server answered %d"
 msgstr "servern svarade %d"

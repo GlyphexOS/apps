@@ -84,7 +84,7 @@ msgid "Download %d chapters?"
 msgstr "%d bölümü indirebilir miyim?"
 
 msgid "That takes a while and some of the card. It goes on in the background."
-msgstr "Bu bir süre alır ve kartınızın bazılarını da tüketebilir. Arka planda devam ediyor."
+msgstr "Bu biraz sürer ve karttan biraz yer kaplar. Arka planda sürer."
 
 msgid "From … to …"
 msgstr "…'den …'e …'a kadar…"
@@ -225,11 +225,11 @@ msgid ""
 "\n"
 "Copy the address of a repository there, then add it here. GlyphexOS has no connection to these sites and does not check them."
 msgstr ""
-"Bu uygulama kaynaksız gelir. Topluluk, eklenti depolarının listesini şurada tutuyor:\n"
+"Bu uygulama kaynaksız gelir. Topluluk, eklenti depolarının bir listesini şu adreste tutar:\n"
 "\n"
 "%s\n"
 "\n"
-"Oradan bir deponun adresini kopyalayın, sonra buraya ekleyin. GlyphexOS'un bu sitelerle ilgisi yoktur ve onları denetlemez."
+"Oradan bir deponun adresini kopyalayın, sonra buraya ekleyin. GlyphexOS’un bu sitelerle bir bağlantısı yoktur ve onları denetlemez."
 
 msgid "Switch this source off"
 msgstr "Bu kaynağı kapat"
@@ -258,7 +258,7 @@ msgid "How sources work"
 msgstr "Kaynaklar nasıl çalışır"
 
 msgid "<p>This app comes without sources. Sites come from <b>extension repositories</b>, the same addresses Mihon and its forks use: add one here and switch on the sites you want.</p><p>The extensions themselves are Android programs and do not run on this reader. But most of them cover hundreds of sites made with the same few systems, and this app speaks those. Some sites will not work: those that only let full browsers in, and those that hide their pages on purpose.</p><p>You can write a source yourself in Lua and put it into the folder <i>.local/share/org.glyphex.mangadl/sources</i>.</p><p>GlyphexOS has nothing to do with any site or repository. Load only what you are allowed to, and support the authors: buy what you love.</p>"
-msgstr "<p>Bu uygulama kaynaksız gelir. Siteler <b>eklenti depolarından</b> gelir; Mihon ve türevlerinin kullandığı adreslerin aynısı: buraya bir tane ekleyin ve istediğiniz siteleri açın.</p><p>Eklentilerin kendisi Android programıdır ve bu okuyucuda çalışmaz. Ama çoğu, aynı birkaç sistemle yapılmış yüzlerce siteyi kapsar ve bu uygulama o sistemleri anlar. Bazı siteler çalışmaz: yalnızca tam tarayıcıları kabul edenler ve sayfalarını bilerek gizleyenler.</p><p>Lua ile kendiniz bir kaynak yazıp <i>.local/share/org.glyphex.mangadl/sources</i> klasörüne koyabilirsiniz.</p><p>GlyphexOS'un hiçbir site veya depoyla ilgisi yoktur. Yalnızca izinli olduğunuz şeyleri indirin ve yazarları destekleyin: sevdiğinizi satın alın.</p>"
+msgstr "<p>Bu uygulama kaynaksız gelir. Siteler, Mihon ve çatallarının kullandığı adreslerle aynı olan <b>eklenti depolarından</b> gelir: buraya bir tane ekleyin ve istediğiniz siteleri açın.</p><p>Eklentilerin kendisi Android programlarıdır ve bu okuyucuda çalışmaz. Ama çoğu aynı birkaç sistemle yapılmış yüzlerce siteyi kapsar ve bu uygulama onları anlar. Bazı siteler çalışmaz: yalnızca tam tarayıcıları içeri alanlar ve sayfalarını bilerek gizleyenler.</p><p>Kendiniz Lua ile bir kaynak yazıp <i>.local/share/org.glyphex.mangadl/sources</i> klasörüne koyabilirsiniz.</p><p>GlyphexOS’un hiçbir site veya depoyla ilgisi yoktur. Yalnızca yüklemeye izniniz olanı yükleyin ve yazarları destekleyin: sevdiğinizi satın alın.</p>"
 
 msgid "Hold one to switch it off"
 msgstr "Kapatmak için bir tanesini tut"
@@ -577,10 +577,10 @@ msgid "Its source is switched off."
 msgstr "Kaynağı kapatıldı."
 
 msgid "This app comes without sources. Tap Browse to add an extension repository, the kind Mihon uses, and choose the sites you want."
-msgstr "Bu uygulama kaynaksız gelir. Mihon'un kullandığı türden bir eklenti deposu eklemek için Göz at'a dokunun ve istediğiniz siteleri seçin."
+msgstr "Bu uygulama kaynaksız gelir. Mihon’un kullandığı türden bir eklenti deposu eklemek için Araştır’a dokunun ve istediğiniz siteleri seçin."
 
 msgid "Find a manga under Browse or with the search, then download chapters or follow it. Series you follow show up here, with the number of new chapters."
-msgstr "Arama veya Araştırma altında bir manga bul, sonra bölümleri indirin ya da izleyin. Dizileri izlediğinizde, burada yeni bölüm sayısı ile birlikte gösteriliyor."
+msgstr "Araştır’da veya aramayla bir manga bulun, sonra bölümleri indirin ya da takip edin. Takip ettiğiniz seriler yeni bölüm sayısıyla burada görünür."
 
 msgid "Browse"
 msgstr "Araştır"
@@ -592,7 +592,7 @@ msgid "Looked for new chapters %s"
 msgstr "%s yeni bölümler arandı"
 
 msgid "this site checks for a real browser and does not let the reader in"
-msgstr "bu site gerçek bir tarayıcı olup olmadığını kontrol eder ve okuyucunun içeri girmesine izin vermez"
+msgstr "bu site gerçek bir tarayıcı olup olmadığını denetliyor ve okuyucuyu içeri almıyor"
 
 msgid "the site answered %d"
 msgstr "site %d cevap verdi"

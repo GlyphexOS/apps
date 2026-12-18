@@ -45,7 +45,7 @@ msgid "By %s points."
 msgstr "Door %s punten."
 
 msgid "Area scoring: living stones and the places they surround. The small squares on the board show who gets what; stones with the other colour's square are taken as dead."
-msgstr "Gebiedsscoring: levende stenen en de plaatsen die ze omringen. De kleine vierkantjes op het bord laten zien wie wat krijgt; stenen met het vierkant van de andere kleur worden als dood beschouwd."
+msgstr "Gebiedstelling: levende stenen en de punten die ze omringen. De kleine vierkantjes op het bord tonen wie wat krijgt; stenen met het vierkantje van de andere kleur worden als dood weggehaald."
 
 msgid "The computer passes"
 msgstr "De computer past"
@@ -138,7 +138,7 @@ msgid "Pass?"
 msgstr "Passen?"
 
 msgid "When both pass one after the other, the game ends and is counted."
-msgstr "Als beide de ene na de andere passeren, is het spel afgelopen en wordt geteld."
+msgstr "Als beide spelers na elkaar passen, eindigt het spel en wordt het geteld."
 
 msgid "Undo"
 msgstr "Ongedaan maken"
@@ -165,7 +165,7 @@ msgid "Rules"
 msgstr "Regels"
 
 msgid "Players take turns placing a stone on a point. Connected stones without an empty point next to them are taken off. A position may not be repeated at once (ko). Pass when there is nothing left to gain; after two passes whoever holds more of the board wins, White getting the komi on top."
-msgstr "Spelers plaatsen om beurten een steen op een punt en de speler die het hoogst scoort wint. Verbonden stenen zonder een leeg punt ernaast worden weggenomen en de volgende steen wordt verwijderd. Een positie mag niet in één keer worden herhaald (ko). Pas als er niets meer te winnen is."
+msgstr "Spelers plaatsen om de beurt een steen op een punt. Verbonden stenen zonder lege punt ernaast worden weggehaald. Een positie mag niet meteen worden herhaald (ko). Pas als er niets meer te winnen is; na twee keer passen wint wie meer van het bord heeft, waarbij Wit er de komi bij krijgt."
 
 msgid "OK"
 msgstr "Oké"
