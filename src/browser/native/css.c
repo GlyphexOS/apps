@@ -40,26 +40,29 @@ enum {
     PR_LETTER_SPACING, PR_WORD_SPACING, PR_OPACITY, PR_FLEX_DIRECTION, PR_FLEX_WRAP, PR_FLEX_FLOW, PR_FLEX,
     PR_FLEX_GROW, PR_FLEX_SHRINK, PR_FLEX_BASIS, PR_JUSTIFY, PR_ALIGN_ITEMS, PR_Z_INDEX, PR_CONTENT, PR_GRID_COLS,
     PR_GAP, PR_ROW_GAP, PR_COL_GAP, PR_MARGIN_INLINE, PR_MARGIN_BLOCK, PR_PADDING_INLINE, PR_PADDING_BLOCK,
-    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_BG_SIZE, PR_ALIGN_SELF, PR_BORDER_COLLAPSE, PR_BORDER_SPACING, PR_LINE_CLAMP, PR_BOX_ORIENT, PR_TEXT_OVERFLOW, PR_TRANSFORM, PR_TRANSLATE, PR_COUNT
+    PR_CLIP, PR_OVERFLOW_X, PR_OVERFLOW_Y, PR_GRID_COLUMN, PR_GRID_COL_END, PR_MASK, PR_BG_SIZE, PR_ALIGN_SELF, PR_BORDER_COLLAPSE, PR_BORDER_SPACING, PR_LINE_CLAMP, PR_BOX_ORIENT, PR_TEXT_OVERFLOW, PR_TRANSFORM, PR_TRANSLATE,
+    PR_RADIUS, PR_RADIUS_TL, PR_RADIUS_TR, PR_RADIUS_BR, PR_RADIUS_BL, PR_BOX_SHADOW, PR_ANIMATION, PR_ORDER, PR_COUNT
 };
 
 static const struct { const char *name; uint8_t id; } props[] = {
-    { "align-items", PR_ALIGN_ITEMS }, { "align-self", PR_ALIGN_SELF }, { "background", PR_BG }, { "background-color", PR_BG_COLOR },
+    { "align-items", PR_ALIGN_ITEMS }, { "align-self", PR_ALIGN_SELF }, { "animation", PR_ANIMATION }, { "animation-name", PR_ANIMATION }, { "background", PR_BG }, { "background-color", PR_BG_COLOR },
     { "background-image", PR_BG_IMAGE }, { "background-size", PR_BG_SIZE }, { "border", PR_BORDER }, { "border-bottom", PR_BB },
-    { "border-bottom-color", PR_BBC }, { "border-bottom-style", PR_BBS }, { "border-bottom-width", PR_BBW }, { "border-collapse", PR_BORDER_COLLAPSE },
+    { "border-bottom-color", PR_BBC }, { "border-bottom-left-radius", PR_RADIUS_BL }, { "border-bottom-right-radius", PR_RADIUS_BR },
+    { "border-bottom-style", PR_BBS }, { "border-bottom-width", PR_BBW }, { "border-collapse", PR_BORDER_COLLAPSE },
     { "border-color", PR_BORDER_COLOR }, { "border-left", PR_BL }, { "border-left-color", PR_BLC },
-    { "border-left-style", PR_BLS }, { "border-left-width", PR_BLW }, { "border-right", PR_BR },
+    { "border-left-style", PR_BLS }, { "border-left-width", PR_BLW }, { "border-radius", PR_RADIUS }, { "border-right", PR_BR },
     { "border-right-color", PR_BRC }, { "border-right-style", PR_BRS }, { "border-right-width", PR_BRW }, { "border-spacing", PR_BORDER_SPACING },
     { "border-style", PR_BORDER_STYLE }, { "border-top", PR_BT }, { "border-top-color", PR_BTC },
+    { "border-top-left-radius", PR_RADIUS_TL }, { "border-top-right-radius", PR_RADIUS_TR },
     { "border-top-style", PR_BTS }, { "border-top-width", PR_BTW }, { "border-width", PR_BORDER_WIDTH },
-    { "bottom", PR_BOTTOM }, { "box-orient", PR_BOX_ORIENT }, { "box-sizing", PR_BOX_SIZING }, { "clear", PR_CLEAR }, { "clip", PR_CLIP },
+    { "bottom", PR_BOTTOM }, { "box-orient", PR_BOX_ORIENT }, { "box-shadow", PR_BOX_SHADOW }, { "box-sizing", PR_BOX_SIZING }, { "clear", PR_CLEAR }, { "clip", PR_CLIP },
     { "clip-path", PR_CLIP }, { "color", PR_COLOR }, { "column-gap", PR_COL_GAP }, { "content", PR_CONTENT },
     { "display", PR_DISPLAY }, { "flex", PR_FLEX }, { "flex-basis", PR_FLEX_BASIS },
     { "flex-direction", PR_FLEX_DIRECTION }, { "flex-flow", PR_FLEX_FLOW }, { "flex-grow", PR_FLEX_GROW },
     { "flex-shrink", PR_FLEX_SHRINK }, { "flex-wrap", PR_FLEX_WRAP }, { "float", PR_FLOAT }, { "font", PR_FONT },
     { "font-family", PR_FONT_FAMILY }, { "font-size", PR_FONT_SIZE }, { "font-style", PR_FONT_STYLE },
-    { "font-weight", PR_FONT_WEIGHT }, { "gap", PR_GAP }, { "grid-gap", PR_GAP },
-    { "grid-column", PR_GRID_COLUMN }, { "grid-column-end", PR_GRID_COL_END }, { "grid-template-columns", PR_GRID_COLS },
+    { "font-weight", PR_FONT_WEIGHT }, { "gap", PR_GAP },
+    { "grid-column", PR_GRID_COLUMN }, { "grid-column-end", PR_GRID_COL_END }, { "grid-gap", PR_GAP }, { "grid-template-columns", PR_GRID_COLS },
     { "height", PR_HEIGHT }, { "inset", PR_INSET },
     { "justify-content", PR_JUSTIFY }, { "left", PR_LEFT }, { "letter-spacing", PR_LETTER_SPACING },
     { "line-clamp", PR_LINE_CLAMP }, { "line-height", PR_LINE_HEIGHT }, { "list-style", PR_LIST_STYLE }, { "list-style-type", PR_LIST_STYLE_TYPE },
@@ -69,7 +72,7 @@ static const struct { const char *name; uint8_t id; } props[] = {
     { "margin-right", PR_MR }, { "margin-top", PR_MT }, { "mask", PR_MASK }, { "mask-image", PR_MASK },
     { "max-height", PR_MAX_HEIGHT },
     { "max-width", PR_MAX_WIDTH }, { "min-height", PR_MIN_HEIGHT }, { "min-width", PR_MIN_WIDTH },
-    { "opacity", PR_OPACITY }, { "overflow", PR_OVERFLOW }, { "overflow-x", PR_OVERFLOW_X }, { "overflow-y", PR_OVERFLOW_Y },
+    { "opacity", PR_OPACITY }, { "order", PR_ORDER }, { "overflow", PR_OVERFLOW }, { "overflow-x", PR_OVERFLOW_X }, { "overflow-y", PR_OVERFLOW_Y },
     { "padding", PR_PADDING }, { "padding-block", PR_PADDING_BLOCK }, { "padding-block-end", PR_PB },
     { "padding-block-start", PR_PT }, { "padding-bottom", PR_PB }, { "padding-inline", PR_PADDING_INLINE },
     { "padding-inline-end", PR_PR }, { "padding-inline-start", PR_PL }, { "padding-left", PR_PL },
@@ -1405,7 +1408,8 @@ static uint8_t display_of(const char *v, bool *ok)
     return D_INLINE;
 }
 
-struct apply_ctx { struct style *st; const struct style *parent; struct vctx vc; struct node *n; struct dom *d; bool var_failed; };
+struct apply_ctx { struct style *st; const struct style *parent; struct vctx vc; struct node *n; struct dom *d; bool var_failed;
+                   const char *content; /* the content property that won (pseudo-elements) */ };
 
 #ifdef GLYPHEX_SIM
 static bool g_why;
@@ -1686,6 +1690,70 @@ static void apply(struct apply_ctx *a, uint8_t prop, const char *raw)
     case PR_BOX_SIZING: st->border_box = kw(v, "border-box"); break;
     case PR_LETTER_SPACING: { struct len l = parse_len(v, vc, &ok); if (inherit) st->letter_spacing = ps->letter_spacing; else st->letter_spacing = ok && l.u == U_LEN ? l.px : 0; break; }
     case PR_WORD_SPACING: { struct len l = parse_len(v, vc, &ok); if (inherit) st->word_spacing = ps->word_spacing; else st->word_spacing = ok && l.u == U_LEN ? l.px : 0; break; }
+    case PR_RADIUS: {                              /* 1-4 values: top-left, top-right, bottom-right, bottom-left (1.4) */
+        char t[4][128];
+        char hv[256];
+        snprintf(hv, sizeof(hv), "%s", v);
+        char *sl = strchr(hv, '/');                /* elliptical corners: the horizontal radii */
+        if (sl) *sl = 0;
+        int n = split_ws(hv, t, 4);
+        struct len r[4];
+        bool good = n > 0;
+        for (int i = 0; i < n && good; i++) { r[i] = parse_len(t[i], vc, &ok); good = ok && r[i].u == U_LEN; }
+        if (!good) { if (inherit || initial || kw(v, "unset")) for (int i = 0; i < 4; i++) st->radius[i] = (struct len){ 0, 0, U_LEN }; break; }
+        if (n == 1) r[1] = r[2] = r[3] = r[0];
+        else if (n == 2) { r[2] = r[0]; r[3] = r[1]; }
+        else if (n == 3) r[3] = r[1];
+        for (int i = 0; i < 4; i++) st->radius[i] = r[i];
+        break;
+    }
+    case PR_RADIUS_TL: case PR_RADIUS_TR: case PR_RADIUS_BR: case PR_RADIUS_BL: {
+        char t[2][128];
+        if (split_ws(v, t, 2) < 1) break;
+        struct len l = parse_len(t[0], vc, &ok);
+        if (ok && l.u == U_LEN) st->radius[prop - PR_RADIUS_TL] = l;
+        break;
+    }
+    case PR_BOX_SHADOW: {                          /* the first outer shadow: an outline on E Ink (1.4) */
+        st->shadow = 0;
+        if (kw(v, "none") || inherit || initial) break;
+        char one[256];
+        int depth = 0;
+        size_t k = 0;
+        for (const char *q = v; *q && k < sizeof(one) - 1; q++) {
+            if (*q == '(') depth++; else if (*q == ')') depth--;
+            else if (*q == ',' && !depth) break;
+            one[k++] = *q;
+        }
+        one[k] = 0;
+        if (ci_str(one, "inset")) break;
+        char t[6][128];
+        int n = split_ws(one, t, 6);
+        float lens[4] = { 0 };
+        int nl = 0;
+        uint8_t sg = 0, sa = 255;
+        for (int i = 0; i < n; i++) {
+            const char *q = t[i];
+            struct len l;
+            if (nl < 4 && parse_len_tok(&q, vc, &l) && !*q) { lens[nl++] = l.px; continue; }
+            parse_color(t[i], &sg, &sa);
+        }
+        if (nl < 2) break;
+        float extent = (nl > 3 ? lens[3] : 0) + (nl > 2 ? lens[2] : 0) / 2;
+        if (extent <= 0.4f && fabsf(lens[0]) < 0.5f && fabsf(lens[1]) < 0.5f) break;
+        if (sa < 8) break;
+        /* what it looks like over white: the darkest part of a soft shadow */
+        float ink = (255 - sg) * (sa / 255.0f) * (nl > 2 && lens[2] > 4 ? 0.7f : 1.0f);
+        if (ink < 0x22) ink = 0x22;
+        st->shadow = 1;
+        st->shadow_gray = (uint8_t)(255 - (ink > 0x80 ? 0x80 : ink));
+        st->shadow_x = lens[0];
+        st->shadow_y = lens[1];
+        st->shadow_ext = extent > 0 ? extent : 1;
+        break;
+    }
+    case PR_ORDER: st->order = inherit || initial ? 0 : atoi(v); break;     /* flex / grid items (1.4) */
+    case PR_ANIMATION: st->animated = !(kw(v, "none") || inherit || initial); break;
     case PR_OPACITY: { float o = strtof(v, NULL); if (strchr(v, '%')) o /= 100; st->opacity = o; break; }
     case PR_FLEX_DIRECTION: st->flex_col = kw(v, "column") || kw(v, "column-reverse"); break;
     case PR_FLEX_WRAP: st->flex_wrap = kw(v, "wrap") || kw(v, "wrap-reverse"); break;
@@ -1844,9 +1912,14 @@ static void build_index(struct index *ix, struct sheet **sheets, int ns, bool au
 {
     int cid = 0, ccls = 0, ctag = 0, cany = 0;
     memset(ix, 0, sizeof(*ix));
+    int order = 0;
     for (int k = 0; k < ns; k++) {
         struct sheet *sh = sheets[k];
         if (!sh || (!author && sh->origin == ORIGIN_AUTHOR)) continue;
+        /* source order is the sheets' order in the document, then the rules'
+         * (1.4: it was the order they were parsed in, and a sheet scripts
+         * changed outranked the ones after it) */
+        for (int i = 0; i < sh->nsel; i++) sh->sel[i].order = order++;
         for (int i = 0; i < sh->nsel; i++) {
             const struct selector *s = &sh->sel[i];
             const struct compound *c = &s->c[s->n - 1];
@@ -1903,7 +1976,7 @@ static void init_style(struct style *st, const struct style *ps)
     st->font_size = ps->font_size; st->line_height = ps->line_height; st->align = ps->align; st->ws = ps->ws;
     st->visibility = ps->visibility; st->list = ps->list; st->tt = ps->tt; st->indent = ps->indent;
     st->letter_spacing = ps->letter_spacing; st->word_spacing = ps->word_spacing; st->vars = ps->vars;
-    st->bcollapse = ps->bcollapse; st->bspacing = ps->bspacing;
+    st->bcollapse = ps->bcollapse; st->bspacing = ps->bspacing; st->ghost = ps->ghost;
     st->underline = ps->underline; st->strike = ps->strike;
     /* initial values */
     st->display = D_INLINE;
@@ -1917,6 +1990,14 @@ static void init_style(struct style *st, const struct style *ps)
     st->flex_basis.u = U_AUTO;
     st->margin[0].u = st->margin[1].u = st->margin[2].u = st->margin[3].u = U_LEN;
     st->padding[0].u = st->padding[1].u = st->padding[2].u = st->padding[3].u = U_LEN;
+}
+
+/* elements that never get ::before / ::after boxes (replaced elements) */
+static bool replaced_tag(const struct node *n)
+{
+    static const char *const t[] = { "img", "input", "select", "textarea", "iframe", "svg", "video", "canvas", "br", "object", "embed" };
+    for (size_t i = 0; i < sizeof(t) / sizeof(t[0]); i++) if (!strcmp(n->tag, t[i])) return true;
+    return false;
 }
 
 static const char *content_string(struct dom *d, struct node *n, const char *v)
@@ -1959,6 +2040,68 @@ static const char *content_string(struct dom *d, struct node *n, const char *v)
     }
     out[k] = 0;
     return k ? ar_strdup(&d->ar, out) : NULL;
+}
+
+/* the declarations of the matched rules (want_pe: 0 the element, 1 ::before,
+ * 2 ::after) and the inline style. Pass 0: custom properties; pass 1:
+ * font-size (em base); pass 2: the rest. Normal then important. */
+static void apply_matches(struct apply_ctx *a, uint8_t want_pe, const struct decl *inl, int ninl)
+{
+    struct style *st = a->st;
+    const struct style *ps = a->parent;
+    struct dom *d = a->d;
+    for (int pass = 0; pass < 3; pass++) {
+        for (int imp = 0; imp < 2; imp++) {
+            for (int i = 0; i < g_nm + 1; i++) {
+                const struct decl *dl = i < g_nm ? g_m[i].d : inl;
+                int nd = i < g_nm ? g_m[i].nd : ninl;
+                uint8_t pe = i < g_nm ? g_m[i].pe : 0;
+                if (pe != want_pe) continue;
+                for (int k = 0; k < nd; k++) {
+                    const struct decl *x = &dl[k];
+                    if (x->important != imp) continue;
+                    if (pass == 2 && x->prop == PR_CONTENT) { a->content = x->value; continue; }
+                    if (pass == 0) {
+                        if (x->prop != PR_NONE) continue;
+                        /* kept as written: resolved below, when all of this
+                         * element's custom properties are known (they may
+                         * use ones declared after them) */
+                        struct custom_prop *cp = ar_alloc(&d->ar, sizeof(*cp));
+                        cp->name = x->name;
+                        cp->value = x->value;
+                        cp->next = st->vars;
+                        st->vars = cp;
+                    } else if (pass == 1) {
+                        if (x->prop == PR_FONT_SIZE || x->prop == PR_FONT) apply(a, x->prop, x->value);
+                    } else if (x->prop != PR_NONE && x->prop != PR_FONT_SIZE && x->prop != PR_CONTENT) {
+                        if (x->prop == PR_FONT) {          /* only the non-size parts again: size already applied */
+                            float fs = st->font_size;
+                            apply(a, x->prop, x->value);
+                            st->font_size = fs;
+                        } else apply(a, x->prop, x->value);
+                    }
+                }
+            }
+        }
+        if (pass == 0) {
+            /* this element's own custom properties, with var() substituted:
+             * children inherit the computed values */
+            int nown = 0;
+            for (struct custom_prop *cp = st->vars; cp && cp != ps->vars; cp = cp->next) nown++;
+            if (nown) {
+                const char **res = malloc(sizeof(*res) * (size_t)nown);
+                int i = 0;
+                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) {
+                    char sub[1024];
+                    res[i] = strstr(cp->value, "var(") ? ar_strdup(&d->ar, subst_vars(a, cp->value, sub, sizeof(sub), 0)) : cp->value;
+                }
+                i = 0;
+                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) cp->value = res[i];
+                free(res);
+            }
+        }
+        if (pass == 1) a->vc.em = st->font_size;
+    }
 }
 
 /* the style of one element (not recursive: its frame is big) */
@@ -2033,64 +2176,7 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
         const char *col = node_attr(n, "color");
         if (col && node_is(n, "font")) apply(&a, PR_COLOR, col);
     }
-    /* pass 0: custom properties; pass 1: font-size (em base); pass 2: the rest. Normal then important. */
-    for (int pass = 0; pass < 3; pass++) {
-        for (int imp = 0; imp < 2; imp++) {
-            for (int i = 0; i < g_nm + 1; i++) {
-                const struct decl *dl = i < g_nm ? g_m[i].d : inl;
-                int nd = i < g_nm ? g_m[i].nd : ninl;
-                uint8_t pe = i < g_nm ? g_m[i].pe : 0;
-                for (int k = 0; k < nd; k++) {
-                    const struct decl *x = &dl[k];
-                    if (x->important != imp) continue;
-                    if (pe) {
-                        if (pass == 2 && x->prop == PR_CONTENT) {
-                            const char *cs = content_string(d, n, x->value);
-                            if (pe == 1) n->before = cs; else n->after = cs;
-                        }
-                        continue;
-                    }
-                    if (pass == 0) {
-                        if (x->prop != PR_NONE) continue;
-                        /* kept as written: resolved below, when all of this
-                         * element's custom properties are known (they may
-                         * use ones declared after them) */
-                        struct custom_prop *cp = ar_alloc(&d->ar, sizeof(*cp));
-                        cp->name = x->name;
-                        cp->value = x->value;
-                        cp->next = st->vars;
-                        st->vars = cp;
-                    } else if (pass == 1) {
-                        if (x->prop == PR_FONT_SIZE || x->prop == PR_FONT) apply(&a, x->prop, x->value);
-                    } else if (x->prop != PR_NONE && x->prop != PR_FONT_SIZE && x->prop != PR_CONTENT) {
-                        if (x->prop == PR_FONT) {          /* only the non-size parts again: size already applied */
-                            float fs = st->font_size;
-                            apply(&a, x->prop, x->value);
-                            st->font_size = fs;
-                        } else apply(&a, x->prop, x->value);
-                    }
-                }
-            }
-        }
-        if (pass == 0) {
-            /* this element's own custom properties, with var() substituted:
-             * children inherit the computed values */
-            int nown = 0;
-            for (struct custom_prop *cp = st->vars; cp && cp != ps->vars; cp = cp->next) nown++;
-            if (nown) {
-                const char **res = malloc(sizeof(*res) * (size_t)nown);
-                int i = 0;
-                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) {
-                    char sub[1024];
-                    res[i] = strstr(cp->value, "var(") ? ar_strdup(&d->ar, subst_vars(&a, cp->value, sub, sizeof(sub), 0)) : cp->value;
-                }
-                i = 0;
-                for (struct custom_prop *cp = st->vars; cp && cp != ps->vars && res; cp = cp->next, i++) cp->value = res[i];
-                free(res);
-            }
-        }
-        if (pass == 1) a.vc.em = st->font_size;
-    }
+    apply_matches(&a, 0, inl, ninl);
     if (st->font_size < 0) st->font_size = 0;      /* 0 is allowed: no text (gaps between inline-blocks) */
     /* fix-ups */
     if (n->parent && n->parent->type == N_DOC) a.vc.rem = st->font_size;
@@ -2108,6 +2194,61 @@ __attribute__((noinline)) static struct style *cascade_one(struct dom *d, struct
     if (st->line_clamp && st->display == D_FLEX && st->box_vertical) st->display = D_BLOCK;
     if (n->flags & NF_HIDDEN) st->display = D_NONE;
     if (node_attr(n, "hidden") && !ci_eq(node_attr(n, "hidden"), "until-found")) st->display = D_NONE;
+    /* opacity 0: nothing of it or inside it is seen, whatever their own
+     * visibility (1.4). Not when an animation (which we do not run) fades
+     * it in. */
+    if (st->opacity < 0.05f && !st->animated) st->ghost = 1;
+    if (st->ghost) st->visibility = 1;
+    /* ::before / ::after: boxes of their own, styled by their rules (1.4;
+     * before only their text was shown, in the element's style) */
+    for (uint8_t pe = 1; pe <= 2; pe++) {
+        bool any = false;
+        for (int i = 0; i < g_nm && !any; i++) any = g_m[i].pe == pe;
+        struct node *ps_node = n->pse[pe - 1];
+        if (ps_node) ps_node->st = NULL;
+        if (!any || st->display == D_NONE || replaced_tag(n)) continue;
+        struct style *pst = ar_alloc(&d->ar, sizeof(*pst));
+        init_style(pst, st);
+        struct apply_ctx b = { pst, st, { st->font_size, a.vc.rem, vw, vh }, n, d };
+        apply_matches(&b, pe, NULL, 0);
+        const char *cv = b.content;
+        char sub[512];
+        if (cv && strstr(cv, "var(")) cv = subst_vars(&b, cv, sub, sizeof(sub), 0);
+        if (!cv || kw(cv, "none") || kw(cv, "normal")) continue;      /* no content: no box */
+        if (pst->font_size < 0) pst->font_size = 0;
+        if (pst->opacity < 0.05f && !pst->animated) pst->ghost = 1;
+        if (pst->ghost) pst->visibility = 1;
+        bool fi = st->display == D_FLEX || st->display == D_INLINE_FLEX || st->display == D_GRID;
+        if ((pst->fl || pst->position == P_ABSOLUTE || pst->position == P_FIXED || fi) && pst->display != D_NONE) {
+            if (pst->display == D_INLINE || pst->display == D_INLINE_BLOCK) pst->display = D_BLOCK;
+            else if (pst->display == D_INLINE_FLEX) pst->display = D_FLEX;
+        }
+        if (!ps_node) {
+            ps_node = ar_alloc(&d->ar, sizeof(*ps_node));
+            ps_node->type = N_ELEM;
+            ps_node->flags = NF_PSEUDO;
+            ps_node->tag = atom(&d->atoms, pe == 1 ? "::before" : "::after", pe == 1 ? 8 : 7);
+            ps_node->form = -1;
+            ps_node->y_anchor = -1;
+            ps_node->parent = n;
+            n->pse[pe - 1] = ps_node;
+        }
+        ps_node->st = pst;
+        const char *text = content_string(d, n, cv);
+        struct node *t = ps_node->first;
+        if (text) {
+            if (!t) {
+                t = ar_alloc(&d->ar, sizeof(*t));
+                t->type = N_TEXT;
+                t->form = -1;
+                t->y_anchor = -1;
+                t->parent = ps_node;
+                ps_node->first = ps_node->last = t;
+            }
+            t->text = (char *)text;
+            t->tlen = (uint32_t)strlen(text);
+        } else if (t) t->tlen = 0;
+    }
 #ifdef GLYPHEX_SIM
     if (explain) fprintf(stderr, "[why]  => display %d position %d width %.1f%s height %.1f%s font %.1f bg_url %s\n", st->display, st->position,
                          st->width.px, st->width.pct ? "+%" : "", st->height.px, st->height.pct ? "+%" : "", st->font_size, st->bg_url ? st->bg_url : "-");

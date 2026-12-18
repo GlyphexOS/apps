@@ -94,7 +94,24 @@ struct js_page {
     char origin[300];
     struct node *pending[64];   /* scripts / style sheets / images inserted by scripts, run from the loop */
     int npending;
+    struct imap_entry *imap;    /* <script type=importmap>: specifier -> address (1.4) */
+    int nimap;
+    /* DOM changes for MutationObserver records and custom element reactions (1.4) */
+    struct mrec *mlog;
+    int nmlog, capmlog;
+    bool mlisten;               /* someone listens: an observer or a custom element */
+    bool ce_on;                 /* custom elements defined: react after each DOM call */
+    bool ce_running, mo_job, mlog_overflow;
 };
+
+enum { MR_ADD, MR_REMOVE, MR_ATTR, MR_TEXT };
+struct mrec { uint8_t kind; struct node *target, *node, *prev, *next; char *name, *old; };
+
+struct imap_entry { char *scope, *key, *url; };    /* scope NULL: "imports" */
+
+/* js_dom.c: the DOM change log (1.4) */
+void js_mlog_free(struct js_page *jp);
+void js_fire(struct js_page *jp, struct node *n, const char *type);     /* a simple event at an element (js.c) */
 
 /* js.c */
 uint32_t js_now(void);

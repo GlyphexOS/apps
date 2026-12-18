@@ -56,7 +56,12 @@ package. Since 0.6.0 it runs JavaScript (below).
   default), flexbox (row, column, wrap, grow/shrink with the spec's freezing
   of items at their minimum, `align-self`, stretched items), grids (with
   column spans, reduced to readable column counts on this screen), absolute
-  positioning, overflow clipping, `::before/::after` text. Pages made for
+  positioning, overflow clipping, `::before/::after` as boxes of their own
+  (1.4: size, spacing, borders, backgrounds, display; before only their text),
+  `order` of flex and grid items. `border-radius` (per corner) and
+  `box-shadow` (1.4; a shadow is drawn as a fine gray outline, what sets cards
+  apart on E Ink). Whatever is inside `opacity: 0` is not drawn, unless a CSS
+  animation (not run here) would fade it in. Pages made for
   phones (`<meta name=viewport content="width=device-width">`) are laid out
   exactly as their CSS says; on desktop-only pages, flex rows that cannot fit
   the screen are stacked so they stay readable. Fixed and sticky bars (cookie
@@ -93,7 +98,11 @@ package. Since 0.6.0 it runs JavaScript (below).
   DOMContentLoaded), `innerHTML`, `querySelector`, styles and geometry,
   timers, `fetch` and `XMLHttpRequest` (with cookies, HttpOnly kept from
   scripts), `WebSocket`, `localStorage`/`sessionStorage`, `crypto.subtle.digest`,
-  `TextEncoder`, `URL`, `DOMParser`, `MutationObserver`, a 2D `<canvas>`
+  `TextEncoder`, `URL`, `DOMParser`, `MutationObserver` (1.4: real records,
+  from a log of the engine's DOM changes), custom elements (1.4: constructed,
+  upgraded, connected / disconnected / attributeChanged callbacks, as in
+  browsers), module scripts with import maps and `import.meta.url` (1.4),
+  a 2D `<canvas>`
   (drawn in software, `toDataURL`), `new Image()`. Scripts run in the page's
   loader task with a time budget, so a busy page never blocks the reader.
   Big scripts are compiled once and kept as bytecode in the browser's cache
@@ -157,6 +166,17 @@ HTML) and Bing.
 - **Browser checks** ("checking your browser"): simple JavaScript challenges
   (a computed answer, a cookie, a reload) can pass. Checks that rely on deep
   fingerprinting (Cloudflare Turnstile, some others) may still refuse it.
+  Cloudflare's "Just a moment…" page (Stack Overflow, 1.4 investigation): its
+  script needs `iframe.contentWindow` (a window of its own for a blank
+  iframe), which the engine does not have. With the main window in its place
+  (an experiment only, not shipped) the script ran its proof of work (2 s on a
+  PC, so tens of seconds on the reader), posted its answer, and then failed one
+  of its own checks inside 800 KB of code obfuscated anew for every visit.
+  Separate windows for iframes are the next step; passing may still depend on
+  the TLS fingerprint below.
+- **HTML comments** are kept as nodes when scripts run (1.4): React, Vue,
+  Svelte and others mark their server-rendered HTML with them, and without them
+  hydration failed and the page was built again (DuckDuckGo lost its lower half).
 
 ### DDoS-Guard (e.g. Anna's Archive searches), from the 0.6.1 device logs
 

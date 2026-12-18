@@ -169,6 +169,8 @@ struct attr { const char *name; char *value; };
 #define NF_COMMENT     0x10      /* a comment made by a script (text kept, never shown) */
 #define NF_SCRIPT_RAN  0x20      /* <script> already executed (or never to be) */
 #define NF_FRAGMENT    0x40      /* DocumentFragment (an element that is never shown) */
+#define NF_SHEET_DONE  0x20      /* <link>: its style sheet was loaded (same bit as NF_SCRIPT_RAN, never on a script) */
+#define NF_PSEUDO      0x80      /* a ::before / ::after box (never in the child list, never seen by scripts) (1.4) */
 
 struct style;
 
@@ -187,7 +189,7 @@ struct node {
     uint32_t tlen;
     struct node *parent, *first, *last, *next, *prev;
     struct style *st;
-    const char *before, *after;  /* ::before / ::after content */
+    struct node *pse[2];         /* ::before / ::after boxes, NULL = none (1.4: styled boxes of their own) */
     int      form;               /* index of the form control, -1 = none */
     int      y_anchor;           /* top of its first box after layout (-1 = none) */
     uint32_t jsidx;              /* script wrapper (js_page.wrap[jsidx - 1]), 0 = none */
@@ -221,6 +223,23 @@ void dom_serialize(struct buf *b, const struct node *n);    /* outerHTML */
 struct node *dom_new_elem(struct dom *d, const char *tag);
 struct node *dom_new_text(struct dom *d, const char *s);
 void dom_append(struct node *parent, struct node *n);
+
+/* children as laid out: ::before, the child list, ::after */
+static inline struct node *kid_after(const struct node *n)
+{
+    return n->pse[1] && n->pse[1]->st ? n->pse[1] : NULL;
+}
+static inline struct node *kid_first(const struct node *n)
+{
+    if (n->pse[0] && n->pse[0]->st) return n->pse[0];
+    return n->first ? n->first : kid_after(n);
+}
+static inline struct node *kid_next(const struct node *n, const struct node *k)
+{
+    if (k == n->pse[1]) return NULL;
+    if (k == n->pse[0]) return n->first ? n->first : kid_after(n);
+    return k->next ? k->next : kid_after(n);
+}
 
 /* ------------------------------------------------------------ styles */
 
@@ -268,6 +287,11 @@ struct style {
     const char *bg_url;          /* background-image / mask-image url(), absolute (1.2) */
     struct len bg_w, bg_h;       /* background-size lengths */
     bool    has_bg_image;
+    struct len radius[4];        /* border-radius: top-left, top-right, bottom-right, bottom-left (1.4) */
+    uint8_t shadow, shadow_gray; /* box-shadow: drawn as an outline (1.4) */
+    uint8_t ghost, animated;     /* inside opacity:0 (never drawn); has a CSS animation (1.4) */
+    int     order;               /* flex / grid item order (1.4) */
+    float   shadow_x, shadow_y, shadow_ext;
     struct custom_prop *vars;    /* custom properties (inherited) */
 };
 
@@ -313,7 +337,7 @@ struct web_image {
 
 /* ------------------------------------------------------------ display list */
 
-enum { DI_RECT, DI_BORDER, DI_TEXT, DI_IMAGE, DI_CONTROL, DI_MARKER, DI_RULE };
+enum { DI_RECT, DI_BORDER, DI_TEXT, DI_IMAGE, DI_CONTROL, DI_MARKER, DI_RULE, DI_RRING };
 enum { CT_TEXT, CT_PASSWORD, CT_SEARCH, CT_TEXTAREA, CT_CHECKBOX, CT_RADIO, CT_SELECT, CT_BUTTON, CT_SUBMIT,
        CT_RESET, CT_FILE, CT_HIDDEN, CT_IMAGE_SUBMIT };
 
@@ -326,6 +350,7 @@ struct ditem {
         struct { struct web_image *im; } image;
         struct { int ctl; } control;
         struct { int t; uint8_t style; } border;
+        struct { int16_t r[4]; int16_t t; } rr;   /* DI_RECT corners; DI_RRING: a rounded border t wide (1.4) */
     } u;
     struct node *link;           /* <a> (or form control) this item belongs to */
     struct node *src;            /* element (or text node) that produced it: scripts' hit tests, geometry */
@@ -382,7 +407,8 @@ struct web_page {
     struct http_resp doc;        /* the HTML / downloaded file */
     struct dom *dom;
     struct sheet **sheets;
-    int nsheets;
+    struct node **sheet_owner;   /* the <style> / <link> each sheet came from (NULL: the engine's, the document's first ones) (1.4) */
+    int nsheets, nowned;
     struct layout *lay;
     struct web_image *images;
     int nimages, images_loaded, images_failed;
@@ -420,8 +446,9 @@ struct web_page {
 struct js_page;
 /* page.c helpers for scripts */
 void page_restyle_layout(struct web_page *p);                 /* after DOM changes */
-void page_add_style_text(struct web_page *p, const char *css, size_t n);
-void page_add_style_url(struct web_page *p, const char *url);
+void page_add_style_text(struct web_page *p, const char *css, size_t n, struct node *owner, bool replace);
+bool page_remove_sheets_of(struct web_page *p, struct node *owner);     /* true: there were some (1.4) */
+bool page_add_style_url(struct web_page *p, const char *url, struct node *owner);     /* false: not loaded */
 int  page_form_request(struct web_page *p, struct node *form, int submit_ctl, char *url, size_t n,
                        const char **method, char **body);
 /* js.c */

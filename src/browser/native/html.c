@@ -208,7 +208,7 @@ static void add_text(struct parser *p, const char *s, size_t n)
         for (size_t i = 0; i < n; i++) if (!isspace((unsigned char)s[i])) { ws = false; break; }
         if (ws) return;
     }
-    if (parent->last && parent->last->type == N_TEXT) {           /* merge */
+    if (parent->last && parent->last->type == N_TEXT && !(parent->last->flags & NF_COMMENT)) {     /* merge */
         struct node *t = parent->last;
         char *nt = ar_alloc(&d->ar, t->tlen + n + 1);
         memcpy(nt, t->text, t->tlen);
@@ -224,6 +224,19 @@ static void add_text(struct parser *p, const char *s, size_t n)
     t->text = ar_strndup(&d->ar, s, n);
     t->tlen = (uint32_t)n;
     append(parent, t);
+}
+
+static void add_comment(struct parser *p, const char *s, size_t n)
+{
+    struct dom *d = p->d;
+    struct node *t = ar_alloc(&d->ar, sizeof(*t));
+    t->type = N_TEXT;
+    t->flags = NF_COMMENT;
+    t->form = -1;
+    t->y_anchor = -1;
+    t->text = ar_strndup(&d->ar, s, n);
+    t->tlen = 0;                                   /* no text: the content stays in text, NUL-terminated */
+    append(cur(p), t);
 }
 
 static void open_tag(struct parser *p, struct node *n, bool self_closing)
@@ -445,6 +458,10 @@ static void parse_into(struct parser *P, const char *s, size_t n, const char *ur
             if (q + 3 < e && q[2] == '-' && q[3] == '-') {
                 end = q + 4;
                 while (end + 2 < e && !(end[0] == '-' && end[1] == '-' && end[2] == '>')) end++;
+                /* kept (never shown) when scripts run: frameworks mark their
+                 * server-rendered parts with them (React's <!--$--> and
+                 * <!-- --> between texts); without them hydration fails (1.4) */
+                if (d->scripting && !P->skip_depth && P->sp > 0) add_comment(P, q + 4, (size_t)(end - q - 4));
                 end = end + 2 < e ? end + 3 : e;
             } else if (q + 8 < e && !strncmp(q, "<![CDATA[", 9)) {
                 end = q + 9;

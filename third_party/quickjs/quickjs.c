@@ -9088,6 +9088,17 @@ static JSValue JS_GetPropertyValue(JSContext *ctx, JSValueConst this_obj,
     slow_path:
         /* ToObject() must be done before ToPropertyKey() */
         if (JS_IsNull(this_obj) || JS_IsUndefined(this_obj)) {
+            /* GlyphexOS: name the property when it is a plain string or
+             * number (no side effects), as the dotted form does */
+            if (JS_IsString(prop) || JS_IsNumber(prop)) {
+                const char *k = JS_ToCString(ctx, prop);
+                if (k) {
+                    JS_ThrowTypeError(ctx, "cannot read property '%.60s' of %s", k, JS_IsNull(this_obj) ? "null" : "undefined");
+                    JS_FreeCString(ctx, k);
+                    JS_FreeValue(ctx, prop);
+                    return JS_EXCEPTION;
+                }
+            }
             JS_FreeValue(ctx, prop);
             return JS_ThrowTypeError(ctx, "cannot read property of %s", JS_IsNull(this_obj) ? "null" : "undefined");
         }

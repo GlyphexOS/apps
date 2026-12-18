@@ -226,7 +226,7 @@ static bool out_of_flow(const struct lctx *c, const struct style *st)
 /* an inline element containing blocks is laid out as a block (block-in-inline) */
 static bool has_block_child(const struct node *n, int depth)
 {
-    for (struct node *k = n->first; k; k = k->next) {
+    for (struct node *k = kid_first(n); k; k = kid_next(n, k)) {
         if (k->type != N_ELEM || !k->st || k->st->display == D_NONE) continue;
         if (is_block_level(k->st) && !out_of_flow(NULL, k->st)) return true;
         if (depth < 4 && (k->st->display == D_INLINE || k->st->display == D_CONTENTS) && has_block_child(k, depth + 1)) return true;
@@ -440,7 +440,7 @@ static void measure(struct lctx *c, struct node *n, const struct style *pst, int
     } else if (st->display == D_TABLE || st->display == D_INLINE_TABLE || st->display == D_ROW || st->display == D_ROW_GROUP) {
         /* sum over cells of each row, max over rows */
         int bmn = 0, bmx = 0;
-        for (struct node *k = n->first; k; k = k->next) {
+        for (struct node *k = kid_first(n); k; k = kid_next(n, k)) {
             if (k->type != N_ELEM || !k->st) continue;
             int a, b;
             if (k->st->display == D_CELL) { measure(c, k, st, &a, &b); bmn += a; bmx += b; continue; }
@@ -454,7 +454,7 @@ static void measure(struct lctx *c, struct node *n, const struct style *pst, int
     } else {
         int run_mx = 0, run_mn = 0;
         bool row = (st->display == D_FLEX || st->display == D_INLINE_FLEX) && !st->flex_col;
-        for (struct node *k = n->first; k; k = k->next) {
+        for (struct node *k = kid_first(n); k; k = kid_next(n, k)) {
             int a, b;
             /* absolutely positioned / fixed children take no room (a hidden
              * menu inside a header button made it as wide as the menu) */
@@ -577,14 +577,79 @@ static void bg_picture(struct lctx *c, const struct style *st, int x, int y, int
     d->link = NULL;
 }
 
+/* border-radius in device px, each no more than half the box (1.4) */
+static bool box_radii(struct lctx *c, const struct style *st, int w, int h, int16_t r[4])
+{
+    bool any = false;
+    int lim = (w < h ? w : h) / 2;
+    for (int i = 0; i < 4; i++) {
+        int v = st->radius[i].u == U_LEN ? L(c, st->radius[i], w < h ? w : h) : 0;
+        if (v > lim) v = lim;
+        if (v < 0) v = 0;
+        r[i] = (int16_t)v;
+        if (v > 1) any = true;
+    }
+    return any;
+}
+
+/* a box-shadow is an outline on E Ink: soft shadows are what set cards and
+ * search fields apart from the page (1.4) */
+static void shadow_ring(struct lctx *c, const struct style *st, struct ditem *d, int x, int y, int w, int h)
+{
+    int16_t rad[4];
+    bool round = box_radii(c, st, w, h, rad);
+    int t = Z(c, st->shadow_ext);
+    if (t < 1) t = 1;
+    if (t > 3) t = 3;
+    int ox = Z(c, st->shadow_x), oy = Z(c, st->shadow_y);
+    if (ox > t) ox = t;
+    if (ox < -t) ox = -t;
+    if (oy > t) oy = t;
+    if (oy < -t) oy = -t;
+    d->x = (int16_t)(x - t + ox); d->y = y - t + oy; d->w = w + 2 * t; d->h = h + 2 * t;
+    d->gray = st->shadow_gray;
+    d->link = NULL;
+    d->u.rr.t = (int16_t)t;
+    for (int i = 0; i < 4; i++) d->u.rr.r[i] = (int16_t)(round ? rad[i] + t : 0);
+}
+
 static void draw_box_decor(struct lctx *c, const struct style *st, int x, int y, int w, int h, bool no_bg)
 {
     if (st->visibility) return;
+    int16_t rad[4];
+    bool round = w > 0 && h > 0 && box_radii(c, st, w, h, rad);
+    if (st->shadow && w > 0 && h > 0 && !no_bg) {
+        struct ditem *d = emit(c, DI_RRING);
+        if (d) shadow_ring(c, st, d, x, y, w, h);
+    }
     if (!no_bg && st->bg_alpha > 60 && st->bg != c->bg && h > 0 && w > 0 && !st->masked) {
         struct ditem *d = emit(c, DI_RECT);
-        if (d) { d->x = (int16_t)x; d->y = y; d->w = w; d->h = h; d->gray = st->bg; d->link = NULL; }
+        if (d) {
+            d->x = (int16_t)x; d->y = y; d->w = w; d->h = h; d->gray = st->bg; d->link = NULL;
+            if (round) memcpy(d->u.rr.r, rad, sizeof(rad));
+        }
     }
     bg_picture(c, st, x, y, w, h);
+    if (round) {
+        /* rounded and the same all round: one ring (others keep their sides) */
+        bool same = true;
+        for (int s = 1; s < 4; s++)
+            if (st->border_style[s] != st->border_style[0] || st->border[s] != st->border[0] ||
+                st->border_color[s] != st->border_color[0] || ((st->border_clear >> s) & 1) != (st->border_clear & 1)) same = false;
+        if (same) {
+            if (!st->border_style[0] || st->border[0] <= 0 || (st->border_clear & 1)) return;
+            int t = Z(c, st->border[0]);
+            if (t < 1) t = 1;
+            if (t > 12) t = 12;
+            struct ditem *d = emit(c, DI_RRING);
+            if (!d) return;
+            d->x = (int16_t)x; d->y = y; d->w = w; d->h = h;
+            d->gray = st->border_color[0] > 0xE8 && c->bg > 0xE8 ? 0xC0 : st->border_color[0];
+            d->u.rr.t = (int16_t)t;
+            memcpy(d->u.rr.r, rad, sizeof(rad));
+            return;
+        }
+    }
     for (int s = 0; s < 4; s++) {
         if (!st->border_style[s] || st->border[s] <= 0) continue;
         if (st->border_clear & (1u << s)) continue;         /* transparent: room only (1.2: gray boxes on Wikipedia) */
@@ -925,9 +990,7 @@ static void collect(struct lctx *c, struct iline *l, struct node *n, const struc
         int pl = L(c, st->padding[3], 0) + (st->margin[3].u == U_LEN ? L(c, st->margin[3], 0) : 0) + Z(c, st->border[3]);
         if (pl > 0) { struct iitem *it = iadd(l); if (it) { it->kind = IT_TEXT; it->s = ""; it->w = (float)pl; it->nowrap = 2; it->f = font_of(c, st); } }
     }
-    if (n->before) add_text(c, l, n->before, strlen(n->before), st, n);
-    for (struct node *k = n->first; k; k = k->next) collect(c, l, k, st);
-    if (n->after) add_text(c, l, n->after, strlen(n->after), st, n);
+    for (struct node *k = kid_first(n); k; k = kid_next(n, k)) collect(c, l, k, st);
     if (st->display == D_INLINE && (st->padding[1].px > 0 || st->margin[1].px > 0)) {
         int pr = L(c, st->padding[1], 0) + (st->margin[1].u == U_LEN ? L(c, st->margin[1], 0) : 0) + Z(c, st->border[1]);
         if (pr > 0) { struct iitem *it = iadd(l); if (it) { it->kind = IT_TEXT; it->s = ""; it->w = (float)pr; it->nowrap = 2; it->f = font_of(c, st); } }
@@ -1000,11 +1063,14 @@ static int emit_line(struct lctx *c, struct iline *l, int a, int b, int x, int y
             continue;
         }
         if (it->kind == IT_BREAK) continue;
+        /* padding / margin / border of an inline box: room, no glyphs (1.4:
+         * merged into the text run next to it, the gap was lost when drawn) */
+        if (it->kind == IT_TEXT && it->n == 0) { cx += it->w; continue; }
         /* merge a run of words / spaces with the same font, colour, link */
         int j = i;
         struct buf tb = { 0 };
         float rw = 0;
-        while (j < e && (l->it[j].kind == IT_TEXT || l->it[j].kind == IT_SPACE) && l->it[j].f == it->f &&
+        while (j < e && (l->it[j].kind == IT_TEXT || l->it[j].kind == IT_SPACE) && l->it[j].n && l->it[j].f == it->f &&
                l->it[j].gray == it->gray && l->it[j].link == it->link && l->it[j].deco == it->deco &&
                !(l->it[j].n == 0 && l->it[j].owner && !l->it[j].w)) {
             buf_add(&tb, l->it[j].s, l->it[j].n);
@@ -1567,7 +1633,7 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
     const struct style *st = n->st;
     struct node **items = F->items;
     int ni = 0;
-    for (struct node *k = n->first; k && ni < 256; k = k->next) {
+    for (struct node *k = kid_first(n); k && ni < 256; k = kid_next(n, k)) {
         if (k->type == N_TEXT) {
             bool blank = true;
             for (uint32_t i = 0; i < k->tlen; i++) if (!isspace((unsigned char)k->text[i])) { blank = false; break; }
@@ -1580,6 +1646,15 @@ static int flex_layout_in(struct lctx *c, struct node *n, int x, int y, int w, s
     }
     int gapc = Z(c, st->gap_col), gapr = Z(c, st->gap_row);
     if (!ni) return 0;
+    /* order: items with a lower one first, the document's order otherwise (1.4) */
+    bool ordered = false;
+    for (int i = 0; i < ni; i++) if (items[i]->type == N_ELEM && items[i]->st && items[i]->st->order) ordered = true;
+    for (int i = 1; ordered && i < ni; i++) {          /* insertion sort: stable, few items */
+        struct node *k = items[i];
+        int ko = k->type == N_ELEM && k->st ? k->st->order : 0, j = i - 1;
+        while (j >= 0 && (items[j]->type == N_ELEM && items[j]->st ? items[j]->st->order : 0) > ko) { items[j + 1] = items[j]; j--; }
+        items[j + 1] = k;
+    }
     bool grid = st->display == D_GRID;
     if (st->flex_col || (grid && st->grid_cols <= 1)) {
         int cy = y;
@@ -1946,7 +2021,8 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     struct mark box_start = mark_now(c);           /* the box with its background: what relative / transform move */
     /* background first (painted below the content); height patched afterwards */
     uint8_t obg = c->bg;
-    int bg_item = -1;
+    int bg_item = -1, sh_item = -1;
+    if (st->shadow && !st->visibility && emit(c, DI_RRING)) sh_item = c->L->nitems - 1;     /* placed below */
     if (st->bg_alpha > 60 && st->bg != c->bg && !st->visibility && !st->masked) {
         struct ditem *d = emit(c, DI_RECT);
         if (d) { d->x = (int16_t)bx; d->y = y; d->w = bw; d->gray = st->bg; d->link = NULL; bg_item = c->L->nitems - 1; }
@@ -2013,7 +2089,15 @@ static int block_box(struct lctx *c, struct node *n, int x, int y, int cw, int f
     int bh = bt + pt + ch + pb + bb;
     if (clip_y && myclip) c->L->clips[myclip - 1].h = bh;
     c->clip = oclip;
-    if (bg_item >= 0) c->L->items[bg_item].h = bh;
+    if (bg_item >= 0) {
+        c->L->items[bg_item].h = bh;
+        int16_t rad[4];
+        if (box_radii(c, st, bw, bh, rad)) memcpy(c->L->items[bg_item].u.rr.r, rad, sizeof(rad));
+    }
+    if (sh_item >= 0) {
+        if (bh > 0 && bw > 0) shadow_ring(c, st, &c->L->items[sh_item], bx, y, bw, bh);
+        else c->L->items[sh_item].w = 0;
+    }
     c->bg = obg;
     /* borders on top */
     int d0 = c->L->nitems;
@@ -2059,14 +2143,12 @@ static int flow_children(struct lctx *c, struct node *n, int x, int y, int w)
     struct iline l = { 0 };
     bool run_open = false;
     l.last_space = true;
-    if (n->before) { add_text(c, &l, n->before, strlen(n->before), st, n); run_open = true; }
-    for (struct node *k = n->first;; k = k->next) {
+    for (struct node *k = kid_first(n);; k = kid_next(n, k)) {
         bool flush = !k;
         bool inl = k && inline_level(k);
         if (k && k->type == N_ELEM && k->st && k->st->display != D_NONE && out_of_flow(c, k->st) && !run_open) inl = false;
         if (!inl && run_open) flush = true;
         if (flush && run_open) {
-            if (!k && n->after) add_text(c, &l, n->after, strlen(n->after), st, n);
             bool content = false;
             for (int i = 0; i < l.n; i++) if (l.it[i].kind != IT_SPACE) { content = true; break; }
             if (content) {

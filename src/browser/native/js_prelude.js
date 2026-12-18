@@ -13,7 +13,7 @@ hide(G, '__gx', X);
 for (const k of ['window', 'self', 'top', 'parent', 'frames', 'globalThis']) hide(G, k, G);
 hide(G, 'console', Object.assign({ trace() {}, group() {}, groupCollapsed() {}, groupEnd() {}, table() {}, time() {},
   timeEnd() {}, timeLog() {}, count() {}, assert(c, ...a) { if (!c) X.console.error('Assertion failed', ...a); }, dir() {} }, X.console));
-const report = e => { try { X.console.error(e && e.stack ? (e.message + ' ' + e.stack.split('\n').slice(0, 4).join(' | ')) : String(e)); } catch (_) {} };
+const report = e => { try { X.console.error(e && e.stack ? ((e.name || 'Error') + ': ' + e.message + ' ' + e.stack.split('\n').slice(0, 4).join(' | ')) : String(e)); } catch (_) {} };
 
 /* ------------------------------------------------------------ events */
 
@@ -221,8 +221,28 @@ Object.assign(Node, { ELEMENT_NODE: 1, ATTRIBUTE_NODE: 2, TEXT_NODE: 3, CDATA_SE
 Object.assign(NP, Node);
 const protos = {};
 hide(G, '__protos', protos);
-function mk(name, parent, tags) {
-  const C = function () { illegal(); };
+/* HTML element classes can be extended by custom elements (1.4): super()
+ * gives the element being upgraded, or a new one for `new MyElement()` */
+const CE_STACK = [], CE_CLASS = new Map(), CE_STATE = Symbol('ceState'), ceDefs = new Map(), ceWaiting = new Map();
+function htmlElementCtor(name) {
+  const C = function () {
+    if (!new.target || new.target === C) illegal();
+    let el = CE_STACK.length ? CE_STACK[CE_STACK.length - 1] : null;
+    if (el) CE_STACK[CE_STACK.length - 1] = null;              /* used: a second super() is an error */
+    else {
+      const def = CE_CLASS.get(new.target);
+      if (!def) illegal();
+      el = document.__createElement(def.extends || def.name);
+      if (def.extends) el.setAttribute('is', def.name);
+      el[CE_STATE] = 2;
+    }
+    Object.setPrototypeOf(el, new.target.prototype);
+    return el;
+  };
+  return C;
+}
+function mk(name, parent, tags, ctor) {
+  const C = ctor || function () { illegal(); };
   Object.defineProperty(C, 'name', { value: name });
   C.prototype = Object.create(parent.prototype, { constructor: { value: C, writable: true, configurable: true } });
   Object.defineProperty(C.prototype, Symbol.toStringTag, { value: name, configurable: true });
@@ -239,7 +259,7 @@ const HTMLDocument = mk('HTMLDocument', Document, ['#document']);
 const DocumentFragment = mk('DocumentFragment', Node, ['#fragment']);
 const ShadowRoot = mk('ShadowRoot', DocumentFragment);
 const Element = mk('Element', Node);
-const HTMLElement = mk('HTMLElement', Element, ['*']);
+const HTMLElement = mk('HTMLElement', Element, ['*'], htmlElementCtor('HTMLElement'));
 const SVGElement = mk('SVGElement', Element);
 mk('SVGSVGElement', SVGElement, ['svg']);
 mk('SVGGraphicsElement', SVGElement, ['path', 'g', 'circle', 'rect', 'line', 'polygon', 'polyline', 'use', 'symbol', 'ellipse', 'text']);
@@ -260,10 +280,10 @@ const TAGS = { HTMLAnchorElement: ['a'], HTMLAreaElement: ['area'], HTMLAudioEle
   HTMLTableRowElement: ['tr'], HTMLTableSectionElement: ['thead', 'tbody', 'tfoot'], HTMLTemplateElement: ['template'],
   HTMLTextAreaElement: ['textarea'], HTMLTimeElement: ['time'], HTMLTitleElement: ['title'], HTMLTrackElement: ['track'],
   HTMLUListElement: ['ul'], HTMLUnknownElement: null };
-const HTMLMediaElement = mk('HTMLMediaElement', HTMLElement);
-mk('HTMLVideoElement', HTMLMediaElement, ['video']);
+const HTMLMediaElement = mk('HTMLMediaElement', HTMLElement, null, htmlElementCtor('HTMLMediaElement'));
+mk('HTMLVideoElement', HTMLMediaElement, ['video'], htmlElementCtor('HTMLVideoElement'));
 for (const [name, tags] of Object.entries(TAGS))
-  if (!G[name]) mk(name, name === 'HTMLAudioElement' ? HTMLMediaElement : HTMLElement, tags);
+  if (!G[name]) mk(name, name === 'HTMLAudioElement' ? HTMLMediaElement : HTMLElement, tags, htmlElementCtor(name));
 G.HTMLAudioElement && (protos.audio = G.HTMLAudioElement.prototype);
 
 const document = X.document;
@@ -551,6 +571,10 @@ Object.defineProperties(HP, {
   isContentEditable: { get() { return this.getAttribute('contenteditable') === 'true'; }, configurable: true },
   tabIndex: { get() { const v = this.getAttribute('tabindex'); return v === null ? -1 : (parseInt(v, 10) || 0); }, set(v) { this.setAttribute('tabindex', String(v)); }, configurable: true },
 });
+/* style, dataset, focus, tabIndex are shared with SVG elements (HTMLOrSVGElement, ElementCSSInlineStyle) (1.4) */
+for (const k of ['style', 'dataset', 'tabIndex', 'nonce', 'autofocus'])
+  { const d = Object.getOwnPropertyDescriptor(HP, k); if (d) Object.defineProperty(SVGElement.prototype, k, d); }
+
 reflect(HP, ['title', 'lang', 'dir', 'accessKey', 'contentEditable', 'role', 'enterKeyHint', 'inputMode', 'nonce']);
 reflect(HP, ['hidden', 'draggable', 'inert', 'translate', 'spellcheck', 'autofocus'], 'bool');
 HP.click = function () {
@@ -720,7 +744,28 @@ getter(LNK, 'href', function () { return this.__resolved('href'); }, function (v
 reflect(LNK, ['rel', 'media', 'type', 'as', 'crossOrigin', 'integrity', 'hreflang', 'sizes']);
 getter(LNK, 'relList', function () { return new DOMTokenList(this, 'rel'); });
 getter(LNK, 'sheet', function () { return null; });
-getter(G.HTMLStyleElement.prototype, 'sheet', function () { const el = this; return { cssRules: [], insertRule(r) { el.textContent += '\n' + r; return 0; }, deleteRule() {} }; });
+/* a <style>'s sheet: insertRule adds a rule (the engine parses only it), the text stays (1.4) */
+const SHEET = Symbol('sheet');
+getter(G.HTMLStyleElement.prototype, 'sheet', function () {
+  const el = this;
+  if (!el.isConnected) return null;
+  return el[SHEET] || (hide(el, SHEET, { ownerNode: el, disabled: false, type: 'text/css', media: { mediaText: el.media || '' }, cssRules: [],
+    get rules() { return this.cssRules; },
+    insertRule(r, i) {
+      r = String(r);
+      if (!/\{[\s\S]*\}\s*$|^\s*@(import|charset|namespace)/.test(r)) throw new DOMException('Failed to parse the rule', 'SyntaxError');
+      X.styleInsertRule(el, r);
+      const rule = { cssText: r, selectorText: r.split('{')[0].trim(), parentStyleSheet: this, type: 1 };
+      i = i === undefined ? 0 : i >>> 0;
+      if (i > this.cssRules.length) throw new DOMException('index out of range', 'IndexSizeError');
+      this.cssRules.splice(i, 0, rule);
+      return i;
+    },
+    addRule(sel, st, i) { return this.insertRule(`${sel}{${st}}`, i === undefined ? this.cssRules.length : i), -1; },
+    deleteRule(i) { this.cssRules.splice(i >>> 0, 1); },
+    removeRule(i) { this.deleteRule(i || 0); },
+    replaceSync(t) { el.textContent = t; }, replace(t) { el.textContent = t; return Promise.resolve(this); } }), el[SHEET]);
+});
 reflect(G.HTMLStyleElement.prototype, ['media', 'type']);
 reflect(G.HTMLMetaElement.prototype, ['name', 'content', 'httpEquiv', 'charset']);
 getter(G.HTMLMetaElement.prototype, 'httpEquiv', function () { return this.getAttribute('http-equiv') || ''; });
@@ -728,6 +773,20 @@ const IFR = G.HTMLIFrameElement.prototype;
 getter(IFR, 'src', function () { return this.__resolved('src'); }, function (v) { this.setAttribute('src', String(v)); });
 reflect(IFR, ['name', 'allow', 'srcdoc', 'width', 'height', 'loading', 'referrerPolicy']);
 getter(IFR, 'contentWindow', function () { return null; });
+/* slots of the (emulated, in-tree) shadow roots: the host's children for that slot name (1.4) */
+Object.assign(G.HTMLSlotElement.prototype, {
+  assignedNodes(o) {
+    let root = this.parentNode;
+    while (root && !root.host) root = root.parentNode;
+    if (!root) return [];
+    const name = this.getAttribute('name') || '';
+    return [...root.host.childNodes].filter(n => n !== root && (n.nodeType === 1 ? (n.getAttribute('slot') || '') === name
+      : name === '' && n.nodeType === 3 && /\S/.test(n.data)));
+  },
+  assignedElements(o) { return this.assignedNodes(o).filter(n => n.nodeType === 1); },
+  assign() {},
+});
+getter(G.HTMLSlotElement.prototype, 'name', function () { return this.getAttribute('name') || ''; }, function (v) { this.setAttribute('name', v); });
 getter(IFR, 'contentDocument', function () { return null; });
 const MED = HTMLMediaElement.prototype;
 getter(MED, 'src', function () { return this.__resolved('src'); }, function (v) { this.setAttribute('src', String(v)); });
@@ -903,7 +962,14 @@ const IMPL = { hasFeature() { return true; },
   createHTMLDocument() { const d = document.createElement('html'); d.body = d; d.head = d; return d; },
   createDocumentType(n) { return { name: n, nodeType: 10 }; } };
 Object.assign(DP, {
-  createElement(t, o) { const e = this.__createElement(String(t).toLowerCase()); if (o && o.is) e.setAttribute('is', o.is); return e; },
+  createElement(t, o) {
+    const name = String(t).toLowerCase(), is = o && (typeof o === 'string' ? o : o.is);
+    const e = this.__createElement(name);
+    if (is) e.setAttribute('is', is);
+    const def = ceDefs.get(is || name);
+    if (def && (!def.extends || def.extends === name)) ceUpgrade(e, def);
+    return e;
+  },
   createElementNS(ns, t) { return this.__createElement(ns, String(t)); },
   createTextNode(s) { return this.__createTextNode(String(s)); },
   createComment(s) { return this.__createComment(String(s ?? '')); },
@@ -1145,12 +1211,30 @@ class URLSearchParams {
 hide(G, 'URLSearchParams', URLSearchParams);
 const DEFAULT_PORT = { 'http:': '80', 'https:': '443', 'ws:': '80', 'wss:': '443', 'ftp:': '21' };
 const blobStore = new Map();
+/* relative addresses against a base of another scheme ("x:/", "app://..."), RFC 3986 (1.4) */
+function resolveGeneric(b, r) {
+  const m = /^([a-zA-Z][a-zA-Z0-9+.-]*:)(\/\/[^\/?#]*)?([^?#]*)(\?[^#]*)?/.exec(b);
+  if (!m) return null;
+  const [, sch, auth = '', path = '', query = ''] = m;
+  if (r.startsWith('//')) return sch + r;
+  if (r.startsWith('#')) return b.replace(/#.*$/, '') + r;
+  if (r.startsWith('?')) return sch + auth + path + r;
+  if (!auth && !path.startsWith('/')) return null;           /* an opaque path ("mailto:x") has no relative addresses */
+  let p = r.startsWith('/') ? r : path.replace(/[^\/]*$/, '') + r;
+  const tail = /[?#].*$/.exec(p);
+  p = p.replace(/[?#].*$/, '');
+  const out = [];
+  for (const seg of p.split('/').slice(1)) { if (seg === '..') { if (out.length) out.pop(); } else if (seg !== '.') out.push(seg); }
+  if (/\/\.\.?$/.test(p)) out.push('');
+  return sch + auth + '/' + out.join('/') + (tail ? tail[0] : '');
+}
 class URL {
   constructor(url, base) {
     url = String(url);
     let abs = null;
     if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(url) && base === undefined) abs = url;
-    else if (base !== undefined) { const b = base instanceof URL ? base.href : String(base); if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(b)) throw new TypeError('Invalid base URL'); abs = /^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(url) ? url : X.resolve(b, url); }
+    else if (base !== undefined) { const b = base instanceof URL ? base.href : String(base); if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(b)) throw new TypeError('Invalid base URL'); abs = /^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(url) ? url
+      : /^(https?|wss?|ftp|file):/i.test(b) ? X.resolve(b, url) : resolveGeneric(b, url); }
     if (!abs) throw new TypeError("Failed to construct 'URL': Invalid URL");
     const m = /^([a-zA-Z][a-zA-Z0-9+.-]*:)(\/\/(?:([^:@\/]*)(?::([^@\/]*))?@)?(\[[^\]]+\]|[^:\/?#]*)(?::(\d*))?)?([^?#]*)(\?[^#]*)?(#.*)?$/.exec(abs.trim());
     if (!m) throw new TypeError("Failed to construct 'URL': Invalid URL");
@@ -1657,19 +1741,142 @@ hide(G, 'WebSocket', WebSocket);
 /* ------------------------------------------------------------ observers */
 
 const mutationObservers = new Set();
+/* records come from the engine's change log (1.4: before, observers were
+ * only told that something changed, with empty records) */
+const MR_TYPES = ['childList', 'childList', 'attributes', 'characterData'];
+function listen() { X.mutationListen(mutationObservers.size > 0, ceDefs.size > 0); }
+function deliverRecord(r) {
+  const [kind, target, node, prev, next, name, old] = r;
+  const type = MR_TYPES[kind];
+  for (const mo of mutationObservers) {
+    for (const [t, o] of mo._obs) {
+      if (t !== target && !(o.subtree && t.contains(target))) continue;
+      if (type === 'childList' ? !o.childList : type === 'attributes' ? !o.attributes || (o.attributeFilter && !o.attributeFilter.includes(name))
+        : !o.characterData) continue;
+      const keepOld = type === 'attributes' ? o.attributeOldValue : type === 'characterData' ? o.characterDataOldValue : false;
+      mo._recs.push({ type, target, addedNodes: kind === 0 ? [node] : [], removedNodes: kind === 1 ? [node] : [],
+        previousSibling: prev, nextSibling: next, attributeName: type === 'attributes' ? name : null, attributeNamespace: null,
+        oldValue: keepOld ? old : null });
+      break;                                     /* one record per observer */
+    }
+  }
+}
+function takeMutations() {
+  const raw = X.takeMutations();
+  if (raw.overflow)                              /* too many to keep: a coarse record each */
+    for (const mo of mutationObservers) for (const [t] of mo._obs) mo._recs.push({ type: 'childList', target: t, addedNodes: [], removedNodes: [],
+      previousSibling: null, nextSibling: null, attributeName: null, attributeNamespace: null, oldValue: null });
+  for (const r of raw) {
+    if (ceDefs.size) ceRecord(r);
+    if (mutationObservers.size) deliverRecord(r);
+  }
+  return raw.length;
+}
 class MutationObserver {
-  constructor(cb) { hide(this, '_cb', cb); hide(this, '_targets', []); hide(this, '_queued', false); }
-  observe(target, opts) { if (!this._targets.includes(target)) this._targets.push(target); mutationObservers.add(this); }
-  disconnect() { this._targets = []; mutationObservers.delete(this); }
-  takeRecords() { return []; }
+  constructor(cb) {
+    if (typeof cb !== 'function') throw new TypeError("MutationObserver: the callback is not a function");
+    hide(this, '_cb', cb); hide(this, '_obs', new Map()); hide(this, '_recs', []);
+  }
+  observe(target, opts = {}) {
+    if (!(target instanceof Node)) throw new TypeError('MutationObserver.observe: target is not a Node');
+    const o = Object.assign({}, opts);
+    if (o.attributes === undefined && (o.attributeOldValue || o.attributeFilter)) o.attributes = true;
+    if (o.characterData === undefined && o.characterDataOldValue) o.characterData = true;
+    if (!o.childList && !o.attributes && !o.characterData) throw new TypeError('MutationObserver.observe: nothing to observe');
+    if (o.attributeFilter) o.attributeFilter = [...o.attributeFilter].map(String);
+    this._obs.set(target, o);
+    mutationObservers.add(this);
+    listen();
+  }
+  disconnect() { this._obs.clear(); this._recs.length = 0; mutationObservers.delete(this); listen(); }
+  takeRecords() { takeMutations(); const r = this._recs.slice(); this._recs.length = 0; return r; }
 }
 hide(G, '__flushMutations', function () {
+  takeMutations();
   for (const mo of [...mutationObservers]) {
-    const recs = mo._targets.map(t => ({ type: 'childList', target: t, addedNodes: [], removedNodes: [], previousSibling: null,
-      nextSibling: null, attributeName: null, attributeNamespace: null, oldValue: null }));
+    if (!mo._recs.length) continue;
+    const recs = mo._recs.slice();
+    mo._recs.length = 0;
     try { mo._cb.call(mo, recs, mo); } catch (e) { report(e); }
   }
 });
+
+/* ------------------------------------------------------------ custom elements (1.4) */
+function ceCall(el, cb, args) {
+  const f = el[cb];
+  if (typeof f === 'function') try { f.apply(el, args); } catch (e) { report(e); }
+}
+function ceUpgrade(el, def) {
+  if (el[CE_STATE]) return;
+  el[CE_STATE] = 1;
+  CE_STACK.push(el);
+  try {
+    const r = new def.C();
+    if (r !== el) throw new TypeError('custom element constructor did not return the element');
+  } catch (e) { el[CE_STATE] = -1; report(e); return; } finally { CE_STACK.pop(); }
+  el[CE_STATE] = 2;
+  for (const a of def.observed) if (el.hasAttribute(a)) ceCall(el, 'attributeChangedCallback', [a, null, el.getAttribute(a)]);
+  if (el.isConnected) ceCall(el, 'connectedCallback', []);
+}
+function ceDefOf(el) {
+  if (!el || el.nodeType !== 1) return null;
+  const is = el.getAttribute('is'), def = ceDefs.get(is || el.localName);
+  return def && (!def.extends || def.extends === el.localName) ? def : null;
+}
+/* the defined elements in a subtree, the root first */
+function ceIn(root) {
+  if (!ceDefs.size || !root || (root.nodeType !== 1 && root.nodeType !== 11 && root.nodeType !== 9)) return [];
+  return X.ceCandidates(root).filter(e => ceDefOf(e));
+}
+function ceRecord(r) {
+  const [kind, target, node, , , name, old] = r;
+  if (kind === 0) {
+    if (!node.isConnected) return;
+    for (const el of ceIn(node)) {
+      const def = ceDefOf(el);
+      if (!def) continue;
+      if (!el[CE_STATE]) ceUpgrade(el, def);
+      else if (el[CE_STATE] === 2) ceCall(el, 'connectedCallback', []);
+    }
+  } else if (kind === 1) {
+    if (node.isConnected) return;               /* moved: it is connected again (its add follows) */
+    for (const el of ceIn(node)) if (el[CE_STATE] === 2) ceCall(el, 'disconnectedCallback', []);
+  } else if (kind === 2 && target[CE_STATE] === 2) {
+    const def = ceDefOf(target);
+    if (def && def.observed.includes(name)) ceCall(target, 'attributeChangedCallback', [name, old, target.getAttribute(name)]);
+  }
+}
+hide(G, '__ceReact', function () { for (let i = 0; i < 64 && takeMutations(); i++); });
+const customElements = {
+  define(name, C, opts) {
+    name = String(name);
+    if (typeof C !== 'function') throw new TypeError('customElements.define: not a constructor');
+    if (!/^[a-z][^A-Z]*-[^A-Z]*$/.test(name)) throw new DOMException(`"${name}" is not a valid custom element name`, 'SyntaxError');
+    if (ceDefs.has(name)) throw new DOMException(`the name "${name}" has already been used with this registry`, 'NotSupportedError');
+    if (CE_CLASS.has(C)) throw new DOMException('this constructor has already been used with this registry', 'NotSupportedError');
+    let observed = [];
+    try { const oa = C.observedAttributes; if (oa) observed = [...oa].map(String); } catch (e) { report(e); }
+    const def = { name, C, observed, extends: opts && opts.extends ? String(opts.extends).toLowerCase() : null };
+    ceDefs.set(name, def);
+    CE_CLASS.set(C, def);
+    listen();
+    for (const el of document.querySelectorAll(def.extends ? `${def.extends}[is="${name}"]` : name)) ceUpgrade(el, def);
+    const w = ceWaiting.get(name);
+    if (w) { ceWaiting.delete(name); w.resolve(C); }
+  },
+  get(name) { const d = ceDefs.get(String(name)); return d ? d.C : undefined; },
+  getName(C) { const d = CE_CLASS.get(C); return d ? d.name : null; },
+  whenDefined(name) {
+    name = String(name);
+    if (ceDefs.has(name)) return Promise.resolve(ceDefs.get(name).C);
+    let w = ceWaiting.get(name);
+    if (!w) { let resolve; const p = new Promise(r => { resolve = r; }); w = { p, resolve }; ceWaiting.set(name, w); }
+    return w.p;
+  },
+  upgrade(root) { for (const el of ceIn(root)) { const def = ceDefOf(el); if (def) ceUpgrade(el, def); } },
+};
+hide(G, 'customElements', customElements);
+hide(G, 'CustomElementRegistry', function CustomElementRegistry() { illegal(); });
 hide(G, 'MutationObserver', MutationObserver);
 hide(G, 'WebKitMutationObserver', MutationObserver);
 class IntersectionObserver {
@@ -1696,7 +1903,6 @@ hide(G, 'Notification', class Notification extends EventTarget { constructor() {
 hide(G, 'CSS', { supports(a, b) { const s = b === undefined ? String(a) : a + ':' + b; return !/^\s*(selector|font-tech|font-format)\(/.test(s); },
   escape(s) { return String(s).replace(/([^\w-])/g, '\\$1').replace(/^(\d)/, '\\3$1 '); }, px: v => v + 'px', number: v => v });
 hide(G, 'CSSStyleSheet', class CSSStyleSheet { constructor() { this.cssRules = []; } replaceSync() {} replace() { return Promise.resolve(this); } insertRule() { return 0; } deleteRule() {} });
-hide(G, 'customElements', (() => { const reg = new Map(); return { define(n, c) { reg.set(n, c); }, get: n => reg.get(n), whenDefined: n => Promise.resolve(reg.get(n)), upgrade() {} }; })());
 hide(G, 'trustedTypes', undefined);
 hide(G, 'speechSynthesis', undefined);
 hide(G, 'caches', undefined);

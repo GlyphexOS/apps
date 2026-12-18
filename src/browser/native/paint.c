@@ -3,6 +3,7 @@
  * form controls, with a finger-sized slop), page breaks that never cut a
  * line of text, and find in page.
  */
+#include <math.h>
 #include "web_internal.h"
 #include <glyphex/fb.h>
 #include <glyphex/gfx.h>
@@ -78,6 +79,15 @@ static void draw_image(struct web_page *p, const struct ditem *d, int dx, int dy
     (void)p;
 }
 
+/* the page's corner radius for a control (device px), or dflt (1.4) */
+static int ctl_radius(const struct web_page *p, const struct style *st, int w, int h, int dflt)
+{
+    if (!st || st->radius[0].u != U_LEN || (st->radius[0].px == 0 && st->radius[0].pct == 0)) return dflt;
+    int lim = (w < h ? w : h) / 2;
+    int r = (int)lroundf(len_of(st->radius[0], (float)(w < h ? w : h) / p->zoom) * p->zoom);
+    return r > lim ? lim : r < 0 ? 0 : r;
+}
+
 static void draw_control(struct web_page *p, const struct ditem *d, int dx, int dy)
 {
     int ci = d->u.control.ctl;
@@ -118,7 +128,7 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
             bool styled = st && st->bg_alpha > 60;
             uint8_t bg = styled ? st->bg : 0xEE;
             int bw = st ? (int)(st->border[0] + 0.5f) : 0;
-            int r = h / 4 < 24 ? h / 4 : 24;
+            int r = ctl_radius(p, st, w, h, h / 4 < 24 ? h / 4 : 24);
             gfx_fill_rrect(x, y, w, h, r, bg);
             if (bw > 0 && st->border_style[0]) gfx_rrect(x, y, w, h, r, bw > 4 ? 4 : bw * 2, st->border_color[0]);
             else if (!styled || bg > 0xD0) gfx_rrect(x, y, w, h, r, 2, 0x66);
@@ -161,8 +171,15 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
         const struct style *st = f->node->st;
         int bw = st ? (int)(st->border[2] + 0.5f) : 0;
         uint8_t bg = st && st->bg_alpha > 60 ? st->bg : 0xFF;
-        int r = st && st->border[0] == 0 && st->border[2] > 0 ? 0 : 10;      /* an underlined field stays a line */
-        fb_fill_rect(x, y, w, h, bg);
+        int r = st && st->border[0] == 0 && st->border[2] > 0 ? 0 : ctl_radius(p, st, w, h, 10);      /* an underlined field stays a line */
+        if (st && st->font_size >= 8) {            /* the page's text size (1.4), within reason for the box */
+            float fs = st->font_size * p->zoom, mx = f->type == CT_TEXTAREA ? 48 : (float)h * 0.7f;
+            if (fs > mx) fs = mx;
+            if (fs < 20) fs = 20;
+            font = web_font(FF_SANS, fs, false, false);
+            fa = font ? ttf_ascent(font) + ttf_descent(font) : 20;
+        }
+        if (r > 2) gfx_fill_rrect(x, y, w, h, r, bg); else fb_fill_rect(x, y, w, h, bg);
         if (st && st->border[0] == 0 && st->border[2] > 0) fb_fill_rect(x, y + h - 3, w, 3, st->border_color[2]);
         else gfx_rrect(x, y, w, h, r, bw > 2 ? 3 : 2, 0x44);
         const char *v = f->value ? f->value : "";
@@ -175,11 +192,71 @@ static void draw_control(struct web_page *p, const struct ditem *d, int dx, int 
             /* a long value: its end, where one types */
             float tw = ttf_width(font, v, strlen(v));
             float tx = (float)x + 12;
+            if (st) {                              /* the page's padding (1.4) */
+                float pl = (len_of(st->padding[3], (float)w / p->zoom) + st->border[3]) * p->zoom;
+                tx = (float)x + (pl < 8 ? 8 : pl > w / 3 ? (float)w / 3 : pl);
+            }
             if (f->type != CT_TEXTAREA && tw > w - 24 && g == 0) tx = (float)(x + w - 12) - tw;
             ttf_draw(font, tx, f->type == CT_TEXTAREA ? y + 8 : y + (h - fa) / 2, v, strlen(v), g);
         }
         break;
     }
+    }
+}
+
+/* ------------------------------------------------------------ rounded boxes (1.4) */
+
+/* how far row yy (0 = top) of a w x h box with corner radii r (tl, tr, br,
+ * bl) starts inside its left and right edges */
+static void rr_insets(const int16_t r[4], int w, int h, int yy, int *il, int *ir)
+{
+    *il = *ir = 0;
+    (void)w;
+    for (int side = 0; side < 2; side++) {
+        int rt = side ? r[1] : r[0], rb = side ? r[2] : r[3];
+        float in = 0;
+        if (rt > 0 && yy < rt) {
+            float dy = (float)rt - ((float)yy + 0.5f);
+            in = (float)rt - sqrtf((float)rt * (float)rt - dy * dy);
+        } else if (rb > 0 && yy >= h - rb) {
+            float dy = ((float)yy + 0.5f) - (float)(h - rb);
+            in = (float)rb - sqrtf((float)rb * (float)rb - dy * dy);
+        }
+        int v = (int)lroundf(in);
+        if (side) *ir = v; else *il = v;
+    }
+}
+
+static void rr_fill(int x, int y, int w, int h, const int16_t r[4], uint8_t gray)
+{
+    int top = r[0] > r[1] ? r[0] : r[1], bot = r[2] > r[3] ? r[2] : r[3];
+    if (top + bot < h) fb_fill_rect(x, y + top, w, h - top - bot, gray);   /* the straight middle at once */
+    for (int yy = 0; yy < h; yy++) {
+        if (yy >= top && yy < h - bot) { yy = h - bot - 1; continue; }
+        int il, ir;
+        rr_insets(r, w, h, yy, &il, &ir);
+        if (w - il - ir > 0) fb_fill_rect(x + il, y + yy, w - il - ir, 1, gray);
+    }
+}
+
+static void rr_ring(int x, int y, int w, int h, const int16_t r[4], int t, uint8_t gray)
+{
+    if (w <= 2 * t || h <= 2 * t) { rr_fill(x, y, w, h, r, gray); return; }
+    int16_t ri[4];
+    for (int i = 0; i < 4; i++) ri[i] = (int16_t)(r[i] > t ? r[i] - t : 0);
+    int iw = w - 2 * t, ih = h - 2 * t;
+    for (int yy = 0; yy < h; yy++) {
+        int ol, orr;
+        rr_insets(r, w, h, yy, &ol, &orr);
+        if (yy < t || yy >= h - t) {
+            if (w - ol - orr > 0) fb_fill_rect(x + ol, y + yy, w - ol - orr, 1, gray);
+            continue;
+        }
+        int il, ir;
+        rr_insets(ri, iw, ih, yy - t, &il, &ir);
+        int a = t + il, b = w - t - ir;            /* the inside of this row */
+        if (a > ol) fb_fill_rect(x + ol, y + yy, a - ol, 1, gray);
+        if (w - orr > b) fb_fill_rect(x + b, y + yy, w - orr - b, 1, gray);
     }
 }
 
@@ -200,7 +277,11 @@ void web_paint(struct web_page *p, int x, int y, int w, int h, int scroll)
             last_clip = d->clip;
         }
         switch (d->kind) {
-        case DI_RECT: fb_fill_rect(d->x + dx, d->y + dy, d->w, d->h, d->gray); break;
+        case DI_RECT:
+            if (d->u.rr.r[0] | d->u.rr.r[1] | d->u.rr.r[2] | d->u.rr.r[3]) rr_fill(d->x + dx, d->y + dy, d->w, d->h, d->u.rr.r, d->gray);
+            else fb_fill_rect(d->x + dx, d->y + dy, d->w, d->h, d->gray);
+            break;
+        case DI_RRING: rr_ring(d->x + dx, d->y + dy, d->w, d->h, d->u.rr.r, d->u.rr.t, d->gray); break;
         case DI_BORDER: fb_fill_rect(d->x + dx, d->y + dy, d->w, d->h, d->gray); break;
         case DI_TEXT:
             /* a line cut by the page edge is shown whole on the next / previous page */

@@ -144,10 +144,34 @@ static void queue_pending(struct js_page *jp, struct node *n)
     if (jp->npending < 64) jp->pending[jp->npending++] = n;
 }
 
+/* a <style>'s text changed (children added or removed): its sheets anew (1.4) */
+static void style_text_changed(struct js_page *jp, struct node *st)
+{
+    if (!st || !node_is(st, "style") || !connected(st)) return;
+    struct buf b = { 0 };
+    node_text(st, &b);
+    page_add_style_text(jp->p, b.p ? b.p : "", b.len, st, true);
+    buf_free(&b);
+    js_mark_dirty(jp, true);
+}
+
+/* a subtree left the document: the style sheets of its <style>s and <link>s go (1.4) */
+static void sheets_left(struct js_page *jp, struct node *n)
+{
+    if (n->type != N_ELEM) return;
+    if (node_is(n, "style") || node_is(n, "link")) {
+        n->flags &= (uint8_t)~NF_SHEET_DONE;
+        if (page_remove_sheets_of(jp->p, n)) js_mark_dirty(jp, true);
+        return;
+    }
+    for (struct node *c = n->first; c && jp->p->nowned; c = c->next) sheets_left(jp, c);
+}
+
 /* A subtree was put into the document: run its scripts, apply its styles,
  * load its images. */
 static void inserted(struct js_page *jp, struct node *n)
 {
+    if (n->type == N_TEXT && n->parent && node_is(n->parent, "style")) { style_text_changed(jp, n->parent); return; }
     if (n->type != N_ELEM) return;
     if (node_is(n, "script")) {
         if (n->flags & NF_SCRIPT_RAN) return;
@@ -168,12 +192,15 @@ static void inserted(struct js_page *jp, struct node *n)
     if (node_is(n, "style")) {
         struct buf b = { 0 };
         node_text(n, &b);
-        if (b.len) page_add_style_text(jp->p, b.p, b.len);
+        page_add_style_text(jp->p, b.p ? b.p : "", b.len, n, true);
         buf_free(&b);
         js_mark_dirty(jp, true);
     } else if (node_is(n, "link")) {
+        /* style sheets load, preloads only say they did: either way the
+         * page hears "load" (1.4: bundlers wait for it before showing
+         * what a lazily loaded part needs) */
         const char *rel = node_attr(n, "rel");
-        if (rel && ci_str(rel, "stylesheet")) queue_pending(jp, n);
+        if (rel && (ci_str(rel, "stylesheet") || ci_str(rel, "preload") || ci_str(rel, "modulepreload"))) queue_pending(jp, n);
     } else if (node_is(n, "img") && node_attr(n, "src")) {
         queue_pending(jp, n);
     }
@@ -187,12 +214,19 @@ void js_run_pending(struct js_page *jp)
         memmove(jp->pending, jp->pending + 1, sizeof(jp->pending[0]) * (size_t)--jp->npending);
         if (node_is(n, "script")) js_run_script_node(jp, n);
         else if (node_is(n, "link")) {
-            char u[2048];
-            url_resolve(jp->p->dom->base, node_attr(n, "href"), u, sizeof(u));
-            web_unlock();
-            page_add_style_url(jp->p, u);
-            web_lock();
-            js_mark_dirty(jp, true);
+            const char *rel = node_attr(n, "rel"), *href = node_attr(n, "href");
+            bool ok = href && *href;
+            if (ok && rel && ci_str(rel, "stylesheet") && !(n->flags & NF_SHEET_DONE) &&
+                css_media_matches(node_attr(n, "media"), jp->p->css_vw, jp->p->css_vh)) {
+                char u[2048];
+                url_resolve(jp->p->dom->base, href, u, sizeof(u));
+                n->flags |= NF_SHEET_DONE;
+                web_unlock();
+                ok = page_add_style_url(jp->p, u, n);
+                web_lock();
+                js_mark_dirty(jp, true);
+            }
+            js_fire(jp, n, ok ? "load" : "error");
         } else if (node_is(n, "img")) js_load_image(jp, n);
     }
 }
@@ -205,12 +239,166 @@ static void mark_scripts_ran(struct node *n)
     for (struct node *c = n->first; c; c = c->next) mark_scripts_ran(c);
 }
 
-static void detach(struct node *n)
+/* ------------------------------------------------------------ the change log (1.4)
+ *
+ * Every change scripts make to the tree is written down while someone
+ * listens (a MutationObserver or a custom element): MutationObserver gets
+ * real records (which nodes came and went, which attribute changed, from
+ * what), and custom elements their connected / disconnected /
+ * attributeChanged callbacks. Before 1.4 observers were only told
+ * "something changed", with empty records. */
+#define MLOG_MAX 50000
+
+static JSValue mo_job(JSContext *ctx, int argc, JSValueConst *argv)
+{
+    (void)argc; (void)argv;
+    struct js_page *jp = js_of(ctx);
+    jp->mo_job = false;
+    JSValue g = JS_GetGlobalObject(ctx);
+    JSValue f = JS_GetPropertyStr(ctx, g, "__flushMutations");
+    JSValue r = JS_IsFunction(ctx, f) ? JS_Call(ctx, f, JS_UNDEFINED, 0, NULL) : JS_UNDEFINED;
+    if (JS_IsException(r)) js_log_exception(jp, "a MutationObserver");
+    JS_FreeValue(ctx, r);
+    JS_FreeValue(ctx, f);
+    JS_FreeValue(ctx, g);
+    return JS_UNDEFINED;
+}
+
+static void mlog_add(struct js_page *jp, uint8_t kind, struct node *target, struct node *n, struct node *prev,
+                     struct node *next, const char *name, const char *old)
+{
+    if (!jp->mlisten || !target) return;
+    if (jp->nmlog >= MLOG_MAX) { jp->mlog_overflow = true; return; }
+    if (jp->nmlog == jp->capmlog) {
+        int nc = jp->capmlog ? jp->capmlog * 2 : 64;
+        struct mrec *nl = realloc(jp->mlog, sizeof(*nl) * (size_t)nc);
+        if (!nl) { jp->mlog_overflow = true; return; }
+        jp->mlog = nl;
+        jp->capmlog = nc;
+    }
+    struct mrec *r = &jp->mlog[jp->nmlog++];
+    *r = (struct mrec){ kind, target, n, prev, next, name ? strdup(name) : NULL, old ? strdup(old) : NULL };
+    if (!jp->mo_job) {                             /* observers hear of it as a microtask, as in browsers */
+        jp->mo_job = true;
+        JS_EnqueueJob(jp->ctx, mo_job, 0, NULL);
+    }
+}
+
+void js_mlog_free(struct js_page *jp)
+{
+    for (int i = 0; i < jp->nmlog; i++) { free(jp->mlog[i].name); free(jp->mlog[i].old); }
+    free(jp->mlog);
+    jp->mlog = NULL;
+    jp->nmlog = jp->capmlog = 0;
+}
+
+/* X.takeMutations(): [[kind, target, node, prev, next, name, old], ...] since the last call */
+static JSValue x_take_mutations(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)
+{
+    (void)this_val; (void)argc; (void)argv;
+    struct js_page *jp = js_of(ctx);
+    JSValue a = JS_NewArray(ctx);
+    int k = 0;
+    for (int i = 0; i < jp->nmlog; i++) {
+        struct mrec *r = &jp->mlog[i];
+        JSValue e = JS_NewArray(ctx);
+        JS_SetPropertyUint32(ctx, e, 0, JS_NewInt32(ctx, r->kind));
+        JS_SetPropertyUint32(ctx, e, 1, js_wrap(jp, r->target));
+        JS_SetPropertyUint32(ctx, e, 2, r->node ? js_wrap(jp, r->node) : JS_NULL);
+        JS_SetPropertyUint32(ctx, e, 3, r->prev ? js_wrap(jp, r->prev) : JS_NULL);
+        JS_SetPropertyUint32(ctx, e, 4, r->next ? js_wrap(jp, r->next) : JS_NULL);
+        JS_SetPropertyUint32(ctx, e, 5, r->name ? JS_NewString(ctx, r->name) : JS_NULL);
+        JS_SetPropertyUint32(ctx, e, 6, r->old ? JS_NewString(ctx, r->old) : JS_NULL);
+        JS_SetPropertyUint32(ctx, a, (uint32_t)k++, e);
+        free(r->name);
+        free(r->old);
+    }
+    jp->nmlog = 0;
+    if (jp->mlog_overflow) { jp->mlog_overflow = false; JS_SetPropertyStr(ctx, a, "overflow", JS_TRUE); }
+    return a;
+}
+
+/* X.styleInsertRule(styleElement, rule): CSSStyleSheet.insertRule on a
+ * <style>: one more rule, the element's text unchanged (1.4: the text grew
+ * and the whole sheet was parsed again, as a new sheet, for every rule) */
+static JSValue x_style_insert_rule(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)
+{
+    (void)this_val;
+    struct js_page *jp = js_of(ctx);
+    struct node *n = argc > 1 ? js_node(jp, argv[0]) : NULL;
+    if (!n || !node_is(n, "style")) return JS_UNDEFINED;
+    size_t len;
+    char *r = arg_str(ctx, argv[1], &len);
+    if (!r) return JS_EXCEPTION;
+    if (connected(n)) { page_add_style_text(jp->p, r, len, n, false); js_mark_dirty(jp, true); }
+    free(r);
+    return JS_UNDEFINED;
+}
+
+/* X.ceCandidates(root): the elements of a subtree (root first) that can be
+ * custom elements: a "-" in the name or an is= attribute (1.4; a selector of
+ * every defined name was parsed for each inserted node before) */
+static void ce_walk(struct js_page *jp, JSContext *ctx, struct node *n, JSValue a, uint32_t *k)
+{
+    if (n->type != N_ELEM) return;
+    if ((n->tag && strchr(n->tag, '-')) || node_attr(n, "is")) JS_SetPropertyUint32(ctx, a, (*k)++, js_wrap(jp, n));
+    for (struct node *c = n->first; c; c = c->next) ce_walk(jp, ctx, c, a, k);
+}
+
+static JSValue x_ce_candidates(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)
+{
+    (void)this_val;
+    struct js_page *jp = js_of(ctx);
+    struct node *n = argc ? js_node(jp, argv[0]) : NULL;
+    JSValue a = JS_NewArray(ctx);
+    uint32_t k = 0;
+    if (n && (n->type == N_ELEM || n->type == N_DOC)) {
+        if (n->type == N_DOC || (n->flags & NF_FRAGMENT)) for (struct node *c = n->first; c; c = c->next) ce_walk(jp, ctx, c, a, &k);
+        else ce_walk(jp, ctx, n, a, &k);
+    }
+    return a;
+}
+
+/* X.mutationListen(observers, customElements) */
+static JSValue x_mutation_listen(JSContext *ctx, JSValueConst this_val, int argc, JSValueConst *argv)
+{
+    (void)this_val;
+    struct js_page *jp = js_of(ctx);
+    bool mo = argc > 0 && JS_ToBool(ctx, argv[0]), ce = argc > 1 && JS_ToBool(ctx, argv[1]);
+    jp->ce_on = ce;
+    jp->mlisten = mo || ce;
+    if (!jp->mlisten) js_mlog_free(jp);
+    return JS_UNDEFINED;
+}
+
+/* custom element reactions, at the end of each DOM call that changed something */
+static void ce_react(struct js_page *jp)
+{
+    if (!jp->ce_on || !jp->nmlog || jp->ce_running) return;
+    jp->ce_running = true;
+    JSValue g = JS_GetGlobalObject(jp->ctx);
+    JSValue f = JS_GetPropertyStr(jp->ctx, g, "__ceReact");
+    JSValue r = JS_IsFunction(jp->ctx, f) ? JS_Call(jp->ctx, f, JS_UNDEFINED, 0, NULL) : JS_UNDEFINED;
+    if (JS_IsException(r)) js_log_exception(jp, "a custom element");
+    JS_FreeValue(jp->ctx, r);
+    JS_FreeValue(jp->ctx, f);
+    JS_FreeValue(jp->ctx, g);
+    jp->ce_running = false;
+}
+
+static void detach(struct js_page *jp, struct node *n)
 {
     struct node *p = n->parent;
     if (!p) return;
+    struct node *prev = n->prev, *next = n->next;
+    bool was = jp->p->nowned && connected(p);
     dom_remove(n);
     reindex(p);
+    mlog_add(jp, MR_REMOVE, p, n, prev, next, NULL, NULL);
+    if (was) {
+        sheets_left(jp, n);
+        if (n->type == N_TEXT && node_is(p, "style")) style_text_changed(jp, p);
+    }
 }
 
 /* insert n into parent before ref (NULL = at the end) */
@@ -225,7 +413,7 @@ static int insert_node(struct js_page *jp, struct node *parent, struct node *n, 
         return 0;
     }
     if (n == ref) return 0;
-    detach(n);
+    detach(jp, n);
     n->parent = parent;
     if (ref) {
         n->next = ref;
@@ -241,13 +429,20 @@ static int insert_node(struct js_page *jp, struct node *parent, struct node *n, 
     reindex(parent);
     if (n->type == N_ELEM) dom_index_siblings(n);
     js_mark_dirty(jp, true);
+    mlog_add(jp, MR_ADD, parent, n, n->prev, n->next, NULL, NULL);
     if (connected(parent)) inserted(jp, n);
     return 0;
 }
 
 static void remove_children(struct js_page *jp, struct node *n)
 {
-    while (n->first) dom_remove(n->first);
+    bool was = jp->p->nowned && connected(n);
+    while (n->first) {
+        struct node *c = n->first, *next = c->next;
+        dom_remove(c);
+        mlog_add(jp, MR_REMOVE, n, c, NULL, next, NULL, NULL);
+        if (was) sheets_left(jp, c);
+    }
     js_mark_dirty(jp, true);
 }
 
@@ -405,13 +600,18 @@ static JSValue s_str(JSContext *ctx, JSValueConst this_val, JSValueConst val, in
     switch (magic) {
     case S_TEXT: case S_VALUE:
         if (n->type == N_TEXT) {
+            if (jp->mlisten && n->parent) {
+                char *old = n->text ? strndup(n->text, n->tlen) : NULL;
+                mlog_add(jp, MR_TEXT, n, NULL, NULL, NULL, NULL, old ? old : "");
+                free(old);
+            }
             n->text = ar_strndup(&d->ar, s, len);
             n->tlen = (n->flags & NF_COMMENT) ? 0 : (uint32_t)len;
         } else if (n->type == N_ELEM && magic == S_TEXT) {
             remove_children(jp, n);
             if (node_is(n, "script") || node_is(n, "style")) { n->text = ar_strndup(&d->ar, s, len); n->tlen = (uint32_t)len; }
-            if (len) dom_append(n, new_text(d, s, len));
-            if (node_is(n, "style") && connected(n)) page_add_style_text(jp->p, s, len);
+            if (len) { dom_append(n, new_text(d, s, len)); mlog_add(jp, MR_ADD, n, n->last, NULL, NULL, NULL, NULL); }
+            if (node_is(n, "style") && connected(n)) page_add_style_text(jp->p, s, len, n, true);
             if (n->form >= 0 && n->form < jp->p->nforms && node_is(n, "textarea")) {
                 free(jp->p->forms[n->form].value);
                 jp->p->forms[n->form].value = strdup(s);
@@ -426,6 +626,7 @@ static JSValue s_str(JSContext *ctx, JSValueConst this_val, JSValueConst val, in
             html_parse_fragment(d, n, s, len);
             for (struct node *c = last ? last->next : n->first; c; c = c->next) {
                 mark_scripts_ran(c);
+                mlog_add(jp, MR_ADD, n, c, c->prev, NULL, NULL, NULL);
                 if (connected(n)) inserted(jp, c);
             }
             js_mark_dirty(jp, true);
@@ -436,18 +637,22 @@ static JSValue s_str(JSContext *ctx, JSValueConst this_val, JSValueConst val, in
             struct node *tmp = dom_new_elem(d, "div");
             html_parse_fragment(d, tmp, s, len);
             struct node *par = n->parent, *ref = n->next;
-            detach(n);
+            detach(jp, n);
             while (tmp->first) { struct node *c = tmp->first; mark_scripts_ran(c); insert_node(jp, par, c, ref); }
         }
         break;
-    case S_ID: node_set_attr(d, n, "id", s); js_mark_dirty(jp, true); break;
+    case S_ID:
+        if (jp->mlisten) mlog_add(jp, MR_ATTR, n, NULL, NULL, NULL, "id", node_attr(n, "id"));
+        node_set_attr(d, n, "id", s); js_mark_dirty(jp, true); break;
     case S_CLASS: {
+        if (jp->mlisten) mlog_add(jp, MR_ATTR, n, NULL, NULL, NULL, "class", node_attr(n, "class"));
         node_set_attr(d, n, "class", s);           /* the class atoms follow (html.c) */
         js_mark_dirty(jp, true);
         break;
     }
     }
     free(s);
+    ce_react(jp);
     return JS_UNDEFINED;
 }
 
@@ -480,6 +685,9 @@ static void attr_changed(struct js_page *jp, struct node *n, const char *name, c
         queue_pending(jp, n);
     } else if (!strcmp(name, "src") && node_is(n, "script") && v && connected(n) && !(n->flags & NF_SCRIPT_RAN)) {
         queue_pending(jp, n);
+    } else if (node_is(n, "link") && (!strcmp(name, "rel") || !strcmp(name, "media") || !strcmp(name, "href")) && connected(n) &&
+               !(n->flags & NF_SHEET_DONE) && node_attr(n, "rel") && ci_str(node_attr(n, "rel"), "stylesheet")) {
+        queue_pending(jp, n);                      /* rel=preload -> stylesheet, media=print -> all (1.4) */
     } else if ((!strcmp(name, "value") || !strcmp(name, "checked")) && n->form >= 0 && n->form < jp->p->nforms) {
         struct form_ctl *f = &jp->p->forms[n->form];
         if (!strcmp(name, "checked")) f->checked = v != NULL;
@@ -500,8 +708,10 @@ static JSValue m_set_attr(JSContext *ctx, JSValueConst this_val, int argc, JSVal
         s_str(ctx, this_val, s, !strcmp(name, "class") ? S_CLASS : S_ID);
         JS_FreeValue(ctx, s);
     } else {
+        if (jp->mlisten) mlog_add(jp, MR_ATTR, n, NULL, NULL, NULL, name, node_attr(n, name));
         node_set_attr(d, n, name, val);
         attr_changed(jp, n, name, val);
+        ce_react(jp);
     }
     free(name);
     free(val);
@@ -517,11 +727,13 @@ static JSValue m_remove_attr(JSContext *ctx, JSValueConst this_val, int argc, JS
     for (char *q = name; *q; q++) *q = (char)tolower((unsigned char)*q);
     for (int i = 0; i < n->nattrs; i++) {
         if (strcmp(n->attrs[i].name, name)) continue;
+        if (jp->mlisten) mlog_add(jp, MR_ATTR, n, NULL, NULL, NULL, name, n->attrs[i].value);
         memmove(&n->attrs[i], &n->attrs[i + 1], sizeof(n->attrs[0]) * (size_t)(n->nattrs - i - 1));
         n->nattrs--;
         if (!strcmp(name, "class")) { n->cls = NULL; n->ncls = 0; }
         if (!strcmp(name, "id")) n->id = NULL;
         attr_changed(jp, n, name, NULL);
+        ce_react(jp);
         break;
     }
     free(name);
@@ -557,6 +769,7 @@ static JSValue m_append(JSContext *ctx, JSValueConst this_val, int argc, JSValue
     struct node *c = argc ? js_node(jp, argv[0]) : NULL;
     if (!c) return JS_ThrowTypeError(ctx, "appendChild: argument is not a Node");
     if (insert_node(jp, n, c, NULL) < 0) return JS_ThrowTypeError(ctx, "HierarchyRequestError");
+    ce_react(jp);
     return JS_DupValue(ctx, argv[0]);
 }
 
@@ -568,6 +781,7 @@ static JSValue m_insert_before(JSContext *ctx, JSValueConst this_val, int argc, 
     if (!c) return JS_ThrowTypeError(ctx, "insertBefore: argument is not a Node");
     if (ref && ref->parent != n) return JS_ThrowTypeError(ctx, "NotFoundError");
     if (insert_node(jp, n, c, ref) < 0) return JS_ThrowTypeError(ctx, "HierarchyRequestError");
+    ce_react(jp);
     return JS_DupValue(ctx, argv[0]);
 }
 
@@ -576,8 +790,9 @@ static JSValue m_remove_child(JSContext *ctx, JSValueConst this_val, int argc, J
     THIS_NODE();
     struct node *c = argc ? js_node(jp, argv[0]) : NULL;
     if (!c || c->parent != n) return JS_ThrowTypeError(ctx, "NotFoundError: not a child");
-    detach(c);
+    detach(jp, c);
     js_mark_dirty(jp, true);
+    ce_react(jp);
     return JS_DupValue(ctx, argv[0]);
 }
 
@@ -589,8 +804,9 @@ static JSValue m_replace_child(JSContext *ctx, JSValueConst this_val, int argc, 
     if (!nw || !old || old->parent != n) return JS_ThrowTypeError(ctx, "NotFoundError");
     struct node *ref = old->next;
     if (ref == nw) ref = nw->next;
-    detach(old);
+    detach(jp, old);
     insert_node(jp, n, nw, ref);
+    ce_react(jp);
     return JS_DupValue(ctx, argv[1]);
 }
 
@@ -598,7 +814,7 @@ static JSValue m_remove(JSContext *ctx, JSValueConst this_val, int argc, JSValue
 {
     (void)argc; (void)argv;
     THIS_NODE();
-    if (n->parent) { detach(n); js_mark_dirty(jp, true); }
+    if (n->parent) { detach(jp, n); js_mark_dirty(jp, true); ce_react(jp); }
     return JS_UNDEFINED;
 }
 
@@ -785,6 +1001,7 @@ static JSValue m_insert_adjacent_html(JSContext *ctx, JSValueConst this_val, int
         while (tmp->first) { struct node *c = tmp->first; mark_scripts_ran(c); insert_node(jp, parent, c, ref); }
     free(pos);
     free(html);
+    ce_react(jp);
     return JS_UNDEFINED;
 }
 
@@ -1140,5 +1357,9 @@ void js_dom_init(struct js_page *jp, JSValue gx)
     JS_SetPropertyFunctionList(ctx, proto, node_proto_funcs, (int)(sizeof(node_proto_funcs) / sizeof(node_proto_funcs[0])));
     JS_SetClassProto(ctx, jp->node_class, JS_DupValue(ctx, proto));
     JS_SetPropertyStr(ctx, gx, "NodeProto", proto);
+    JS_SetPropertyStr(ctx, gx, "takeMutations", JS_NewCFunction(ctx, x_take_mutations, "takeMutations", 0));
+    JS_SetPropertyStr(ctx, gx, "mutationListen", JS_NewCFunction(ctx, x_mutation_listen, "mutationListen", 2));
+    JS_SetPropertyStr(ctx, gx, "ceCandidates", JS_NewCFunction(ctx, x_ce_candidates, "ceCandidates", 1));
+    JS_SetPropertyStr(ctx, gx, "styleInsertRule", JS_NewCFunction(ctx, x_style_insert_rule, "styleInsertRule", 2));
     JS_SetPropertyStr(ctx, gx, "document", js_wrap(jp, jp->p->dom->doc));
 }

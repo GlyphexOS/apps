@@ -713,15 +713,154 @@ static char *fetch_text(struct js_page *jp, const char *url, size_t *len, char *
     return b;
 }
 
+/* ------------------------------------------------------------ import maps (1.4)
+ *
+ * <script type=importmap> maps the names modules import ("react",
+ * "@github/catalyst", "lib/") to addresses, for the whole page and per
+ * scope (HTML: "Import maps"). Exact keys win over prefixes ending in "/";
+ * the longest prefix wins; scopes containing the importing module come
+ * first, the longest first. */
+static bool url_like(const char *s)
+{
+    if (s[0] == '/' || !strncmp(s, "./", 2) || !strncmp(s, "../", 3)) return true;
+    const char *c = strchr(s, ':');
+    if (!c || c == s) return false;
+    for (const char *q = s; q < c; q++) if (!isalnum((unsigned char)*q) && *q != '+' && *q != '-' && *q != '.') return false;
+    return true;
+}
+
+static void imap_add_map(struct js_page *jp, JSContext *ctx, JSValue obj, const char *scope, const char *base)
+{
+    JSPropertyEnum *tab;
+    uint32_t n;
+    if (!JS_IsObject(obj) || JS_GetOwnPropertyNames(ctx, &tab, &n, obj, JS_GPN_STRING_MASK | JS_GPN_ENUM_ONLY) < 0) return;
+    for (uint32_t i = 0; i < n; i++) {
+        const char *k = JS_AtomToCString(ctx, tab[i].atom);
+        JSValue v = JS_GetProperty(ctx, obj, tab[i].atom);
+        const char *u = JS_IsString(v) ? JS_ToCString(ctx, v) : NULL;
+        if (k && u && *k) {
+            struct imap_entry *e = realloc(jp->imap, sizeof(*e) * (size_t)(jp->nimap + 1));
+            if (e) {
+                jp->imap = e;
+                char ku[2048], uu[2048];
+                if (url_like(k)) url_resolve(base, k, ku, sizeof(ku)); else snprintf(ku, sizeof(ku), "%s", k);
+                url_resolve(base, u, uu, sizeof(uu));
+                e[jp->nimap].scope = scope ? strdup(scope) : NULL;
+                e[jp->nimap].key = strdup(ku);
+                e[jp->nimap].url = strdup(uu);
+                jp->nimap++;
+            }
+        }
+        if (u) JS_FreeCString(ctx, u);
+        if (k) JS_FreeCString(ctx, k);
+        JS_FreeValue(ctx, v);
+    }
+    JS_FreePropertyEnum(ctx, tab, n);
+}
+
+static void imap_parse(struct js_page *jp, const char *text, size_t len)
+{
+    JSContext *ctx = jp->ctx;
+    const char *base = jp->p->dom->base[0] ? jp->p->dom->base : jp->p->url;
+    char *z = strndup(text, len);                          /* JS_ParseJSON wants a terminated string */
+    if (!z) return;
+    JSValue m = JS_ParseJSON(ctx, z, len, "importmap");
+    free(z);
+    if (JS_IsException(m)) { js_log_exception(jp, "importmap"); return; }
+    int before = jp->nimap;
+    JSValue im = JS_GetPropertyStr(ctx, m, "imports");
+    imap_add_map(jp, ctx, im, NULL, base);
+    JS_FreeValue(ctx, im);
+    JSValue sc = JS_GetPropertyStr(ctx, m, "scopes");
+    JSPropertyEnum *tab;
+    uint32_t n;
+    if (JS_IsObject(sc) && JS_GetOwnPropertyNames(ctx, &tab, &n, sc, JS_GPN_STRING_MASK | JS_GPN_ENUM_ONLY) >= 0) {
+        for (uint32_t i = 0; i < n; i++) {
+            const char *k = JS_AtomToCString(ctx, tab[i].atom);
+            JSValue v = JS_GetProperty(ctx, sc, tab[i].atom);
+            if (k) {
+                char su[2048];
+                url_resolve(base, k, su, sizeof(su));
+                imap_add_map(jp, ctx, v, su, base);
+                JS_FreeCString(ctx, k);
+            }
+            JS_FreeValue(ctx, v);
+        }
+        JS_FreePropertyEnum(ctx, tab, n);
+    }
+    JS_FreeValue(ctx, sc);
+    JS_FreeValue(ctx, m);
+    LOGI("import map: %d entries", jp->nimap - before);
+}
+
+/* the best entry of one map (scope NULL = top level) for spec; out = address */
+static bool imap_lookup(const struct js_page *jp, const char *scope, const char *spec, char *out, size_t on)
+{
+    const struct imap_entry *best = NULL;
+    size_t best_len = 0;
+    for (int i = 0; i < jp->nimap; i++) {
+        const struct imap_entry *e = &jp->imap[i];
+        if ((e->scope == NULL) != (scope == NULL) || (scope && strcmp(e->scope, scope))) continue;
+        size_t kl = strlen(e->key);
+        if (!strcmp(e->key, spec)) { snprintf(out, on, "%s", e->url); return true; }
+        if (kl && e->key[kl - 1] == '/' && !strncmp(spec, e->key, kl) && kl > best_len) { best = e; best_len = kl; }
+    }
+    if (!best) return false;
+    snprintf(out, on, "%s%s", best->url, spec + best_len);
+    return true;
+}
+
+static bool imap_resolve(const struct js_page *jp, const char *base, const char *spec, char *out, size_t on)
+{
+    if (!jp->nimap) return false;
+    /* scopes that contain the importing module, the longest first */
+    const char *tried[16];
+    int nt = 0;
+    for (;;) {
+        const char *sc = NULL;
+        size_t sl = 0;
+        for (int i = 0; i < jp->nimap; i++) {
+            const char *s = jp->imap[i].scope;
+            if (!s) continue;
+            size_t l = strlen(s);
+            bool done = false;
+            for (int k = 0; k < nt; k++) if (!strcmp(tried[k], s)) done = true;
+            if (done || l <= sl || strncmp(base, s, l)) continue;
+            sc = s; sl = l;
+        }
+        if (!sc || nt == 16) break;
+        tried[nt++] = sc;
+        if (imap_lookup(jp, sc, spec, out, on)) return true;
+    }
+    return imap_lookup(jp, NULL, spec, out, on);
+}
+
 static char *module_normalize(JSContext *ctx, const char *base, const char *name, void *opaque)
 {
     (void)opaque;
-    char out[2048];
-    url_resolve(base, name, out, sizeof(out));
+    struct js_page *jp = js_of(ctx);
+    char out[2048], spec[2048];
+    if (url_like(name)) url_resolve(base, name, spec, sizeof(spec)); else snprintf(spec, sizeof(spec), "%s", name);
+    if (!imap_resolve(jp, base, spec, out, sizeof(out))) {
+        if (!url_like(name)) {
+            JS_ThrowTypeError(ctx, "Failed to resolve module specifier \"%s\"", name);
+            return NULL;
+        }
+        snprintf(out, sizeof(out), "%s", spec);
+    }
     size_t n = strlen(out);
     char *r = js_malloc(ctx, n + 1);
     if (r) memcpy(r, out, n + 1);
     return r;
+}
+
+/* import.meta.url of a module */
+static void module_set_meta(JSContext *ctx, JSModuleDef *m, const char *url)
+{
+    JSValue meta = JS_GetImportMeta(ctx, m);
+    if (JS_IsException(meta)) return;
+    JS_SetPropertyStr(ctx, meta, "url", JS_NewString(ctx, url));
+    JS_FreeValue(ctx, meta);
 }
 
 static JSModuleDef *module_loader(JSContext *ctx, const char *name, void *opaque)
@@ -735,6 +874,7 @@ static JSModuleDef *module_loader(JSContext *ctx, const char *name, void *opaque
     free(src);
     if (JS_IsException(f)) return NULL;
     JSModuleDef *m = JS_VALUE_GET_PTR(f);
+    module_set_meta(ctx, m, name);
     JS_FreeValue(ctx, f);
     return m;
 }
@@ -745,6 +885,25 @@ static void fire_simple(struct js_page *jp, struct node *n, const char *type)
     JSValue r = js_call_dispatch(jp, w, type, JS_UNDEFINED);
     JS_FreeValue(jp->ctx, r);
     JS_FreeValue(jp->ctx, w);
+}
+
+void js_fire(struct js_page *jp, struct node *n, const char *type) { fire_simple(jp, n, type); }
+
+/* the document's own <link>s have loaded by the window's load event: their
+ * onload handlers run (1.4: "media=print onload=this.media='all'" and
+ * "rel=preload onload=this.rel='stylesheet'" kept their sheets off) */
+static void fire_link_loads(struct js_page *jp, struct node *n)
+{
+    for (struct node *c = n->first; c; c = c->next) {
+        if (c->type != N_ELEM) continue;
+        if (node_is(c, "link")) {
+            const char *rel = node_attr(c, "rel");
+            if (rel && node_attr(c, "href") && (ci_str(rel, "stylesheet") || ci_str(rel, "preload"))) fire_simple(jp, c, "load");
+            continue;
+        }
+        if (node_is(c, "template") || node_is(c, "svg")) continue;
+        fire_link_loads(jp, c);
+    }
 }
 
 /* ------------------------------------------------------------ compiled code cache (1.3)
@@ -889,6 +1048,10 @@ void js_run_script_node(struct js_page *jp, struct node *n)
     if (n->flags & NF_SCRIPT_RAN) return;
     n->flags |= NF_SCRIPT_RAN;
     const char *type = node_attr(n, "type");
+    if (type && ci_eq(type, "importmap")) {          /* before the modules that use it (1.4) */
+        if (n->text && n->tlen) imap_parse(jp, n->text, n->tlen);
+        return;
+    }
     if (!is_js_type(type)) return;
     if (node_attr(n, "nomodule")) return;                 /* we run modules */
     bool module = type && ci_str(type, "module");
@@ -913,7 +1076,14 @@ void js_run_script_node(struct js_page *jp, struct node *n)
     struct node *prev = jp->current_script;
     jp->current_script = module ? NULL : n;
     jp->job_start = js_now();
-    JSValue r = module ? JS_Eval(ctx, code, len, url, JS_EVAL_TYPE_MODULE) : eval_script(jp, code, len, url, owned);
+    JSValue r;
+    if (module) {
+        r = JS_Eval(ctx, code, len, url, JS_EVAL_TYPE_MODULE | JS_EVAL_FLAG_COMPILE_ONLY);
+        if (!JS_IsException(r)) {
+            module_set_meta(ctx, JS_VALUE_GET_PTR(r), url);
+            r = JS_EvalFunction(ctx, r);
+        }
+    } else r = eval_script(jp, code, len, url, owned);
     {
         uint32_t ran = js_now() - jp->job_start;
         if (ran > 500 || JS_TIME_ALL) LOGI("script %.120s ran %lu ms (at %lu)", url, (unsigned long)ran, (unsigned long)js_now());
@@ -978,8 +1148,12 @@ static void rejection_cb(JSContext *ctx, JSValueConst promise, JSValueConst reas
     const char *msg = JS_ToCString(ctx, reason);
     JSValue st = JS_IsObject(reason) ? JS_GetPropertyStr(ctx, reason, "stack") : JS_UNDEFINED;
     const char *stack = JS_IsString(st) ? JS_ToCString(ctx, st) : NULL;
-    char first[160] = "";
-    if (stack) { snprintf(first, sizeof(first), "%s", stack); char *nl = strchr(first, '\n'); if (nl) *nl = 0; }
+    char first[360] = "";                       /* the first frames, on one line (1.4: one was too few) */
+    if (stack) {
+        snprintf(first, sizeof(first), "%s", stack);
+        int lines = 0;
+        for (char *q = first; *q; q++) if (*q == '\n') { if (++lines == 4 || !q[1]) { *q = 0; break; } *q = '|'; }
+    }
     LOGW("unhandled promise rejection: %s %s", msg ? msg : "?", first);
     if (stack) JS_FreeCString(ctx, stack);
     if (msg) JS_FreeCString(ctx, msg);
@@ -1023,7 +1197,7 @@ void js_page_start(struct web_page *p)
     jp->rt = JS_NewRuntime();
     if (!jp->rt) { free(jp); return; }
     JS_SetMemoryLimit(jp->rt, 64u << 20);
-    JS_SetMaxStackSize(jp->rt, 200u << 10);
+    JS_SetMaxStackSize(jp->rt, 960u << 10);       /* the loader task has 1 MB (page.c) */
     JS_SetGCThreshold(jp->rt, 4u << 20);
     JS_SetRuntimeOpaque(jp->rt, jp);
     JS_SetInterruptHandler(jp->rt, interrupt_cb, jp);
@@ -1131,6 +1305,7 @@ void js_page_start(struct web_page *p)
             web_lock();
         }
     }
+    fire_link_loads(jp, p->dom->doc);
     web_unlock();
     uint32_t tl = js_now();
     set_ready_state(jp, "complete");
@@ -1345,6 +1520,9 @@ void js_page_free(struct web_page *p)
     JS_FreeValue(ctx, jp->dispatch);
     JS_FreeValue(ctx, jp->run_timer);
     buf_free(&jp->doc_write);
+    js_mlog_free(jp);
+    for (int i = 0; i < jp->nimap; i++) { free(jp->imap[i].scope); free(jp->imap[i].key); free(jp->imap[i].url); }
+    free(jp->imap);
     JS_FreeContext(ctx);
     JS_FreeRuntime(jp->rt);
 #ifndef GLYPHEX_SIM

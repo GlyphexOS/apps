@@ -52,7 +52,7 @@ void web_unlock(void) { kmutex_unlock(&wlock); }
 extern int g_html_scripts;
 
 #define MAX_CSS_BYTES   (4u << 20)
-#define MAX_SHEETS      40
+#define MAX_SHEETS      4000     /* 1.4: 40 lost the styles of pages with a <style> per component */
 #define MAX_IMAGES      80
 
 void web_init(void)
@@ -99,18 +99,62 @@ static void progress(void *ctx, size_t got, size_t total)
     if (now_ms() - last > 700) { last = now_ms(); page_notify(p, "progress"); }
 }
 
-struct sheet_ctx { struct web_page *p; int depth; size_t bytes; char host[256]; };
+struct sheet_ctx { struct web_page *p; int depth; size_t bytes; char host[256]; struct node *owner; int at; };
 
-static void add_sheet(struct web_page *p, struct sheet *s)
+/* a sheet at index at (-1: the end) */
+static void add_sheet_at(struct web_page *p, struct sheet *s, struct node *owner, int at)
 {
-    if (!s || p->nsheets >= MAX_SHEETS + 4) return;
+    if (!s || p->nsheets >= MAX_SHEETS + 4) { if (s) css_sheet_free(s); return; }
     struct sheet **ns = realloc(p->sheets, sizeof(*ns) * (size_t)(p->nsheets + 1));
-    if (!ns) return;
+    if (!ns) { css_sheet_free(s); return; }
     p->sheets = ns;
-    p->sheets[p->nsheets++] = s;
+    struct node **no = realloc(p->sheet_owner, sizeof(*no) * (size_t)(p->nsheets + 1));
+    if (!no) { css_sheet_free(s); return; }
+    p->sheet_owner = no;
+    if (at < 0 || at > p->nsheets) at = p->nsheets;
+    memmove(&p->sheets[at + 1], &p->sheets[at], sizeof(*ns) * (size_t)(p->nsheets - at));
+    memmove(&p->sheet_owner[at + 1], &p->sheet_owner[at], sizeof(*no) * (size_t)(p->nsheets - at));
+    p->sheets[at] = s;
+    p->sheet_owner[at] = owner;
+    p->nsheets++;
+    if (owner) p->nowned++;
 }
 
-static void fetch_css(struct sheet_ctx *sc, const char *url);
+static void add_sheet(struct web_page *p, struct sheet *s) { add_sheet_at(p, s, NULL, -1); }
+
+static void add_sheet_ctx(struct sheet_ctx *sc, struct sheet *s)
+{
+    add_sheet_at(sc->p, s, sc->owner, sc->at);
+    if (sc->at >= 0 && s) sc->at++;
+}
+
+/* the sheets a <style> or <link> brought (the element left the page, or
+ * its text changed); returns where the first one was, -1 = none */
+static int remove_owned(struct web_page *p, struct node *owner)
+{
+    int first = -1, k = 0;
+    for (int i = 0; i < p->nsheets; i++) {
+        if (p->sheet_owner[i] == owner) {
+            if (first < 0) first = k;
+            css_sheet_free(p->sheets[i]);
+            p->nowned--;
+            continue;
+        }
+        p->sheets[k] = p->sheets[i];
+        p->sheet_owner[k] = p->sheet_owner[i];
+        k++;
+    }
+    p->nsheets = k;
+    return first;
+}
+
+bool page_remove_sheets_of(struct web_page *p, struct node *owner)
+{
+    if (!p->nowned || !owner) return false;
+    return remove_owned(p, owner) >= 0;
+}
+
+static bool fetch_css(struct sheet_ctx *sc, const char *url);
 
 static void import_cb(void *ctx, const char *url)
 {
@@ -121,11 +165,12 @@ static void import_cb(void *ctx, const char *url)
     sc->depth--;
 }
 
-static void fetch_css(struct sheet_ctx *sc, const char *url)
+static bool fetch_css(struct sheet_ctx *sc, const char *url)
 {
     struct web_page *p = sc->p;
-    if (p->cancel || p->nsheets >= MAX_SHEETS || sc->bytes > MAX_CSS_BYTES) return;
-    if (p->opt.adblock && adblock_url_blocked(url, sc->host)) { p->blocked++; return; }
+    if (p->cancel || p->nsheets >= MAX_SHEETS || sc->bytes > MAX_CSS_BYTES) return false;
+    if (p->opt.adblock && adblock_url_blocked(url, sc->host)) { p->blocked++; return false; }
+    bool ok = false;
     struct http_req rq = { .url = url, .accept = "text/css,*/*;q=0.1", .referer = p->url, .top_host = sc->host,
                            .cancel = &p->cancel, .max_bytes = 2u << 20 };
     struct http_resp rs;
@@ -135,9 +180,11 @@ static void fetch_css(struct sheet_ctx *sc, const char *url)
         char *u8 = charset_to_utf8(rs.charset, rs.body, rs.len, &cl);
         struct sheet *s = css_parse(p->dom, u8 ? u8 : rs.body, u8 ? cl : rs.len, rs.url, ORIGIN_AUTHOR, p->css_vw, p->css_vh, import_cb, sc);
         free(u8);
-        add_sheet(p, s);
+        add_sheet_ctx(sc, s);
+        ok = true;
     } else LOGW("style sheet %s: %s", url, rs.error[0] ? rs.error : "not loaded");
     http_resp_free(&rs);
+    return ok;
 }
 
 __attribute__((noinline)) static void link_sheet(struct web_page *p, struct node *k, struct sheet_ctx *sc)
@@ -147,7 +194,10 @@ __attribute__((noinline)) static void link_sheet(struct web_page *p, struct node
         css_media_matches(node_attr(k, "media"), p->css_vw, p->css_vh)) {
         char u[2048];
         url_resolve(p->dom->base, href, u, sizeof(u));
+        sc->owner = k;
         fetch_css(sc, u);
+        sc->owner = NULL;
+        k->flags |= NF_SHEET_DONE;
     }
 }
 
@@ -160,7 +210,9 @@ static void collect_styles(struct web_page *p, struct node *n, struct sheet_ctx 
             if (!css_media_matches(node_attr(k, "media"), p->css_vw, p->css_vh)) continue;
             struct buf b = { 0 };
             node_text(k, &b);
-            if (b.len) add_sheet(p, css_parse(p->dom, b.p, b.len, p->dom->base, ORIGIN_AUTHOR, p->css_vw, p->css_vh, import_cb, sc));
+            sc->owner = k;
+            if (b.len) add_sheet_ctx(sc, css_parse(p->dom, b.p, b.len, p->dom->base, ORIGIN_AUTHOR, p->css_vw, p->css_vh, import_cb, sc));
+            sc->owner = NULL;
             buf_free(&b);
             continue;
         }
@@ -171,20 +223,27 @@ static void collect_styles(struct web_page *p, struct node *n, struct sheet_ctx 
 
 /* ---- for scripts (js*.c) */
 
-void page_add_style_text(struct web_page *p, const char *css, size_t n)
+/* a <style>'s text (replace: instead of the sheets it had; else one more,
+ * as insertRule adds a rule) */
+void page_add_style_text(struct web_page *p, const char *css, size_t n, struct node *owner, bool replace)
 {
     if (!p->dom) return;
-    struct sheet_ctx sc = { .p = p };
+    struct sheet_ctx sc = { .p = p, .owner = owner, .at = -1 };
     url_host(p->url, sc.host, sizeof(sc.host));
-    add_sheet(p, css_parse(p->dom, css, n, p->dom->base, ORIGIN_AUTHOR, p->css_vw, p->css_vh, import_cb, &sc));
+    if (owner && replace) sc.at = remove_owned(p, owner);
+    else if (owner) {                              /* after the element's other sheets */
+        for (int i = p->nsheets - 1; i >= 0; i--) if (p->sheet_owner[i] == owner) { sc.at = i + 1; break; }
+    }
+    if (n) add_sheet_ctx(&sc, css_parse(p->dom, css, n, p->dom->base, ORIGIN_AUTHOR, p->css_vw, p->css_vh, import_cb, &sc));
 }
 
-void page_add_style_url(struct web_page *p, const char *url)
+bool page_add_style_url(struct web_page *p, const char *url, struct node *owner)
 {
-    if (!p->dom) return;
-    struct sheet_ctx sc = { .p = p };
+    if (!p->dom) return false;
+    struct sheet_ctx sc = { .p = p, .owner = owner, .at = -1 };
     url_host(p->url, sc.host, sizeof(sc.host));
-    fetch_css(&sc, url);
+    if (owner) sc.at = remove_owned(p, owner);
+    return fetch_css(&sc, url);
 }
 
 static void load_images(struct web_page *p, const char *host);
@@ -561,7 +620,7 @@ static void load(struct web_page *p)
     p->needs_js = page_looks_js_only(d, p->nscripts);
     p->css_vw = (float)p->width / p->zoom;
     p->css_vh = (float)p->height / p->zoom;
-    struct sheet_ctx sc = { .p = p };
+    struct sheet_ctx sc = { .p = p, .at = -1 };
     snprintf(sc.host, sizeof(sc.host), "%s", host);
     add_sheet(p, css_parse(d, g_ua_css, strlen(g_ua_css), p->url, ORIGIN_UA, p->css_vw, p->css_vh, NULL, NULL));
     bool adb = p->opt.adblock && adblock_site_enabled(host);
@@ -619,6 +678,7 @@ static void page_free(struct web_page *p)
     layout_free(p->lay);
     for (int i = 0; i < p->nsheets; i++) css_sheet_free(p->sheets[i]);
     free(p->sheets);
+    free(p->sheet_owner);
     for (struct web_image *im = p->images; im;) {
         struct web_image *n = im->next;
         if (im->scaled && im->scaled != im->img) gfx_image_free(im->scaled);
@@ -677,8 +737,10 @@ struct web_page *web_open(const char *url, const struct web_open_opts *o, void *
     if (p->js) js_page_loop(p, getenv("GXWEB_JS_MS") ? (uint32_t)atoi(getenv("GXWEB_JS_MS")) : 6000);
     p->running = false;
 #else
-    /* 256 KB: QuickJS recurses on the C stack (JS_SetMaxStackSize 200 KB) */
-    if (xTaskCreate(loader_task, "web", 65536, p, tskIDLE_PRIORITY + 2, NULL) != pdPASS) {
+    /* 1 MB (in words): QuickJS recurses on the C stack (JS_SetMaxStackSize
+     * 960 KB). 1.4: 256 KB was too little for React committing a big page
+     * (GitHub): "stack overflow". Browsers allow about as much. */
+    if (xTaskCreate(loader_task, "web", 262144, p, tskIDLE_PRIORITY + 2, NULL) != pdPASS) {
         snprintf(p->error, sizeof(p->error), "Cannot start loading (out of memory)");
         p->state = WEB_ERROR;
         p->running = false;
